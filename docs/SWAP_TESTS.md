@@ -43,7 +43,7 @@ Der Nutzer kann anschliessend einzelne Karten mit `Protected` vor dem Entfernen 
 
 ## 3. Stresstests bei Bedarf
 
-Erst nach Klassifikation und Nutzer-Overrides gezielte Belastungen prüfen. Beispielsweise untersuchen, ob vermeintlich schwaches Removal unter erhöhtem Combodruck tatsächlich Combos stoppt. Auch Protection und Interaction unter passenden Belastungen prüfen. Referenz und Stressszenarien getrennt ausweisen. Einsatzgelegenheiten, verfügbare passende Antworten, Nutzung und Erfolg erfassen, soweit unterstützt. Keine WR verschiedener Druckbedingungen ungekennzeichnet zusammenführen. Neue Befunde können eine erneute Einstufung begründen. Nutzer-Overrides bleiben bestehen, bis sie geändert werden.
+Gezielte Belastungen können jederzeit auf Nutzeranweisung geprüft werden, auch während Phase 1 oder 2. Die bisherige Klassifikation ist keine Voraussetzung. Beispielsweise untersuchen, ob vermeintlich schwaches Removal unter erhöhtem Combodruck tatsächlich Combos stoppt. Auch Protection und Interaction unter passenden Belastungen prüfen. Referenz und Stressszenarien getrennt ausweisen. Einsatzgelegenheiten, verfügbare passende Antworten, Nutzung und Erfolg erfassen, soweit unterstützt. Keine WR verschiedener Druckbedingungen ungekennzeichnet zusammenführen. Neue Befunde können eine erneute Einstufung begründen. Nutzer-Overrides bleiben bestehen, bis sie geändert werden.
 
 ## 4. Erneute Exploration auf Nutzeranweisung
 
@@ -69,3 +69,9 @@ Python übernimmt Zufallsauswahl, Zählung und Berichte. ChatGPT konzentriert si
 Eine Sample Extension erweitert auf ausdrückliche Nutzeranweisung die Stichprobe eines benannten früheren Durchlaufs. Sie ist die einzige Ausnahme von der getrennten Auswertung. Dieselbe Deckliste beziehungsweise dasselbe dokumentierte Swap-Auswahlverfahren, Pilot, Kartenregeln, Engine, Gegnerprofile und Gewichte, Sitzverteilung, Szenario, Messdefinitionen und Abbruchregeln müssen übereinstimmen. Neue, bisher nicht verwendete Seeds nutzen. Bei abweichenden Bedingungen einen neuen Durchlauf starten.
 
 Quelllauf, zusätzliche Partien und zusammengeführte N getrennt ausweisen. Jede Partie nur einmal zählen. Die Erweiterung kann das Ziel von 300 Partien pro Variante auf ausdrücklichen Auftrag überschreiten. Alle anderen neuen Läufe bleiben getrennt, auch bei gleicher Kartenliste. Bestehende Karten erhalten in jedem Bericht ihre eigenen Messwerte und N aus genau diesem Durchlauf.
+
+## Übergänge und Anfragen
+
+- `Stress Test Request` bezeichnet die Anweisung, eine oder mehrere Karten oder Mechaniken unter einer gezielten Belastung zu untersuchen. Sie ist in jeder Phase möglich und ändert die Swap-Phase nicht. Beispiel «Stress Test Request: Removal gegen erhöhte Combo-Belastung». Belastung, Referenz, Kartenbereich und Fragestellung festlegen.
+- `Phase 2 Transition` bezeichnet die ausdrückliche Entscheidung, von explorativen zu einschränkenden Swaps überzugehen. Wirksame Tags und Nutzer-Overrides bestimmen den erlaubten Pool. Grenzen und Swapzahl dokumentieren. Auf Nutzeranweisung kann erneut exploriert oder zur Exploration zurückgekehrt werden.
+- `Stress Impact Report` bezeichnet die gezielte Auswertung eines Stresstests. Er zeigt besonders auffällige positive und negative Karten beim natürlichen Ziehen. Referenz und Stressbedingungen getrennt halten. Siehe REPORTING.md.
