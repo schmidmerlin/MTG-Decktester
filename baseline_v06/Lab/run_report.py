@@ -67,6 +67,8 @@ def report(paths):
                     n = sum(specs[k]["kind"] == kind for k in meta["deck_slots"][1:])
                     counts[kind][n][0] += 1
                     counts[kind][n][1] += win
+    valid = sum(outcomes.get(k, 0) for k in ("win", "loss", "draw"))
+    base_wr = 100 * outcomes.get("win", 0) / valid if valid else 0
     rows = []
     for name, metrics in sorted(cards.items()):
         row = dict(card=name, kind=specs[name]["kind"])
@@ -79,7 +81,7 @@ def report(paths):
             "Review" if row["drawn_n"] >= 100 and
             (row["played_n"] / row["drawn_n"] < .35 or
              (row["played_n"] >= 20 and
-              abs(row["played_wr"] - row["drawn_wr"]) >= 15))
+              base_wr > 0 and abs(row["played_wr"] - row["drawn_wr"]) >= .25 * base_wr))
             else "Unassessed")
         rows.append(row)
     for metric in ("drawn", "played", "t4"):
@@ -94,7 +96,7 @@ def report(paths):
     for row in rows:
         ranks = [row.get(m+"_rank") for m in ("drawn", "played", "t4")]
         row["rank_sum"] = sum(ranks) if all(ranks) else None
-    return dict(cohort=cohort, outcomes=dict(outcomes), cards=rows,
+    return dict(cohort=cohort, outcomes=dict(outcomes), base_wr=base_wr, cards=rows,
                 composition={k: {n: dict(n=v[0], wins=v[1], wr=100*v[1]/v[0])
                                  for n,v in groups.items()} for k,groups in counts.items()})
 

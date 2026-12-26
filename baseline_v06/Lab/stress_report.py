@@ -10,6 +10,7 @@ def summarize(paths):
     counts = defaultdict(lambda: [0, 0, 0, 0, 0, 0])
     conditions = set()
     seen = set()
+    total = wins = 0
     decks = set()
     code = set()
     for path in paths:
@@ -31,6 +32,8 @@ def summarize(paths):
                     raise ValueError("Duplicate game")
                 seen.add(key)
                 win = game["outcome"] == "win"
+                total += 1
+                wins += int(win)
                 for card in set(meta["deck_slots"]):
                     rec = game["records"][card]
                     access = rec["access"]
@@ -45,10 +48,10 @@ def summarize(paths):
                         row[5] += int(win)
     if len(conditions) != 1:
         raise ValueError("Each scenario must contain exactly one cohort")
-    return counts, next(iter(conditions)), decks, code
+    return counts, next(iter(conditions)), decks, code, wins / total if total else 0
 
 
-def contrast(reference, stress, minimum=40):
+def contrast(reference, stress, minimum=40, base_wr=0.5):
     result = []
     for card in sorted(set(reference) & set(stress)):
         def stats(v):
@@ -68,9 +71,9 @@ def contrast(reference, stress, minimum=40):
         # independence approximation, so no significance claim is made.
         se = math.sqrt(a["variance"] + b["variance"])
         enough = min(a["drawn_n"], a["absent_n"], b["drawn_n"], b["absent_n"]) >= minimum
-        if enough and abs(change) > max(.02, 1.96*se):
+        if enough and abs(change) > max(.05 * base_wr, 1.96*se):
             result.append(dict(card=card, reference=a, stress=b,
-                               change_pp=100*change, screening_se_pp=100*se))
+                               change_pp=100*change, relative_change=change/base_wr if base_wr else None, screening_se_pp=100*se))
     return sorted(result, key=lambda r: -abs(r["change_pp"]))
 
 
@@ -81,15 +84,15 @@ def main():
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--minimum", type=int, default=40)
     args = parser.parse_args()
-    ref, rc, rd, rv = summarize(args.reference)
-    stress, sc, sd, sv = summarize(args.stress)
+    ref, rc, rd, rv, base_wr = summarize(args.reference)
+    stress, sc, sd, sv, stress_wr = summarize(args.stress)
     if rd != sd or rv != sv:
         raise ValueError("Stress comparison requires the same deck set, code and bracket")
     if rc == sc:
         raise ValueError("Reference and stress must have distinct documented conditions")
-    report = dict(reference_cohort=rc, stress_cohort=sc, minimum=args.minimum,
+    report = dict(reference_cohort=rc, stress_cohort=sc, base_wr=base_wr, stress_wr=stress_wr, minimum=args.minimum,
                   caveat="Descriptive screen; check scenario comparability and paired seeds",
-                  cards=contrast(ref, stress, args.minimum))
+                  cards=contrast(ref, stress, args.minimum, base_wr))
     with args.out.open("x", encoding="utf8") as f:
         json.dump(report, f, indent=2)
         f.write("\n")

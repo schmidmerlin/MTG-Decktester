@@ -127,14 +127,23 @@ def fit(rows, baseline, penalty=4.0, iterations=150):
             break
     # Convert relative log odds to percentage points at the reference
     # intercept. This is a model contrast, not a legal one-card deck swap.
-    p0 = sigmoid(intercept)
+    contexts = []
+    for _, _, seat, pod in rows:
+        z = intercept
+        if seat in seat_idx:
+            z += weights[seat_idx[seat]]
+        pod = tuple(sorted(pod))
+        if pod in pod_idx:
+            z += weights[pod_idx[pod]]
+        contexts.append(z)
+    p0 = sum(sigmoid(z) for z in contexts) / len(contexts)
     result = []
     for i, name in enumerate(names):
         present = sum(1 for d, _, _, _ in rows if d[name])
         result.append(dict(card=name, reference_count=baseline[name],
                            games_present=present, games_absent=len(rows)-present,
                            log_odds=weights[i],
-                           reference_delta_pp=100*(sigmoid(intercept+weights[i])-p0)))
+                           reference_delta_pp=100*(sum(sigmoid(z+weights[i]) for z in contexts)/len(contexts)-p0)))
     return dict(reference_win_probability=p0, penalty=penalty, converged=converged,
                 iterations=iteration+1, distinct_designs=len(data),
                 cards=sorted(result, key=lambda r: -r["reference_delta_pp"]))
@@ -178,12 +187,18 @@ def assess(rows, seeds, baseline, penalty=4.0, repeats=60, seed=1234):
     # A one percentage-point floor avoids declaring tiny differences important.
     magnitudes = [abs(r["reference_delta_pp"]) for r in result["cards"]
                   if r["games_present"] and r["games_absent"]]
-    threshold = max(1.0, 0.5 * statistics.median(magnitudes)) if magnitudes else 1.0
+    base_wr = result["reference_win_probability"]
+    # Percentage-point effects divided by the reference WR in percent.
+    relative_floor = 0.025
+    threshold = max(100 * base_wr * relative_floor,
+                    0.5 * statistics.median(magnitudes)) if magnitudes else 100 * base_wr * relative_floor
     for card in result["cards"]:
         vals = estimates[card["card"]]
         lo = percentile(vals, .025) if vals else None
         hi = percentile(vals, .975) if vals else None
         card["stability_interval_pp"] = [lo, hi]
+        card["relative_effect"] = card["reference_delta_pp"] / (100 * base_wr)
+        card["relative_stability_interval"] = [lo/(100*base_wr), hi/(100*base_wr)] if lo is not None else None
         card["tag"] = "Uncertain"
         card["tag_reason"] = "Insufficient or unstable evidence"
         if (accepted >= 20 and result["converged"] and card["games_present"] >= 20
@@ -226,6 +241,7 @@ def assess(rows, seeds, baseline, penalty=4.0, repeats=60, seed=1234):
     result["bootstrap"] = dict(requested=repeats, accepted=accepted,
                                seed_clusters=len(clusters), seed=seed)
     result["threshold_pp"] = threshold
+    result["threshold_relative_to_base"] = threshold / (100 * base_wr)
     result["interpretation"] = "Exploratory penalized stability; not causal confidence intervals"
     return result
 
