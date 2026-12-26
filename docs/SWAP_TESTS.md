@@ -4,7 +4,7 @@
 
 Explorative Swaps erfassen breite Daten über Karten und Deckzusammensetzungen. Einschränkende Swaps prüfen anschliessend, welche Änderungen in einem eingeschränkten Suchraum besonders vielversprechend sind. Erst gezielte Einzelvergleiche erlauben Aussagen über einen konkreten Austausch. Alle Ergebnisse gelten für die dokumentierten Testbedingungen.
 
-## 1. Explorative Swaps
+## Exploratory Swaps
 
 - Ausgangsliste und Testboard vor dem Start registrieren. Commander bleibt separat. Aus dem Maindeck und dem verfügbaren Testboard gleich viele Karten zufällig ohne Zurücklegen ziehen und austauschen. Länder dürfen gegen Nichtländer und umgekehrt getauscht werden. Keine Kategorien, Ranglisten, geschützten Slots oder festen Paare vorgeben. Decklegalität, Farbidentität, Singleton und Deckgrösse bleiben zwingend.
 - Startgrenzen für die maximale Anzahl gleichzeitig getauschter Karten pro Seite sind vorläufige praktische Werte. Sie sind keine statistisch bewiesenen Optima.
@@ -35,25 +35,25 @@ Bei einer WR um 50 % beträgt die ungefähre 95%-Fehlerspanne bei unabhängigen 
 - Für jede tatsächlich vorgekommene Landanzahl, Rampanzahl und Kreaturenanzahl separat die Total-WR ausweisen. Je Anzahl gültige Partien, Siege und Unsicherheit zeigen. Zahlen aus der jeweiligen Startdeckliste ermitteln. Kategorien und Zählweise vorab festlegen. Ramp kann zugleich Kreatur sein. Kategorien daher unabhängig zählen. Ramp umfasst die vorab registrierten Mana-Beschleuniger, reguläre Länder zählen separat. Bei MDFCs die festgelegte Deckklassifikation konsistent verwenden und dokumentieren.
 - Zusätzlich alle drei Karten-WRs aus REPORTING.md aus sämtlichen passenden Spielen berechnen. Beobachtungszahlen, Siege, Unsicherheit, Rangsumme, Gesamt-WR und Tutorzugriff getrennt ausweisen. Keine Baseline-only-Auswertung. Häufig gemeinsam auftretende Karten und Deckgrössenänderungen der Kategorien können die Werte verzerren. Die Auswertung liefert Hypothesen, keine isolierten Karteneffekte.
 
-## 2. Klassifikation vor Stresstests
+## Card Classification
 
-Nach Phase 1 alle Karten klassifizieren, einschliesslich neuer Testboard-Karten. Die kombinierte Liste zeigt die ursprüngliche Einstufung, Unsicherheit und allfällige manuelle Overrides. Die drei automatischen Tags heissen `Weak`, `Uncertain` und `Strong`. Ausreichende Beobachtungen und Unsicherheit der Unterschiede berücksichtigen. Bei unklarer Evidenz `Uncertain` verwenden. Keine feste Zahl schwacher Karten erzwingen.
+Nach Exploratory Swaps alle Karten klassifizieren, einschliesslich neuer Testboard-Karten. Die kombinierte Liste zeigt die ursprüngliche Einstufung, Unsicherheit und allfällige manuelle Overrides. Die drei automatischen Tags heissen `Weak`, `Uncertain` und `Strong`. Ausreichende Beobachtungen und Unsicherheit der Unterschiede berücksichtigen. Bei unklarer Evidenz `Uncertain` verwenden. Keine feste Zahl schwacher Karten erzwingen.
 
 Der Nutzer kann anschliessend einzelne Karten mit `Protected` vor dem Entfernen schützen oder mit `Strong` als strategisch wichtig markieren, etwa eine situative Lieblingskarte. Originaltag, Override und Begründung bleiben sichtbar. Ein Override verändert keine gemessene WR. `Protected` verhindert Out-Swaps, bis der Nutzer den Schutz aufhebt. `Strong` wird bei der Auswahl berücksichtigt. Der Nutzer kann jederzeit sämtliche Flags überschreiben, ändern oder zurücksetzen, einschliesslich Stress- und späterer Einstufungen. Overrides gelten für die aktuelle Deckversion und werden nicht still auf andere Decks übertragen.
 
-## 3. Stresstests bei Bedarf
+## Stress Tests
 
-Gezielte Belastungen können jederzeit auf Nutzeranweisung geprüft werden, auch während Phase 1 oder 2. Die bisherige Klassifikation ist keine Voraussetzung. Beispielsweise untersuchen, ob vermeintlich schwaches Removal unter erhöhtem Combodruck tatsächlich Combos stoppt. Auch Protection und Interaction unter passenden Belastungen prüfen. Referenz und Stressszenarien getrennt ausweisen. Einsatzgelegenheiten, verfügbare passende Antworten, Nutzung und Erfolg erfassen, soweit unterstützt. Keine WR verschiedener Druckbedingungen ungekennzeichnet zusammenführen. Neue Befunde können eine erneute Einstufung begründen. Nutzer-Overrides bleiben bestehen, bis sie geändert werden.
+Gezielte Belastungen können jederzeit auf Nutzeranweisung geprüft werden, auch während Exploratory Swaps oder 2. Die bisherige Klassifikation ist keine Voraussetzung. Beispielsweise untersuchen, ob vermeintlich schwaches Removal unter erhöhtem Combodruck tatsächlich Combos stoppt. Auch Protection und Interaction unter passenden Belastungen prüfen. Referenz und Stressszenarien getrennt ausweisen. Einsatzgelegenheiten, verfügbare passende Antworten, Nutzung und Erfolg erfassen, soweit unterstützt. Keine WR verschiedener Druckbedingungen ungekennzeichnet zusammenführen. Neue Befunde können eine erneute Einstufung begründen. Nutzer-Overrides bleiben bestehen, bis sie geändert werden.
 
-## 4. Erneute Exploration auf Nutzeranweisung
+## Repeated Exploratory Swaps
 
 Nach Klassifikation und gegebenenfalls Stresstests kann der Nutzer den Suchraum festlegen. Beispielweise dürfen im Maindeck nur Weak und Uncertain heraus und aus dem Sideboard nur Uncertain und Strong hinein. Die tatsächliche Auswahl folgt den wirksamen Tags inklusive Nutzer-Overrides. Andere Grenzen sind auf Nutzeranweisung möglich.
 
 Das explorative Verfahren mit zufälligen Mehrfachswaps und Abdeckungszählern kann innerhalb dieses Pools erneut laufen. Nur Beobachtungen des aktuellen Durchlaufs für dessen Bericht und Klassifikation verwenden. Frühere Durchläufe separat zugänglich halten. Eine Zusammenführung ist ausschliesslich als ausdrücklich beauftragte Sample Extension zulässig. Auswahlbedingungen und Version festhalten. Einstufungen erneut berechnen. Strong kann zu Uncertain und Uncertain zu Weak wechseln. Frühere Tags und Messwerte bleiben nachvollziehbar. Nutzer-Overrides werden nur durch den Nutzer geändert.
 
-## 5. Einschränkende Swaps
+## Constrained Swaps
 
-- Erst nach ausreichender Exploration anhand der Daten einschränken. Zunächst breite Grenzen wie Länder gegen Länder und Nichtländer gegen Nichtländer prüfen. Landzahlen aus Phase 1 berücksichtigen, damit eine einzige Landzahl nicht vorschnell festgeschrieben wird.
+- Erst nach ausreichender Exploration anhand der Daten einschränken. Zunächst breite Grenzen wie Länder gegen Länder und Nichtländer gegen Nichtländer prüfen. Landzahlen aus Exploratory Swaps berücksichtigen, damit eine einzige Landzahl nicht vorschnell festgeschrieben wird.
 - Innerhalb der Nichtländer auch schwache Karten solider Kategorien berücksichtigen. Dazu gehören Ramp, Kreaturen, Draw, Protection, Interaction und Finisher. Kandidaten mit guten Werten aus allen Kategorien aufnehmen. Nur bei ausreichender Evidenz enger auf Kategorie oder Funktion begrenzen. Kategorien und Ausschlüsse begründen.
 - Zunächst zufällige Mehrfachswaps im eingeschränkten Pool durchführen, solange Wechselwirkungen oder Kandidaten unsicher sind. Danach aussichtsreiche konkrete Ein-gegen-eins-Tausche mit identischer Restliste, gepaarten Seeds, Gegnern und Sitzen prüfen. Unveränderte Vergleichsliste mitführen. Deck-WR-Differenz und Unsicherheit berichten. Kleine Unterschiede bleiben offen.
 - Erfolgreiche Tausche zusammen erneut prüfen, da sich Effekte überlagern können. Im Ergebnis alle vorgeschlagenen Änderungen mit bisheriger Karte, Ersatz, Begründung, Messwerten und Unsicherheit auflisten. Jede Änderung erhält Approved oder Rejected durch den Nutzer. Bis zur Entscheidung Pending verwenden. Nur genehmigte Änderungen in die nächste Deckliste übernehmen. Alle getesteten Kandidaten bleiben im Register, auch bei Ausschluss. Keine zusätzliche Simulation nur zum Erzwingen eines Siegers.
@@ -73,5 +73,5 @@ Quelllauf, zusätzliche Partien und zusammengeführte N getrennt ausweisen. Jede
 ## Übergänge und Anfragen
 
 - `Stress Test Request` bezeichnet die Anweisung, eine oder mehrere Karten oder Mechaniken unter einer gezielten Belastung zu untersuchen. Sie ist in jeder Phase möglich und ändert die Swap-Phase nicht. Beispiel «Stress Test Request: Removal gegen erhöhte Combo-Belastung». Belastung, Referenz, Kartenbereich und Fragestellung festlegen.
-- `Phase 2 Transition` bezeichnet die ausdrückliche Entscheidung, von explorativen zu einschränkenden Swaps überzugehen. Wirksame Tags und Nutzer-Overrides bestimmen den erlaubten Pool. Grenzen und Swapzahl dokumentieren. Auf Nutzeranweisung kann erneut exploriert oder zur Exploration zurückgekehrt werden.
+- `Constrained Swaps Transition` bezeichnet die ausdrückliche Entscheidung, von explorativen zu einschränkenden Swaps überzugehen. Wirksame Tags und Nutzer-Overrides bestimmen den erlaubten Pool. Grenzen und Swapzahl dokumentieren. Auf Nutzeranweisung kann erneut exploriert oder zur Exploration zurückgekehrt werden.
 - `Stress Impact Report` bezeichnet die gezielte Auswertung eines Stresstests. Er zeigt besonders auffällige positive und negative Karten beim natürlichen Ziehen. Referenz und Stressbedingungen getrennt halten. Siehe REPORTING.md.
