@@ -1,0 +1,19 @@
+# Übergabe — Entwicklung gestoppt
+
+Ausgangspunkt: Commander_Lab_v0.6.zip. Dies ist eine experimentelle Python-Simulation, keine vollständige Forge-Regelengine. Lab enthält gemeinsamen Kern und B3/B4-Gegner; engine enthält den Aragorn-Piloten und alte benötigte Module. Vollständige Entkopplung ist NICHT abgeschlossen. Import verändert keine Spielentscheidungen und führt keine Partien aus.
+
+Die README in baseline_v06 beschreibt den zuletzt ausgeführten Lauf (300 Spiele, 115 Siege) und Grenzen. Diese Befunde gelten für die alte Liste. Die neue Liste in projects/aragorn/deck.txt ersetzt Greaves/Éowyn durch Adeline/Flare, ist noch ungetestet und darf nicht mit alten Ergebnissen etikettiert werden. Testboard umfasst Aragorn and Arwen, Skullclamp, Greaves, Éowyn. Die Registry übernimmt auch Karten aus vorhandenen älteren Aragorn-Berichten; historische Ergebnisse sind keine aktuelle Validierung und kein Beleg für einen Ausschluss. Vollständigkeit über nicht verfügbare frühere Chats wird nicht behauptet.
+
+## Nächste genehmigte Entwicklungsarbeit, hier nicht ausgeführt
+- Individuelle persistente Mana-Artefakte; Removal entfernt genau ein legales Ziel. Kein pauschales Leeren eines Rock-Zählers.
+- Gemeinsame tatsächliche Kartentypen und Removal-Legalität; explizite Typen vor Zufallsannahmen.
+- B4: endliches Kartenbudget; sichtbare Combo-Teile und echte Interaktionsfenster.
+- B3: Combo-Bereitschaftsbonus bei erfolgreicher Störung zurücksetzen, vorhandene Teile getrennt behandeln; persistente Combat-Enabler übernehmen, nicht B4-Raten kopieren.
+- Destroy, exile, bounce, phase und counter sauber unterscheiden.
+- Adeline und Flare korrekt abwickeln, bevor die neue Liste getestet wird.
+- Allgemeine Regeln, kartenspezifische Korrekturen und deckbezogene Entscheidungen getrennt halten. Keine versteckten Karten für Entscheidungen verwenden.
+
+Vor Wiederaufnahme nächste Schritte besprechen. Keine Modelländerung innerhalb einer Vergleichskohorte. Maximal 300 Spiele je Variante; tatsächliche Siege, Remis und technische Abbrüche getrennt. Gegnerkalibrierung ganze Pods; Aragorn-Tests bei Aragorns Ausscheiden beenden. Für Aragorn etablierte Gegner-Auswahlgewichte verwenden; für Vergleichsläufe dieselben Seeds/Tische/Anzahlen. Kein Fokus aller Gegner ausschliesslich auf Aragorn, keine künstliche Ziel-Winrate. Keine neuen Deckoptimierungen beim Transfer.
+
+## Archiv
+Vollständiges Original inkl. Rohprotokoll verbleibt in ChatGPT Library als Commander_Lab_v0.6.zip (libfile_c46b48cfc4948191bf8bbb3d50cbcfef). Git enthält kompakte Zusammenfassungen, keine grossen Rohlogs/alten ZIPs. report06.py benötigt das archivierte aragorn06.jsonl zum erneuten Erstellen des alten Berichts. Alte Manifest-Datei nicht übernommen, da Git-Paket bewusst andere Dateien enthält. IMPORT_MANIFEST.json prüft die übertragenen Inhalte.

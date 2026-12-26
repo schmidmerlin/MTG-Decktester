@@ -1,0 +1,31 @@
+test_commander (test_b4_revision.Regression.test_commander) ... ok
+test_deluge (test_b4_revision.Regression.test_deluge) ... ok
+test_finisher (test_b4_revision.Regression.test_finisher) ... ok
+test_no_free_counter (test_b4_revision.Regression.test_no_free_counter) ... ok
+test_reanimation (test_b4_revision.Regression.test_reanimation) ... ok
+test_reserved (test_b4_revision.Regression.test_reserved) ... ok
+test_single_use (test_b4_revision.Regression.test_single_use) ... ok
+test_stop_finisher (test_b4_revision.Regression.test_stop_finisher) ... ok
+test_blocker (test_core04.SharedCombat.test_blocker) ... ok
+test_commander (test_core04.SharedCombat.test_commander) ... ok
+test_protection (test_core04.SharedCombat.test_protection) ... ok
+test_tax (test_core04.SharedCombat.test_tax) ... ok
+test_team_lethal (test_core04.SharedCombat.test_team_lethal) ... ok
+test_all_triples (test_lab.Checks.test_all_triples) ... ok
+test_artifact_setup (test_lab.Checks.test_artifact_setup) ... ok
+test_balanced (test_lab.Checks.test_balanced) ... ok
+test_ghalta (test_lab.Checks.test_ghalta) ... ok
+test_isolation (test_lab.Checks.test_isolation) ... ok
+test_jetmir (test_lab.Checks.test_jetmir) ... ok
+test_outcomes (test_lab.Checks.test_outcomes) ... ok
+test_prepared (test_lab.Checks.test_prepared) ... ok
+test_replay (test_lab.Checks.test_replay) ... ok
+test_stop_delay (test_lab.Checks.test_stop_delay) ... ok
+test_v20 (test_lab.Checks.test_v20) ... ok
+test_win (test_lab.Checks.test_win) ... ok
+test_zones (test_lab.Checks.test_zones) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 4.631s
+
+OK

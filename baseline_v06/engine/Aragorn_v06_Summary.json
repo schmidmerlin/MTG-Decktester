@@ -1,0 +1,99 @@
+{
+  "outcomes": {
+    "win": 115,
+    "loss": 185
+  },
+  "winrate": 38.33,
+  "interval": "33.0\u201343.9%",
+  "opponent_appearances": {
+    "artifacts": 134,
+    "board": 267,
+    "graveyard": 131,
+    "spells": 92,
+    "ramp": 188,
+    "control": 88
+  },
+  "seat_counts": {
+    "0": 75,
+    "1": 75,
+    "2": 75,
+    "3": 75
+  },
+  "mean_round": 7.69,
+  "avg_winning_round": 8.060869565217391,
+  "pressure_games": [
+    44,
+    13,
+    29.55,
+    "18.2\u201344.2%"
+  ],
+  "aurelia_games": [
+    111,
+    33,
+    29.73,
+    "22.0\u201338.8%"
+  ],
+  "events": {
+    "keep": 300,
+    "pressure": 300,
+    "pressure_state": 2207,
+    "drawcard": 4442,
+    "drop": 1825,
+    "castcard": 3684,
+    "resolvedcard": 3411,
+    "develop": 10018,
+    "pilot": 2207,
+    "start": 6212,
+    "body_unaffordable": 736,
+    "mana": 6161,
+    "attack": 2037,
+    "blocks": 2037,
+    "damage": 3163,
+    "card_mode": 191,
+    "loss": 2331,
+    "named": 44,
+    "defend": 79,
+    "wipe": 31,
+    "eliminated": 455,
+    "combo_readiness": 411,
+    "win": 262,
+    "pilot_interaction": 145,
+    "combo_attempt": 212,
+    "combo_answer": 35,
+    "combo_stopped": 54,
+    "combo_reset": 58,
+    "accesscard": 240,
+    "finisher_cast": 49,
+    "finisher_resolved": 35,
+    "combat_engine": 58,
+    "aurelia_trigger": 261,
+    "reanimated": 158,
+    "pilot_loss": 653,
+    "extra_combat": 12,
+    "hold_wipe": 152,
+    "equip": 24,
+    "combat_equip": 24,
+    "sword_connection": 49,
+    "answer": 88,
+    "countered": 89,
+    "mana_activation": 156,
+    "combo_delayed": 95,
+    "greaves_haste": 138,
+    "greaves_protect": 169,
+    "selvala_opponent_draw": 19,
+    "unresolved": 13,
+    "combat_finisher": 5,
+    "engine_interrupted": 14,
+    "discard": 18
+  },
+  "routes": {
+    "combat": 57,
+    "commander_damage": 58,
+    "combo": 142,
+    "pilot_eliminated": 43
+  },
+  "pilot_losses": {
+    "life": 39,
+    "commander_damage": 4
+  }
+}

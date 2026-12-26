@@ -1,0 +1,14 @@
+h|Adeline, Resplendent Cathar|Beregond of the Guard|Champion of the Parish|Coppercoat Vanguard|Thalia's Lieutenant
+s|Aluren|Intruder Alarm|Cloudstone Curio|Earthcraft|Survival of the Fittest
+i|Arcane Denial|Delay|Fierce Guardianship
+c|Archivist of Oghma|Grand Abolisher|Voice of Victory|Resolute Reinforcements
+l|Balin's Tomb|Gaea's Cradle|Sea of Clouds|Spectator Seating
+d|Beast Whisperer|Chulane, Teller of Tales|Kutzil, Malamet Exemplar|Mentor of the Meek
+r|Chain of Vapor|Generous Gift|Get Lost|Resculpt
+m|Chrome Mox|Mox Diamond|Sol Ring|Springleaf Drum
+e|Dragonfire Blade
+g|Glimpse of Nature|Rhystic Study|Skullclamp
+j|Jetmir, Nexus of Revels|Overwhelming Stampede|Raise the Palisade
+k|Kinnan, Bonder Prodigy
+t|Worldly Tutor
+i|Teferi's Protection|Heroic Intervention|Dawn's Truce|Farseek|Three Visits

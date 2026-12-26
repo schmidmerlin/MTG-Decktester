@@ -1,0 +1,32 @@
+# Berichtskonventionen
+
+Alle Karten zuerst in einer gemeinsamen sortierbaren Tabelle, Kategorien danach optional. Alle geeigneten Spiele der angegebenen, kompatiblen Testkohorte verwenden; keine baseline-exklusiven Kartenwerte. Unterschiedliche Engine-/Gegnerkonfigurationen getrennt halten. Registrierung und Befunde nicht löschen. CSV enthält dieselben Daten wie HTML, einschliesslich Karten ohne ausreichende Beobachtungen.
+
+## Drei Indizes und Ranking
+Ein Spiel zählt pro Karte und Bedingung höchstens einmal. WR = Siege / gültige Spiele der jeweiligen Bedingung. Zusätzlich N, Siege und 95%-Wilson-Intervall zeigen.
+
+1. **Drawn WR**: Karte in der behaltenen Starthand oder natürlich gezogen. Direkter Tutorzugriff zählt separat, nicht als natürlicher Draw.
+2. **Played WR**: Karte gewirkt (auch wenn gecountert) oder als Land gespielt. Dies beschreibt Spielentscheidungen und ist kein isolierter kausaler Karteneffekt.
+3. **T4 WR**: Karte in der behaltenen Starthand oder bis einschliesslich eigenem Zug 4 natürlich gezogen. Keine Bedingung, dass sie bis T4 ausgespielt wurde.
+
+Je Index absteigend nach WR reihen. Gleichstände erhalten denselben Wettbewerbsrang: 1, 1, 3. Rank sum = Drawn rank + Played rank + T4 rank; kleiner ist besser. Gleichstände der Summe bleiben Gleichstände; alphabetische Reihenfolge nur zur Anzeige. Ränge nur innerhalb derselben angegebenen Kohorte. Mindest-N des übernommenen v06-Verfahrens: 20 je Index (nur explorativ, kein Zuverlässigkeitsnachweis). Fehlt ein Einzelrang, bleibt die Rangsumme leer. Commander hat keinen Drawn-/T4-Rang. Kein Ersatz fehlender Werte durch Null.
+
+Overall WR: alle gültigen Spiele mit der Karte in der getesteten Deckliste, unabhängig vom Ziehen/Spielen. Karten auf dem Testboard ohne Einsatz haben keine WR. Globalen Deck-WR separat ausweisen. Nicht mit durchschnittlichen Karten-WRs verwechseln.
+
+Tutored WR separat mit N und Ziel erfassen; sofern vorhanden Tutorname, Manaaufwand und Zugfenster 1–3/4–6/7–9/10+ ergänzen. Nicht höhere Zugriffshäufigkeit als stärkeren Karteneffekt werten. Pressure WR verwendet das beim natürlichen Ziehen aufgezeichnete Flag, niemals rückblickend den Ausgang. Avg winning turn when drawn umfasst nur Siege mit natürlichem Zugriff. Kein Loss-Bonus und keine Winrate-Gewichtung. Frühere gewichtete Kennzahlen nur mit expliziter, versionierter Definition und separat; für diesen Import nicht erfunden.
+
+Remis sind keine Siege, bleiben im Nenner gültiger Spiele. Technische Abbrüche separat zählen und aus WR ausschliessen. Ein Zeit-/Rundenlimit ist nicht automatisch ein regelbedingtes Remis; gesondert protokollieren und standardmässig als unvollständig ausschliessen. Für Aragorn-Tests ist dessen Ausscheiden eine Niederlage; Gegnerkalibrierung spielt den Pod zu Ende.
+
+## Farben
+Kategorie bestimmt den Farbton, Herkunft dessen Helligkeit. Vergleichsanker immer explizit nennen (Import: v06-Liste). Herkunft ist unabhängig von aktiv/ausgeschlossen.
+
+| Kategorie | Bestehend | Neu gegenüber Anker |
+|---|---|---|
+| Länder | #E5E7EB | #B8C0CC |
+| Mana/Ramp | #D5EAD6 | #93C59A |
+| Interaction/Protection | #E7DDF3 | #BA9FD5 |
+| Kreaturen | #FFF1D6 | #E7C280 |
+| Utility | #DCE9F4 | #9BBFDF |
+| Commander | #FFE3AC | #E5BA63 |
+
+Zusätzlich Origin=existing/new und Status als Text. OUT-Karten grau (#EEEEEE, Text #555555) mit sichtbarer Begründung/Evidenz, nie entfernen. Statusfilter darf die vollständige Liste nicht ersetzen. Lesbarer dunkler Text; Farbe ist nie die einzige Information. Leere Vorlage enthält keine erfundenen Beispielmesswerte. Neue Berichte sollen Tabellen sortierbar machen; die leere HTML-Datei definiert nur Struktur und Farben.
