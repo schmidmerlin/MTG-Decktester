@@ -105,57 +105,116 @@ def report(paths):
 
 
 def html_report(data):
-    esc = lambda value: html.escape(str(value), quote=True)
-    fields = ["card", "kind", "overall_wr", "overall_n", "drawn_wr", "drawn_n",
-              "played_wr", "played_n", "t4_wr", "t4_n", "rank_sum",
-              "drawn_ci_low", "drawn_ci_high", "played_ci_low", "played_ci_high", "t4_ci_low", "t4_ci_high",
-              "drawn_rank", "played_rank", "t4_rank", "coverage_target_met", "situationality_review", "origin", "tag", "relative_effect"]
-    colors = {"land": "#e5e7eb", "ramp": "#d5ead6", "unit": "#fff1d6",
-              "counter": "#e7ddf3", "remove": "#e7ddf3",
-              "protect": "#e7ddf3", "wipe": "#e7ddf3"}
-    def cell(value):
-        if value is None: return ""
-        if isinstance(value, float): return f"{value:.2f}"
-        return esc(value)
-    header = "".join(f"<th><button type='button'>{esc(k)}</button></th>" for k in fields)
+    """Compact swap report. Every displayed numeric field has its own sort key."""
+    esc = lambda v: html.escape(str(v), quote=True)
+    colors = {"land":"#e5e7eb","ramp":"#d5ead6","unit":"#fff1d6",
+              "counter":"#e7ddf3","remove":"#e7ddf3","protect":"#e7ddf3","wipe":"#e7ddf3"}
+    new_colors = {"land":"#b8c0cc","ramp":"#93c59a","unit":"#e7c280",
+                  "counter":"#ba9fd5","remove":"#ba9fd5","protect":"#ba9fd5","wipe":"#ba9fd5"}
+    # key, label, type, optional
+    columns = [("card","Karte","text",False), ("origin","Herkunft","text",False),
+               ("drawn_wr","Drawn WR","percent",False), ("drawn_n","Drawn N","number",False),
+               ("played_wr","Played WR","percent",False), ("played_n","Played N","number",False),
+               ("t4_wr","T4 WR","percent",False), ("t4_n","T4 N","number",False),
+               ("rank_sum","Rank Sum","number",False), ("tag","Tag","text",not any(r.get("tag") for r in data["cards"])),
+               ("kind","Kategorie","text",True), ("overall_wr","In Deck WR","percent",True),
+               ("overall_n","In Deck N","number",True), ("relative_effect","Relativer Effekt","number",True),
+               ("coverage_target_met","N-Ziel erreicht","text",True)]
+    for metric, label in (("drawn","Drawn"),("played","Played"),("t4","T4")):
+        columns.extend([(metric+"_ci_low",label+" CI min","number",True),
+                        (metric+"_ci_high",label+" CI max","number",True)])
+    columns = [col for col in columns if col[0] != "relative_effect"
+               or any(r.get("relative_effect") is not None for r in data["cards"])]
+    def header(cols):
+        return "".join("<th"+(" hidden data-extra" if extra else "")+
+                       "><button type='button' data-type='"+typ+"'>"+esc(label)+
+                       " <span aria-hidden='true'>↕</span></button></th>"
+                       for _,label,typ,extra in cols)
+    def cell(value, typ, extra=False):
+        attrs = " hidden data-extra" if extra else ""
+        if value is None: return "<td"+attrs+" data-missing='1'></td>"
+        raw = str(value)
+        if typ == "percent": label = f"{value:.1f} %"
+        elif isinstance(value,float): label = f"{value:.2f}"
+        else: label = raw
+        return "<td"+attrs+" data-sort='"+esc(raw)+"'>"+esc(label)+"</td>"
     body = []
     for row in data["cards"]:
-        color = colors.get(row["kind"], "#dce9f4")
+        color = (new_colors if row.get("origin") == "new" else colors).get(row["kind"], "#dce9f4")
         if row["card"] == "Aragorn, the Uniter": color = "#ffe3ac"
-        if row.get("origin") == "new":
-            color = {"land":"#b8c0cc","ramp":"#93c59a","unit":"#e7c280",
-                     "counter":"#ba9fd5","remove":"#ba9fd5","protect":"#ba9fd5",
-                     "wipe":"#ba9fd5"}.get(row["kind"], "#9bbfdf")
-        body.append(f"<tr style='background:{color}'>" +
-                    "".join(f"<td>{cell(row.get(k))}</td>" for k in fields) + "</tr>")
-    counts = []
+        if row.get("tag") == "OUT": color = "#eeeeee"
+        values = dict(row)
+        values["origin"] = {"existing":"Main","new":"Sideboard"}.get(row.get("origin"), "Unbekannt")
+        body.append("<tr style='background:"+color+"'>"+
+                    "".join(cell(values.get(k),typ,extra) for k,_,typ,extra in columns)+"</tr>")
+    composition = []
     for kind, groups in data["composition"].items():
-        for n, values in sorted(groups.items()):
-            counts.append(f"<tr><td>{esc(kind)}</td><td>{n}</td><td>{values['n']}</td>"
-                          f"<td>{values['wr']:.2f}%</td></tr>")
+        for n, v in sorted(groups.items(), key=lambda x:int(x[0])):
+            composition.append("<tr>" + cell(kind,"text") + cell(int(n),"number") +
+                               cell(v["n"],"number") + cell(v["wr"],"percent") + "</tr>")
+    outcomes = data["outcomes"]
+    valid = sum(outcomes.get(k,0) for k in ("win","loss","draw"))
+    summary = (f"Deck-WR <strong>{data['base_wr']:.1f} %</strong> · Gültig {valid} · "
+               f"Siege {outcomes.get('win',0)} · Niederlagen {outcomes.get('loss',0)} · "
+               f"Remis {outcomes.get('draw',0)} · Unvollständig {outcomes.get('limit',0)} · "
+               f"Fehler {outcomes.get('error',0)}")
+    composition_html = ""
+    if any(len(groups)>1 for groups in data["composition"].values()):
+        composition_html = ("<details><summary>Deckzusammensetzung</summary><table class='sortable'>"
+            "<thead><tr>"+header([(k,l,t,False) for k,l,t in
+            [("kind","Typ","text"),("n","Anzahl","number"),("games","Partien","number"),("wr","WR","percent")]])+
+            "</tr></thead><tbody>"+"".join(composition)+"</tbody></table></details>")
     return """<!doctype html><html lang="de"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MTG Swap Report</title><style>
 body{font:15px system-ui,sans-serif;margin:24px;color:#202124}
-table{border-collapse:collapse;margin:12px 0}td,th{padding:6px 10px;border:1px solid #ccd0d5;text-align:left}
-th{background:#eee}button{cursor:pointer;border:0;background:transparent;font:inherit;font-weight:600}
+table{border-collapse:collapse;margin:12px 0;font-variant-numeric:tabular-nums}
+td,th{padding:6px 9px;border:1px solid #ccd0d5;text-align:left;white-space:nowrap}
+th{background:#eee;position:sticky;top:0}button{cursor:pointer;border:0;background:transparent;font:inherit;font-weight:600}
+[hidden]{display:none!important}.scroll{overflow:auto;max-height:75vh}
+input{font:inherit}summary{cursor:pointer}small{color:#454950}
 </style><h1>MTG Swap Report</h1>""" + (
-        f"<p>Kohorte {esc(data['cohort'])} · Deck-WR {data['base_wr']:.2f}%</p>"
-        f"<p>Partien {esc(data['outcomes'])}</p>"
-        f"<h2>Karten</h2><table id='cards'><thead><tr>{header}</tr></thead><tbody>"
-        + "".join(body) + "</tbody></table><h2>Deckzusammensetzung</h2>"
-        "<table><tr><th>Typ</th><th>Anzahl</th><th>N</th><th>WR</th></tr>"
-        + "".join(counts) + """</table><script>
-document.querySelectorAll('#cards th button').forEach((b,i)=>{
- let asc=true;b.addEventListener('click',()=>{
- const body=document.querySelector('#cards tbody');
- const rows=Array.from(body.rows);
- rows.sort((a,c)=>{let x=a.cells[i].textContent,y=c.cells[i].textContent;
- if(x===''||y==='')return x===y?0:x===''?1:-1;
- let d=!isNaN(Number(x))&&!isNaN(Number(y))?Number(x)-Number(y):x.localeCompare(y);
- return asc?d:-d});rows.forEach(r=>body.appendChild(r));asc=!asc;
- })});
+        "<p>"+summary+"</p><p><small>Herkunft bezieht sich auf die Referenzliste. "
+        "N bezeichnet Partien je Bedingung. Klick auf eine Spalte sortiert sie.</small></p>"
+        "<p><label>Suche <input id='search' type='search' placeholder='Karte suchen'></label> · "
+        "<label><input id='extra' type='checkbox'> Details anzeigen</label></p>"
+        "<div class='scroll'><table id='cards' class='sortable'><thead><tr>"+header(columns)+
+        "</tr></thead><tbody>"+"".join(body)+"</tbody></table></div>"+composition_html+
+        "<details><summary>Testkohorte</summary><p>"+esc(data["cohort"])+"</p></details>"+
+        """<script>
+document.querySelectorAll('table.sortable').forEach(table=>{
+ let current=-1, asc=true;
+ table.querySelectorAll('thead th button').forEach((button,i)=>{
+  button.addEventListener('click',()=>{
+   asc=current===i?!asc:true;current=i;
+   const body=table.tBodies[0], numeric=button.dataset.type!=='text';
+   const rows=Array.from(body.rows);
+   rows.sort((a,b)=>{
+    const x=a.cells[i],y=b.cells[i];
+    if(x.dataset.missing||y.dataset.missing)return x.dataset.missing===y.dataset.missing?0:x.dataset.missing?1:-1;
+    const u=x.dataset.sort||'',v=y.dataset.sort||'';
+    const d=numeric?Number(u)-Number(v):u.localeCompare(v,'de',{numeric:true});
+    return asc?d:-d;
+   });
+   rows.forEach(row=>body.appendChild(row));
+   table.querySelectorAll('thead th').forEach((th,j)=>{
+    th.removeAttribute('aria-sort');
+    th.querySelector('span').textContent=j===i?(asc?'↑':'↓'):'↕';
+   });
+   button.parentElement.setAttribute('aria-sort',asc?'ascending':'descending');
+  });
+ });
+});
+document.getElementById('extra').addEventListener('change',e=>{
+ document.querySelectorAll('[data-extra]').forEach(el=>el.hidden=!e.target.checked);
+});
+document.getElementById('search').addEventListener('input',e=>{
+ const q=e.target.value.toLocaleLowerCase('de');
+ Array.from(document.querySelector('#cards tbody').rows).forEach(r=>{
+  r.hidden=!r.cells[0].textContent.toLocaleLowerCase('de').includes(q);
+ });
+});
 </script></html>""")
-
 
 def main():
     p = argparse.ArgumentParser()
@@ -166,8 +225,26 @@ def main():
     a = p.parse_args()
     data = report(a.logs)
     if a.baseline:
-        from pilot import load
-        base = set(load(a.baseline))
+        if a.baseline.suffix.lower() == ".txt":
+            zone = None
+            base = set()
+            for line in a.baseline.read_text(encoding="utf8").splitlines():
+                if line.startswith("[") and line.endswith("]"):
+                    zone = line[1:-1]
+                elif zone in ("Maindeck", "Commander") and line.startswith("1 "):
+                    base.add(line[2:] + "#1")
+            if not base: raise ValueError("Keine Referenzkarten gefunden")
+        else:
+            from pilot import load
+            base = set(load(a.baseline))
+        present = {row["card"] for row in data["cards"]}
+        for name in sorted(base - present):
+            row = dict(card=name, kind="unknown", origin="existing")
+            for metric in ("overall", "drawn", "played", "t4"):
+                row.update({metric+"_n": 0, metric+"_wins": 0, metric+"_wr": None,
+                            metric+"_ci_low": None, metric+"_ci_high": None})
+            row.update(drawn_rank=None, played_rank=None, t4_rank=None, rank_sum=None)
+            data["cards"].append(row)
         for row in data["cards"]:
             row["origin"] = "existing" if row["card"] in base else "new"
     if a.regression:
