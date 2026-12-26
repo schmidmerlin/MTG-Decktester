@@ -13,3 +13,5 @@ Diese Anweisung beschreibt den verbindlichen Ablauf. Sie behauptet keine bereits
 9. **Test und Bericht.** Maximal 300 Partien je Variante, keine stillen Kartenwechsel. REPORTING.md beachten; alle registrierten Karten auffindbar halten, Testboard ohne Einsatz ohne Messwerte. Ergebnisse anderer Decks/Versionen nicht ungeprüft zusammenführen.
 
 Deckspezifischer Fundort einer Korrektur und allgemeiner Ort ihrer Implementierung sind bewusst verschieden: Der Deckordner erklärt den Befund; der gemeinsame Teil sorgt dafür, dass das nächste Deck dieselbe korrekte Regel nutzen kann.
+
+Für spätere Variantenvergleiche gilt [SWAP_TESTS.md](SWAP_TESTS.md). Ein Deckwechsel löst keine automatische Optimierung aus.

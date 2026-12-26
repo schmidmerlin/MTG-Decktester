@@ -2,6 +2,8 @@
 
 ## Aktuelle Vorgaben nach Projektklärung
 
+Swap-Verfahren und Reporting stehen in [SWAP_TESTS.md](SWAP_TESTS.md) und [REPORTING.md](REPORTING.md). Explorative Swaps erlauben Land/Nonland-Tausch. Einschränkungen folgen erst nach breiter Auswertung. Die aktuelle Aragorn-Aufgabe umfasst keine Deckoptimierung. Frühere pauschale Einschränkungen auf Land/Nonland oder feste Kartenpaare gelten für die Exploration nicht.
+
 Massgeblich sind [PRINCIPLES.md](PRINCIPLES.md) und die [Anweisung zum Deckwechsel](DECK_SWITCH.md). Die Bestandsprüfung ergab 35 erfolgreiche Lab-Tests und 4 Kartentests; keine neue Aragorn-Evaluation. Die folgende Arbeit ist geplant, nicht implementiert.
 
 - Zuerst Ansatzpunkte und wirksame Folgen von Interaktion verbessern; danach Stellschrauben für höhere beziehungsweise unterschiedliche Belastungen entwickeln.

@@ -9,7 +9,7 @@ Ein Spiel zählt pro Karte und Bedingung höchstens einmal. WR = Siege / gültig
 2. **Played WR**: Karte gewirkt (auch wenn gecountert) oder als Land gespielt. Dies beschreibt Spielentscheidungen und ist kein isolierter kausaler Karteneffekt.
 3. **T4 WR**: Karte in der behaltenen Starthand oder bis einschliesslich eigenem Zug 4 natürlich gezogen. Keine Bedingung, dass sie bis T4 ausgespielt wurde.
 
-Je Index absteigend nach WR reihen. Gleichstände erhalten denselben Wettbewerbsrang: 1, 1, 3. Rank sum = Drawn rank + Played rank + T4 rank; kleiner ist besser. Gleichstände der Summe bleiben Gleichstände; alphabetische Reihenfolge nur zur Anzeige. Ränge nur innerhalb derselben angegebenen Kohorte. Mindest-N des übernommenen v06-Verfahrens: 20 je Index (nur explorativ, kein Zuverlässigkeitsnachweis). Fehlt ein Einzelrang, bleibt die Rangsumme leer. Commander hat keinen Drawn-/T4-Rang. Kein Ersatz fehlender Werte durch Null.
+Je Index absteigend nach WR reihen. Gleichstände erhalten denselben Wettbewerbsrang: 1, 1, 3. Rank sum = Drawn rank + Played rank + T4 rank; kleiner ist besser. Gleichstände der Summe bleiben Gleichstände; alphabetische Reihenfolge nur zur Anzeige. Ränge nur innerhalb derselben angegebenen Kohorte. Für neue Swap-Tests gelten mindestens 100 natürliche Zugriffe und 40 bis einschliesslich Zug 4 je Karte als Ziel. Die historischen v06-Ränge ab N=20 bleiben historische Befunde. Neue Ränge bei fehlender Mindestabdeckung kennzeichnen und nicht als belastbare Bewertung verwenden. Fehlt ein Einzelrang, bleibt die Rangsumme leer. Commander hat keinen Drawn-/T4-Rang. Kein Ersatz fehlender Werte durch Null.
 
 Overall WR: alle gültigen Spiele mit der Karte in der getesteten Deckliste, unabhängig vom Ziehen/Spielen. Karten auf dem Testboard ohne Einsatz haben keine WR. Globalen Deck-WR separat ausweisen. Nicht mit durchschnittlichen Karten-WRs verwechseln.
 
@@ -30,3 +30,7 @@ Kategorie bestimmt den Farbton, Herkunft dessen Helligkeit. Vergleichsanker imme
 | Commander | #FFE3AC | #E5BA63 |
 
 Zusätzlich Origin=existing/new und Status als Text. OUT-Karten grau (#EEEEEE, Text #555555) mit sichtbarer Begründung/Evidenz, nie entfernen. Statusfilter darf die vollständige Liste nicht ersetzen. Lesbarer dunkler Text; Farbe ist nie die einzige Information. Leere Vorlage enthält keine erfundenen Beispielmesswerte. Neue Berichte sollen Tabellen sortierbar machen; die leere HTML-Datei definiert nur Struktur und Farben.
+
+## Swap-Berichte
+
+Für explorative und einschränkende Swaps gilt [SWAP_TESTS.md](SWAP_TESTS.md). Zusätzlich zur vollständigen Kartenliste Total-WR nach jeder vorgekommenen Land-, Ramp- und Kreaturenanzahl separat ausgeben. N und Siege je Gruppe nennen. Alle kompatiblen gültigen Partien berücksichtigen. Kategorien können sich überlappen. Varianten und Auswahlgrenzen dokumentieren. Keine Kartenwerte allein aus der Ausgangsliste. Fehlende Werte leer lassen.
