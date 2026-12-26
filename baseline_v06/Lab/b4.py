@@ -1,4 +1,5 @@
 from portable_updates import PortableUpdates
+from profile_answers import HighAnswers
 """Aragorn pod plans ported to the shared permanent and combat model."""
 import random
 from planned import Planned
@@ -24,7 +25,7 @@ def plan(seed,index,forced=None):
              start=r.choice([6,6,7,8]),slots=r.sample(range(1,100),n),done=False)
 
 
-class High(PortableUpdates,CombatBlueprint,Planned):
+class High(HighAnswers,PortableUpdates,CombatBlueprint,Planned):
  allowed=tuple(PLANS)
  profiles=PLANS
  pressure_rates=PRESSURE

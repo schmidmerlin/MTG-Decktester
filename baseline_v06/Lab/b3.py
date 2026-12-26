@@ -1,4 +1,5 @@
 from portable_updates import PortableUpdates
+from profile_answers import ProfileAnswers
 """Abstract Commander opponents. No opponent decks, libraries or card scripts.
 Mana counters represent untapped sources, not floating mana. One shared policy
 for all four seats. All numeric rates are modelling assumptions.
@@ -46,7 +47,7 @@ class Config:
 })
 from core import Table as Base, Piece, State, COST
 
-class Table(PortableUpdates,Base):
+class Table(ProfileAnswers,PortableUpdates,Base):
  allowed=PROFILES
  default_config=Config
  postcombat=True
@@ -57,8 +58,7 @@ class Table(PortableUpdates,Base):
    if p.archetype=='control_combo':
     p.defense_style='flyer' if random.Random(seed*1009+p.seat*31).random()<.4 else 'fort'
    if p.seat==0:continue
-   p.answers.update({'remove':1,'protect':1} if p.archetype!='control_combo' else {'counter':1,'remove':1})
-   p.remove_specs.append(('any','exile'))
+  self.init_answers()
  def refresh_modifiers(self):
   if getattr(self,'_jetmir_combat',False):self.update_jetmir()
  def equipment_income(self,i,attacks):
@@ -98,10 +98,7 @@ class Table(PortableUpdates,Base):
    if self.can_spend(j,2) and p.answers['counter'] and self.answer(j,'counter','combo'):
     self.stats['combo_stopped']+=1;self.note('combo_stopped',player=i,by=j,mode='counter');return True
    opts=[x for x in parts if self.removal_legal(j,x)]
-   if opts and self.can_spend(j,2) and p.answers['remove'] and self.answer(j,'remove','combo'):
-    x=opts[-1];mode=self.removal_spec(j)[1]
-    if self.players[j].remove_specs:self.players[j].remove_specs.pop(0)
-    if not self.targeted(j,x,mode):continue
+   if opts and self.respond_remove(j,opts[-1],'combo') and self.owner(opts[-1]) is None:
     self.stats['combo_stopped']+=1;self.note('combo_stopped',player=i,by=j,mode='remove');return True
   self.winner=i;self.reason='combo';self.stats['combo_success']+=1
   self.note('win',player=i,route='combo');return True
@@ -132,19 +129,7 @@ class Table(PortableUpdates,Base):
     p.buff_seen=True;self.note('board_buff_access',player=i,turn=p.turns)
   self.restock(i)
  def restock(self,i):
-  p=self.players[i];prof=self.cfg.profiles[p.archetype]
-  # Convert a resource into a finite, specified response opportunity.
-  if p.stock>1 and sum(p.answers.values())<3 and self.r.random()<prof.answers:
-   kinds=['remove','counter','wipe','protect']
-   weights=[5,4,4,2] if p.archetype=='control_combo' else [5,1,1,3]
-   kind=self.r.choices(kinds,weights)[0]
-   if self.stock(i,1,'prepare_'+kind):
-    p.answers[kind]+=1
-    if kind=='remove':
-     p.remove_specs.append((self.r.choice(['any','creature','artifact','enchantment']),
-                            self.r.choice(['destroy','exile','bounce'])))
-    if kind=='wipe':
-     p.wipe_modes.append((self.r.choice(['destroy','destroy','exile','bounce','sacrifice','phase']),self.r.random()<.25))
+  self.refresh_answers(i)
  def develop(self,i):
   p=self.players[i];pr=self.cfg.profiles[p.archetype]
   # One abstract finisher card. Access accumulates over turns; the board
@@ -170,9 +155,7 @@ class Table(PortableUpdates,Base):
             and self.removal_legal(i,x)]
    if threats and self.r.random()<self.cfg.voltron_removal_chance:
     x=max(threats,key=self.value);mode=self.removal_spec(i)[1]
-    if self.answer(i,'remove','voltron'):
-     if p.remove_specs:p.remove_specs.pop(0)
-     self.targeted(i,x,mode)
+    self.respond_remove(i,x,'voltron')
   # Commander deployment and combo pieces share the same resources as other actions.
   for _ in range(4):
    if self.winner is not None:break
@@ -192,10 +175,8 @@ class Table(PortableUpdates,Base):
      opts.append(('tax_flyer',3.5,6))
    if p.archetype=='control_combo' and p.combo_access and p.combo_parts_this_turn<(2 if p.turns>=7 else 1) and len(self.combo_parts(i))<3 and self.can_spend(i,3):
     opts.append(('part',7,3))
-   if p.answers['wipe'] and self.can_spend(i,5):
-    mode,asym=p.wipe_modes[0] if p.wipe_modes else ('destroy',False)
-    gain=self.wipe_value(i,mode,asym)
-    if gain>=4:opts.append(('wipe',min(11,5+gain*.22),5))
+   if p.answers['wipe'] and self.can_spend(i,3):
+    opts.append(('wipe',6,3))
    if p.answers['remove'] and self.can_spend(i,2):
     targets=[x for x in self.pieces() if self.owner(x)!=i and x.kind in ('unit','engine','part','stax','gear','fort','mana_rock') and self.removal_legal(i,x)]
     threshold=6 if p.archetype=='control_combo' else 7
@@ -229,15 +210,12 @@ class Table(PortableUpdates,Base):
    if not opts:break
    kind,score,cost=max(opts,key=lambda x:x[1])
    if kind=='wipe':
-    # Assess before paying; a wipe that is declined retains its resources.
-    mode,asym=p.wipe_modes[0] if p.wipe_modes else ('destroy',False)
-    if self.wipe(i,mode,asym,paid_action=True) and p.wipe_modes:p.wipe_modes.pop(0)
+    if not self.profile_wipe(i):break
     continue
    if kind=='remove':
-    if not self.answer(i,'remove','develop'):break
-    x=self.choose_target(i,[z for z in targets if self.value(z)+getattr(z,'priority',0)>=threshold]);mode=self.removal_spec(i)[1]
-    if p.remove_specs:p.remove_specs.pop(0)
-    self.targeted(i,x,mode);continue
+    x=self.choose_target(i,[z for z in targets if self.value(z)+getattr(z,'priority',0)>=threshold])
+    if not self.respond_remove(i,x,'develop'):break
+    continue
    if kind=='equip':
     cmd=next(x for x in self.units(i) if x.commander)
     g=next(g for g in self.pieces(i,'gear') if g.attached_to!=cmd.uid)
@@ -292,10 +270,8 @@ class Table(PortableUpdates,Base):
    p=self.players[j]
    if p.answers['remove'] and self.can_spend(j,2) and self.removal_legal(j,x):
     mode=self.removal_spec(j)[1]
-    if self.answer(j,'remove','jetmir_entry'):
-     if p.remove_specs:p.remove_specs.pop(0)
+    if self.respond_remove(j,x,'jetmir_entry'):
      self.note('jetmir_response',player=j,mode=mode)
-     self.targeted(j,x,mode)
  def commander_cost(self,i):
   p=self.players[i]
   if p.archetype=='stompy':

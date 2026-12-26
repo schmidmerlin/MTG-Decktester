@@ -9,3 +9,5 @@ Noncreature cast triggers use the modeled spell type. No additional noncreature 
 Focused tests cover multi-type targets, individual rocks, phasing and threat selection. Run the Lab and Aragorn adapter test suites before new calibration. A new bracket comparison requires fresh games under the same model version and matched conditions.
 
 Farbvarianten, Kartenpools und vorgeschlagene Interaktionsdichten stehen in [OPPONENT_ARCHETYPES.md](OPPONENT_ARCHETYPES.md).
+
+Farbvarianten und Antwortvorräte werden in `Lab/profile_answers.py` je Gegner und Seed festgelegt. Kartenpositionen, Zieltypen, Kosten und Verbrauch begrenzen die verfügbaren Antworten. B3 und B4 verwenden dieselbe Interaktionslogik. Die frühere globale B4-Fokuslogik steuert die Interaktion nicht mehr. Siehe [OPPONENT_ARCHETYPES.md](OPPONENT_ARCHETYPES.md) für Annahmen und Grenzen.

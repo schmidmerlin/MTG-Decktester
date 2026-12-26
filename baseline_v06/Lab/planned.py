@@ -76,10 +76,12 @@ class Planned(Table):
   if t<2:return
   reserve=q['enabled'] and q['line']=='commander' and not q['done']
   if t>=3 and not reserve and not self.blocked('commander') and not any(x.commander for x in p.board):
-   price=self.commander_price(i,3)
+   price=self.commander_price(i,4 if kind=='control' else 3)
    if self.spend(i,price,'commander'):
     p.cmd_casts+=1
-    if not self.counter_development(i,'commander'):self.add(i,'unit',3,3,commander=True)
+    if not self.counter_development(i,'commander'):
+     x=self.add(i,'unit',2 if kind=='control' else 3,4 if kind=='control' else 3,('vigilance','white','blue','black') if kind=='control' else (),commander=True)
+     if kind=='control':x.name='Y’shtola, Night’s Blessed'
   rockrate=self.ramp_rates[kind]
   if p.rocks<self.rock_caps[kind] and self.roll(i,12)<rockrate and self.spend(i,2+self.tax(),'ramp'):
    if not self.counter_development(i,'spell'):self.add_rock(i)

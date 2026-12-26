@@ -243,7 +243,7 @@ class Table:
   other=sum(self.value(x) for x in targets if self.owner(x)!=i and affected(x))
   lethal=any(sum(x.power for x in self.units(j) if not x.tapped and x.entered<self.players[j].turns)>=self.players[i].life for j in self.live() if j!=i)
   return other/3-own+(8 if lethal else 0)
- def wipe(self,i,mode='destroy',others_only=False,force=False,paid_action=False):
+ def wipe(self,i,mode='destroy',others_only=False,force=False,paid_action=False,uncounterable=False):
   targets=[x for x in self.units() if not others_only or self.owner(x)!=i]
   def affected(x):return mode!='destroy' or ('indestructible' not in x.traits and x.shield!='indestructible')
   gain=self.wipe_value(i,mode,others_only)
@@ -251,7 +251,8 @@ class Table:
    self.note('hold_wipe',player=i,gain=round(gain,2));return False
   if paid_action:
    if not self.players[i].answers['wipe'] or not self.answer(i,'wipe','develop'):return False
-  if self.intercept(i,'wipe',targets):return True
+  self.mode=mode
+  if not uncounterable and self.intercept(i,'wipe',targets):return True
   for j in self.live():
    opts=[x for x in targets if self.owner(x)==j and affected(x)]
    if mode=='destroy' and opts and self.players[j].answers['protect'] and self.can_spend(j,1):
@@ -430,7 +431,9 @@ class Table:
    if opts and self.players[j].answers['remove'] and self.can_spend(j,2):
     a=max(opts,key=self.value)
     mode=self.removal_spec(j)[1]
-    if self.answer(j,'remove','combat'):
+    if j and hasattr(self,'respond_remove'):
+     self.respond_remove(j,a,'combat')
+    elif self.answer(j,'remove','combat'):
      if self.players[j].remove_specs:self.players[j].remove_specs.pop(0)
      self.targeted(j,a,mode)
   attacks=[(a,j) for a,j in attacks if self.owner(a) is not None and self.players[j].alive]

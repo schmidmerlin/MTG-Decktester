@@ -2,7 +2,7 @@
 
 ## Status
 
-Vorschlag für die nächste Kalibrierung. Die Zahlen sind Zielbereiche für Karten in einer hypothetischen 99-Karten-Bibliothek. Sie sind keine gemessenen Bracket-Durchschnitte. Die Engine verwendet diese Listen noch nicht. Bestehende Simulationen und ihre Fingerabdrücke bleiben unverändert.
+Implementiertes Modell für die nächste Kalibrierung. Die Zahlen sind Zielbereiche für Karten in einer hypothetischen 99-Karten-Bibliothek. Sie sind keine gemessenen Bracket-Durchschnitte. Die Engine zieht pro Sitz einen endlichen Vorrat an Antworten. Frühere Simulationen bleiben historische Vergleichsdaten und dürfen nicht mit neuen Läufen gepoolt werden.
 
 Die Beispiele sind Kartenpools zur Auswahl, keine vollständigen Decklisten. Ein Profil kann mehrere Farbvarianten haben. Farben und Archetyp werden vor der Partie gemeinsam gewählt und bleiben während der Partie fest. Die vorhandenen B3-/B4-Profilgewichte bleiben für den ersten Vergleich erhalten.
 
@@ -34,29 +34,31 @@ Die Bereiche sind Startannahmen. Die tatsächliche Mischung aus günstigen und t
 
 | Profil | Farbvariante / Beispiel | Spot | Wipe | Counter |
 |---|---|---:|---:|---:|
-| Board / go-wide | Naya (RGW), Jetmir | 6–9 | 1–3 | 0 |
+| Board / go-wide | Boros (RW), Aurelia | 5–8 | 1–3 | 0 |
 | Ramp / Big Mana | Gruul (RG), Xenagos | 4–7 | 1–2 | 0 |
 | Artifacts | Izzet (UR), Saheeli, the Sun's Brilliance | 5–8 | 1–2 | 3–6 |
 | Graveyard | Golgari (BG), Meren | 5–8 | 2–3 | 0 |
 | Spells | Izzet (UR), Mizzix of the Izmagnus | 4–7 | 1–2 | 5–9 |
-| Control | Azorius (WU), Shorikai | 8–12 | 3–5 | 5–9 |
+| Control | Esper (WUB), Y’shtola | 8–12 | 3–5 | 5–9 |
 
 ### Kartenpools
 
-- **Naya Board:** Swords to Plowshares, Path to Exile, Generous Gift, Beast Within, Chaos Warp, Abrade, Aura Shards. Aura Shards ist eine bleibende, bedingte Interaktionsquelle und kein einmaliger Spot-Zauber. Wipes wie Blasphemous Act, Austere Command, Hour of Reckoning.
+- **Boros Board:** Swords to Plowshares, Path to Exile, Generous Gift, Chaos Warp, Abrade. Aurelia, the Warleader, Sword of Feast and Famine und Aggravated Assault bilden das Extra-Combat-Profil. Wipes wie Blasphemous Act, Austere Command, Hour of Reckoning.
 - **Gruul Ramp:** Beast Within, Chaos Warp, Abrade, Krosan Grip, Nature's Claim, Ram Through. Wipes wie Blasphemous Act und Chain Reaction. Für eine grüne Variante die roten Karten entfernen und die Wipe-Dichte senken.
 - **Izzet Artifacts:** Abrade, Pongify, Reality Shift, Resculpt, Chaos Warp. Wipes wie Blasphemous Act und überladenes Vandalblast gegen gegnerische Artefakte. Counter wie Counterspell, Arcane Denial, Metallic Rebuke, An Offer You Can't Refuse, Mana Drain.
 - **Golgari Graveyard:** Assassin's Trophy, Abrupt Decay, Putrefy, Beast Within, Baleful Mastery. Wipes wie Toxic Deluge, Damnation, Crux of Fate. Living Death ist ein separater Wiederbelebungs-/Reset-Effekt mit möglichem Vorteil für Gegner. Friedhofshass separat erfassen.
 - **Izzet Spells:** Pongify, Rapid Hybridization, Reality Shift, Abrade, Chaos Warp. Wipes wie Blasphemous Act und Brotherhood's End. Counter wie Counterspell, Arcane Denial, Negate, An Offer You Can't Refuse, Mana Drain, Fierce Guardianship, Force of Negation. Kosten und alternative Kosten beachten.
-- **Azorius Control:** Swords to Plowshares, Path to Exile, March of Otherworldly Light, Generous Gift, Fateful Absence, Resculpt. Wipes wie Supreme Verdict, Wrath of God, Farewell, Austere Command. Counter wie Counterspell, Dovin's Veto, Arcane Denial, Negate, An Offer You Can't Refuse, Mana Drain, Fierce Guardianship.
+- **Esper Control:** Swords to Plowshares, Path to Exile, Generous Gift, Fateful Absence, Resculpt, Anguished Unmaking. Wipes wie Supreme Verdict, Wrath of God, Toxic Deluge, Damnation. Counter wie Counterspell, Dovin’s Veto, Arcane Denial, Negate, An Offer You Can’t Refuse und Mana Drain. Y’shtola wird als 2/4 mit Vigilance für 1WUB dargestellt. Ihre ausgelösten Fähigkeiten sind noch nicht vollständig abgebildet.
 
 ## Varianten und Umsetzung
 
-Die Beispiele zeigen mögliche Zuordnungen. Kein Profil muss denselben Commander oder dieselben Karten in jeder Partie haben. Für eine erste Umsetzung wenige Farbvarianten pro Profil wählen und ihre Gewichte explizit speichern. Beispielsweise Mono-G und Gruul für Stompy getrennt mischen. WU-Control erhält deutlich mehr Wipes als Ghalta. Zusätzliche Varianten wie Temur Ramp oder Dimir Graveyard erlauben Counter, wenn das Farbprofil sie tatsächlich enthält.
+Die Beispiele zeigen mögliche Zuordnungen. Die tatsächlich verwendeten Vorlagen stehen in `baseline_v06/Lab/profile_answers.py`. Sie repräsentieren teilweise mehrere ähnliche Effekte und sind keine vollständigen Singleton-Decklisten. Die Farbvariante wird je Sitz und Seed einmal gewählt. Antwortpositionen werden ohne Zurücklegen aus 99 Positionen gezogen. Eine Antwort wird erst nach Erreichen ihrer Position verfügbar und nach Einsatz verbraucht. Kosten und Zieltypen werden geprüft. Der frühere globale B4-Fokus ist für die Interaktion nicht mehr massgeblich. Schutz erhält einen eigenen kleinen Vorrat. Die übrige Deckentwicklung bleibt abstrahiert. Kein Profil muss denselben Commander oder dieselben Karten in jeder Partie haben. Mono-G und Gruul werden für Stompy gleich häufig ausgewählt. Esper-Control erhält deutlich mehr Wipes als Ghalta. Zusätzliche Varianten wie Temur Ramp oder Dimir Graveyard wären möglich, sind aber noch nicht implementiert.
 
 Jede ausgewählte Karte benötigt eine Position im endlichen Kartenbudget oder eine gleichwertige Stichprobenlogik ohne Zurücklegen. Ziehen, Mana, Timing, legale Ziele, Schutz und alternative Kosten bestimmen die Nutzung. Ein bereits gespielter Antwortslot darf nicht erneut frei verfügbar sein. Wiederverwendbare Permanents gesondert behandeln. Die übrigen Karten und die vollständige Manabasis sind hier noch nicht modelliert.
 
-Vor einer Änderung zuerst wenige Spielsituationen prüfen. Danach B3/B4 mit unverändertem Aragorn, denselben Seeds und Sitzverteilungen getrennt testen. Gezielte Antworten, Counter und Wipes nach Verfügbarkeit und Einsatz auseinanderhalten. Keine feste Ziel-Winrate erzwingen und alte Ergebnisse nicht zusammenrechnen.
+Grenzen: Die meisten Gegner nutzen weiterhin generisches Mana. Manche Effekte sind angenähert, etwa Chaos Warp, Token-Kompensation und selektive Wipes. Kampf- und Timingfenster sind vereinfacht. Die Zielbereiche wurden noch nicht anhand realer Partien validiert.
+
+Die Implementierung wurde mit gezielten Tests und kurzen technischen Läufen geprüft. Es liegt noch keine neue belastbare B3-/B4-Kalibrierung vor. Vor einer neuen Kalibrierung zuerst wenige Spielsituationen prüfen. Danach B3/B4 mit unverändertem Aragorn, denselben Seeds und Sitzverteilungen getrennt testen. Gezielte Antworten, Counter und Wipes nach Verfügbarkeit und Einsatz auseinanderhalten. Keine feste Ziel-Winrate erzwingen und alte Ergebnisse nicht zusammenrechnen.
 
 ## Quellen und Grenzen
 
@@ -64,3 +66,4 @@ Vor einer Änderung zuerst wenige Spielsituationen prüfen. Danach B3/B4 mit unv
 - [Alela · EDHREC B3](https://edhrec.com/commanders/alela-artful-provocateur/bracket-3/unnatural/average-deck) und [Shorikai · B3](https://edhrec.com/commanders/shorikai-genesis-engine/bracket-3/discard/average-deck) zeigen unterschiedliche Kontrollansätze.
 - [Saheeli · B4 Artifacts](https://edhrec.com/commanders/saheeli-the-suns-brilliance/bracket-4/artifacts/average-deck), [Meren · B3 Graveyard](https://edhrec.com/commanders/meren-of-clan-nel-toth/bracket-3/graveyard/average-deck) und [Mizzix · B3 Spells](https://edhrec.com/commanders/mizzix-of-the-izmagnus/bracket-3/spellslinger/average-deck) sind Beispiele für archetypspezifische Decks.
 - [Wizards · Bracket-Update](https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026) beschreibt Bracket-Erwartungen. EDHREC-Durchschnittslisten sind aggregiert und die Bracket-Zuordnung kann automatisch erfolgen. Sie belegen keine tatsächlichen Cast-Raten oder die vorgeschlagenen Zahlenbereiche.
+
