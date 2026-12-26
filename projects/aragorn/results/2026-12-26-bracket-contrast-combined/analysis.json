@@ -1,0 +1,415 @@
+{
+  "paired_effects": {
+    "Command Tower": {
+      "drawn": {
+        "delta_pp": 7.544715447154476,
+        "ci_low": -0.6378671228970512,
+        "ci_high": 15.709770114942534
+      },
+      "played": {
+        "delta_pp": 5.002589790772166,
+        "ci_low": -3.9162210338681005,
+        "ci_high": 13.708074534161497
+      },
+      "t4": {
+        "delta_pp": 9.13543811484786,
+        "ci_low": -2.427536231884053,
+        "ci_high": 20.824561403508778
+      }
+    },
+    "City of Brass": {
+      "drawn": {
+        "delta_pp": -9.995370370370377,
+        "ci_low": -18.99898580121705,
+        "ci_high": -0.8235294117647063
+      },
+      "played": {
+        "delta_pp": -5.789486612625888,
+        "ci_low": -15.40476190476191,
+        "ci_high": 3.5004865633655182
+      },
+      "t4": {
+        "delta_pp": -6.9273438304003285,
+        "ci_low": -20.161646586345377,
+        "ci_high": 6.838383838383838
+      }
+    },
+    "Mana Confluence": {
+      "drawn": {
+        "delta_pp": -1.9251700680272155,
+        "ci_low": -9.980186480186488,
+        "ci_high": 6.732449430562637
+      },
+      "played": {
+        "delta_pp": -1.8438228438228454,
+        "ci_low": -11.142857142857142,
+        "ci_high": 7.502326032176776
+      },
+      "t4": {
+        "delta_pp": 0.14585260561208457,
+        "ci_low": -11.382352941176471,
+        "ci_high": 11.507246376811597
+      }
+    },
+    "Sea of Clouds": {
+      "drawn": {
+        "delta_pp": -7.105081826012055,
+        "ci_low": -16.30516431924882,
+        "ci_high": 2.288317842172405
+      },
+      "played": {
+        "delta_pp": -2.7780112044817837,
+        "ci_low": -14.44483650905669,
+        "ci_high": 8.095029912563279
+      },
+      "t4": {
+        "delta_pp": -0.11111111111111738,
+        "ci_low": -14.00204858062628,
+        "ci_high": 13.388888888888895
+      }
+    },
+    "Forest": {
+      "drawn": {
+        "delta_pp": 5.715707178393753,
+        "ci_low": -2.5024154589372074,
+        "ci_high": 14.482423681776135
+      },
+      "played": {
+        "delta_pp": 6.25157232704402,
+        "ci_low": -3.3785578747628,
+        "ci_high": 16.229363164436645
+      },
+      "t4": {
+        "delta_pp": 10.087719298245618,
+        "ci_low": -2.147058823529413,
+        "ci_high": 21.850210970464133
+      }
+    },
+    "Gaea's Cradle": {
+      "drawn": {
+        "delta_pp": -2.0666666666666664,
+        "ci_low": -11.634652839922094,
+        "ci_high": 7.7486960644855385
+      },
+      "played": {
+        "delta_pp": -3.334650856389981,
+        "ci_low": -13.314025936390633,
+        "ci_high": 6.95104112889347
+      },
+      "t4": {
+        "delta_pp": -0.19449656035021579,
+        "ci_low": -13.790069938153865,
+        "ci_high": 13.904318689501116
+      }
+    },
+    "Esper Sentinel": {
+      "drawn": {
+        "delta_pp": 0.5132924335378319,
+        "ci_low": -8.03542478155596,
+        "ci_high": 9.387387387387387
+      },
+      "played": {
+        "delta_pp": -3.8983519788283463,
+        "ci_low": -11.095988429626246,
+        "ci_high": 4.024381455681003
+      },
+      "t4": {
+        "delta_pp": -2.4857723577235813,
+        "ci_low": -15.075757575757576,
+        "ci_high": 10.122512437810943
+      }
+    },
+    "Adeline, Resplendent Cathar": {
+      "drawn": {
+        "delta_pp": -3.0825320512820555,
+        "ci_low": -11.947572419420643,
+        "ci_high": 5.65417915417915
+      },
+      "played": {
+        "delta_pp": -5.0867579908675795,
+        "ci_low": -16.08210784313725,
+        "ci_high": 6.186150409530905
+      },
+      "t4": {
+        "delta_pp": 14.517316017316013,
+        "ci_low": -1.548599199542594,
+        "ci_high": 29.96610169491525
+      }
+    },
+    "Paladin Danse, Steel Maverick": {
+      "drawn": {
+        "delta_pp": 4.599290780141846,
+        "ci_low": -4.363834422657953,
+        "ci_high": 13.800500312695435
+      },
+      "played": {
+        "delta_pp": 13.955764753517569,
+        "ci_low": 1.1796536796536694,
+        "ci_high": 26.60903687192347
+      },
+      "t4": {
+        "delta_pp": 13.515723270440244,
+        "ci_low": -1.5300019481784555,
+        "ci_high": 29.388888888888893
+      }
+    },
+    "Arcane Denial": {
+      "drawn": {
+        "delta_pp": -3.6666034485483614,
+        "ci_low": -11.869256948383445,
+        "ci_high": 4.330694348829062
+      },
+      "played": {
+        "delta_pp": 20.803921568627455,
+        "ci_low": 8.114035087719296,
+        "ci_high": 34.41626794258372
+      },
+      "t4": {
+        "delta_pp": -9.61403508771929,
+        "ci_low": -24.014423076923073,
+        "ci_high": 4.481203007518802
+      }
+    },
+    "Lavinia, Azorius Renegade": {
+      "drawn": {
+        "delta_pp": -9.022062879205734,
+        "ci_low": -19.15158497416562,
+        "ci_high": 0.9377038486627631
+      },
+      "played": {
+        "delta_pp": -6.687307560725281,
+        "ci_low": -19.585129101145405,
+        "ci_high": 4.868533823079285
+      },
+      "t4": {
+        "delta_pp": -8.128466327108097,
+        "ci_low": -23.95454545454546,
+        "ci_high": 7.780637254901956
+      }
+    },
+    "Eladamri's Call": {
+      "drawn": {
+        "delta_pp": -11.015749069223418,
+        "ci_low": -19.626614707368113,
+        "ci_high": -2.7365835222978028
+      },
+      "played": {
+        "delta_pp": -13.517084523431716,
+        "ci_low": -22.43873517786562,
+        "ci_high": -4.813119970054275
+      },
+      "t4": {
+        "delta_pp": -16.272727272727266,
+        "ci_low": -30.147058823529417,
+        "ci_high": -1.2936913895993163
+      }
+    },
+    "Flare of Fortitude": {
+      "drawn": {
+        "delta_pp": -3.0796907523044927,
+        "ci_low": -12.839375773146816,
+        "ci_high": 6.841269841269843
+      },
+      "played": {
+        "delta_pp": -3.761904761904761,
+        "ci_low": -33.25000000000001,
+        "ci_high": 25.495540691192865
+      },
+      "t4": {
+        "delta_pp": 0.19210607462226692,
+        "ci_low": -17.95073891625616,
+        "ci_high": 17.498491704374068
+      }
+    },
+    "Path to Exile": {
+      "drawn": {
+        "delta_pp": -4.9229287090558795,
+        "ci_low": -13.451466772221494,
+        "ci_high": 4.205526770293616
+      },
+      "played": {
+        "delta_pp": -0.2811791383220019,
+        "ci_low": -12.222820340286466,
+        "ci_high": 11.428102860141703
+      },
+      "t4": {
+        "delta_pp": -9.576576576576578,
+        "ci_low": -24.555555555555546,
+        "ci_high": 5.173076923076914
+      }
+    }
+  },
+  "events": {
+    "B3": {
+      "n": 300,
+      "counts": {
+        "opponent_wipe": {
+          "early": {
+            "events": 19,
+            "games": 19
+          },
+          "later": {
+            "events": 79,
+            "games": 56
+          }
+        },
+        "pilot_targeted_removal_losses": {
+          "early": {
+            "events": 66,
+            "games": 64
+          },
+          "later": {
+            "events": 267,
+            "games": 183
+          }
+        },
+        "pilot_wipe_losses": {
+          "early": {
+            "events": 53,
+            "games": 13
+          },
+          "later": {
+            "events": 334,
+            "games": 44
+          }
+        },
+        "opponent_combo_attempts": {
+          "early": {
+            "events": 0,
+            "games": 0
+          },
+          "later": {
+            "events": 11,
+            "games": 10
+          }
+        },
+        "pilot_combo_answers": {
+          "early": {
+            "events": 0,
+            "games": 0
+          },
+          "later": {
+            "events": 0,
+            "games": 0
+          }
+        },
+        "sentinel_extra_draws": {
+          "early": {
+            "events": 54,
+            "games": 26
+          },
+          "later": {
+            "events": 77,
+            "games": 48
+          }
+        },
+        "opponent_remove_mana_events": {
+          "early": {
+            "events": 136,
+            "games": 112
+          },
+          "later": {
+            "events": 690,
+            "games": 278
+          }
+        },
+        "opponent_counter_mana_events": {
+          "early": {
+            "events": 0,
+            "games": 0
+          },
+          "later": {
+            "events": 75,
+            "games": 53
+          }
+        }
+      }
+    },
+    "B4": {
+      "n": 300,
+      "counts": {
+        "opponent_wipe": {
+          "early": {
+            "events": 4,
+            "games": 4
+          },
+          "later": {
+            "events": 20,
+            "games": 17
+          }
+        },
+        "pilot_targeted_removal_losses": {
+          "early": {
+            "events": 68,
+            "games": 64
+          },
+          "later": {
+            "events": 100,
+            "games": 82
+          }
+        },
+        "pilot_wipe_losses": {
+          "early": {
+            "events": 20,
+            "games": 4
+          },
+          "later": {
+            "events": 148,
+            "games": 16
+          }
+        },
+        "opponent_combo_attempts": {
+          "early": {
+            "events": 0,
+            "games": 0
+          },
+          "later": {
+            "events": 191,
+            "games": 171
+          }
+        },
+        "pilot_combo_answers": {
+          "early": {
+            "events": 0,
+            "games": 0
+          },
+          "later": {
+            "events": 23,
+            "games": 21
+          }
+        },
+        "sentinel_extra_draws": {
+          "early": {
+            "events": 30,
+            "games": 19
+          },
+          "later": {
+            "events": 66,
+            "games": 40
+          }
+        },
+        "opponent_remove_mana_events": {
+          "early": {
+            "events": 102,
+            "games": 91
+          },
+          "later": {
+            "events": 187,
+            "games": 144
+          }
+        },
+        "opponent_counter_mana_events": {
+          "early": {
+            "events": 22,
+            "games": 22
+          },
+          "later": {
+            "events": 26,
+            "games": 26
+          }
+        }
+      }
+    }
+  },
+  "note": "Exploratory paired seed bootstrap, 2000 replicates, no multiplicity correction. Event labels may differ between models and are not complete action logs."
+}

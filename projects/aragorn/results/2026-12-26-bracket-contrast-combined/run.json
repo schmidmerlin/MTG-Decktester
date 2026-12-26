@@ -1,0 +1,32 @@
+{
+  "method": "Sample Extension",
+  "original_commit": "a3edcfebff48",
+  "original_games_per_bracket": 300,
+  "new_games_per_bracket": 300,
+  "total_per_bracket": 600,
+  "indices": "300..599",
+  "game_seed": "25100000 + 8*(j//4) + j%4",
+  "pod_seed": "26000000 + j",
+  "pythonhashseed": 0,
+  "historical_report_file": "baseline_v06/Lab/run_report.py",
+  "conditions": {
+    "B3": {
+      "bracket": "B3",
+      "scenario": "reference",
+      "sampling": "calibrated",
+      "deck_sha256": "27d993c1a2c33ea42977c18fd4b50aae3dbead13bff53604ba729fe3326c42fc",
+      "code_sha256": "e533cad1bc51ed7d1cf2aeb89f3176223a97ec07c5ca9b6fdcf0037f94e211a8",
+      "schema": 1
+    },
+    "B4": {
+      "bracket": "B4",
+      "scenario": "reference",
+      "sampling": "weighted",
+      "deck_sha256": "27d993c1a2c33ea42977c18fd4b50aae3dbead13bff53604ba729fe3326c42fc",
+      "code_sha256": "f0a758d4f9db84d490ebb7e6d511e8e14534daf5f9c581043eaea9fd8466f492",
+      "schema": 1
+    }
+  },
+  "observer": "projects/aragorn/tests/run_extension.py",
+  "analysis": "projects/aragorn/tests/analyze_extension.py"
+}
