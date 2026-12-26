@@ -58,3 +58,8 @@ Jede Variante bleibt während ihrer Partien unverändert und wird mit ihrer List
 `run_report.py` erzeugt report.html, cards.csv und summary.json im angegebenen neuen Ordner. Mit `--baseline` lassen sich neue Karten einfärben. Mit `--regression` lassen sich die Tags derselben Kohorte ergänzen. Die Ablage je Deck steht in [projects/README.md](../projects/README.md).
 
 Die relativen Schwellen hier gehören zur Swap-Klassifikation und zur Stress-Vorauswahl. Für Bracket Contrast gilt separat die Standardisierung und der absolute Unterschied aus [BRACKET_CONTRAST.md](BRACKET_CONTRAST.md).
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.

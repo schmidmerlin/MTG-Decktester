@@ -62,3 +62,8 @@ Das verbindliche Verfahren steht in [SWAP_TESTS.md](SWAP_TESTS.md). Erst breite 
 ## Zusatztests
 
 Bracket Contrast verwendet den absoluten Unterschied der separat standardisierten Effekte. Für gezielte Belastungen gilt [STRESS_TESTS.md](STRESS_TESTS.md). Stressszenarien bleiben von Referenzläufen getrennt. Nutzer-Overrides bleiben wirksam. Historische Berichte behalten ihre ursprüngliche Methode und Versionskennung.
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.

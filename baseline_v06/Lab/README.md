@@ -36,3 +36,8 @@ Generic pressure and named spells share a one-use focus and finite answer positi
 A new Board and Ramp hypothesis uses the B3 aggro/stompy access chances (8% / 16% per development turn). Once per opponent, with three attack-ready bodies, five mana plus applicable tax buys a counterable trample boost until turn end. Board scales by creature count and Ramp by largest power. Not a measured metagame frequency. Combat targeting still permits all players to attack each other. The original B4 model primarily attacks the pilot and grants a background creature roll without payment. No forced targeting or free bodies were added to reproduce its win rate.
 
 This shared version remains provisional for deck evaluation. The separate Aragorn adapter and experiment results are included in the sibling engine directory. Card rankings there are descriptive, not rankings of the generic probe.
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](../../docs/GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.

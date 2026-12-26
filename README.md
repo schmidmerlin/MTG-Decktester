@@ -19,3 +19,8 @@ Der Aragorn-Adapter liest die aktuelle Projektliste. Die allgemeine Deckanbindun
 
 - [Bracket Contrast](docs/BRACKET_CONTRAST.md) vergleicht standardisierte Effekte mit |B3 std. − B4 std.|.
 - [Stresstests](docs/STRESS_TESTS.md) prüfen gezielte Belastungen. Sie sind in jeder Phase möglich.
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](docs/GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.

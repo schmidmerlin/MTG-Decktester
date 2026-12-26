@@ -35,3 +35,8 @@ Diese Szenarien sind Vorschläge. Konkrete Wahrscheinlichkeiten, Schwellen und Z
 ## Grenzen
 
 Einsatzgelegenheiten hängen vom Spielverlauf ab. Eine hohe Played WR kann günstige Spielsituationen widerspiegeln. Vor einer Empfehlung Kartenfunktion unabhängig von den Messwerten kurz prüfen und Drawn, Played und T4 samt N gemeinsam betrachten. Nutzer-Overrides bleiben erhalten. Bei zu wenig Daten Extension oder gezielte Prüfung vorschlagen, keinen automatischen Cut.
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.

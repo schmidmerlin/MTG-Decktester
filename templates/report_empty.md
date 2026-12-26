@@ -17,3 +17,8 @@ Danach optional dieselben Daten nach Kategorien. Keine isolierte Baseline-Tabell
 ## Beobachtungen und Grenzen
 Stichprobengrössen, Tutorzugriff, Drucksituationen, Modellfehler: —
 Historische, inkompatible Modellversionen nicht zusammenrechnen.
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](../docs/GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.

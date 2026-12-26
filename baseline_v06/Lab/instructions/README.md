@@ -32,3 +32,8 @@ Use this as a decision guide and a set of acceptance checks. It contains no exec
 - sources.json identifies inspected snapshots by SHA-256. Source archives remain separate.
 
 The independent Lab uses V20 opponent settings. Entries sourced from V19 retain their original evidence labels. The example pilot has no active deck profile.
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](../../../docs/GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.

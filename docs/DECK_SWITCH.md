@@ -15,3 +15,8 @@ Diese Anweisung beschreibt den verbindlichen Ablauf. Der Aragorn-Adapter liest p
 Deckspezifischer Fundort einer Korrektur und allgemeiner Ort ihrer Implementierung sind bewusst verschieden: Der Deckordner erklärt den Befund; der gemeinsame Teil sorgt dafür, dass das nächste Deck dieselbe korrekte Regel nutzen kann.
 
 Für spätere Variantenvergleiche gilt [SWAP_TESTS.md](SWAP_TESTS.md). Ein Deckwechsel löst keine automatische Optimierung aus.
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.

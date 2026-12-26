@@ -29,3 +29,8 @@ Vor Umsetzung eines Schritts Nutzen, Nebenwirkungen und konkreten Plan bespreche
 ## Archiv
 
 Der v06-Import und seine historischen Befunde bleiben nachvollziehbar. Das Originalarchiv liegt in der ChatGPT Library. Rohlogs und virtuelle Umgebungen werden nicht eingecheckt. Historische Ergebnisse nicht mit neuen Versionen zusammenrechnen.
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.

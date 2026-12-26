@@ -10,4 +10,9 @@ Jedes Deck liegt in einem eigenen Ordner unter `projects/<deck>/`.
 
 Gemeinsamer Code und wiederverwendbare Regeln bleiben im gemeinsamen Engine-Bereich. Rohprotokolle und virtuelle Umgebungen bleiben lokal. Ergebnisse und die zur Reproduktion nötigen Konfigurationen werden nach Prüfung in GitHub eingecheckt. Keine geheimen Zugangsdaten einchecken.
 
-Tests im Arbeitsbereich anhand eines aktuellen GitHub-Standes ausführen. Ergebnisse zuerst lokal prüfen, danach in den betreffenden Ergebnisordner übertragen und auf GitHub speichern. Im Chat auf den konkreten HTML-Bericht verlinken. GitHub zeigt HTML im normalen Dateibrowser als Quelltext. Für die gerenderte Ansicht kann die Datei heruntergeladen und lokal im Browser geöffnet werden. Eine Veröffentlichung über GitHub Pages erfordert eine separate Einrichtung.
+Tests im Arbeitsbereich anhand eines aktuellen GitHub-Standes ausführen. Ergebnisse zuerst lokal prüfen, danach in den betreffenden Ergebnisordner übertragen und auf GitHub speichern. Die HTML-Berichte gemäss [GitHub-Pages-Anleitung](../docs/GITHUB_PAGES.md) veröffentlichen und im Chat auf die geprüfte Pages-Adresse verlinken.
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](../docs/GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.

@@ -51,3 +51,8 @@ Für [Bracket Contrast](BRACKET_CONTRAST.md) gilt je Drawn, Played und T4: stand
 ## HTML-Layout
 
 Alle Berichte verwenden das Desktop-Layout. Keine mobilen Viewport-Vorgaben, Breakpoints oder responsiven Tabellenumstellungen hinzufügen. Textaufblähung auf Mobilgeräten wird per CSS deaktiviert. Die Seite wächst mit der Tabellenbreite. Horizontales Scrollen erfolgt bei Bedarf auf Seitenebene. Keine maximale Inhaltsbreite oder begrenzte Scrollbox verwenden.
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.

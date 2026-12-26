@@ -33,3 +33,8 @@ Greaves now gives fresh Selvala mana access and a fresh attacker haste, then pro
 This is a research prototype, not a complete rules engine. Other opponent profiles retain aggregate mana/rocks and abstract plans. Named support cards have no tutor/redundancy model. Colours of generic creatures are archetype assumptions. Removal of unnamed rocks and some legacy card interactions remain approximations. New-card policy is heuristic. No real-world bracket or power-level calibration is claimed.
 
 Do not compare the new 38.3% win rate causally with previous versions: opponent model, deck and schedule changed. No card cuts/adds or optimisation was performed. Invalid development output was excluded; final raw output has 300 valid games. 35 Lab tests and four card tests passed.
+
+
+## Veröffentlichung
+
+Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](../docs/GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.
