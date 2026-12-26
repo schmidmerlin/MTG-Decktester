@@ -37,7 +37,7 @@ Für explorative und einschränkende Swaps gilt [SWAP_TESTS.md](SWAP_TESTS.md). 
 
 ## Klassifikation in Swap-Berichten
 
-Die vollständige kombinierte Liste enthält bestehende und neue Karten mit denselben Spalten. Zusätzlich zu den Messwerten den automatisch ermittelten englischen Tag (Weak, Uncertain, Strong), den optionalen Nutzer-Override (Protected oder Strong), dessen Begründung und den wirksamen Status zeigen. Originalmesswerte bleiben unverändert. Stresstests erst nach der Klassifikation und den Nutzer-Overrides durchführen. Stresswerte mit Szenario und N separat ausgeben. Fehlende Werte leer lassen.
+Die vollständige kombinierte Liste enthält bestehende und neue Karten mit denselben Spalten. Zusätzlich zu den Messwerten den automatisch ermittelten englischen Tag (Weak, Uncertain, Strong), den optionalen Nutzer-Override (Protected oder Strong), dessen Begründung und den wirksamen Status zeigen. Originalmesswerte bleiben unverändert. Stresstests sind jederzeit möglich. Stresswerte mit Szenario und N separat ausgeben. Fehlende Werte leer lassen.
 
 Bei erneuter Exploration die wirksamen Tags, vorherigen Tags, Overrides und Änderungen der Einstufung zeigen. Alle vorgeschlagenen Austausche mit Begründung und Evidenz aufführen. Nutzerentscheidung als Pending, Approved oder Rejected erfassen. Nur Approved in die neue Deckliste übernehmen.
 
@@ -46,3 +46,11 @@ Bei erneuter Exploration die wirksamen Tags, vorherigen Tags, Overrides und Änd
 Jeder Bericht enthält ausschliesslich Ergebnisse des bezeichneten Durchlaufs. Alle Maindeck- und Testboardkarten erscheinen mit ihren Messwerten und N aus diesem Durchlauf. Bestehende Karten erhalten durch neue Tests kein zusätzliches N aus früheren Durchläufen. Frühere Berichte bleiben separat verfügbar.
 
 Einzige Ausnahme ist eine ausdrücklich beauftragte [Sample Extension](SWAP_TESTS.md#sample-extension) unter exakt gleichen Testbedingungen mit neuen Seeds. Quelllauf, Erweiterung und Gesamtergebnis samt N ausweisen. Keine doppelten Partien zählen.
+
+## Stress Impact Report
+
+Dieser gezielte Bericht ist zusätzlich zum vollständigen kombinierten Swap-Bericht verfügbar. Er listet nur besonders auffällige Karten mit positivem oder negativem Zusammenhang zwischen natürlichem Zugriff und Sieg unter Stress. Auch neue Karten sind berechtigt. Ohne hinreichende Daten keine auffälligen Karten behaupten.
+
+Je Karte innerhalb desselben Durchlaufs und Szenarios Drawn WR (natürlicher Zugriff) und WR ohne natürlichen Zugriff berechnen, jeweils nur bei Partien mit Karte im Startdeck. N, Siege und Unsicherheit für beide Gruppen sowie die Differenz ausweisen. Wenn eine kompatible Referenz verfügbar ist, deren Differenz separat zeigen und die Änderung der Differenz unter Stress berechnen. Verfügbarkeit einer passenden Antwort, Einsatz und Erfolg ergänzen, soweit erfasst. Ein hoher Drawn WR allein belegt keinen kausalen Effekt auf das Stoppen einer Combo.
+
+Auffälligkeit anhand der Grösse und Unsicherheit der Differenz beurteilen. Mindestabdeckung und Auswahlgrenze vor der Auswertung festlegen und im Bericht nennen. Kleine Stichproben und viele gleichzeitig geprüfte Karten erhöhen die Gefahr zufälliger Treffer. Bei unzureichender Evidenz als unsicher kennzeichnen. Sortierbare Liste mit beiden Vorzeichen und den üblichen Kartenfarben liefern. Vollständige Daten im normalen Bericht erhalten. Keine ungekennzeichnete Zusammenführung verschiedener Durchläufe.
