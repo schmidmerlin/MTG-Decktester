@@ -1,0 +1,56 @@
+# Projektgrundsätze
+
+Verbindlicher Stand nach der Projektklärung vom 26.12.2026. Diese Vorgaben ersetzen widersprechende frühere Architekturvorschläge; historische Befunde bleiben historische Befunde.
+
+## Ziel und Perspektive
+
+MTG Decktester ist eine wiederverwendbare Commander-Testengine für unterschiedliche Testdecks, mit gemeinsam genutzten Regeln und getrennten B3-/B4-Gegnerprofilen. Aragorn ist das erste Testprojekt, keine universelle Annahme. Entwicklung und Analyse erfolgen aus der Perspektive des jeweils getesteten Decks.
+
+Das Testdeck muss korrekt funktionieren: Kartenbedingungen, Kosten, Trigger, Ziele und Folgen müssen stimmen. Der Pilot muss den Spielplan kompetent ausführen; perfekte Entscheidungen werden nicht vorausgesetzt. Fehlende Unterstützung oder systematische Fehlentscheidungen dürfen nicht als Kartenschwäche ausgegeben werden.
+
+Gegner sind probabilistische Testinstrumente. Sie benötigen keine vollständigen Decks, Bibliotheken oder vollständige Regelengine. Vereinfachungen sind ausdrücklich erwünscht, wenn sie wenig verzerren. Details sind nötig, soweit sie relevante Wirkungen des Testdecks erhalten. Gleiche Detailtiefe aller Spieler ist kein Ziel; eine systematische Unter- oder Überbewertung von Karten durch Abstraktion ist ein zu behebendes Problem.
+
+## Ansatzpunkte und Belastungen
+
+Zuerst Ansatzpunkte optimieren: Ziele, Ressourcenwirkungen, Interaktionsfenster und Folgen von Störungen müssen nutzbar sein. Danach Stellschrauben für stärkere oder unterschiedliche Belastungen entwickeln. Bestehende B3-/B4-Wahrscheinlichkeiten sind zunächst Referenzbedingungen, keine unveränderlichen Wahrheiten.
+
+Der Nutzer beobachtet aktuell zu viele Siege der Testdecks. Dies ist ein Entwicklungsanlass, noch keine neue Messung dieses Chats. Zu geringer Widerstand kann Optimierung auf reine Geschwindigkeit verengen und Schutz, Interaktion, Ausdauer oder Wiederaufbau unterbewerten. Die Ursache zuerst prüfen; keine gewünschte Siegquote durch pauschale Siegchancen, kostenlose Ressourcen oder Ergebnismanipulation erzwingen.
+
+Wahrscheinlichkeiten dürfen anschliessend gezielt geändert werden, um etwa Combat-, Removal-, Wipe- oder Combobelastung zu untersuchen. Szenarien ausdrücklich kennzeichnen und getrennt auswerten. Ihre Ergebnisse gelten für diese Bedingungen, nicht automatisch als reale Commander-Siegquoten.
+
+B3 und B4 unterscheiden sich durch Ressourcen, Zugriff, Geschwindigkeit, Strategien und Antwortmöglichkeiten. Relevante Kartenregeln bleiben gleich. Unterschiede dürfen nicht durch absichtlich falsches Spiel entstehen. Gemeinsame Mechaniken wiederverwenden, ohne Profilunterschiede einzuebnen.
+
+Die Testdeckperspektive ist keine Anweisung zur gegnerischen Angriffszielwahl. Die bisherige Vorgabe bleibt bestehen: Gegner dürfen nicht pauschal ausschliesslich Aragorn angreifen. Vollständige realistische Tischpolitik ist ebenso wenig ein Selbstzweck. Änderungen der Zielpolitik separat begründen und besprechen.
+
+## Karten, Decks und Struktur
+
+Wiederverwendbare Kartenbedingungen und Effekte möglichst im allgemeinen Teil implementieren. Beim Deckwechsel sollen eher Spielprioritäten angepasst werden, nicht dieselben Kartenregeln erneut entstehen. Deckprofile dürfen Regeln nicht überschreiben.
+
+Karten- und deckspezifische Korrekturen im jeweiligen projects/<deck>/-Ordner dokumentieren: Problem, erwartetes Verhalten, Status, Umsetzung und Prüfnachweis. Allgemeine Kartenkorrekturen dort nachvollziehbar vermerken, ihre ausführbare Umsetzung möglichst gemeinsam halten. Deckspezifische Spielweise bleibt beim Deck. Keine parallelen Kopien derselben Kartenregel pflegen.
+
+Die bestehende Baseline darf angepasst werden. Backups und Git-Historie stehen zur Verfügung. Eine zusätzliche eingefrorene Codekopie, neue Verzeichnisstruktur oder ein vollständiger Legacy-Umbau ist keine Pflicht. Nur Struktur schaffen, die Korrektheit, Wartbarkeit und Deckwechsel konkret verbessert. Historische Ergebnisse bleiben ihrer tatsächlichen Version zugeordnet.
+
+Der Deckwechsel folgt [DECK_SWITCH.md](DECK_SWITCH.md). Ausschliesslich in diesem Repository arbeiten; andere Projekte nicht überschreiben.
+
+## Arbeiten und Prüfen
+
+Für jeden Entwicklungsschritt zuerst Nutzen, einfachste ausreichende Umsetzung und Nebenwirkungen auf andere Karten/Decktypen prüfen. Konkreten Änderungsplan präsentieren; nach Okay umsetzen und gezielt prüfen. Keine unnötigen Genehmigungs- oder Dokumentationsprozesse innerhalb eines genehmigten Schritts.
+
+Prüffragen vor Gegneränderungen:
+1. Welche Fähigkeiten und Entscheidungen betrifft die Abstraktion?
+2. Was wird zu wenig oder zu stark wirksam?
+3. Welche minimale Darstellung erhält die relevante Wirkung?
+4. Welche Nebenwirkungen entstehen für andere Karten oder Decktypen?
+5. Welche positiven und negativen Situationen belegen das erwartete Verhalten?
+
+Zuerst wenige nachvollziehbare Situationen, dann Partien. Grüne Tests und plausible Winrates allein belegen keine Modellgüte. Relevante Informationsgrenzen einhalten; kein Wissen über zukünftige Draws oder spätere Ergebnisse verwenden.
+
+Vergleiche halten Engine, Gegnerprofile, Tischzusammensetzungen, Sitzverteilung und Seeds konstant, ausser der ausdrücklich untersuchten Veränderung. Zufallsprozesse möglichst so trennen, dass zusätzliche Aktionen nicht unnötig fremde Zufallsfolgen verschieben. Keine Modelländerung innerhalb eines Laufs.
+
+## Messung und aktueller Auftrag
+
+Maximal 300 Partien pro Variante. Tatsächliche Siege zählen; Remis, Rundenlimits/unvollständige Partien und technische Abbrüche getrennt ausweisen. Keine Verlustgewichtung. Under-pressure ausschliesslich anhand der im Entscheidungszeitpunkt verfügbaren Informationen.
+
+Berichte gemäss [REPORTING.md](REPORTING.md): vollständige gemeinsame Kartenliste zuerst, Stichproben und Drawn-/Played-/T4-Winrates samt Rangsumme, Tutorzugriff separat, fehlende Werte leer. Bedingte Winrates sind keine kausalen Karteneffekte. Inkompatible Versionen nicht zusammenrechnen. Kartenhistorie und begründete OUT-Einträge bewahren.
+
+Im aktuellen Auftrag keine Deckoptimierung oder Kartenwechsel. Ausschliesslich projects/aragorn/deck.txt verwenden; Commander, Maindeck und Testboard getrennt halten. Adeline und Flare vor Decktests prüfen. Aragorn-Tests enden bei dessen Ausscheiden als Niederlage; Gegnerkalibrierungen spielen den gesamten Pod bis zu einem Ergebnis oder einem separat ausgewiesenen Limit zu Ende. Etablierte Aragorn-Gegnergewichte zunächst beibehalten.

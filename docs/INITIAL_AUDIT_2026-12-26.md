@@ -43,7 +43,9 @@ Deckstruktur: 1 Commander, 99 Maindeckkarten, 4 Testboardkarten, keine aktiven D
 - Allgemeine Regeln und Aragorn-Entscheidungen sind noch durch eine lange Legacy-Vererbungskette verbunden.
 - Historische 115/300 Siege gelten ausschliesslich für die alte Liste und Konfiguration.
 
-## Vorschlag zur Besprechung vor Umsetzung
+## Historischer Vorschlag — durch Projektklärung ersetzt
+
+Die folgenden Vorschläge dokumentieren den damaligen Plan und sind keine aktuellen Arbeitsanweisungen. Insbesondere die Pflicht zur unveränderten Baseline und zu einem parallelen Entwicklungspfad wurde aufgehoben. Aktuell gelten [PRINCIPLES.md](PRINCIPLES.md), [DECK_SWITCH.md](DECK_SWITCH.md) und [HANDOFF.md](HANDOFF.md). Die oben genannten Prüfergebnisse bleiben auf den geprüften Commit bezogen.
 
 1. baseline_v06 unverändert erhalten. Aktiven Entwicklungspfad mit expliziter Trennung von Kern, wiederverwendbaren Kartenregeln, Gegnerparametern und Aragorn-Policy anlegen; zunächst gleiche Referenzfälle reproduzieren.
 2. Gemeinsame Permanent-Identitäten, Mehrfachtypen, Zielprüfung und Zonenübergänge einführen; individuelle Manaquellen und ihre Entfernung in beiden Brackets absichern.
