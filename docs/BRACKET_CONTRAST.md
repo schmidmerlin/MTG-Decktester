@@ -29,14 +29,26 @@ Für die explorative Rangbildung mindestens 20 Beobachtungen je Kennzahl und Bra
 
 ## HTML-Ausgabe
 
-Eine gemeinsame sortierbare Tabelle für alle Karten verwenden. Keine separaten Tabellen pro Kennzahl. Reihenfolge der Spalten
+Die Standardansicht zeigt Drawn und T4 in getrennten Ansichten. Played ist
+optional über eine eigene Ansicht und die Kartendetails erreichbar. Jede
+Ansicht teilt die Karten nach der Richtung der Differenz auf. Die Differenz
+ist B3 std. minus B4 std. Positive Werte bedeuten einen relativ höheren
+standardisierten Effekt in B3, negative in B4. Gleiche und fehlende Werte
+bleiben separat sichtbar.
 
-| Rank Sum | Card | Drawn B3 Effect | Drawn B4 Effect | Drawn Abs. Effect | Played B3 Effect | Played B4 Effect | Played Abs. Effect | T4 B3 Effect | T4 B4 Effect | T4 Abs. Effect |
-|---|---|---|---|---|---|---|---|---|---|---|
+Pro Karte erscheinen die Differenz, N für beide Brackets sowie B3 Rank Sum
+und B4 Rank Sum. Die beiden Rangsummen addieren die Drawn-, Played- und
+T4-WR-Ränge innerhalb des jeweiligen Brackets. Je Rang sind mindestens
+20 Beobachtungen nötig. Fehlt ein Rang, bleibt die Summe leer. Kleinere
+Summen sind besser. Die bisherige Contrast Rank Sum bleibt in den Daten
+erhalten. Karten lassen sich suchen und Spalten sortieren. Ein Klick auf
+den Kartennamen öffnet WR, N und standardisierte Effekte aller drei
+Kennzahlen. Die Richtungsgruppen sind deskriptiv und kein Signifikanztest.
 
-Alle Spalten auf- und absteigend sortierbar machen. Standard ist Rank Sum aufsteigend, fehlende Werte zuletzt. WR, N, Siege, 95%-Wilson-Intervalle, Einzelränge und Deck-WR je Bracket bleiben in CSV/JSON und bei Bedarf im Detailbereich verfügbar. Die Haupttabelle zeigt standardisierte B3-/B4-Effekte und deren absoluten Unterschied je Kennzahl. Die absoluten WR und N nicht als eigene Spalten der Haupttabelle anzeigen. Deck-WR und Anzahl gültiger Partien je Bracket im Berichtskopf nennen. Engine-Version, Seeds, Profile und Testbedingungen dokumentieren. Inkompatible Kohorten nicht zusammenrechnen.
-
-Vor einer Empfehlung auffällige Karten kurz anhand ihrer Funktion plausibilisieren. Hohe Kontraste können auch durch kleine Stichproben entstehen. Auffällige Karten als Kandidatinnen für weitere Prüfung nennen. Nutzer-Overrides bleiben erhalten.
+`tools/bracket_contrast.py` erzeugt diese Ansicht bei neuen Läufen.
+Bestehende Zusammenfassungen lassen sich mit
+`python3 tools/bracket_contrast_views.py --summary <summary.json> --out <report.html>`
+ohne neue Simulation darstellen. Die Quelldaten bleiben unverändert.
 
 ## Verwendung der Skalen
 

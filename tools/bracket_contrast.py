@@ -209,13 +209,15 @@ def main():
         raise ValueError("Incompatible engine fingerprints")
     rows = contrast(a, b)
     args.out.mkdir(parents=True, exist_ok=False)
-    (args.out/"report.html").write_text(render(rows, a, b), encoding="utf8")
     info = {label: {k: v for k, v in group.items() if k not in ("stats", "seeds")}
             for label, group in (("B3", a), ("B4", b))}
     info["shared_seeds"] = len(a["seeds"] & b["seeds"])
     info["effect_scales"] = effect_scales(a, b)
     info["method"] = "standardized-effect-difference-v2"
-    (args.out/"summary.json").write_text(json.dumps(dict(runs=info, cards=rows), indent=2), encoding="utf8")
+    from bracket_contrast_views import render as render_views
+    summary = dict(runs=info, cards=rows)
+    (args.out/"report.html").write_text(render_views(summary), encoding="utf8")
+    (args.out/"summary.json").write_text(json.dumps(summary, indent=2), encoding="utf8")
     fields = sorted({k for row in rows for k in row})
     with (args.out/"cards.csv").open("w", newline="", encoding="utf8") as f:
         writer = csv.DictWriter(f, fieldnames=fields)
