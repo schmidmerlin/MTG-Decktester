@@ -7,6 +7,7 @@ from aragorn_main import MAIN_DECK
 from pathlib import Path
 sys.path.append(str(Path(__file__).resolve().parents[1]/'Lab'))
 from b3 import Table,calibrated,PROFILES
+from portable_updates import is_noncreature_spell
 from common import *
 from card06 import Cards06
 COL=frozenset("WURG")
@@ -113,7 +114,7 @@ class Hero(Cards06,FullRamp):
   if targets:
    x=max(targets,key=lambda x:(getattr(x,'name','') in ('Assault','Sword'),x.kind=='part',t.value(x)))
    t.remove(x,'destroy',n,0)
-  else:super().destroyrock(n)
+  # No legal artifact or enchantment remains.
  def resolve(g,n):
   t=g.table
   if not g.silenced() and not g.muted and not g.safe:
@@ -177,7 +178,7 @@ class Adapter:
   g=t.g
   for i,p in enumerate(t.players[1:]):
    if p.alive:p.life=g.hp[i]
-   p.rocks=g.rocks[i]
+   t.sync_rocks(i+1,g.rocks[i])
   for i,p in enumerate(t.players[1:]):
    if p.alive and g.cd[i]>=21 and t.players[0].commander_id:p.cmd_damage[t.players[0].commander_id]=g.cd[i]
   for u,x,i in t.pre.values():
@@ -193,6 +194,10 @@ class Adapter:
    if q['id'] not in t.links:
     x=super().add(0,kind,commander=n==cmd,token=bool(q['token']));t.links[q['id']]=x;p.board.remove(x)
    x=t.links[q['id']];x.ref=q;x.kind=kind;x.tapped=q['tap']
+   x.card_types=({'creature'} if q['token'] else
+                 set(typ(n).split(' — ')[0].lower().split()) &
+                 {'creature','artifact','enchantment','planeswalker','land','battle'})
+   if q['cre']:x.card_types.add('creature')
    if q['cre']:
     x.power=g.effective_power(q);x.tough=g.effective_toughness(q)
     x.traits=tuple(k for k,v in [('flying',n=='Birds of Paradise'),('first',g.first(q)),('double',g.jet()==3),('lifelink',n in ('Paladin Danse, Steel Maverick','Dennick, Pious Apprentice') or q['human'] and g.has("Greymond, Avacyn's Stalwart")),('hexproof',g.shroud(q))] if v)
@@ -215,10 +220,11 @@ class Adapter:
    t.g.alarm()
   return x
  def remove(t,x,mode,cause,actor):
-  pilot=t.owner(x)==0
+  owner=t.owner(x);pilot=owner==0
   if pilot and x.ref not in t.g.board:return False
   if pilot and x.uid in t.shields and mode=='destroy':return False
   if not super().remove(x,mode,cause,actor):return False
+  if owner and x.kind=='mana_rock':t.g.rocks[owner-1]=t.players[owner].rocks
   if pilot:
    q=x.ref;g=t.g
    if q in g.board:
@@ -257,7 +263,8 @@ class Adapter:
   return not t.g.has('Drannith Magistrate') and super().commander_wanted(i,cost)
  def spend(t,i,cost,why):
   ok=super().spend(i,cost,why)
-  if ok and i and t.players[0].alive and why in ('routine','reanimate','remove','counter','wipe','ramp','draw','gear','part','engine','stax','combo','board_buff','fort'):
+  line=t.plans[i]['line'] if why=='combo' and hasattr(t,'plans') and i in t.plans else None
+  if ok and i and t.players[0].alive and is_noncreature_spell(why,line):
    p=t.players[i];g=t.g;g.mana[i-1]=p.mana
    g.enemycast(i-1);p.mana=max(0,g.mana[i-1])
   return ok

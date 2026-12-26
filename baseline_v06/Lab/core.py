@@ -29,6 +29,7 @@ class Piece:
  base_tough:int=0
  base_traits:tuple=()
  token:bool=False
+ card_types:set=field(default_factory=set)
 @dataclass
 class State:
  seat:int
@@ -89,11 +90,24 @@ class Table:
   self.uid+=1
   uid=self.players[i].commander_id if commander and self.players[i].commander_id else self.uid
   x=Piece(uid,kind,power,tough,tuple(traits),self.players[i].turns,commander=commander,token=token)
+  x.card_types=set({'unit':('creature',),'gear':('artifact',),'mana_rock':('artifact',),
+                    'part':('artifact',),'engine':('enchantment',),'stax':('enchantment',),
+                    'fort':('enchantment',)}.get(kind,()))
   x.base_power=power;x.base_tough=tough;x.base_traits=tuple(traits)
   self.players[i].board.append(x)
   if commander:self.players[i].commander_id=x.uid
   self.note('develop',player=i,id=x.uid,kind=kind,power=power,traits=list(traits),commander=commander,token=token)
   return x
+ def add_rock(self,i):
+  x=self.add(i,'mana_rock')
+  self.players[i].rocks+=1
+  return x
+ def sync_rocks(self,i,count):
+  # The legacy pilot exposes a count. Reconcile it with individual opponent permanents.
+  if count<0:raise ValueError('negative rock count')
+  rocks=self.pieces(i,'mana_rock')
+  for x in rocks[count:]:self.remove(x,'destroy','legacy_rock_sync',0)
+  for _ in range(max(0,count-len(rocks))):self.add_rock(i)
  def attachments(self,x):
   i=self.owner(x)
   return [g for g in self.pieces(i,'gear') if g.attached_to==x.uid] if i is not None else []
@@ -112,7 +126,7 @@ class Table:
   self.refresh_equipped(x);self.note('equip',player=i,gear=g.uid,target=x.uid)
   return True
  def value(self,x):
-  return x.power*.8+2*('flying' in x.traits)+2*('trample' in x.traits)+4*(x.kind=='engine')+4*(x.kind=='part')+2*(x.kind=='gear')+3*x.commander+2*(x.kind=='stax')+3*('attack_tax' in x.traits)
+  return x.power*.8+2*('flying' in x.traits)+2*('trample' in x.traits)+4*(x.kind=='engine')+4*(x.kind=='mana_rock')+4*(x.kind=='part')+2*(x.kind=='gear')+3*x.commander+2*(x.kind=='stax')+3*('attack_tax' in x.traits)
  def units(self,i=None):return self.pieces(i,'unit')
  def under_pressure(self,i):
   us=self.units(i);foes=[j for j in self.live() if j!=i]
@@ -138,6 +152,24 @@ class Table:
   return (sum(self.value(x) for x in self.pieces(i)) +p.mana*.15+
           max(p.cmd_damage.values(),default=0)*.35)
  def can_spend(self,i,cost):return self.players[i].alive and self.players[i].mana>=cost
+ def target_board_threat(self,i):
+  # Only public board information. Bounded target bonuses preserve card priority.
+  units=self.units(i)
+  ready_power=sum(max(0,x.power) for x in units if not x.tapped)
+  engines=sum(x.kind in ('engine','stax','part') for x in self.pieces(i))
+  return (sum(self.value(x)+getattr(x,'priority',0) for x in self.pieces(i))
+          +.35*ready_power+2*max(0,len(units)-2)+2*engines
+          +.35*max(self.players[i].cmd_damage.values(),default=0))
+ def target_score(self,i,x,threats=None):
+  owner=self.owner(x)
+  if owner is None or owner==i:return float('-inf')
+  base=self.importance(x,i) if hasattr(self,'importance') else self.value(x)+getattr(x,'priority',0)
+  if threats is None:threats={j:self.target_board_threat(j) for j in self.live() if j!=i}
+  other=max((v for j,v in threats.items() if j!=owner),default=0)
+  return base+min(4,max(0,(threats[owner]-other)/4))
+ def choose_target(self,i,options):
+  threats={j:self.target_board_threat(j) for j in self.live() if j!=i}
+  return max(options,key=lambda x:self.target_score(i,x,threats))
  def spend(self,i,cost,why):
   if not self.can_spend(i,cost):return False
   self.players[i].mana-=cost;self.stats['mana_spent']+=cost
@@ -151,6 +183,7 @@ class Table:
   if i is None or x.phased:return False
   if mode=='destroy' and ('indestructible' in x.traits or x.shield=='indestructible'):return False
   if mode=='phase':
+   if x.kind=='mana_rock':self.players[i].rocks=max(0,self.players[i].rocks-1)
    x.phased=True;self.note('phase',id=x.uid,owner=i);return True
   linked=x.attached_to if x.kind=='gear' else 0
   if x.kind=='unit':
@@ -159,6 +192,7 @@ class Table:
   if linked:
    target=next((u for u in self.units(i) if u.uid==linked),None)
    if target:self.refresh_equipped(target)
+  if x.kind=='mana_rock':self.players[i].rocks=max(0,self.players[i].rocks-1)
   if x.commander:self.players[i].first_lost=self.players[i].turns
   if mode=='bounce' and not x.commander:self.players[i].stock+=1 # returned card equivalent
   if x.kind=='unit':self.stats['loss_'+cause]+=1
@@ -181,8 +215,7 @@ class Table:
   return q[0] if q else ('any','exile')
  def removal_legal(self,i,x):
   scope,mode=self.removal_spec(i)
-  typ='creature' if x.kind=='unit' else 'artifact' if x.kind in ('part','gear') else 'enchantment'
-  return (scope=='any' or scope==typ) and self.legal(x,mode,i)
+  return (scope=='any' or scope in x.card_types) and self.legal(x,mode,i)
  def combo_parts(self,i):return self.pieces(i,'part')
  def order_after(self,i):return [j for d in range(1,4) if (j:=(i+d)%4) in self.live()]
  def intercept(self,i,why,targets):

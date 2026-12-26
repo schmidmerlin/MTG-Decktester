@@ -1,3 +1,9 @@
+## Update · shared opponent typing and targeting
+
+The shared prototype now represents opponent mana rocks as individual artifact permanents, preserves multiple card types for real pilot permanents, and checks removal against those types. Target selection considers public board pressure and card importance for every seat. The existing bracket probability settings are unchanged.
+
+Noncreature trigger opportunities use the modeled action types. No additional cast-count tracking was introduced. Generic actions remain approximations. See [OPPONENT_MODEL.md](OPPONENT_MODEL.md). The change alters simulation behavior and fingerprints. Previous B3/B4 samples remain historical and cannot be pooled with new runs. Focused tests and small smoke checks passed. Calibration remains open.
+
 # Übergabe und offene Arbeit
 
 ## Verbindliche Anweisungen

@@ -66,6 +66,7 @@ class Planned(Table):
  def _start(self,i):
   self.active=i;p=self.players[i];p.turns+=1
   for x in p.board:x.tapped=False;x.phased=False
+  p.rocks=len(self.pieces(i,'mana_rock'))
   p.lands=min(8,p.lands+1);p.mana=p.lands+p.rocks
   p.extra_draws+=sum(getattr(x,'name','')!='Assault' for x in self.pieces(i,'engine'))
   if self.focus and self.available(i):p.answers[self.focus]=1
@@ -81,7 +82,7 @@ class Planned(Table):
     if not self.counter_development(i,'commander'):self.add(i,'unit',3,3,commander=True)
   rockrate=self.ramp_rates[kind]
   if p.rocks<self.rock_caps[kind] and self.roll(i,12)<rockrate and self.spend(i,2+self.tax(),'ramp'):
-   p.rocks+=1
+   if not self.counter_development(i,'spell'):self.add_rock(i)
   if t>=3 and not p.grave_used and self.roll(i,13)<self.grave_rates[kind] and not self.blocked('grave_target') and self.spend(i,2+self.tax(),'reanimate'):
    p.grave_used=True
    if not self.blocked('reanimate') and not self.counter_development(i,'spell'):
@@ -190,7 +191,7 @@ class Planned(Table):
   choices=[]
   for name,pos in p.pool.items():
    if name not in options or pos>7+p.turns+p.extra_draws:continue
-   if name in ('Swords','Path') and x.kind!='unit' or name=='Unmake' and p.life<=3:continue
+   if name in ('Swords','Path','Unmake') and 'creature' not in x.card_types or name=='Unmake' and p.life<=3:continue
    price,mode=options[name]
    if self.legal(x,mode,i) and self.can_spend(i,price+self.tax()):choices.append((pos,name,price,mode))
   if choices:_,name,cost,mode=min(choices)
@@ -226,9 +227,9 @@ class Planned(Table):
   if p.turns>=2 and not self.named_wipe(i) and not self.used_focus and self.available(i):
    opts=[x for x in self.pieces() if self.owner(x)!=i and self.legal(x,'exile',i)]
    if opts:
-    x=max(opts,key=lambda u:self.importance(u,i))
-    if self.importance(x,i)>=10 or self.focus=='remove' and self.importance(x,i)>=4:
-     self.spot_action(i,x)
+    threshold=4 if self.focus=='remove' else 10
+    threats=[x for x in opts if self.importance(x,i)>=threshold]
+    if threats:self.spot_action(i,self.choose_target(i,threats))
    if self.focus=='wipe' and p.answers['wipe']:self.wipe(i,self.r.choice(['destroy','exile']),paid_action=True)
   self.attempt(i)
   if self.winner is None:

@@ -21,3 +21,26 @@ class PortableUpdates:
    colors={'board':('white',),'ramp':('green',),'artifacts':(),'graveyard':('black',),'spells':('blue',),'control':('blue',),'aggro':('white',),'stompy':('green',),'control_combo':('blue',),'voltron':('white',)}[ar]
    x.traits+=colors;x.base_traits=x.traits
   return x
+
+
+def modeled_spell_types(action, combo_line=None):
+ """Types of the abstract spell represented by an action, or no spell."""
+ types={
+  'routine':('sorcery',), 'reanimate':('sorcery',),
+  'remove':('instant',), 'counter':('instant',), 'wipe':('sorcery',),
+  'ramp':('artifact',), 'draw':('sorcery',), 'gear':('artifact',),
+  'part':('artifact',), 'engine':('enchantment',), 'stax':('enchantment',),
+  'fort':('enchantment',), 'board_buff':('sorcery',),
+  'combat_Assault':('enchantment',), 'combat_Sword':('artifact',),
+  'Will':('instant',), 'stop_combo':('instant',),
+  'unit':('creature',), 'commander':('creature',), 'Aurelia':('creature',),
+ }
+ if action=='combo':
+  return ('sorcery',) if combo_line in ('spell','grave','reanimate','free') else (
+         ('artifact',) if combo_line=='artifact' else ())
+ return types.get(action,())
+
+
+def is_noncreature_spell(action, combo_line=None):
+ types=modeled_spell_types(action,combo_line)
+ return bool(types) and 'creature' not in types and 'land' not in types

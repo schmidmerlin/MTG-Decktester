@@ -11,7 +11,8 @@ def load(path):
  for group in [d['commander']]+d['cards']:
   k=group['kind'];n=group['name'];cost=group.get('cost',0)
   if k not in KINDS or not isinstance(cost,int) or cost<0 or (k in COST and cost!=COST[k]) or (k=='land' and cost):raise ValueError(group)
-  if set(group)-{'kind','cost','name','count','power','tough','traits'}:raise ValueError(group)
+  if set(group)-{'kind','cost','name','count','power','tough','traits','types'}:raise ValueError(group)
+  if 'types' in group and (not group['types'] or set(group['types'])-{'creature','artifact','enchantment','land','planeswalker','battle'}):raise ValueError(group)
   if k=='unit' and (group['tough']<1 or group['power']<0 or set(group.get('traits',[]))-TRAITS):raise ValueError(group)
   if k!='unit' and any(v in group for v in ('traits','power','tough')):raise ValueError(group)
   for j in range(group.get('count',1)):
@@ -104,9 +105,12 @@ class Pilot:
    if kind=='draw':
     self.draw(k)
     if p.alive:self.draw(k)
-   elif kind=='ramp':p.rocks+=1
+   elif kind=='ramp':
+    x=self.add_rock(0)
+    self.ids[x.uid]=k;self.note('permanent',card=k,id=x.uid)
    else:
     x=self.add(0,kind,c.get('power',0),c.get('tough',0),c.get('traits',()),k==self.cmd)
+    if 'types' in c:x.card_types=set(c['types'])
     self.ids[x.uid]=k;self.note('permanent',card=k,id=x.uid)
   if p.alive and self.winner is None:self.combat(0)
   while len(self.hand)>7:

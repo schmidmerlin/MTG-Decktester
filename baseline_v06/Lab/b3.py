@@ -109,7 +109,7 @@ class Table(PortableUpdates,Base):
   p=self.players[i];self.active=i;p.turns+=1;p.combo_parts_this_turn=0
   for x in p.board:
    x.phased=False;x.tapped=False;x.shield='';x.damage=0
-  p.mana=p.lands+p.rocks
+  p.rocks=len(self.pieces(i,'mana_rock'));p.mana=p.lands+p.rocks
   # Abstract card income. All spending, including answers, comes from stock.
   income=1+sum(x.kind=='engine' for x in self.pieces(i))
   p.stock+=income
@@ -197,9 +197,9 @@ class Table(PortableUpdates,Base):
     gain=self.wipe_value(i,mode,asym)
     if gain>=4:opts.append(('wipe',min(11,5+gain*.22),5))
    if p.answers['remove'] and self.can_spend(i,2):
-    targets=[x for x in self.pieces() if self.owner(x)!=i and x.kind in ('unit','engine','part','stax','gear','fort') and self.removal_legal(i,x)]
+    targets=[x for x in self.pieces() if self.owner(x)!=i and x.kind in ('unit','engine','part','stax','gear','fort','mana_rock') and self.removal_legal(i,x)]
     threshold=6 if p.archetype=='control_combo' else 7
-    if targets and max(map(self.value,targets))>=threshold:
+    if targets and max(self.value(x)+getattr(x,'priority',0) for x in targets)>=threshold:
      opts.append(('remove',5.5 if p.archetype=='control_combo' else 3.6,2))
    if p.stock<=2 and self.can_spend(i,3):opts.append(('draw',pr.draw*7+1,3))
    if self.can_spend(i,2):opts.append(('unit',pr.development*5,2))
@@ -235,7 +235,7 @@ class Table(PortableUpdates,Base):
     continue
    if kind=='remove':
     if not self.answer(i,'remove','develop'):break
-    x=max(targets,key=self.value);mode=self.removal_spec(i)[1]
+    x=self.choose_target(i,[z for z in targets if self.value(z)+getattr(z,'priority',0)>=threshold]);mode=self.removal_spec(i)[1]
     if p.remove_specs:p.remove_specs.pop(0)
     self.targeted(i,x,mode);continue
    if kind=='equip':
@@ -247,8 +247,8 @@ class Table(PortableUpdates,Base):
    else:self.stock(i,1,kind)
    if kind=='part':
     p.combo_access-=1;p.combo_last_part_turn=p.turns;p.combo_parts_this_turn+=1
-   if self.counter_development(i,{'tax_flyer':'unit','fort':'spell'}.get(kind,kind)):continue
-   if kind=='ramp':p.rocks+=1;self.note('ramp',player=i)
+   if self.counter_development(i,{'tax_flyer':'unit','fort':'spell','ramp':'spell'}.get(kind,kind)):continue
+   if kind=='ramp':self.add_rock(i);self.note('ramp',player=i)
    elif kind=='engine':self.add(i,'engine')
    elif kind=='stax':self.add(i,'stax')
    elif kind=='fort':self.add(i,'fort',traits=('attack_tax',))
