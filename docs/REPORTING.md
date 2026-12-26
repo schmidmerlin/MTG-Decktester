@@ -48,4 +48,4 @@ Für den bracketübergreifenden Zusatztest gilt [Bracket Contrast](BRACKET_CONTR
 
 ## HTML-Layout
 
-Alle Berichte verwenden das Desktop-Layout. Keine mobilen Viewport-Vorgaben, Breakpoints oder responsiven Tabellenumstellungen hinzufügen. Textaufblähung auf Mobilgeräten wird per CSS deaktiviert. Breite Tabellen bleiben horizontal scrollbar.
+Alle Berichte verwenden das Desktop-Layout. Keine mobilen Viewport-Vorgaben, Breakpoints oder responsiven Tabellenumstellungen hinzufügen. Textaufblähung auf Mobilgeräten wird per CSS deaktiviert. Die Seite wächst mit der Tabellenbreite. Horizontales Scrollen erfolgt bei Bedarf auf Seitenebene. Keine maximale Inhaltsbreite oder begrenzte Scrollbox verwenden.

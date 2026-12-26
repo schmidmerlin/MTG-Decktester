@@ -166,11 +166,14 @@ def html_report(data):
             "</tr></thead><tbody>"+"".join(composition)+"</tbody></table></details>")
     return """<!doctype html><html lang="de"><meta charset="utf-8">
 <title>MTG Swap Report</title><style>html{-webkit-text-size-adjust:none;text-size-adjust:none}
+body{width:max-content;min-width:calc(100% - 48px);margin:24px}
+table{min-width:100%}
+
 body{font:15px system-ui,sans-serif;margin:24px;color:#202124}
 table{border-collapse:collapse;margin:12px 0;font-variant-numeric:tabular-nums}
 td,th{padding:6px 9px;border:1px solid #ccd0d5;text-align:left;white-space:nowrap}
 th{background:#eee;position:sticky;top:0}button{cursor:pointer;border:0;background:transparent;font:inherit;font-weight:600}
-[hidden]{display:none!important}.scroll{overflow:auto;max-height:75vh}
+[hidden]{display:none!important}.scroll{overflow:visible;max-height:none;width:max-content;min-width:100%}
 input{font:inherit}summary{cursor:pointer}small{color:#454950}
 </style><h1>MTG Swap Report</h1>""" + (
         "<p>"+summary+"</p><p><small>Herkunft bezieht sich auf die Referenzliste. "

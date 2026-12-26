@@ -141,10 +141,13 @@ def render(rows, a, b):
         body.append("<tr>"+"".join(cells)+"</tr>")
     return """<!doctype html><html lang="en"><meta charset="utf-8">
 <title>Bracket Contrast</title><style>html{-webkit-text-size-adjust:none;text-size-adjust:none}
+body{width:max-content;min-width:calc(100% - 48px);margin:24px}
+table{min-width:100%}
+
 body{font:15px system-ui;margin:24px;color:#202124}table{border-collapse:collapse;font-variant-numeric:tabular-nums}
 th,td{border:1px solid #ccd0d5;padding:6px 9px;white-space:nowrap;text-align:right}
 th{background:#eee;position:sticky;top:0}button{border:0;background:transparent;cursor:pointer;font:inherit;font-weight:600}
-.scroll{overflow:auto;max-height:75vh}</style><h1>Bracket Contrast</h1>""" + (
+.scroll{overflow:visible;max-height:none;width:max-content;min-width:100%}</style><h1>Bracket Contrast</h1>""" + (
         f"<p>B3 {a['base']:.1f}% (N={a['valid']}) · B4 {b['base']:.1f}% (N={b['valid']})</p>"
         "<p>Standardized effect = (card WR − bracket deck WR) / SD of eligible card effects in that bracket and metric. "
         "Abs. = |B3 std.| + |B4 std.|. "
