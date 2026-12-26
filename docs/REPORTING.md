@@ -40,3 +40,9 @@ Für explorative und einschränkende Swaps gilt [SWAP_TESTS.md](SWAP_TESTS.md). 
 Die vollständige kombinierte Liste enthält bestehende und neue Karten mit denselben Spalten. Zusätzlich zu den Messwerten den automatisch ermittelten englischen Tag (Weak, Uncertain, Strong), den optionalen Nutzer-Override (Protected oder Strong), dessen Begründung und den wirksamen Status zeigen. Originalmesswerte bleiben unverändert. Stresstests erst nach der Klassifikation und den Nutzer-Overrides durchführen. Stresswerte mit Szenario und N separat ausgeben. Fehlende Werte leer lassen.
 
 Bei erneuter Exploration die wirksamen Tags, vorherigen Tags, Overrides und Änderungen der Einstufung zeigen. Alle vorgeschlagenen Austausche mit Begründung und Evidenz aufführen. Nutzerentscheidung als Pending, Approved oder Rejected erfassen. Nur Approved in die neue Deckliste übernehmen.
+
+## Durchlaufgrenzen
+
+Jeder Bericht enthält ausschliesslich Ergebnisse des bezeichneten Durchlaufs. Alle Maindeck- und Testboardkarten erscheinen mit ihren Messwerten und N aus diesem Durchlauf. Bestehende Karten erhalten durch neue Tests kein zusätzliches N aus früheren Durchläufen. Frühere Berichte bleiben separat verfügbar.
+
+Einzige Ausnahme ist eine ausdrücklich beauftragte [Sample Extension](SWAP_TESTS.md#sample-extension) unter exakt gleichen Testbedingungen mit neuen Seeds. Quelllauf, Erweiterung und Gesamtergebnis samt N ausweisen. Keine doppelten Partien zählen.
