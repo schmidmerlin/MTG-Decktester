@@ -41,3 +41,7 @@ Standardmässig erscheinen Karte, Herkunft, Drawn WR und N, Played WR und N, T4 
 Details blenden Kategorie, In-Deck-Werte, Konfidenzgrenzen und das relative Ergebnis, sofern vorhanden, ein. Einzelränge und weitere Diagnostik bleiben in CSV/JSON. In-Deck-Werte beziehen sich bei Swaps nur auf Partien mit der Karte in der Liste. CSV und JSON enthalten die vollständigen Daten. Die Deckzusammensetzung wird bei variierenden Anzahlen als sortierbare Tabelle angeboten. Bei fester Anzahl bleibt sie im JSON.
 
 Die Herkunftsfarben unterscheiden Referenzkarten von neu aufgenommenen Karten. Main und Sideboard bezeichnen die Herkunft, die Karte kann in einzelnen Varianten ein- oder ausgebaut sein. Die Referenzliste und die tatsächlich getesteten Varianten müssen getrennt dokumentiert bleiben.
+
+## Bracket Contrast
+
+Für den bracketübergreifenden Zusatztest gilt [Bracket Contrast](BRACKET_CONTRAST.md) mit einer gemeinsamen Effekttabelle und Rangsumme.
