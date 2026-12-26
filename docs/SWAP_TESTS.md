@@ -35,7 +35,17 @@ Bei einer WR um 50 % beträgt die ungefähre 95%-Fehlerspanne bei unabhängigen 
 - Für jede tatsächlich vorgekommene Landanzahl, Rampanzahl und Kreaturenanzahl separat die Total-WR ausweisen. Je Anzahl gültige Partien, Siege und Unsicherheit zeigen. Zahlen aus der jeweiligen Startdeckliste ermitteln. Kategorien und Zählweise vorab festlegen. Ramp kann zugleich Kreatur sein. Kategorien daher unabhängig zählen. Ramp umfasst die vorab registrierten Mana-Beschleuniger, reguläre Länder zählen separat. Bei MDFCs die festgelegte Deckklassifikation konsistent verwenden und dokumentieren.
 - Zusätzlich alle drei Karten-WRs aus REPORTING.md aus sämtlichen passenden Spielen berechnen. Beobachtungszahlen, Siege, Unsicherheit, Rangsumme, Gesamt-WR und Tutorzugriff getrennt ausweisen. Keine Baseline-only-Auswertung. Häufig gemeinsam auftretende Karten und Deckgrössenänderungen der Kategorien können die Werte verzerren. Die Auswertung liefert Hypothesen, keine isolierten Karteneffekte.
 
-## 2. Einschränkende Swaps
+## 2. Klassifikation vor Stresstests
+
+Nach Phase 1 alle Karten klassifizieren, einschliesslich neuer Testboard-Karten. Die kombinierte Liste zeigt die ursprüngliche Einstufung, Unsicherheit und allfällige manuelle Overrides. Die drei automatischen Tags heissen `Weak`, `Uncertain` und `Strong`. Ausreichende Beobachtungen und Unsicherheit der Unterschiede berücksichtigen. Bei unklarer Evidenz `Uncertain` verwenden. Keine feste Zahl schwacher Karten erzwingen.
+
+Der Nutzer kann anschliessend einzelne Karten mit `Protected` vor dem Entfernen schützen oder mit `Strong` als strategisch wichtig markieren, etwa eine situative Lieblingskarte. Originaltag, Override und Begründung bleiben sichtbar. Ein Override verändert keine gemessene WR. `Protected` verhindert Out-Swaps, bis der Nutzer den Schutz aufhebt. `Strong` wird bei der Auswahl berücksichtigt. Overrides gelten für die aktuelle Deckversion und werden nicht still auf andere Decks übertragen.
+
+## 3. Stresstests bei Bedarf
+
+Erst nach Klassifikation und Nutzer-Overrides gezielte Belastungen prüfen. Beispielsweise untersuchen, ob vermeintlich schwaches Removal unter erhöhtem Combodruck tatsächlich Combos stoppt. Auch Protection und Interaction unter passenden Belastungen prüfen. Referenz und Stressszenarien getrennt ausweisen. Einsatzgelegenheiten, verfügbare passende Antworten, Nutzung und Erfolg erfassen, soweit unterstützt. Keine WR verschiedener Druckbedingungen ungekennzeichnet zusammenführen. Neue Befunde können eine erneute Einstufung begründen. Nutzer-Overrides bleiben bestehen, bis sie geändert werden.
+
+## 4. Einschränkende Swaps
 
 - Erst nach ausreichender Exploration anhand der Daten einschränken. Zunächst breite Grenzen wie Länder gegen Länder und Nichtländer gegen Nichtländer prüfen. Landzahlen aus Phase 1 berücksichtigen, damit eine einzige Landzahl nicht vorschnell festgeschrieben wird.
 - Innerhalb der Nichtländer auch schwache Karten solider Kategorien berücksichtigen. Dazu gehören Ramp, Kreaturen, Draw, Protection, Interaction und Finisher. Kandidaten mit guten Werten aus allen Kategorien aufnehmen. Nur bei ausreichender Evidenz enger auf Kategorie oder Funktion begrenzen. Kategorien und Ausschlüsse begründen.
