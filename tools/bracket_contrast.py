@@ -140,8 +140,7 @@ def render(rows, a, b):
                 cells.append("<td data-value='"+esc(v)+"'>"+esc(label)+"</td>")
         body.append("<tr>"+"".join(cells)+"</tr>")
     return """<!doctype html><html lang="en"><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bracket Contrast</title><style>
+<title>Bracket Contrast</title><style>html{-webkit-text-size-adjust:none;text-size-adjust:none}
 body{font:15px system-ui;margin:24px;color:#202124}table{border-collapse:collapse;font-variant-numeric:tabular-nums}
 th,td{border:1px solid #ccd0d5;padding:6px 9px;white-space:nowrap;text-align:right}
 th{background:#eee;position:sticky;top:0}button{border:0;background:transparent;cursor:pointer;font:inherit;font-weight:600}

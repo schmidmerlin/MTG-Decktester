@@ -165,8 +165,7 @@ def html_report(data):
             [("kind","Typ","text"),("n","Anzahl","number"),("games","Partien","number"),("wr","WR","percent")]])+
             "</tr></thead><tbody>"+"".join(composition)+"</tbody></table></details>")
     return """<!doctype html><html lang="de"><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MTG Swap Report</title><style>
+<title>MTG Swap Report</title><style>html{-webkit-text-size-adjust:none;text-size-adjust:none}
 body{font:15px system-ui,sans-serif;margin:24px;color:#202124}
 table{border-collapse:collapse;margin:12px 0;font-variant-numeric:tabular-nums}
 td,th{padding:6px 9px;border:1px solid #ccd0d5;text-align:left;white-space:nowrap}

@@ -45,3 +45,7 @@ Die Herkunftsfarben unterscheiden Referenzkarten von neu aufgenommenen Karten. M
 ## Bracket Contrast
 
 Für den bracketübergreifenden Zusatztest gilt [Bracket Contrast](BRACKET_CONTRAST.md) mit einer gemeinsamen Effekttabelle und Rangsumme.
+
+## HTML-Layout
+
+Alle Berichte verwenden das Desktop-Layout. Keine mobilen Viewport-Vorgaben, Breakpoints oder responsiven Tabellenumstellungen hinzufügen. Textaufblähung auf Mobilgeräten wird per CSS deaktiviert. Breite Tabellen bleiben horizontal scrollbar.
