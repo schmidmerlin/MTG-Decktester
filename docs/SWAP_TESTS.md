@@ -7,9 +7,31 @@ Explorative Swaps erfassen breite Daten über Karten und Deckzusammensetzungen. 
 ## 1. Explorative Swaps
 
 - Ausgangsliste und Testboard vor dem Start registrieren. Commander bleibt separat. Aus dem Maindeck und dem verfügbaren Testboard gleich viele Karten zufällig ohne Zurücklegen ziehen und austauschen. Länder dürfen gegen Nichtländer und umgekehrt getauscht werden. Keine Kategorien, Ranglisten, geschützten Slots oder festen Paare vorgeben. Decklegalität, Farbidentität, Singleton und Deckgrösse bleiben zwingend.
-- Als einfacher Startstandard gelten drei Karten hinein und drei hinaus je Variante. Die Zahl ist ein konfigurierbarer Versuchsparameter. Drei ermöglichen mehrere neue Kombinationen bei begrenzter Veränderung der Ausgangsliste. Bei kleinem Pool entsprechend weniger verwenden und dokumentieren. Falls Zusammensetzungen zu wenig streuen, in getrennt gekennzeichneten Läufen die Swapzahl anpassen. Keine heimliche Einschränkung der Auswahl.
-- Jede Variante erhält eine eigene Liste und einen Hash. Gegner, Sitze, Seeds, Pilot und Engineversion dokumentieren. Zufallsauswahl und Spielzufall getrennt initialisieren. Maximal 300 Partien pro Variante. Mehrere Varianten liefern gemeinsam Kartenbeobachtungen innerhalb derselben kompatiblen Kohorte.
+- Startgrenzen für die maximale Anzahl gleichzeitig getauschter Karten pro Seite sind vorläufige praktische Werte. Sie sind keine statistisch bewiesenen Optima.
+
+| Testboard-Grösse | Maximaler Startwert |
+|---:|---:|
+| 1–5 | 1–2 |
+| 6–15 | 3 |
+| 16–30 | 5 |
+| 31–50 | 6 |
+| 51–75 | 8 |
+| 76–100+ | 10 |
+
+Nie mehr Karten tauschen als auf beiden Seiten verfügbar sind. Die tatsächlich verwendete Swapzahl vor dem Lauf festlegen und speichern. Bei Bedarf getrennt gekennzeichnete Versuchsreihen mit anderer Swapzahl durchführen. Länder bleiben in der freien Auswahl.
+- Jede Variante erhält eine eigene Liste und einen Hash. Gegner, Sitze, Seeds, Pilot und Engineversion dokumentieren. Zufallsauswahl und Spielzufall getrennt initialisieren. Zunächst 30–50 Partien pro Variante spielen und bei Bedarf in Blöcken ergänzen. Maximal 300 Partien pro Variante. Mehrere Varianten liefern gemeinsam Kartenbeobachtungen innerhalb derselben kompatiblen Kohorte.
 - Alle Partien und ihre Deckzusammensetzung erfassen, auch Niederlagen, Remis, Limits und Fehler. Pro Karte mindestens 100 natürliche Zugriffe und 40 Zugriffe bis einschliesslich eigenem Zug 4 anstreben. Beobachtungen aus allen geeigneten Partien verwenden. Bei unzureichendem N weitere zufällige Varianten im gleichen Versuchsdesign prüfen. Grenzen offen ausweisen. Keine künstliche Gleichsetzung von gezogener und gespielter Karte.
+
+## Wiederholung und Abdeckung
+
+Für S Testboard-Karten und k zufällige Swaps beträgt die Aufnahmechance einer Karte k/S je Variante. Bei G Partien ist die erwartete frühe Abdeckung ungefähr G × k/S × p(T4). Bei 99 Bibliothekskarten und elf frühen natürlichen Karten ist p(T4) näherungsweise 11/99. Mulligans, zusätzliche Karten und frühe Spielenden verändern den Wert. Für eine Maindeckkarte gilt entsprechend die Wahrscheinlichkeit, im Deck zu bleiben. Die tatsächlichen Zugriffszähler sind massgeblich.
+
+Bei 30 Testboard-Karten und fünf Swaps ergeben sich für 40 frühe Zugriffe je Kandidat etwa 2'160 Partien über alle Varianten. Bei 100 Karten und zehn Swaps sind es etwa 3'600. Das sind Erwartungswerte pro Karte. Für die gleichzeitige Abdeckung aller Karten kann mehr nötig sein.
+
+Nach jedem Block die tatsächlichen natürlichen und frühen Zugriffe aller Karten prüfen. Weitere Varianten bevorzugt aus unterrepräsentierten Karten zufällig ziehen, wenn reine Zufallsziehung die Abdeckung zu ungleich macht. Auswahlverfahren und Aufnahmechancen protokollieren. Keine Auswahl nach bisheriger Winrate in der Exploration. Die unbeschränkte Zufallsziehung bleibt als Alternative verfügbar. Alle Karten mit zu geringem N kennzeichnen. Die Mindestwerte 100/40 dienen der Exploration und garantieren keine präzise Rangfolge.
+
+Bei einer WR um 50 % beträgt die ungefähre 95%-Fehlerspanne bei unabhängigen Spielen für N=40 rund ±15,5 Prozentpunkte, für N=100 ±9,8 und für N=300 ±5,7. Gemeinsame Varianten und gepaarte Seeds können Abhängigkeiten erzeugen. Kleine Unterschiede daher vorsichtig interpretieren.
+
 - Für jede tatsächlich vorgekommene Landanzahl, Rampanzahl und Kreaturenanzahl separat die Total-WR ausweisen. Je Anzahl gültige Partien, Siege und Unsicherheit zeigen. Zahlen aus der jeweiligen Startdeckliste ermitteln. Kategorien und Zählweise vorab festlegen. Ramp kann zugleich Kreatur sein. Kategorien daher unabhängig zählen. Ramp umfasst die vorab registrierten Mana-Beschleuniger, reguläre Länder zählen separat. Bei MDFCs die festgelegte Deckklassifikation konsistent verwenden und dokumentieren.
 - Zusätzlich alle drei Karten-WRs aus REPORTING.md aus sämtlichen passenden Spielen berechnen. Beobachtungszahlen, Siege, Unsicherheit, Rangsumme, Gesamt-WR und Tutorzugriff getrennt ausweisen. Keine Baseline-only-Auswertung. Häufig gemeinsam auftretende Karten und Deckgrössenänderungen der Kategorien können die Werte verzerren. Die Auswertung liefert Hypothesen, keine isolierten Karteneffekte.
 
