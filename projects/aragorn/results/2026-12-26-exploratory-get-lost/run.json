@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "seed": 20261226,
+  "hash_seed": 0,
+  "variants": 64,
+  "swaps_per_variant": 5,
+  "attempts_per_variant_per_bracket": 48,
+  "reference_attempts_per_bracket": 48,
+  "brackets": [
+    "B3",
+    "B4"
+  ],
+  "workers": 4,
+  "watchdog_seconds": 15,
+  "code_and_input_sha256": "1d6d91a6ed613e4fdece6c4859ba90a6b3a4f38f48dc5c0fe2ada7156c191222",
+  "archive_sha256": "0efbaae8bde958a46b38e1761019c78dfede4f6886353bbe1d98972f6e0559c4",
+  "outcomes": {
+    "B3 baseline": {
+      "win": 26,
+      "loss": 21,
+      "limit": 1
+    },
+    "B3 swaps": {
+      "win": 1649,
+      "loss": 1388,
+      "limit": 35
+    },
+    "B4 baseline": {
+      "loss": 38,
+      "win": 9,
+      "limit": 1
+    },
+    "B4 swaps": {
+      "loss": 2454,
+      "win": 612,
+      "limit": 6
+    }
+  },
+  "technical_limits": [
+    {
+      "bracket": "B3",
+      "reason": "technical_board_budget",
+      "n": 33
+    },
+    {
+      "bracket": "B3",
+      "reason": "technical_time_budget",
+      "n": 3
+    },
+    {
+      "bracket": "B4",
+      "reason": "technical_board_budget",
+      "n": 6
+    },
+    {
+      "bracket": "B4",
+      "reason": "technical_time_budget",
+      "n": 1
+    }
+  ],
+  "command": "PYTHONHASHSEED=0 python3 projects/aragorn/tests/run_randomswap.py --variants 64 --games 48 --workers 4 --out /tmp/aragorn-run"
+}
