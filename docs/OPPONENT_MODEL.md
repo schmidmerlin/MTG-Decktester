@@ -7,3 +7,5 @@ Mana rocks are individual artifact permanents. Removing or phasing one changes a
 Noncreature cast triggers use the modeled spell type. No additional noncreature spell tracking is collected. The previous bracket comparison remains historical because targeting and permanent handling changed. Do not pool results across these versions.
 
 Focused tests cover multi-type targets, individual rocks, phasing and threat selection. Run the Lab and Aragorn adapter test suites before new calibration. A new bracket comparison requires fresh games under the same model version and matched conditions.
+
+Farbvarianten, Kartenpools und vorgeschlagene Interaktionsdichten stehen in [OPPONENT_ARCHETYPES.md](OPPONENT_ARCHETYPES.md).
