@@ -1,0 +1,30 @@
+{
+  "B3": {
+    "cast_counter": 52,
+    "cast_remove": 1112,
+    "targeted_to_other": 393,
+    "cast_wipe": 317,
+    "pilot_loss_enemy_wipe": 719,
+    "resolved_wipe": 276,
+    "pilot_loss_combat": 891,
+    "pilot_loss_removal": 435,
+    "targeted_to_pilot": 435,
+    "cast_protect": 85,
+    "pilot_loss_wipe": 420,
+    "pilot_loss_fight": 125
+  },
+  "B4": {
+    "cast_remove": 1225,
+    "pilot_loss_removal": 676,
+    "targeted_to_pilot": 676,
+    "cast_counter": 335,
+    "targeted_to_other": 306,
+    "cast_wipe": 263,
+    "resolved_wipe": 219,
+    "pilot_loss_combat": 133,
+    "pilot_loss_enemy_wipe": 560,
+    "cast_protect": 36,
+    "pilot_loss_fight": 187,
+    "pilot_loss_wipe": 560
+  }
+}
