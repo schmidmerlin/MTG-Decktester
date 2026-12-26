@@ -54,3 +54,7 @@ Dieser gezielte Bericht ist zusätzlich zum vollständigen kombinierten Swap-Ber
 Je Karte innerhalb desselben Durchlaufs und Szenarios Drawn WR (natürlicher Zugriff) und WR ohne natürlichen Zugriff berechnen, jeweils nur bei Partien mit Karte im Startdeck. N, Siege und Unsicherheit für beide Gruppen sowie die Differenz ausweisen. Wenn eine kompatible Referenz verfügbar ist, deren Differenz separat zeigen und die Änderung der Differenz unter Stress berechnen. Verfügbarkeit einer passenden Antwort, Einsatz und Erfolg ergänzen, soweit erfasst. Ein hoher Drawn WR allein belegt keinen kausalen Effekt auf das Stoppen einer Combo.
 
 Auffälligkeit anhand der Grösse und Unsicherheit der Differenz beurteilen. Mindestabdeckung und Auswahlgrenze vor der Auswertung festlegen und im Bericht nennen. Kleine Stichproben und viele gleichzeitig geprüfte Karten erhöhen die Gefahr zufälliger Treffer. Bei unzureichender Evidenz als unsicher kennzeichnen. Sortierbare Liste mit beiden Vorzeichen und den üblichen Kartenfarben liefern. Vollständige Daten im normalen Bericht erhalten. Keine ungekennzeichnete Zusammenführung verschiedener Durchläufe.
+
+## Abschluss jedes Berichts
+
+Eine Next Step Recommendation mit begründeter Empfehlung und zwei bis drei passenden benannten Optionen aus SWAP_TESTS.md ausgeben. Den Nutzer nach der Auswahl fragen. Bei unzureichenden Daten die Unsicherheit nennen. Pause oder Abschluss ermöglichen. Keine Simulation oder Deckänderung automatisch starten.
