@@ -38,3 +38,5 @@ Für explorative und einschränkende Swaps gilt [SWAP_TESTS.md](SWAP_TESTS.md). 
 ## Klassifikation in Swap-Berichten
 
 Die vollständige kombinierte Liste enthält bestehende und neue Karten mit denselben Spalten. Zusätzlich zu den Messwerten den automatisch ermittelten englischen Tag (Weak, Uncertain, Strong), den optionalen Nutzer-Override (Protected oder Strong), dessen Begründung und den wirksamen Status zeigen. Originalmesswerte bleiben unverändert. Stresstests erst nach der Klassifikation und den Nutzer-Overrides durchführen. Stresswerte mit Szenario und N separat ausgeben. Fehlende Werte leer lassen.
+
+Bei erneuter Exploration die wirksamen Tags, vorherigen Tags, Overrides und Änderungen der Einstufung zeigen. Alle vorgeschlagenen Austausche mit Begründung und Evidenz aufführen. Nutzerentscheidung als Pending, Approved oder Rejected erfassen. Nur Approved in die neue Deckliste übernehmen.
