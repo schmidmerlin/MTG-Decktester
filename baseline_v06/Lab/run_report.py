@@ -64,7 +64,8 @@ def report(paths):
                             cards[name][metric][1] += win
                 for kind in ("land", "ramp", "unit"):
                     # Lab groups use mutually exclusive kinds; exclude commander.
-                    n = sum(specs[k]["kind"] == kind for k in meta["deck_slots"][1:])
+                    n = sum(specs[k].get("is_" + kind, specs[k]["kind"] == kind)
+                            for k in meta["deck_slots"][1:])
                     counts[kind][n][0] += 1
                     counts[kind][n][1] += win
     valid = sum(outcomes.get(k, 0) for k in ("win", "loss", "draw"))
@@ -72,10 +73,12 @@ def report(paths):
     rows = []
     for name, metrics in sorted(cards.items()):
         row = dict(card=name, kind=specs[name]["kind"])
+        if "origin" in specs[name]: row["origin"] = specs[name]["origin"]
         for metric in ("overall", "drawn", "played", "t4"):
             n, w = metrics.get(metric, [0, 0])
             row.update({metric+"_n": n, metric+"_wins": w,
                         metric+"_wr": 100*w/n if n else None})
+            row[metric+"_ci_low"], row[metric+"_ci_high"] = wilson(w, n)
         row["coverage_target_met"] = row["drawn_n"] >= 100 and row["t4_n"] >= 40
         row["situationality_review"] = (
             "Review" if row["drawn_n"] >= 100 and
@@ -105,6 +108,7 @@ def html_report(data):
     esc = lambda value: html.escape(str(value), quote=True)
     fields = ["card", "kind", "overall_wr", "overall_n", "drawn_wr", "drawn_n",
               "played_wr", "played_n", "t4_wr", "t4_n", "rank_sum",
+              "drawn_ci_low", "drawn_ci_high", "played_ci_low", "played_ci_high", "t4_ci_low", "t4_ci_high",
               "drawn_rank", "played_rank", "t4_rank", "coverage_target_met", "situationality_review", "origin", "tag", "relative_effect"]
     colors = {"land": "#e5e7eb", "ramp": "#d5ead6", "unit": "#fff1d6",
               "counter": "#e7ddf3", "remove": "#e7ddf3",
@@ -117,6 +121,7 @@ def html_report(data):
     body = []
     for row in data["cards"]:
         color = colors.get(row["kind"], "#dce9f4")
+        if row["card"] == "Aragorn, the Uniter": color = "#ffe3ac"
         if row.get("origin") == "new":
             color = {"land":"#b8c0cc","ramp":"#93c59a","unit":"#e7c280",
                      "counter":"#ba9fd5","remove":"#ba9fd5","protect":"#ba9fd5",
@@ -178,7 +183,7 @@ def main():
     (a.out/"report.html").write_text(html_report(data), encoding="utf8")
     (a.out/"summary.json").write_text(json.dumps(data, indent=2), encoding="utf8")
     fields = ["card", "kind"] + [m+"_"+v for m in ("overall","drawn","played","t4")
-                                for v in ("n","wins","wr")] + ["drawn_rank","played_rank","t4_rank","rank_sum","coverage_target_met","situationality_review","origin","tag","relative_effect"]
+                                for v in ("n","wins","wr")] + ["drawn_rank","played_rank","t4_rank","rank_sum","coverage_target_met","situationality_review","origin","tag","relative_effect"] + [m+"_ci_"+v for m in ("overall","drawn","played","t4") for v in ("low","high")]
     with (a.out/"cards.csv").open("w", newline="", encoding="utf8") as f:
         writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         writer.writeheader()

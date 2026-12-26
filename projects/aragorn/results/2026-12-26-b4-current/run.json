@@ -1,0 +1,41 @@
+{
+  "run_id": "2026-12-26-b4-current",
+  "conditions": {
+    "bracket": "B4",
+    "scenario": "reference",
+    "sampling": "weighted",
+    "deck_sha256": "27d993c1a2c33ea42977c18fd4b50aae3dbead13bff53604ba729fe3326c42fc",
+    "code_sha256": "aff7f06d0081b7c10e7e805391e87ba080566894412afe5fed63ef560ddebab1",
+    "schema": 1
+  },
+  "cohort": "fc7e99cb950dd17f752f8cc17a7f8dc530af17130417d913815b2442d5a50327",
+  "games": 300,
+  "seed_formula": "25100000 + 8*(j//4) + j%4, j=0..299",
+  "pod_seed_formula": "26000000 + j",
+  "seat_counts": [
+    75,
+    75,
+    75,
+    75
+  ],
+  "profile_weights": {
+    "board": 30,
+    "ramp": 20,
+    "artifacts": 15,
+    "graveyard": 15,
+    "spells": 10,
+    "control": 10
+  },
+  "outcomes": {
+    "win": 123,
+    "loss": 177
+  },
+  "origin_anchor": "Current deck.txt; all cards existing",
+  "coverage": "100 drawn and 40 T4 per card; not met by any card",
+  "sideboard": "Excluded",
+  "simulation": "Legacy heuristic Aragorn pilot with B4 abstract opponents, Flare defensive adapter. Not a full rules engine.",
+  "reproduce": [
+    "PYTHONHASHSEED=0 python3 projects/aragorn/tests/run_current.py --games 300 --out /tmp/aragorn.jsonl",
+    "PYTHONHASHSEED=0 python3 baseline_v06/Lab/run_report.py /tmp/aragorn.jsonl --out /tmp/aragorn-report"
+  ]
+}
