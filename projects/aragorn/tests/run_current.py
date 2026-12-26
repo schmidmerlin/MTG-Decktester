@@ -74,9 +74,17 @@ def flare_payment(g):
     if not options:
         return None, None
     tax = int(g.has("Thalia, Guardian of Thraben"))
-    plan = g.paycost((tax, [], []))
-    if plan:
-        return plan, min(options, key=lambda p: (g.iskey(p), g.effective_power(p)))
+    # Sacrifice is an additional cost. Recalculate mana with each candidate
+    # absent, since Cradle and other mana sources depend on the battlefield.
+    for sacrifice in sorted(options, key=lambda p: (g.iskey(p), g.effective_power(p))):
+        index = g.board.index(sacrifice)
+        g.board.pop(index)
+        try:
+            plan = g.paycost((tax, [], []))
+        finally:
+            g.board.insert(index, sacrifice)
+        if plan:
+            return plan, sacrifice
     return None, None
 
 
