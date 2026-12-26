@@ -75,3 +75,20 @@ Quelllauf, zusätzliche Partien und zusammengeführte N getrennt ausweisen. Jede
 - `Stress Test Request` bezeichnet die Anweisung, eine oder mehrere Karten oder Mechaniken unter einer gezielten Belastung zu untersuchen. Sie ist in jeder Phase möglich und ändert die Swap-Phase nicht. Beispiel «Stress Test Request: Removal gegen erhöhte Combo-Belastung». Belastung, Referenz, Kartenbereich und Fragestellung festlegen.
 - `Constrained Swaps Transition` bezeichnet die ausdrückliche Entscheidung, von explorativen zu einschränkenden Swaps überzugehen. Wirksame Tags und Nutzer-Overrides bestimmen den erlaubten Pool. Grenzen und Swapzahl dokumentieren. Auf Nutzeranweisung kann erneut exploriert oder zur Exploration zurückgekehrt werden.
 - `Stress Impact Report` bezeichnet die gezielte Auswertung eines Stresstests. Er zeigt besonders auffällige positive und negative Karten beim natürlichen Ziehen. Referenz und Stressbedingungen getrennt halten. Siehe REPORTING.md.
+
+## Next Step Recommendation
+
+Nach jedem Bericht eine kurze Auswahl sinnvoller nächster Schritte mit den definierten englischen Namen anbieten und den Nutzer fragen, wie es weitergehen soll. Eine Empfehlung hervorheben und anhand der Ergebnisse begründen. Kein neuer Lauf ohne Auswahl oder ausdrückliche Anweisung starten. Auch Abschluss oder Pause anbieten.
+
+| Schritt | Wann sinnvoll |
+|---|---|
+| Exploratory Swaps | Neue Ausgangsliste oder neuer Kandidatenpool ohne ausreichende Exploration |
+| Repeated Exploratory Swaps | Abdeckung oder Trennschärfe ungenügend, Einstufungen unsicher oder Nutzer möchte einen ausgewählten Pool erneut prüfen |
+| Sample Extension | Mehr Beobachtungen für einen konkreten früheren Lauf unter identischen Bedingungen benötigt; neue Seeds verfügbar |
+| Stress Test Request | Situative Karten oder vermutete Schwächen unter gezielter Belastung prüfen, jederzeit möglich |
+| Stress Impact Report | Stressdaten liegen vor und auffällige positive oder negative Karten sollen untersucht werden |
+| Constrained Swaps Transition | Daten und Nutzer-Overrides erlauben eine begründete Eingrenzung, verbleibende Unsicherheit offenlegen |
+| Constrained Swaps | Erlaubter Pool ist festgelegt und konkrete Verbesserungen sollen geprüft werden |
+| Review Proposed Swaps | Austauschvorschläge liegen zur Entscheidung Approved oder Rejected vor |
+
+Nur aktuell sinnvolle Optionen anbieten, üblicherweise zwei bis drei. Bei fehlender Datenbasis die offene Information nennen. Gründe für die Empfehlung und erwarteten Aufwand anhand von N, Unsicherheit und verfügbaren Daten knapp anzeigen. Die Empfehlung ändert keine Tags und genehmigt keine Kartenwechsel. Der Nutzer kann jederzeit andere Schritte und Flags wählen.
