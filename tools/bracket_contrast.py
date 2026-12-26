@@ -5,6 +5,7 @@ import html
 import hashlib
 import json
 import math
+import statistics
 from collections import Counter
 from pathlib import Path
 
@@ -62,11 +63,27 @@ def read(path):
                 base=100*outcomes["win"]/valid, stats=stats, seeds=seen)
 
 
+def effect_scales(a, b):
+    """Sample SD across cards eligible in both brackets, separately by metric."""
+    result = {}
+    for m in METRICS:
+        names = [n for n in sorted(a["stats"])
+                 if all(g["stats"][n][m][0] >= 20 for g in (a, b))]
+        result[m] = {}
+        for label, g in (("b3", a), ("b4", b)):
+            effects = [100*g["stats"][n][m][1]/g["stats"][n][m][0] - g["base"]
+                       for n in names]
+            sd = statistics.stdev(effects) if len(effects) >= 2 else None
+            result[m][label] = dict(sd_pp=sd if sd and sd > 1e-12 else None, cards=len(names))
+    return result
+
+
 def contrast(a, b):
     if a["conditions"]["deck_sha256"] != b["conditions"]["deck_sha256"]:
         raise ValueError("Different decks")
     if set(a["stats"]) != set(b["stats"]):
         raise ValueError("Different card sets")
+    scales = effect_scales(a, b)
     rows = []
     for name in sorted(a["stats"]):
         row = {"card": name}
@@ -79,7 +96,10 @@ def contrast(a, b):
                 effect = wr-group["base"] if wr is not None else None
                 row.update({f"{m}_{label}_{k}": v for k, v in
                             dict(n=n, wins=w, wr=wr, ci_low=lo, ci_high=hi, effect=effect).items()})
-                effects.append(effect if n >= 20 else None)
+                scale = scales[m][label]["sd_pp"]
+                standardized = effect / scale if n >= 20 and scale and effect is not None else None
+                row[f"{m}_{label}_standardized"] = standardized
+                effects.append(standardized)
             row[m+"_abs"] = sum(abs(x) for x in effects) if all(x is not None for x in effects) else None
         row["coverage_target_met"] = all(group["stats"][name]["drawn"][0] >= 100 and
                                         group["stats"][name]["t4"][0] >= 40 for group in (a, b))
@@ -104,7 +124,7 @@ def render(rows, a, b):
     esc = lambda x: html.escape(str(x), quote=True)
     cols = [("rank_sum", "Rank Sum"), ("card", "Card")]
     for m, label in zip(METRICS, ("Drawn", "Played", "T4")):
-        cols.extend([(m+"_b3_effect", label+" B3"), (m+"_b4_effect", label+" B4"),
+        cols.extend([(m+"_b3_standardized", label+" B3 std."), (m+"_b4_standardized", label+" B4 std."),
                      (m+"_abs", label+" Abs.")])
     heads = "".join("<th><button>"+esc(label)+" ↕</button></th>" for _, label in cols)
     body = []
@@ -115,7 +135,7 @@ def render(rows, a, b):
             if v is None:
                 cells.append("<td data-empty='1'></td>")
             else:
-                label = (f"{v:+.2f}" if key.endswith("_effect") else
+                label = (f"{v:+.2f}" if key.endswith("_standardized") else
                          f"{v:.2f}" if key.endswith("_abs") else str(v))
                 cells.append("<td data-value='"+esc(v)+"'>"+esc(label)+"</td>")
         body.append("<tr>"+"".join(cells)+"</tr>")
@@ -127,7 +147,8 @@ th,td{border:1px solid #ccd0d5;padding:6px 9px;white-space:nowrap;text-align:rig
 th{background:#eee;position:sticky;top:0}button{border:0;background:transparent;cursor:pointer;font:inherit;font-weight:600}
 .scroll{overflow:auto;max-height:75vh}</style><h1>Bracket Contrast</h1>""" + (
         f"<p>B3 {a['base']:.1f}% (N={a['valid']}) · B4 {b['base']:.1f}% (N={b['valid']})</p>"
-        "<p>Effects in percentage points relative to the bracket deck WR. Abs. = |B3| + |B4|. "
+        "<p>Standardized effect = (card WR − bracket deck WR) / SD of eligible card effects in that bracket and metric. "
+        "Abs. = |B3 std.| + |B4 std.|. "
         "Rank Sum adds the three descending absolute-effect ranks. Lower is better.</p>"
         "<p>Exploratory ranks require N ≥ 20 per metric and bracket. "
         "Small samples and multiple comparisons limit interpretation. "
@@ -172,6 +193,8 @@ def main():
     info = {label: {k: v for k, v in group.items() if k not in ("stats", "seeds")}
             for label, group in (("B3", a), ("B4", b))}
     info["shared_seeds"] = len(a["seeds"] & b["seeds"])
+    info["effect_scales"] = effect_scales(a, b)
+    info["method"] = "standardized-effect-sum-v1"
     (args.out/"summary.json").write_text(json.dumps(dict(runs=info, cards=rows), indent=2), encoding="utf8")
     fields = sorted({k for row in rows for k in row})
     with (args.out/"cards.csv").open("w", newline="", encoding="utf8") as f:
