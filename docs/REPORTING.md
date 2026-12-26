@@ -34,3 +34,7 @@ Zusätzlich Origin=existing/new und Status als Text. OUT-Karten grau (#EEEEEE, T
 ## Swap-Berichte
 
 Für explorative und einschränkende Swaps gilt [SWAP_TESTS.md](SWAP_TESTS.md). Zusätzlich zur vollständigen Kartenliste Total-WR nach jeder vorgekommenen Land-, Ramp- und Kreaturenanzahl separat ausgeben. N und Siege je Gruppe nennen. Alle kompatiblen gültigen Partien berücksichtigen. Kategorien können sich überlappen. Varianten und Auswahlgrenzen dokumentieren. Keine Kartenwerte allein aus der Ausgangsliste. Fehlende Werte leer lassen.
+
+## Klassifikation in Swap-Berichten
+
+Die vollständige kombinierte Liste enthält bestehende und neue Karten mit denselben Spalten. Zusätzlich zu den Messwerten den automatisch ermittelten englischen Tag (Weak, Uncertain, Strong), den optionalen Nutzer-Override (Protected oder Strong), dessen Begründung und den wirksamen Status zeigen. Originalmesswerte bleiben unverändert. Stresstests erst nach der Klassifikation und den Nutzer-Overrides durchführen. Stresswerte mit Szenario und N separat ausgeben. Fehlende Werte leer lassen.
