@@ -20,3 +20,27 @@ Eine logistische Regression mit L2-Strafe schätzt die relative Verbindung zwisc
 Der JSON-Bericht enthält logistische Koeffizienten, die modellierte Änderung in Prozentpunkten am Referenzpunkt sowie die Zahl der Partien mit und ohne Karte. Die Standardstrafe beträgt 4 und ist mit `--penalty` einstellbar. Sie ist ein Startwert ohne empirische Kalibrierung. Konvergenz wird ausgewiesen.
 
 Da alle Decks dieselbe Grösse haben und gleich viele Karten hinein- und hinausgehen, sind einzelne absolute Kartenbeiträge nicht eindeutig identifizierbar. Die Strafe wählt eine stabilisierte Lösung. Die Prozentpunktwerte sind Modellkontraste und keine nachgewiesenen kausalen Einzelkarteneffekte oder legalen Einzeltausche. Starke gemeinsame Auswahl, wenige Varianten und Synergien können die Schätzungen verzerren. Ergebnisse bei fehlender Variation nicht zur Klassifikation verwenden. Unsicherheitsintervalle und automatische Tags sind noch nicht implementiert. Bei wichtigen Entscheidungen gepaarte Einzelvergleiche verwenden.
+
+## Stabilität und Einstufung
+
+Standardmässig werden 60 Bootstrap-Wiederholungen über Seed-Gruppen gerechnet. Gleiche Seeds verschiedener Varianten werden gemeinsam gezogen. Die Intervalle beschreiben die Stabilität der regularisierten Schätzungen. Sie sind keine kalibrierten kausalen Konfidenzintervalle. Die Zahl erfolgreicher Wiederholungen wird ausgegeben. Bei Bedarf lässt sich `--bootstrap` erhöhen. Dieser Schritt benötigt Rechenzeit und keine neuen Partien.
+
+Die praktische Schwelle beträgt vorläufig das Maximum aus einem Prozentpunkt und der Hälfte des Medians der absoluten geschätzten Beiträge variierender Karten. Sie passt sich der beobachteten Effektverteilung an. Es gibt keine feste Ziel-WR von 25 oder 50 Prozent. Die Prozentpunktumrechnung nutzt die geschätzte Referenz-WR des jeweiligen Datensatzes. Ein stabiler Beitrag oberhalb beziehungsweise unterhalb der Schwelle erhält Strong beziehungsweise Weak. Sonst bleibt Uncertain. Fehlende Variation, geringe Abdeckung und empfindliche Ergebnisse bei veränderter Strafe verhindern eine eindeutige Einstufung. Die Schwellen sind Startwerte und benötigen Validierung an echten Decks.
+
+Der Bericht enthält mögliche nächste Schritte. Vor einer Entscheidung die drei Karten-WRs und die unabhängige kurze Kartenerwartung prüfen. Situationsabhängigkeit bleibt eine separate fachliche Einschätzung. Hohe Played WR allein genügt dafür nicht.
+
+## Stress Impact Report
+
+`stress_report.py --reference ref.jsonl --stress stress.jsonl --out stress_report.json` vergleicht die Differenz zwischen Drawn WR und WR ohne natürlichen Zugriff in beiden Szenarien. Nur Karten mit ausreichender Abdeckung und auffälliger Veränderung erscheinen. Mit `--minimum` lässt sich die Mindestzahl pro Gruppe einstellen. Die Ausgabe ist eine Vorauswahl für die Prüfung, ohne Kausalnachweis. Bei gepaarten Seeds oder vielen Karten sind die einfachen Fehlergrenzen nur orientierend.
+
+Mit `run.py --scenario NAME` Szenarien kennzeichnen. B3 unterstützt `--mix balanced` und `--mix control_heavy`. Mit `--pod` lässt sich eine feste Gegnerzusammensetzung prüfen. Ein Szenarioname allein verändert die Belastung nicht. Für einen sauberen Vergleich Deckzusammensetzung, Pilot, Sitzverteilung und Bedingungen kontrollieren.
+
+## Varianten und Berichte
+
+`swap_variants.py` erzeugt mit einem Seed eine Lab-Variante aus einer Deck-JSON und einer JSON-Liste von Kartengruppen als Board. Ohne Tagfilter bleiben Länder in der Zufallsauswahl. `--swaps` begrenzt die Anzahl pro Seite innerhalb der dokumentierten Startgrenzen. Mit `--tags`, `--out-tags` und `--in-tags` lassen sich ausdrücklich gewählte Einschränkungen anwenden. Auswahl und Seed werden in selection.json festgehalten. Die Lab-Daten verwenden abstrakte Karten und ersetzen keine Prüfung der Commander-Legalität oder Farbidentität. Vor Ausführung die erzeugte Liste prüfen.
+
+`run_report.py RUN.jsonl --out neuer_ordner` erstellt einen kombinierten CSV-Bericht und summary.json für genau eine Kohorte. Die Zusammenfassung enthält Ergebnisse nach Land-, Ramp- und Kreaturenanzahl. Die Lab-Kategorien sind gegenseitig ausschliessende Kartentypen. Mehrfachtypen und MDFCs benötigen eine erweiterte Klassifikation im vollständigen Pilot. Der Bericht unterstützt derzeit keine Tutor- oder HTML-Ausgabe.
+
+Neue Varianten können einzeln mit getrennten Seeds für die Auswahl und das Spiel ausgeführt werden. Die Regressionsauswertung liefert Hinweise für weitere Exploration und Sample Extensions. Sie startet keine zusätzlichen Partien automatisch. Qualitative Erwartungen und Nutzerfreigaben bleiben fachliche Entscheidungen.
+
+Der kombinierte CSV-Bericht markiert geringe Nutzung oder grosse Unterschiede zwischen Drawn und Played als `situationality_review=Review`, sofern genügend Beobachtungen vorliegen. Die einfachen Grenzen dienen der Vorauswahl. Eine fachliche Prüfung der Karte entscheidet über High Situationality. `Unassessed` bedeutet, dass keine solche Vorauswahl ausgelöst wurde.
