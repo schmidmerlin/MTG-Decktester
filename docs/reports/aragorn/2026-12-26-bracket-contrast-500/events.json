@@ -1,0 +1,32 @@
+{
+  "B3": {
+    "early:pilot_loss_removal": 157,
+    "early:opponent_removal_to_pilot": 157,
+    "later:pilot_loss_removal": 512,
+    "later:opponent_removal_to_pilot": 512,
+    "later:opponent_removal_to_other": 312,
+    "later:pilot_loss_combat": 844,
+    "early:opponent_removal_to_other": 65,
+    "later:pilot_loss_enemy_wipe": 717,
+    "later:opponent_wipe": 131,
+    "early:pilot_loss_enemy_wipe": 130,
+    "early:opponent_wipe": 47,
+    "early:pilot_loss_combat": 39
+  },
+  "B4": {
+    "early:pilot_loss_removal": 113,
+    "early:opponent_removal_to_pilot": 113,
+    "later:pilot_loss_removal": 158,
+    "later:opponent_removal_to_pilot": 158,
+    "early:opponent_removal_to_other": 63,
+    "later:pilot_loss_combat": 101,
+    "later:pilot_loss_enemy_wipe": 380,
+    "later:opponent_wipe": 47,
+    "later:pilot_loss_wipe": 36,
+    "later:opponent_removal_to_other": 35,
+    "early:pilot_loss_combat": 7,
+    "early:pilot_loss_enemy_wipe": 16,
+    "early:opponent_wipe": 6,
+    "early:pilot_loss_wipe": 4
+  }
+}
