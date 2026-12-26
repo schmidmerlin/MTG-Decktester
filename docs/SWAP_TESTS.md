@@ -19,7 +19,7 @@ Explorative Swaps erfassen breite Daten über Karten und Deckzusammensetzungen. 
 | 76–100+ | 10 |
 
 Nie mehr Karten tauschen als auf beiden Seiten verfügbar sind. Die tatsächlich verwendete Swapzahl vor dem Lauf festlegen und speichern. Bei Bedarf getrennt gekennzeichnete Versuchsreihen mit anderer Swapzahl durchführen. Länder bleiben in der freien Auswahl.
-- Jede Variante erhält eine eigene Liste und einen Hash. Gegner, Sitze, Seeds, Pilot und Engineversion dokumentieren. Zufallsauswahl und Spielzufall getrennt initialisieren. Zunächst 30–50 Partien pro Variante spielen und bei Bedarf in Blöcken ergänzen. Maximal 300 Partien pro Variante. Mehrere Varianten liefern gemeinsam Kartenbeobachtungen innerhalb derselben kompatiblen Kohorte.
+- Jede Variante erhält eine eigene Liste und einen Hash. Gegner, Sitze, Seeds, Pilot und Engineversion dokumentieren. Zufallsauswahl und Spielzufall getrennt initialisieren. Zunächst 30–50 Partien pro Variante spielen und bei Bedarf in Blöcken ergänzen. Maximal 300 Partien pro Variante. Mehrere Varianten desselben explorativen Durchlaufs liefern gemeinsam Kartenbeobachtungen innerhalb seiner Testbedingungen. Andere Durchläufe bleiben getrennt.
 - Alle Partien und ihre Deckzusammensetzung erfassen, auch Niederlagen, Remis, Limits und Fehler. Pro Karte mindestens 100 natürliche Zugriffe und 40 Zugriffe bis einschliesslich eigenem Zug 4 anstreben. Beobachtungen aus allen geeigneten Partien verwenden. Bei unzureichendem N weitere zufällige Varianten im gleichen Versuchsdesign prüfen. Grenzen offen ausweisen. Keine künstliche Gleichsetzung von gezogener und gespielter Karte.
 
 ## Wiederholung und Abdeckung
@@ -49,7 +49,7 @@ Erst nach Klassifikation und Nutzer-Overrides gezielte Belastungen prüfen. Beis
 
 Nach Klassifikation und gegebenenfalls Stresstests kann der Nutzer den Suchraum festlegen. Beispielweise dürfen im Maindeck nur Weak und Uncertain heraus und aus dem Sideboard nur Uncertain und Strong hinein. Die tatsächliche Auswahl folgt den wirksamen Tags inklusive Nutzer-Overrides. Andere Grenzen sind auf Nutzeranweisung möglich.
 
-Das explorative Verfahren mit zufälligen Mehrfachswaps und Abdeckungszählern kann innerhalb dieses Pools erneut laufen. Alle geeigneten alten und neuen Beobachtungen berücksichtigen, soweit die Kohorten kompatibel sind. Auswahlbedingungen und Version festhalten. Einstufungen erneut berechnen. Strong kann zu Uncertain und Uncertain zu Weak wechseln. Frühere Tags und Messwerte bleiben nachvollziehbar. Nutzer-Overrides werden nur durch den Nutzer geändert.
+Das explorative Verfahren mit zufälligen Mehrfachswaps und Abdeckungszählern kann innerhalb dieses Pools erneut laufen. Nur Beobachtungen des aktuellen Durchlaufs für dessen Bericht und Klassifikation verwenden. Frühere Durchläufe separat zugänglich halten. Eine Zusammenführung ist ausschliesslich als ausdrücklich beauftragte Sample Extension zulässig. Auswahlbedingungen und Version festhalten. Einstufungen erneut berechnen. Strong kann zu Uncertain und Uncertain zu Weak wechseln. Frühere Tags und Messwerte bleiben nachvollziehbar. Nutzer-Overrides werden nur durch den Nutzer geändert.
 
 ## 5. Einschränkende Swaps
 
@@ -63,3 +63,9 @@ Das explorative Verfahren mit zufälligen Mehrfachswaps und Abdeckungszählern k
 REPORTING.md gilt in beiden Phasen. Vollständige gemeinsame Kartenliste zuerst, sortierbar und mit den dort definierten Farben für bestehende und neue Karten. Drawn-, Played- und T4-WR samt N und Rangsumme, Overall separat, Tutorzugriff separat. Fehlende Werte leer lassen. OUT nur mit Begründung und Ergebnisreferenz. Zusätzlich die drei Tabellen nach Land-, Ramp- und Kreaturenanzahl sowie Variantenübersicht mit Deck-WR und N ausgeben. Unterschiedliche Engine- oder Gegnerkonfigurationen nicht zusammenrechnen.
 
 Python übernimmt Zufallsauswahl, Zählung und Berichte. ChatGPT konzentriert sich auf neue Regeln, auffällige Situationen und Interpretation. Bestehende Daten vor neuen Läufen prüfen. Keine vollständigen Rohlogs in den Chat laden. Zusätzliche Logik nur entwickeln, wenn sie für die Auswertung nötig ist.
+
+## Sample Extension
+
+Eine Sample Extension erweitert auf ausdrückliche Nutzeranweisung die Stichprobe eines benannten früheren Durchlaufs. Sie ist die einzige Ausnahme von der getrennten Auswertung. Dieselbe Deckliste beziehungsweise dasselbe dokumentierte Swap-Auswahlverfahren, Pilot, Kartenregeln, Engine, Gegnerprofile und Gewichte, Sitzverteilung, Szenario, Messdefinitionen und Abbruchregeln müssen übereinstimmen. Neue, bisher nicht verwendete Seeds nutzen. Bei abweichenden Bedingungen einen neuen Durchlauf starten.
+
+Quelllauf, zusätzliche Partien und zusammengeführte N getrennt ausweisen. Jede Partie nur einmal zählen. Die Erweiterung kann das Ziel von 300 Partien pro Variante auf ausdrücklichen Auftrag überschreiten. Alle anderen neuen Läufe bleiben getrennt, auch bei gleicher Kartenliste. Bestehende Karten erhalten in jedem Bericht ihre eigenen Messwerte und N aus genau diesem Durchlauf.
