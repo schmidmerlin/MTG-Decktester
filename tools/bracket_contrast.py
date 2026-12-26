@@ -1,0 +1,183 @@
+"""Build a single-table Bracket Contrast report from compatible per-game JSONL."""
+import argparse
+import csv
+import html
+import hashlib
+import json
+import math
+from collections import Counter
+from pathlib import Path
+
+METRICS = ("drawn", "played", "t4")
+
+
+def wilson(w, n):
+    if not n:
+        return None, None
+    z = 1.96
+    p = w / n
+    d = 1 + z*z/n
+    mid = (p + z*z/(2*n))/d
+    half = z*math.sqrt(p*(1-p)/n + z*z/(4*n*n))/d
+    return 100*(mid-half), 100*(mid+half)
+
+
+def read(path):
+    outcomes, stats, seen, conditions = Counter(), {}, set(), None
+    for line in path.read_text(encoding="utf8").splitlines():
+        if not line.strip():
+            continue
+        g = json.loads(line)
+        if g["seed"] in seen:
+            raise ValueError("Duplicate seed")
+        seen.add(g["seed"])
+        outcomes[g["outcome"]] += 1
+        meta = g.get("swap_log")
+        if meta:
+            if conditions is None:
+                conditions = meta["conditions"]
+                names = set(meta["deck_slots"])
+            if conditions != meta["conditions"] or names != set(meta["deck_slots"]):
+                raise ValueError("Mixed conditions or deck variants")
+        if g["outcome"] not in ("win", "loss", "draw"):
+            continue
+        if not meta or set(g["records"]) != names:
+            raise ValueError("Missing card records")
+        win = int(g["outcome"] == "win")
+        for name, rec in g["records"].items():
+            row = stats.setdefault(name, {m: [0, 0] for m in METRICS})
+            a = rec["access"]
+            natural = bool(a and (a[1] in ("opening", "turn") or str(a[1]).startswith("engine:")))
+            for m, used in (("drawn", natural), ("played", rec["played"] is not None),
+                            ("t4", natural and a[0] <= 4)):
+                if used:
+                    row[m][0] += 1
+                    row[m][1] += win
+    if conditions is None:
+        raise ValueError("No valid metadata")
+    valid = sum(outcomes[k] for k in ("win", "loss", "draw"))
+    if not valid:
+        raise ValueError("No valid games")
+    return dict(conditions=conditions, outcomes=dict(outcomes), valid=valid,
+                base=100*outcomes["win"]/valid, stats=stats, seeds=seen)
+
+
+def contrast(a, b):
+    if a["conditions"]["deck_sha256"] != b["conditions"]["deck_sha256"]:
+        raise ValueError("Different decks")
+    if set(a["stats"]) != set(b["stats"]):
+        raise ValueError("Different card sets")
+    rows = []
+    for name in sorted(a["stats"]):
+        row = {"card": name}
+        for m in METRICS:
+            effects = []
+            for label, group in (("b3", a), ("b4", b)):
+                n, w = group["stats"][name][m]
+                wr = 100*w/n if n else None
+                lo, hi = wilson(w, n)
+                effect = wr-group["base"] if wr is not None else None
+                row.update({f"{m}_{label}_{k}": v for k, v in
+                            dict(n=n, wins=w, wr=wr, ci_low=lo, ci_high=hi, effect=effect).items()})
+                effects.append(effect if n >= 20 else None)
+            row[m+"_abs"] = sum(abs(x) for x in effects) if all(x is not None for x in effects) else None
+        row["coverage_target_met"] = all(group["stats"][name]["drawn"][0] >= 100 and
+                                        group["stats"][name]["t4"][0] >= 40 for group in (a, b))
+        rows.append(row)
+    for m in METRICS:
+        ordered = sorted((r for r in rows if r[m+"_abs"] is not None),
+                         key=lambda r: -r[m+"_abs"])
+        previous = None
+        for i, row in enumerate(ordered, 1):
+            value = round(row[m+"_abs"], 10)
+            if value != previous:
+                rank = i
+                previous = value
+            row[m+"_rank"] = rank
+    for row in rows:
+        ranks = [row.get(m+"_rank") for m in METRICS]
+        row["rank_sum"] = sum(ranks) if all(ranks) else None
+    return sorted(rows, key=lambda r: (r["rank_sum"] is None, r["rank_sum"] or 0, r["card"]))
+
+
+def render(rows, a, b):
+    esc = lambda x: html.escape(str(x), quote=True)
+    cols = [("rank_sum", "Rank Sum"), ("card", "Card")]
+    for m, label in zip(METRICS, ("Drawn", "Played", "T4")):
+        cols.extend([(m+"_b3_effect", label+" B3"), (m+"_b4_effect", label+" B4"),
+                     (m+"_abs", label+" Abs.")])
+    heads = "".join("<th><button>"+esc(label)+" ↕</button></th>" for _, label in cols)
+    body = []
+    for row in rows:
+        cells = []
+        for key, _ in cols:
+            v = row.get(key)
+            if v is None:
+                cells.append("<td data-empty='1'></td>")
+            else:
+                label = (f"{v:+.2f}" if key.endswith("_effect") else
+                         f"{v:.2f}" if key.endswith("_abs") else str(v))
+                cells.append("<td data-value='"+esc(v)+"'>"+esc(label)+"</td>")
+        body.append("<tr>"+"".join(cells)+"</tr>")
+    return """<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bracket Contrast</title><style>
+body{font:15px system-ui;margin:24px;color:#202124}table{border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{border:1px solid #ccd0d5;padding:6px 9px;white-space:nowrap;text-align:right}
+th{background:#eee;position:sticky;top:0}button{border:0;background:transparent;cursor:pointer;font:inherit;font-weight:600}
+.scroll{overflow:auto;max-height:75vh}</style><h1>Bracket Contrast</h1>""" + (
+        f"<p>B3 {a['base']:.1f}% (N={a['valid']}) · B4 {b['base']:.1f}% (N={b['valid']})</p>"
+        "<p>Effects in percentage points relative to the bracket deck WR. Abs. = |B3| + |B4|. "
+        "Rank Sum adds the three descending absolute-effect ranks. Lower is better.</p>"
+        "<p>Exploratory ranks require N ≥ 20 per metric and bracket. "
+        "Small samples and multiple comparisons limit interpretation. "
+        "Large absolute effects can have the same sign in both brackets.</p>"
+        "<div class='scroll'><table><thead><tr>"+heads+"</tr></thead><tbody>"+"".join(body)+
+        """</tbody></table></div><script>
+let last=0, asc=true;
+document.querySelectorAll('th button').forEach((btn,i)=>btn.onclick=()=>{
+ asc=last===i?!asc:true;last=i;
+ const body=document.querySelector('tbody');
+ const rows=Array.from(body.rows);
+ rows.sort((a,b)=>{
+  const x=a.cells[i],y=b.cells[i];
+  if(x.dataset.empty||y.dataset.empty)return x.dataset.empty===y.dataset.empty?0:x.dataset.empty?1:-1;
+  const u=x.dataset.value,v=y.dataset.value;
+  const d=i===1?u.localeCompare(v):Number(u)-Number(v);
+  return asc?d:-d;
+ });
+ rows.forEach(r=>body.appendChild(r));
+});
+</script></html>""")
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--b3", required=True, type=Path)
+    p.add_argument("--b4", required=True, type=Path)
+    p.add_argument("--out", required=True, type=Path)
+    p.add_argument("--b3-adapter", type=Path,
+                   help="Verify a B3 adapter fingerprint derived from the shared B4 code")
+    args = p.parse_args()
+    a, b = read(args.b3), read(args.b4)
+    if a["conditions"]["bracket"] != "B3" or b["conditions"]["bracket"] != "B4":
+        raise ValueError("Expected B3 and B4")
+    expected = b["conditions"]["code_sha256"]
+    if args.b3_adapter:
+        expected = hashlib.sha256((expected + args.b3_adapter.read_text(encoding="utf8")).encode()).hexdigest()
+    if a["conditions"]["code_sha256"] != expected:
+        raise ValueError("Incompatible engine fingerprints")
+    rows = contrast(a, b)
+    args.out.mkdir(parents=True, exist_ok=False)
+    (args.out/"report.html").write_text(render(rows, a, b), encoding="utf8")
+    info = {label: {k: v for k, v in group.items() if k not in ("stats", "seeds")}
+            for label, group in (("B3", a), ("B4", b))}
+    info["shared_seeds"] = len(a["seeds"] & b["seeds"])
+    (args.out/"summary.json").write_text(json.dumps(dict(runs=info, cards=rows), indent=2), encoding="utf8")
+    fields = sorted({k for row in rows for k in row})
+    with (args.out/"cards.csv").open("w", newline="", encoding="utf8") as f:
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(rows)
+
+if __name__ == "__main__":
+    main()

@@ -48,6 +48,18 @@ old_pull = Four.pull
 old_legal = Four.legal
 old_damage = bridge.Hero.damage
 old_push = Four.push
+old_factors = bridge.Hero.factors
+
+
+def factors(g, permanent, output):
+    # Yavimaya grants Cradle a separate green mana ability even on an empty board.
+    if permanent["n"] == "Gaea's Cradle" and not g.creatures() and g.has("Yavimaya, Cradle of Growth"):
+        from collections import Counter
+        return [Counter() for _ in output]
+    return old_factors(g, permanent, output)
+
+
+bridge.Hero.factors = factors
 
 
 def sacrifices(g):
