@@ -92,3 +92,7 @@ Nach jedem Bericht eine kurze Auswahl sinnvoller nächster Schritte mit den defi
 | Review Proposed Swaps | Austauschvorschläge liegen zur Entscheidung Approved oder Rejected vor |
 
 Nur aktuell sinnvolle Optionen anbieten, üblicherweise zwei bis drei. Bei fehlender Datenbasis die offene Information nennen. Gründe für die Empfehlung und erwarteten Aufwand anhand von N, Unsicherheit und verfügbaren Daten knapp anzeigen. Die Empfehlung ändert keine Tags und genehmigt keine Kartenwechsel. Der Nutzer kann jederzeit andere Schritte und Flags wählen.
+
+## Qualitative Plausibilitätsprüfung
+
+Vor jeder Next Step Recommendation für auffällige Karten die erwartete Wirkung anhand von Kartentext, Deckplan und typischen Einsatzbedingungen in einem kurzen Satz formulieren. Diese Erwartung unabhängig von den Messergebnissen bilden. Anschliessend Drawn WR, Played WR und T4 WR samt jeweiligem N gemeinsam mit der Erwartung vergleichen. Fehlende oder kleine Stichproben und situative Einsatzbedingungen berücksichtigen. Abweichungen kurz benennen und für die Empfehlung nutzen. Hohe Played WR kann beispielsweise die Auswahl günstiger Spielsituationen widerspiegeln. Keine Kartenwirkung allein aus den drei WRs ableiten.
