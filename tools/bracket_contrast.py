@@ -126,6 +126,14 @@ def rank_rows(rows):
     return sorted(rows, key=lambda r: (r["rank_sum"] is None, r["rank_sum"] or 0, r["card"]))
 
 
+def effect_colour(value):
+    """Diverging colour scale, symmetric about zero; saturate at ±3 SD."""
+    strength = min(abs(value) / 3, 1)
+    target = (145, 208, 157) if value > 0 else (239, 151, 151)
+    rgb = tuple(round(255 + (channel - 255) * strength) for channel in target)
+    return "#%02x%02x%02x" % rgb
+
+
 def render(rows, a, b):
     esc = lambda x: html.escape(str(x), quote=True)
     cols = [("rank_sum", "Rank Sum"), ("card", "Card")]
@@ -143,7 +151,8 @@ def render(rows, a, b):
             else:
                 label = (f"{v:+.2f}" if key.endswith("_standardized") else
                          f"{v:.2f}" if key.endswith("_abs") else str(v))
-                cells.append("<td data-value='"+esc(v)+"'>"+esc(label)+"</td>")
+                style = (" style='background-color:"+effect_colour(v)+"'" if key.endswith("_standardized") else "")
+                cells.append("<td data-value='"+esc(v)+"'"+style+">"+esc(label)+"</td>")
         body.append("<tr>"+"".join(cells)+"</tr>")
     return """<!doctype html><html lang="en"><meta charset="utf-8">
 <title>Bracket Contrast</title><style>html{-webkit-text-size-adjust:none;text-size-adjust:none}
@@ -158,6 +167,9 @@ th{background:#eee;position:sticky;top:0}button{border:0;background:transparent;
         "<p>Standardized effect = (card WR − bracket deck WR) / SD of eligible card effects in that bracket and metric. "
         "Abs. = |B3 std. − B4 std.|. "
         "Rank Sum adds the three descending absolute-effect ranks. Lower is better.</p>"
+        "<p class='legend'>Standardized effects: <span style='background:#ef9797'>−3 or less</span> · "
+        "<span style='background:#fff'>0</span> · <span style='background:#91d09d'>+3 or more</span>. "
+        "Red = negative, green = positive. Abs. is uncoloured.</p>"
         "<p>Exploratory ranks require N ≥ 20 per metric and bracket. "
         "Small samples and multiple comparisons limit interpretation. "
         "The contrast measures differences in standardized effects, including sign reversals.</p>"

@@ -41,3 +41,7 @@ Vor einer Empfehlung auffällige Karten kurz anhand ihrer Funktion plausibilisie
 ## Verwendung der Skalen
 
 Die Standardisierung gilt für Bracket Contrast. Relative Winrates können die Deckbewertung ergänzen. Bei Swaps bleibt die tatsächliche Änderung der Deck-WR das primäre Ergebnis. Konfidenzintervalle und Stichprobengrössen werden separat beurteilt.
+
+## Farbdarstellung
+
+Die standardisierten B3-/B4-Effekte erhalten eine symmetrische Rot-Weiss-Grün-Skala. Null ist weiss, negative Werte rot und positive grün. Die Farbe erreicht bei −3 beziehungsweise +3 ihre maximale Stärke. Zahlen bleiben unverändert. Fehlende Werte bleiben leer und ungefärbt. Abs. und Rank Sum erhalten keine Vorzeichenfarbe.
