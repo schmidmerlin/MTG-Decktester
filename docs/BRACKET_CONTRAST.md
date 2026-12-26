@@ -15,11 +15,11 @@ Für Drawn, Played und T4 getrennt berechnen. Die Definitionen der drei Kennzahl
 - B3 Effect (pp) = Karten-WR in B3 minus Deck-WR in B3.
 - B4 Effect (pp) = Karten-WR in B4 minus Deck-WR in B4.
 - Standardized Effect = Effect in pp geteilt durch die Standardabweichung der Karteneffekte desselben Brackets und derselben Kennzahl.
-- Abs. Effect = |B3 Standardized Effect| + |B4 Standardized Effect|.
+- Abs. Effect = |B3 Standardized Effect − B4 Standardized Effect|.
 
 Die Stichproben-Standardabweichung wird je Kennzahl auf der gemeinsamen Kartenmenge mit mindestens 20 Beobachtungen in beiden Brackets berechnet. Sie wird um den Mittelwert der Effekte geschätzt. Der einzelne Effekt wird für die Standardisierung nicht zusätzlich um diesen Mittelwert zentriert. So bleibt die Deck-WR der Nullpunkt. Bei weniger als zwei geeigneten Karten oder Streuung null bleibt der standardisierte Effekt leer. Rohwerte in Prozentpunkten und die verwendeten Skalen in CSV/JSON speichern.
 
-Die Summe verwendet ausschliesslich standardisierte Effekte. Sie misst die gesamte standardisierte Abweichung von den beiden Baselines. Sie misst allein keine Bracket-Sensitivität. Für die Interpretation die Vorzeichen und Stichproben beachten. Die Werte sind beobachtete Zusammenhänge und keine isolierten kausalen Karteneffekte. Standardisierung ersetzt keine Unsicherheitsprüfung.
+Der absolute Unterschied misst die Veränderung zwischen den standardisierten Effekten. Gleiche Effekte ergeben null, auch bei hohen Werten. Vorzeichenwechsel erhöhen den Unterschied. Da jedes Bracket separat skaliert wird, beschreibt der Wert relative Unterschiede innerhalb der jeweiligen Verteilung. Die Werte sind beobachtete Zusammenhänge und keine isolierten kausalen Karteneffekte. Standardisierung ersetzt keine Unsicherheitsprüfung.
 
 ## Rangsumme
 
@@ -34,9 +34,9 @@ Eine gemeinsame sortierbare Tabelle für alle Karten verwenden. Keine separaten 
 | Rank Sum | Card | Drawn B3 Effect | Drawn B4 Effect | Drawn Abs. Effect | Played B3 Effect | Played B4 Effect | Played Abs. Effect | T4 B3 Effect | T4 B4 Effect | T4 Abs. Effect |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-Alle Spalten auf- und absteigend sortierbar machen. Standard ist Rank Sum aufsteigend, fehlende Werte zuletzt. WR, N, Siege, 95%-Wilson-Intervalle, Einzelränge und Deck-WR je Bracket bleiben in CSV/JSON und bei Bedarf im Detailbereich verfügbar. Die Haupttabelle zeigt standardisierte B3-/B4-Effekte und deren absolute Summe je Kennzahl. Die absoluten WR und N nicht als eigene Spalten der Haupttabelle anzeigen. Deck-WR und Anzahl gültiger Partien je Bracket im Berichtskopf nennen. Engine-Version, Seeds, Profile und Testbedingungen dokumentieren. Inkompatible Kohorten nicht zusammenrechnen.
+Alle Spalten auf- und absteigend sortierbar machen. Standard ist Rank Sum aufsteigend, fehlende Werte zuletzt. WR, N, Siege, 95%-Wilson-Intervalle, Einzelränge und Deck-WR je Bracket bleiben in CSV/JSON und bei Bedarf im Detailbereich verfügbar. Die Haupttabelle zeigt standardisierte B3-/B4-Effekte und deren absoluten Unterschied je Kennzahl. Die absoluten WR und N nicht als eigene Spalten der Haupttabelle anzeigen. Deck-WR und Anzahl gültiger Partien je Bracket im Berichtskopf nennen. Engine-Version, Seeds, Profile und Testbedingungen dokumentieren. Inkompatible Kohorten nicht zusammenrechnen.
 
-Vor einer Empfehlung auffällige Karten kurz anhand ihrer Funktion plausibilisieren. Hohe absolute Effekte können auch durch kleine Stichproben oder allgemeine Deckstärke entstehen. Auffällige Karten als Kandidatinnen für weitere Prüfung nennen. Nutzer-Overrides bleiben erhalten.
+Vor einer Empfehlung auffällige Karten kurz anhand ihrer Funktion plausibilisieren. Hohe Kontraste können auch durch kleine Stichproben entstehen. Auffällige Karten als Kandidatinnen für weitere Prüfung nennen. Nutzer-Overrides bleiben erhalten.
 
 ## Verwendung der Skalen
 

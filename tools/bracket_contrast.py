@@ -100,11 +100,17 @@ def contrast(a, b):
                 standardized = effect / scale if n >= 20 and scale and effect is not None else None
                 row[f"{m}_{label}_standardized"] = standardized
                 effects.append(standardized)
-            row[m+"_abs"] = sum(abs(x) for x in effects) if all(x is not None for x in effects) else None
+            row[m+"_abs"] = abs(effects[0] - effects[1]) if all(x is not None for x in effects) else None
         row["coverage_target_met"] = all(group["stats"][name]["drawn"][0] >= 100 and
                                         group["stats"][name]["t4"][0] >= 40 for group in (a, b))
         rows.append(row)
+    return rank_rows(rows)
+
+
+def rank_rows(rows):
     for m in METRICS:
+        for row in rows:
+            row.pop(m+"_rank", None)
         ordered = sorted((r for r in rows if r[m+"_abs"] is not None),
                          key=lambda r: -r[m+"_abs"])
         previous = None
@@ -150,11 +156,11 @@ th{background:#eee;position:sticky;top:0}button{border:0;background:transparent;
 .scroll{overflow:visible;max-height:none;width:max-content;min-width:100%}</style><h1>Bracket Contrast</h1>""" + (
         f"<p>B3 {a['base']:.1f}% (N={a['valid']}) · B4 {b['base']:.1f}% (N={b['valid']})</p>"
         "<p>Standardized effect = (card WR − bracket deck WR) / SD of eligible card effects in that bracket and metric. "
-        "Abs. = |B3 std.| + |B4 std.|. "
+        "Abs. = |B3 std. − B4 std.|. "
         "Rank Sum adds the three descending absolute-effect ranks. Lower is better.</p>"
         "<p>Exploratory ranks require N ≥ 20 per metric and bracket. "
         "Small samples and multiple comparisons limit interpretation. "
-        "Large absolute effects can have the same sign in both brackets.</p>"
+        "The contrast measures differences in standardized effects, including sign reversals.</p>"
         "<div class='scroll'><table><thead><tr>"+heads+"</tr></thead><tbody>"+"".join(body)+
         """</tbody></table></div><script>
 let last=0, asc=true;
@@ -196,7 +202,7 @@ def main():
             for label, group in (("B3", a), ("B4", b))}
     info["shared_seeds"] = len(a["seeds"] & b["seeds"])
     info["effect_scales"] = effect_scales(a, b)
-    info["method"] = "standardized-effect-sum-v1"
+    info["method"] = "standardized-effect-difference-v2"
     (args.out/"summary.json").write_text(json.dumps(dict(runs=info, cards=rows), indent=2), encoding="utf8")
     fields = sorted({k for row in rows for k in row})
     with (args.out/"cards.csv").open("w", newline="", encoding="utf8") as f:

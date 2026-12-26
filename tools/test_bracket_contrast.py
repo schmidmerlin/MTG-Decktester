@@ -8,12 +8,17 @@ def group(wins):
 
 
 class ContrastTests(unittest.TestCase):
-    def test_sum_uses_standardized_effects(self):
+    def test_difference_uses_standardized_effects(self):
         a, b = group({"A": 60, "B": 40}), group({"A": 70, "B": 30})
         rows = {r["card"]: r for r in contrast(a, b)}
-        self.assertAlmostEqual(rows["A"]["drawn_abs"], 2 ** .5)
+        self.assertAlmostEqual(rows["A"]["drawn_abs"], 0.0)
         self.assertEqual(rows["A"]["rank_sum"], rows["B"]["rank_sum"])
         self.assertEqual(effect_scales(a, b)["drawn"]["b3"]["cards"], 2)
+
+    def test_reversal_has_large_contrast(self):
+        a, b = group({"A": 60, "B": 40}), group({"A": 40, "B": 60})
+        rows = {r["card"]: r for r in contrast(a, b)}
+        self.assertAlmostEqual(rows["A"]["drawn_abs"], 2 ** .5)
 
     def test_zero_scale_is_missing(self):
         a = group({"A": 50, "B": 50})
