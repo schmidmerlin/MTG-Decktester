@@ -1,0 +1,11 @@
+{
+  "purpose": "Technical smoke test of the Lab reporting pipeline, not a real Commander deck evaluation",
+  "deck": "projects/lab-probe/tests/probe.json",
+  "bracket": "B3",
+  "scenario": "reference",
+  "mix": "balanced",
+  "seed": 73100,
+  "games": 16,
+  "python_hash_seed": 0,
+  "bootstrap": 20
+}

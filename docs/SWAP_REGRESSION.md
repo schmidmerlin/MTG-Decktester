@@ -48,3 +48,11 @@ Der kombinierte CSV-Bericht markiert geringe Nutzung oder grosse Unterschiede zw
 ## Relative Schwellen
 
 Beispielhaft entsprechen 25 % einer Grund-WR von 60 % genau 15 Prozentpunkten. Bei 30 % Grund-WR sind es 7,5 Prozentpunkte. Diese 25 % gelten derzeit für die Vorauswahl bei Situationality. Die Regressions- und Stressschwellen haben eigene relative Startwerte. Prozentpunkte bleiben als zusätzliche Anzeige erhalten. Eine Normierung über höchste und niedrigste Karten-WR wurde wegen Ausreissern und wechselnder Stichproben nicht gewählt. Die relative Grund-WR ist stabiler, sofern sie ausreichend genau geschätzt ist. Bei sehr niedriger oder unzuverlässiger Grund-WR relative Werte vorsichtig interpretieren.
+
+## Variantenplanung und Seeds
+
+`swap_batch.py` erzeugt auf Wunsch mehrere Varianten mit ausgeglichener Kartenabdeckung. Bei jedem Tausch werden unter den am seltensten ausgewählten zulässigen Slots zufällig Karten gewählt. Das ist eine ausgeglichene Zufallsauswahl mit Abhängigkeit zwischen Varianten. Die Auswahl wird in selection.json gespeichert. Für unabhängige Zufallsswaps bleibt swap_variants.py verfügbar.
+
+Jede Variante bleibt während ihrer Partien unverändert und wird mit ihrer Liste gespeichert. Für breite Exploration sind identische Spielseeds über alle Varianten optional. Sie erleichtern den Vergleich unter ähnlichen Bedingungen und können die Unsicherheit reduzieren, wenn die Zufallsabläufe vergleichbar bleiben. Für gezielte Einzelvergleiche sind gepaarte Seeds, Sitzpositionen und Gegner besonders sinnvoll. Auswahlseed und Spielseed getrennt halten. Neue unabhängige Seeds für eine Sample Extension verwenden.
+
+`run_report.py` erzeugt report.html, cards.csv und summary.json im angegebenen neuen Ordner. Mit `--baseline` lassen sich neue Karten einfärben. Mit `--regression` lassen sich die Tags derselben Kohorte ergänzen. Die Ablage je Deck steht in [projects/README.md](../projects/README.md).

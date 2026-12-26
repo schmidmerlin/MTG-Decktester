@@ -101,18 +101,86 @@ def report(paths):
                                  for n,v in groups.items()} for k,groups in counts.items()})
 
 
+def html_report(data):
+    esc = lambda value: html.escape(str(value), quote=True)
+    fields = ["card", "kind", "overall_wr", "overall_n", "drawn_wr", "drawn_n",
+              "played_wr", "played_n", "t4_wr", "t4_n", "rank_sum",
+              "drawn_rank", "played_rank", "t4_rank", "coverage_target_met", "situationality_review", "origin", "tag", "relative_effect"]
+    colors = {"land": "#e5e7eb", "ramp": "#d5ead6", "unit": "#fff1d6",
+              "counter": "#e7ddf3", "remove": "#e7ddf3",
+              "protect": "#e7ddf3", "wipe": "#e7ddf3"}
+    def cell(value):
+        if value is None: return ""
+        if isinstance(value, float): return f"{value:.2f}"
+        return esc(value)
+    header = "".join(f"<th><button type='button'>{esc(k)}</button></th>" for k in fields)
+    body = []
+    for row in data["cards"]:
+        color = colors.get(row["kind"], "#dce9f4")
+        if row.get("origin") == "new":
+            color = {"land":"#b8c0cc","ramp":"#93c59a","unit":"#e7c280",
+                     "counter":"#ba9fd5","remove":"#ba9fd5","protect":"#ba9fd5",
+                     "wipe":"#ba9fd5"}.get(row["kind"], "#9bbfdf")
+        body.append(f"<tr style='background:{color}'>" +
+                    "".join(f"<td>{cell(row.get(k))}</td>" for k in fields) + "</tr>")
+    counts = []
+    for kind, groups in data["composition"].items():
+        for n, values in sorted(groups.items()):
+            counts.append(f"<tr><td>{esc(kind)}</td><td>{n}</td><td>{values['n']}</td>"
+                          f"<td>{values['wr']:.2f}%</td></tr>")
+    return """<!doctype html><html lang="de"><meta charset="utf-8">
+<title>MTG Swap Report</title><style>
+body{font:15px system-ui,sans-serif;margin:24px;color:#202124}
+table{border-collapse:collapse;margin:12px 0}td,th{padding:6px 10px;border:1px solid #ccd0d5;text-align:left}
+th{background:#eee}button{cursor:pointer;border:0;background:transparent;font:inherit;font-weight:600}
+</style><h1>MTG Swap Report</h1>""" + (
+        f"<p>Kohorte {esc(data['cohort'])} · Deck-WR {data['base_wr']:.2f}%</p>"
+        f"<p>Partien {esc(data['outcomes'])}</p>"
+        f"<h2>Karten</h2><table id='cards'><thead><tr>{header}</tr></thead><tbody>"
+        + "".join(body) + "</tbody></table><h2>Deckzusammensetzung</h2>"
+        "<table><tr><th>Typ</th><th>Anzahl</th><th>N</th><th>WR</th></tr>"
+        + "".join(counts) + """</table><script>
+document.querySelectorAll('#cards th button').forEach((b,i)=>{
+ let asc=true;b.addEventListener('click',()=>{
+ const body=document.querySelector('#cards tbody');
+ const rows=Array.from(body.rows);
+ rows.sort((a,c)=>{let x=a.cells[i].textContent,y=c.cells[i].textContent;
+ if(x===''||y==='')return x===y?0:x===''?1:-1;
+ let d=!isNaN(Number(x))&&!isNaN(Number(y))?Number(x)-Number(y):x.localeCompare(y);
+ return asc?d:-d});rows.forEach(r=>body.appendChild(r));asc=!asc;
+ })});
+</script></html>""")
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("logs", nargs="+", type=Path)
     p.add_argument("--out", required=True, type=Path, help="New output directory")
+    p.add_argument("--baseline", type=Path, help="Reference Lab deck for origin colours")
+    p.add_argument("--regression", type=Path, help="Regression JSON for the same cohort")
     a = p.parse_args()
     data = report(a.logs)
+    if a.baseline:
+        from pilot import load
+        base = set(load(a.baseline))
+        for row in data["cards"]:
+            row["origin"] = "existing" if row["card"] in base else "new"
+    if a.regression:
+        reg = json.loads(a.regression.read_text(encoding="utf8"))
+        if reg["cohort"] != data["cohort"]:
+            raise ValueError("Regression cohort mismatch")
+        lookup = {c["card"]: c for c in reg["cards"]}
+        for row in data["cards"]:
+            c = lookup.get(row["card"], {})
+            row["tag"] = c.get("tag")
+            row["relative_effect"] = c.get("relative_effect")
     a.out.mkdir(exist_ok=False, parents=True)
+    (a.out/"report.html").write_text(html_report(data), encoding="utf8")
     (a.out/"summary.json").write_text(json.dumps(data, indent=2), encoding="utf8")
     fields = ["card", "kind"] + [m+"_"+v for m in ("overall","drawn","played","t4")
-                                for v in ("n","wins","wr")] + ["drawn_rank","played_rank","t4_rank","rank_sum","coverage_target_met","situationality_review"]
+                                for v in ("n","wins","wr")] + ["drawn_rank","played_rank","t4_rank","rank_sum","coverage_target_met","situationality_review","origin","tag","relative_effect"]
     with (a.out/"cards.csv").open("w", newline="", encoding="utf8") as f:
-        writer = csv.DictWriter(f, fieldnames=fields)
+        writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(data["cards"])
 

@@ -1,0 +1,14 @@
+{"commander":{"name":"Probe captain","kind":"unit","cost":4,"power":4,"tough":4,"traits":["flying"]},
+"cards":[
+{"name":"Land","kind":"land","count":37},
+{"name":"Rock","kind":"ramp","cost":2,"count":8},
+{"name":"Study","kind":"engine","cost":3,"count":4},
+{"name":"Draw two","kind":"draw","cost":3,"count":5},
+{"name":"Guard","kind":"unit","cost":2,"power":2,"tough":3,"count":10},
+{"name":"Raider","kind":"unit","cost":3,"power":3,"tough":2,"traits":["haste"],"count":9},
+{"name":"Flier","kind":"unit","cost":4,"power":4,"tough":4,"traits":["flying"],"count":6},
+{"name":"Giant","kind":"unit","cost":6,"power":7,"tough":7,"traits":["trample"],"count":5},
+{"name":"Counter","kind":"counter","cost":2,"count":5},
+{"name":"Removal","kind":"remove","cost":2,"count":5},
+{"name":"Shield","kind":"protect","cost":1,"count":3},
+{"name":"Reset","kind":"wipe","cost":5,"count":2}]}

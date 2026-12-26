@@ -1,0 +1,2424 @@
+{
+  "reference_win_probability": 0.3749999800036851,
+  "penalty": 4.0,
+  "converged": true,
+  "iterations": 9,
+  "distinct_designs": 16,
+  "cards": [
+    {
+      "card": "Counter#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Counter#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Counter#3",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Counter#4",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Counter#5",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Draw two#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Draw two#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Draw two#3",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Draw two#4",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Draw two#5",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Flier#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Flier#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Flier#3",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Flier#4",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Flier#5",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Flier#6",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Giant#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Giant#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Giant#3",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Giant#4",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Giant#5",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Guard#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Guard#10",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Guard#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Guard#3",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Guard#4",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Guard#5",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Guard#6",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Guard#7",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Guard#8",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Guard#9",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#10",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#11",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#12",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#13",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#14",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#15",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#16",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#17",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#18",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#19",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#20",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#21",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#22",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#23",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#24",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#25",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#26",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#27",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#28",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#29",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#3",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#30",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#31",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#32",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#33",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#34",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#35",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#36",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#37",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#4",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#5",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#6",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#7",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#8",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Land#9",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Probe captain#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Raider#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Raider#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Raider#3",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Raider#4",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Raider#5",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Raider#6",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Raider#7",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Raider#8",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Raider#9",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Removal#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Removal#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Removal#3",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Removal#4",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Removal#5",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Reset#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Reset#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Rock#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Rock#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Rock#3",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Rock#4",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Rock#5",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Rock#6",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Rock#7",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Rock#8",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Shield#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Shield#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Shield#3",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Study#1",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Study#2",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Study#3",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "card": "Study#4",
+      "reference_count": 1,
+      "games_present": 16,
+      "games_absent": 0,
+      "log_odds": 0.0,
+      "reference_delta_pp": 0.0,
+      "stability_interval_pp": [
+        0.0,
+        0.0
+      ],
+      "relative_effect": 0.0,
+      "relative_stability_interval": [
+        0.0,
+        0.0
+      ],
+      "tag": "Uncertain",
+      "tag_reason": "No variation in deck composition",
+      "composition_varies": false,
+      "penalty_sensitivity_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "next_step_options": [
+    "Repeated Exploratory Swaps"
+  ],
+  "bootstrap": {
+    "requested": 20,
+    "accepted": 20,
+    "seed_clusters": 16,
+    "seed": 1234
+  },
+  "threshold_pp": 0.9374999500092129,
+  "threshold_relative_to_base": 0.025,
+  "interpretation": "Exploratory penalized stability; not causal confidence intervals",
+  "cohort": "085fb9b2312de380f54bd98140fcfca448e0b3b19762b779acb3d4f82a8a91f0",
+  "games": 16,
+  "excluded": {}
+}
