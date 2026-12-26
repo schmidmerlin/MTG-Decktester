@@ -1,4 +1,5 @@
 import argparse,json,hashlib,itertools,random
+from dataclasses import asdict
 from collections import Counter
 from pathlib import Path
 import b3,b4,schedule
@@ -35,7 +36,16 @@ def game(bracket,cards,seed,pod=None,seat=0,limit=30):
   if t.winner is not None:break
  if t.winner is None:t.reason='technical_limit'
  status={None:'limit',-1:'draw',0:'win'}.get(t.winner,'loss')
+ config=asdict(cfg)
+ # Fingerprint code and configuration so incompatible runs cannot be pooled.
+ code_hash=hashlib.sha256()
+ for path in sorted(ROOT.glob('*.py')):
+  code_hash.update(path.name.encode());code_hash.update(path.read_bytes())
+ cohort_data=dict(bracket=bracket,config=config,code_sha256=code_hash.hexdigest(),schema=1)
+ cohort=hashlib.sha256(json.dumps(cohort_data,sort_keys=True).encode()).hexdigest()
+ pod=[p.archetype for p in t.players[1:]]
  return dict(t.summary(),version='Lab-0.4',bracket=bracket,seat=seat,outcome=status,mulligans=t.mulls,
+             swap_log=dict(schema=1,cohort=cohort,conditions=cohort_data,deck_slots=list(cards),card_specs=cards,pod=pod),
              events=t.log,records=trace(cards,t.log),card_evaluation_ready=False)
 def main():
  a=argparse.ArgumentParser()
