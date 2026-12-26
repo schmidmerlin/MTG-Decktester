@@ -31,7 +31,7 @@ Der Bericht enthält mögliche nächste Schritte. Vor einer Entscheidung die dre
 
 ## Stress Impact Report
 
-`stress_report.py --reference ref.jsonl --stress stress.jsonl --out stress_report.json` vergleicht die Differenz zwischen Drawn WR und WR ohne natürlichen Zugriff in beiden Szenarien. Nur Karten mit ausreichender Abdeckung und auffälliger Veränderung erscheinen. Mit `--minimum` lässt sich die Mindestzahl pro Gruppe einstellen. Die praktische Stressschwelle beträgt 5 % der beobachteten Referenz-WR. Die Vorauswahl berücksichtigt zusätzlich den geschätzten Standardfehler. Die Ausgabe ist eine Vorauswahl für die Prüfung, ohne Kausalnachweis. Bei gepaarten Seeds oder vielen Karten sind die einfachen Fehlergrenzen nur orientierend.
+`stress_report.py --reference ref.jsonl --stress stress.jsonl --out stress_report.json` vergleicht die Differenz zwischen Drawn WR und WR ohne natürlichen Zugriff in beiden Szenarien. Nur Karten mit ausreichender Abdeckung und auffälliger Veränderung erscheinen. Mit `--minimum` lässt sich die Mindestzahl pro Gruppe einstellen. Die praktische Stressschwelle beträgt 5 % der beobachteten Referenz-WR. Die Vorauswahl berücksichtigt zusätzlich den geschätzten Standardfehler. Die Ausgabe ist eine Vorauswahl für die Prüfung, ohne Kausalnachweis. Für Definition, Einschränkungen und Szenarien gilt [STRESS_TESTS.md](STRESS_TESTS.md). Bei gepaarten Seeds oder vielen Karten sind die einfachen Fehlergrenzen nur orientierend.
 
 Mit `run.py --scenario NAME` Szenarien kennzeichnen. B3 unterstützt `--mix balanced` und `--mix control_heavy`. Mit `--pod` lässt sich eine feste Gegnerzusammensetzung prüfen. Ein Szenarioname allein verändert die Belastung nicht. Für einen sauberen Vergleich Deckzusammensetzung, Pilot, Sitzverteilung und Bedingungen kontrollieren.
 
@@ -56,3 +56,5 @@ Beispielhaft entsprechen 25 % einer Grund-WR von 60 % genau 15 Prozentpunkten. B
 Jede Variante bleibt während ihrer Partien unverändert und wird mit ihrer Liste gespeichert. Für breite Exploration sind identische Spielseeds über alle Varianten optional. Sie erleichtern den Vergleich unter ähnlichen Bedingungen und können die Unsicherheit reduzieren, wenn die Zufallsabläufe vergleichbar bleiben. Für gezielte Einzelvergleiche sind gepaarte Seeds, Sitzpositionen und Gegner besonders sinnvoll. Auswahlseed und Spielseed getrennt halten. Neue unabhängige Seeds für eine Sample Extension verwenden.
 
 `run_report.py` erzeugt report.html, cards.csv und summary.json im angegebenen neuen Ordner. Mit `--baseline` lassen sich neue Karten einfärben. Mit `--regression` lassen sich die Tags derselben Kohorte ergänzen. Die Ablage je Deck steht in [projects/README.md](../projects/README.md).
+
+Die relativen Schwellen hier gehören zur Swap-Klassifikation und zur Stress-Vorauswahl. Für Bracket Contrast gilt separat die Standardisierung und der absolute Unterschied aus [BRACKET_CONTRAST.md](BRACKET_CONTRAST.md).

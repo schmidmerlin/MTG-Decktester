@@ -37,13 +37,15 @@ Bei einer WR um 50 % beträgt die ungefähre 95%-Fehlerspanne bei unabhängigen 
 
 ## Card Classification
 
-Nach Exploratory Swaps alle Karten klassifizieren, einschliesslich neuer Testboard-Karten. Die kombinierte Liste zeigt die ursprüngliche Einstufung, Unsicherheit und allfällige manuelle Overrides. Die drei automatischen Tags heissen `Weak`, `Uncertain` und `Strong`. Ausreichende Beobachtungen und Unsicherheit der Unterschiede berücksichtigen. Bei unklarer Evidenz `Uncertain` verwenden. Keine feste Zahl schwacher Karten erzwingen.
+Nach Exploratory Swaps alle Karten klassifizieren, einschliesslich neuer Testboard-Karten. Jede Karte anhand ihres Textes und Deckplans auf die Funktionen `Interaction`, `Protection` und `Removal` prüfen. Mehrere passende Funktionstags sind möglich. `High Situationality` bei fachlich bestätigter Situationsabhängigkeit ergänzen, nicht allein aus einer WR-Differenz ableiten. Die kombinierte Liste zeigt die ursprüngliche Einstufung, Unsicherheit und allfällige manuelle Overrides. Die drei automatischen Tags heissen `Weak`, `Uncertain` und `Strong`. Ausreichende Beobachtungen und Unsicherheit der Unterschiede berücksichtigen. Bei unklarer Evidenz `Uncertain` verwenden. Keine feste Zahl schwacher Karten erzwingen.
 
 Der Nutzer kann anschliessend einzelne Karten mit `Protected` vor dem Entfernen schützen oder mit `Strong` als strategisch wichtig markieren, etwa eine situative Lieblingskarte. Originaltag, Override und Begründung bleiben sichtbar. Ein Override verändert keine gemessene WR. `Protected` verhindert Out-Swaps, bis der Nutzer den Schutz aufhebt. `Strong` wird bei der Auswahl berücksichtigt. Der Nutzer kann jederzeit sämtliche Flags überschreiben, ändern oder zurücksetzen, einschliesslich Stress- und späterer Einstufungen. Overrides gelten für die aktuelle Deckversion und werden nicht still auf andere Decks übertragen.
 
 ## Stress Tests
 
-Gezielte Belastungen können jederzeit auf Nutzeranweisung geprüft werden, auch während Exploratory Swaps oder 2. Die bisherige Klassifikation ist keine Voraussetzung. Beispielsweise untersuchen, ob vermeintlich schwaches Removal unter erhöhtem Combodruck tatsächlich Combos stoppt. Auch Protection und Interaction unter passenden Belastungen prüfen. Referenz und Stressszenarien getrennt ausweisen. Einsatzgelegenheiten, verfügbare passende Antworten, Nutzung und Erfolg erfassen, soweit unterstützt. Keine WR verschiedener Druckbedingungen ungekennzeichnet zusammenführen. Neue Befunde können eine erneute Einstufung begründen. Nutzer-Overrides bleiben bestehen, bis sie geändert werden.
+Ein Stress Test Request ist in jeder Phase möglich. Die Belastung und eine unveränderte Referenz vorab definieren. Die drei Kartenfunktionen Interaction, Protection und Removal getrennt prüfen, wenn die Belastung sie unterschiedlich betrifft. Ein Stress Impact Report zeigt nur auffällige Karten beim natürlichen Ziehen, positiv oder negativ. Die vollständigen Messwerte bleiben gespeichert. Weitere Definitionen und offene Entscheidungen stehen in [STRESS_TESTS.md](STRESS_TESTS.md).
+
+Bracket Contrast ist ein eigener Zusatztest für dieselbe Grundliste in zwei Brackets. Sein Abs. Effect ist |B3 std. − B4 std.| je Drawn, Played und T4. Er ersetzt keinen gezielten Stresstest. Siehe [BRACKET_CONTRAST.md](BRACKET_CONTRAST.md).
 
 ## Repeated Exploratory Swaps
 

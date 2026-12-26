@@ -8,6 +8,6 @@ Ein OUT wird nie still reaktiviert oder gelöscht. Ein späterer Retest erhält 
 
 card_registry.csv ist der vollständige auffindbare Katalog: card, zone, origin, status, evidence, reason. Zustände: active, excluded_performance, excluded_other, historical_unverified. Archivierte Karten behalten Ergebnisse und Herkunft. Registry und deck.txt bei jeder Änderung gemeinsam aktualisieren; jede neu getestete Karte vor dem Lauf registrieren, nie ersetzen oder löschen. Frühere historische Karten ausserhalb der aktuellen Liste bleiben zone=archive. Nicht alle übernommenen historischen Befunde sind weiterhin gültig.
 
-Vor einem neuen Lauf aus den aktiven Abschnitten eine eigene flache Engine-Eingabe erzeugen und Liste/Hash protokollieren. Die alte v06-Engine liest dieses neue Format noch nicht. Ihre Anbindung darf im genehmigten Entwicklungsschritt angepasst werden; historische Ergebnisse behalten ihren ursprünglichen Eingabestand. Keine automatische Simulation beim Import.
+Vor einem neuen Lauf aus den aktiven Abschnitten eine eigene flache Engine-Eingabe erzeugen und Liste/Hash protokollieren. Der Aragorn-Adapter liest das Format. Für andere Decks die Anbindung gemäss DECK_SWITCH.md prüfen. Historische Ergebnisse behalten ihren ursprünglichen Eingabestand. Keine automatische Simulation beim Import.
 
 Deckwechsel und Aufteilung von Kartenregeln, Deckprioritäten und Korrekturvermerken: [DECK_SWITCH.md](DECK_SWITCH.md). Massgebliche Grundsätze: [PRINCIPLES.md](PRINCIPLES.md).

@@ -1,4 +1,8 @@
-# Commander play catalogue 0.1
+# Historischer Katalog
+
+Die folgenden Angaben dokumentieren den übernommenen Arbeitsstand. Für aktuelle Tests gelten [PRINCIPLES.md](../../../docs/PRINCIPLES.md), [SWAP_TESTS.md](../../../docs/SWAP_TESTS.md), [BRACKET_CONTRAST.md](../../../docs/BRACKET_CONTRAST.md) und [STRESS_TESTS.md](../../../docs/STRESS_TESTS.md).
+
+## Commander play catalogue 0.1
 Independent working draft • 23 December 2026 • B3 and B4
 
 Use this as a decision guide and a set of acceptance checks. It contains no executable game engine. No entry is certified as calibrated across decks.

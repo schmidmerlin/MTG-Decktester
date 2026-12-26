@@ -58,3 +58,7 @@ Im aktuellen Auftrag keine Deckoptimierung oder Kartenwechsel. Ausschliesslich p
 ## Swap-Tests und Kontingent
 
 Das verbindliche Verfahren steht in [SWAP_TESTS.md](SWAP_TESTS.md). Erst breite Exploration, dann begründete Einschränkungen und gezielte Einzelvergleiche. Daten breit erfassen und vorhandene Ergebnisse wiederverwenden. Neue Regeln und Pilotentscheidungen sorgfältig prüfen. Zählung, Auswahl und Berichte möglichst mit bestehenden Python-Skripten erledigen. Nur einfache Ergänzungen mit erkennbarem Nutzen entwickeln. Entwicklungszeit und Chatkontingent gemeinsam berücksichtigen. Für Routineaufgaben einen mittleren Denkmodus wie 6 Luna Mittel verwenden, sofern verfügbar. Komplexe Regel- und Verzerrungsfragen bei Bedarf mit höherem Denkaufwand prüfen. Keine festen Kontingentkosten annehmen. Rohlogs gezielt filtern und kompakte Diagnosen erzeugen.
+
+## Zusatztests
+
+Bracket Contrast verwendet den absoluten Unterschied der separat standardisierten Effekte. Für gezielte Belastungen gilt [STRESS_TESTS.md](STRESS_TESTS.md). Stressszenarien bleiben von Referenzläufen getrennt. Nutzer-Overrides bleiben wirksam. Historische Berichte behalten ihre ursprüngliche Methode und Versionskennung.

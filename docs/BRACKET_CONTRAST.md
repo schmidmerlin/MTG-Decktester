@@ -2,7 +2,7 @@
 
 ## Zweck und Einsatz
 
-Bracket Contrast ist ein optionaler Zusatztest für das unveränderte Grunddeck. Er sucht Karten mit grossen Abweichungen von der jeweiligen Deck-Winrate über zwei Brackets. Er kann unabhängig von Exploratory Swaps, eingeschränkten Swaps und Stresstests ausgeführt werden. Er erzeugt Prüfkandidaten und ändert keine Karten oder bestehenden Tags automatisch.
+Bracket Contrast ist ein optionaler Zusatztest für das unveränderte Grunddeck. Er sucht Karten, deren standardisierte Abweichung von der jeweiligen Deck-Winrate sich zwischen zwei Brackets stark unterscheidet. Er kann unabhängig von Exploratory Swaps, eingeschränkten Swaps und Stresstests ausgeführt werden. Er erzeugt Prüfkandidaten und ändert keine Karten oder bestehenden Tags automatisch.
 
 Zunächst B3 und B4 vergleichen. B2/B3 oder B4/B5 erst verwenden, wenn beide Gegnermodelle dafür validiert sind. Pro Bracket höchstens 300 Partien je Testfall. Dasselbe Deck, derselbe Commander, dieselbe Pilot- und Kartenlogik und dieselbe Engine-Version verwenden. Das Testboard bleibt draussen. Die dokumentierten Gewichte und Tischzusammensetzungen des jeweiligen Brackets bleiben erhalten. Seeds und Sitzverteilung möglichst paaren und dokumentieren. Die Gegnerprofile dürfen sich zwischen Brackets entsprechend ihrer Definition unterscheiden.
 

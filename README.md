@@ -13,4 +13,9 @@ Import des Commander Lab v0.6 mit B3/B4-Prototypen und Aragorn als Testprojekt. 
 - [Leerer Bericht](templates/report_empty.md), [Kartentabelle](templates/card_report_empty.csv), [HTML-Struktur](templates/report_empty.html), [Partientabelle](templates/game_report_empty.csv)
 - [Übernommener v06-Code und Startbefehle](baseline_v06/README.md)
 
-Neue Projektdateien sind Vorlagen/Übergabe, noch nicht mit dem Legacy-Runner verbunden. Alte Ergebnisse und aktuelle Testeingabe bewusst getrennt. Keine automatische CI-Simulation; zuerst Stand und offene Fehler prüfen.
+Der Aragorn-Adapter liest die aktuelle Projektliste. Die allgemeine Deckanbindung und der gemeinsame Regelkern bleiben in Entwicklung. Alte Ergebnisse und aktuelle Testeingabe getrennt halten. Keine automatische CI-Simulation.
+
+## Zusatztests
+
+- [Bracket Contrast](docs/BRACKET_CONTRAST.md) vergleicht standardisierte Effekte mit |B3 std. − B4 std.|.
+- [Stresstests](docs/STRESS_TESTS.md) prüfen gezielte Belastungen. Sie sind in jeder Phase möglich.

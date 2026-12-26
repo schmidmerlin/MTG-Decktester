@@ -1,34 +1,25 @@
-# Übergabe — dokumentierter Entwicklungsstand
+# Übergabe und offene Arbeit
 
-## Aktuelle Vorgaben nach Projektklärung
+## Verbindliche Anweisungen
 
-Swap-Verfahren und Reporting stehen in [SWAP_TESTS.md](SWAP_TESTS.md) und [REPORTING.md](REPORTING.md). Explorative Swaps erlauben Land/Nonland-Tausch. Einschränkungen folgen erst nach breiter Auswertung. Die aktuelle Aragorn-Aufgabe umfasst keine Deckoptimierung. Frühere pauschale Einschränkungen auf Land/Nonland oder feste Kartenpaare gelten für die Exploration nicht.
+[PRINCIPLES.md](PRINCIPLES.md) regelt Perspektive und Entwicklung. [SWAP_TESTS.md](SWAP_TESTS.md) definiert Exploratory Swaps, Repeated Exploratory Swaps, Constrained Swaps, Sample Extension und Nutzerfreigaben. [REPORTING.md](REPORTING.md) gilt für die Ausgabe. [BRACKET_CONTRAST.md](BRACKET_CONTRAST.md) und [STRESS_TESTS.md](STRESS_TESTS.md) beschreiben die Zusatztests. Deckwechsel folgen [DECK_SWITCH.md](DECK_SWITCH.md).
 
-Massgeblich sind [PRINCIPLES.md](PRINCIPLES.md) und die [Anweisung zum Deckwechsel](DECK_SWITCH.md). Die Bestandsprüfung ergab 35 erfolgreiche Lab-Tests und 4 Kartentests; keine neue Aragorn-Evaluation. Die folgende Arbeit ist geplant, nicht implementiert.
+## Stand
 
-- Zuerst Ansatzpunkte und wirksame Folgen von Interaktion verbessern; danach Stellschrauben für höhere beziehungsweise unterschiedliche Belastungen entwickeln.
-- Nutzerbeobachtung: Testdecks gewinnen aktuell zu viel; zu geringer Druck kann die Bewertung auf Geschwindigkeit verengen. Ursachen untersuchen, keine künstliche Ziel-Winrate setzen.
-- Gegner dürfen zweckmässig abstrahiert bleiben; vollständige Gegnerdecks und identische Detailtiefe sind keine Anforderungen.
-- Baseline darf angepasst werden. Keine Pflicht zu einem parallelen aktiven Codebestand oder umfassenden Architekturumbau. Gute, einfache Grundstruktur und wiederverwendbare Kartenregeln haben Vorrang.
-- Karten- und Deckkorrekturen im Deckordner dokumentieren, allgemeine Kartenbedingungen möglichst gemeinsam implementieren; beim Deckwechsel primär Spielweise anpassen.
-- Jeder Entwicklungsschritt wird mit Nutzen und Nebenwirkungen geplant und vor Umsetzung besprochen. Diese Dokumentationsaktualisierung ändert keine Engine-Regeln.
+Aragorns aktuelle Liste wurde mit den heuristischen Adaptern gegen B3 und B4 getestet. Die letzten vergleichbaren Läufe enthalten je 300 Partien, B3 193 Siege und B4 123 Siege. Die Berichte stehen unter [Aragorn results](../projects/aragorn/results/README.md) und in den jeweiligen Ergebnisordnern. Keine neuen Kartenwechsel beschlossen. Bracket Contrast verwendet jetzt den absoluten Unterschied der separat standardisierten Effekte, je Drawn, Played und T4. Die früheren Summenberichte bleiben historische Ergebnisse.
 
-## Übernommener Stand
+Die Simulation ist ein Python-Prototyp. Die Berichte belegen keine vollständige Regelkorrektheit oder kalibrierte reale Winrate. 97 von 100 Karten erhalten im aktuellen Kontrast einen Rang, keine erreicht zugleich 100 Drawn und 40 T4 in beiden Brackets. Ergebnisse bleiben explorativ.
 
-Ausgangspunkt: Commander_Lab_v0.6.zip. Dies ist eine experimentelle Python-Simulation, keine vollständige Forge-Regelengine. Lab enthält gemeinsamen Kern und B3/B4-Gegner; engine enthält den Aragorn-Piloten und alte benötigte Module. Vollständige Entkopplung ist NICHT abgeschlossen. Import verändert keine Spielentscheidungen und führt keine Partien aus.
+## Offene Arbeit in sinnvoller Reihenfolge
 
-Die README in baseline_v06 beschreibt den zuletzt ausgeführten Lauf (300 Spiele, 115 Siege) und Grenzen. Diese Befunde gelten für die alte Liste. Die neue Liste in projects/aragorn/deck.txt ersetzt Greaves/Éowyn durch Adeline/Flare, ist noch ungetestet und darf nicht mit alten Ergebnissen etikettiert werden. Testboard umfasst Aragorn and Arwen, Skullclamp, Greaves, Éowyn. Die Registry übernimmt auch Karten aus vorhandenen älteren Aragorn-Berichten; historische Ergebnisse sind keine aktuelle Validierung und kein Beleg für einen Ausschluss. Vollständigkeit über nicht verfügbare frühere Chats wird nicht behauptet.
+1. **Regel- und Gegneransatzpunkte prüfen.** Für persistente einzeln entfernbare Mana-Artefakte, gemeinsame Kartentypen einschliesslich Artefaktkreaturen und legale Ziele positive und negative Spielsituationen prüfen. Destroy, Exile, Bounce, Phase und Counter getrennt validieren. Tatsächliche Implementierung vor Änderungen prüfen.
+2. **Combo und Combat prüfen.** Endliches B4-Kartenbudget, sichtbare angreifbare Komponenten, Reset der Bereitschaft nach erfolgreicher Störung und separat verbleibende Komponenten prüfen. Persistente Combat-Enabler in beiden Profilen prüfen, Bracket-Raten getrennt halten. Ausspielen und Entfernung von Artefakten und Verzauberungen samt späteren Folgen in B3 und B4 prüfen.
+3. **Pilot und Wiederverwendbarkeit prüfen.** Adeline, Flare und relevante Sequenzen mit kleinen positiven und negativen Fällen prüfen. Die allgemeine Deckanbindung und die Trennung von Kartenregeln und Pilotprioritäten sind noch nicht vollständig validiert. Spezifische Korrekturen im Deckordner festhalten.
+4. **Belastungen definieren.** Zuerst Combo Pressure sowie Removal und Board Wipes besprechen. Prüfen, ob Ereignisse und Wahrscheinlichkeiten für einen aussagekräftigen Vergleich bereits erfasst werden. Die Szenarien und ihre konkreten Raten sind noch nicht freigegeben. Nach gezielter Prüfung nur fehlende Ansatzpunkte ergänzen.
+5. **Erst danach Stellschrauben kalibrieren.** Belastungen kontrolliert erhöhen, Referenz und Stress getrennt auswerten. Ursache hoher Testdeck-WR untersuchen, keine künstliche Ziel-WR erzwingen.
 
-## Offene Entwicklungspunkte — schrittweise Planung und Freigabe
-- Individuelle persistente Mana-Artefakte; Removal entfernt genau ein legales Ziel. Kein pauschales Leeren eines Rock-Zählers.
-- Gemeinsame tatsächliche Kartentypen und Removal-Legalität; explizite Typen vor Zufallsannahmen.
-- B4: ausreichendes endliches, gegebenenfalls abstraktes Kartenbudget; relevante sichtbare Combo-Teile und Interaktionsfenster. Keine vollständige Gegnerbibliothek als Selbstzweck.
-- B3: Combo-Bereitschaftsbonus bei erfolgreicher Störung zurücksetzen, vorhandene Teile getrennt behandeln; persistente Combat-Enabler übernehmen, nicht B4-Raten kopieren.
-- Destroy, exile, bounce, phase und counter sauber unterscheiden.
-- Adeline und Flare korrekt abwickeln, bevor die neue Liste getestet wird.
-- Allgemeine Regeln, kartenspezifische Korrekturen und deckbezogene Entscheidungen getrennt halten. Keine versteckten Karten für Entscheidungen verwenden.
-
-Vor Wiederaufnahme nächste Schritte besprechen. Keine Modelländerung innerhalb einer Vergleichskohorte. Maximal 300 Spiele je Variante; tatsächliche Siege, Remis und technische Abbrüche getrennt. Gegnerkalibrierung ganze Pods; Aragorn-Tests bei Aragorns Ausscheiden beenden. Für Aragorn etablierte Gegner-Auswahlgewichte verwenden; für Vergleichsläufe dieselben Seeds/Tische/Anzahlen. Kein Fokus aller Gegner ausschliesslich auf Aragorn, keine künstliche Ziel-Winrate. Keine neuen Deckoptimierungen beim Transfer.
+Vor Umsetzung eines Schritts Nutzen, Nebenwirkungen und konkreten Plan besprechen. Keine neuen Simulationen oder Deckoptimierung ohne Auftrag. Maximal 300 Partien je Variante, Sample Extension nach den ausdrücklich dokumentierten Regeln. Gegnerkalibrierung spielt den ganzen Pod; Aragorn-Tests enden bei dessen Ausscheiden. Gegner greifen nach Zustand an und nicht pauschal nur Aragorn.
 
 ## Archiv
-Vollständiges Original inkl. Rohprotokoll verbleibt in ChatGPT Library als Commander_Lab_v0.6.zip (libfile_c46b48cfc4948191bf8bbb3d50cbcfef). Git enthält kompakte Zusammenfassungen, keine grossen Rohlogs/alten ZIPs. report06.py benötigt das archivierte aragorn06.jsonl zum erneuten Erstellen des alten Berichts. Alte Manifest-Datei nicht übernommen, da Git-Paket bewusst andere Dateien enthält. IMPORT_MANIFEST.json dokumentiert die Prüfsummen des ursprünglichen Imports. Es ist kein unveränderlicher Sollstand für spätere genehmigte Änderungen; frühere Inhalte sind über Git und Backup nachvollziehbar.
+
+Der v06-Import und seine historischen Befunde bleiben nachvollziehbar. Das Originalarchiv liegt in der ChatGPT Library. Rohlogs und virtuelle Umgebungen werden nicht eingecheckt. Historische Ergebnisse nicht mit neuen Versionen zusammenrechnen.

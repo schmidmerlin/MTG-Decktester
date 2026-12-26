@@ -44,7 +44,9 @@ Die Herkunftsfarben unterscheiden Referenzkarten von neu aufgenommenen Karten. M
 
 ## Bracket Contrast
 
-Für den bracketübergreifenden Zusatztest gilt [Bracket Contrast](BRACKET_CONTRAST.md) mit einer gemeinsamen Effekttabelle und Rangsumme.
+Für [Bracket Contrast](BRACKET_CONTRAST.md) gilt je Drawn, Played und T4: standardisierter Effekt = (Karten-WR − Deck-WR des Brackets) / Stichproben-SD der geeigneten Karteneffekte dieses Brackets und dieser Kennzahl. Abs. = |B3 std. − B4 std.|. Die Rangsumme addiert die drei absteigenden Kontrastränge. Diese Rangsumme ist von der normalen WR-Rangsumme zu unterscheiden.
+
+[Stress Impact Reports](STRESS_TESTS.md) zeigen nur auffällige Karten beim natürlichen Ziehen. Referenz und Stress getrennt ausweisen; die vollständige Datengrundlage bleibt erhalten. Fehlende oder unzureichende Beobachtungen nicht als null behandeln.
 
 ## HTML-Layout
 

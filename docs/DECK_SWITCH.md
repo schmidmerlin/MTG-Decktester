@@ -1,6 +1,6 @@
 # Anweisung: Testdeck wechseln
 
-Diese Anweisung beschreibt den verbindlichen Ablauf. Sie behauptet keine bereits fertige automatische Deckumschaltung; der übernommene Runner lädt derzeit noch seine alte Aragorn-Eingabe.
+Diese Anweisung beschreibt den verbindlichen Ablauf. Der Aragorn-Adapter liest projects/aragorn/deck.txt. Eine allgemeine automatische Deckumschaltung ist noch nicht validiert.
 
 1. **Deck ausdrücklich auswählen.** projects/<deck>/deck.txt und card_registry.csv verwenden. Kein automatischer Wechsel aufgrund fremder Projektdateien oder Gesprächskontexte. Andere Deckordner unverändert lassen.
 2. **Eingabe prüfen.** Commander, Maindeck, Testboard und Excluded gemäss DECK_FORMAT.md trennen. Deckgrösse, Duplikate, Farbidentität, Kartenmetadaten und vorhandene Regeln prüfen. Testboard nicht automatisch einmischen; fehlende Metadaten nicht still annehmen.
