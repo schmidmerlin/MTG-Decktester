@@ -31,7 +31,8 @@ Für die explorative Rangbildung mindestens 20 Beobachtungen je Kennzahl und Bra
 
 Die Standardansicht zeigt Drawn und T4 in getrennten Ansichten. Played ist
 optional über eine eigene Ansicht und die Kartendetails erreichbar. Jede
-Ansicht teilt die Karten nach der Richtung der Differenz auf. Die Differenz
+Ansicht zeigt alle Karten in einer sortierbaren Liste. Ein optionaler Filter
+wählt die Richtung der Differenz aus. Die Differenz
 ist B3 std. minus B4 std. Positive Werte bedeuten einen relativ höheren
 standardisierten Effekt in B3, negative in B4. Gleiche und fehlende Werte
 bleiben separat sichtbar.
@@ -43,7 +44,7 @@ T4-WR-Ränge innerhalb des jeweiligen Brackets. Je Rang sind mindestens
 Summen sind besser. Die bisherige Contrast Rank Sum bleibt in den Daten
 erhalten. Karten lassen sich suchen und Spalten sortieren. Ein Klick auf
 den Kartennamen öffnet WR, N und standardisierte Effekte aller drei
-Kennzahlen. Die Richtungsgruppen sind deskriptiv und kein Signifikanztest.
+Kennzahlen. Die Richtung ist deskriptiv und kein Signifikanztest.
 
 `tools/bracket_contrast.py` erzeugt diese Ansicht bei neuen Läufen.
 Bestehende Zusammenfassungen lassen sich mit

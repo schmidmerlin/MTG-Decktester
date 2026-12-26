@@ -17,7 +17,7 @@ dialog table{min-width:0}dialog::backdrop{background:#0005}
 </style></head><body>
 <h1>Bracket Contrast</h1><p class="muted">Focused comparison · same cohort and standardization as the source report.</p>
 <p id="bases"></p>
-<p>Difference = B3 standardized effect − B4 standardized effect. Positive favours B3 relative to its deck baseline; negative favours B4. Groups describe the observed difference, not statistical significance.</p>
+<p>Difference = B3 standardized effect − B4 standardized effect. Positive favours B3 relative to its deck baseline; negative favours B4. The sign describes the observed difference, not statistical significance.</p>
 <p><b>B3 / B4 rank sums</b> add the Drawn, Played and T4 WR ranks within each bracket. Lower is better. Each metric needs N ≥ 20; incomplete sums are blank. The underlying Played metric remains part of these sums.</p>
 <nav aria-label="Metric views">
 <button data-m="drawn" aria-selected="true">Drawn</button>
@@ -25,6 +25,7 @@ dialog table{min-width:0}dialog::backdrop{background:#0005}
 <button data-m="played" aria-selected="false">Played · optional</button>
 </nav>
 <label>Find card <input id="search" type="search" placeholder="Card name"></label>
+<label>Direction <select id="direction-filter"><option value="all">All directions</option><option value="b3">B3 higher</option><option value="b4">B4 higher</option><option value="equal">Equal</option><option value="missing">Insufficient data</option></select></label>
 <p id="hint" class="muted"></p><main id="groups"></main>
 <p id="source"></p>
 <dialog id="detail"><h2 id="detail-title"></h2><div id="detail-body"></div><p><button id="close">Close</button></p></dialog>
@@ -32,7 +33,7 @@ dialog table{min-width:0}dialog::backdrop{background:#0005}
 <script>
 const data=JSON.parse(document.getElementById('data').textContent);
 const labels={drawn:'Drawn',t4:'T4',played:'Played'};
-const groups=[['b3','B3 higher'],['b4','B4 higher'],['equal','Equal'],['missing','Insufficient data']];
+const groups=[['all','All cards']];
 let metric='drawn',sortKey='difference',ascending=false;
 const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
 const fmt=(v,d=2)=>v==null?'':Number(v).toFixed(d);
@@ -58,10 +59,11 @@ function detail(card){
 function render(){
  const root=document.getElementById('groups');root.replaceChildren();
  const query=document.getElementById('search').value.toLowerCase();
- const matched=data.cards.filter(c=>c.card.toLowerCase().includes(query));
+ const directionFilter=document.getElementById('direction-filter').value;
+ const matched=data.cards.filter(c=>c.card.toLowerCase().includes(query)&&(directionFilter==='all'||c.metrics[metric].direction===directionFilter));
  document.getElementById('hint').textContent=labels[metric]+' · '+matched.length+' of '+data.cards.length+' cards. N is shown B3 / B4. Select a card for WR, intervals and all effects.';
  for(const [group,label] of groups){
-  let cards=matched.filter(c=>c.metrics[metric].direction===group);
+  let cards=matched;
   if(!cards.length)continue;
   const key=c=>sortKey==='card'?c.card:sortKey==='b3'||sortKey==='b4'?c.bracket_ranks[sortKey]:sortKey==='n3'?c.metrics[metric].b3.n:sortKey==='n4'?c.metrics[metric].b4.n:Math.abs(c.metrics[metric].delta??0);
   cards.sort((a,b)=>{let x=key(a),y=key(b);if(x==null||y==null)return x==null?(y==null?a.card.localeCompare(b.card):1):-1;
@@ -85,5 +87,5 @@ function render(){
 document.getElementById('bases').textContent=['B3','B4'].map(b=>b+' '+fmt(data.runs[b].base,1)+'% · '+data.runs[b].valid+' valid games').join('   |   ');
 if(data.source){const a=el('a','Original report data');a.href=data.source;document.getElementById('source').append(a)}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{metric=b.dataset.m;sortKey='difference';ascending=false;document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',String(x===b)));render()});
-document.getElementById('search').oninput=render;document.getElementById('close').onclick=()=>document.getElementById('detail').close();render();
+document.getElementById('direction-filter').onchange=render;document.getElementById('search').oninput=render;document.getElementById('close').onclick=()=>document.getElementById('detail').close();render();
 </script></body></html>
