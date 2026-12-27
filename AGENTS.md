@@ -20,4 +20,4 @@ be resolved within the task scope. Never fabricate results or bypass validation.
 
 ## Qualitative card ratings
 
-Set Strong, Uncertain and Weak in the chat using card text and deck fit. Record a short reason for every card. Keep measured statistics and model diagnostics separate. Follow docs/SWAP_TESTS.md for overrides and reporting.
+Set Strong, Uncertain and Weak in the chat using card text, deck fit and all three observed metrics with their sample sizes. Assess situational cards in context. Record a short reason for every card. Keep measured statistics and model diagnostics separate. Follow docs/SWAP_TESTS.md for overrides and reporting.

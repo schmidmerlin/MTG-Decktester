@@ -20,3 +20,5 @@ Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](../../../docs/GITHUB_PAGES.m
 - [Revised B4 classification](../../../docs/reports/aragorn/2026-12-27-b4-block2-classification/report.html)
 
 - [Qualitative B4 classification](../../../docs/reports/aragorn/2026-12-27-b4-qualitative/report.html)
+
+- [Integrated qualitative B4 review](../../../docs/reports/aragorn/2026-12-27-b4-integrated/report.html)

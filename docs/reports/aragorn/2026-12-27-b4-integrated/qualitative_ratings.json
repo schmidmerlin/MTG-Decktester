@@ -1,0 +1,4165 @@
+[
+  {
+    "card": "Adeline, Resplendent Cathar",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 40.0 bei 310 Einsätzen stützt die Human-Tokens. T4 15.4 bleibt mässig, der Combat-Aufbau überzeugt.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Angriff erzeugt Human-Tokens für Ramp und Anthems.",
+    "metrics": {
+      "drawn": {
+        "n": 681,
+        "wr": 27.165932452276063
+      },
+      "played": {
+        "n": 310,
+        "wr": 40.0
+      },
+      "t4": {
+        "n": 384,
+        "wr": 15.364583333333334
+      }
+    }
+  },
+  {
+    "card": "Arcane Denial",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Breiter Counter bleibt wichtig; die niedrige Played-WR und gegnerische Karten machen den Beitrag unklar.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiger Counter ersetzt sich selbst.",
+    "metrics": {
+      "drawn": {
+        "n": 685,
+        "wr": 27.883211678832115
+      },
+      "played": {
+        "n": 451,
+        "wr": 21.507760532150776
+      },
+      "t4": {
+        "n": 399,
+        "wr": 15.789473684210526
+      }
+    }
+  },
+  {
+    "card": "Arcane Signet",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Verlässliches Fixing, aber alle drei Werte liegen eher tief. Mana-Nutzen kann die WR nur teilweise erklären.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Zuverlässiges Vierfarben-Fixing für zwei Mana.",
+    "metrics": {
+      "drawn": {
+        "n": 767,
+        "wr": 23.989569752281618
+      },
+      "played": {
+        "n": 694,
+        "wr": 24.207492795389047
+      },
+      "t4": {
+        "n": 481,
+        "wr": 12.889812889812891
+      }
+    }
+  },
+  {
+    "card": "Archivist of Oghma",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Drawn und T4 unauffällig. Tutorlastigkeit entscheidet, wie oft der Human tatsächlich zieht.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Günstiger Human mit Karten gegen Tutorlastigkeit, im Pod abhängig von Suchen.",
+    "metrics": {
+      "drawn": {
+        "n": 712,
+        "wr": 25.842696629213485
+      },
+      "played": {
+        "n": 500,
+        "wr": 28.000000000000004
+      },
+      "t4": {
+        "n": 446,
+        "wr": 17.48878923766816
+      }
+    }
+  },
+  {
+    "card": "Arid Mesa",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet passende Duals und stabilisiert Farben. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetch findet passende Duals und stabilisiert Farben.",
+    "metrics": {
+      "drawn": {
+        "n": 888,
+        "wr": 25.563063063063062
+      },
+      "played": {
+        "n": 826,
+        "wr": 23.728813559322035
+      },
+      "t4": {
+        "n": 588,
+        "wr": 18.537414965986397
+      }
+    }
+  },
+  {
+    "card": "Aura Shards",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 32.2 bei wiederholtem Removal; niedrigeres T4 ist für ein Drei-Mana-Enchantment wenig überraschend.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kreaturen und Tokens liefern wiederholtes Artefakt- und Enchantment-Removal.",
+    "metrics": {
+      "drawn": {
+        "n": 675,
+        "wr": 28.444444444444443
+      },
+      "played": {
+        "n": 490,
+        "wr": 32.244897959183675
+      },
+      "t4": {
+        "n": 355,
+        "wr": 14.647887323943662
+      }
+    }
+  },
+  {
+    "card": "Avacyn's Pilgrim",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Frühes weisses Mana ist für Aragorn wichtig. Drawn 26.7, Played 26.2 und T4 16.9 sind unauffällig, die Human-Rolle bleibt verlässlich.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Ein-Mana-Human beschleunigt und fixt Weiss.",
+    "metrics": {
+      "drawn": {
+        "n": 709,
+        "wr": 26.657263751763043
+      },
+      "played": {
+        "n": 684,
+        "wr": 26.169590643274855
+      },
+      "t4": {
+        "n": 421,
+        "wr": 16.864608076009503
+      }
+    }
+  },
+  {
+    "card": "Beast Whisperer",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Alle drei Werte stützen den erwarteten wiederholten Kartennachschub.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kreaturenlastige Liste nutzt wiederholten Kartennachschub.",
+    "metrics": {
+      "drawn": {
+        "n": 638,
+        "wr": 31.19122257053292
+      },
+      "played": {
+        "n": 723,
+        "wr": 31.535269709543567
+      },
+      "t4": {
+        "n": 383,
+        "wr": 23.237597911227155
+      }
+    }
+  },
+  {
+    "card": "Beregond of the Guard",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Trotz temporärem Buff sind Drawn und Played gut. Human-ETBs erklären den Combat-Nutzen.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Weak",
+    "role_reason": "Vier Mana für einen temporären Human-Buff ohne eigenen Token oder Kartenvorteil.",
+    "metrics": {
+      "drawn": {
+        "n": 610,
+        "wr": 30.327868852459016
+      },
+      "played": {
+        "n": 325,
+        "wr": 38.15384615384615
+      },
+      "t4": {
+        "n": 341,
+        "wr": 17.888563049853374
+      }
+    }
+  },
+  {
+    "card": "Birds of Paradise",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fixing aller Farben rechtfertigt den Slot. Die drei Werte geben keinen klaren Anlass zur Abwertung.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Ein-Mana-Fixing in alle vier Farben.",
+    "metrics": {
+      "drawn": {
+        "n": 704,
+        "wr": 25.994318181818183
+      },
+      "played": {
+        "n": 788,
+        "wr": 27.03045685279188
+      },
+      "t4": {
+        "n": 457,
+        "wr": 18.161925601750546
+      }
+    }
+  },
+  {
+    "card": "Bloodstained Mire",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet Mountain-Duals in den relevanten Farben. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetch findet Mountain-Duals in den relevanten Farben.",
+    "metrics": {
+      "drawn": {
+        "n": 848,
+        "wr": 27.830188679245282
+      },
+      "played": {
+        "n": 772,
+        "wr": 25.906735751295333
+      },
+      "t4": {
+        "n": 553,
+        "wr": 19.349005424954793
+      }
+    }
+  },
+  {
+    "card": "Bloom Tender",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "T4 20.4 stützt den frühen Manaertrag; Drawn und Played sind solide für den mehrfarbigen Ramp.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Mehrfarbige Permanents ermöglichen starken Manaertrag.",
+    "metrics": {
+      "drawn": {
+        "n": 761,
+        "wr": 27.726675427069647
+      },
+      "played": {
+        "n": 778,
+        "wr": 27.37789203084833
+      },
+      "t4": {
+        "n": 465,
+        "wr": 20.43010752688172
+      }
+    }
+  },
+  {
+    "card": "Boromir, Warden of the Tower",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Schutz und Antwort auf kostenlose Spells sind wichtig. Played 34.7 stützt den Einsatz, T4 ist ebenfalls ordentlich.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Schutz und Antwort auf kostenlose Spells auf einem Human.",
+    "metrics": {
+      "drawn": {
+        "n": 694,
+        "wr": 27.521613832853024
+      },
+      "played": {
+        "n": 530,
+        "wr": 34.71698113207547
+      },
+      "t4": {
+        "n": 377,
+        "wr": 19.628647214854112
+      }
+    }
+  },
+  {
+    "card": "Boseiju, Who Endures",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Grünes Land mit flexibel einsetzbarem Removal. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Grünes Land mit flexibel einsetzbarem Removal.",
+    "metrics": {
+      "drawn": {
+        "n": 802,
+        "wr": 25.561097256857856
+      },
+      "played": {
+        "n": 679,
+        "wr": 23.85861561119293
+      },
+      "t4": {
+        "n": 491,
+        "wr": 16.90427698574338
+      }
+    }
+  },
+  {
+    "card": "Bountiful Promenade",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Meist ungetapptes Zweifarbenland im Viererpod. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Meist ungetapptes Zweifarbenland im Viererpod.",
+    "metrics": {
+      "drawn": {
+        "n": 788,
+        "wr": 26.522842639593907
+      },
+      "played": {
+        "n": 689,
+        "wr": 24.528301886792452
+      },
+      "t4": {
+        "n": 478,
+        "wr": 16.736401673640167
+      }
+    }
+  },
+  {
+    "card": "Breeding Pool",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Schwächere Drawn- und Played-WR bei solider T4-WR. Fetchbarkeit und Farbbasis sprechen für Verbleib, Wirkung unklar.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetchbares grünes und blaues Dual.",
+    "metrics": {
+      "drawn": {
+        "n": 726,
+        "wr": 22.03856749311295
+      },
+      "played": {
+        "n": 678,
+        "wr": 21.828908554572273
+      },
+      "t4": {
+        "n": 527,
+        "wr": 18.216318785578746
+      }
+    }
+  },
+  {
+    "card": "Captain Sisay",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Hohe Played-WR bei 302 Einsätzen und solides T4; verzögerter Tutor bleibt im Legendendeck wertvoll.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Starker legendärer Tutor, vier Mana und Tap-Verzögerung.",
+    "metrics": {
+      "drawn": {
+        "n": 612,
+        "wr": 30.555555555555557
+      },
+      "played": {
+        "n": 302,
+        "wr": 46.35761589403973
+      },
+      "t4": {
+        "n": 324,
+        "wr": 20.37037037037037
+      }
+    }
+  },
+  {
+    "card": "Chulane, Teller of Tales",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Hohe Played-WR von 39.9 bei 396 Einsätzen und T4 19.6 passen zur starken Kreaturen-Engine.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kreaturen liefern Karten und Länder, mit Rücknahmeoption.",
+    "metrics": {
+      "drawn": {
+        "n": 632,
+        "wr": 27.37341772151899
+      },
+      "played": {
+        "n": 396,
+        "wr": 39.8989898989899
+      },
+      "t4": {
+        "n": 342,
+        "wr": 19.5906432748538
+      }
+    }
+  },
+  {
+    "card": "City of Brass",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Ungetapptes Vierfarben-Fixing gegen Lebenspunkte. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Ungetapptes Vierfarben-Fixing gegen Lebenspunkte.",
+    "metrics": {
+      "drawn": {
+        "n": 941,
+        "wr": 25.292242295430395
+      },
+      "played": {
+        "n": 863,
+        "wr": 23.638470451911935
+      },
+      "t4": {
+        "n": 611,
+        "wr": 16.693944353518823
+      }
+    }
+  },
+  {
+    "card": "Command Tower",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Solides Fixing ohne Zusatzwirkung; moderate WR ist für ein Mana-Land allein kein Cut-Grund.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Verlässliches ungetapptes Vierfarben-Fixing.",
+    "metrics": {
+      "drawn": {
+        "n": 843,
+        "wr": 25.50415183867141
+      },
+      "played": {
+        "n": 773,
+        "wr": 23.673997412677878
+      },
+      "t4": {
+        "n": 561,
+        "wr": 15.32976827094474
+      }
+    }
+  },
+  {
+    "card": "Containment Priest",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Gute bedingte Played-WR, aber der Hate hängt stark vom Gegner ab.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Stoppt Reanimation und manche Combo-Linien, kann eigene Zugänge stören.",
+    "metrics": {
+      "drawn": {
+        "n": 694,
+        "wr": 27.80979827089337
+      },
+      "played": {
+        "n": 494,
+        "wr": 30.364372469635626
+      },
+      "t4": {
+        "n": 382,
+        "wr": 18.32460732984293
+      }
+    }
+  },
+  {
+    "card": "Delighted Halfling",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Frühes Fixing ist wertvoll; T4 12.6 ist schwach. Interaktion oder Farbnutzung genauer prüfen.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Frühes Ramp mit sicherem Mana für legendäre Spells.",
+    "metrics": {
+      "drawn": {
+        "n": 743,
+        "wr": 25.57200538358008
+      },
+      "played": {
+        "n": 702,
+        "wr": 25.071225071225072
+      },
+      "t4": {
+        "n": 428,
+        "wr": 12.616822429906541
+      }
+    }
+  },
+  {
+    "card": "Dennick, Pious Apprentice",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Gute Played-WR, wenig unmittelbarer Druck. Graveyard-Hate hängt vom Pod ab.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Human mit Lebensgewinn und späterer Disturb-Option, wenig unmittelbarer Druck.",
+    "metrics": {
+      "drawn": {
+        "n": 699,
+        "wr": 27.038626609442062
+      },
+      "played": {
+        "n": 524,
+        "wr": 30.916030534351147
+      },
+      "t4": {
+        "n": 402,
+        "wr": 18.90547263681592
+      }
+    }
+  },
+  {
+    "card": "Drannith Magistrate",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Alle drei Werte sind gut, besonders T4 22.6. Der Human schränkt gegnerische Casts unmittelbar ein.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiger Human mit breiter Einschränkung gegnerischer Casts.",
+    "metrics": {
+      "drawn": {
+        "n": 696,
+        "wr": 31.03448275862069
+      },
+      "played": {
+        "n": 533,
+        "wr": 31.144465290806757
+      },
+      "t4": {
+        "n": 393,
+        "wr": 22.646310432569976
+      }
+    }
+  },
+  {
+    "card": "Eladamri's Call",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drawn 31.8 und Played 33.8 stützen die flexible Kreaturensuche. T4 18.7 ist ebenfalls solide.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Flexibler Instant-Tutor für die passende Kreaturenrolle.",
+    "metrics": {
+      "drawn": {
+        "n": 727,
+        "wr": 31.77441540577717
+      },
+      "played": {
+        "n": 613,
+        "wr": 33.768352365415986
+      },
+      "t4": {
+        "n": 395,
+        "wr": 18.734177215189874
+      }
+    }
+  },
+  {
+    "card": "Elvish Mystic",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drei unauffällige Werte passen zum günstigen, zuverlässigen Human-Ramp.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Ein-Mana-Ramp legt früh Tempo vor.",
+    "metrics": {
+      "drawn": {
+        "n": 754,
+        "wr": 25.72944297082228
+      },
+      "played": {
+        "n": 698,
+        "wr": 26.36103151862464
+      },
+      "t4": {
+        "n": 459,
+        "wr": 17.21132897603486
+      }
+    }
+  },
+  {
+    "card": "Enduring Vitality",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 31.0 und T4 18.5 stützen die Mana-Engine. Sie bleibt nach Kreaturenverlust als Enchantment.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Macht Kreaturen zu Manaquellen und bleibt nach Kreaturenverlust als Enchantment.",
+    "metrics": {
+      "drawn": {
+        "n": 675,
+        "wr": 28.59259259259259
+      },
+      "played": {
+        "n": 741,
+        "wr": 31.039136302294196
+      },
+      "t4": {
+        "n": 373,
+        "wr": 18.498659517426276
+      }
+    }
+  },
+  {
+    "card": "Erode",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Günstige Interaktion, aber Played 20.3 und gegnerischer Ramp begrenzen die Sicherheit.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Sehr günstiges Removal, kann gegnerischen Ramp geben.",
+    "metrics": {
+      "drawn": {
+        "n": 711,
+        "wr": 27.004219409282697
+      },
+      "played": {
+        "n": 517,
+        "wr": 20.309477756286267
+      },
+      "t4": {
+        "n": 401,
+        "wr": 16.708229426433917
+      }
+    }
+  },
+  {
+    "card": "Esper Sentinel",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Drawn 23.5 liegt niedrig, Played und T4 sind weniger auffällig. Frühe Steuern hängen vom Pod ab.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Früher Human mit wiederkehrendem Kartendruck.",
+    "metrics": {
+      "drawn": {
+        "n": 732,
+        "wr": 23.497267759562842
+      },
+      "played": {
+        "n": 904,
+        "wr": 26.438053097345133
+      },
+      "t4": {
+        "n": 472,
+        "wr": 16.94915254237288
+      }
+    }
+  },
+  {
+    "card": "Exotic Orchard",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Fixing ist nützlich, bleibt von gegnerischen Ländern abhängig. Die WRs geben keinen klaren Vorteil.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Meist gutes Fixing im mehrfarbigen Viererpod.",
+    "metrics": {
+      "drawn": {
+        "n": 871,
+        "wr": 24.569460390355914
+      },
+      "played": {
+        "n": 794,
+        "wr": 22.292191435768263
+      },
+      "t4": {
+        "n": 568,
+        "wr": 16.19718309859155
+      }
+    }
+  },
+  {
+    "card": "Fierce Guardianship",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Played 24.5 ist mässig; kostenlose Interaktion mit Commander ist im B4-Pod wichtig. T4 16.3 bleibt unauffällig.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kostenloser Noncreature-Counter bei kontrolliertem Commander.",
+    "metrics": {
+      "drawn": {
+        "n": 672,
+        "wr": 29.761904761904763
+      },
+      "played": {
+        "n": 433,
+        "wr": 24.480369515011546
+      },
+      "t4": {
+        "n": 368,
+        "wr": 16.304347826086957
+      }
+    }
+  },
+  {
+    "card": "Flare of Fortitude",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Played 18.2 bei 291 Einsätzen ist auffällig. Board-Schutz und Lebensschutz sind situativ, gezielt prüfen.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Schützt auch vor vielen nicht zielenden Effekten und ermöglicht kostenlose Interaktion gegen Kreaturenopfer.",
+    "metrics": {
+      "drawn": {
+        "n": 627,
+        "wr": 27.432216905901118
+      },
+      "played": {
+        "n": 291,
+        "wr": 18.213058419243985
+      },
+      "t4": {
+        "n": 316,
+        "wr": 14.556962025316455
+      }
+    }
+  },
+  {
+    "card": "Flawless Maneuver",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Schutz mit Commander kann entscheidend sein; die T4-WR 15.3 und begrenzte Zielauswahl lassen Fragen offen.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kostenlose Board-Absicherung mit Commander.",
+    "metrics": {
+      "drawn": {
+        "n": 660,
+        "wr": 26.81818181818182
+      },
+      "played": {
+        "n": 246,
+        "wr": 28.04878048780488
+      },
+      "t4": {
+        "n": 378,
+        "wr": 15.343915343915343
+      }
+    }
+  },
+  {
+    "card": "Flooded Strand",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetchbarkeit und blaue oder weisse Duals helfen beim Fixing. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetchbarkeit und blaue oder weisse Duals helfen beim Fixing.",
+    "metrics": {
+      "drawn": {
+        "n": 874,
+        "wr": 26.20137299771167
+      },
+      "played": {
+        "n": 812,
+        "wr": 24.137931034482758
+      },
+      "t4": {
+        "n": 553,
+        "wr": 17.359855334538878
+      }
+    }
+  },
+  {
+    "card": "Forest",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Verlässliches ungetapptes Grün und Fetch-Ziel. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Verlässliches ungetapptes Grün und Fetch-Ziel.",
+    "metrics": {
+      "drawn": {
+        "n": 819,
+        "wr": 24.54212454212454
+      },
+      "played": {
+        "n": 677,
+        "wr": 23.485967503692763
+      },
+      "t4": {
+        "n": 521,
+        "wr": 16.698656429942417
+      }
+    }
+  },
+  {
+    "card": "Forth Eorlingas!",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 52.7 bei 239 Einsätzen und Drawn 31.4 passen zum späten Token-Finisher. T4 18.4 ist gut.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Haste-Tokens und Monarch liefern Druck und Karten.",
+    "metrics": {
+      "drawn": {
+        "n": 641,
+        "wr": 31.357254290171603
+      },
+      "played": {
+        "n": 239,
+        "wr": 52.719665271966534
+      },
+      "t4": {
+        "n": 354,
+        "wr": 18.361581920903955
+      }
+    }
+  },
+  {
+    "card": "Fyndhorn Elves",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Früher Ramp ist zuverlässig. Drawn 25.7, Played 26.8 und T4 17.6 geben keinen deutlichen Einwand.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Ein-Mana-Ramp für die frühe Entwicklung.",
+    "metrics": {
+      "drawn": {
+        "n": 774,
+        "wr": 25.710594315245476
+      },
+      "played": {
+        "n": 728,
+        "wr": 26.785714285714285
+      },
+      "t4": {
+        "n": 483,
+        "wr": 17.598343685300208
+      }
+    }
+  },
+  {
+    "card": "Gaea's Cradle",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Kreaturenboard skaliert zu sehr viel grünem Mana. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kreaturenboard skaliert zu sehr viel grünem Mana.",
+    "metrics": {
+      "drawn": {
+        "n": 749,
+        "wr": 30.040053404539385
+      },
+      "played": {
+        "n": 739,
+        "wr": 28.822733423545333
+      },
+      "t4": {
+        "n": 439,
+        "wr": 22.55125284738041
+      }
+    }
+  },
+  {
+    "card": "Galadriel, Light of Valinor",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 38.7 stützt die Alliance-Engine; T4 17.0 bleibt durchschnittlich für die höhere Kurve.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Alliance nutzt Tokens und liefert Karten, Mana oder Counter.",
+    "metrics": {
+      "drawn": {
+        "n": 615,
+        "wr": 28.292682926829265
+      },
+      "played": {
+        "n": 349,
+        "wr": 38.68194842406877
+      },
+      "t4": {
+        "n": 318,
+        "wr": 16.9811320754717
+      }
+    }
+  },
+  {
+    "card": "Gemstone Caverns",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Nur in geeigneter Starthand beschleunigend. Die WRs trennen diese Nutzung nicht vom normalen Land.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Sehr stark in der passenden Starthand, sonst farblos.",
+    "metrics": {
+      "drawn": {
+        "n": 763,
+        "wr": 27.916120576671034
+      },
+      "played": {
+        "n": 485,
+        "wr": 27.835051546391753
+      },
+      "t4": {
+        "n": 445,
+        "wr": 17.078651685393258
+      }
+    }
+  },
+  {
+    "card": "Grand Abolisher",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 32.0 stützt den Schutz eigener Züge. T4 16.1 ist für diese situative Absicherung plausibel.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Schützt eigene Züge und Combo-Fenster auf einem Human.",
+    "metrics": {
+      "drawn": {
+        "n": 668,
+        "wr": 28.592814371257486
+      },
+      "played": {
+        "n": 462,
+        "wr": 32.03463203463203
+      },
+      "t4": {
+        "n": 342,
+        "wr": 16.08187134502924
+      }
+    }
+  },
+  {
+    "card": "Green Sun's Zenith",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drawn 26.3, Played 24.8 und T4 16.0 sind mittelmässig. Der flexible Kreaturentutor bleibt funktional stark.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Flexibler Kreaturentutor aufs Feld, auch früh nutzbar.",
+    "metrics": {
+      "drawn": {
+        "n": 708,
+        "wr": 26.27118644067797
+      },
+      "played": {
+        "n": 617,
+        "wr": 24.79740680713128
+      },
+      "t4": {
+        "n": 399,
+        "wr": 16.040100250626566
+      }
+    }
+  },
+  {
+    "card": "Greymond, Avacyn's Stalwart",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Hohe Played-WR und gutes T4 stützen den Human-Buff trotz vier Mana und Boardbedarf.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Human-Buff mit guter Skalierung, aber vier Mana und Boardbedarf.",
+    "metrics": {
+      "drawn": {
+        "n": 634,
+        "wr": 30.28391167192429
+      },
+      "played": {
+        "n": 480,
+        "wr": 45.625
+      },
+      "t4": {
+        "n": 348,
+        "wr": 21.26436781609195
+      }
+    }
+  },
+  {
+    "card": "Hallowed Fountain",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Fetchbares weisses und blaues Dual. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetchbares weisses und blaues Dual.",
+    "metrics": {
+      "drawn": {
+        "n": 735,
+        "wr": 24.081632653061224
+      },
+      "played": {
+        "n": 675,
+        "wr": 22.22222222222222
+      },
+      "t4": {
+        "n": 500,
+        "wr": 16.0
+      }
+    }
+  },
+  {
+    "card": "Henneth Annûn",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drawn und T4 sind gut; das bedingte Fixing bleibt ein Mana-Basis-Risiko.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Fixing hängt von vorhandenen Ländern ab.",
+    "metrics": {
+      "drawn": {
+        "n": 792,
+        "wr": 28.66161616161616
+      },
+      "played": {
+        "n": 575,
+        "wr": 27.82608695652174
+      },
+      "t4": {
+        "n": 469,
+        "wr": 19.402985074626866
+      }
+    }
+  },
+  {
+    "card": "Heronblade Elite",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Played 24.5 bei 884 Einsätzen, T4 15.8. Mana skaliert, konkreter Zusatznutzen gegenüber günstigeren Dorks bleibt unklar.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Human-Dichte steigert den wiederholten Manaertrag.",
+    "metrics": {
+      "drawn": {
+        "n": 665,
+        "wr": 25.263157894736842
+      },
+      "played": {
+        "n": 884,
+        "wr": 24.547511312217193
+      },
+      "t4": {
+        "n": 374,
+        "wr": 15.775401069518717
+      }
+    }
+  },
+  {
+    "card": "Horn of Gondor",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 32.0 stützt wiederholte Token-Produktion. T4 15.6 ist für ein dreimanasiges Setup weniger aussagekräftig.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Human-Tokens durch aktiv genutzte Farben des Decks.",
+    "metrics": {
+      "drawn": {
+        "n": 643,
+        "wr": 28.304821150855364
+      },
+      "played": {
+        "n": 344,
+        "wr": 31.976744186046513
+      },
+      "t4": {
+        "n": 352,
+        "wr": 15.625
+      }
+    }
+  },
+  {
+    "card": "Hushwood Verge",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Landet ungetappt, Weiss nach passender Landentwicklung. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Landet ungetappt, Weiss nach passender Landentwicklung.",
+    "metrics": {
+      "drawn": {
+        "n": 838,
+        "wr": 23.627684964200476
+      },
+      "played": {
+        "n": 690,
+        "wr": 21.44927536231884
+      },
+      "t4": {
+        "n": 516,
+        "wr": 15.891472868217054
+      }
+    }
+  },
+  {
+    "card": "Inga and Esika",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 30.9 und T4 20.4 stützen Ramp und Vigilance. Der zusätzliche Draw benötigt ein entwickeltes Kreaturenboard.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Kreaturen-Ramp und Vigilance sind stark, fünf Mana und Draw-Bedingung bremsen.",
+    "metrics": {
+      "drawn": {
+        "n": 636,
+        "wr": 28.459119496855344
+      },
+      "played": {
+        "n": 651,
+        "wr": 30.87557603686636
+      },
+      "t4": {
+        "n": 372,
+        "wr": 20.43010752688172
+      }
+    }
+  },
+  {
+    "card": "Intruder Alarm",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Unauffällige WR; starke eigene Tap-Synergie, kann Gegnern helfen und normales Enttappen verhindern.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Hohe Combo-Synergie mit Tap-Kreaturen, verhindert normales Enttappen und hilft Gegnern.",
+    "metrics": {
+      "drawn": {
+        "n": 642,
+        "wr": 27.570093457943923
+      },
+      "played": {
+        "n": 537,
+        "wr": 29.981378026070765
+      },
+      "t4": {
+        "n": 354,
+        "wr": 17.231638418079097
+      }
+    }
+  },
+  {
+    "card": "Island",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Ungetapptes blaues Land. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Ungetapptes blaues Land.",
+    "metrics": {
+      "drawn": {
+        "n": 835,
+        "wr": 26.706586826347305
+      },
+      "played": {
+        "n": 677,
+        "wr": 24.224519940915805
+      },
+      "t4": {
+        "n": 518,
+        "wr": 16.988416988416986
+      }
+    }
+  },
+  {
+    "card": "Jetmir, Nexus of Revels",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 49.9 und Drawn 31.8 passen zum Token-Finisher. T4 19.8 stützt den Beitrag ebenfalls.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Human- und Token-Board erhält starke offensive Abschlussfähigkeit.",
+    "metrics": {
+      "drawn": {
+        "n": 619,
+        "wr": 31.82552504038772
+      },
+      "played": {
+        "n": 676,
+        "wr": 49.85207100591716
+      },
+      "t4": {
+        "n": 348,
+        "wr": 19.82758620689655
+      }
+    }
+  },
+  {
+    "card": "Kinnan, Bonder Prodigy",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Alle drei Werte sind solide. Mana-Verstärkung und Mana-Sink sind im Deck zuverlässig relevant.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Ramp-Verstärkung und Mana-Sink auf günstiger Kreatur.",
+    "metrics": {
+      "drawn": {
+        "n": 671,
+        "wr": 28.166915052160952
+      },
+      "played": {
+        "n": 643,
+        "wr": 28.304821150855364
+      },
+      "t4": {
+        "n": 391,
+        "wr": 18.414322250639387
+      }
+    }
+  },
+  {
+    "card": "Kutzil, Malamet Exemplar",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 35.9 und T4 18.8 stützen Schutz und Combat-Draw. Die Draw-Funktion braucht verstärkte Angreifer.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Schützt eigene Züge und belohnt verstärkte Angreifer mit Karten.",
+    "metrics": {
+      "drawn": {
+        "n": 622,
+        "wr": 27.974276527331188
+      },
+      "played": {
+        "n": 490,
+        "wr": 35.91836734693877
+      },
+      "t4": {
+        "n": 361,
+        "wr": 18.83656509695291
+      }
+    }
+  },
+  {
+    "card": "Kyler, Sigardian Emissary",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 49.4 und T4 19.4 stützen Human-Skalierung. Boardaufbau bleibt nötig, die Rolle ist hier überzeugend.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Human-Skalierung ist gut, verlangt Aufbau vor dem Ertrag.",
+    "metrics": {
+      "drawn": {
+        "n": 646,
+        "wr": 29.102167182662537
+      },
+      "played": {
+        "n": 587,
+        "wr": 49.40374787052811
+      },
+      "t4": {
+        "n": 330,
+        "wr": 19.393939393939394
+      }
+    }
+  },
+  {
+    "card": "Lavinia, Azorius Renegade",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Stax passt nur gegen bestimmte Spells. Die WRs zeigen keinen klaren allgemeinen Vorteil.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Stax gegen Nichtkreaturen und Gratis-Spells, Nutzen hängt vom Gegner ab.",
+    "metrics": {
+      "drawn": {
+        "n": 690,
+        "wr": 28.115942028985508
+      },
+      "played": {
+        "n": 503,
+        "wr": 31.809145129224653
+      },
+      "t4": {
+        "n": 394,
+        "wr": 17.258883248730964
+      }
+    }
+  },
+  {
+    "card": "Llanowar Elves",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drawn 30.4, Played 30.0 und T4 19.1 stützen den frühen Ramp.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Ein-Mana-Ramp für frühe Entwicklung.",
+    "metrics": {
+      "drawn": {
+        "n": 790,
+        "wr": 30.37974683544304
+      },
+      "played": {
+        "n": 750,
+        "wr": 30.0
+      },
+      "t4": {
+        "n": 461,
+        "wr": 19.088937093275486
+      }
+    }
+  },
+  {
+    "card": "Mana Confluence",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Flexibles ungetapptes Fixing gegen Lebenspunkte. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Flexibles ungetapptes Fixing gegen Lebenspunkte.",
+    "metrics": {
+      "drawn": {
+        "n": 915,
+        "wr": 24.69945355191257
+      },
+      "played": {
+        "n": 826,
+        "wr": 23.24455205811138
+      },
+      "t4": {
+        "n": 571,
+        "wr": 16.46234676007005
+      }
+    }
+  },
+  {
+    "card": "Marsh Flats",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet relevante Plains-Duals. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetch findet relevante Plains-Duals.",
+    "metrics": {
+      "drawn": {
+        "n": 872,
+        "wr": 23.967889908256883
+      },
+      "played": {
+        "n": 799,
+        "wr": 21.27659574468085
+      },
+      "t4": {
+        "n": 568,
+        "wr": 15.669014084507044
+      }
+    }
+  },
+  {
+    "card": "Mass Appeal",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 38.2 stützt den grossen Human-Draw. T4 17.7 ist solide, auch wenn die Karte Boardaufbau braucht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Human-Dichte ermöglicht günstigen Kartennachschub.",
+    "metrics": {
+      "drawn": {
+        "n": 695,
+        "wr": 28.345323741007196
+      },
+      "played": {
+        "n": 335,
+        "wr": 38.2089552238806
+      },
+      "t4": {
+        "n": 396,
+        "wr": 17.67676767676768
+      }
+    }
+  },
+  {
+    "card": "Mentor of the Meek",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Drawn und Played solide, T4 17.5; zusätzliche Mana-Kosten und Konkurrenz bei Draw-Engines begrenzen den Vorteil.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Zusätzlicher Kartennachschub, benötigt kleine Kreaturen und Mana.",
+    "metrics": {
+      "drawn": {
+        "n": 625,
+        "wr": 28.16
+      },
+      "played": {
+        "n": 540,
+        "wr": 30.37037037037037
+      },
+      "t4": {
+        "n": 355,
+        "wr": 17.464788732394364
+      }
+    }
+  },
+  {
+    "card": "Misty Rainforest",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet grüne und blaue Duals. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetch findet grüne und blaue Duals.",
+    "metrics": {
+      "drawn": {
+        "n": 894,
+        "wr": 24.94407158836689
+      },
+      "played": {
+        "n": 839,
+        "wr": 22.64600715137068
+      },
+      "t4": {
+        "n": 577,
+        "wr": 16.63778162911612
+      }
+    }
+  },
+  {
+    "card": "Mother of Runes",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 27.2 und T4 19.3 passen zur günstigen wiederholten Schutzfunktion.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiger Human schützt wiederholt wichtige Kreaturen.",
+    "metrics": {
+      "drawn": {
+        "n": 737,
+        "wr": 28.08683853459973
+      },
+      "played": {
+        "n": 635,
+        "wr": 27.244094488188974
+      },
+      "t4": {
+        "n": 431,
+        "wr": 19.25754060324826
+      }
+    }
+  },
+  {
+    "card": "Mountain",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Verlässliches ungetapptes Rot und Fetch-Ziel. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Verlässliches ungetapptes Rot und Fetch-Ziel.",
+    "metrics": {
+      "drawn": {
+        "n": 797,
+        "wr": 27.728983688833125
+      },
+      "played": {
+        "n": 664,
+        "wr": 26.054216867469883
+      },
+      "t4": {
+        "n": 469,
+        "wr": 17.48400852878465
+      }
+    }
+  },
+  {
+    "card": "Noble Hierarch",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Die drei Werte sind unauffällig. Ein Mana plus Exalted und relevantes Fixing liefern einen verlässlichen frühen Beitrag.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Ein-Mana-Fixing auf Human, Exalted hilft Einzelangriffen.",
+    "metrics": {
+      "drawn": {
+        "n": 765,
+        "wr": 25.620915032679736
+      },
+      "played": {
+        "n": 774,
+        "wr": 25.968992248062015
+      },
+      "t4": {
+        "n": 473,
+        "wr": 17.970401691331926
+      }
+    }
+  },
+  {
+    "card": "Otawara, Soaring City",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Blaues Land mit flexibler Channel-Antwort. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Blaues Land mit flexibler Channel-Antwort.",
+    "metrics": {
+      "drawn": {
+        "n": 824,
+        "wr": 25.12135922330097
+      },
+      "played": {
+        "n": 665,
+        "wr": 23.909774436090224
+      },
+      "t4": {
+        "n": 499,
+        "wr": 16.63326653306613
+      }
+    }
+  },
+  {
+    "card": "Overwhelming Stampede",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Played 48.8 und Drawn 30.8 stützen den Finisher. Die niedrige T4-WR 14.2 passt zum späten Einsatz.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Wandelt vorhandenes Board in einen direkten Combat-Finisher.",
+    "metrics": {
+      "drawn": {
+        "n": 688,
+        "wr": 30.813953488372093
+      },
+      "played": {
+        "n": 361,
+        "wr": 48.75346260387812
+      },
+      "t4": {
+        "n": 366,
+        "wr": 14.207650273224044
+      }
+    }
+  },
+  {
+    "card": "Paladin Danse, Steel Maverick",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drawn 33.4 und Played 40.8 sind gut. Der Opfer-Schutz für Humans und Artefakte ist situativ begrenzt, aber passend.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Human- und Artefaktschutz ist nützlich, kostet zum Einsatz die Kreatur.",
+    "metrics": {
+      "drawn": {
+        "n": 676,
+        "wr": 33.43195266272189
+      },
+      "played": {
+        "n": 373,
+        "wr": 40.75067024128686
+      },
+      "t4": {
+        "n": 377,
+        "wr": 19.893899204244033
+      }
+    }
+  },
+  {
+    "card": "Path to Exile",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Exile bleibt wichtig, Played 21.7 und T4 16.1 belegen keinen besonderen Vorteil. Kein klarer Cut.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiges Exile-Removal gegen Kreaturen.",
+    "metrics": {
+      "drawn": {
+        "n": 737,
+        "wr": 29.036635006784262
+      },
+      "played": {
+        "n": 531,
+        "wr": 21.657250470809792
+      },
+      "t4": {
+        "n": 411,
+        "wr": 16.05839416058394
+      }
+    }
+  },
+  {
+    "card": "Paths of the Dead",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Human-Fixing und Schutz gegen Counter für Kreaturenspells. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Human-Fixing und Schutz gegen Counter für Kreaturenspells.",
+    "metrics": {
+      "drawn": {
+        "n": 837,
+        "wr": 25.448028673835125
+      },
+      "played": {
+        "n": 769,
+        "wr": 23.927178153446032
+      },
+      "t4": {
+        "n": 503,
+        "wr": 18.290258449304176
+      }
+    }
+  },
+  {
+    "card": "Plains",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Verlässliches Weiss und Fetch-Ziel. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Verlässliches Weiss und Fetch-Ziel.",
+    "metrics": {
+      "drawn": {
+        "n": 761,
+        "wr": 26.28120893561104
+      },
+      "played": {
+        "n": 607,
+        "wr": 23.064250411861615
+      },
+      "t4": {
+        "n": 463,
+        "wr": 15.766738660907128
+      }
+    }
+  },
+  {
+    "card": "Plaza of Heroes",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fixing für Legends und Schutz für den Commander. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fixing für Legends und Schutz für den Commander.",
+    "metrics": {
+      "drawn": {
+        "n": 770,
+        "wr": 28.7012987012987
+      },
+      "played": {
+        "n": 572,
+        "wr": 26.74825174825175
+      },
+      "t4": {
+        "n": 451,
+        "wr": 17.738359201773836
+      }
+    }
+  },
+  {
+    "card": "Professional Face-Breaker",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drawn 31.1 und Played 38.6 stützen Mana und Karten aus Combat. T4 18.4 ist solide.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Combat erzeugt Mana oder Karten auf einem Human.",
+    "metrics": {
+      "drawn": {
+        "n": 653,
+        "wr": 31.08728943338438
+      },
+      "played": {
+        "n": 415,
+        "wr": 38.55421686746988
+      },
+      "t4": {
+        "n": 354,
+        "wr": 18.361581920903955
+      }
+    }
+  },
+  {
+    "card": "Ranger-Captain of Eos",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drawn 30.0 und Played 34.0 stützen Tutor und Absicherung. T4 18.2 ist für den günstigen Human gut.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Tutort frühe Mana- oder Schutzkreaturen und bietet Interaktion.",
+    "metrics": {
+      "drawn": {
+        "n": 664,
+        "wr": 29.96987951807229
+      },
+      "played": {
+        "n": 456,
+        "wr": 33.99122807017544
+      },
+      "t4": {
+        "n": 341,
+        "wr": 18.181818181818183
+      }
+    }
+  },
+  {
+    "card": "Recruiter of the Guard",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drawn 28.5 und Played 31.0 stützen den Tutor. T4 16.4 bleibt durchschnittlich, passende kleine Ziele sind zahlreich.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Flexibler Human-Tutor für wichtige kleinere Kreaturen.",
+    "metrics": {
+      "drawn": {
+        "n": 706,
+        "wr": 28.47025495750708
+      },
+      "played": {
+        "n": 532,
+        "wr": 31.015037593984964
+      },
+      "t4": {
+        "n": 371,
+        "wr": 16.442048517520217
+      }
+    }
+  },
+  {
+    "card": "Rejuvenating Springs",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Im Viererpod meist ungetapptes grün-blaues Fixing. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Im Viererpod meist ungetapptes grün-blaues Fixing.",
+    "metrics": {
+      "drawn": {
+        "n": 847,
+        "wr": 24.793388429752067
+      },
+      "played": {
+        "n": 735,
+        "wr": 22.312925170068027
+      },
+      "t4": {
+        "n": 523,
+        "wr": 16.061185468451242
+      }
+    }
+  },
+  {
+    "card": "Roaming Throne",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Verdoppelt viele ausgelöste Human- und Commander-Fähigkeiten. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Verdoppelt viele ausgelöste Human- und Commander-Fähigkeiten.",
+    "metrics": {
+      "drawn": {
+        "n": 669,
+        "wr": 29.74588938714499
+      },
+      "played": {
+        "n": 316,
+        "wr": 41.139240506329116
+      },
+      "t4": {
+        "n": 364,
+        "wr": 16.758241758241756
+      }
+    }
+  },
+  {
+    "card": "Sacred Foundry",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Played 20.1 bei stabilen Landzugängen; Fetchbarkeit und Farben begrenzen die Austauschbarkeit.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetchbares rotes und weisses Dual.",
+    "metrics": {
+      "drawn": {
+        "n": 734,
+        "wr": 21.798365122615802
+      },
+      "played": {
+        "n": 672,
+        "wr": 20.089285714285715
+      },
+      "t4": {
+        "n": 523,
+        "wr": 16.44359464627151
+      }
+    }
+  },
+  {
+    "card": "Samut, Hazoret's Champion",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drawn 29.5, Played 34.2 und T4 21.1 stützen Haste für Mana-Humans und Combat.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Haste beschleunigt Mana-Humans und Combat.",
+    "metrics": {
+      "drawn": {
+        "n": 716,
+        "wr": 29.46927374301676
+      },
+      "played": {
+        "n": 688,
+        "wr": 34.156976744186046
+      },
+      "t4": {
+        "n": 427,
+        "wr": 21.07728337236534
+      }
+    }
+  },
+  {
+    "card": "Scalding Tarn",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet blaue und rote Duals. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetch findet blaue und rote Duals.",
+    "metrics": {
+      "drawn": {
+        "n": 866,
+        "wr": 25.057736720554274
+      },
+      "played": {
+        "n": 804,
+        "wr": 23.134328358208954
+      },
+      "t4": {
+        "n": 572,
+        "wr": 17.482517482517483
+      }
+    }
+  },
+  {
+    "card": "Sea of Clouds",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Meist ungetapptes blau-weisses Fixing. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Meist ungetapptes blau-weisses Fixing.",
+    "metrics": {
+      "drawn": {
+        "n": 847,
+        "wr": 25.02951593860685
+      },
+      "played": {
+        "n": 752,
+        "wr": 23.670212765957448
+      },
+      "t4": {
+        "n": 547,
+        "wr": 18.281535648994517
+      }
+    }
+  },
+  {
+    "card": "Selvala, Heart of the Wilds",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Alle drei Werte sind gut. Mana und möglicher Draw ergänzen die Kreaturenentwicklung.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kreaturen liefern flexibles Mana und können Karten nachziehen.",
+    "metrics": {
+      "drawn": {
+        "n": 640,
+        "wr": 30.46875
+      },
+      "played": {
+        "n": 515,
+        "wr": 33.78640776699029
+      },
+      "t4": {
+        "n": 353,
+        "wr": 22.379603399433428
+      }
+    }
+  },
+  {
+    "card": "Sink into Stupor",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Frühe Interaktion oder blaues Land als Flexslot. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Frühe Interaktion oder blaues Land als Flexslot.",
+    "metrics": {
+      "drawn": {
+        "n": 844,
+        "wr": 26.658767772511847
+      },
+      "played": {
+        "n": 749,
+        "wr": 22.563417890520697
+      },
+      "t4": {
+        "n": 493,
+        "wr": 16.43002028397566
+      }
+    }
+  },
+  {
+    "card": "Sol Ring",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Sol Ring liefert zuverlässig frühes Tempo. T4 19.1 und unauffällige übrige Werte widersprechen dem nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Sehr effiziente frühe Beschleunigung.",
+    "metrics": {
+      "drawn": {
+        "n": 787,
+        "wr": 26.55654383735705
+      },
+      "played": {
+        "n": 767,
+        "wr": 26.727509778357234
+      },
+      "t4": {
+        "n": 471,
+        "wr": 19.10828025477707
+      }
+    }
+  },
+  {
+    "card": "Spectator Seating",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Meist ungetapptes rot-weisses Fixing. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Meist ungetapptes rot-weisses Fixing.",
+    "metrics": {
+      "drawn": {
+        "n": 841,
+        "wr": 27.110582639714625
+      },
+      "played": {
+        "n": 738,
+        "wr": 23.848238482384822
+      },
+      "t4": {
+        "n": 492,
+        "wr": 16.869918699186993
+      }
+    }
+  },
+  {
+    "card": "Stomping Ground",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetchbares rot-grünes Dual. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetchbares rot-grünes Dual.",
+    "metrics": {
+      "drawn": {
+        "n": 832,
+        "wr": 25.0
+      },
+      "played": {
+        "n": 758,
+        "wr": 22.163588390501317
+      },
+      "t4": {
+        "n": 525,
+        "wr": 15.619047619047619
+      }
+    }
+  },
+  {
+    "card": "Swan Song",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Günstige Interaktion, aber Played 20.6 und T4 16.2. Ziele sind eingeschränkt und geben einen Bird.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiger Counter gegen wichtige Noncreature-Spells.",
+    "metrics": {
+      "drawn": {
+        "n": 731,
+        "wr": 25.581395348837212
+      },
+      "played": {
+        "n": 465,
+        "wr": 20.64516129032258
+      },
+      "t4": {
+        "n": 457,
+        "wr": 16.192560175054705
+      }
+    }
+  },
+  {
+    "card": "Swords to Plowshares",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Played 19.5 und T4 14.0 sind niedrig. Effizientes Exile bleibt wertvoll, gezielte Interaktionsprüfung sinnvoll.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiges Exile-Removal ohne gegnerisches Ramp.",
+    "metrics": {
+      "drawn": {
+        "n": 723,
+        "wr": 26.00276625172891
+      },
+      "played": {
+        "n": 523,
+        "wr": 19.50286806883365
+      },
+      "t4": {
+        "n": 415,
+        "wr": 13.975903614457833
+      }
+    }
+  },
+  {
+    "card": "Temple Garden",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Drawn 20.2 und Played 19.1 sind niedrig. Als Dual relevant, aber Mana-Basis und tatsächliche Farbanforderungen prüfen.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetchbares grün-weisses Dual.",
+    "metrics": {
+      "drawn": {
+        "n": 590,
+        "wr": 20.16949152542373
+      },
+      "played": {
+        "n": 559,
+        "wr": 19.141323792486585
+      },
+      "t4": {
+        "n": 475,
+        "wr": 15.789473684210526
+      }
+    }
+  },
+  {
+    "card": "Thalia, Guardian of Thraben",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Eigene Noncreature-Spells werden ebenfalls teurer. T4 13.8 stützt keine klare Stärke.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Früher Human-Stax, beste Wirkung gegen spelllastige Gegner, trifft eigene Spells.",
+    "metrics": {
+      "drawn": {
+        "n": 713,
+        "wr": 25.385694249649372
+      },
+      "played": {
+        "n": 566,
+        "wr": 27.73851590106007
+      },
+      "t4": {
+        "n": 406,
+        "wr": 13.793103448275861
+      }
+    }
+  },
+  {
+    "card": "The One Ring",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drawn 29.5, Played 34.7 und T4 19.1 stützen die starke Kartenquelle.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Wiederholter Kartennachschub und Zeitgewinn beim Ausspielen.",
+    "metrics": {
+      "drawn": {
+        "n": 662,
+        "wr": 29.45619335347432
+      },
+      "played": {
+        "n": 539,
+        "wr": 34.69387755102041
+      },
+      "t4": {
+        "n": 383,
+        "wr": 19.06005221932115
+      }
+    }
+  },
+  {
+    "card": "The Queen of Dale",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Alle drei Werte unauffällig bis niedrig; günstiger Human mit bedingtem Kartenvorteil.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiger Human liefert im Viererpod wiederholt Kartenauswahl und Human-Tokens.",
+    "metrics": {
+      "drawn": {
+        "n": 796,
+        "wr": 25.0
+      },
+      "played": {
+        "n": 739,
+        "wr": 26.38700947225981
+      },
+      "t4": {
+        "n": 485,
+        "wr": 15.463917525773196
+      }
+    }
+  },
+  {
+    "card": "Torens, Fist of the Angels",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Drawn 27.4 und Played 29.6 stützen den Human-Token-Plan. T4 16.1 ist neutral.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kreaturenspells erzeugen Humans und tragen den Boardaufbau.",
+    "metrics": {
+      "drawn": {
+        "n": 719,
+        "wr": 27.399165507649514
+      },
+      "played": {
+        "n": 646,
+        "wr": 29.566563467492262
+      },
+      "t4": {
+        "n": 397,
+        "wr": 16.120906801007557
+      }
+    }
+  },
+  {
+    "card": "Voice of Victory",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "T4 14.9 und mittelmässige übrige Werte. Schutz eigener Züge ist wertvoll, Nutzen hängt vom Zeitpunkt ab.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Schützt eigene Züge und erzeugt angreifende Tokens.",
+    "metrics": {
+      "drawn": {
+        "n": 699,
+        "wr": 25.75107296137339
+      },
+      "played": {
+        "n": 507,
+        "wr": 25.443786982248522
+      },
+      "t4": {
+        "n": 396,
+        "wr": 14.898989898989898
+      }
+    }
+  },
+  {
+    "card": "Welcoming Vampire",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Played 34.2 stützt die Draw-Rolle, T4 15.7 bleibt mässig. Benötigt kleine eintretende Kreaturen.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Häufige kleine Kreaturen ermöglichen wiederholten Kartennachschub.",
+    "metrics": {
+      "drawn": {
+        "n": 700,
+        "wr": 26.71428571428571
+      },
+      "played": {
+        "n": 316,
+        "wr": 34.177215189873415
+      },
+      "t4": {
+        "n": 376,
+        "wr": 15.691489361702127
+      }
+    }
+  },
+  {
+    "card": "Windswept Heath",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet grüne und weisse Duals. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetch findet grüne und weisse Duals.",
+    "metrics": {
+      "drawn": {
+        "n": 887,
+        "wr": 24.689966178128522
+      },
+      "played": {
+        "n": 828,
+        "wr": 23.55072463768116
+      },
+      "t4": {
+        "n": 575,
+        "wr": 17.565217391304348
+      }
+    }
+  },
+  {
+    "card": "Witch Enchanter",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Land-Flexibilität und Removal auf einer Kreatur. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Land-Flexibilität und Removal auf einer Kreatur.",
+    "metrics": {
+      "drawn": {
+        "n": 857,
+        "wr": 26.60443407234539
+      },
+      "played": {
+        "n": 787,
+        "wr": 25.667090216010163
+      },
+      "t4": {
+        "n": 509,
+        "wr": 15.913555992141454
+      }
+    }
+  },
+  {
+    "card": "Wooded Foothills",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet grüne und rote Duals. Die bedingten WRs isolieren den Mana-Beitrag nicht.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Fetch findet grüne und rote Duals.",
+    "metrics": {
+      "drawn": {
+        "n": 853,
+        "wr": 26.494724501758498
+      },
+      "played": {
+        "n": 783,
+        "wr": 24.26564495530013
+      },
+      "t4": {
+        "n": 548,
+        "wr": 17.153284671532848
+      }
+    }
+  },
+  {
+    "card": "Yavimaya, Cradle of Growth",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Grün-Fixing hilft Fetches, kostet jedoch einen farbneutralen Slot. Werte zeigen keinen klaren Mehrwert.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Verbessert Grün-Fixing, kostet einen Slot ohne direkten Vierfarben-Zugang.",
+    "metrics": {
+      "drawn": {
+        "n": 830,
+        "wr": 24.93975903614458
+      },
+      "played": {
+        "n": 670,
+        "wr": 22.98507462686567
+      },
+      "t4": {
+        "n": 530,
+        "wr": 17.547169811320753
+      }
+    }
+  },
+  {
+    "card": "Aragorn and Arwen, Wed",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 48.6 bei nur 37 Einsätzen, T4 19.3. Sechs Mana und Boardaufbau begrenzen die Sicherheit.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Human-Tokens und Wachstumszähler passen, sechs Mana ist spät.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 26.732673267326735
+      },
+      "played": {
+        "n": 37,
+        "wr": 48.64864864864865
+      },
+      "t4": {
+        "n": 57,
+        "wr": 19.298245614035086
+      }
+    }
+  },
+  {
+    "card": "Skullclamp",
+    "origin": "Testboard",
+    "tag": "Weak",
+    "reason": "Drawn 18.0, Played 17.5, T4 9.7. Trotz Token-Synergie schwache Ergebnisse in allen drei Metriken.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Viele 1/1-Tokens und Mana-Humans können günstig in Karten umgewandelt werden.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 18.0
+      },
+      "played": {
+        "n": 97,
+        "wr": 17.525773195876287
+      },
+      "t4": {
+        "n": 62,
+        "wr": 9.67741935483871
+      }
+    }
+  },
+  {
+    "card": "Lightning Greaves",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn und Played gut, T4 13.6. Haste hilft früh, Shroud behindert eigene gezielte Effekte.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Haste hilft Mana-Humans sofort, Shroud behindert eigene gezielte Effekte.",
+    "metrics": {
+      "drawn": {
+        "n": 102,
+        "wr": 30.392156862745097
+      },
+      "played": {
+        "n": 98,
+        "wr": 31.63265306122449
+      },
+      "t4": {
+        "n": 66,
+        "wr": 13.636363636363635
+      }
+    }
+  },
+  {
+    "card": "Éowyn, Shieldmaiden",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "37.6 Drawn, 54.8 Played und 31.0 T4 stützen die Human-Tokens. Played N 62 bleibt begrenzt.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Human-Synergie liefert Haste-Tokens und später Karten.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 37.62376237623762
+      },
+      "played": {
+        "n": 62,
+        "wr": 54.83870967741935
+      },
+      "t4": {
+        "n": 58,
+        "wr": 31.03448275862069
+      }
+    }
+  },
+  {
+    "card": "King T'Challa",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "T4 19.4 ist gut, Drawn 24.5 und Played 26.6 sind mittelmässig. Wiederholter Draw ist podabhängig.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Wiederholtes Ziehen bei zweiten Karten verschiedener Spieler, Human mit optionaler Transformation.",
+    "metrics": {
+      "drawn": {
+        "n": 102,
+        "wr": 24.509803921568626
+      },
+      "played": {
+        "n": 79,
+        "wr": 26.582278481012654
+      },
+      "t4": {
+        "n": 67,
+        "wr": 19.402985074626866
+      }
+    }
+  },
+  {
+    "card": "March of Otherworldly Light",
+    "origin": "Testboard",
+    "tag": "Weak",
+    "reason": "Played 14.9 und T4 7.4 sind schwach. Flexible Exile-Kosten erschweren teure Ziele, Pitch kostet Karten.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Flexibles Exile-Removal, teurer gegen grosse Ziele oder Kartenverlust für Tempo.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 24.752475247524753
+      },
+      "played": {
+        "n": 47,
+        "wr": 14.893617021276595
+      },
+      "t4": {
+        "n": 54,
+        "wr": 7.4074074074074066
+      }
+    }
+  },
+  {
+    "card": "Generous Gift",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 31.1, aber Played 19.4 bei 62 Einsätzen. Breites Removal hilft, gibt dem Gegner jedoch einen Körper.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Breites Instant-Removal, der 3/3-Token ist meist tragbar.",
+    "metrics": {
+      "drawn": {
+        "n": 103,
+        "wr": 31.06796116504854
+      },
+      "played": {
+        "n": 62,
+        "wr": 19.35483870967742
+      },
+      "t4": {
+        "n": 62,
+        "wr": 17.741935483870968
+      }
+    }
+  },
+  {
+    "card": "Beast Within",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Günstiges breites Removal, Played 23.8 bei 42 Einsätzen. Token-Nachteil und begrenztes N lassen den Vorteil offen.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Breites Instant-Removal in Grün, mit 3/3-Token als Nachteil.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 26.0
+      },
+      "played": {
+        "n": 42,
+        "wr": 23.809523809523807
+      },
+      "t4": {
+        "n": 52,
+        "wr": 13.461538461538462
+      }
+    }
+  },
+  {
+    "card": "Chaos Warp",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 14.8 bei 27 Einsätzen, Drawn 29.4. Zufälliger Ersatz und geringe Nutzung erschweren die Bewertung.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Trifft fast jedes Permanent, Zufallsergebnis kann Gegner stärken.",
+    "metrics": {
+      "drawn": {
+        "n": 102,
+        "wr": 29.411764705882355
+      },
+      "played": {
+        "n": 27,
+        "wr": 14.814814814814813
+      },
+      "t4": {
+        "n": 55,
+        "wr": 18.181818181818183
+      }
+    }
+  },
+  {
+    "card": "Resculpt",
+    "origin": "Testboard",
+    "tag": "Weak",
+    "reason": "Drawn 21.8, Played 17.5 und T4 11.3. Der gegnerische 4/4-Ersatz ist ein wesentlicher Tempo-Nachteil.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Exile für Artefakt oder Kreatur, 4/4-Ersatz begrenzt Tempo gegen kleine Ziele.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 21.782178217821784
+      },
+      "played": {
+        "n": 63,
+        "wr": 17.46031746031746
+      },
+      "t4": {
+        "n": 62,
+        "wr": 11.29032258064516
+      }
+    }
+  },
+  {
+    "card": "Dovin's Veto",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Effizienter Counter mit engerem Zielbereich. Played N 33 und T4 12.1 liefern noch wenig Sicherheit.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Sehr effiziente Absicherung wichtiger Noncreature-Spells.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 26.732673267326735
+      },
+      "played": {
+        "n": 33,
+        "wr": 24.242424242424242
+      },
+      "t4": {
+        "n": 58,
+        "wr": 12.068965517241379
+      }
+    }
+  },
+  {
+    "card": "Flusterstorm",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 36.6, aber nur sechs Played und T4 21.3. Situationality verhindert ein pauschales Strong.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Stark gegen Counter und Spell-Ketten, trifft keine Permanents.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 36.633663366336634
+      },
+      "played": {
+        "n": 6,
+        "wr": 0.0
+      },
+      "t4": {
+        "n": 47,
+        "wr": 21.27659574468085
+      }
+    }
+  },
+  {
+    "card": "An Offer You Can't Refuse",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Ein Mana ist günstig, T4 18.9 ordentlich. Zwei Treasures können Combo-Gegner stark beschleunigen.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Ein Mana ist effizient, zwei gegnerische Treasures können entscheidend sein.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 28.999999999999996
+      },
+      "played": {
+        "n": 50,
+        "wr": 26.0
+      },
+      "t4": {
+        "n": 53,
+        "wr": 18.867924528301888
+      }
+    }
+  },
+  {
+    "card": "Teferi's Protection",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Sehr breiter Schutz, aber Played N 33 und T4 13.6. Wert hängt von drohenden Wipes und Interaktion ab.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Breiter Schutz vor vielen Wipes und zielenden Effekten.",
+    "metrics": {
+      "drawn": {
+        "n": 102,
+        "wr": 25.49019607843137
+      },
+      "played": {
+        "n": 33,
+        "wr": 18.181818181818183
+      },
+      "t4": {
+        "n": 59,
+        "wr": 13.559322033898304
+      }
+    }
+  },
+  {
+    "card": "Heroic Intervention",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Drawn 30.9, Played 33.3 und T4 20.3 stützen günstigen Boardschutz. Played N 42 bleibt klein.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiger Schutz des gesamten Boards vor Zerstörung und gezielten Effekten.",
+    "metrics": {
+      "drawn": {
+        "n": 110,
+        "wr": 30.909090909090907
+      },
+      "played": {
+        "n": 42,
+        "wr": 33.33333333333333
+      },
+      "t4": {
+        "n": 64,
+        "wr": 20.3125
+      }
+    }
+  },
+  {
+    "card": "Veil of Summer",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Hohe Drawn- und T4-WR, nur 11 Played. Gegen passende Farben stark, ausserhalb davon eingeschränkt.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Sehr effizient gegen Blau und Schwarz, in anderen Situationen begrenzt.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 35.64356435643564
+      },
+      "played": {
+        "n": 11,
+        "wr": 27.27272727272727
+      },
+      "t4": {
+        "n": 51,
+        "wr": 27.450980392156865
+      }
+    }
+  },
+  {
+    "card": "Tamiyo's Safekeeping",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played und T4 gut, aber nur Einzelzielschutz. Einsatz ist situationsabhängig.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Günstiger Schutz eines Permanents, wenig gegen Boardwipes.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 26.732673267326735
+      },
+      "played": {
+        "n": 43,
+        "wr": 30.23255813953488
+      },
+      "t4": {
+        "n": 53,
+        "wr": 20.754716981132077
+      }
+    }
+  },
+  {
+    "card": "Boros Charm",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 50.0 bei nur zehn Einsätzen, Drawn 21.0 und T4 12.8. Flexibel, aber Evidenz widersprüchlich.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Boardschutz und Double Strike flexibel, Rot-Weiss offen halten ist nötig.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 21.0
+      },
+      "played": {
+        "n": 10,
+        "wr": 50.0
+      },
+      "t4": {
+        "n": 47,
+        "wr": 12.76595744680851
+      }
+    }
+  },
+  {
+    "card": "Get Lost",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Günstig, aber Played 19.7 und T4 15.5. Zwei Maps können Gegnern Ressourcen liefern.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Günstiges Removal mit zwei Maps für den Gegner.",
+    "metrics": {
+      "drawn": {
+        "n": 105,
+        "wr": 27.61904761904762
+      },
+      "played": {
+        "n": 66,
+        "wr": 19.696969696969695
+      },
+      "t4": {
+        "n": 58,
+        "wr": 15.517241379310345
+      }
+    }
+  },
+  {
+    "card": "Enlightened Tutor",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Alle drei Werte solide; günstiger Tutor findet zentrale Artefakte oder Enchantments. Zugriff erfolgt oben.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiger Tutor für zentrale Artefakte und Enchantments, Karte landet oben.",
+    "metrics": {
+      "drawn": {
+        "n": 104,
+        "wr": 28.846153846153843
+      },
+      "played": {
+        "n": 102,
+        "wr": 28.431372549019606
+      },
+      "t4": {
+        "n": 68,
+        "wr": 20.588235294117645
+      }
+    }
+  },
+  {
+    "card": "Farewell",
+    "origin": "Testboard",
+    "tag": "Weak",
+    "reason": "Drawn 18.6 und T4 10.2 sind schwach. Sechs Mana und eigener Boardverlust passen schlecht zum Combat-Plan.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Exiliert breite Permanents, kostet sechs Mana und räumt eigenes Board ab.",
+    "metrics": {
+      "drawn": {
+        "n": 102,
+        "wr": 18.627450980392158
+      },
+      "played": {
+        "n": 49,
+        "wr": 22.448979591836736
+      },
+      "t4": {
+        "n": 49,
+        "wr": 10.204081632653061
+      }
+    }
+  },
+  {
+    "card": "Smothering Tithe",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Played 35.5 und T4 18.0 stützen Ramp, aber vier Mana und fehlender Human bleiben Opportunitätskosten.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Wiederholtes Mana durch gegnerische Draws finanziert teure Züge.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 28.000000000000004
+      },
+      "played": {
+        "n": 62,
+        "wr": 35.483870967741936
+      },
+      "t4": {
+        "n": 50,
+        "wr": 18.0
+      }
+    }
+  },
+  {
+    "card": "Cyclonic Rift",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Drawn 30.0 und Played 30.2 stützen Tempo. T4 13.2 passt zum teuren Overload, günstiger Einzelmodus bleibt relevant.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Flexibles Tempo-Removal mit starkem späterem Overload.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 30.0
+      },
+      "played": {
+        "n": 106,
+        "wr": 30.18867924528302
+      },
+      "t4": {
+        "n": 53,
+        "wr": 13.20754716981132
+      }
+    }
+  },
+  {
+    "card": "Displacer Kitten",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 37.1 bei 62 Einsätzen, T4 5.4. Blink braucht wertvolle Ziele und kann ohne sie wenig beitragen.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Starke Blink-Synergien mit ETBs und Spells, benötigt weitere wertvolle Ziele.",
+    "metrics": {
+      "drawn": {
+        "n": 108,
+        "wr": 27.77777777777778
+      },
+      "played": {
+        "n": 62,
+        "wr": 37.096774193548384
+      },
+      "t4": {
+        "n": 56,
+        "wr": 5.357142857142857
+      }
+    }
+  },
+  {
+    "card": "Force of Will",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Drawn 41.0 und T4 22.4 stützen kostenlose Interaktion. Nur 34 Played und Bedarf an blauer Karte beachten.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kostenloser universeller Counter gegen kritische Spells bei blauer Karte.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 41.0
+      },
+      "played": {
+        "n": 34,
+        "wr": 29.411764705882355
+      },
+      "t4": {
+        "n": 49,
+        "wr": 22.448979591836736
+      }
+    }
+  },
+  {
+    "card": "Mana Drain",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 9.5 bei 21 Einsätzen und Drawn 18.8 sind auffällig. Doppelt Blau erschwert den Einsatz, Mana-Rückfluss bleibt situativ.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Counter mit möglichem Mana-Tempo, braucht zwei blaue Mana.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 18.81188118811881
+      },
+      "played": {
+        "n": 21,
+        "wr": 9.523809523809524
+      },
+      "t4": {
+        "n": 56,
+        "wr": 14.285714285714285
+      }
+    }
+  },
+  {
+    "card": "Mystical Tutor",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "T4 17.9 und übrige Werte mittelmässig. Günstige Tutor-Flexibilität, aber Karte erst auf die Bibliothek.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiger Tutor für gezielte Interaktion und Finisher, verzögerter Zugriff.",
+    "metrics": {
+      "drawn": {
+        "n": 106,
+        "wr": 26.41509433962264
+      },
+      "played": {
+        "n": 95,
+        "wr": 26.31578947368421
+      },
+      "t4": {
+        "n": 67,
+        "wr": 17.91044776119403
+      }
+    }
+  },
+  {
+    "card": "Narset, Parter of Veils",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 30.9 bei 68 Einsätzen, Drawn und T4 mittelmässig. Draw-Auswahl und Hate brauchen Boardschutz.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Draw-Auswahl und gegnerische Einschränkung, braucht Schutz und Noncreature-Treffer.",
+    "metrics": {
+      "drawn": {
+        "n": 104,
+        "wr": 26.923076923076923
+      },
+      "played": {
+        "n": 68,
+        "wr": 30.88235294117647
+      },
+      "t4": {
+        "n": 64,
+        "wr": 15.625
+      }
+    }
+  },
+  {
+    "card": "Rhystic Study",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 21.6 und T4 14.1 sind niedrig. Langfristiger Draw kann wertvoll sein, im schnellen B4-Fenster unklar.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Wiederholte günstige Kartenquelle in einem aktiven Viererpod.",
+    "metrics": {
+      "drawn": {
+        "n": 102,
+        "wr": 21.568627450980394
+      },
+      "played": {
+        "n": 83,
+        "wr": 22.89156626506024
+      },
+      "t4": {
+        "n": 64,
+        "wr": 14.0625
+      }
+    }
+  },
+  {
+    "card": "Gamble",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Drawn 35.6, Played 40.4 und T4 25.9 stützen den günstigen Tutor trotz zufälligem Abwurf.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Günstiger universeller Tutor mit zufälligem Abwurf und zusätzlichem Kartenverlust.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 35.64356435643564
+      },
+      "played": {
+        "n": 99,
+        "wr": 40.4040404040404
+      },
+      "t4": {
+        "n": 58,
+        "wr": 25.862068965517242
+      }
+    }
+  },
+  {
+    "card": "Jeska's Will",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 30.6 bei 72 Einsätzen, T4 13.8. Mit Commander hoher Ertrag, ohne ihn weniger flexibel.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Liefert Tempo und Karten, besonders stark mit liegendem Commander.",
+    "metrics": {
+      "drawn": {
+        "n": 107,
+        "wr": 23.364485981308412
+      },
+      "played": {
+        "n": 72,
+        "wr": 30.555555555555557
+      },
+      "t4": {
+        "n": 65,
+        "wr": 13.846153846153847
+      }
+    }
+  },
+  {
+    "card": "Crop Rotation",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "T4 19.4 ist gut, übrige Werte mittelmässig. Cradle-Suche kann wertvoll sein, kostet aber ein Land.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Findet situativ Cradle oder Fixing, kostet allerdings ein Land.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 25.742574257425744
+      },
+      "played": {
+        "n": 101,
+        "wr": 25.742574257425744
+      },
+      "t4": {
+        "n": 62,
+        "wr": 19.35483870967742
+      }
+    }
+  },
+  {
+    "card": "Natural Order",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Drawn 33.0, Played 50.0 und T4 26.4 stützen die Tutor-Linie. Grünes Opfer und Ziel bleiben Voraussetzungen.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Frühe starke Kreaturentutor-Linie, braucht grünes Opfer und gutes Ziel.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 33.0
+      },
+      "played": {
+        "n": 48,
+        "wr": 50.0
+      },
+      "t4": {
+        "n": 53,
+        "wr": 26.41509433962264
+      }
+    }
+  },
+  {
+    "card": "Seedborn Muse",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 38.2 bei 68 Einsätzen, Drawn 31.1. Ohne zusätzliche Aktivierungen oder Instants ist Enttappen weniger wert.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Enttappt Mana in gegnerischen Zügen, hoher Preis ohne passende Aktivierungen.",
+    "metrics": {
+      "drawn": {
+        "n": 106,
+        "wr": 31.132075471698112
+      },
+      "played": {
+        "n": 68,
+        "wr": 38.23529411764706
+      },
+      "t4": {
+        "n": 47,
+        "wr": 17.02127659574468
+      }
+    }
+  },
+  {
+    "card": "Survival of the Fittest",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "T4 5.3 bei 57 frühen Zugriffen und Played 22.2. Wiederholbarer Tutor braucht Kreaturen auf der Hand, daher unklar.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Wiederholbarer Kreaturentutor mit hoher Zielauswahl, braucht Kreaturen auf der Hand.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 24.752475247524753
+      },
+      "played": {
+        "n": 90,
+        "wr": 22.22222222222222
+      },
+      "t4": {
+        "n": 57,
+        "wr": 5.263157894736842
+      }
+    }
+  },
+  {
+    "card": "Sylvan Primordial",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 34.4 bei 32 Einsätzen, Drawn 21.2. Sieben Mana und fehlende Human-Synergie begrenzen die Sicherheit.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Starker ETB gegen mehrere Gegner, sieben Mana und kein Human.",
+    "metrics": {
+      "drawn": {
+        "n": 104,
+        "wr": 21.153846153846153
+      },
+      "played": {
+        "n": 32,
+        "wr": 34.375
+      },
+      "t4": {
+        "n": 65,
+        "wr": 16.923076923076923
+      }
+    }
+  },
+  {
+    "card": "Worldly Tutor",
+    "origin": "Testboard",
+    "tag": "Weak",
+    "reason": "Drawn 17.1, Played 17.9 und T4 4.9. Topdeck-Verzögerung und geringe Zusatzsynergie gegenüber anderen Tutoren.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiger flexibler Kreaturentutor, Karte kommt auf die Bibliothek.",
+    "metrics": {
+      "drawn": {
+        "n": 105,
+        "wr": 17.142857142857142
+      },
+      "played": {
+        "n": 95,
+        "wr": 17.894736842105264
+      },
+      "t4": {
+        "n": 61,
+        "wr": 4.918032786885246
+      }
+    }
+  },
+  {
+    "card": "Grand Arbiter Augustin IV",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 33.3, T4 15.5. Kostensenkung für Weiss/Blau und Tax sind nützlich, der Effekt hängt vom Pod ab.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Human reduziert weisse und blaue Spells und verteuert gegnerische Spells.",
+    "metrics": {
+      "drawn": {
+        "n": 103,
+        "wr": 28.155339805825243
+      },
+      "played": {
+        "n": 72,
+        "wr": 33.33333333333333
+      },
+      "t4": {
+        "n": 58,
+        "wr": 15.517241379310345
+      }
+    }
+  },
+  {
+    "card": "Ancient Tomb",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 23.8, Played 20.7 und T4 10.0. Farblose Beschleunigung ist im Vierfarbendeck begrenzt.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Starkes frühes Mana, Farbanforderungen eines Vierfarbendecks begrenzen Nutzen.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 23.762376237623762
+      },
+      "played": {
+        "n": 82,
+        "wr": 20.73170731707317
+      },
+      "t4": {
+        "n": 60,
+        "wr": 10.0
+      }
+    }
+  },
+  {
+    "card": "Chrome Mox",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn und Played mittelmässig, T4 15.0. Kostenloses Fixing kostet eine Handkarte.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kostenloses farbiges Mana gegen eine Karte, hoher Tempo-Gewinn.",
+    "metrics": {
+      "drawn": {
+        "n": 104,
+        "wr": 25.961538461538463
+      },
+      "played": {
+        "n": 109,
+        "wr": 26.605504587155966
+      },
+      "t4": {
+        "n": 60,
+        "wr": 15.0
+      }
+    }
+  },
+  {
+    "card": "Grim Monolith",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 30.9 bei 94 Einsätzen, T4 15.1. Farblose Einmal-Beschleunigung und Enttappkosten begrenzen den Nutzen.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Drei farblose Mana mit Enttappkosten, hilft bei farbintensiven Spells weniger.",
+    "metrics": {
+      "drawn": {
+        "n": 105,
+        "wr": 30.476190476190478
+      },
+      "played": {
+        "n": 94,
+        "wr": 30.851063829787233
+      },
+      "t4": {
+        "n": 53,
+        "wr": 15.09433962264151
+      }
+    }
+  },
+  {
+    "card": "Mana Vault",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "T4 8.6 bei 58 frühen Zugriffen, übrige Werte solide. Einmaliges farbloses Tempo ist nicht immer nutzbar.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Früher Mana-Schub, wenig dauerhafte Farben und Enttappkosten.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 28.999999999999996
+      },
+      "played": {
+        "n": 95,
+        "wr": 27.368421052631582
+      },
+      "t4": {
+        "n": 58,
+        "wr": 8.620689655172415
+      }
+    }
+  },
+  {
+    "card": "Mox Amber",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Alle Werte mittelmässig. Kostenloses Mana benötigt bereits ein legendäres Permanent in passender Farbe.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Kostenloses Mana erst mit legendärem Permanent in passender Farbe.",
+    "metrics": {
+      "drawn": {
+        "n": 109,
+        "wr": 25.688073394495415
+      },
+      "played": {
+        "n": 109,
+        "wr": 26.605504587155966
+      },
+      "t4": {
+        "n": 67,
+        "wr": 14.925373134328357
+      }
+    }
+  },
+  {
+    "card": "Mox Diamond",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 20.0 und T4 13.3 sind niedrig. Kostenloses Vierfarben-Mana kostet ein Land, Handqualität entscheidend.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kostenloses Vierfarben-Fixing bei ausreichender Landhand.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 20.0
+      },
+      "played": {
+        "n": 67,
+        "wr": 22.388059701492537
+      },
+      "t4": {
+        "n": 60,
+        "wr": 13.333333333333334
+      }
+    }
+  },
+  {
+    "card": "Katilda, Dawnhart Prime",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 14.2, Played 17.1 trotz 187 Einsätzen und T4 12.9. Human-Mana ist zentral, die schwachen Werte verlangen gezielte Prüfung.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Macht Humans zu Manaquellen und bietet später Boardwachstum.",
+    "metrics": {
+      "drawn": {
+        "n": 106,
+        "wr": 14.150943396226415
+      },
+      "played": {
+        "n": 187,
+        "wr": 17.11229946524064
+      },
+      "t4": {
+        "n": 70,
+        "wr": 12.857142857142856
+      }
+    }
+  },
+  {
+    "card": "Faeburrow Elder",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Drawn 28.4, Played 32.9 und T4 21.1 stützen das mehrfarbige Ramp.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Vigilance-Mana skaliert mit der Farbvielfalt des Decks.",
+    "metrics": {
+      "drawn": {
+        "n": 102,
+        "wr": 28.431372549019606
+      },
+      "played": {
+        "n": 85,
+        "wr": 32.94117647058823
+      },
+      "t4": {
+        "n": 57,
+        "wr": 21.052631578947366
+      }
+    }
+  },
+  {
+    "card": "Hero of Precinct One",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "T4 13.0 und sonst mittelmässige WR. Human-Tokens passen, aber der Ertrag hängt von mehrfarbigen Spells ab.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiger Human erzeugt durch mehrfarbige Spells zusätzliche Humans.",
+    "metrics": {
+      "drawn": {
+        "n": 103,
+        "wr": 25.24271844660194
+      },
+      "played": {
+        "n": 81,
+        "wr": 25.925925925925924
+      },
+      "t4": {
+        "n": 54,
+        "wr": 12.962962962962962
+      }
+    }
+  },
+  {
+    "card": "Imperial Recruiter",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Played 37.7 und Drawn 28.0 stützen den Kreaturentutor. T4 14.9 ist für drei Mana mässig.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kreaturentutor auf einer Kreatur mit vielen passenden Zielen.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 28.000000000000004
+      },
+      "played": {
+        "n": 69,
+        "wr": 37.68115942028986
+      },
+      "t4": {
+        "n": 47,
+        "wr": 14.893617021276595
+      }
+    }
+  },
+  {
+    "card": "Spellseeker",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Alle drei Werte stützen den günstigen Tutor für Interaktion und Utility.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Tutor für Interaktion oder Utility auf einem Human.",
+    "metrics": {
+      "drawn": {
+        "n": 103,
+        "wr": 30.097087378640776
+      },
+      "played": {
+        "n": 62,
+        "wr": 32.25806451612903
+      },
+      "t4": {
+        "n": 60,
+        "wr": 20.0
+      }
+    }
+  },
+  {
+    "card": "Ragavan, Nimble Pilferer",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 31.7 und T4 19.2 sind gut, Combat-Treffer und fehlende Human-Synergie begrenzen die Verlässlichkeit.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Günstiges Tempo bei erfolgreichem Angriff, wenig Human-Synergie und blockierbar.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 31.683168316831683
+      },
+      "played": {
+        "n": 75,
+        "wr": 29.333333333333332
+      },
+      "t4": {
+        "n": 52,
+        "wr": 19.230769230769234
+      }
+    }
+  },
+  {
+    "card": "Loran of the Third Path",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Drawn 31.7 und Played 32.4 stützen den Human mit Removal. T4 16.9 bleibt mittelmässig.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Human mit Removal und optionalem Kartentausch.",
+    "metrics": {
+      "drawn": {
+        "n": 104,
+        "wr": 31.73076923076923
+      },
+      "played": {
+        "n": 105,
+        "wr": 32.38095238095238
+      },
+      "t4": {
+        "n": 59,
+        "wr": 16.94915254237288
+      }
+    }
+  },
+  {
+    "card": "Delney, Streetwise Lookout",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Played 34.4 und T4 19.6 stützen Trigger-Verstärkung und Combat bei passender Kreaturenkurve.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Verstärkt Trigger kleiner Kreaturen und erleichtert deren Angriffe.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 27.722772277227726
+      },
+      "played": {
+        "n": 64,
+        "wr": 34.375
+      },
+      "t4": {
+        "n": 56,
+        "wr": 19.642857142857142
+      }
+    }
+  },
+  {
+    "card": "Myrel, Shield of Argive",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Alle Werte mittelmässig bis niedrig. Schutz eigener Züge ist gut, Token-Ertrag braucht ein Board.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Schützt eigene Züge und produziert skalierende Tokens.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 23.0
+      },
+      "played": {
+        "n": 59,
+        "wr": 22.033898305084744
+      },
+      "t4": {
+        "n": 59,
+        "wr": 13.559322033898304
+      }
+    }
+  },
+  {
+    "card": "Faramir, Steward of Gondor",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Drawn 34.0, Played 43.1 und T4 25.0 stützen Monarch und Token-Plan. Teure Legends bleiben Voraussetzung.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Human mit Monarch und Tokens, braucht teure Legends und Boardkontrolle.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 34.0
+      },
+      "played": {
+        "n": 65,
+        "wr": 43.07692307692308
+      },
+      "t4": {
+        "n": 64,
+        "wr": 25.0
+      }
+    }
+  },
+  {
+    "card": "Neheb, Dreadhorde Champion",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 65.7 bei 35 Einsätzen und T4 28.3 sind auffällig gut. Combat-Treffer und Kartenabwurf machen den Beitrag situational.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Combat-abhängige Handfilterung und rotes Mana, vier Mana und Trefferrisiko.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 35.64356435643564
+      },
+      "played": {
+        "n": 35,
+        "wr": 65.71428571428571
+      },
+      "t4": {
+        "n": 60,
+        "wr": 28.333333333333332
+      }
+    }
+  },
+  {
+    "card": "Saffi Eriksdotter",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 32.1 und T4 18.8 solide. Schutz gegen Sterben ist wertvoll, aber nicht gegen Exile.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Günstiger Human schützt vor Graveyard-Verlusten durch Sterben, hilft nur mit passenden Zielen.",
+    "metrics": {
+      "drawn": {
+        "n": 103,
+        "wr": 30.097087378640776
+      },
+      "played": {
+        "n": 84,
+        "wr": 32.142857142857146
+      },
+      "t4": {
+        "n": 64,
+        "wr": 18.75
+      }
+    }
+  },
+  {
+    "card": "Aven Mindcensor",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 35.5, Played 30.0 bei 40 Einsätzen und T4 15.3. Tutor-Hate ist podabhängig.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Flash-Flyer stört Tutor-Pods, geringer Eigenwert ohne Suchaktionen.",
+    "metrics": {
+      "drawn": {
+        "n": 107,
+        "wr": 35.51401869158878
+      },
+      "played": {
+        "n": 40,
+        "wr": 30.0
+      },
+      "t4": {
+        "n": 59,
+        "wr": 15.254237288135593
+      }
+    }
+  },
+  {
+    "card": "Faerie Mastermind",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "T4 20.0, Played 21.2. Flash und Draw sind nützlich, aber gegnerische zweite Karten sind nicht garantiert.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Günstige Draw-Chance und Flash, Auslöser hängen von gegnerischem Draw ab.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 26.0
+      },
+      "played": {
+        "n": 66,
+        "wr": 21.21212121212121
+      },
+      "t4": {
+        "n": 50,
+        "wr": 20.0
+      }
+    }
+  },
+  {
+    "card": "Rocco, Cabaretti Caterer",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 45.8 bei 48 Einsätzen, T4 10.5. Tutor direkt aufs Feld ist stark, Farbkosten und Zeitpunkt begrenzen.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Flexibler Kreaturentutor aufs Feld, benötigt viel farbiges Mana.",
+    "metrics": {
+      "drawn": {
+        "n": 106,
+        "wr": 23.58490566037736
+      },
+      "played": {
+        "n": 48,
+        "wr": 45.83333333333333
+      },
+      "t4": {
+        "n": 57,
+        "wr": 10.526315789473683
+      }
+    }
+  },
+  {
+    "card": "General Ferrous Rokiric",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 28.4 und Played 29.3, T4 14.0. Mehrfarbige Spells erzeugen grosse Tokens, braucht weitere Spells.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Mehrfarbige Spells erzeugen grosse Artefaktkreaturen, ergänzt Combat-Plan.",
+    "metrics": {
+      "drawn": {
+        "n": 102,
+        "wr": 28.431372549019606
+      },
+      "played": {
+        "n": 75,
+        "wr": 29.333333333333332
+      },
+      "t4": {
+        "n": 50,
+        "wr": 14.000000000000002
+      }
+    }
+  },
+  {
+    "card": "Sigarda, Font of Blessings",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 37.5 bei 40 Einsätzen, T4 11.5. Schutz und Topdeck-Humans brauchen Zeit und passende Karten.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Schützt andere Permanents und ermöglicht Human-Spells vom Deck.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 28.999999999999996
+      },
+      "played": {
+        "n": 40,
+        "wr": 37.5
+      },
+      "t4": {
+        "n": 52,
+        "wr": 11.538461538461538
+      }
+    }
+  },
+  {
+    "card": "Aurelia, the Warleader",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 33.0 und Played 47.8 bei 23 Einsätzen. Sechs Mana und rote Anforderungen machen die Evidenz unsicher.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Zusätzlicher Kampf ist stark, sechs Mana und rote Farbanforderungen sind hoch.",
+    "metrics": {
+      "drawn": {
+        "n": 103,
+        "wr": 33.00970873786408
+      },
+      "played": {
+        "n": 23,
+        "wr": 47.82608695652174
+      },
+      "t4": {
+        "n": 48,
+        "wr": 16.666666666666664
+      }
+    }
+  },
+  {
+    "card": "Éowyn, Fearless Knight",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Played 40.0 und T4 23.5 stützen Haste und Removal. Exile verlangt ein gegnerisches Ziel mit höherer Stärke.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Haste und Removal auf Human, Exile benötigt ein stärkeres Ziel als Éowyn.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 28.999999999999996
+      },
+      "played": {
+        "n": 55,
+        "wr": 40.0
+      },
+      "t4": {
+        "n": 51,
+        "wr": 23.52941176470588
+      }
+    }
+  },
+  {
+    "card": "Thalia, Heretic Cathar",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 31.5, T4 13.8. Tempo-Stax kann stark sein, hängt aber von gegnerischer Entwicklung ab.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Human mit Stax gegen Kreaturen und Nonbasic-Länder, Nutzen ist metabhängig.",
+    "metrics": {
+      "drawn": {
+        "n": 106,
+        "wr": 27.358490566037734
+      },
+      "played": {
+        "n": 73,
+        "wr": 31.506849315068493
+      },
+      "t4": {
+        "n": 58,
+        "wr": 13.793103448275861
+      }
+    }
+  },
+  {
+    "card": "Meddling Mage",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 22.3, Played 25.8 und T4 16.7. Benannter Spell kann wichtig sein, setzt Wissen über den Pod voraus.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Human stoppt einen benannten Spell, benötigt Wissen über gegnerische Pläne.",
+    "metrics": {
+      "drawn": {
+        "n": 103,
+        "wr": 22.330097087378643
+      },
+      "played": {
+        "n": 66,
+        "wr": 25.757575757575758
+      },
+      "t4": {
+        "n": 66,
+        "wr": 16.666666666666664
+      }
+    }
+  },
+  {
+    "card": "Guardian of Faith",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 29.2 bei 48 Einsätzen, T4 8.1. Phasing schützt vor Exile, braucht aber einen passenden Zeitpunkt.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Flash schützt andere Kreaturen auch vor Exile und ermöglicht Wiederaufbau.",
+    "metrics": {
+      "drawn": {
+        "n": 103,
+        "wr": 22.330097087378643
+      },
+      "played": {
+        "n": 48,
+        "wr": 29.166666666666668
+      },
+      "t4": {
+        "n": 62,
+        "wr": 8.064516129032258
+      }
+    }
+  },
+  {
+    "card": "Dauntless Bodyguard",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Drawn 28.7, Played 28.3 und T4 24.6 stützen frühen günstigen Schutz auf Human.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiger Human bietet Schutz und kann mit Ramp weiterverwendet werden.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 28.71287128712871
+      },
+      "played": {
+        "n": 92,
+        "wr": 28.26086956521739
+      },
+      "t4": {
+        "n": 61,
+        "wr": 24.59016393442623
+      }
+    }
+  },
+  {
+    "card": "Eternal Witness",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Alle Werte mittelmässig. Flexible Rückholung passt, benötigt ein relevantes Friedhofsziel.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Human holt beliebige Karte aus dem Friedhof zurück.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 25.0
+      },
+      "played": {
+        "n": 55,
+        "wr": 27.27272727272727
+      },
+      "t4": {
+        "n": 60,
+        "wr": 16.666666666666664
+      }
+    }
+  },
+  {
+    "card": "Ledger Shredder",
+    "origin": "Testboard",
+    "tag": "Weak",
+    "reason": "Drawn 19.6 und T4 12.7 sind niedrig. Filterung ohne zusätzlichen Kartenvorteil und wenig Human-Synergie.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Weak",
+    "role_reason": "Filtert ohne zusätzlichen Kartenvorteil und trägt wenig zum Human-Plan bei.",
+    "metrics": {
+      "drawn": {
+        "n": 102,
+        "wr": 19.607843137254903
+      },
+      "played": {
+        "n": 63,
+        "wr": 22.22222222222222
+      },
+      "t4": {
+        "n": 63,
+        "wr": 12.698412698412698
+      }
+    }
+  },
+  {
+    "card": "Toski, Bearer of Secrets",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Played 30.0 bei 30 Einsätzen und T4 18.5. Unzerstörbarer Combat-Draw passt, benötigt Treffer.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Unzerstörbarer Combat-Draw belohnt viele Angreifer.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 26.0
+      },
+      "played": {
+        "n": 30,
+        "wr": 30.0
+      },
+      "t4": {
+        "n": 54,
+        "wr": 18.51851851851852
+      }
+    }
+  },
+  {
+    "card": "Ohran Frostfang",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Played 39.4 bei 33 Einsätzen und T4 21.4 stützen Combat-Draw. Fünf Mana und fehlender Human bleiben Nachteile.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Deathtouch und Combat-Draw sind stark, fünf Mana und kein Human.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 29.7029702970297
+      },
+      "played": {
+        "n": 33,
+        "wr": 39.39393939393939
+      },
+      "t4": {
+        "n": 56,
+        "wr": 21.428571428571427
+      }
+    }
+  },
+  {
+    "card": "Hero of Bladehold",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 34.0, Drawn 24.8 und T4 15.6. Tokens helfen, aber vier Mana und Angriff sind nötig.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Human mit wiederkehrenden angreifenden Tokens und Battle Cry.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 24.752475247524753
+      },
+      "played": {
+        "n": 53,
+        "wr": 33.9622641509434
+      },
+      "t4": {
+        "n": 64,
+        "wr": 15.625
+      }
+    }
+  },
+  {
+    "card": "Elvish Spirit Guide",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 31.7, T4 13.5. Played fehlt bei Einmal-Mana aus der Hand; Nutzungszuordnung prüfen.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Weak",
+    "role_reason": "Einmaliges grünes Mana kostet eine Karte und liefert keinen bleibenden Boardbeitrag.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 31.683168316831683
+      },
+      "played": {
+        "n": 0,
+        "wr": null
+      },
+      "t4": {
+        "n": 52,
+        "wr": 13.461538461538462
+      }
+    }
+  },
+  {
+    "card": "Ruby, Daring Tracker",
+    "origin": "Testboard",
+    "tag": "Weak",
+    "reason": "Drawn 20.2, Played 23.2 und T4 13.3. Sofortiges Mana hilft, der zusätzliche Angriffswert ist begrenzt.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Haste-Human liefert sofort zwei relevante Manafarben.",
+    "metrics": {
+      "drawn": {
+        "n": 104,
+        "wr": 20.192307692307693
+      },
+      "played": {
+        "n": 69,
+        "wr": 23.18840579710145
+      },
+      "t4": {
+        "n": 60,
+        "wr": 13.333333333333334
+      }
+    }
+  },
+  {
+    "card": "Mystic Remora",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 24.0 und Played 25.3, T4 11.7. Günstiger Draw gegen Noncreatures, abhängig vom Pod und Unterhalt.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Sehr günstiger Kartennachschub gegen häufige Noncreature-Spells, mit steigenden Kosten.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 24.0
+      },
+      "played": {
+        "n": 91,
+        "wr": 25.274725274725274
+      },
+      "t4": {
+        "n": 60,
+        "wr": 11.666666666666666
+      }
+    }
+  },
+  {
+    "card": "Finale of Devastation",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Drawn 29.7 und Played 40.0 stützen Tutor und Finisher. T4 11.4 bei N 44 passt zum späten Einsatz.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Kreaturentutor und skalierender Combat-Finisher in einer Karte.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 29.7029702970297
+      },
+      "played": {
+        "n": 70,
+        "wr": 40.0
+      },
+      "t4": {
+        "n": 44,
+        "wr": 11.363636363636363
+      }
+    }
+  },
+  {
+    "card": "Eldritch Evolution",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 31.0, Drawn 22.0 und T4 13.8. Opferkosten und Zielbedarf machen den Einsatz situational.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Flexibler Kreaturentutor aufs Feld, benötigt Opfer und drei Mana.",
+    "metrics": {
+      "drawn": {
+        "n": 100,
+        "wr": 22.0
+      },
+      "played": {
+        "n": 71,
+        "wr": 30.985915492957744
+      },
+      "t4": {
+        "n": 65,
+        "wr": 13.846153846153847
+      }
+    }
+  },
+  {
+    "card": "Neoform",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Played 33.7 bei 83 Einsätzen, übrige Werte mittelmässig. Exakter Mana-Wert und Opfer begrenzen.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Günstiger Kreaturentutor aufs Feld, Opfer und exakter Mana-Wert schränken ein.",
+    "metrics": {
+      "drawn": {
+        "n": 105,
+        "wr": 26.666666666666668
+      },
+      "played": {
+        "n": 83,
+        "wr": 33.734939759036145
+      },
+      "t4": {
+        "n": 72,
+        "wr": 16.666666666666664
+      }
+    }
+  },
+  {
+    "card": "Reconnaissance",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 32.7 und T4 16.4, Played N 0. Kostenlose Combat-Option ist wertvoll; Erfassung der Nutzung prüfen.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Günstiges Enchantment erlaubt kostenloses Herausnehmen und Enttappen von Angreifern.",
+    "metrics": {
+      "drawn": {
+        "n": 104,
+        "wr": 32.69230769230769
+      },
+      "played": {
+        "n": 0,
+        "wr": null
+      },
+      "t4": {
+        "n": 55,
+        "wr": 16.363636363636363
+      }
+    }
+  },
+  {
+    "card": "Nature's Will",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 29.7 und T4 25.5, Played N 0. Mana-Rückgewinn braucht Combat-Treffer, Nutzung ungeklärt.",
+    "high_situationality": true,
+    "previous_qualitative_tag": "Uncertain",
+    "role_reason": "Mana-Rückgewinn und gegnerische Tap-Tempo nach Combat, braucht Treffer und vier Mana.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 29.7029702970297
+      },
+      "played": {
+        "n": 0,
+        "wr": null
+      },
+      "t4": {
+        "n": 55,
+        "wr": 25.454545454545453
+      }
+    }
+  },
+  {
+    "card": "Chord of Calling",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Drawn 26.7, Played 31.3 und T4 15.8. Instant-Tutor direkt aufs Feld nutzt das Kreaturenboard.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Instant-Tutor direkt aufs Feld, Tokens können die Kosten mittragen.",
+    "metrics": {
+      "drawn": {
+        "n": 101,
+        "wr": 26.732673267326735
+      },
+      "played": {
+        "n": 83,
+        "wr": 31.32530120481928
+      },
+      "t4": {
+        "n": 57,
+        "wr": 15.789473684210526
+      }
+    }
+  },
+  {
+    "card": "Silence",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drawn 26.2 und Played 24.7, T4 11.9. Ein-Zug-Schutz ist situativ und kann eigene Reaktionen einschränken.",
+    "high_situationality": false,
+    "previous_qualitative_tag": "Strong",
+    "role_reason": "Ein Mana sichert einen kritischen Zug, schützt die eigene Entwicklung vor Interaktion.",
+    "metrics": {
+      "drawn": {
+        "n": 103,
+        "wr": 26.21359223300971
+      },
+      "played": {
+        "n": 93,
+        "wr": 24.731182795698924
+      },
+      "t4": {
+        "n": 59,
+        "wr": 11.864406779661017
+      }
+    }
+  }
+]
