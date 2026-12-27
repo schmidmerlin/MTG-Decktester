@@ -60,6 +60,38 @@
       "tests": [
         "projects/aragorn/tests/test_top_tutors.py::TopTutorTests.test_worldly"
       ]
+    },
+    "Get Lost": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_testboard_interaction.py::RemovalTests.test_get_lost"
+      ]
+    },
+    "Generous Gift": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_testboard_interaction.py::RemovalTests.test_gift"
+      ]
+    },
+    "Beast Within": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_testboard_interaction.py::RemovalTests.test_beast"
+      ]
+    },
+    "Resculpt": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_testboard_interaction.py::RemovalTests.test_resculpt"
+      ]
     }
   }
 }
