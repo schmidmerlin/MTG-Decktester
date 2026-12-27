@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>MTG Decktester report template</title>
+<style>html{-webkit-text-size-adjust:none;text-size-adjust:none}body{font:15px system-ui;margin:24px;color:#17202a;width:max-content;min-width:900px}table{border-collapse:collapse}td,th{padding:6px 10px;border:1px solid #bbb;white-space:nowrap}th{cursor:pointer;background:#263849;color:white;position:sticky;top:0}input,select{font:inherit;padding:6px}p{max-width:1050px}</style>
+</head><body>
+<h1><!-- BEGIN:title -->MTG Decktester · report template<!-- END:title --></h1>
+<p><!-- BEGIN:description -->Empty report shell. No run data has been inserted.<!-- END:description --></p>
+<!-- BEGIN:links --><!-- END:links -->
+<p><!-- BEGIN:outcomes --><!-- END:outcomes --></p>
+<p>Drawn includes opening and natural extra draws. T4 is natural access by turn 4.
+Tutor access is separate. Played is conditional on playing the card. Rank sum
+requires sufficient observations. Conditional rates describe the tested cohort
+and do not isolate individual card effects.</p>
+<label>Search <input id="q"></label>
+<label>Bracket <select id="b"><option>All</option><option>B3</option><option>B4</option></select></label>
+<table id="cards"><thead><tr><th tabindex="0">Bracket</th><th tabindex="0">Card</th><th tabindex="0">Origin</th><th tabindex="0">Category</th><th tabindex="0">In-deck N</th><th tabindex="0">In-deck WR</th><th tabindex="0">Drawn N</th><th tabindex="0">Drawn WR</th><th tabindex="0">Played N</th><th tabindex="0">Played WR</th><th tabindex="0">T4 N</th><th tabindex="0">T4 WR</th><th tabindex="0">Rank sum</th><th tabindex="0">Tutor N</th><th tabindex="0">Tutor WR</th><th tabindex="0">Coverage</th><th tabindex="0">Assessment</th><th tabindex="0">Status</th><th tabindex="0">Recommendation</th><th tabindex="0">In blocks</th><th tabindex="0">Out blocks</th><th tabindex="0">Out games</th><th tabindex="0">Reason</th></tr></thead><tbody><!-- BEGIN:rows --><!-- END:rows --></tbody></table>
+<script>
+const t=document.querySelector('#cards tbody'),q=document.querySelector('#q'),b=document.querySelector('#b');
+function filter(){for(const r of t.rows)r.hidden=!(r.innerText.toLowerCase().includes(q.value.toLowerCase())&&(b.value==='All'||r.cells[0].innerText===b.value))}
+q.oninput=filter;b.onchange=filter;let last=-1,asc=true;
+const sortState=new WeakMap();
+function sortHeader(h){
+ const table=h.closest('table');if(!table||table.closest('#card-inspector')||!table.tBodies.length)return;
+ const i=h.cellIndex,prev=sortState.get(table),asc=prev&&prev.i===i?!prev.asc:true;
+ sortState.set(table,{i,asc});
+ const body=table.tBodies[0],rows=[...body.rows];
+ rows.sort((a,b)=>{let x=a.cells[i]?.innerText||'',y=b.cells[i]?.innerText||'';
+ if(!x||!y)return x?-1:y?1:0;
+ const nx=Number(x.replace('%','')),ny=Number(y.replace('%',''));
+ return (Number.isFinite(nx)&&Number.isFinite(ny)?nx-ny:x.localeCompare(y))*(asc?1:-1)});
+ rows.forEach(r=>body.appendChild(r));
+}
+document.addEventListener('click',e=>{const h=e.target.closest('th');if(h)sortHeader(h)});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const h=e.target.closest('th');if(h){e.preventDefault();sortHeader(h)}}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-card]');if(b&&window.cardInspect)window.cardInspect.open(b.dataset.card)});
+</script>
+<!-- BEGIN:composition --><!-- END:composition -->
+<!-- BEGIN:comparison --><!-- END:comparison -->
+<!-- BEGIN:inspector --><style>
+#card-inspector{border:1px solid #9da8b5;border-radius:10px;padding:20px;max-width:950px;color:#202124;background:white}
+#card-inspector::backdrop{background:#0006}
+#card-inspector .inspect-layout{display:flex;gap:22px;align-items:flex-start}
+#card-inspector img{width:250px;height:auto;border-radius:12px}
+#card-inspector table{border-collapse:collapse;min-width:0}
+#card-inspector th,#card-inspector td{border:1px solid #ccd2d9;padding:5px 9px;text-align:left;position:static}
+#card-inspector .track{position:relative;width:185px;height:15px;background:#edf0f3;border-radius:4px}
+#card-inspector .interval{position:absolute;top:5px;height:5px;background:#718096}
+#card-inspector .point{position:absolute;top:2px;width:9px;height:11px;background:#176b9b;border-radius:50%;transform:translateX(-50%)}
+#card-inspector button{cursor:pointer;font:inherit}
+.inspect-link{cursor:pointer;border:0;background:transparent;color:#174f87;text-decoration:underline;font:inherit}
+</style>
+<dialog id="card-inspector"><form method="dialog"><button style="float:right">Close</button></form>
+<h2 id="inspect-name"></h2><div class="inspect-layout"><aside id="inspect-image"></aside>
+<div id="inspect-data"></div></div></dialog>
+<script id="inspect-json" type="application/json">{}</script>
+<script>
+(()=>{
+const records=JSON.parse(document.getElementById('inspect-json').textContent);
+const dialog=document.getElementById('card-inspector');
+const el=(tag,text)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;return n};
+const pct=x=>x==null?'—':Number(x).toFixed(1)+'%';
+function open(name){
+ const r=records[name];if(!r)return false;
+ document.getElementById('inspect-name').textContent=name;
+ const image=document.getElementById('inspect-image'),body=document.getElementById('inspect-data');
+ image.replaceChildren();body.replaceChildren();
+ const img=el('img');img.alt=name;img.loading='lazy';
+ const urls=r.images.length?r.images:['https://api.scryfall.com/cards/named?exact='+encodeURIComponent(name)+'&format=image&version=normal'];
+ let face=0;img.src=urls[0];img.onerror=()=>{img.hidden=true};image.append(img);
+ if(urls.length>1){const swap=el('button','Turn card');swap.onclick=()=>{face=(face+1)%urls.length;img.hidden=false;img.src=urls[face]};image.append(swap)}
+ const link=el('a','View on Scryfall');link.href=r.scryfall;link.target='_blank';link.rel='noopener';image.append(el('p'),link);
+ for(const [bracket,view] of Object.entries(r.brackets||{})){
+  body.append(el('h3',bracket));
+  const table=el('table'),head=el('tr');for(const h of ['Metric','WR / N','95% Wilson interval'])head.append(el('th',h));table.append(head);
+  for(const [label,m] of Object.entries(view.metrics||{})){
+   if(!m||m.n==null)continue;
+   const row=el('tr');row.append(el('td',label));const td=el('td',pct(m.wr)+' ('+m.n+')');
+   if(m.wr!=null){
+    const track=el('div');track.className='track';
+    if(m.lo!=null&&m.hi!=null){const ci=el('span');ci.className='interval';ci.style.left=m.lo+'%';ci.style.width=(m.hi-m.lo)+'%';track.append(ci)}
+    const dot=el('span');dot.className='point';dot.style.left=m.wr+'%';track.append(dot);td.append(track)
+   }
+   row.append(td,el('td',m.lo==null?'—':pct(m.lo)+' – '+pct(m.hi)));table.append(row)
+  }
+  body.append(table);
+  if(view.rank_sum!=null)body.append(el('p','Rank sum: '+view.rank_sum));
+  if(view.ranks)body.append(el('p','Metric ranks · '+Object.entries(view.ranks).map(([k,v])=>k+': '+(v??'—')).join(' · ')));
+  if(view.comparison)body.append(el('p',view.comparison));
+  if(view.sources&&view.sources.length){body.append(el('h4','First access sources'));const ul=el('ul');
+   for(const s of view.sources)ul.append(el('li',s.origin+(s.source?' · '+s.source:'')+' · N='+s.n+(s.wr==null?'':' · '+pct(s.wr))));body.append(ul)}
+  if(view.ordinals&&view.ordinals.length){body.append(el('h4','First draw ordinal'));const ul=el('ul');
+   for(const o of view.ordinals)ul.append(el('li',o.origin+' · '+Object.entries(o.counts).map(([k,v])=>k+': '+v).join(', ')));body.append(ul)}
+  if(view.extra)body.append(el('p',view.extra));
+ }
+ dialog.showModal();return true;
+}
+window.cardInspect={open};
+})();
+</script><!-- END:inspector -->
+</body></html>
