@@ -898,9 +898,9 @@
   {
     "card": "Rhystic Study",
     "origin": "Testboard",
-    "assessment": "Strong",
-    "assessment_status": "Confirmation pending",
-    "reason": "Confirmation requested. Drawn and Played are above their medians, while T4 is lower; repeatable draw remains valuable."
+    "assessment": "Uncertain",
+    "assessment_status": "User override",
+    "reason": "User confirmed Uncertain after Swap Signal Review. Previous tag Strong."
   },
   {
     "card": "Gamble",
