@@ -36,6 +36,30 @@
         "projects/aragorn/tests/test_sac_tutor_rules.py::SacTutorTests.test_exact_and_maximum",
         "projects/aragorn/tests/test_sac_tutor_rules.py::SacTutorTests.test_evolution_integration"
       ]
+    },
+    "Enlightened Tutor": {
+      "rules": [
+        "projects/aragorn/tests/combined_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_top_tutors.py::TopTutorTests.test_enlightened"
+      ]
+    },
+    "Mystical Tutor": {
+      "rules": [
+        "projects/aragorn/tests/combined_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_top_tutors.py::TopTutorTests.test_mystical"
+      ]
+    },
+    "Worldly Tutor": {
+      "rules": [
+        "projects/aragorn/tests/combined_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_top_tutors.py::TopTutorTests.test_worldly"
+      ]
     }
   }
 }

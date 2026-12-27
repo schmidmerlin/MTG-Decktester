@@ -1,0 +1,333 @@
+{
+  "status": "diagnostic_only",
+  "results": [
+    {
+      "card": "Aragorn and Arwen, Wed",
+      "status": "cast"
+    },
+    {
+      "card": "Skullclamp",
+      "status": "cast"
+    },
+    {
+      "card": "Lightning Greaves",
+      "status": "cast"
+    },
+    {
+      "card": "Éowyn, Shieldmaiden",
+      "status": "cast"
+    },
+    {
+      "card": "King T'Challa",
+      "status": "cast"
+    },
+    {
+      "card": "March of Otherworldly Light",
+      "status": "cast"
+    },
+    {
+      "card": "Generous Gift",
+      "status": "cast"
+    },
+    {
+      "card": "Beast Within",
+      "status": "cast"
+    },
+    {
+      "card": "Chaos Warp",
+      "status": "cast"
+    },
+    {
+      "card": "Resculpt",
+      "status": "cast"
+    },
+    {
+      "card": "Dovin's Veto",
+      "status": "cast"
+    },
+    {
+      "card": "Flusterstorm",
+      "status": "cast"
+    },
+    {
+      "card": "An Offer You Can't Refuse",
+      "status": "cast"
+    },
+    {
+      "card": "Teferi's Protection",
+      "status": "cast"
+    },
+    {
+      "card": "Heroic Intervention",
+      "status": "cast"
+    },
+    {
+      "card": "Veil of Summer",
+      "status": "cast"
+    },
+    {
+      "card": "Tamiyo's Safekeeping",
+      "status": "cast"
+    },
+    {
+      "card": "Boros Charm",
+      "status": "cast"
+    },
+    {
+      "card": "Get Lost",
+      "status": "cast"
+    },
+    {
+      "card": "Enlightened Tutor",
+      "status": "cast"
+    },
+    {
+      "card": "Farewell",
+      "status": "cast"
+    },
+    {
+      "card": "Smothering Tithe",
+      "status": "cast"
+    },
+    {
+      "card": "Cyclonic Rift",
+      "status": "cast"
+    },
+    {
+      "card": "Displacer Kitten",
+      "status": "cast"
+    },
+    {
+      "card": "Force of Will",
+      "status": "cast"
+    },
+    {
+      "card": "Mana Drain",
+      "status": "cast"
+    },
+    {
+      "card": "Mystical Tutor",
+      "status": "cast"
+    },
+    {
+      "card": "Narset, Parter of Veils",
+      "status": "cast"
+    },
+    {
+      "card": "Rhystic Study",
+      "status": "cast"
+    },
+    {
+      "card": "Gamble",
+      "status": "cast"
+    },
+    {
+      "card": "Jeska's Will",
+      "status": "cast"
+    },
+    {
+      "card": "Crop Rotation",
+      "status": "cast"
+    },
+    {
+      "card": "Natural Order",
+      "status": "cast"
+    },
+    {
+      "card": "Seedborn Muse",
+      "status": "cast"
+    },
+    {
+      "card": "Survival of the Fittest",
+      "status": "cast"
+    },
+    {
+      "card": "Sylvan Primordial",
+      "status": "cast"
+    },
+    {
+      "card": "Worldly Tutor",
+      "status": "cast"
+    },
+    {
+      "card": "Grand Arbiter Augustin IV",
+      "status": "cast"
+    },
+    {
+      "card": "Ancient Tomb",
+      "status": "land_played"
+    },
+    {
+      "card": "Chrome Mox",
+      "status": "cast"
+    },
+    {
+      "card": "Grim Monolith",
+      "status": "cast"
+    },
+    {
+      "card": "Mana Vault",
+      "status": "cast"
+    },
+    {
+      "card": "Mox Amber",
+      "status": "cast"
+    },
+    {
+      "card": "Mox Diamond",
+      "status": "cast"
+    },
+    {
+      "card": "Katilda, Dawnhart Prime",
+      "status": "cast"
+    },
+    {
+      "card": "Faeburrow Elder",
+      "status": "cast"
+    },
+    {
+      "card": "Hero of Precinct One",
+      "status": "cast"
+    },
+    {
+      "card": "Imperial Recruiter",
+      "status": "cast"
+    },
+    {
+      "card": "Spellseeker",
+      "status": "cast"
+    },
+    {
+      "card": "Ragavan, Nimble Pilferer",
+      "status": "cast"
+    },
+    {
+      "card": "Loran of the Third Path",
+      "status": "cast"
+    },
+    {
+      "card": "Delney, Streetwise Lookout",
+      "status": "cast"
+    },
+    {
+      "card": "Myrel, Shield of Argive",
+      "status": "cast"
+    },
+    {
+      "card": "Faramir, Steward of Gondor",
+      "status": "cast"
+    },
+    {
+      "card": "Neheb, Dreadhorde Champion",
+      "status": "cast"
+    },
+    {
+      "card": "Saffi Eriksdotter",
+      "status": "cast"
+    },
+    {
+      "card": "Aven Mindcensor",
+      "status": "cast"
+    },
+    {
+      "card": "Faerie Mastermind",
+      "status": "cast"
+    },
+    {
+      "card": "Rocco, Cabaretti Caterer",
+      "status": "cast"
+    },
+    {
+      "card": "General Ferrous Rokiric",
+      "status": "cast"
+    },
+    {
+      "card": "Sigarda, Font of Blessings",
+      "status": "cast"
+    },
+    {
+      "card": "Aurelia, the Warleader",
+      "status": "cast"
+    },
+    {
+      "card": "Éowyn, Fearless Knight",
+      "status": "cast"
+    },
+    {
+      "card": "Thalia, Heretic Cathar",
+      "status": "cast"
+    },
+    {
+      "card": "Meddling Mage",
+      "status": "cast"
+    },
+    {
+      "card": "Guardian of Faith",
+      "status": "cast"
+    },
+    {
+      "card": "Dauntless Bodyguard",
+      "status": "cast"
+    },
+    {
+      "card": "Eternal Witness",
+      "status": "cast"
+    },
+    {
+      "card": "Ledger Shredder",
+      "status": "cast"
+    },
+    {
+      "card": "Toski, Bearer of Secrets",
+      "status": "cast"
+    },
+    {
+      "card": "Ohran Frostfang",
+      "status": "cast"
+    },
+    {
+      "card": "Hero of Bladehold",
+      "status": "cast"
+    },
+    {
+      "card": "Elvish Spirit Guide",
+      "status": "cast"
+    },
+    {
+      "card": "Ruby, Daring Tracker",
+      "status": "cast"
+    },
+    {
+      "card": "Mystic Remora",
+      "status": "cast"
+    },
+    {
+      "card": "Finale of Devastation",
+      "status": "cast"
+    },
+    {
+      "card": "Eldritch Evolution",
+      "status": "cast"
+    },
+    {
+      "card": "Neoform",
+      "status": "cast"
+    },
+    {
+      "card": "Reconnaissance",
+      "status": "cast"
+    },
+    {
+      "card": "Nature's Will",
+      "status": "cast"
+    },
+    {
+      "card": "Chord of Calling",
+      "status": "cast"
+    },
+    {
+      "card": "Silence",
+      "status": "cast"
+    }
+  ]
+}
