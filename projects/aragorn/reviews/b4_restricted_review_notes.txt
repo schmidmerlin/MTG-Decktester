@@ -1,0 +1,95 @@
+2 U Newer 35/28/21 supports a useful counter, but the opponent also draws a card.
+3 S Newer 30/30/19 and reliable four-colour fixing support the slot.
+4 S Newer 33/35/25 supports the cheap Human draw engine; its search trigger remains pod-dependent.
+9 S The newer 36/46/23 profile supports the repeatable Human combat trigger; retain despite the four-mana cost.
+15 S Reliable untapped fixing in this four-player setting remains valuable.
+16 U Fetchability and green-blue access matter; newer 26/24/19 alone cannot establish the best dual.
+21 U Newer 30/30/17 does not resolve the trade-off between opposing graveyard hate and our own tutor lines.
+22 S Newer 33/33/23 supports early ramp and uncounterable legendary spells.
+23 U Newer 32/35/21 supports a low-cost Human, but graveyard disruption depends on the pod.
+28 U Newer 31/23/19 is mixed; cheap exile is useful but can give opponents a land.
+29 S Newer 33/34/27 and a cheap Human draw trigger support the slot.
+30 U Newer 31/29/22 is competitive, but colour access depends on opposing lands.
+31 S Free counterplay protects decisive turns with Aragorn in play; newer 35/27/21 supports retention.
+32 U Newer 34/23/21 is mixed. Sacrificing a creature pays for broad protection, but is a real cost.
+33 S Free indestructibility with the commander protects a developed board; newer 34/34/21 supports it.
+40 S Early acceleration has a unique opening-hand role; colourless late draws do not outweigh that role here.
+43 S The newer 37/51/24 profile supports the Human payoff, while chosen abilities improve combat.
+44 S Fetchable white-blue mana is reliable, with life payment when needed.
+46 S Human-heavy development supports repeated mana; newer 34/31/21 is competitive.
+48 U Newer 32/31/23 is solid, but untapped white depends on existing Forests or Plains.
+50 U The newer profile is viable, but untapping opponents is a real cost. Keep until actual combo and mana use are verified.
+56 U 32/34/20 supports a niche, but its tax depends on the opposing spell mix.
+60 S Human density makes the newer 33/45/21 profile competitive despite the sorcery restriction.
+61 U Newer 32/34/22 is competitive, but extra mana and small-creature limits remain.
+68 S Newer 33/41/20 and sacrifice protection support the Human slot.
+69 U Newer 31/23/18 keeps efficient exile relevant, but the opposing land matters.
+70 U Human-only fixing is useful but the land's colour restrictions make replacement uncertain.
+72 S Fixing for legends and protection for Aragorn justify the land slot.
+78 S Fetchable red-white mana supports several colour requirements.
+87 U Newer 35/26/21 supports cheap interaction, though it cannot counter creatures.
+88 U Newer 29/21/17 remains less distinctive than broader interaction; exile is still valuable.
+89 U Fetchability and untapped colours matter more than a single land's conditional rate.
+90 U Newer 29/29/17 does not resolve the tension between stax and our own noncreature spells.
+92 S Newer 33/34/24 supports the Human's repeatable filtering and token potential.
+94 S Newer 32/33/20 supports protection of the turn and evasive attack pressure.
+95 U Newer 31/37/16 supports draw, but its mana and power limits compete with cast triggers.
+99 U Green access helps other lands, but the slot does not directly fix all four colours.
+100 U Newer 31/51/28 is promising when played, but six mana and a developed board remain costs.
+102 S Newer 36/37/26 and free haste support immediate mana-creature use; shroud remains a cost.
+106 W Broad destruction costs three mana and gives a 3/3. Cheaper or more efficient answers compete for this slot.
+107 S Newer 35/22/22 and green instant-speed broad coverage earn consideration over narrower answers.
+108 S Newer 40/26/27 supports flexible removal; random replacement remains a cost.
+110 U Cheap uncounterable noncreature interaction is useful but misses creature spells.
+111 W Only 13 played observations in the restricted run; its narrow instant/sorcery targeting loses to broader counters in this pool.
+112 S Newer 40/33/24 supports one-mana interaction despite giving the opponent two Treasures.
+113 S Phasing answers many wipes and protects the player; newer 33/41/20 supports retaining it.
+114 S Cheap board protection also answers targeted exile; the newer 31/33/20 supports its role.
+115 W The effect is excellent against blue and black, but only 11 played observations and the colour restriction leave broader protection preferable for this pool.
+116 W Single-target protection is narrower than available board protection; hexproof cannot stop a wipe.
+117 W Two colours must stay open and the double-strike mode rarely solves removal. Broader protection is available.
+118 S Newer 33/28/23 and flexible two-mana removal justify keeping it.
+121 U Mana production is relevant, but the three-mana investment and opponent choice compete with faster ramp.
+122 S Flexible bounce and overload cover board states unavailable to ordinary spot removal.
+123 U Newer 33/39/18 supports blink potential; actual ETB targets and noncreature casts need verification.
+125 U Newer 34/21/29 is mixed. Double blue and situational mana return compete with cheaper counters.
+126 W Top-deck access costs a draw step; broader creature tutors and direct access to interaction are more attractive for this creature deck.
+127 S Newer 37/45/18 supports card selection and disruption of opposing draws.
+128 S Newer 36/38/18 supports sustained draw in a spell-heavy pod.
+130 S Newer 38/47/20 supports a decisive burst with the commander in play.
+131 U Cradle access is valuable, but sacrificing a land makes it a narrow utility choice.
+133 W Four mana needs useful activations on opposing turns; the deck has limited repeatable instant-speed mana sinks.
+134 W Repeatable tutoring is useful, but newer 25/24/2 and creature-discard costs compete poorly with immediate creature access in this pool.
+135 W Newer 20/35/9 and seven mana make it a poor fit for the proactive Human plan.
+137 U Cost reduction and tax are relevant but colour demands and symmetrical own-spell discount need context.
+138 S Repeated two-colourless land acceleration can pay for generic costs without spending a card; colour demands remain the trade-off.
+139 S Free coloured mana buys early tempo; the newer 33/33/23 supports its place despite card cost.
+140 U Newer 38/38/29 is promising for generic mana, but colour requirements and untap cost limit the slot.
+141 W Newer 22/22/15 is weak relative to other acceleration; colourless burst and untap cost make this a lower-priority slot. Actual mana spending remains unmeasured.
+142 U Free mana depends on a suitable legendary permanent already on the battlefield.
+143 S Newer 37/38/23 supports free four-colour mana when the land-discard cost is manageable.
+144 U Newer 23/27/9 and earlier weak results conflict with Human-mana synergy. Check actual taps and sequencing before any exclusion.
+145 W Three-mana mana creature competes with cheaper dorks and Bloom Tender for ramp slots.
+146 W Newer 26/28/17 and dependence on multicolour casts leave this token engine behind stronger Human engines.
+149 U Newer 39/39/24 is promising, but combat connection and low Human synergy matter; retain for now.
+152 S Newer 33/31/25 supports turn protection and token pressure. Soldier tokens lack Human synergy, but the protection earns the slot consideration.
+154 W Combat damage is required to refresh the hand and make red mana; newer 30/33/11 and the red-heavy cost leave stronger alternatives.
+155 S Newer 41/40/27 and cheap protection for a key creature support the slot.
+156 U Newer 28/38/26 supports a tutor-pod niche. Opponent search implementation is incomplete, so results cannot settle it.
+157 W Flash draw depends on opponents drawing extra cards; its 28/25/19 profile offers little reason to displace the deck’s other draw engines.
+158 U Newer 28/36/16 supports flexible tutoring, but three-colour scaling limits the slot.
+159 W Four mana and multicolour-only triggers compete with Human token engines that work with more of the deck.
+160 U Newer 31/42/20 supports protection and top access; the value depends on Human density and top cards.
+161 U Newer 37/64/22 looks promising, but played N is only 22. Extra combat needs a hit and heavy red mana.
+163 S Newer 37/41/26 supports the Human tempo-stax role in this pod.
+164 U Naming the right spell depends on opponent knowledge; newer 28/30/12 does not resolve that concern.
+165 W Three mana must stay open to phase out other creatures; cheaper board protection covers more relevant situations.
+167 S Newer 44/53/20 supports flexible Human recursion; played N is 55.
+171 W Four-mana combat tokens need an attack and compete with Adeline’s cheaper repeatable token production.
+172 U Newer 38/—/26 cannot measure mana spent from exile through Played. Check resource use before exclusion.
+174 S Newer 47/47/38 supports cheap repeated draw, with cumulative upkeep and opponent choices still relevant.
+176 U Newer 33/37/23 supports direct creature access, but the sacrifice cost competes with other tutors.
+177 U Newer 26/29/15 is mixed; the exact mana-value requirement restricts targets.
+178 U Newer 33/—/22 cannot assess activation through Played. Combat sequencing determines its benefit.
+179 W Four-mana combat-dependent mana recovery competes with reliable ramp. The promising drawn rate does not show whether the trigger mattered.
+181 W Newer 23/22/11 and a narrow one-turn effect lose to broader protection for this slot.
