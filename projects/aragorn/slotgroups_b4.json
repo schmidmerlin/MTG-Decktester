@@ -159,5 +159,37 @@
         "Voice of Victory"
       ]
     }
+  ],
+  "overlays": [
+    {
+      "name": "Game Changer",
+      "source": "projects/aragorn/gc_pool.json",
+      "testboard": [
+        "Teferi's Protection",
+        "Enlightened Tutor",
+        "Smothering Tithe",
+        "Cyclonic Rift",
+        "Displacer Kitten",
+        "Force of Will",
+        "Mana Drain",
+        "Narset, Parter of Veils",
+        "Rhystic Study",
+        "Gamble",
+        "Jeska's Will",
+        "Natural Order",
+        "Seedborn Muse",
+        "Chrome Mox",
+        "Grim Monolith",
+        "Mox Diamond"
+      ],
+      "mainboard": [
+        "Drannith Magistrate",
+        "Fierce Guardianship",
+        "Gaea's Cradle",
+        "Aura Shards",
+        "Gemstone Caverns",
+        "The One Ring"
+      ]
+    }
   ]
 }

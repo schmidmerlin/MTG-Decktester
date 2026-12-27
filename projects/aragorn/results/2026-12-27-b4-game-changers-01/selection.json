@@ -1,0 +1,1154 @@
+[
+  {
+    "id": 0,
+    "added": [
+      "Teferi's Protection"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 1,
+    "added": [
+      "Teferi's Protection"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 2,
+    "added": [
+      "Teferi's Protection"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 3,
+    "added": [
+      "Teferi's Protection"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 4,
+    "added": [
+      "Teferi's Protection"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 5,
+    "added": [
+      "Teferi's Protection"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 6,
+    "added": [
+      "Enlightened Tutor"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 7,
+    "added": [
+      "Enlightened Tutor"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 8,
+    "added": [
+      "Enlightened Tutor"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 9,
+    "added": [
+      "Enlightened Tutor"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 10,
+    "added": [
+      "Enlightened Tutor"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 11,
+    "added": [
+      "Enlightened Tutor"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 12,
+    "added": [
+      "Smothering Tithe"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 13,
+    "added": [
+      "Smothering Tithe"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 14,
+    "added": [
+      "Smothering Tithe"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 15,
+    "added": [
+      "Smothering Tithe"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 16,
+    "added": [
+      "Smothering Tithe"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 17,
+    "added": [
+      "Smothering Tithe"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 18,
+    "added": [
+      "Cyclonic Rift"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 19,
+    "added": [
+      "Cyclonic Rift"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 20,
+    "added": [
+      "Cyclonic Rift"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 21,
+    "added": [
+      "Cyclonic Rift"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 22,
+    "added": [
+      "Cyclonic Rift"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 23,
+    "added": [
+      "Cyclonic Rift"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 24,
+    "added": [
+      "Displacer Kitten"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 25,
+    "added": [
+      "Displacer Kitten"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 26,
+    "added": [
+      "Displacer Kitten"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 27,
+    "added": [
+      "Displacer Kitten"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 28,
+    "added": [
+      "Displacer Kitten"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 29,
+    "added": [
+      "Displacer Kitten"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 30,
+    "added": [
+      "Force of Will"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 31,
+    "added": [
+      "Force of Will"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 32,
+    "added": [
+      "Force of Will"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 33,
+    "added": [
+      "Force of Will"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 34,
+    "added": [
+      "Force of Will"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 35,
+    "added": [
+      "Force of Will"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 36,
+    "added": [
+      "Mana Drain"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 37,
+    "added": [
+      "Mana Drain"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 38,
+    "added": [
+      "Mana Drain"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 39,
+    "added": [
+      "Mana Drain"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 40,
+    "added": [
+      "Mana Drain"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 41,
+    "added": [
+      "Mana Drain"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 42,
+    "added": [
+      "Narset, Parter of Veils"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 43,
+    "added": [
+      "Narset, Parter of Veils"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 44,
+    "added": [
+      "Narset, Parter of Veils"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 45,
+    "added": [
+      "Narset, Parter of Veils"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 46,
+    "added": [
+      "Narset, Parter of Veils"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 47,
+    "added": [
+      "Narset, Parter of Veils"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 48,
+    "added": [
+      "Rhystic Study"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 49,
+    "added": [
+      "Rhystic Study"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 50,
+    "added": [
+      "Rhystic Study"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 51,
+    "added": [
+      "Rhystic Study"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 52,
+    "added": [
+      "Rhystic Study"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 53,
+    "added": [
+      "Rhystic Study"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 54,
+    "added": [
+      "Gamble"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 55,
+    "added": [
+      "Gamble"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 56,
+    "added": [
+      "Gamble"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 57,
+    "added": [
+      "Gamble"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 58,
+    "added": [
+      "Gamble"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 59,
+    "added": [
+      "Gamble"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 60,
+    "added": [
+      "Jeska's Will"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 61,
+    "added": [
+      "Jeska's Will"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 62,
+    "added": [
+      "Jeska's Will"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 63,
+    "added": [
+      "Jeska's Will"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 64,
+    "added": [
+      "Jeska's Will"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 65,
+    "added": [
+      "Jeska's Will"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 66,
+    "added": [
+      "Natural Order"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 67,
+    "added": [
+      "Natural Order"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 68,
+    "added": [
+      "Natural Order"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 69,
+    "added": [
+      "Natural Order"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 70,
+    "added": [
+      "Natural Order"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 71,
+    "added": [
+      "Natural Order"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 72,
+    "added": [
+      "Seedborn Muse"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 73,
+    "added": [
+      "Seedborn Muse"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 74,
+    "added": [
+      "Seedborn Muse"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 75,
+    "added": [
+      "Seedborn Muse"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 76,
+    "added": [
+      "Seedborn Muse"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 1
+  },
+  {
+    "id": 77,
+    "added": [
+      "Seedborn Muse"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 78,
+    "added": [
+      "Chrome Mox"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  },
+  {
+    "id": 79,
+    "added": [
+      "Chrome Mox"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  },
+  {
+    "id": 80,
+    "added": [
+      "Chrome Mox"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 81,
+    "added": [
+      "Chrome Mox"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  },
+  {
+    "id": 82,
+    "added": [
+      "Chrome Mox"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 83,
+    "added": [
+      "Chrome Mox"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  },
+  {
+    "id": 84,
+    "added": [
+      "Grim Monolith"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  },
+  {
+    "id": 85,
+    "added": [
+      "Grim Monolith"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  },
+  {
+    "id": 86,
+    "added": [
+      "Grim Monolith"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 87,
+    "added": [
+      "Grim Monolith"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  },
+  {
+    "id": 88,
+    "added": [
+      "Grim Monolith"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 89,
+    "added": [
+      "Grim Monolith"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  },
+  {
+    "id": 90,
+    "added": [
+      "Mox Diamond"
+    ],
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  },
+  {
+    "id": 91,
+    "added": [
+      "Mox Diamond"
+    ],
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  },
+  {
+    "id": 92,
+    "added": [
+      "Mox Diamond"
+    ],
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 93,
+    "added": [
+      "Mox Diamond"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  },
+  {
+    "id": 94,
+    "added": [
+      "Mox Diamond"
+    ],
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "outgoing_land": true,
+    "incoming_land": false,
+    "fast_mana_after": 2
+  },
+  {
+    "id": 95,
+    "added": [
+      "Mox Diamond"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "outgoing_land": false,
+    "incoming_land": false,
+    "fast_mana_after": 3
+  }
+]

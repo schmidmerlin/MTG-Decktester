@@ -1,0 +1,322 @@
+[
+  {
+    "card": "Teferi's Protection",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 17.25,
+    "baseline_wr": 18.75,
+    "delta_pp": -1.5,
+    "lo_pp": -6.203498511280091,
+    "hi_pp": 3.203498511280091
+  },
+  {
+    "card": "Teferi's Protection",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 19.5,
+    "baseline_wr": 23.0,
+    "delta_pp": -3.5000000000000004,
+    "lo_pp": -10.36,
+    "hi_pp": 3.359999999999999
+  },
+  {
+    "card": "Enlightened Tutor",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 20.0,
+    "baseline_wr": 20.5,
+    "delta_pp": -0.5,
+    "lo_pp": -4.942424658011125,
+    "hi_pp": 3.9424246580111255
+  },
+  {
+    "card": "Enlightened Tutor",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 18.5,
+    "baseline_wr": 23.0,
+    "delta_pp": -4.5,
+    "lo_pp": -11.62503111163092,
+    "hi_pp": 2.6250311116309195
+  },
+  {
+    "card": "Smothering Tithe",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 21.5,
+    "baseline_wr": 20.5,
+    "delta_pp": 1.0,
+    "lo_pp": -3.601317889017175,
+    "hi_pp": 5.601317889017175
+  },
+  {
+    "card": "Smothering Tithe",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 22.0,
+    "baseline_wr": 24.0,
+    "delta_pp": -2.0,
+    "lo_pp": -8.80100258645036,
+    "hi_pp": 4.801002586450361
+  },
+  {
+    "card": "Cyclonic Rift",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 19.25,
+    "baseline_wr": 17.25,
+    "delta_pp": 2.0,
+    "lo_pp": -2.43835910883148,
+    "hi_pp": 6.43835910883148
+  },
+  {
+    "card": "Cyclonic Rift",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 17.5,
+    "baseline_wr": 21.5,
+    "delta_pp": -4.0,
+    "lo_pp": -10.188713344817451,
+    "hi_pp": 2.1887133448174523
+  },
+  {
+    "card": "Displacer Kitten",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 23.25,
+    "baseline_wr": 21.75,
+    "delta_pp": 1.5,
+    "lo_pp": -3.304758606127668,
+    "hi_pp": 6.304758606127668
+  },
+  {
+    "card": "Displacer Kitten",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 21.5,
+    "baseline_wr": 23.0,
+    "delta_pp": -1.5,
+    "lo_pp": -8.374055951629332,
+    "hi_pp": 5.374055951629332
+  },
+  {
+    "card": "Force of Will",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 20.75,
+    "baseline_wr": 20.75,
+    "delta_pp": 0.0,
+    "lo_pp": -4.602363999725023,
+    "hi_pp": 4.602363999725023
+  },
+  {
+    "card": "Force of Will",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 22.5,
+    "baseline_wr": 26.0,
+    "delta_pp": -3.5000000000000004,
+    "lo_pp": -10.36,
+    "hi_pp": 3.359999999999999
+  },
+  {
+    "card": "Mana Drain",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 18.0,
+    "baseline_wr": 23.25,
+    "delta_pp": -5.25,
+    "lo_pp": -9.953178656364672,
+    "hi_pp": -0.5468213436353265
+  },
+  {
+    "card": "Mana Drain",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 22.5,
+    "baseline_wr": 20.5,
+    "delta_pp": 2.0,
+    "lo_pp": -4.5109701011670635,
+    "hi_pp": 8.510970101167064
+  },
+  {
+    "card": "Narset, Parter of Veils",
+    "land_change": 0,
+    "paired_n": 440,
+    "swap_wr": 20.681818181818183,
+    "baseline_wr": 22.045454545454547,
+    "delta_pp": -1.3636363636363635,
+    "lo_pp": -5.8214276846874125,
+    "hi_pp": 3.0941549574146863
+  },
+  {
+    "card": "Narset, Parter of Veils",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 19.0,
+    "baseline_wr": 20.5,
+    "delta_pp": -1.5,
+    "lo_pp": -8.649374080906924,
+    "hi_pp": 5.649374080906925
+  },
+  {
+    "card": "Rhystic Study",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 18.75,
+    "baseline_wr": 24.0,
+    "delta_pp": -5.25,
+    "lo_pp": -9.901718603367177,
+    "hi_pp": -0.5982813966328229
+  },
+  {
+    "card": "Rhystic Study",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 27.5,
+    "baseline_wr": 25.5,
+    "delta_pp": 2.0,
+    "lo_pp": -5.605021350972245,
+    "hi_pp": 9.605021350972246
+  },
+  {
+    "card": "Gamble",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 26.0,
+    "baseline_wr": 23.25,
+    "delta_pp": 2.75,
+    "lo_pp": -1.7651784950437195,
+    "hi_pp": 7.2651784950437195
+  },
+  {
+    "card": "Gamble",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 15.0,
+    "baseline_wr": 24.0,
+    "delta_pp": -9.0,
+    "lo_pp": -15.24306264230777,
+    "hi_pp": -2.756937357692228
+  },
+  {
+    "card": "Jeska's Will",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 26.75,
+    "baseline_wr": 24.5,
+    "delta_pp": 2.25,
+    "lo_pp": -2.5769377528797115,
+    "hi_pp": 7.0769377528797115
+  },
+  {
+    "card": "Jeska's Will",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 23.5,
+    "baseline_wr": 23.5,
+    "delta_pp": 0.0,
+    "lo_pp": -7.2195713899979115,
+    "hi_pp": 7.2195713899979115
+  },
+  {
+    "card": "Natural Order",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 20.75,
+    "baseline_wr": 23.0,
+    "delta_pp": -2.25,
+    "lo_pp": -6.87317142609786,
+    "hi_pp": 2.3731714260978594
+  },
+  {
+    "card": "Natural Order",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 29.0,
+    "baseline_wr": 27.0,
+    "delta_pp": 2.0,
+    "lo_pp": -5.346798297634871,
+    "hi_pp": 9.346798297634871
+  },
+  {
+    "card": "Seedborn Muse",
+    "land_change": 0,
+    "paired_n": 440,
+    "swap_wr": 21.136363636363637,
+    "baseline_wr": 22.727272727272727,
+    "delta_pp": -1.5909090909090908,
+    "lo_pp": -6.114477668738549,
+    "hi_pp": 2.9326594869203673
+  },
+  {
+    "card": "Seedborn Muse",
+    "land_change": -1,
+    "paired_n": 240,
+    "swap_wr": 20.833333333333332,
+    "baseline_wr": 21.25,
+    "delta_pp": -0.4166666666666667,
+    "lo_pp": -6.9120892762280715,
+    "hi_pp": 6.078755942894738
+  },
+  {
+    "card": "Chrome Mox",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 19.25,
+    "baseline_wr": 19.75,
+    "delta_pp": -0.5,
+    "lo_pp": -4.776789253141833,
+    "hi_pp": 3.7767892531418332
+  },
+  {
+    "card": "Chrome Mox",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 23.5,
+    "baseline_wr": 20.5,
+    "delta_pp": 3.0,
+    "lo_pp": -4.072341768498767,
+    "hi_pp": 10.072341768498767
+  },
+  {
+    "card": "Grim Monolith",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 15.75,
+    "baseline_wr": 22.5,
+    "delta_pp": -6.75,
+    "lo_pp": -11.53637558368231,
+    "hi_pp": -1.9636244163176906
+  },
+  {
+    "card": "Grim Monolith",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 20.5,
+    "baseline_wr": 25.0,
+    "delta_pp": -4.5,
+    "lo_pp": -11.060812396074317,
+    "hi_pp": 2.060812396074317
+  },
+  {
+    "card": "Mox Diamond",
+    "land_change": 0,
+    "paired_n": 400,
+    "swap_wr": 22.25,
+    "baseline_wr": 26.25,
+    "delta_pp": -4.0,
+    "lo_pp": -8.63779136787435,
+    "hi_pp": 0.6377913678743491
+  },
+  {
+    "card": "Mox Diamond",
+    "land_change": -1,
+    "paired_n": 200,
+    "swap_wr": 24.0,
+    "baseline_wr": 28.5,
+    "delta_pp": -4.5,
+    "lo_pp": -12.020467081613225,
+    "hi_pp": 3.0204670816132246
+  }
+]
