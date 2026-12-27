@@ -1,0 +1,21 @@
+{
+  "status": "diagnostic_only",
+  "games": 40,
+  "outcomes": {
+    "win": 9,
+    "loss": 31
+  },
+  "played": {
+    "Crop Rotation": 7,
+    "Enlightened Tutor": 11,
+    "Gamble": 7,
+    "Mystical Tutor": 4,
+    "Worldly Tutor": 6,
+    "Cyclonic Rift": 4,
+    "Seedborn Muse": 4,
+    "Survival of the Fittest": 3,
+    "Farewell": 2,
+    "Natural Order": 1
+  },
+  "errors": []
+}
