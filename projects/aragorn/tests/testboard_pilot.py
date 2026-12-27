@@ -98,18 +98,19 @@ def install():
 
     def enter(g,p):
         result=old_enter(g,p)
-        if p['n']==ARW:arwen(g,p)
+        if p['n']==ARW and not g.orb:arwen(g,p)
         return result
 
     def attacking(g,attackers):
         for p in attackers[:]:
-            if p['n']==ARW:arwen(g,p)
+            if p['n']==ARW and not g.orb:arwen(g,p)
         return old_attacking(g,attackers)
 
     def combat(g):
         if len(g.board)>200:raise RuntimeError("BoardBudgetExceeded: pilot board exceeds 200")
         # Éowyn's intervening-if is checked before attackers are declared.
         for p in list(g.permanents(EOW)):
+            if g.orb:break
             if any(q is not p and q['human'] and q['turn']==g.turn for q in g.creatures()):
                 for _ in range(2):
                     q=g.token('knight');q['haste']=True

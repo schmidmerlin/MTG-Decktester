@@ -85,9 +85,9 @@ class FullRamp(CompareRamp):
    elif name in (VAULT,GRIM) and not p.get('exhausted'):
     opts=['CCC']
    elif name==AMBER:
-    options={c for q in g.board if q['cre'] and not q['token'] and 'Legendary' in typ(q['n']) for c in spellcols(q['n'])}
+    options={c for q in g.board if not q['token'] and ('Creature' in typ(q['n']) or 'Planeswalker' in typ(q['n'])) and 'Legendary' in typ(q['n']) for c in spellcols(q['n'])}
     opts=sorted(options)
-   elif name==OPAL and sum('Artifact' in typ(q['n']) for q in g.board if not q['token'])>=3:
+   elif name==OPAL and sum(q['token']=='golem' or (not q['token'] and 'Artifact' in typ(q['n'])) for q in g.board)>=3:
     opts=list('WURG')
    elif name==PETAL:opts=list('WURG')
    if not opts:continue

@@ -92,6 +92,62 @@
       "tests": [
         "projects/aragorn/tests/test_testboard_interaction.py::RemovalTests.test_resculpt"
       ]
+    },
+    "Hero of Precinct One": {
+      "rules": [
+        "baseline_v06/engine/multicolor_triggers.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_multicolor_triggers.py::MulticolorTests.test_spell_triggers"
+      ]
+    },
+    "General Ferrous Rokiric": {
+      "rules": [
+        "baseline_v06/engine/multicolor_triggers.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_multicolor_triggers.py::MulticolorTests.test_spell_triggers"
+      ]
+    },
+    "Ancient Tomb": {
+      "rules": [
+        "baseline_v06/engine/all_ramp.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_special_lands.py::SpecialLandTests.test_tomb_mana_and_life"
+      ]
+    },
+    "Mishra's Workshop": {
+      "rules": [
+        "baseline_v06/engine/all_ramp.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_special_lands.py::SpecialLandTests.test_workshop_restriction"
+      ]
+    },
+    "Serra's Sanctum": {
+      "rules": [
+        "baseline_v06/engine/all_ramp.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_special_lands.py::SpecialLandTests.test_sanctum_counts_enchantments"
+      ]
+    },
+    "Mox Amber": {
+      "rules": [
+        "baseline_v06/engine/all_ramp.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_mox_sources.py::MoxTests.test_amber_legendary_colors"
+      ]
+    },
+    "Mox Opal": {
+      "rules": [
+        "baseline_v06/engine/all_ramp.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_mox_sources.py::MoxTests.test_opal_counts_artifact_creatures"
+      ]
     }
   }
 }

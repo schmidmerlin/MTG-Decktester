@@ -31,6 +31,8 @@ from research_pilot import choose
 creature_tutor_rules.install(choose)
 import sac_tutor_rules
 sac_tutor_rules.install(choose)
+import multicolor_triggers
+multicolor_triggers.install()
 
 def validate():
     import sys
