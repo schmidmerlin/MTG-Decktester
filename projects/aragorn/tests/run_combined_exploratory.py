@@ -16,6 +16,9 @@ from pathlib import Path
 import run_gc_swap as gc
 from compact_randomswap import compact
 
+import combined_card_rules
+combined_card_rules.install()
+
 engine = gc.engine
 ROOT = Path(__file__).resolve().parents[3]
 
