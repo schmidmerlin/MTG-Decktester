@@ -21,3 +21,11 @@ class AragornDecisionTests(unittest.TestCase):
         self.assertEqual(meddling_name(game), 'Aurelia, the Warleader')
         self.assertTrue(protect_permanent(game, dict(token=False, n='Aragorn, the Uniter')))
         self.assertFalse(protect_permanent(game, dict(token=True, n='token')))
+
+    def test_legacy_modes_and_testboard_choices(self):
+        from aragorn_policy import galadriel_mode, testboard_priority, testboard_defense, counter_fallback
+        self.assertEqual(galadriel_mode(SimpleNamespace(hand=['a']), {'draw'}), 'mana')
+        self.assertIsNone(galadriel_mode(SimpleNamespace(hand=[]), {'draw', 'mana', 'counters'}))
+        self.assertEqual(testboard_priority(SimpleNamespace(turn=3), "King T'Challa"), 9)
+        self.assertEqual(testboard_defense(['Boros Charm', "Dovin's Veto"]), "Dovin's Veto")
+        self.assertEqual(counter_fallback('spell', True)[0], 'Fierce Guardianship')

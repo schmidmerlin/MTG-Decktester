@@ -1,8 +1,13 @@
-"""Aragorn-specific action preferences. Card rules live in card06.py."""
+"""Aragorn-specific action preferences for shared card rules."""
 import sim
 GAL='Galadriel, Light of Valinor'
 SEL='Selvala, Heart of the Wilds'
 class AragornPolicy06:
+ def galadriel_mode(g, used): return galadriel_mode(g, used)
+ def galadriel_bottom(g, card): return galadriel_bottom(g, card)
+ def selvala_haste_target(g, options): return selvala_haste_target(g, options)
+ def use_selvala_mana(g, amount): return use_selvala_mana(g, amount)
+ def selvala_colors(g): return selvala_colors(g)
  def priority(g,n):
   if n==SEL:return 10 if g.turn<=4 else 7
   if n==GAL:return 9 if any(sim.iscre(x) for x in g.hand if x!=n) else 5
@@ -143,3 +148,75 @@ def activate_faerie(game):
             and getattr(game, '_faerie_activation', None) != game.turn
             and len(game.hand) < 3
             and sum(game.table.players[i].alive for i in range(1, 4)) <= 2)
+
+# Decisions for the shared legacy card handlers.
+def galadriel_mode(game, used):
+    options = ['draw', 'mana', 'counters'] if len(game.hand) < 3 else ['mana', 'draw', 'counters']
+    return next((mode for mode in options if mode not in used), None)
+
+
+def galadriel_bottom(game, card):
+    return sim.landopt(card) and sum(p['land'] for p in game.board) >= 4
+
+
+def selvala_haste_target(game, options):
+    return options[0] if options and game.hand else None
+
+
+def use_selvala_mana(game, amount):
+    return amount >= 2 and len(game.pool) < 5 and bool(game.hand)
+
+
+def selvala_colors(game):
+    from collections import Counter
+    needs = Counter(c for n in game.hand for c in sim.spellcols(n))
+    return sorted('WURG', key=lambda c: -needs[c])
+
+# Choices used by the expanded testboard pilot.
+def testboard_priority(game, name):
+    king = "King T'Challa"
+    arwen = "Aragorn and Arwen, Wed"
+    eowyn = "Éowyn, Shieldmaiden"
+    if name == king: return 9 if game.turn <= 5 else 7
+    if name == arwen: return 8 if len(game.creatures()) >= 3 else 3
+    if name == eowyn: return 9 if len(game.humans()) >= 2 else 6
+    if name in ('Skullclamp', 'Lightning Greaves'): return 8 if game.creatures() else 3
+    if name in ('March of Otherworldly Light', 'Get Lost', 'Generous Gift', 'Beast Within',
+                'Chaos Warp', 'Resculpt', "Dovin's Veto", 'Flusterstorm', "An Offer You Can't Refuse",
+                "Teferi's Protection", 'Heroic Intervention', 'Veil of Summer',
+                "Tamiyo's Safekeeping", 'Boros Charm'):
+        return -100
+    return None
+
+
+def transform_king(game):
+    return len(game.hand) <= 3
+
+
+def testboard_greaves(game, options):
+    return max(options, key=lambda p: (p['n'] == sim.cmd, not game.ready(p),
+                                       game.effective_power(p)), default=None)
+
+
+def testboard_defense(options):
+    order = ("Dovin's Veto", 'Flusterstorm', "An Offer You Can't Refuse",
+             'Heroic Intervention', 'Boros Charm', "Tamiyo's Safekeeping", 'Veil of Summer')
+    return next((n for n in order if n in options), None)
+
+
+def testboard_spot(options):
+    return min(options, key=lambda entry: len(entry[1][1]))
+
+
+def testboard_counters(line):
+    choices = ["Dovin's Veto", "An Offer You Can't Refuse"] if line not in ('commander','tap','ability') else []
+    if line in ('spell','grave','reanimate','free'): choices.append('Flusterstorm')
+    return choices
+
+def counter_fallback(line, defending_combo):
+    choices = ['Arcane Denial', 'Sink into Stupor'] if defending_combo else ['Sink into Stupor']
+    if line in ('spell', 'grave', 'reanimate'):
+        choices.insert(0, 'Swan Song')
+    if defending_combo and line in ('spell', 'grave', 'reanimate', 'artifact', 'commander'):
+        choices.insert(0, 'Fierce Guardianship')
+    return choices

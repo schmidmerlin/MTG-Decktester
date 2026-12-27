@@ -66,7 +66,7 @@
     },
     "Get Lost": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_testboard_interaction.py::RemovalTests.test_get_lost"
@@ -74,7 +74,7 @@
     },
     "Generous Gift": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_testboard_interaction.py::RemovalTests.test_gift"
@@ -82,7 +82,7 @@
     },
     "Beast Within": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_testboard_interaction.py::RemovalTests.test_beast"
@@ -90,7 +90,7 @@
     },
     "Resculpt": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_testboard_interaction.py::RemovalTests.test_resculpt"
@@ -154,7 +154,7 @@
     },
     "Aragorn and Arwen, Wed": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py",
+        "baseline_v06/engine/testboard_rules.py",
         "baseline_v06/engine/series.py"
       ],
       "tests": [
@@ -163,7 +163,7 @@
     },
     "Éowyn, Shieldmaiden": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py",
+        "baseline_v06/engine/testboard_rules.py",
         "baseline_v06/engine/series.py"
       ],
       "tests": [
@@ -272,7 +272,7 @@
     },
     "Heroic Intervention": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_protection.py::ProtectionTests.test_heroic"
@@ -280,7 +280,7 @@
     },
     "Boros Charm": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_protection.py::ProtectionTests.test_boros"
@@ -288,7 +288,7 @@
     },
     "Tamiyo's Safekeeping": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_protection.py::ProtectionTests.test_tamiyo"
@@ -296,7 +296,7 @@
     },
     "Veil of Summer": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_protection.py::ProtectionTests.test_veil"
@@ -304,7 +304,7 @@
     },
     "Teferi's Protection": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_protection.py::ProtectionTests.test_teferi"
@@ -312,7 +312,7 @@
     },
     "Dovin's Veto": {
       "rules": [
-        "projects/aragorn/tests/counter_policy.py"
+        "baseline_v06/engine/counter_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_counter_policy.py::CounterTests.test_each_counter_on_spell"
@@ -320,7 +320,7 @@
     },
     "Flusterstorm": {
       "rules": [
-        "projects/aragorn/tests/counter_policy.py"
+        "baseline_v06/engine/counter_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_counter_policy.py::CounterTests.test_each_counter_on_spell"
@@ -328,7 +328,7 @@
     },
     "An Offer You Can't Refuse": {
       "rules": [
-        "projects/aragorn/tests/counter_policy.py"
+        "baseline_v06/engine/counter_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_counter_policy.py::CounterTests.test_offer_compensation"
@@ -385,7 +385,7 @@
     },
     "Force of Will": {
       "rules": [
-        "projects/aragorn/tests/counter_policy.py"
+        "baseline_v06/engine/counter_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_counter_policy.py::CounterTests.test_force_and_drain"
@@ -393,7 +393,7 @@
     },
     "Mana Drain": {
       "rules": [
-        "projects/aragorn/tests/counter_policy.py"
+        "baseline_v06/engine/counter_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_counter_policy.py::CounterTests.test_force_and_drain"
@@ -434,7 +434,7 @@
     },
     "Lightning Greaves": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_equipment.py::EquipmentTests.test_greaves_haste_and_shroud"
@@ -442,7 +442,7 @@
     },
     "March of Otherworldly Light": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_extra_removal.py::ExtraRemovalTests.test_march_exiles_white_to_reduce_generic"
@@ -450,7 +450,7 @@
     },
     "Chaos Warp": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_extra_removal.py::ExtraRemovalTests.test_chaos_shuffles_and_replaces"
@@ -458,7 +458,7 @@
     },
     "King T'Challa": {
       "rules": [
-        "projects/aragorn/tests/testboard_pilot.py"
+        "baseline_v06/engine/testboard_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_king.py::KingTests.test_second_draw_after_king_enters",

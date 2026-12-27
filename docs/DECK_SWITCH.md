@@ -33,3 +33,9 @@ compatibility adapters.
 For another deck, reuse the shared mechanics and supply its own callbacks.
 Verify the adapter and its active rules before running games. Some legacy
 pilot behaviour and the testboard adapter still contain mixed responsibilities.
+
+The legacy Galadriel/Selvala card handlers and testboard mechanics now
+delegate strategic choices to the selected deck policy. The compatibility
+modules retain the historical import names. Counterspell handling also takes
+policy-supplied fallback preferences. Legacy game state and commander
+assumptions still require adapter work for a second deck.
