@@ -1,0 +1,145 @@
+{
+  "stages": {
+    "pre_retest": {
+      "Main": {
+        "Strong": 68,
+        "Uncertain": 31
+      },
+      "Testboard": {
+        "Uncertain": 54,
+        "Weak": 7,
+        "Strong": 21
+      }
+    },
+    "full_requalification": {
+      "Main": {
+        "Strong": 77,
+        "Uncertain": 22
+      },
+      "Testboard": {
+        "Uncertain": 25,
+        "Weak": 27,
+        "Strong": 30
+      }
+    },
+    "drawn_cutoff": {
+      "Main": {
+        "Strong": 72,
+        "Uncertain": 15,
+        "Weak": 12
+      },
+      "Testboard": {
+        "Uncertain": 16,
+        "Weak": 37,
+        "Strong": 29
+      }
+    },
+    "signal_review": {
+      "Main": {
+        "Strong": 77,
+        "Uncertain": 22
+      },
+      "Testboard": {
+        "Uncertain": 18,
+        "Weak": 37,
+        "Strong": 27
+      }
+    },
+    "final": {
+      "Main": {
+        "Strong": 77,
+        "Uncertain": 22
+      },
+      "Testboard": {
+        "Uncertain": 19,
+        "Weak": 37,
+        "Strong": 26
+      }
+    }
+  },
+  "transitions": [
+    {
+      "origin": "Main",
+      "before": "Strong",
+      "after": "Strong",
+      "cards": 64
+    },
+    {
+      "origin": "Main",
+      "before": "Strong",
+      "after": "Uncertain",
+      "cards": 4
+    },
+    {
+      "origin": "Main",
+      "before": "Uncertain",
+      "after": "Strong",
+      "cards": 13
+    },
+    {
+      "origin": "Main",
+      "before": "Uncertain",
+      "after": "Uncertain",
+      "cards": 18
+    },
+    {
+      "origin": "Testboard",
+      "before": "Strong",
+      "after": "Strong",
+      "cards": 13
+    },
+    {
+      "origin": "Testboard",
+      "before": "Strong",
+      "after": "Uncertain",
+      "cards": 6
+    },
+    {
+      "origin": "Testboard",
+      "before": "Strong",
+      "after": "Weak",
+      "cards": 2
+    },
+    {
+      "origin": "Testboard",
+      "before": "Uncertain",
+      "after": "Strong",
+      "cards": 13
+    },
+    {
+      "origin": "Testboard",
+      "before": "Uncertain",
+      "after": "Uncertain",
+      "cards": 13
+    },
+    {
+      "origin": "Testboard",
+      "before": "Uncertain",
+      "after": "Weak",
+      "cards": 28
+    },
+    {
+      "origin": "Testboard",
+      "before": "Weak",
+      "after": "Weak",
+      "cards": 7
+    }
+  ],
+  "retest": {
+    "games_completed": 7556,
+    "outcomes": {
+      "loss": 5994,
+      "win": 1553,
+      "limit": 9
+    },
+    "blocks": 610,
+    "swaps_per_side": 4,
+    "incoming_candidates": 54,
+    "outgoing_candidates": 21,
+    "selection_seed": 20270101,
+    "game_seed_start": 600000,
+    "land_count": 36
+  },
+  "approved_deck_changes": 0,
+  "note": "Tested sets are not approved deck replacements or individual pairs."
+}
