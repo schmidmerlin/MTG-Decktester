@@ -1,0 +1,1746 @@
+{
+  "description": "Accepted exploratory pool; low-priority research exclusions omitted",
+  "cards": [
+    {
+      "name": "Aragorn and Arwen, Wed",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Skullclamp",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Lightning Greaves",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Éowyn, Shieldmaiden",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "King T'Challa",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "March of Otherworldly Light",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Generous Gift",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Beast Within",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Chaos Warp",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Resculpt",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Dovin's Veto",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Flusterstorm",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Teferi's Protection",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Heroic Intervention",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Veil of Summer",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Tamiyo's Safekeeping",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Boros Charm",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Get Lost",
+      "source": "existing_testboard",
+      "priority": "Existing"
+    },
+    {
+      "name": "Enlightened Tutor",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Enlightened Tutor",
+        "color_identity": [
+          "W"
+        ],
+        "mana_cost": "{W}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "oracle_text": "Search your library for an artifact or enchantment card, reveal it, then shuffle and put that card on top.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/1/c/1c9675fb-1a89-420f-aea8-50e0642f549c.jpg?1783918516",
+          "normal": "https://cards.scryfall.io/normal/front/1/c/1c9675fb-1a89-420f-aea8-50e0642f549c.jpg?1783918516"
+        },
+        "scryfall_uri": "https://scryfall.com/card/dmr/6/enlightened-tutor?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Artifact/enchantment search to top of library"
+      }
+    },
+    {
+      "name": "Farewell",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Farewell",
+        "color_identity": [
+          "W"
+        ],
+        "mana_cost": "{4}{W}{W}",
+        "cmc": 6.0,
+        "type_line": "Sorcery",
+        "oracle_text": "Choose one or more —\n• Exile all artifacts.\n• Exile all creatures.\n• Exile all enchantments.\n• Exile all graveyards.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/1/1/114d2180-093b-4838-97ad-badbc8ee50b0.jpg?1783913032",
+          "normal": "https://cards.scryfall.io/normal/front/1/1/114d2180-093b-4838-97ad-badbc8ee50b0.jpg?1783913032"
+        },
+        "scryfall_uri": "https://scryfall.com/card/mkc/64/farewell?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Modal exile sweeper"
+      }
+    },
+    {
+      "name": "Smothering Tithe",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Smothering Tithe",
+        "color_identity": [
+          "W"
+        ],
+        "mana_cost": "{3}{W}",
+        "cmc": 4.0,
+        "type_line": "Enchantment",
+        "oracle_text": "Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405",
+          "normal": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405"
+        },
+        "scryfall_uri": "https://scryfall.com/card/cmm/57/smothering-tithe?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Opponent draw triggers, payment and Treasure tokens"
+      }
+    },
+    {
+      "name": "Cyclonic Rift",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Cyclonic Rift",
+        "color_identity": [
+          "U"
+        ],
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Instant",
+        "oracle_text": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg?1783913339",
+          "normal": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg?1783913339"
+        },
+        "scryfall_uri": "https://scryfall.com/card/rvr/40/cyclonic-rift?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Overload and asymmetric permanent bounce"
+      }
+    },
+    {
+      "name": "Displacer Kitten",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Displacer Kitten",
+        "color_identity": [
+          "U"
+        ],
+        "mana_cost": "{3}{U}",
+        "cmc": 4.0,
+        "type_line": "Creature — Cat Beast",
+        "oracle_text": "Avoidance — Whenever you cast a noncreature spell, exile up to one target nonland permanent you control, then return that card to the battlefield under its owner's control.",
+        "power": "2",
+        "toughness": "2",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765",
+          "normal": "https://cards.scryfall.io/normal/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765"
+        },
+        "scryfall_uri": "https://scryfall.com/card/clb/63/displacer-kitten?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Noncreature cast triggers and blink ETB interactions"
+      }
+    },
+    {
+      "name": "Force of Will",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Force of Will",
+        "color_identity": [
+          "U"
+        ],
+        "mana_cost": "{3}{U}{U}",
+        "cmc": 5.0,
+        "type_line": "Instant",
+        "oracle_text": "You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.\nCounter target spell.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
+          "normal": "https://cards.scryfall.io/normal/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964"
+        },
+        "scryfall_uri": "https://scryfall.com/card/dmr/50/force-of-will?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Alternative cost, blue-card exile and counter timing"
+      }
+    },
+    {
+      "name": "Mana Drain",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Mana Drain",
+        "color_identity": [
+          "U"
+        ],
+        "mana_cost": "{U}{U}",
+        "cmc": 2.0,
+        "type_line": "Instant",
+        "oracle_text": "Counter target spell. At the beginning of your next main phase, add an amount of {C} equal to that spell's mana value.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1797246727",
+          "normal": "https://cards.scryfall.io/normal/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1797246727"
+        },
+        "scryfall_uri": "https://scryfall.com/card/2x2/57/mana-drain?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Counter target spell and delayed mana"
+      }
+    },
+    {
+      "name": "Mystical Tutor",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Mystical Tutor",
+        "color_identity": [
+          "U"
+        ],
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "oracle_text": "Search your library for an instant or sorcery card, reveal it, then shuffle and put that card on top.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/3/6/36fa9a0b-b0c9-43ea-ba11-99d7982f974e.jpg?1783918491",
+          "normal": "https://cards.scryfall.io/normal/front/3/6/36fa9a0b-b0c9-43ea-ba11-99d7982f974e.jpg?1783918491"
+        },
+        "scryfall_uri": "https://scryfall.com/card/dmr/60/mystical-tutor?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Instant/sorcery search to top of library"
+      }
+    },
+    {
+      "name": "Narset, Parter of Veils",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Narset, Parter of Veils",
+        "color_identity": [
+          "U"
+        ],
+        "mana_cost": "{1}{U}{U}",
+        "cmc": 3.0,
+        "type_line": "Legendary Planeswalker — Narset",
+        "oracle_text": "Each opponent can't draw more than one card each turn.\n−2: Look at the top four cards of your library. You may reveal a noncreature, nonland card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/4/e/4e6e5c63-b6e5-4756-bf23-6c6f8669442d.jpg?1783915440",
+          "normal": "https://cards.scryfall.io/normal/front/4/e/4e6e5c63-b6e5-4756-bf23-6c6f8669442d.jpg?1783915440"
+        },
+        "scryfall_uri": "https://scryfall.com/card/cmm/853/narset-parter-of-veils?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Loyalty activations and opponent draw restriction"
+      }
+    },
+    {
+      "name": "Rhystic Study",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Rhystic Study",
+        "color_identity": [
+          "U"
+        ],
+        "mana_cost": "{2}{U}",
+        "cmc": 3.0,
+        "type_line": "Enchantment",
+        "oracle_text": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg?1783919146",
+          "normal": "https://cards.scryfall.io/normal/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg?1783919146"
+        },
+        "scryfall_uri": "https://scryfall.com/card/j22/114/rhystic-study?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Opponent spell triggers and mana-payment decisions"
+      }
+    },
+    {
+      "name": "Gamble",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Gamble",
+        "color_identity": [
+          "R"
+        ],
+        "mana_cost": "{R}",
+        "cmc": 1.0,
+        "type_line": "Sorcery",
+        "oracle_text": "Search your library for a card, put that card into your hand, discard a card at random, then shuffle.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/8/e/8e37fae5-ddd0-4e16-8581-71579f89d9c5.jpg?1783918462",
+          "normal": "https://cards.scryfall.io/normal/front/8/e/8e37fae5-ddd0-4e16-8581-71579f89d9c5.jpg?1783918462"
+        },
+        "scryfall_uri": "https://scryfall.com/card/dmr/121/gamble?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Tutor to hand and random discard"
+      }
+    },
+    {
+      "name": "Jeska's Will",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Jeska's Will",
+        "color_identity": [
+          "R"
+        ],
+        "mana_cost": "{2}{R}",
+        "cmc": 3.0,
+        "type_line": "Sorcery",
+        "oracle_text": "Choose one. If you control a commander as you cast this spell, you may choose both instead.\n• Add {R} for each card in target opponent's hand.\n• Exile the top three cards of your library. You may play them this turn.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg?1797249574",
+          "normal": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg?1797249574"
+        },
+        "scryfall_uri": "https://scryfall.com/card/mkc/156/jeskas-will?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Modal mana and exile-play access with commander condition"
+      }
+    },
+    {
+      "name": "Crop Rotation",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Crop Rotation",
+        "color_identity": [
+          "G"
+        ],
+        "mana_cost": "{G}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "oracle_text": "As an additional cost to cast this spell, sacrifice a land.\nSearch your library for a land card, put that card onto the battlefield, then shuffle.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/5/2/523414cb-f8db-407a-808a-01454e03d8b9.jpg?1783918448",
+          "normal": "https://cards.scryfall.io/normal/front/5/2/523414cb-f8db-407a-808a-01454e03d8b9.jpg?1783918448"
+        },
+        "scryfall_uri": "https://scryfall.com/card/dmr/154/crop-rotation?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Land sacrifice as additional cost and land search"
+      }
+    },
+    {
+      "name": "Natural Order",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Natural Order",
+        "color_identity": [
+          "G"
+        ],
+        "mana_cost": "{2}{G}{G}",
+        "cmc": 4.0,
+        "type_line": "Sorcery",
+        "oracle_text": "As an additional cost to cast this spell, sacrifice a green creature.\nSearch your library for a green creature card, put it onto the battlefield, then shuffle.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/b/f/bfe3329c-7faa-4925-b9d2-075a1ab27e80.jpg?1797249492",
+          "normal": "https://cards.scryfall.io/normal/front/b/f/bfe3329c-7faa-4925-b9d2-075a1ab27e80.jpg?1797249492"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ema/177/natural-order?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Green creature sacrifice and battlefield search"
+      }
+    },
+    {
+      "name": "Seedborn Muse",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Seedborn Muse",
+        "color_identity": [
+          "G"
+        ],
+        "mana_cost": "{3}{G}{G}",
+        "cmc": 5.0,
+        "type_line": "Creature — Spirit",
+        "oracle_text": "Untap all permanents you control during each other player's untap step.",
+        "power": "2",
+        "toughness": "4",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/7/6/76f58441-5674-4f1e-af9b-94e14ab7e619.jpg?1783907041",
+          "normal": "https://cards.scryfall.io/normal/front/7/6/76f58441-5674-4f1e-af9b-94e14ab7e619.jpg?1783907041"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/268/seedborn-muse?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Untap permanents during opponent untap steps"
+      }
+    },
+    {
+      "name": "Survival of the Fittest",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Survival of the Fittest",
+        "color_identity": [
+          "G"
+        ],
+        "mana_cost": "{1}{G}",
+        "cmc": 2.0,
+        "type_line": "Enchantment",
+        "oracle_text": "{G}, Discard a creature card: Search your library for a creature card, reveal that card, put it into your hand, then shuffle.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/4/e/4ef0d7f9-ddb9-4e83-a9bf-09bec22fc80d.jpg?1783938453",
+          "normal": "https://cards.scryfall.io/normal/front/4/e/4ef0d7f9-ddb9-4e83-a9bf-09bec22fc80d.jpg?1783938453"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tpr/199/survival-of-the-fittest?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Green mana and creature discard for creature search"
+      }
+    },
+    {
+      "name": "Sylvan Primordial",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Sylvan Primordial",
+        "color_identity": [
+          "G"
+        ],
+        "mana_cost": "{5}{G}{G}",
+        "cmc": 7.0,
+        "type_line": "Creature — Avatar",
+        "oracle_text": "Reach\nWhen this creature enters, for each opponent, destroy target noncreature permanent that player controls. Search your library for up to X Forest cards, where X is the number of permanents destroyed this way, put those cards onto the battlefield tapped, then shuffle.",
+        "power": "6",
+        "toughness": "8",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755",
+          "normal": "https://cards.scryfall.io/normal/front/0/4/0483c869-38dc-4b0b-82f3-dd08a1ab985f.jpg?1797249755"
+        },
+        "scryfall_uri": "https://scryfall.com/card/gtc/136/sylvan-primordial?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Each opponent permanent destruction and Forest searches"
+      }
+    },
+    {
+      "name": "Worldly Tutor",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Worldly Tutor",
+        "color_identity": [
+          "G"
+        ],
+        "mana_cost": "{G}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "oracle_text": "Search your library for a creature card, reveal it, then shuffle and put the card on top.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/f/3/f39aa2e9-e294-4ce6-bf5e-e1f579101a7a.jpg?1783918434",
+          "normal": "https://cards.scryfall.io/normal/front/f/3/f39aa2e9-e294-4ce6-bf5e-e1f579101a7a.jpg?1783918434"
+        },
+        "scryfall_uri": "https://scryfall.com/card/dmr/185/worldly-tutor?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Creature search to top of library"
+      }
+    },
+    {
+      "name": "Grand Arbiter Augustin IV",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Grand Arbiter Augustin IV",
+        "color_identity": [
+          "U",
+          "W"
+        ],
+        "mana_cost": "{2}{W}{U}",
+        "cmc": 4.0,
+        "type_line": "Legendary Creature — Human Advisor",
+        "oracle_text": "White spells you cast cost {1} less to cast.\nBlue spells you cast cost {1} less to cast.\nSpells your opponents cast cost {1} more to cast.",
+        "power": "2",
+        "toughness": "3",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/f/4/f43748ea-1d65-4ee8-9c66-221412a284c0.jpg?1783921832",
+          "normal": "https://cards.scryfall.io/normal/front/f/4/f43748ea-1d65-4ee8-9c66-221412a284c0.jpg?1783921832"
+        },
+        "scryfall_uri": "https://scryfall.com/card/2x2/221/grand-arbiter-augustin-iv?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Spell cost changes and opponent taxes"
+      }
+    },
+    {
+      "name": "Ancient Tomb",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Ancient Tomb",
+        "color_identity": [],
+        "mana_cost": "",
+        "cmc": 0.0,
+        "type_line": "Land",
+        "oracle_text": "{T}: Add {C}{C}. This land deals 2 damage to you.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg?1797249743",
+          "normal": "https://cards.scryfall.io/normal/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg?1797249743"
+        },
+        "scryfall_uri": "https://scryfall.com/card/uma/236/ancient-tomb?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": true,
+        "pilot_ready": true
+      }
+    },
+    {
+      "name": "Chrome Mox",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Chrome Mox",
+        "color_identity": [],
+        "mana_cost": "{0}",
+        "cmc": 0.0,
+        "type_line": "Artifact",
+        "oracle_text": "Imprint — When this artifact enters, you may exile a nonartifact, nonland card from your hand.\n{T}: Add one mana of any of the exiled card's colors.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/f/3/f340cbf7-5bbe-45b9-a4bf-d1caa500ff93.jpg?1783930116",
+          "normal": "https://cards.scryfall.io/normal/front/f/3/f340cbf7-5bbe-45b9-a4bf-d1caa500ff93.jpg?1783930116"
+        },
+        "scryfall_uri": "https://scryfall.com/card/2xm/240/chrome-mox?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": true,
+        "pilot_ready": true
+      }
+    },
+    {
+      "name": "Grim Monolith",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Grim Monolith",
+        "color_identity": [],
+        "mana_cost": "{2}",
+        "cmc": 2.0,
+        "type_line": "Artifact",
+        "oracle_text": "This artifact doesn't untap during your untap step.\n{T}: Add {C}{C}{C}.\n{4}: Untap this artifact.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/9/d/9ddc9fe1-17c8-4e1d-aeb8-c4214e881280.jpg?1783946223",
+          "normal": "https://cards.scryfall.io/normal/front/9/d/9ddc9fe1-17c8-4e1d-aeb8-c4214e881280.jpg?1783946223"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ulg/126/grim-monolith?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": true,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Persistent tapped state and paid untap activation"
+      }
+    },
+    {
+      "name": "Mana Vault",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Mana Vault",
+        "color_identity": [],
+        "mana_cost": "{1}",
+        "cmc": 1.0,
+        "type_line": "Artifact",
+        "oracle_text": "This artifact doesn't untap during your untap step.\nAt the beginning of your upkeep, you may pay {4}. If you do, untap this artifact.\nAt the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you.\n{T}: Add {C}{C}{C}.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/c/1/c1a31d52-a407-4ded-bfca-cc812f11afa0.jpg?1783921790",
+          "normal": "https://cards.scryfall.io/normal/front/c/1/c1a31d52-a407-4ded-bfca-cc812f11afa0.jpg?1783921790"
+        },
+        "scryfall_uri": "https://scryfall.com/card/2x2/308/mana-vault?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": true,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Persistent tapped state, upkeep payment and damage"
+      }
+    },
+    {
+      "name": "Mox Amber",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Mox Amber",
+        "color_identity": [],
+        "mana_cost": "{0}",
+        "cmc": 0.0,
+        "type_line": "Legendary Artifact",
+        "oracle_text": "{T}: Add one mana of any color among legendary creatures and planeswalkers you control.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1797246666",
+          "normal": "https://cards.scryfall.io/normal/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1797246666"
+        },
+        "scryfall_uri": "https://scryfall.com/card/dom/224/mox-amber?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": true,
+        "pilot_ready": true
+      }
+    },
+    {
+      "name": "Mox Diamond",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Mox Diamond",
+        "color_identity": [],
+        "mana_cost": "{0}",
+        "cmc": 0.0,
+        "type_line": "Artifact",
+        "oracle_text": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/b/f/bf9fecfd-d122-422f-bd0a-5bf69b434dfe.jpg?1783938445",
+          "normal": "https://cards.scryfall.io/normal/front/b/f/bf9fecfd-d122-422f-bd0a-5bf69b434dfe.jpg?1783938445"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tpr/228/mox-diamond?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": true,
+        "pilot_ready": true
+      }
+    },
+    {
+      "name": "Katilda, Dawnhart Prime",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Katilda, Dawnhart Prime",
+        "mana_cost": "{G}{W}",
+        "cmc": 2.0,
+        "type_line": "Legendary Creature — Human Warlock",
+        "oracle_text": "Protection from Werewolves\nHuman creatures you control have \"{T}: Add one mana of any of this creature's colors.\"\n{4}{G}{W}, {T}: Put a +1/+1 counter on each creature you control.",
+        "power": "1",
+        "toughness": "1",
+        "color_identity": [
+          "G",
+          "W"
+        ],
+        "colors": [
+          "G",
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/mid/230/katilda-dawnhart-prime?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/6/7/673cd775-d417-4652-a91d-825ad5c89e8a.jpg?1783925559",
+          "normal": "https://cards.scryfall.io/normal/front/6/7/673cd775-d417-4652-a91d-825ad5c89e8a.jpg?1783925559"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Faeburrow Elder",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Faeburrow Elder",
+        "mana_cost": "{1}{G}{W}",
+        "cmc": 3.0,
+        "type_line": "Creature — Treefolk Druid",
+        "oracle_text": "Vigilance\nThis creature gets +1/+1 for each color among permanents you control.\n{T}: For each color among permanents you control, add one mana of that color.",
+        "power": "0",
+        "toughness": "0",
+        "color_identity": [
+          "G",
+          "W"
+        ],
+        "colors": [
+          "G",
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/ecc/53/faeburrow-elder?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/1/4/145dcac4-2c53-4ae9-9ede-24dc07474b01.jpg?1783911522",
+          "normal": "https://cards.scryfall.io/normal/front/1/4/145dcac4-2c53-4ae9-9ede-24dc07474b01.jpg?1783911522"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Hero of Precinct One",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Hero of Precinct One",
+        "mana_cost": "{1}{W}",
+        "cmc": 2.0,
+        "type_line": "Creature — Human Warrior",
+        "oracle_text": "Whenever you cast a multicolored spell, create a 1/1 white Human creature token.",
+        "power": "2",
+        "toughness": "2",
+        "color_identity": [
+          "W"
+        ],
+        "colors": [
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/dmc/101/hero-of-precinct-one?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/4/5/4564f7b4-4fa3-40a3-88e8-2f1cfd15461c.jpg?1783921436",
+          "normal": "https://cards.scryfall.io/normal/front/4/5/4564f7b4-4fa3-40a3-88e8-2f1cfd15461c.jpg?1783921436"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Imperial Recruiter",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Imperial Recruiter",
+        "mana_cost": "{2}{R}",
+        "cmc": 3.0,
+        "type_line": "Creature — Human Advisor",
+        "oracle_text": "When this creature enters, search your library for a creature card with power 2 or less, reveal it, put it into your hand, then shuffle.",
+        "power": "1",
+        "toughness": "1",
+        "color_identity": [
+          "R"
+        ],
+        "colors": [
+          "R"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/mh2/281/imperial-recruiter?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/0/5/05bd329b-5707-42fc-af1c-084cc604e805.jpg?1783926783",
+          "normal": "https://cards.scryfall.io/normal/front/0/5/05bd329b-5707-42fc-af1c-084cc604e805.jpg?1783926783"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Spellseeker",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Spellseeker",
+        "mana_cost": "{2}{U}",
+        "cmc": 3.0,
+        "type_line": "Creature — Human Wizard",
+        "oracle_text": "When this creature enters, you may search your library for an instant or sorcery card with mana value 2 or less, reveal it, put it into your hand, then shuffle.",
+        "power": "1",
+        "toughness": "1",
+        "color_identity": [
+          "U"
+        ],
+        "colors": [
+          "U"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/cmm/120/spellseeker?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/a/7/a749c591-2fbe-41d8-ac5b-56ebce82d33e.jpg?1783915690",
+          "normal": "https://cards.scryfall.io/normal/front/a/7/a749c591-2fbe-41d8-ac5b-56ebce82d33e.jpg?1783915690"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Ragavan, Nimble Pilferer",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Ragavan, Nimble Pilferer",
+        "mana_cost": "{R}",
+        "cmc": 1.0,
+        "type_line": "Legendary Creature — Monkey Pirate",
+        "oracle_text": "Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.\nDash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",
+        "power": "2",
+        "toughness": "1",
+        "color_identity": [
+          "R"
+        ],
+        "colors": [
+          "R"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/mh2/138/ragavan-nimble-pilferer?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/a/9/a9738cda-adb1-47fb-9f4c-ecd930228c4d.jpg?1791803835",
+          "normal": "https://cards.scryfall.io/normal/front/a/9/a9738cda-adb1-47fb-9f4c-ecd930228c4d.jpg?1791803835"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Loran of the Third Path",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Loran of the Third Path",
+        "mana_cost": "{2}{W}",
+        "cmc": 3.0,
+        "type_line": "Legendary Creature — Human Artificer",
+        "oracle_text": "Vigilance\nWhen Loran enters, destroy up to one target artifact or enchantment.\n{T}: You and target opponent each draw a card.",
+        "power": "2",
+        "toughness": "1",
+        "color_identity": [
+          "W"
+        ],
+        "colors": [
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/mkc/71/loran-of-the-third-path?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/9/e/9e83a0ef-4fea-45ba-86c0-130d6687f7fe.jpg?1783913028",
+          "normal": "https://cards.scryfall.io/normal/front/9/e/9e83a0ef-4fea-45ba-86c0-130d6687f7fe.jpg?1783913028"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Delney, Streetwise Lookout",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Delney, Streetwise Lookout",
+        "mana_cost": "{2}{W}",
+        "cmc": 3.0,
+        "type_line": "Legendary Creature — Human Scout",
+        "oracle_text": "Creatures you control with power 2 or less can't be blocked by creatures with power 3 or greater.\nIf a triggered ability of a creature you control with power 2 or less triggers, that ability triggers an additional time.",
+        "power": "2",
+        "toughness": "2",
+        "color_identity": [
+          "W"
+        ],
+        "colors": [
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/mkm/12/delney-streetwise-lookout?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.jpg?1783912925",
+          "normal": "https://cards.scryfall.io/normal/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.jpg?1783912925"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Myrel, Shield of Argive",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Myrel, Shield of Argive",
+        "mana_cost": "{3}{W}",
+        "cmc": 4.0,
+        "type_line": "Legendary Creature — Human Soldier",
+        "oracle_text": "During your turn, your opponents can't cast spells or activate abilities of artifacts, creatures, or enchantments.\nWhenever Myrel attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control.",
+        "power": "3",
+        "toughness": "4",
+        "color_identity": [
+          "W"
+        ],
+        "colors": [
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/bro/18/myrel-shield-of-argive?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/e/6/e632ed57-bb00-4493-adef-7b4805edd7ea.jpg?1783920129",
+          "normal": "https://cards.scryfall.io/normal/front/e/6/e632ed57-bb00-4493-adef-7b4805edd7ea.jpg?1783920129"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Faramir, Steward of Gondor",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Faramir, Steward of Gondor",
+        "mana_cost": "{1}{W}{U}",
+        "cmc": 3.0,
+        "type_line": "Legendary Creature — Human Noble",
+        "oracle_text": "Whenever a legendary creature you control with mana value 4 or greater enters, you become the monarch.\nAt the beginning of your end step, if you're the monarch, create two 1/1 white Human Soldier creature tokens.",
+        "power": "2",
+        "toughness": "2",
+        "color_identity": [
+          "U",
+          "W"
+        ],
+        "colors": [
+          "U",
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/ltc/54/faramir-steward-of-gondor?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/5/c/5c3e8a30-de2a-4d8f-a929-5abeaea2e65a.jpg?1783916020",
+          "normal": "https://cards.scryfall.io/normal/front/5/c/5c3e8a30-de2a-4d8f-a929-5abeaea2e65a.jpg?1783916020"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Neheb, Dreadhorde Champion",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Neheb, Dreadhorde Champion",
+        "mana_cost": "{2}{R}{R}",
+        "cmc": 4.0,
+        "type_line": "Legendary Creature — Zombie Minotaur Warrior",
+        "oracle_text": "Trample\nWhenever Neheb deals combat damage to a player or planeswalker, you may discard any number of cards. If you do, draw that many cards and add that much {R}. Until end of turn, you don't lose this mana as steps and phases end.",
+        "power": "5",
+        "toughness": "4",
+        "color_identity": [
+          "R"
+        ],
+        "colors": [
+          "R"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/dmc/125/neheb-dreadhorde-champion?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/a/8/a8cbc3ba-f552-43fd-a59b-f3d8e3edd12f.jpg?1783921424",
+          "normal": "https://cards.scryfall.io/normal/front/a/8/a8cbc3ba-f552-43fd-a59b-f3d8e3edd12f.jpg?1783921424"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Saffi Eriksdotter",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Saffi Eriksdotter",
+        "mana_cost": "{G}{W}",
+        "cmc": 2.0,
+        "type_line": "Legendary Creature — Human Scout",
+        "oracle_text": "Sacrifice Saffi Eriksdotter: When target creature is put into your graveyard this turn, return that card to the battlefield.",
+        "power": "2",
+        "toughness": "2",
+        "color_identity": [
+          "G",
+          "W"
+        ],
+        "colors": [
+          "G",
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/tsr/260/saffi-eriksdotter?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/4/1/4176dda4-ec5c-4734-bb48-0876304aa219.jpg?1783927758",
+          "normal": "https://cards.scryfall.io/normal/front/4/1/4176dda4-ec5c-4734-bb48-0876304aa219.jpg?1783927758"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Aven Mindcensor",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Aven Mindcensor",
+        "mana_cost": "{2}{W}",
+        "cmc": 3.0,
+        "type_line": "Creature — Bird Wizard",
+        "oracle_text": "Flash\nFlying\nIf an opponent would search a library, that player searches the top four cards of that library instead.",
+        "power": "2",
+        "toughness": "1",
+        "color_identity": [
+          "W"
+        ],
+        "colors": [
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/clb/688/aven-mindcensor?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/d/4/d4cf468f-4e9d-4551-a0ed-10bd6a2316ad.jpg?1783922493",
+          "normal": "https://cards.scryfall.io/normal/front/d/4/d4cf468f-4e9d-4551-a0ed-10bd6a2316ad.jpg?1783922493"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Faerie Mastermind",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Faerie Mastermind",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Creature — Faerie Rogue",
+        "oracle_text": "Flash\nFlying\nWhenever an opponent draws their second card each turn, you draw a card.\n{3}{U}: Each player draws a card.",
+        "power": "2",
+        "toughness": "1",
+        "color_identity": [
+          "U"
+        ],
+        "colors": [
+          "U"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/soc/114/faerie-mastermind?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/b/c/bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f.jpg?1783903820",
+          "normal": "https://cards.scryfall.io/normal/front/b/c/bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f.jpg?1783903820"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Rocco, Cabaretti Caterer",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Rocco, Cabaretti Caterer",
+        "mana_cost": "{X}{R}{G}{W}",
+        "cmc": 3.0,
+        "type_line": "Legendary Creature — Elf Druid",
+        "oracle_text": "When Rocco enters, if you cast it, you may search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.",
+        "power": "3",
+        "toughness": "1",
+        "color_identity": [
+          "G",
+          "R",
+          "W"
+        ],
+        "colors": [
+          "G",
+          "R",
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/snc/218/rocco-cabaretti-caterer?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg?1783923072",
+          "normal": "https://cards.scryfall.io/normal/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg?1783923072"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "General Ferrous Rokiric",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "General Ferrous Rokiric",
+        "mana_cost": "{1}{R}{W}",
+        "cmc": 3.0,
+        "type_line": "Legendary Creature — Human Soldier",
+        "oracle_text": "Hexproof from monocolored\nWhenever you cast a multicolored spell, create a 4/4 red and white Golem artifact creature token.",
+        "power": "3",
+        "toughness": "1",
+        "color_identity": [
+          "R",
+          "W"
+        ],
+        "colors": [
+          "R",
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/mh2/198/general-ferrous-rokiric?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/6/0/600dca0f-5964-45e7-86df-f16a5b4a0106.jpg?1783926816",
+          "normal": "https://cards.scryfall.io/normal/front/6/0/600dca0f-5964-45e7-86df-f16a5b4a0106.jpg?1783926816"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Sigarda, Font of Blessings",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Sigarda, Font of Blessings",
+        "mana_cost": "{2}{G}{W}",
+        "cmc": 4.0,
+        "type_line": "Legendary Creature — Angel",
+        "oracle_text": "Flying\nOther permanents you control have hexproof.\nYou may look at the top card of your library any time.\nYou may cast Angel spells and Human spells from the top of your library.",
+        "power": "4",
+        "toughness": "4",
+        "color_identity": [
+          "G",
+          "W"
+        ],
+        "colors": [
+          "G",
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/mat/47/sigarda-font-of-blessings?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/c/b/cba71725-d6df-44d7-a93b-934573759711.jpg?1783916509",
+          "normal": "https://cards.scryfall.io/normal/front/c/b/cba71725-d6df-44d7-a93b-934573759711.jpg?1783916509"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Aurelia, the Warleader",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Aurelia, the Warleader",
+        "mana_cost": "{2}{R}{R}{W}{W}",
+        "cmc": 6.0,
+        "type_line": "Legendary Creature — Angel",
+        "oracle_text": "Flying, vigilance, haste\nWhenever Aurelia attacks for the first time each turn, untap all creatures you control. After this phase, there is an additional combat phase.",
+        "power": "3",
+        "toughness": "4",
+        "color_identity": [
+          "R",
+          "W"
+        ],
+        "colors": [
+          "R",
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/fdn/651/aurelia-the-warleader?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/b/c/bc6ffc1c-575b-4116-83c9-d13b29886c35.jpg?1783908915",
+          "normal": "https://cards.scryfall.io/normal/front/b/c/bc6ffc1c-575b-4116-83c9-d13b29886c35.jpg?1783908915"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Éowyn, Fearless Knight",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Éowyn, Fearless Knight",
+        "mana_cost": "{2}{R}{W}",
+        "cmc": 4.0,
+        "type_line": "Legendary Creature — Human Knight",
+        "oracle_text": "Haste\nWhen Éowyn enters, exile target creature an opponent controls with greater power. Legendary creatures you control gain protection from each of that creature's colors until end of turn.",
+        "power": "3",
+        "toughness": "4",
+        "color_identity": [
+          "R",
+          "W"
+        ],
+        "colors": [
+          "R",
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/ltr/201/%C3%A9owyn-fearless-knight?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/a/d/adffb389-c9a3-41c4-b078-292a2bcf870d.jpg?1783916259",
+          "normal": "https://cards.scryfall.io/normal/front/a/d/adffb389-c9a3-41c4-b078-292a2bcf870d.jpg?1783916259"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Thalia, Heretic Cathar",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Thalia, Heretic Cathar",
+        "mana_cost": "{2}{W}",
+        "cmc": 3.0,
+        "type_line": "Legendary Creature — Human Soldier",
+        "oracle_text": "First strike\nCreatures and nonbasic lands your opponents control enter tapped.",
+        "power": "3",
+        "toughness": "2",
+        "color_identity": [
+          "W"
+        ],
+        "colors": [
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/inr/44/thalia-heretic-cathar?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/c/0/c062937f-d519-4206-99b0-cbea01b85a0d.jpg?1783908172",
+          "normal": "https://cards.scryfall.io/normal/front/c/0/c062937f-d519-4206-99b0-cbea01b85a0d.jpg?1783908172"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Meddling Mage",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Meddling Mage",
+        "mana_cost": "{W}{U}",
+        "cmc": 2.0,
+        "type_line": "Creature — Human Wizard",
+        "oracle_text": "As this creature enters, choose a nonland card name.\nSpells with the chosen name can't be cast.",
+        "power": "2",
+        "toughness": "2",
+        "color_identity": [
+          "U",
+          "W"
+        ],
+        "colors": [
+          "U",
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/2xm/210/meddling-mage?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/d/e/de734753-e102-489b-9160-b3f3d10be4f1.jpg?1783930129",
+          "normal": "https://cards.scryfall.io/normal/front/d/e/de734753-e102-489b-9160-b3f3d10be4f1.jpg?1783930129"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Guardian of Faith",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Guardian of Faith",
+        "mana_cost": "{1}{W}{W}",
+        "cmc": 3.0,
+        "type_line": "Creature — Spirit Knight",
+        "oracle_text": "Flash\nVigilance\nWhen this creature enters, any number of other target creatures you control phase out. (Treat them and anything attached to them as though they don't exist until their controller's next turn.)",
+        "power": "3",
+        "toughness": "2",
+        "color_identity": [
+          "W"
+        ],
+        "colors": [
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/soc/148/guardian-of-faith?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/0/3/037739cd-e05c-4aae-9123-f924e420010c.jpg?1783903808",
+          "normal": "https://cards.scryfall.io/normal/front/0/3/037739cd-e05c-4aae-9123-f924e420010c.jpg?1783903808"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Dauntless Bodyguard",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Dauntless Bodyguard",
+        "mana_cost": "{W}",
+        "cmc": 1.0,
+        "type_line": "Creature — Human Knight",
+        "oracle_text": "As this creature enters, choose another creature you control.\nSacrifice this creature: The chosen creature gains indestructible until end of turn.",
+        "power": "2",
+        "toughness": "1",
+        "color_identity": [
+          "W"
+        ],
+        "colors": [
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/dom/14/dauntless-bodyguard?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/a/3/a3f82012-5c33-47bc-a3c8-56ae2eea1fb9.jpg?1783935048",
+          "normal": "https://cards.scryfall.io/normal/front/a/3/a3f82012-5c33-47bc-a3c8-56ae2eea1fb9.jpg?1783935048"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Eternal Witness",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Eternal Witness",
+        "mana_cost": "{1}{G}{G}",
+        "cmc": 3.0,
+        "type_line": "Creature — Human Shaman",
+        "oracle_text": "When this creature enters, you may return target card from your graveyard to your hand.",
+        "power": "2",
+        "toughness": "1",
+        "color_identity": [
+          "G"
+        ],
+        "colors": [
+          "G"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/cmm/286/eternal-witness?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/3/9/39704000-65d3-4d39-849e-a3b617376bbc.jpg?1783915632",
+          "normal": "https://cards.scryfall.io/normal/front/3/9/39704000-65d3-4d39-849e-a3b617376bbc.jpg?1783915632"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Ledger Shredder",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Ledger Shredder",
+        "mana_cost": "{1}{U}",
+        "cmc": 2.0,
+        "type_line": "Creature — Bird Advisor",
+        "oracle_text": "Flying\nWhenever a player casts their second spell each turn, this creature connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on this creature.)",
+        "power": "1",
+        "toughness": "3",
+        "color_identity": [
+          "U"
+        ],
+        "colors": [
+          "U"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/snc/46/ledger-shredder?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/7/e/7ea4b5bc-18a4-45db-a56a-ab3f8bd2fb0d.jpg?1783923147",
+          "normal": "https://cards.scryfall.io/normal/front/7/e/7ea4b5bc-18a4-45db-a56a-ab3f8bd2fb0d.jpg?1783923147"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Toski, Bearer of Secrets",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Toski, Bearer of Secrets",
+        "mana_cost": "{3}{G}",
+        "cmc": 4.0,
+        "type_line": "Legendary Creature — Squirrel",
+        "oracle_text": "This spell can't be countered.\nIndestructible\nToski attacks each combat if able.\nWhenever a creature you control deals combat damage to a player, draw a card.",
+        "power": "1",
+        "toughness": "1",
+        "color_identity": [
+          "G"
+        ],
+        "colors": [
+          "G"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/mkc/191/toski-bearer-of-secrets?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/e/8/e82e61d1-488d-4627-a54c-d8496a967814.jpg?1783912984",
+          "normal": "https://cards.scryfall.io/normal/front/e/8/e82e61d1-488d-4627-a54c-d8496a967814.jpg?1783912984"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Ohran Frostfang",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Ohran Frostfang",
+        "mana_cost": "{3}{G}{G}",
+        "cmc": 5.0,
+        "type_line": "Snow Creature — Snake",
+        "oracle_text": "Attacking creatures you control have deathtouch.\nWhenever a creature you control deals combat damage to a player, draw a card.",
+        "power": "2",
+        "toughness": "6",
+        "color_identity": [
+          "G"
+        ],
+        "colors": [
+          "G"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/soc/279/ohran-frostfang?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/5/5/55fb93e6-d057-4b70-ad12-e98291fd4a2c.jpg?1783903764",
+          "normal": "https://cards.scryfall.io/normal/front/5/5/55fb93e6-d057-4b70-ad12-e98291fd4a2c.jpg?1783903764"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Hero of Bladehold",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Hero of Bladehold",
+        "mana_cost": "{2}{W}{W}",
+        "cmc": 4.0,
+        "type_line": "Creature — Human Knight",
+        "oracle_text": "Battle cry (Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.)\nWhenever this creature attacks, create two 1/1 white Soldier creature tokens that are tapped and attacking.",
+        "power": "3",
+        "toughness": "4",
+        "color_identity": [
+          "W"
+        ],
+        "colors": [
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/tdc/119/hero-of-bladehold?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/8/c/8ca58965-1dfa-40ac-b6c8-f957167ff066.jpg?1797747337",
+          "normal": "https://cards.scryfall.io/normal/front/8/c/8ca58965-1dfa-40ac-b6c8-f957167ff066.jpg?1797747337"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Elvish Spirit Guide",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Elvish Spirit Guide",
+        "mana_cost": "{2}{G}",
+        "cmc": 3.0,
+        "type_line": "Creature — Elf Spirit",
+        "oracle_text": "Exile this card from your hand: Add {G}.",
+        "power": "2",
+        "toughness": "2",
+        "color_identity": [
+          "G"
+        ],
+        "colors": [
+          "G"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/dmr/157/elvish-spirit-guide?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/5/0/50aded92-f934-441f-8e48-d68d471e70d8.jpg?1783918445",
+          "normal": "https://cards.scryfall.io/normal/front/5/0/50aded92-f934-441f-8e48-d68d471e70d8.jpg?1783918445"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Ruby, Daring Tracker",
+      "source": "research",
+      "priority": "B",
+      "metadata": {
+        "name": "Ruby, Daring Tracker",
+        "mana_cost": "{R}{G}",
+        "cmc": 2.0,
+        "type_line": "Legendary Creature — Human Scout",
+        "oracle_text": "Haste (This creature can attack and {T} as soon as it comes under your control.)\nWhenever Ruby attacks while you control a creature with power 4 or greater, Ruby gets +2/+2 until end of turn.\n{T}: Add {R} or {G}.",
+        "power": "1",
+        "toughness": "2",
+        "color_identity": [
+          "G",
+          "R"
+        ],
+        "colors": [
+          "G",
+          "R"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/fdn/245/ruby-daring-tracker?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/f/e/fe3e7dd2-b66d-4218-9fde-f84bec26b7bf.jpg?1783909051",
+          "normal": "https://cards.scryfall.io/normal/front/f/e/fe3e7dd2-b66d-4218-9fde-f84bec26b7bf.jpg?1783909051"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Mystic Remora",
+      "source": "research",
+      "priority": "Utility",
+      "metadata": {
+        "name": "Mystic Remora",
+        "mana_cost": "{U}",
+        "cmc": 1.0,
+        "type_line": "Enchantment",
+        "oracle_text": "Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nWhenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.",
+        "power": null,
+        "toughness": null,
+        "color_identity": [
+          "U"
+        ],
+        "colors": [
+          "U"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/dmr/59/mystic-remora?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491",
+          "normal": "https://cards.scryfall.io/normal/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Finale of Devastation",
+      "source": "research",
+      "priority": "Utility",
+      "metadata": {
+        "name": "Finale of Devastation",
+        "mana_cost": "{X}{G}{G}",
+        "cmc": 2.0,
+        "type_line": "Sorcery",
+        "oracle_text": "Search your library and/or graveyard for a creature card with mana value X or less and put it onto the battlefield. If you search your library this way, shuffle. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn.",
+        "power": null,
+        "toughness": null,
+        "color_identity": [
+          "G"
+        ],
+        "colors": [
+          "G"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/cmm/289/finale-of-devastation?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/b/1/b10d99bf-b2ce-4443-b924-ff0eb8be1033.jpg?1783915632",
+          "normal": "https://cards.scryfall.io/normal/front/b/1/b10d99bf-b2ce-4443-b924-ff0eb8be1033.jpg?1783915632"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Eldritch Evolution",
+      "source": "research",
+      "priority": "Utility",
+      "metadata": {
+        "name": "Eldritch Evolution",
+        "mana_cost": "{1}{G}{G}",
+        "cmc": 3.0,
+        "type_line": "Sorcery",
+        "oracle_text": "As an additional cost to cast this spell, sacrifice a creature.\nSearch your library for a creature card with mana value X or less, where X is 2 plus the sacrificed creature's mana value. Put that card onto the battlefield, then shuffle. Exile Eldritch Evolution.",
+        "power": null,
+        "toughness": null,
+        "color_identity": [
+          "G"
+        ],
+        "colors": [
+          "G"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/inr/195/eldritch-evolution?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/6/0/606caf13-c0d3-4a61-9a1a-32f13b6448ab.jpg?1783908101",
+          "normal": "https://cards.scryfall.io/normal/front/6/0/606caf13-c0d3-4a61-9a1a-32f13b6448ab.jpg?1783908101"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Neoform",
+      "source": "research",
+      "priority": "Utility",
+      "metadata": {
+        "name": "Neoform",
+        "mana_cost": "{G}{U}",
+        "cmc": 2.0,
+        "type_line": "Sorcery",
+        "oracle_text": "As an additional cost to cast this spell, sacrifice a creature.\nSearch your library for a creature card with mana value equal to 1 plus the sacrificed creature's mana value, put that card onto the battlefield with an additional +1/+1 counter on it, then shuffle.",
+        "power": null,
+        "toughness": null,
+        "color_identity": [
+          "G",
+          "U"
+        ],
+        "colors": [
+          "G",
+          "U"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/war/206/neoform?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/9/2/92d8f67e-4f2f-4a1f-b190-7c3f39e477e4.jpg?1783933392",
+          "normal": "https://cards.scryfall.io/normal/front/9/2/92d8f67e-4f2f-4a1f-b190-7c3f39e477e4.jpg?1783933392"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Reconnaissance",
+      "source": "research",
+      "priority": "Utility",
+      "metadata": {
+        "name": "Reconnaissance",
+        "mana_cost": "{W}",
+        "cmc": 1.0,
+        "type_line": "Enchantment",
+        "oracle_text": "{0}: Remove target attacking creature you control from combat and untap it. (If you activate during end of combat, the creature will untap after it deals combat damage.)",
+        "power": null,
+        "toughness": null,
+        "color_identity": [
+          "W"
+        ],
+        "colors": [
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/exo/17/reconnaissance?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/a/1/a16012d8-703c-4385-8769-13e3caba3fc6.jpg?1783946529",
+          "normal": "https://cards.scryfall.io/normal/front/a/1/a16012d8-703c-4385-8769-13e3caba3fc6.jpg?1783946529"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Nature's Will",
+      "source": "research",
+      "priority": "Utility",
+      "metadata": {
+        "name": "Nature's Will",
+        "mana_cost": "{2}{G}{G}",
+        "cmc": 4.0,
+        "type_line": "Enchantment",
+        "oracle_text": "Whenever one or more creatures you control deal combat damage to a player, tap all lands that player controls and untap all lands you control.",
+        "power": null,
+        "toughness": null,
+        "color_identity": [
+          "G"
+        ],
+        "colors": [
+          "G"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/chk/230/natures-will?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/7/5/75a291a0-db0d-4ccc-b7ae-240cafa41883.jpg?1783944286",
+          "normal": "https://cards.scryfall.io/normal/front/7/5/75a291a0-db0d-4ccc-b7ae-240cafa41883.jpg?1783944286"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Chord of Calling",
+      "source": "research",
+      "priority": "Utility",
+      "metadata": {
+        "name": "Chord of Calling",
+        "mana_cost": "{X}{G}{G}{G}",
+        "cmc": 3.0,
+        "type_line": "Instant",
+        "oracle_text": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nSearch your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.",
+        "power": null,
+        "toughness": null,
+        "color_identity": [
+          "G"
+        ],
+        "colors": [
+          "G"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/rvr/134/chord-of-calling?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/b/1/b18fe7e0-8344-40cc-b242-83f01c6be7a6.jpg?1783913306",
+          "normal": "https://cards.scryfall.io/normal/front/b/1/b18fe7e0-8344-40cc-b242-83f01c6be7a6.jpg?1783913306"
+        }
+      },
+      "pilot_ready": false
+    },
+    {
+      "name": "Silence",
+      "source": "research",
+      "priority": "Utility",
+      "metadata": {
+        "name": "Silence",
+        "mana_cost": "{W}",
+        "cmc": 1.0,
+        "type_line": "Instant",
+        "oracle_text": "Your opponents can't cast spells this turn.",
+        "power": null,
+        "toughness": null,
+        "color_identity": [
+          "W"
+        ],
+        "colors": [
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/m14/35/silence?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/1/c/1c2b13b1-31f0-4676-88a7-53f3a190e9a2.jpg?1783939940",
+          "normal": "https://cards.scryfall.io/normal/front/1/c/1c2b13b1-31f0-4676-88a7-53f3a190e9a2.jpg?1783939940"
+        }
+      },
+      "pilot_ready": false
+    }
+  ],
+  "excluded_gc": [
+    "Field of the Dead",
+    "Gifts Ungiven",
+    "Glacial Chasm",
+    "Humility",
+    "Intuition",
+    "Lion's Eye Diamond",
+    "Mishra's Workshop",
+    "Mox Opal",
+    "Serra's Sanctum",
+    "Thassa's Oracle",
+    "The Tabernacle at Pendrell Vale",
+    "Underworld Breach"
+  ]
+}
