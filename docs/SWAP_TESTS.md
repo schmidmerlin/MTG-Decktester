@@ -105,3 +105,20 @@ Bei tiefer Drawn WR und hoher Played WR mit kleinem Played-N zunächst eine Samp
 ## Veröffentlichung
 
 Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.
+
+## Game Changer swaps
+
+Use the dated official Game Changer list and Commander colour identity and
+legality to build the eligible pool. Enforce at most six GCs and the B4
+permanent-fast-mana limit of three. Record the source and card-rule readiness
+separately. Never treat an unimplemented card as a valid simulation.
+
+For Aragorn, `projects/aragorn/tests/run_gc_swap.py` replaces each incumbent
+GC in turn with each pilot-ready candidate, using matched seed positions per
+slot. The reference is simulated once per seed. Report paired deck-WR changes
+per slot and pooled across balanced GC slots. Keep technical limits separate.
+The current pilot does not support every eligible card. The pool manifest
+lists pending rules and no results are imputed for those cards.
+
+Run and report commands are documented in the GC result README. No test
+changes the active deck automatically.

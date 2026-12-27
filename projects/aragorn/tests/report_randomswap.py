@@ -5,6 +5,7 @@ from fractions import Fraction
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[3]
 sys.path.insert(0,str(ROOT/'baseline_v06/engine'))
+sys.path.insert(0,str(ROOT/'tools'))
 import testboard_cards
 import run_current as common
 
@@ -125,7 +126,7 @@ def main():
         vals=[r['bracket'],r['card'],r['origin'],r['category'],r['overall_n'],pct(r['overall_wr']),
               r['drawn_n'],pct(r['drawn_wr']),r['played_n'],pct(r['played_wr']),r['t4_n'],
               pct(r['t4_wr']),r['rank_sum'],r['tutored_n'],pct(r['tutored_wr']),'Met' if r['coverage_target_met'] else 'Low N']
-        body.append('<tr style="background:'+col+'">'+''.join('<td>'+esc(v if v is not None else '')+'</td>' for v in vals)+'</tr>')
+        body.append('<tr style="background:'+col+'"><td>'+esc(vals[0])+'</td><td><button class="inspect-link" data-card="'+html.escape(r['card'],quote=True)+'">'+esc(r['card'])+'</button></td>'+''.join('<td>'+esc(v if v is not None else '')+'</td>' for v in vals[2:])+'</tr>')
     totals=' '.join(f'{b} {g}: {dict(c)}.' for (b,g),c in sorted(outcomes.items()))
     head=''.join('<th tabindex="0">'+esc(x)+'</th>' for x in headers)
     page='''<!doctype html><html lang="en"><meta charset="utf-8"><title>Aragorn random swaps</title>
@@ -141,5 +142,13 @@ def main():
                    for r in distrows)
     section='<h2>Deck composition</h2><p>Counts in the 99-card maindeck. Associations are descriptive.</p><table><thead><tr><th>Bracket</th><th>Metric</th><th>Count</th><th>N</th><th>WR</th></tr></thead><tbody>'+distbody+'</tbody></table>'
     page=page.replace('</script></html>','</script>'+section+'</html>')
-    (a.out/'report.html').write_text(page,encoding='utf8')
+    from card_inspect import attach
+    from single_bracket_view import inspect_data
+    inspect = {}
+    for b in ('B3','B4'):
+        part = inspect_data([r for r in rows if r['bracket']==b], sources, summary, b)
+        for n, rec in part.items():
+            inspect.setdefault(n, {'brackets': {}})['brackets'].update(rec['brackets'])
+    page = page.replace('</html>', "<script>document.addEventListener('click',e=>{const b=e.target.closest('[data-card]');if(b)window.cardInspect.open(b.dataset.card)});</script></html>")
+    (a.out/'report.html').write_text(attach(page, inspect),encoding='utf8')
 if __name__=='__main__':main()

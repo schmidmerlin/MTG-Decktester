@@ -63,7 +63,7 @@ def render(summary, source_url=""):
         b: {k: summary["runs"][b].get(k) for k in ("base", "valid", "outcomes")}
         for b in ("B3", "B4")
     }, "source": source_url}, ensure_ascii=True, separators=(",", ":")).replace("<", "\\u003c")
-    return """<!doctype html>
+    page = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>Bracket Contrast · Focused views</title>
 <style>
 html{-webkit-text-size-adjust:none;text-size-adjust:none}
@@ -154,6 +154,20 @@ if(data.source){const a=el('a','Original report data');a.href=data.source;docume
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{metric=b.dataset.m;sortKey='difference';ascending=false;document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',String(x===b)));render()});
 document.getElementById('direction-filter').onchange=render;document.getElementById('search').oninput=render;document.getElementById('close').onclick=()=>document.getElementById('detail').close();render();
 </script></body></html>"""
+    from card_inspect import attach
+    inspector = {}
+    for card in prepare(summary):
+        brackets = {}
+        for b in ("b3", "b4"):
+            metrics = {m.title(): {k: card["metrics"][m][b].get(k)
+                       for k in ("n", "wins", "wr", "ci_low", "ci_high")}
+                       for m in METRICS}
+            for v in metrics.values():
+                v["lo"], v["hi"] = v.pop("ci_low"), v.pop("ci_high")
+            brackets[b.upper()] = dict(metrics=metrics, rank_sum=card["bracket_ranks"][b])
+        inspector[card["card"]] = dict(brackets=brackets)
+    page = page.replace("btn.onclick=()=>detail(c)", "btn.onclick=()=>window.cardInspect.open(c.card)")
+    return attach(page, inspector)
 
 
 def main():

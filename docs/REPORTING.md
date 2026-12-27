@@ -56,3 +56,13 @@ Alle Berichte verwenden das Desktop-Layout. Keine mobilen Viewport-Vorgaben, Bre
 ## Veröffentlichung
 
 Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.
+
+## Card inspection
+
+New HTML reports use `tools/card_inspect.py` for a shared card inspector.
+Select a card to see available WRs, N, Wilson intervals, ranks, first-access
+sources and recorded draw ordinals. Missing data stays blank. The Scryfall
+image loads only when the card is inspected. Cached image URLs are preferred,
+with an exact-name image request as fallback. Images require network access.
+Single-bracket reports use `tools/single_bracket_view.py`; bracket contrast
+and exploratory swap generators also attach the inspector.

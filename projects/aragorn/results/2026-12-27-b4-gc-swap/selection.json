@@ -1,0 +1,482 @@
+[
+  {
+    "id": 0,
+    "removed": [
+      "Aura Shards"
+    ],
+    "added": [
+      "Ancient Tomb"
+    ],
+    "slot": 0
+  },
+  {
+    "id": 1,
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "added": [
+      "Ancient Tomb"
+    ],
+    "slot": 1
+  },
+  {
+    "id": 2,
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Ancient Tomb"
+    ],
+    "slot": 2
+  },
+  {
+    "id": 3,
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "added": [
+      "Ancient Tomb"
+    ],
+    "slot": 3
+  },
+  {
+    "id": 4,
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "added": [
+      "Ancient Tomb"
+    ],
+    "slot": 4
+  },
+  {
+    "id": 5,
+    "removed": [
+      "The One Ring"
+    ],
+    "added": [
+      "Ancient Tomb"
+    ],
+    "slot": 5
+  },
+  {
+    "id": 6,
+    "removed": [
+      "Aura Shards"
+    ],
+    "added": [
+      "Chrome Mox"
+    ],
+    "slot": 0
+  },
+  {
+    "id": 7,
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "added": [
+      "Chrome Mox"
+    ],
+    "slot": 1
+  },
+  {
+    "id": 8,
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Chrome Mox"
+    ],
+    "slot": 2
+  },
+  {
+    "id": 9,
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "added": [
+      "Chrome Mox"
+    ],
+    "slot": 3
+  },
+  {
+    "id": 10,
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "added": [
+      "Chrome Mox"
+    ],
+    "slot": 4
+  },
+  {
+    "id": 11,
+    "removed": [
+      "The One Ring"
+    ],
+    "added": [
+      "Chrome Mox"
+    ],
+    "slot": 5
+  },
+  {
+    "id": 12,
+    "removed": [
+      "Aura Shards"
+    ],
+    "added": [
+      "Mishra's Workshop"
+    ],
+    "slot": 0
+  },
+  {
+    "id": 13,
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "added": [
+      "Mishra's Workshop"
+    ],
+    "slot": 1
+  },
+  {
+    "id": 14,
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Mishra's Workshop"
+    ],
+    "slot": 2
+  },
+  {
+    "id": 15,
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "added": [
+      "Mishra's Workshop"
+    ],
+    "slot": 3
+  },
+  {
+    "id": 16,
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "added": [
+      "Mishra's Workshop"
+    ],
+    "slot": 4
+  },
+  {
+    "id": 17,
+    "removed": [
+      "The One Ring"
+    ],
+    "added": [
+      "Mishra's Workshop"
+    ],
+    "slot": 5
+  },
+  {
+    "id": 18,
+    "removed": [
+      "Aura Shards"
+    ],
+    "added": [
+      "Mox Amber"
+    ],
+    "slot": 0
+  },
+  {
+    "id": 19,
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "added": [
+      "Mox Amber"
+    ],
+    "slot": 1
+  },
+  {
+    "id": 20,
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Mox Amber"
+    ],
+    "slot": 2
+  },
+  {
+    "id": 21,
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "added": [
+      "Mox Amber"
+    ],
+    "slot": 3
+  },
+  {
+    "id": 22,
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "added": [
+      "Mox Amber"
+    ],
+    "slot": 4
+  },
+  {
+    "id": 23,
+    "removed": [
+      "The One Ring"
+    ],
+    "added": [
+      "Mox Amber"
+    ],
+    "slot": 5
+  },
+  {
+    "id": 24,
+    "removed": [
+      "Aura Shards"
+    ],
+    "added": [
+      "Mox Diamond"
+    ],
+    "slot": 0
+  },
+  {
+    "id": 25,
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "added": [
+      "Mox Diamond"
+    ],
+    "slot": 1
+  },
+  {
+    "id": 26,
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Mox Diamond"
+    ],
+    "slot": 2
+  },
+  {
+    "id": 27,
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "added": [
+      "Mox Diamond"
+    ],
+    "slot": 3
+  },
+  {
+    "id": 28,
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "added": [
+      "Mox Diamond"
+    ],
+    "slot": 4
+  },
+  {
+    "id": 29,
+    "removed": [
+      "The One Ring"
+    ],
+    "added": [
+      "Mox Diamond"
+    ],
+    "slot": 5
+  },
+  {
+    "id": 30,
+    "removed": [
+      "Aura Shards"
+    ],
+    "added": [
+      "Mox Opal"
+    ],
+    "slot": 0
+  },
+  {
+    "id": 31,
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "added": [
+      "Mox Opal"
+    ],
+    "slot": 1
+  },
+  {
+    "id": 32,
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Mox Opal"
+    ],
+    "slot": 2
+  },
+  {
+    "id": 33,
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "added": [
+      "Mox Opal"
+    ],
+    "slot": 3
+  },
+  {
+    "id": 34,
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "added": [
+      "Mox Opal"
+    ],
+    "slot": 4
+  },
+  {
+    "id": 35,
+    "removed": [
+      "The One Ring"
+    ],
+    "added": [
+      "Mox Opal"
+    ],
+    "slot": 5
+  },
+  {
+    "id": 36,
+    "removed": [
+      "Aura Shards"
+    ],
+    "added": [
+      "Serra's Sanctum"
+    ],
+    "slot": 0
+  },
+  {
+    "id": 37,
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "added": [
+      "Serra's Sanctum"
+    ],
+    "slot": 1
+  },
+  {
+    "id": 38,
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Serra's Sanctum"
+    ],
+    "slot": 2
+  },
+  {
+    "id": 39,
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "added": [
+      "Serra's Sanctum"
+    ],
+    "slot": 3
+  },
+  {
+    "id": 40,
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "added": [
+      "Serra's Sanctum"
+    ],
+    "slot": 4
+  },
+  {
+    "id": 41,
+    "removed": [
+      "The One Ring"
+    ],
+    "added": [
+      "Serra's Sanctum"
+    ],
+    "slot": 5
+  },
+  {
+    "id": 42,
+    "removed": [
+      "Aura Shards"
+    ],
+    "added": [
+      "Teferi's Protection"
+    ],
+    "slot": 0
+  },
+  {
+    "id": 43,
+    "removed": [
+      "Drannith Magistrate"
+    ],
+    "added": [
+      "Teferi's Protection"
+    ],
+    "slot": 1
+  },
+  {
+    "id": 44,
+    "removed": [
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Teferi's Protection"
+    ],
+    "slot": 2
+  },
+  {
+    "id": 45,
+    "removed": [
+      "Gaea's Cradle"
+    ],
+    "added": [
+      "Teferi's Protection"
+    ],
+    "slot": 3
+  },
+  {
+    "id": 46,
+    "removed": [
+      "Gemstone Caverns"
+    ],
+    "added": [
+      "Teferi's Protection"
+    ],
+    "slot": 4
+  },
+  {
+    "id": 47,
+    "removed": [
+      "The One Ring"
+    ],
+    "added": [
+      "Teferi's Protection"
+    ],
+    "slot": 5
+  }
+]
