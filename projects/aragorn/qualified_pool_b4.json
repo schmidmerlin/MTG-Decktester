@@ -1,5 +1,5 @@
 {
-  "description": "B4 qualified testboard after full-pool review and separate restricted review; Weak excluded from active selection, all retained in registry.",
+  "description": "B4 active testboard after requested Drawn cutoff. OUT cards remain in the registry.",
   "cards": [
     {
       "name": "Aragorn and Arwen, Wed",
@@ -330,32 +330,6 @@
       "qualification": "Strong"
     },
     {
-      "name": "Crop Rotation",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Crop Rotation",
-        "color_identity": [
-          "G"
-        ],
-        "mana_cost": "{G}",
-        "cmc": 1.0,
-        "type_line": "Instant",
-        "oracle_text": "As an additional cost to cast this spell, sacrifice a land.\nSearch your library for a land card, put that card onto the battlefield, then shuffle.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/5/2/523414cb-f8db-407a-808a-01454e03d8b9.jpg?1783918448",
-          "normal": "https://cards.scryfall.io/normal/front/5/2/523414cb-f8db-407a-808a-01454e03d8b9.jpg?1783918448"
-        },
-        "scryfall_uri": "https://scryfall.com/card/dmr/154/crop-rotation?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Land sacrifice as additional cost and land search"
-      },
-      "qualification": "Uncertain"
-    },
-    {
       "name": "Natural Order",
       "source": "selected_gc",
       "priority": "GC",
@@ -378,58 +352,6 @@
         "permanent_fast_mana": false,
         "pilot_ready": false,
         "pilot_pending_reason": "Green creature sacrifice and battlefield search"
-      },
-      "qualification": "Strong"
-    },
-    {
-      "name": "Grand Arbiter Augustin IV",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Grand Arbiter Augustin IV",
-        "color_identity": [
-          "U",
-          "W"
-        ],
-        "mana_cost": "{2}{W}{U}",
-        "cmc": 4.0,
-        "type_line": "Legendary Creature — Human Advisor",
-        "oracle_text": "White spells you cast cost {1} less to cast.\nBlue spells you cast cost {1} less to cast.\nSpells your opponents cast cost {1} more to cast.",
-        "power": "2",
-        "toughness": "3",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/f/4/f43748ea-1d65-4ee8-9c66-221412a284c0.jpg?1783921832",
-          "normal": "https://cards.scryfall.io/normal/front/f/4/f43748ea-1d65-4ee8-9c66-221412a284c0.jpg?1783921832"
-        },
-        "scryfall_uri": "https://scryfall.com/card/2x2/221/grand-arbiter-augustin-iv?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Spell cost changes and opponent taxes"
-      },
-      "qualification": "Uncertain"
-    },
-    {
-      "name": "Ancient Tomb",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Ancient Tomb",
-        "color_identity": [],
-        "mana_cost": "",
-        "cmc": 0.0,
-        "type_line": "Land",
-        "oracle_text": "{T}: Add {C}{C}. This land deals 2 damage to you.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg?1797249743",
-          "normal": "https://cards.scryfall.io/normal/front/b/d/bd3d4b4b-cf31-4f89-8140-9650edb03c7b.jpg?1797249743"
-        },
-        "scryfall_uri": "https://scryfall.com/card/uma/236/ancient-tomb?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": true,
-        "pilot_ready": true
       },
       "qualification": "Strong"
     },
@@ -481,29 +403,6 @@
       "qualification": "Uncertain"
     },
     {
-      "name": "Mox Amber",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Mox Amber",
-        "color_identity": [],
-        "mana_cost": "{0}",
-        "cmc": 0.0,
-        "type_line": "Legendary Artifact",
-        "oracle_text": "{T}: Add one mana of any color among legendary creatures and planeswalkers you control.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1797246666",
-          "normal": "https://cards.scryfall.io/normal/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1797246666"
-        },
-        "scryfall_uri": "https://scryfall.com/card/dom/224/mox-amber?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": true,
-        "pilot_ready": true
-      },
-      "qualification": "Uncertain"
-    },
-    {
       "name": "Mox Diamond",
       "source": "selected_gc",
       "priority": "GC",
@@ -525,35 +424,6 @@
         "pilot_ready": true
       },
       "qualification": "Strong"
-    },
-    {
-      "name": "Katilda, Dawnhart Prime",
-      "source": "research",
-      "priority": "A",
-      "metadata": {
-        "name": "Katilda, Dawnhart Prime",
-        "mana_cost": "{G}{W}",
-        "cmc": 2.0,
-        "type_line": "Legendary Creature — Human Warlock",
-        "oracle_text": "Protection from Werewolves\nHuman creatures you control have \"{T}: Add one mana of any of this creature's colors.\"\n{4}{G}{W}, {T}: Put a +1/+1 counter on each creature you control.",
-        "power": "1",
-        "toughness": "1",
-        "color_identity": [
-          "G",
-          "W"
-        ],
-        "colors": [
-          "G",
-          "W"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/mid/230/katilda-dawnhart-prime?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/6/7/673cd775-d417-4652-a91d-825ad5c89e8a.jpg?1783925559",
-          "normal": "https://cards.scryfall.io/normal/front/6/7/673cd775-d417-4652-a91d-825ad5c89e8a.jpg?1783925559"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Uncertain"
     },
     {
       "name": "Imperial Recruiter",
@@ -776,93 +646,6 @@
       "qualification": "Strong"
     },
     {
-      "name": "Aven Mindcensor",
-      "source": "research",
-      "priority": "A",
-      "metadata": {
-        "name": "Aven Mindcensor",
-        "mana_cost": "{2}{W}",
-        "cmc": 3.0,
-        "type_line": "Creature — Bird Wizard",
-        "oracle_text": "Flash\nFlying\nIf an opponent would search a library, that player searches the top four cards of that library instead.",
-        "power": "2",
-        "toughness": "1",
-        "color_identity": [
-          "W"
-        ],
-        "colors": [
-          "W"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/clb/688/aven-mindcensor?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/d/4/d4cf468f-4e9d-4551-a0ed-10bd6a2316ad.jpg?1783922493",
-          "normal": "https://cards.scryfall.io/normal/front/d/4/d4cf468f-4e9d-4551-a0ed-10bd6a2316ad.jpg?1783922493"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Uncertain"
-    },
-    {
-      "name": "Rocco, Cabaretti Caterer",
-      "source": "research",
-      "priority": "A",
-      "metadata": {
-        "name": "Rocco, Cabaretti Caterer",
-        "mana_cost": "{X}{R}{G}{W}",
-        "cmc": 3.0,
-        "type_line": "Legendary Creature — Elf Druid",
-        "oracle_text": "When Rocco enters, if you cast it, you may search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.",
-        "power": "3",
-        "toughness": "1",
-        "color_identity": [
-          "G",
-          "R",
-          "W"
-        ],
-        "colors": [
-          "G",
-          "R",
-          "W"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/snc/218/rocco-cabaretti-caterer?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg?1783923072",
-          "normal": "https://cards.scryfall.io/normal/front/b/6/b6cf8b35-2a81-40fd-b383-becb81bef806.jpg?1783923072"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Uncertain"
-    },
-    {
-      "name": "Sigarda, Font of Blessings",
-      "source": "research",
-      "priority": "B",
-      "metadata": {
-        "name": "Sigarda, Font of Blessings",
-        "mana_cost": "{2}{G}{W}",
-        "cmc": 4.0,
-        "type_line": "Legendary Creature — Angel",
-        "oracle_text": "Flying\nOther permanents you control have hexproof.\nYou may look at the top card of your library any time.\nYou may cast Angel spells and Human spells from the top of your library.",
-        "power": "4",
-        "toughness": "4",
-        "color_identity": [
-          "G",
-          "W"
-        ],
-        "colors": [
-          "G",
-          "W"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/mat/47/sigarda-font-of-blessings?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/c/b/cba71725-d6df-44d7-a93b-934573759711.jpg?1783916509",
-          "normal": "https://cards.scryfall.io/normal/front/c/b/cba71725-d6df-44d7-a93b-934573759711.jpg?1783916509"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Uncertain"
-    },
-    {
       "name": "Aurelia, the Warleader",
       "source": "research",
       "priority": "B",
@@ -946,35 +729,6 @@
       },
       "pilot_ready": false,
       "qualification": "Strong"
-    },
-    {
-      "name": "Meddling Mage",
-      "source": "research",
-      "priority": "B",
-      "metadata": {
-        "name": "Meddling Mage",
-        "mana_cost": "{W}{U}",
-        "cmc": 2.0,
-        "type_line": "Creature — Human Wizard",
-        "oracle_text": "As this creature enters, choose a nonland card name.\nSpells with the chosen name can't be cast.",
-        "power": "2",
-        "toughness": "2",
-        "color_identity": [
-          "U",
-          "W"
-        ],
-        "colors": [
-          "U",
-          "W"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/2xm/210/meddling-mage?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/d/e/de734753-e102-489b-9160-b3f3d10be4f1.jpg?1783930129",
-          "normal": "https://cards.scryfall.io/normal/front/d/e/de734753-e102-489b-9160-b3f3d10be4f1.jpg?1783930129"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Uncertain"
     },
     {
       "name": "Dauntless Bodyguard",
@@ -1166,35 +920,6 @@
       "qualification": "Uncertain"
     },
     {
-      "name": "Neoform",
-      "source": "research",
-      "priority": "Utility",
-      "metadata": {
-        "name": "Neoform",
-        "mana_cost": "{G}{U}",
-        "cmc": 2.0,
-        "type_line": "Sorcery",
-        "oracle_text": "As an additional cost to cast this spell, sacrifice a creature.\nSearch your library for a creature card with mana value equal to 1 plus the sacrificed creature's mana value, put that card onto the battlefield with an additional +1/+1 counter on it, then shuffle.",
-        "power": null,
-        "toughness": null,
-        "color_identity": [
-          "G",
-          "U"
-        ],
-        "colors": [
-          "G",
-          "U"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/war/206/neoform?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/9/2/92d8f67e-4f2f-4a1f-b190-7c3f39e477e4.jpg?1783933392",
-          "normal": "https://cards.scryfall.io/normal/front/9/2/92d8f67e-4f2f-4a1f-b190-7c3f39e477e4.jpg?1783933392"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Uncertain"
-    },
-    {
       "name": "Reconnaissance",
       "source": "research",
       "priority": "Utility",
@@ -1263,5 +988,5 @@
     "The Tabernacle at Pendrell Vale",
     "Underworld Breach"
   ],
-  "qualification_source": "projects/aragorn/results/2026-12-27-b4-requalification/cards.csv"
+  "qualification_source": "projects/aragorn/results/2026-12-27-b4-drawn-cutoff/judgments.json"
 }
