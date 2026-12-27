@@ -52,6 +52,8 @@ def main():
                for key, path in (("restricted", RESTRICTED), ("full", FULL))}
     limits = {key: high_limits(rows) for key, rows in cohorts.items()}
     rows = read_csv(CUTOFF / "cards.csv")
+    overrides_path = PROJECT / "qualification_overrides_b4.json"
+    overrides = json.loads(overrides_path.read_text()) if overrides_path.exists() else {}
     audit = []
     for row in rows:
         name = row["card"]
@@ -75,6 +77,11 @@ def main():
                 raise ValueError(f"Unreviewed mixed signal: {name}")
             tag, reason = decision, explanation
             status = "Confirmation pending" if name in DECISIONS and tag == "Strong" else "Reviewed"
+            if name in overrides:
+                override = overrides[name]
+                if override["tag"] not in ("Strong", "Uncertain", "Weak"):
+                    raise ValueError(f"Invalid user override for {name}")
+                tag, reason, status = override["tag"], override["reason"], "User override"
             entry = dict(card=name, cohort=cohort, previous=old["tag"], tag=tag,
                          high_metrics=high, reason=reason,
                          confirmation_required=status == "Confirmation pending")
@@ -98,12 +105,15 @@ def main():
         {"review": audit, "quartile_thresholds": limits}, ensure_ascii=False, indent=2) + "\n")
     for file in ("summary.json", "sources.csv", "composition.csv"):
         (a.out / file).write_bytes((CUTOFF / file).read_bytes())
-    (a.out / "analysis.md").write_text((PROJECT / "reviews/b4_swap_signal_review.md").read_text())
+    notes = PROJECT / ("reviews/b4_swap_signal_review_confirmed.md" if overrides else
+                       "reviews/b4_swap_signal_review.md")
+    (a.out / "analysis.md").write_text(notes.read_text())
     sys.path.insert(0, str(ROOT / "tools"))
     from render_report_shell import render_run
     page = render_run(a.out, "B4", "Aragorn · B4 Swap Signal Review",
-        "Strong swapboard review. Two cards move to Uncertain; four await confirmation. "
-        "Mainboard tags are restored to the pre-cutoff review. No deck changes.")
+        f"Strong swapboard review. {sum(r['tag'] != r['previous'] for r in audit)} "
+        f"tags moved to Uncertain; {sum(r['confirmation_required'] for r in audit)} "
+        "await confirmation. Mainboard tags restored. No deck changes.")
     # Expose the actual source cohort for cards absent from the restricted run.
     from single_bracket_view import inspect_data
     full_sources = read_csv(FULL / "sources.csv")
