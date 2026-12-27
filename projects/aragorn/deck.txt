@@ -105,25 +105,88 @@
 
 [Testboard]
 1 Aragorn and Arwen, Wed
-1 Skullclamp
 1 Lightning Greaves
 1 Éowyn, Shieldmaiden
 1 King T'Challa
-1 March of Otherworldly Light
 1 Generous Gift
 1 Beast Within
 1 Chaos Warp
-1 Resculpt
 1 Dovin's Veto
 1 Flusterstorm
 1 An Offer You Can't Refuse
 1 Teferi's Protection
 1 Heroic Intervention
-1 Veil of Summer
+1 Get Lost
+1 Enlightened Tutor
+1 Smothering Tithe
+1 Cyclonic Rift
+1 Displacer Kitten
+1 Force of Will
+1 Mana Drain
+1 Narset, Parter of Veils
+1 Rhystic Study
+1 Gamble
+1 Jeska's Will
+1 Natural Order
+1 Seedborn Muse
+1 Chrome Mox
+1 Grim Monolith
+1 Mox Diamond
+1 Imperial Recruiter
+1 Spellseeker
+1 Ragavan, Nimble Pilferer
+1 Loran of the Third Path
+1 Delney, Streetwise Lookout
+1 Myrel, Shield of Argive
+1 Faramir, Steward of Gondor
+1 Saffi Eriksdotter
+1 Aurelia, the Warleader
+1 Éowyn, Fearless Knight
+1 Thalia, Heretic Cathar
+1 Dauntless Bodyguard
+1 Eternal Witness
+1 Ohran Frostfang
+1 Elvish Spirit Guide
+1 Mystic Remora
+1 Finale of Devastation
+1 Eldritch Evolution
+1 Reconnaissance
+1 Nature's Will
+1 Chord of Calling
+1 Skullclamp
 1 Tamiyo's Safekeeping
 1 Boros Charm
-1 Get Lost
+1 Katilda, Dawnhart Prime
 
 [Excluded]
 # No performance exclusions have been established for this snapshot.
 # Syntax when evidenced: # OUT | 1 Card name | reason=... | evidence=run/card row | date=YYYY-MM-DD
+# OUT | 1 March of Otherworldly Light | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Resculpt | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Veil of Summer | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Farewell | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Mystical Tutor | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Crop Rotation | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Survival of the Fittest | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Sylvan Primordial | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Worldly Tutor | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Grand Arbiter Augustin IV | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Ancient Tomb | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Mana Vault | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Mox Amber | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Faeburrow Elder | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Hero of Precinct One | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Neheb, Dreadhorde Champion | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Aven Mindcensor | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Faerie Mastermind | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Rocco, Cabaretti Caterer | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 General Ferrous Rokiric | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Sigarda, Font of Blessings | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Meddling Mage | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Guardian of Faith | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Ledger Shredder | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Toski, Bearer of Secrets | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Hero of Bladehold | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Ruby, Daring Tracker | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Neoform | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
+# OUT | 1 Silence | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27

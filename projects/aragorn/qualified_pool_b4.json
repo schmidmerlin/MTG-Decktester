@@ -1,5 +1,5 @@
 {
-  "description": "B4 active testboard after Top 50 Drawn WR override. OUT cards remain in the register.",
+  "description": "Active B4 testboard after user selection. Weak cards excluded except four explicit retentions.",
   "cards": [
     {
       "name": "Aragorn and Arwen, Wed",
@@ -89,7 +89,7 @@
           "W"
         ],
         "mana_cost": "{W}",
-        "cmc": 1.0,
+        "cmc": 1,
         "type_line": "Instant",
         "oracle_text": "Search your library for an artifact or enchantment card, reveal it, then shuffle and put that card on top.",
         "image_uris": {
@@ -115,7 +115,7 @@
           "W"
         ],
         "mana_cost": "{3}{W}",
-        "cmc": 4.0,
+        "cmc": 4,
         "type_line": "Enchantment",
         "oracle_text": "Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
         "image_uris": {
@@ -141,7 +141,7 @@
           "U"
         ],
         "mana_cost": "{1}{U}",
-        "cmc": 2.0,
+        "cmc": 2,
         "type_line": "Instant",
         "oracle_text": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
         "image_uris": {
@@ -167,7 +167,7 @@
           "U"
         ],
         "mana_cost": "{3}{U}",
-        "cmc": 4.0,
+        "cmc": 4,
         "type_line": "Creature — Cat Beast",
         "oracle_text": "Avoidance — Whenever you cast a noncreature spell, exile up to one target nonland permanent you control, then return that card to the battlefield under its owner's control.",
         "power": "2",
@@ -195,7 +195,7 @@
           "U"
         ],
         "mana_cost": "{3}{U}{U}",
-        "cmc": 5.0,
+        "cmc": 5,
         "type_line": "Instant",
         "oracle_text": "You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.\nCounter target spell.",
         "image_uris": {
@@ -221,7 +221,7 @@
           "U"
         ],
         "mana_cost": "{U}{U}",
-        "cmc": 2.0,
+        "cmc": 2,
         "type_line": "Instant",
         "oracle_text": "Counter target spell. At the beginning of your next main phase, add an amount of {C} equal to that spell's mana value.",
         "image_uris": {
@@ -247,7 +247,7 @@
           "U"
         ],
         "mana_cost": "{1}{U}{U}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Legendary Planeswalker — Narset",
         "oracle_text": "Each opponent can't draw more than one card each turn.\n−2: Look at the top four cards of your library. You may reveal a noncreature, nonland card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
         "image_uris": {
@@ -273,7 +273,7 @@
           "U"
         ],
         "mana_cost": "{2}{U}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Enchantment",
         "oracle_text": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
         "image_uris": {
@@ -299,7 +299,7 @@
           "R"
         ],
         "mana_cost": "{R}",
-        "cmc": 1.0,
+        "cmc": 1,
         "type_line": "Sorcery",
         "oracle_text": "Search your library for a card, put that card into your hand, discard a card at random, then shuffle.",
         "image_uris": {
@@ -325,7 +325,7 @@
           "R"
         ],
         "mana_cost": "{2}{R}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Sorcery",
         "oracle_text": "Choose one. If you control a commander as you cast this spell, you may choose both instead.\n• Add {R} for each card in target opponent's hand.\n• Exile the top three cards of your library. You may play them this turn.",
         "image_uris": {
@@ -351,7 +351,7 @@
           "G"
         ],
         "mana_cost": "{2}{G}{G}",
-        "cmc": 4.0,
+        "cmc": 4,
         "type_line": "Sorcery",
         "oracle_text": "As an additional cost to cast this spell, sacrifice a green creature.\nSearch your library for a green creature card, put it onto the battlefield, then shuffle.",
         "image_uris": {
@@ -377,7 +377,7 @@
           "G"
         ],
         "mana_cost": "{3}{G}{G}",
-        "cmc": 5.0,
+        "cmc": 5,
         "type_line": "Creature — Spirit",
         "oracle_text": "Untap all permanents you control during each other player's untap step.",
         "power": "2",
@@ -403,7 +403,7 @@
         "name": "Chrome Mox",
         "color_identity": [],
         "mana_cost": "{0}",
-        "cmc": 0.0,
+        "cmc": 0,
         "type_line": "Artifact",
         "oracle_text": "Imprint — When this artifact enters, you may exile a nonartifact, nonland card from your hand.\n{T}: Add one mana of any of the exiled card's colors.",
         "image_uris": {
@@ -426,7 +426,7 @@
         "name": "Grim Monolith",
         "color_identity": [],
         "mana_cost": "{2}",
-        "cmc": 2.0,
+        "cmc": 2,
         "type_line": "Artifact",
         "oracle_text": "This artifact doesn't untap during your untap step.\n{T}: Add {C}{C}{C}.\n{4}: Untap this artifact.",
         "image_uris": {
@@ -450,7 +450,7 @@
         "name": "Mox Diamond",
         "color_identity": [],
         "mana_cost": "{0}",
-        "cmc": 0.0,
+        "cmc": 0,
         "type_line": "Artifact",
         "oracle_text": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
         "image_uris": {
@@ -472,7 +472,7 @@
       "metadata": {
         "name": "Imperial Recruiter",
         "mana_cost": "{2}{R}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Creature — Human Advisor",
         "oracle_text": "When this creature enters, search your library for a creature card with power 2 or less, reveal it, put it into your hand, then shuffle.",
         "power": "1",
@@ -499,7 +499,7 @@
       "metadata": {
         "name": "Spellseeker",
         "mana_cost": "{2}{U}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Creature — Human Wizard",
         "oracle_text": "When this creature enters, you may search your library for an instant or sorcery card with mana value 2 or less, reveal it, put it into your hand, then shuffle.",
         "power": "1",
@@ -526,7 +526,7 @@
       "metadata": {
         "name": "Ragavan, Nimble Pilferer",
         "mana_cost": "{R}",
-        "cmc": 1.0,
+        "cmc": 1,
         "type_line": "Legendary Creature — Monkey Pirate",
         "oracle_text": "Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.\nDash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",
         "power": "2",
@@ -553,7 +553,7 @@
       "metadata": {
         "name": "Loran of the Third Path",
         "mana_cost": "{2}{W}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Legendary Creature — Human Artificer",
         "oracle_text": "Vigilance\nWhen Loran enters, destroy up to one target artifact or enchantment.\n{T}: You and target opponent each draw a card.",
         "power": "2",
@@ -580,7 +580,7 @@
       "metadata": {
         "name": "Delney, Streetwise Lookout",
         "mana_cost": "{2}{W}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Legendary Creature — Human Scout",
         "oracle_text": "Creatures you control with power 2 or less can't be blocked by creatures with power 3 or greater.\nIf a triggered ability of a creature you control with power 2 or less triggers, that ability triggers an additional time.",
         "power": "2",
@@ -607,7 +607,7 @@
       "metadata": {
         "name": "Myrel, Shield of Argive",
         "mana_cost": "{3}{W}",
-        "cmc": 4.0,
+        "cmc": 4,
         "type_line": "Legendary Creature — Human Soldier",
         "oracle_text": "During your turn, your opponents can't cast spells or activate abilities of artifacts, creatures, or enchantments.\nWhenever Myrel attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control.",
         "power": "3",
@@ -634,7 +634,7 @@
       "metadata": {
         "name": "Faramir, Steward of Gondor",
         "mana_cost": "{1}{W}{U}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Legendary Creature — Human Noble",
         "oracle_text": "Whenever a legendary creature you control with mana value 4 or greater enters, you become the monarch.\nAt the beginning of your end step, if you're the monarch, create two 1/1 white Human Soldier creature tokens.",
         "power": "2",
@@ -663,7 +663,7 @@
       "metadata": {
         "name": "Saffi Eriksdotter",
         "mana_cost": "{G}{W}",
-        "cmc": 2.0,
+        "cmc": 2,
         "type_line": "Legendary Creature — Human Scout",
         "oracle_text": "Sacrifice Saffi Eriksdotter: When target creature is put into your graveyard this turn, return that card to the battlefield.",
         "power": "2",
@@ -692,7 +692,7 @@
       "metadata": {
         "name": "Aurelia, the Warleader",
         "mana_cost": "{2}{R}{R}{W}{W}",
-        "cmc": 6.0,
+        "cmc": 6,
         "type_line": "Legendary Creature — Angel",
         "oracle_text": "Flying, vigilance, haste\nWhenever Aurelia attacks for the first time each turn, untap all creatures you control. After this phase, there is an additional combat phase.",
         "power": "3",
@@ -721,7 +721,7 @@
       "metadata": {
         "name": "Éowyn, Fearless Knight",
         "mana_cost": "{2}{R}{W}",
-        "cmc": 4.0,
+        "cmc": 4,
         "type_line": "Legendary Creature — Human Knight",
         "oracle_text": "Haste\nWhen Éowyn enters, exile target creature an opponent controls with greater power. Legendary creatures you control gain protection from each of that creature's colors until end of turn.",
         "power": "3",
@@ -750,7 +750,7 @@
       "metadata": {
         "name": "Thalia, Heretic Cathar",
         "mana_cost": "{2}{W}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Legendary Creature — Human Soldier",
         "oracle_text": "First strike\nCreatures and nonbasic lands your opponents control enter tapped.",
         "power": "3",
@@ -777,7 +777,7 @@
       "metadata": {
         "name": "Dauntless Bodyguard",
         "mana_cost": "{W}",
-        "cmc": 1.0,
+        "cmc": 1,
         "type_line": "Creature — Human Knight",
         "oracle_text": "As this creature enters, choose another creature you control.\nSacrifice this creature: The chosen creature gains indestructible until end of turn.",
         "power": "2",
@@ -804,7 +804,7 @@
       "metadata": {
         "name": "Eternal Witness",
         "mana_cost": "{1}{G}{G}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Creature — Human Shaman",
         "oracle_text": "When this creature enters, you may return target card from your graveyard to your hand.",
         "power": "2",
@@ -831,7 +831,7 @@
       "metadata": {
         "name": "Ohran Frostfang",
         "mana_cost": "{3}{G}{G}",
-        "cmc": 5.0,
+        "cmc": 5,
         "type_line": "Snow Creature — Snake",
         "oracle_text": "Attacking creatures you control have deathtouch.\nWhenever a creature you control deals combat damage to a player, draw a card.",
         "power": "2",
@@ -858,7 +858,7 @@
       "metadata": {
         "name": "Elvish Spirit Guide",
         "mana_cost": "{2}{G}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Creature — Elf Spirit",
         "oracle_text": "Exile this card from your hand: Add {G}.",
         "power": "2",
@@ -885,7 +885,7 @@
       "metadata": {
         "name": "Mystic Remora",
         "mana_cost": "{U}",
-        "cmc": 1.0,
+        "cmc": 1,
         "type_line": "Enchantment",
         "oracle_text": "Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nWhenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.",
         "power": null,
@@ -912,7 +912,7 @@
       "metadata": {
         "name": "Finale of Devastation",
         "mana_cost": "{X}{G}{G}",
-        "cmc": 2.0,
+        "cmc": 2,
         "type_line": "Sorcery",
         "oracle_text": "Search your library and/or graveyard for a creature card with mana value X or less and put it onto the battlefield. If you search your library this way, shuffle. If X is 10 or more, creatures you control get +X/+X and gain haste until end of turn.",
         "power": null,
@@ -939,7 +939,7 @@
       "metadata": {
         "name": "Eldritch Evolution",
         "mana_cost": "{1}{G}{G}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Sorcery",
         "oracle_text": "As an additional cost to cast this spell, sacrifice a creature.\nSearch your library for a creature card with mana value X or less, where X is 2 plus the sacrificed creature's mana value. Put that card onto the battlefield, then shuffle. Exile Eldritch Evolution.",
         "power": null,
@@ -966,7 +966,7 @@
       "metadata": {
         "name": "Reconnaissance",
         "mana_cost": "{W}",
-        "cmc": 1.0,
+        "cmc": 1,
         "type_line": "Enchantment",
         "oracle_text": "{0}: Remove target attacking creature you control from combat and untap it. (If you activate during end of combat, the creature will untap after it deals combat damage.)",
         "power": null,
@@ -993,7 +993,7 @@
       "metadata": {
         "name": "Nature's Will",
         "mana_cost": "{2}{G}{G}",
-        "cmc": 4.0,
+        "cmc": 4,
         "type_line": "Enchantment",
         "oracle_text": "Whenever one or more creatures you control deal combat damage to a player, tap all lands that player controls and untap all lands you control.",
         "power": null,
@@ -1020,7 +1020,7 @@
       "metadata": {
         "name": "Chord of Calling",
         "mana_cost": "{X}{G}{G}{G}",
-        "cmc": 3.0,
+        "cmc": 3,
         "type_line": "Instant",
         "oracle_text": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nSearch your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle.",
         "power": null,
@@ -1039,6 +1039,57 @@
       },
       "pilot_ready": false,
       "qualification": "Uncertain"
+    },
+    {
+      "name": "Skullclamp",
+      "source": "existing_testboard",
+      "priority": "Existing",
+      "qualification": "Weak",
+      "retention_override": true
+    },
+    {
+      "name": "Tamiyo's Safekeeping",
+      "source": "existing_testboard",
+      "priority": "Existing",
+      "qualification": "Weak",
+      "retention_override": true
+    },
+    {
+      "name": "Boros Charm",
+      "source": "existing_testboard",
+      "priority": "Existing",
+      "qualification": "Weak",
+      "retention_override": true
+    },
+    {
+      "name": "Katilda, Dawnhart Prime",
+      "source": "research",
+      "priority": "A",
+      "metadata": {
+        "name": "Katilda, Dawnhart Prime",
+        "mana_cost": "{G}{W}",
+        "cmc": 2,
+        "type_line": "Legendary Creature — Human Warlock",
+        "oracle_text": "Protection from Werewolves\nHuman creatures you control have \"{T}: Add one mana of any of this creature's colors.\"\n{4}{G}{W}, {T}: Put a +1/+1 counter on each creature you control.",
+        "power": "1",
+        "toughness": "1",
+        "color_identity": [
+          "G",
+          "W"
+        ],
+        "colors": [
+          "G",
+          "W"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/mid/230/katilda-dawnhart-prime?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/6/7/673cd775-d417-4652-a91d-825ad5c89e8a.jpg?1783925559",
+          "normal": "https://cards.scryfall.io/normal/front/6/7/673cd775-d417-4652-a91d-825ad5c89e8a.jpg?1783925559"
+        }
+      },
+      "pilot_ready": false,
+      "qualification": "Weak",
+      "retention_override": true
     }
   ],
   "excluded_gc": [
@@ -1055,5 +1106,58 @@
     "The Tabernacle at Pendrell Vale",
     "Underworld Breach"
   ],
-  "qualification_source": "projects/aragorn/qualification_b4_top50_drawn.json"
+  "qualification_source": "projects/aragorn/qualification_b4_top50_drawn.json",
+  "retention_overrides": {
+    "Boros Charm": {
+      "reason": "User explicitly retained this card despite its saved Weak rating.",
+      "source": "User cut instruction"
+    },
+    "Katilda, Dawnhart Prime": {
+      "reason": "User explicitly retained this card despite its saved Weak rating.",
+      "source": "User cut instruction"
+    },
+    "Tamiyo's Safekeeping": {
+      "reason": "User explicitly retained this card despite its saved Weak rating.",
+      "source": "User cut instruction"
+    },
+    "Skullclamp": {
+      "reason": "User explicitly retained this card despite its saved Weak rating.",
+      "source": "User cut instruction"
+    }
+  },
+  "selection_decision": {
+    "source": "User cut instruction",
+    "classification_source": "projects/aragorn/qualification_b4_top50_drawn.json",
+    "excluded": [
+      "March of Otherworldly Light",
+      "Resculpt",
+      "Veil of Summer",
+      "Farewell",
+      "Mystical Tutor",
+      "Crop Rotation",
+      "Survival of the Fittest",
+      "Sylvan Primordial",
+      "Worldly Tutor",
+      "Grand Arbiter Augustin IV",
+      "Ancient Tomb",
+      "Mana Vault",
+      "Mox Amber",
+      "Faeburrow Elder",
+      "Hero of Precinct One",
+      "Neheb, Dreadhorde Champion",
+      "Aven Mindcensor",
+      "Faerie Mastermind",
+      "Rocco, Cabaretti Caterer",
+      "General Ferrous Rokiric",
+      "Sigarda, Font of Blessings",
+      "Meddling Mage",
+      "Guardian of Faith",
+      "Ledger Shredder",
+      "Toski, Bearer of Secrets",
+      "Hero of Bladehold",
+      "Ruby, Daring Tracker",
+      "Neoform",
+      "Silence"
+    ]
+  }
 }

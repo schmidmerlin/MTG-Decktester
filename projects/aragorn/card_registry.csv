@@ -16,7 +16,7 @@ Birds of Paradise,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_C
 Bloodstained Mire,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Bloom Tender,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 "Boromir, Warden of the Tower",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
-Boros Charm,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Two colours must stay open and the double-strike mode rarely solves removal. Broader protection is available. | B4 2026-12-27
+Boros Charm,testboard,new,active,projects/aragorn/qualified_pool_b4.json,User explicitly retained despite saved Weak rating.
 "Boseiju, Who Endures",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Bountiful Promenade,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Breeding Pool,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
@@ -62,7 +62,7 @@ Inga and Esika,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Card
 Intruder Alarm,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Island,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 "Jetmir, Nexus of Revels",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
-"Katilda, Dawnhart Prime",archive,existing,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 22.77% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 23/27/9 and earlier weak results conflict with Human-mana synergy. Check actual taps and sequencing before any exclusion. | B4 2026-12-27"
+"Katilda, Dawnhart Prime",archive,existing,active,projects/aragorn/qualified_pool_b4.json,User explicitly retained despite saved Weak rating.
 King T'Challa,testboard,new,active,,
 "Kinnan, Bonder Prodigy",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 "Kutzil, Malamet Exemplar",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
@@ -71,7 +71,7 @@ King T'Challa,testboard,new,active,,
 Lightning Greaves,testboard,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Llanowar Elves,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Mana Confluence,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
-March of Otherworldly Light,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Flexible exile can require high mana or card disadvantage; cheaper removal competes. | B4 2026-12-27
+March of Otherworldly Light,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,# OUT | User requested removal after B4 review. Flexible exile can require high mana or card disadvantage; cheaper removal competes.
 Marsh Flats,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Mass Appeal,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Mentor of the Meek,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
@@ -90,7 +90,7 @@ Professional Face-Breaker,maindeck,existing,active,baseline_v06/engine/Aragorn_v
 Ranger-Captain of Eos,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Recruiter of the Guard,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Rejuvenating Springs,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
-Resculpt,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Exiles limited types and grants a 4/4; other removal covers more at better tempo. | B4 2026-12-27
+Resculpt,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,# OUT | User requested removal after B4 review. Exiles limited types and grants a 4/4; other removal covers more at better tempo.
 Roaming Throne,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Sacred Foundry,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 "Samut, Hazoret's Champion",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
@@ -99,7 +99,7 @@ Sea of Clouds,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards
 "Selvala, Heart of the Wilds",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 "Shang-Chi, Master of Kung Fu",archive,existing,historical_unverified,projects/aragorn/history/B4_03_card_ranks.csv,Historical report; not evidence of a performance exclusion; not pooled with v06.
 Sink into Stupor,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
-Skullclamp,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Equipment needs small creatures and equip mana; fragile mana creatures are not reliable draw fuel alone. | B4 2026-12-27
+Skullclamp,testboard,new,active,projects/aragorn/qualified_pool_b4.json,User explicitly retained despite saved Weak rating.
 Sol Ring,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Spectator Seating,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Spire Garden,archive,existing,historical_unverified,projects/aragorn/history/B4_03_card_ranks.csv,Historical report; not evidence of a performance exclusion; not pooled with v06.
@@ -107,7 +107,7 @@ Steam Vents,archive,existing,historical_unverified,projects/aragorn/history/B4_0
 Stomping Ground,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Swan Song,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Swords to Plowshares,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
-Tamiyo's Safekeeping,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Single-target protection is narrower than available board protection; hexproof cannot stop a wipe. | B4 2026-12-27
+Tamiyo's Safekeeping,testboard,new,active,projects/aragorn/qualified_pool_b4.json,User explicitly retained despite saved Weak rating.
 Teferi's Protection,testboard,new,active,,
 Temple Garden,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Temur Ascendancy,archive,existing,historical_unverified,projects/aragorn/history/B4_03_card_ranks.csv,Historical report; not evidence of a performance exclusion; not pooled with v06.
@@ -116,7 +116,7 @@ The One Ring,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.
 The Queen of Dale,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Three Tree City,archive,existing,historical_unverified,projects/aragorn/history/B4_03_card_ranks.csv,Historical report; not evidence of a performance exclusion; not pooled with v06.
 "Torens, Fist of the Angels",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
-Veil of Summer,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,"# OUT | The effect is excellent against blue and black, but only 11 played observations and the colour restriction leave broader protection preferable for this pool. | B4 2026-12-27"
+Veil of Summer,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. The effect is excellent against blue and black, but only 11 played observations and the colour restriction leave broader protection preferable for this pool."
 Voice of Victory,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Welcoming Vampire,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Windswept Heath,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
@@ -125,32 +125,32 @@ Wooded Foothills,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Ca
 "Yavimaya, Cradle of Growth",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 "Éowyn, Shieldmaiden",testboard,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Enlightened Tutor,testboard,new,active,,
-Farewell,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Six-mana symmetric exile removes own board and conflicts with proactive development. | B4 2026-12-27
+Farewell,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,# OUT | User requested removal after B4 review. Six-mana symmetric exile removes own board and conflicts with proactive development.
 Smothering Tithe,testboard,new,active,,
 Cyclonic Rift,testboard,new,active,,
 Displacer Kitten,testboard,new,active,,
 Force of Will,testboard,new,active,,
 Mana Drain,testboard,new,active,,
-Mystical Tutor,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Top-deck access costs a draw step; broader creature tutors and direct access to interaction are more attractive for this creature deck. | B4 2026-12-27
+Mystical Tutor,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,# OUT | User requested removal after B4 review. Top-deck access costs a draw step; broader creature tutors and direct access to interaction are more attractive for this creature deck.
 "Narset, Parter of Veils",testboard,new,active,,
 Rhystic Study,testboard,new,active,,
 Gamble,testboard,new,active,,
 Jeska's Will,testboard,new,active,,
-Crop Rotation,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 27.88% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Cradle access is valuable, but sacrificing a land makes it a narrow utility choice. | B4 2026-12-27"
+Crop Rotation,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 27.88% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Cradle access is valuable, but sacrificing a land makes it a narrow utility choice."
 Natural Order,testboard,new,active,,
 Seedborn Muse,testboard,new,active,projects/aragorn/results/2026-12-27-b4-top50-drawn/top50_audit.csv,Restored by Top 50 Drawn WR override. Previous exclusion retained in audit.
-Survival of the Fittest,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,"# OUT | Repeatable tutoring is useful, but newer 25/24/2 and creature-discard costs compete poorly with immediate creature access in this pool. | B4 2026-12-27"
-Sylvan Primordial,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Newer 20/35/9 and seven mana make it a poor fit for the proactive Human plan. | B4 2026-12-27
-Worldly Tutor,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Top-deck delay and weak early contribution compete with tutors that put creatures into hand or play. | B4 2026-12-27
-Grand Arbiter Augustin IV,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 30.69% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Cost reduction and tax are relevant but colour demands and symmetrical own-spell discount need context. | B4 2026-12-27"
-Ancient Tomb,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 30.47% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Repeated two-colourless land acceleration can pay for generic costs without spending a card; colour demands remain the trade-off. | B4 2026-12-27"
+Survival of the Fittest,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 24.76% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Repeatable tutoring is useful, but newer 25/24/2 and creature-discard costs compete poorly with immediate creature access in this pool."
+Sylvan Primordial,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 20.00% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 20/35/9 and seven mana make it a poor fit for the proactive Human plan."
+Worldly Tutor,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,# OUT | User requested removal after B4 review. Top-deck delay and weak early contribution compete with tutors that put creatures into hand or play.
+Grand Arbiter Augustin IV,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 30.69% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Cost reduction and tax are relevant but colour demands and symmetrical own-spell discount need context."
+Ancient Tomb,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 30.47% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Repeated two-colourless land acceleration can pay for generic costs without spending a card; colour demands remain the trade-off."
 Chrome Mox,testboard,new,active,,
 Grim Monolith,testboard,new,active,,
-Mana Vault,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Newer 22/22/15 is weak relative to other acceleration; colourless burst and untap cost make this a lower-priority slot. Actual mana spending remains unmeasured. | B4 2026-12-27
-Mox Amber,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 30.39% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Free mana depends on a suitable legendary permanent already on the battlefield. | B4 2026-12-27"
+Mana Vault,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 21.57% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 22/22/15 is weak relative to other acceleration; colourless burst and untap cost make this a lower-priority slot. Actual mana spending remains unmeasured."
+Mox Amber,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 30.39% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Free mana depends on a suitable legendary permanent already on the battlefield."
 Mox Diamond,testboard,new,active,,
-Faeburrow Elder,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Three-mana mana creature competes with cheaper dorks and Bloom Tender for ramp slots. | B4 2026-12-27
-Hero of Precinct One,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Newer 26/28/17 and dependence on multicolour casts leave this token engine behind stronger Human engines. | B4 2026-12-27
+Faeburrow Elder,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,# OUT | User requested removal after B4 review. Three-mana mana creature competes with cheaper dorks and Bloom Tender for ramp slots.
+Hero of Precinct One,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 26.00% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 26/28/17 and dependence on multicolour casts leave this token engine behind stronger Human engines."
 Imperial Recruiter,testboard,new,active,,
 Spellseeker,testboard,new,active,,
 "Ragavan, Nimble Pilferer",testboard,new,active,,
@@ -158,31 +158,31 @@ Loran of the Third Path,testboard,new,active,,
 "Delney, Streetwise Lookout",testboard,new,active,,
 "Myrel, Shield of Argive",testboard,new,active,,
 "Faramir, Steward of Gondor",testboard,new,active,,
-"Neheb, Dreadhorde Champion",testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Combat damage is required to refresh the hand and make red mana; newer 30/33/11 and the red-heavy cost leave stronger alternatives. | B4 2026-12-27
+"Neheb, Dreadhorde Champion",testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 29.70% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Combat damage is required to refresh the hand and make red mana; newer 30/33/11 and the red-heavy cost leave stronger alternatives."
 Saffi Eriksdotter,testboard,new,active,,
-Aven Mindcensor,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 28.16% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 28/38/26 supports a tutor-pod niche. Opponent search implementation is incomplete, so results cannot settle it. | B4 2026-12-27"
-Faerie Mastermind,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Flash draw depends on opponents drawing extra cards; its 28/25/19 profile offers little reason to displace the deck’s other draw engines. | B4 2026-12-27
-"Rocco, Cabaretti Caterer",testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 28.43% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 28/36/16 supports flexible tutoring, but three-colour scaling limits the slot. | B4 2026-12-27"
-General Ferrous Rokiric,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Four mana and multicolour-only triggers compete with Human token engines that work with more of the deck. | B4 2026-12-27
-"Sigarda, Font of Blessings",testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 30.69% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 31/42/20 supports protection and top access; the value depends on Human density and top cards. | B4 2026-12-27"
+Aven Mindcensor,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 28.16% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 28/38/26 supports a tutor-pod niche. Opponent search implementation is incomplete, so results cannot settle it."
+Faerie Mastermind,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 28.00% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Flash draw depends on opponents drawing extra cards; its 28/25/19 profile offers little reason to displace the deck’s other draw engines."
+"Rocco, Cabaretti Caterer",testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 28.43% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 28/36/16 supports flexible tutoring, but three-colour scaling limits the slot."
+General Ferrous Rokiric,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 26.73% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Four mana and multicolour-only triggers compete with Human token engines that work with more of the deck."
+"Sigarda, Font of Blessings",testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 30.69% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 31/42/20 supports protection and top access; the value depends on Human density and top cards."
 "Aurelia, the Warleader",testboard,new,active,,
 "Éowyn, Fearless Knight",testboard,new,active,,
 "Thalia, Heretic Cathar",testboard,new,active,,
-Meddling Mage,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 28.00% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Naming the right spell depends on opponent knowledge; newer 28/30/12 does not resolve that concern. | B4 2026-12-27"
-Guardian of Faith,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Three mana must stay open to phase out other creatures; cheaper board protection covers more relevant situations. | B4 2026-12-27
+Meddling Mage,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 28.00% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Naming the right spell depends on opponent knowledge; newer 28/30/12 does not resolve that concern."
+Guardian of Faith,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,# OUT | User requested removal after B4 review. Three mana must stay open to phase out other creatures; cheaper board protection covers more relevant situations.
 Dauntless Bodyguard,testboard,new,active,,
 Eternal Witness,testboard,new,active,,
-Ledger Shredder,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Filtering without net card advantage and limited Human synergy lose to other value slots. | B4 2026-12-27
-"Toski, Bearer of Secrets",testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Indestructible combat draw needs player damage and three mana; existing draw engines fit the Human plan better. | B4 2026-12-27
+Ledger Shredder,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,# OUT | User requested removal after B4 review. Filtering without net card advantage and limited Human synergy lose to other value slots.
+"Toski, Bearer of Secrets",testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,# OUT | User requested removal after B4 review. Indestructible combat draw needs player damage and three mana; existing draw engines fit the Human plan better.
 Ohran Frostfang,testboard,new,active,,
-Hero of Bladehold,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Four-mana combat tokens need an attack and compete with Adeline’s cheaper repeatable token production. | B4 2026-12-27
+Hero of Bladehold,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 28.97% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Four-mana combat tokens need an attack and compete with Adeline’s cheaper repeatable token production."
 Elvish Spirit Guide,testboard,new,active,,
-"Ruby, Daring Tracker",testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Three-mana ramp requires attacking for mana and offers limited synergy versus cheaper dorks. | B4 2026-12-27
+"Ruby, Daring Tracker",testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,# OUT | User requested removal after B4 review. Three-mana ramp requires attacking for mana and offers limited synergy versus cheaper dorks.
 Mystic Remora,testboard,new,active,,
 Finale of Devastation,testboard,new,active,,
 Eldritch Evolution,testboard,new,active,,
-Neoform,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 26.42% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 26/29/15 is mixed; the exact mana-value requirement restricts targets. | B4 2026-12-27"
+Neoform,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 26.42% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 26/29/15 is mixed; the exact mana-value requirement restricts targets."
 Reconnaissance,testboard,new,active,,
 Nature's Will,testboard,new,active,projects/aragorn/results/2026-12-27-b4-top50-drawn/top50_audit.csv,Restored by Top 50 Drawn WR override. Previous exclusion retained in audit.
 Chord of Calling,testboard,new,active,,
-Silence,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Newer 23/22/11 and a narrow one-turn effect lose to broader protection for this slot. | B4 2026-12-27
+Silence,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 23.08% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 23/22/11 and a narrow one-turn effect lose to broader protection for this slot."
