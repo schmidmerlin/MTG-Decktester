@@ -1,0 +1,55 @@
+{
+  "description": "Primary functional slots for exploratory B4 one-for-one random swaps. Secondary roles are not exclusive. Main lists are eligible comparators, not proposed cuts.",
+  "groups": [
+    {
+      "name": "Mana acceleration",
+      "testboard": ["Jeska's Will", "Smothering Tithe", "Chrome Mox", "Grim Monolith", "Mox Diamond", "Ragavan, Nimble Pilferer", "Elvish Spirit Guide", "Katilda, Dawnhart Prime", "Nature's Will"],
+      "mainboard": ["Arcane Signet", "Avacyn's Pilgrim", "Birds of Paradise", "Bloom Tender", "Delighted Halfling", "Elvish Mystic", "Fyndhorn Elves", "Heronblade Elite", "Llanowar Elves", "Noble Hierarch", "Sol Ring", "Selvala, Heart of the Wilds", "Enduring Vitality"]
+    },
+    {
+      "name": "Card draw engines",
+      "testboard": ["Ohran Frostfang", "Mystic Remora", "Rhystic Study", "Skullclamp"],
+      "mainboard": ["Archivist of Oghma", "Beast Whisperer", "Esper Sentinel", "Mass Appeal", "Mentor of the Meek", "The One Ring", "Welcoming Vampire"]
+    },
+    {
+      "name": "Tutors and creature access",
+      "testboard": ["Enlightened Tutor", "Gamble", "Natural Order", "Imperial Recruiter", "Spellseeker", "Finale of Devastation", "Eldritch Evolution", "Chord of Calling"],
+      "mainboard": ["Captain Sisay", "Eladamri's Call", "Green Sun's Zenith", "Ranger-Captain of Eos", "Recruiter of the Guard"]
+    },
+    {
+      "name": "Permanent removal and sweepers",
+      "testboard": ["Generous Gift", "Beast Within", "Chaos Warp", "Cyclonic Rift", "Get Lost", "Loran of the Third Path", "Éowyn, Fearless Knight"],
+      "mainboard": ["Erode", "Path to Exile", "Swords to Plowshares", "Aura Shards"]
+    },
+    {
+      "name": "Counterspells",
+      "testboard": ["Dovin's Veto", "Flusterstorm", "An Offer You Can't Refuse", "Force of Will", "Mana Drain"],
+      "mainboard": ["Arcane Denial", "Fierce Guardianship", "Swan Song"]
+    },
+    {
+      "name": "Protection and combat safety",
+      "testboard": ["Lightning Greaves", "Teferi's Protection", "Heroic Intervention", "Tamiyo's Safekeeping", "Boros Charm", "Dauntless Bodyguard", "Saffi Eriksdotter"],
+      "mainboard": ["Flare of Fortitude", "Flawless Maneuver", "Mother of Runes", "Boromir, Warden of the Tower", "Kutzil, Malamet Exemplar"]
+    },
+    {
+      "name": "Token production",
+      "testboard": ["Éowyn, Shieldmaiden", "Myrel, Shield of Argive", "Faramir, Steward of Gondor"],
+      "mainboard": ["Adeline, Resplendent Cathar", "Torens, Fist of the Angels", "Horn of Gondor"]
+    },
+    {
+      "name": "Combat payoffs and extra combat",
+      "testboard": ["Aragorn and Arwen, Wed", "Aurelia, the Warleader", "Reconnaissance"],
+      "mainboard": ["Forth Eorlingas!", "Greymond, Avacyn's Stalwart", "Jetmir, Nexus of Revels", "Overwhelming Stampede", "Samut, Hazoret's Champion", "Kyler, Sigardian Emissary"]
+    },
+    {
+      "name": "Persistent disruption",
+      "testboard": ["Narset, Parter of Veils", "Thalia, Heretic Cathar"],
+      "mainboard": ["Drannith Magistrate", "Containment Priest", "Lavinia, Azorius Renegade", "Thalia, Guardian of Thraben", "Voice of Victory"]
+    },
+    {
+      "name": "Permanent value and reuse engines",
+      "testboard": ["Displacer Kitten", "Eternal Witness", "Seedborn Muse", "King T'Challa", "Delney, Streetwise Lookout"],
+      "mainboard": ["Chulane, Teller of Tales", "Inga and Esika", "Intruder Alarm", "Kinnan, Bonder Prodigy", "Roaming Throne"]
+    }
+  ]
+}

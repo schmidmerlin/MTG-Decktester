@@ -1,0 +1,172 @@
+[
+  {
+    "group": "Mana acceleration",
+    "added": [
+      "Elvish Spirit Guide"
+    ],
+    "removed": [
+      "Fyndhorn Elves"
+    ],
+    "n": 40,
+    "baseline_wins": 12,
+    "swap_wins": 6,
+    "delta_pp": -15.0,
+    "paired_bootstrap_lo": -32.5,
+    "paired_bootstrap_hi": 2.5,
+    "swap_only_wins": 4,
+    "baseline_only_wins": 10
+  },
+  {
+    "group": "Card draw engines",
+    "added": [
+      "Ohran Frostfang"
+    ],
+    "removed": [
+      "The One Ring"
+    ],
+    "n": 40,
+    "baseline_wins": 12,
+    "swap_wins": 11,
+    "delta_pp": -2.5,
+    "paired_bootstrap_lo": -12.5,
+    "paired_bootstrap_hi": 5.0,
+    "swap_only_wins": 1,
+    "baseline_only_wins": 2
+  },
+  {
+    "group": "Tutors and creature access",
+    "added": [
+      "Chord of Calling"
+    ],
+    "removed": [
+      "Recruiter of the Guard"
+    ],
+    "n": 40,
+    "baseline_wins": 12,
+    "swap_wins": 8,
+    "delta_pp": -10.0,
+    "paired_bootstrap_lo": -25.0,
+    "paired_bootstrap_hi": 5.0,
+    "swap_only_wins": 3,
+    "baseline_only_wins": 7
+  },
+  {
+    "group": "Permanent removal and sweepers",
+    "added": [
+      "Cyclonic Rift"
+    ],
+    "removed": [
+      "Aura Shards"
+    ],
+    "n": 40,
+    "baseline_wins": 12,
+    "swap_wins": 10,
+    "delta_pp": -5.0,
+    "paired_bootstrap_lo": -17.5,
+    "paired_bootstrap_hi": 7.5,
+    "swap_only_wins": 2,
+    "baseline_only_wins": 4
+  },
+  {
+    "group": "Counterspells",
+    "added": [
+      "Flusterstorm"
+    ],
+    "removed": [
+      "Arcane Denial"
+    ],
+    "n": 40,
+    "baseline_wins": 12,
+    "swap_wins": 9,
+    "delta_pp": -7.5,
+    "paired_bootstrap_lo": -17.5,
+    "paired_bootstrap_hi": 0.0,
+    "swap_only_wins": 0,
+    "baseline_only_wins": 3
+  },
+  {
+    "group": "Protection and combat safety",
+    "added": [
+      "Teferi's Protection"
+    ],
+    "removed": [
+      "Flawless Maneuver"
+    ],
+    "n": 40,
+    "baseline_wins": 12,
+    "swap_wins": 5,
+    "delta_pp": -17.5,
+    "paired_bootstrap_lo": -32.5,
+    "paired_bootstrap_hi": -2.5,
+    "swap_only_wins": 2,
+    "baseline_only_wins": 9
+  },
+  {
+    "group": "Token production",
+    "added": [
+      "Myrel, Shield of Argive"
+    ],
+    "removed": [
+      "Adeline, Resplendent Cathar"
+    ],
+    "n": 40,
+    "baseline_wins": 12,
+    "swap_wins": 9,
+    "delta_pp": -7.5,
+    "paired_bootstrap_lo": -17.5,
+    "paired_bootstrap_hi": 0.0,
+    "swap_only_wins": 0,
+    "baseline_only_wins": 3
+  },
+  {
+    "group": "Combat payoffs and extra combat",
+    "added": [
+      "Aragorn and Arwen, Wed"
+    ],
+    "removed": [
+      "Kyler, Sigardian Emissary"
+    ],
+    "n": 40,
+    "baseline_wins": 12,
+    "swap_wins": 8,
+    "delta_pp": -10.0,
+    "paired_bootstrap_lo": -25.0,
+    "paired_bootstrap_hi": 5.0,
+    "swap_only_wins": 3,
+    "baseline_only_wins": 7
+  },
+  {
+    "group": "Persistent disruption",
+    "added": [
+      "Narset, Parter of Veils"
+    ],
+    "removed": [
+      "Lavinia, Azorius Renegade"
+    ],
+    "n": 40,
+    "baseline_wins": 12,
+    "swap_wins": 10,
+    "delta_pp": -5.0,
+    "paired_bootstrap_lo": -22.5,
+    "paired_bootstrap_hi": 12.5,
+    "swap_only_wins": 5,
+    "baseline_only_wins": 7
+  },
+  {
+    "group": "Permanent value and reuse engines",
+    "added": [
+      "Seedborn Muse"
+    ],
+    "removed": [
+      "Inga and Esika"
+    ],
+    "n": 40,
+    "baseline_wins": 12,
+    "swap_wins": 5,
+    "delta_pp": -17.5,
+    "paired_bootstrap_lo": -32.5,
+    "paired_bootstrap_hi": -5.0,
+    "swap_only_wins": 1,
+    "baseline_only_wins": 8
+  }
+]

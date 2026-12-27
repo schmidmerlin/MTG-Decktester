@@ -1,0 +1,97 @@
+[
+  {
+    "id": -1,
+    "removed": [],
+    "added": []
+  },
+  {
+    "id": 0,
+    "removed": [
+      "Fyndhorn Elves"
+    ],
+    "added": [
+      "Elvish Spirit Guide"
+    ]
+  },
+  {
+    "id": 1,
+    "removed": [
+      "The One Ring"
+    ],
+    "added": [
+      "Ohran Frostfang"
+    ]
+  },
+  {
+    "id": 2,
+    "removed": [
+      "Recruiter of the Guard"
+    ],
+    "added": [
+      "Chord of Calling"
+    ]
+  },
+  {
+    "id": 3,
+    "removed": [
+      "Aura Shards"
+    ],
+    "added": [
+      "Cyclonic Rift"
+    ]
+  },
+  {
+    "id": 4,
+    "removed": [
+      "Arcane Denial"
+    ],
+    "added": [
+      "Flusterstorm"
+    ]
+  },
+  {
+    "id": 5,
+    "removed": [
+      "Flawless Maneuver"
+    ],
+    "added": [
+      "Teferi's Protection"
+    ]
+  },
+  {
+    "id": 6,
+    "removed": [
+      "Adeline, Resplendent Cathar"
+    ],
+    "added": [
+      "Myrel, Shield of Argive"
+    ]
+  },
+  {
+    "id": 7,
+    "removed": [
+      "Kyler, Sigardian Emissary"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed"
+    ]
+  },
+  {
+    "id": 8,
+    "removed": [
+      "Lavinia, Azorius Renegade"
+    ],
+    "added": [
+      "Narset, Parter of Veils"
+    ]
+  },
+  {
+    "id": 9,
+    "removed": [
+      "Inga and Esika"
+    ],
+    "added": [
+      "Seedborn Muse"
+    ]
+  }
+]
