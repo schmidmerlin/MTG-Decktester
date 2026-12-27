@@ -1,5 +1,5 @@
 {
-  "description": "Primary functional slots for exploratory B4 one-for-one random swaps. Board-impact creatures combine protection, token, combat and value creatures. Noncreature support remains in functional slots. Main lists are eligible comparators, not proposed cuts.",
+  "description": "Primary functional slots for exploratory B4 one-for-one random swaps. Creature cards share the creature group, except those retained in other established functional slots. Noncreature protection, removal and counters share one interaction group. Main lists are eligible comparators, not proposed cuts.",
   "groups": [
     {
       "name": "Mana acceleration",
@@ -69,36 +69,34 @@
       ]
     },
     {
-      "name": "Permanent removal and sweepers",
-      "testboard": [
-        "Generous Gift",
-        "Beast Within",
-        "Chaos Warp",
-        "Cyclonic Rift",
-        "Get Lost",
-        "Loran of the Third Path",
-        "Éowyn, Fearless Knight"
-      ],
-      "mainboard": [
-        "Erode",
-        "Path to Exile",
-        "Swords to Plowshares",
-        "Aura Shards"
-      ]
-    },
-    {
-      "name": "Counterspells",
+      "name": "Noncreature protection and interaction",
       "testboard": [
         "Dovin's Veto",
         "Flusterstorm",
         "An Offer You Can't Refuse",
         "Force of Will",
-        "Mana Drain"
+        "Mana Drain",
+        "Lightning Greaves",
+        "Teferi's Protection",
+        "Heroic Intervention",
+        "Tamiyo's Safekeeping",
+        "Boros Charm",
+        "Generous Gift",
+        "Beast Within",
+        "Chaos Warp",
+        "Cyclonic Rift",
+        "Get Lost"
       ],
       "mainboard": [
         "Arcane Denial",
         "Fierce Guardianship",
-        "Swan Song"
+        "Swan Song",
+        "Flare of Fortitude",
+        "Flawless Maneuver",
+        "Erode",
+        "Path to Exile",
+        "Swords to Plowshares",
+        "Aura Shards"
       ]
     },
     {
@@ -115,7 +113,9 @@
         "Eternal Witness",
         "Seedborn Muse",
         "King T'Challa",
-        "Delney, Streetwise Lookout"
+        "Delney, Streetwise Lookout",
+        "Loran of the Third Path",
+        "Éowyn, Fearless Knight"
       ],
       "mainboard": [
         "Mother of Runes",
@@ -130,20 +130,6 @@
         "Chulane, Teller of Tales",
         "Inga and Esika",
         "Kinnan, Bonder Prodigy"
-      ]
-    },
-    {
-      "name": "Protection and combat safety",
-      "testboard": [
-        "Lightning Greaves",
-        "Teferi's Protection",
-        "Heroic Intervention",
-        "Tamiyo's Safekeeping",
-        "Boros Charm"
-      ],
-      "mainboard": [
-        "Flare of Fortitude",
-        "Flawless Maneuver"
       ]
     },
     {
