@@ -27,11 +27,19 @@ class CombinedExploratoryTests(unittest.TestCase):
 
     def test_pending_blocks_simulation(self):
         from run_combined_exploratory import main
-        with patch("run_combined_exploratory.pending_cards", return_value=["Missing"]), \
-             patch("sys.argv", ["runner", "--out", "/unused-combined-test"]):
-            with self.assertRaises(SystemExit) as exc:
-                main()
-            self.assertEqual(exc.exception.code, 2)
+        import tempfile
+        from pathlib import Path
+        import sys
+        import run_combined_exploratory as runner
+        sys.path.insert(0,str(runner.ROOT/'tools'))
+        with tempfile.TemporaryDirectory() as temp:
+            out=Path(temp)/'output'
+            with patch("pool_readiness.check_pool",return_value={"ready":False,"missing":["Missing"]}), \
+                 patch("sys.argv", ["runner", "--out", str(out)]):
+                with self.assertRaises(SystemExit) as exc:
+                    main()
+                self.assertEqual(exc.exception.code, 2)
+                self.assertFalse(out.exists())
 
     def test_invalid_inputs(self):
         with self.assertRaises(ValueError):

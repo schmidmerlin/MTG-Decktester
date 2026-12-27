@@ -39,6 +39,14 @@ import counter_policy
 counter_policy.install()
 import equipment_rules
 equipment_rules.install()
+import color_mana_rules
+color_mana_rules.install()
+import creature_rules
+creature_rules.install(choose)
+import attack_rules
+attack_rules.install()
+import humility_rules
+humility_rules.install()
 
 def validate():
     import sys

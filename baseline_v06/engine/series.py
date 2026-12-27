@@ -124,7 +124,7 @@ class Trial(Game):
      blocked=u[0];available.remove(u);g.flags['block']+=1
      if d>=u[0] or g.has('Ohran Frostfang'):g.units[i].remove(u)
      if p['n']!='Toski, Bearer of Secrets' and not p.get('king_transformed') and u[0]>=g.effective_toughness(p) and not (p.get('double') and d//2>=u[0] or g.first(p) and d>=u[0]):dead.append(p)
-     d=max(0,d-u[0]) if p['token']=='knight' or g.jet()>=2 or g.stamp else 0
+     d=max(0,d-u[0]) if p['token']=='knight' or p['n']=='Neheb, Dreadhorde Champion' or g.jet()>=2 or g.stamp else 0
     if blocked:g.record_block(p,blocked,d)
     if d:
      g.connect(i,p)

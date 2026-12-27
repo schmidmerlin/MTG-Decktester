@@ -122,7 +122,7 @@ def install():
 
     def res(g,n):
         handled = n in TUTORS or n in {"Jeska's Will", "Narset, Parter of Veils", "Underworld Breach"}
-        if handled and hasattr(g,"table") and not g.silenced() and not g.muted and not g.safe:
+        if handled and hasattr(g,"table") and not g.silenced() and not g.muted and not getattr(g,"safe",False):
             kind="unit" if sim.iscre(n) else "spell"
             if g.table.counter_development(0,kind):
                 if not g.react(["Swan Song","Sink into Stupor"]):
@@ -154,6 +154,7 @@ def install():
                 ex=[]
                 for _ in range(min(3,len(g.lib))):ex.append(g.lib.pop())
                 for x in ex:g.plotted[x]=g.turn-1
+            g._jeska_exile=set(ex)
             return
         if n=="Narset, Parter of Veils":
             g.addperm(n)["loyalty"]=5
@@ -187,7 +188,7 @@ def install():
             if p.get("loyalty",0)>=2 and p.get("used_turn")!=g.turn and g.lib:
                 p["loyalty"]-=2;p["used_turn"]=g.turn
                 top=g.lib[-4:];del g.lib[-len(top):]
-                x=choose(g,[a for a in top if not sim.iscre(a) and not sim.landopt(a)])
+                x=choose(g,[a for a in top if not sim.iscre(a) and not sim.land(a)])
                 if x:g.access(x,"tutor");g.hand.append(x)
                 rest=[a for a in top if a!=x];g.r.shuffle(rest);g.lib=rest+g.lib
                 return True
@@ -208,6 +209,8 @@ def install():
         return enemycast(g,i)
 
     def turn(g,t,e):
+        for n in getattr(g,"_jeska_exile",set()):g.plotted.pop(n,None)
+        g._jeska_exile=set()
         chasm_upkeep(g)
         for p in list(g.permanents("Underworld Breach")):
             g.board.remove(p);g.grave.append(p["n"])
@@ -249,16 +252,6 @@ def install():
         g._ability_lookup=True
         try:result = old_casttriggers(g,n)
         finally:g._ability_lookup=False
-        if not sim.iscre(n) and g.has("Displacer Kitten"):
-            choices=[p for p in g.board if not p["land"] and not p["token"] and
-                     p["n"] not in ("Displacer Kitten", sim.cmd)]
-            if choices:
-                p=max(choices,key=lambda q: g.priority(q["n"]))
-                if p["n"] in ("Recruiter of the Guard", "Ranger-Captain of Eos",
-                              "Imperial Recruiter", "Beast Whisperer", "Esper Sentinel"):
-                    g.board.remove(p)
-                    returned=g.addperm(p["n"])
-                    if returned["cre"]:g.enter_cre(returned)
         return result
     oldcast = H.cast
     def cast_escape(g,n,plan):

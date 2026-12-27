@@ -198,11 +198,11 @@ class Adapter:
                  set(typ(n).split(' — ')[0].lower().split()) &
                  {'creature','artifact','enchantment','planeswalker','land','battle'})
    if q['cre']:x.card_types.add('creature')
-   if q['token']=='golem':x.card_types.add('artifact')
+   if q['token'] in ('golem','artifact_soldier'):x.card_types.add('artifact')
    if q['cre']:
     x.power=g.effective_power(q);x.tough=g.effective_toughness(q)
     x.traits=tuple(k for k,v in [('flying',n=='Birds of Paradise'),('first',g.first(q)),('double',g.jet()==3),('lifelink',n in ('Paladin Danse, Steel Maverick','Dennick, Pious Apprentice') or q['human'] and g.has("Greymond, Avacyn's Stalwart")),('hexproof',g.shroud(q)),('indestructible',n=='Toski, Bearer of Secrets' and not g.orb)] if v)
-   x.traits+=tuple({'G':'green','B':'black','R':'red','W':'white','U':'blue'}[c] for c in spellcols(n)) if not q['token'] else {'golem':('red','white'),'zombie':('black',),'knight':('red','white')}.get(q['token'],('white',))
+   x.traits+=tuple({'G':'green','B':'black','R':'red','W':'white','U':'blue'}[c] for c in spellcols(n)) if not q['token'] else {'golem':('red','white'),'zombie':('black',),'artifact_soldier':(),'knight':('red','white')}.get(q['token'],('white',))
    p.board.append(x)
 
   wide=len(t.units(0))>=4

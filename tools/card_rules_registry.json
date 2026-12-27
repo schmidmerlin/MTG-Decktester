@@ -458,6 +458,175 @@
         "projects/aragorn/tests/test_king.py::KingTests.test_second_draw_after_king_enters",
         "projects/aragorn/tests/test_king.py::KingTests.test_transform"
       ]
+    },
+    "Katilda, Dawnhart Prime": {
+      "rules": [
+        "baseline_v06/engine/color_mana_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_color_mana.py::ColorManaTests.test_katilda"
+      ]
+    },
+    "Faeburrow Elder": {
+      "rules": [
+        "baseline_v06/engine/color_mana_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_color_mana.py::ColorManaTests.test_elder"
+      ]
+    },
+    "Loran of the Third Path": {
+      "rules": [
+        "projects/aragorn/tests/creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_creature_etb.py::CreatureEtbTests.test_loran_destroy_and_draw"
+      ]
+    },
+    "Rocco, Cabaretti Caterer": {
+      "rules": [
+        "projects/aragorn/tests/creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_creature_etb.py::CreatureEtbTests.test_rocco_only_when_cast"
+      ]
+    },
+    "Hero of Bladehold": {
+      "rules": [
+        "projects/aragorn/tests/attack_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_attack_rules.py::AttackTests.test_bladehold"
+      ]
+    },
+    "Myrel, Shield of Argive": {
+      "rules": [
+        "projects/aragorn/tests/attack_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_attack_rules.py::AttackTests.test_myrel"
+      ]
+    },
+    "Ruby, Daring Tracker": {
+      "rules": [
+        "projects/aragorn/tests/attack_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_attack_rules.py::AttackTests.test_ruby"
+      ]
+    },
+    "Aurelia, the Warleader": {
+      "rules": [
+        "projects/aragorn/tests/attack_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_attack_rules.py::AttackTests.test_aurelia"
+      ]
+    },
+    "Faramir, Steward of Gondor": {
+      "rules": [
+        "projects/aragorn/tests/attack_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_attack_rules.py::AttackTests.test_faramir_monarch"
+      ]
+    },
+    "Neheb, Dreadhorde Champion": {
+      "rules": [
+        "projects/aragorn/tests/attack_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_attack_rules.py::AttackTests.test_neheb"
+      ]
+    },
+    "Grand Arbiter Augustin IV": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_arbiter_costs"
+      ]
+    },
+    "Sylvan Primordial": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_sylvan_destroys_noncreature"
+      ]
+    },
+    "Displacer Kitten": {
+      "rules": [
+        "projects/aragorn/tests/creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_kitten_blinks_etb"
+      ]
+    },
+    "Gifts Ungiven": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_gifts_and_intuition"
+      ]
+    },
+    "Intuition": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_gifts_and_intuition"
+      ]
+    },
+    "Jeska's Will": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_jeska_both_modes"
+      ]
+    },
+    "Thassa's Oracle": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_oracle_wins_when_library_empty"
+      ]
+    },
+    "Underworld Breach": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_breach_escape_and_led"
+      ]
+    },
+    "Lion's Eye Diamond": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_breach_escape_and_led"
+      ]
+    },
+    "Humility": {
+      "rules": [
+        "projects/aragorn/tests/humility_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_humility_narset.py::StaticTests.test_humility"
+      ]
+    },
+    "Narset, Parter of Veils": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_humility_narset.py::StaticTests.test_narset_loyalty",
+        "projects/aragorn/tests/test_humility_narset.py::StaticTests.test_narset_limits_extra_draws"
+      ]
     }
   }
 }
