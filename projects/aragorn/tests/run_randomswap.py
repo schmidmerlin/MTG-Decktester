@@ -87,6 +87,12 @@ def main():
     p.add_argument('--resume-from',type=Path,help='Completed games from an interrupted identical run')
     a=p.parse_args()
     if not 1<=a.variants<=1000 or not 1<=a.games<=300: p.error('invalid sample size')
+    sys.path.insert(0,str(ROOT/'tools'))
+    from pool_readiness import check_pool
+    validation=check_pool(ROOT,board,["tools/card_rules_registry.json",
+                                          "projects/aragorn/pilot_validation.json"])
+    if not validation['ready']:
+        p.exit(2, "Pool validation failed:\n"+json.dumps(validation,indent=2)+"\n")
     a.out.mkdir(parents=True,exist_ok=False)
     prior={}
     if a.resume_from:

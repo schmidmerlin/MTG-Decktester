@@ -8,6 +8,7 @@ sys.path.insert(0,str(ROOT/'baseline_v06/engine'))
 sys.path.insert(0,str(ROOT/'tools'))
 import testboard_cards
 import run_current as common
+import common as metadata
 
 def wilson(w,n):
     if not n:return (None,None,None)
@@ -31,10 +32,16 @@ def category(n):
 
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument('run',type=Path);ap.add_argument('out',type=Path)
+    ap.add_argument('run',type=Path);ap.add_argument('out',type=Path);ap.add_argument('--pool',type=Path)
     a=ap.parse_args();a.out.mkdir(parents=True,exist_ok=True)
     sel=json.loads((a.run/'selection.json').read_text())
     board=json.loads((ROOT/'projects/aragorn/testboard.json').read_text())
+    if a.pool:
+        entries=json.loads(a.pool.read_text())['cards']
+        board=[c['name'] for c in entries]
+        for c in entries:
+            if c.get('metadata'):
+                metadata.cards[c['name']]=c['metadata']
     main=common.zones['Maindeck'];cmd=common.zones['Commander'][0]
     names=[cmd,*main,*board]
     assert len(names)==len(set(names))
@@ -132,7 +139,7 @@ def main():
     page='''<!doctype html><html lang="en"><meta charset="utf-8"><title>Aragorn random swaps</title>
 <style>html{-webkit-text-size-adjust:none;text-size-adjust:none}body{font:15px system-ui;margin:24px;color:#17202a;width:max-content;min-width:900px}table{border-collapse:collapse}td,th{padding:6px 10px;border:1px solid #bbb;white-space:nowrap}th{cursor:pointer;background:#263849;color:white;position:sticky;top:0}input,select{font:inherit;padding:6px}p{max-width:1050px}</style>
 <h1>Aragorn · Exploratory swaps</h1><p>'''+esc(totals)+'''</p>
-<p>Five cards swapped per variant, including lands. All valid games including the reference are pooled within each bracket. Drawn includes opening and extra draws. T4 is natural access by turn 4. Tutor access is separate. Played is conditional on playing the card. Rank sum requires N ≥ 20 for each metric. Coverage requires Drawn N ≥ 100 and T4 N ≥ 40. Conditional rates are descriptive. Multiple simultaneous swaps cannot isolate individual effects.</p>
+<p>Multiple cards swapped per variant according to the recorded selection. All valid games including the reference are pooled within each bracket. Drawn includes opening and extra draws. T4 is natural access by turn 4. Tutor access is separate. Played is conditional on playing the card. Rank sum requires N ≥ 20 for each metric. Coverage requires Drawn N ≥ 100 and T4 N ≥ 40. Conditional rates are descriptive. Multiple simultaneous swaps cannot isolate individual effects.</p>
 <p><a href="cards.csv">Full CSV</a> · <a href="sources.csv">Access sources</a> · <a href="summary.json">Summary and draw ordinals</a> · <a href="selection.json">Variants</a> · <a href="composition.csv">Composition</a></p>
 <label>Search <input id="q"></label> <label>Bracket <select id="b"><option>All</option><option>B3</option><option>B4</option></select></label>
 <table><thead><tr>'''+head+'''</tr></thead><tbody>'''+''.join(body)+'''</tbody></table>

@@ -23,29 +23,56 @@ for c in entries:
     base.gc.metadata.cards[c['name']]=m
     base.engine.bridge.PIPS[c['name']]=re.findall(r'\{([^}]+)\}',m.get('mana_cost') or '')
 
-def pending():
-    # The prior combined pilot was explicitly left unvalidated. New research
-    # cards have metadata only. Never infer readiness from successful casts.
-    old_pending=set(base.pending_cards())
-    return [c['name'] for c in entries if c['source']=='research' or c['name'] in old_pending]
+def validate():
+    import sys
+    sys.path.insert(0,str(ROOT/'tools'))
+    from pool_readiness import check_pool
+    return check_pool(ROOT,names,["tools/card_rules_registry.json",
+                                   "projects/aragorn/pilot_validation.json"])
+
 
 def main():
+    import subprocess, sys
+    from multiprocessing import Pool
+    from collections import Counter
     p=argparse.ArgumentParser()
     p.add_argument('--out',type=Path,required=True)
     p.add_argument('--plan-only',action='store_true')
+    p.add_argument('--workers',type=int,default=4)
     a=p.parse_args()
+    a.out=a.out.resolve()
+    if not 1<=a.workers<=32:p.error('workers must be 1–32')
     variants=list(base.sample_variants(base.engine.original_main,names,8,120,20261227))
-    if not a.plan_only:
-        p.exit(2, 'Rules require implementation and targeted validation before simulation.\\n'
-               + '\\n'.join(pending())+'\\n')
+    validation=validate() if not a.plan_only else None
+    if validation is not None and not validation['ready']:
+        p.exit(2, 'Pool validation failed. Implement and test the missing rules before running.\n'
+               + json.dumps(validation,ensure_ascii=False,indent=2)+'\n')
     a.out.mkdir(parents=True,exist_ok=False)
     counts=Counter(n for v in variants for n in v['added'])
     base.write_json(a.out/'selection.json',variants)
-    base.write_json(a.out/'run.json',dict(status='plan_only',bracket='B4',swaps=8,
-        variants=120,games_per_variant=40,games_completed=0,selection_seed=20261227,
-        gc_limits=False,land_count=sum(map(base.is_land,base.engine.original_main)),
-        pool=names,pool_sha256=base.digest(names),pending=pending(),
-        planned_inclusions=dict(counts)))
-    print('Plan only:',len(names),'candidates;',len(pending()),'require rules or validation')
+    config=dict(status='plan_only' if a.plan_only else 'running',bracket='B4',
+        swaps=8,variants=120,games_per_variant=40,games_completed=0,
+        selection_seed=20261227,gc_limits=False,
+        land_count=sum(map(base.is_land,base.engine.original_main)),pool=names,
+        pool_sha256=base.digest(names),validation=validation,
+        pool_manifest='projects/aragorn/accepted_exploratory_pool.json',
+        planned_inclusions=dict(counts))
+    base.write_json(a.out/'run.json',config)
+    if a.plan_only:
+        print('Plan only:',len(names),'candidates')
+        return
+    jobs=(("B4",v,12000+v['id']*40+j) for v in variants for j in range(40))
+    outcomes=Counter()
+    with (a.out/'games.jsonl').open('x',encoding='utf8') as f, Pool(a.workers) as workers:
+        for result in workers.imap(base.engine.task,jobs,chunksize=1):
+            outcomes[result['outcome']]+=1
+            f.write(json.dumps(result,ensure_ascii=False,separators=(',',':'))+'\n')
+    config.update(status='failed' if outcomes['error'] else 'finished',
+                  games_completed=sum(outcomes.values()),outcomes=dict(outcomes))
+    base.write_json(a.out/'run.json',config)
+    if outcomes['error']:raise SystemExit('Technical errors recorded; review before reporting.')
+    subprocess.run([sys.executable,str(Path(__file__).with_name('report_randomswap.py')),
+                    str(a.out),str(a.out/'report'),'--pool',
+                    str(ROOT/'projects/aragorn/accepted_exploratory_pool.json')],check=True,cwd=ROOT)
 
 if __name__=='__main__':main()

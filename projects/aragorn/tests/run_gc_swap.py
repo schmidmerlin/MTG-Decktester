@@ -20,7 +20,7 @@ main_deck=set(engine.original_main)
 incumbents=sorted(n for n in main_deck if n in cards and cards[n]['eligible'])
 eligible=sorted(n for n,c in cards.items() if c['eligible'])
 candidates=[n for n in eligible if n not in main_deck]
-ready=[n for n in candidates if cards[n]['pilot_ready']]
+ready=list(candidates)  # The executable registry is checked before use.
 for n in eligible:
     c=cards[n]
     metadata.cards[n]={k:v for k,v in c.items() if k not in ('eligible','exclusion','pilot_ready','permanent_fast_mana')}
@@ -40,9 +40,12 @@ def main():
     p.add_argument('--smoke',action='store_true')
     a=p.parse_args()
     if not 1<=a.games_per_slot<=300:p.error('1–300 games per slot')
-    pending=[n for n in candidates if not cards[n]["pilot_ready"]]
-    if pending:
-        p.exit(2, "Unimplemented pool cards; no games run:\n" + "\n".join(pending) + "\n")
+    sys.path.insert(0,str(ROOT/'tools'))
+    from pool_readiness import check_pool
+    validation=check_pool(ROOT,candidates,["tools/card_rules_registry.json",
+                                          "projects/aragorn/pilot_validation.json"])
+    if not validation['ready']:
+        p.exit(2, "Pool validation failed:\n"+json.dumps(validation,indent=2)+"\n")
     assert len(incumbents)<=6
     count=lambda deck:sum(n in cards and cards[n]['eligible'] for n in deck)
     fast=lambda deck:sum(n in cards and cards[n]['permanent_fast_mana'] for n in deck)

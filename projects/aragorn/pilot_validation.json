@@ -1,0 +1,4 @@
+{
+  "description": "Aragorn-specific pilot integration tests. Shared card rules belong in tools/card_rules_registry.json.",
+  "cards": {}
+}

@@ -99,9 +99,15 @@ def main():
     pool = pool_names()
     variants = list(sample_variants(engine.original_main, pool, a.swaps, a.variants, a.seed))
     pending = pending_cards()
-    # This gate is intentionally before any game or output directory creation.
-    if pending and not a.plan_only:
-        p.exit(2, "Unimplemented pool cards; no games run:\n" + "\n".join(pending) + "\n")
+    if not a.plan_only:
+        import sys
+        sys.path.insert(0,str(ROOT/'tools'))
+        from pool_readiness import check_pool
+        validation=check_pool(ROOT,pool,["tools/card_rules_registry.json",
+                                        "projects/aragorn/pilot_validation.json"])
+        if not validation['ready']:
+            p.exit(2, "Pool validation failed:\n"+json.dumps(validation,indent=2)+"\n")
+        pending=[]
     a.out.mkdir(parents=True, exist_ok=False)
     write_json(a.out/"selection.json", variants)
     write_json(a.out/"run.json", dict(
