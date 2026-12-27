@@ -1,0 +1,32 @@
+{
+  "source": "qualitative_review_b4.json",
+  "main_keep_indices": [6,10,12,14,15,19,20,22,25,29],
+  "side_priority_indices": [1,2,7,9,10,11,14,15,18,19,21,22,24,26,27,30,31,33,34,35,36,37,39,41,42,45,48,51,52,53],
+  "notes": {
+    "Myrel, Shield of Argive": "Vorerst behalten und gezielt als In testen. Eigene Züge sind geschützt; Angriffstokens skalieren mit vorhandenen Soldiers. Die mässigen WRs machen den tatsächlichen Ertrag offen.",
+    "Katilda, Dawnhart Prime": "Interessante Mana-Engine für Humans, aber alle drei WRs sind schwach. Gezielt prüfen, ob die Mana-Funktion im Pilot genutzt wird.",
+    "Displacer Kitten": "Mögliche Blink- und Mana-Synergien; niedrige T4-WR und hohe Played-WR sprechen für eine genaue Einsatzprüfung.",
+    "Neheb, Dreadhorde Champion": "Combat kann Hand und Mana erneuern. Sehr hohe Played-WR beruht auf nur 35 Einsätzen; Treffer und rote Kosten sind entscheidend.",
+    "Intruder Alarm": "Potenzielle Tap-Engine mit Human-Mana und Token-Eintritten. Gegner profitieren ebenfalls; Pilotentscheidungen und tatsächlich entstandene Schleifen prüfen.",
+    "Rocco, Cabaretti Caterer": "Tutort direkt aufs Feld; Played ist hoch bei 48 Einsätzen. Drei Farben und Zusatzmana begrenzen frühe Nutzung.",
+    "Worldly Tutor": "Günstiger Zugang zur Kreatur, aber schwache WRs in allen drei Metriken und verzögerter Zugriff. Vorläufig niedrige Priorität innerhalb des Tests.",
+    "Mana Drain": "Schwache bisherige WRs und nur 21 Einsätze. Doppelt Blau ist eine reale Hürde; der Mana-Tempo-Effekt bleibt prüfenswert.",
+    "Flare of Fortitude": "Trotz niedriger Played-WR schützt die Karte vor verschiedenen Wipes und Lebensverlust. Als Main vorerst behalten; Einsatzsituationen prüfen.",
+    "Swords to Plowshares": "Die niedrige Played- und T4-WR ist auffällig. Günstiges Exile bleibt eine wichtige Rolle; vorerst behalten.",
+    "Esper Sentinel": "Drawn ist schwach, Played weniger auffällig. Frühe Kartensteuer auf Human kann in B4 Interaktion finanzieren.",
+    "Fierce Guardianship": "Kostenlose Interaktion mit Commander bleibt wichtig, obwohl Played mittelmässig ist.",
+    "Flawless Maneuver": "Kostenloser Kreaturenschutz mit Commander; nur Zerstörung wird abgefangen. Als situative Absicherung behalten.",
+    "Gemstone Caverns": "Der Sonderfall in der Starthand wird durch aggregierte WRs nicht isoliert. Mana- und Sitzplatznutzen gezielt prüfen.",
+    "Containment Priest": "Starker Eingriff gegen bestimmte Combo- und Reanimationslinien. Im Pod gezielt prüfen, da eigene Feld-Tutoren betroffen sind.",
+    "Path to Exile": "Günstiges Exile bleibt wichtig. Gegnerischer Ramp und niedrige Played-WR sind prüfenswert.",
+    "Voice of Victory": "Human und Schutz eigener Züge passen. Die WRs zeigen bisher keinen klaren Vorteil.",
+    "Lavinia, Azorius Renegade": "Kann kostenlose Spells und teure Noncreatures begrenzen. Der Nutzen hängt vom Gegnerprofil ab.",
+    "Veil of Summer": "Hohe frühe WR, aber nur elf Einsätze. Gegen Blau und Schwarz gezielt interessant.",
+    "Seedborn Muse": "Hohe Played-WR bei 68 Einsätzen. Wert hängt von nutzbaren Aktivierungen und Instants ab.",
+    "Survival of the Fittest": "Wiederholbarer Kreaturentutor passt; T4 ist sehr niedrig. Abwurfkosten und Pilotnutzung prüfen.",
+    "Reconnaissance": "Combat-Interaktion für null Aktivierungsmana ist interessant. Played N 0 verlangt Prüfung der Erfassung.",
+    "Nature's Will": "Gute frühe WR, Played N 0. Enttappen nach Combat kann Mana freigeben; Nutzung prüfen.",
+    "Aurelia, the Warleader": "Hohe Played-WR bei nur 23 Einsätzen. Zusätzlicher Kampf ist wertvoll, sechs Mana und rote Kosten sind hoch.",
+    "Katilda, Dawnhart Prime": "Human-Mana ist zentral. Sehr niedrige Werte bei vielen Einsätzen sprechen für gezielte Prüfung der Mana-Nutzung."
+  }
+}

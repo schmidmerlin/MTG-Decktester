@@ -1,0 +1,86 @@
+card,origin,action,reason,drawn_wr,drawn_n,played_wr,played_n,t4_wr,t4_n
+Arcane Denial,Main,Test out,Breiter Counter bleibt wichtig; die niedrige Played-WR und gegnerische Karten machen den Beitrag unklar.,27.883211678832115,685,21.507760532150776,451,15.789473684210526,399
+Arcane Signet,Main,Test out,"Verlässliches Fixing, aber alle drei Werte liegen eher tief. Mana-Nutzen kann die WR nur teilweise erklären.",23.989569752281618,767,24.207492795389047,694,12.889812889812891,481
+Archivist of Oghma,Main,Test out,"Drawn und T4 unauffällig. Tutorlastigkeit entscheidet, wie oft der Human tatsächlich zieht.",25.842696629213485,712,28.000000000000004,500,17.48878923766816,446
+Bountiful Promenade,Main,Test out,Meist ungetapptes Zweifarbenland im Viererpod. Die bedingten WRs isolieren den Mana-Beitrag nicht.,26.522842639593907,788,24.528301886792452,689,16.736401673640167,478
+Breeding Pool,Main,Test out,"Schwächere Drawn- und Played-WR bei solider T4-WR. Fetchbarkeit und Farbbasis sprechen für Verbleib, Wirkung unklar.",22.03856749311295,726,21.828908554572273,678,18.216318785578746,527
+Containment Priest,Main,Keep in main,"Starker Eingriff gegen bestimmte Combo- und Reanimationslinien. Im Pod gezielt prüfen, da eigene Feld-Tutoren betroffen sind.",27.80979827089337,694,30.364372469635626,494,18.32460732984293,382
+Delighted Halfling,Main,Test out,Frühes Fixing ist wertvoll; T4 12.6 ist schwach. Interaktion oder Farbnutzung genauer prüfen.,25.57200538358008,743,25.071225071225072,702,12.616822429906541,428
+"Dennick, Pious Apprentice",Main,Test out,"Gute Played-WR, wenig unmittelbarer Druck. Graveyard-Hate hängt vom Pod ab.",27.038626609442062,699,30.916030534351147,524,18.90547263681592,402
+Erode,Main,Test out,"Günstige Interaktion, aber Played 20.3 und gegnerischer Ramp begrenzen die Sicherheit.",27.004219409282697,711,20.309477756286267,517,16.708229426433917,401
+Esper Sentinel,Main,Keep in main,"Drawn ist schwach, Played weniger auffällig. Frühe Kartensteuer auf Human kann in B4 Interaktion finanzieren.",23.497267759562842,732,26.438053097345133,904,16.94915254237288,472
+Exotic Orchard,Main,Test out,"Fixing ist nützlich, bleibt von gegnerischen Ländern abhängig. Die WRs geben keinen klaren Vorteil.",24.569460390355914,871,22.292191435768263,794,16.19718309859155,568
+Fierce Guardianship,Main,Keep in main,"Kostenlose Interaktion mit Commander bleibt wichtig, obwohl Played mittelmässig ist.",29.761904761904763,672,24.480369515011546,433,16.304347826086957,368
+Flare of Fortitude,Main,Test out,Trotz niedriger Played-WR schützt die Karte vor verschiedenen Wipes und Lebensverlust. Als Main vorerst behalten; Einsatzsituationen prüfen.,27.432216905901118,627,18.213058419243985,291,14.556962025316455,316
+Flawless Maneuver,Main,Keep in main,Kostenloser Kreaturenschutz mit Commander; nur Zerstörung wird abgefangen. Als situative Absicherung behalten.,26.81818181818182,660,28.04878048780488,246,15.343915343915343,378
+Gemstone Caverns,Main,Keep in main,Der Sonderfall in der Starthand wird durch aggregierte WRs nicht isoliert. Mana- und Sitzplatznutzen gezielt prüfen.,27.916120576671034,763,27.835051546391753,485,17.078651685393258,445
+Hallowed Fountain,Main,Test out,Fetchbares weisses und blaues Dual. Die bedingten WRs isolieren den Mana-Beitrag nicht.,24.081632653061224,735,22.22222222222222,675,16.0,500
+Heronblade Elite,Main,Test out,"Played 24.5 bei 884 Einsätzen, T4 15.8. Mana skaliert, konkreter Zusatznutzen gegenüber günstigeren Dorks bleibt unklar.",25.263157894736842,665,24.547511312217193,884,15.775401069518717,374
+Hushwood Verge,Main,Test out,"Landet ungetappt, Weiss nach passender Landentwicklung. Die bedingten WRs isolieren den Mana-Beitrag nicht.",23.627684964200476,838,21.44927536231884,690,15.891472868217054,516
+Intruder Alarm,Main,Keep in main,Potenzielle Tap-Engine mit Human-Mana und Token-Eintritten. Gegner profitieren ebenfalls; Pilotentscheidungen und tatsächlich entstandene Schleifen prüfen.,27.570093457943923,642,29.981378026070765,537,17.231638418079097,354
+"Lavinia, Azorius Renegade",Main,Keep in main,Kann kostenlose Spells und teure Noncreatures begrenzen. Der Nutzen hängt vom Gegnerprofil ab.,28.115942028985508,690,31.809145129224653,503,17.258883248730964,394
+Mentor of the Meek,Main,Test out,"Drawn und Played solide, T4 17.5; zusätzliche Mana-Kosten und Konkurrenz bei Draw-Engines begrenzen den Vorteil.",28.16,625,30.37037037037037,540,17.464788732394364,355
+Path to Exile,Main,Keep in main,Günstiges Exile bleibt wichtig. Gegnerischer Ramp und niedrige Played-WR sind prüfenswert.,29.036635006784262,737,21.657250470809792,531,16.05839416058394,411
+Sacred Foundry,Main,Test out,Played 20.1 bei stabilen Landzugängen; Fetchbarkeit und Farben begrenzen die Austauschbarkeit.,21.798365122615802,734,20.089285714285715,672,16.44359464627151,523
+Swan Song,Main,Test out,"Günstige Interaktion, aber Played 20.6 und T4 16.2. Ziele sind eingeschränkt und geben einen Bird.",25.581395348837212,731,20.64516129032258,465,16.192560175054705,457
+Swords to Plowshares,Main,Keep in main,Die niedrige Played- und T4-WR ist auffällig. Günstiges Exile bleibt eine wichtige Rolle; vorerst behalten.,26.00276625172891,723,19.50286806883365,523,13.975903614457833,415
+Temple Garden,Main,Test out,"Drawn 20.2 und Played 19.1 sind niedrig. Als Dual relevant, aber Mana-Basis und tatsächliche Farbanforderungen prüfen.",20.16949152542373,590,19.141323792486585,559,15.789473684210526,475
+"Thalia, Guardian of Thraben",Main,Test out,Eigene Noncreature-Spells werden ebenfalls teurer. T4 13.8 stützt keine klare Stärke.,25.385694249649372,713,27.73851590106007,566,13.793103448275861,406
+The Queen of Dale,Main,Test out,Alle drei Werte unauffällig bis niedrig; günstiger Human mit bedingtem Kartenvorteil.,25.0,796,26.38700947225981,739,15.463917525773196,485
+Voice of Victory,Main,Keep in main,Human und Schutz eigener Züge passen. Die WRs zeigen bisher keinen klaren Vorteil.,25.75107296137339,699,25.443786982248522,507,14.898989898989898,396
+Welcoming Vampire,Main,Test out,"Played 34.2 stützt die Draw-Rolle, T4 15.7 bleibt mässig. Benötigt kleine eintretende Kreaturen.",26.71428571428571,700,34.177215189873415,316,15.691489361702127,376
+"Yavimaya, Cradle of Growth",Main,Test out,"Grün-Fixing hilft Fetches, kostet jedoch einen farbneutralen Slot. Werte zeigen keinen klaren Mehrwert.",24.93975903614458,830,22.98507462686567,670,17.547169811320753,530
+"Aragorn and Arwen, Wed",Testboard,Priority in,"Played 48.6 bei nur 37 Einsätzen, T4 19.3. Sechs Mana und Boardaufbau begrenzen die Sicherheit.",26.732673267326735,101,48.64864864864865,37,19.298245614035086,57
+Lightning Greaves,Testboard,Priority in,"Drawn und Played gut, T4 13.6. Haste hilft früh, Shroud behindert eigene gezielte Effekte.",30.392156862745097,102,31.63265306122449,98,13.636363636363635,66
+Generous Gift,Testboard,Test in,"Drawn 31.1, aber Played 19.4 bei 62 Einsätzen. Breites Removal hilft, gibt dem Gegner jedoch einen Körper.",31.06796116504854,103,19.35483870967742,62,17.741935483870968,62
+Beast Within,Testboard,Test in,"Günstiges breites Removal, Played 23.8 bei 42 Einsätzen. Token-Nachteil und begrenztes N lassen den Vorteil offen.",26.0,100,23.809523809523807,42,13.461538461538462,52
+Chaos Warp,Testboard,Test in,"Played 14.8 bei 27 Einsätzen, Drawn 29.4. Zufälliger Ersatz und geringe Nutzung erschweren die Bewertung.",29.411764705882355,102,14.814814814814813,27,18.181818181818183,55
+Dovin's Veto,Testboard,Test in,Effizienter Counter mit engerem Zielbereich. Played N 33 und T4 12.1 liefern noch wenig Sicherheit.,26.732673267326735,101,24.242424242424242,33,12.068965517241379,58
+Flusterstorm,Testboard,Priority in,"Drawn 36.6, aber nur sechs Played und T4 21.3. Situationality verhindert ein pauschales Strong.",36.633663366336634,101,0.0,6,21.27659574468085,47
+An Offer You Can't Refuse,Testboard,Test in,"Ein Mana ist günstig, T4 18.9 ordentlich. Zwei Treasures können Combo-Gegner stark beschleunigen.",28.999999999999996,100,26.0,50,18.867924528301888,53
+Teferi's Protection,Testboard,Priority in,"Sehr breiter Schutz, aber Played N 33 und T4 13.6. Wert hängt von drohenden Wipes und Interaktion ab.",25.49019607843137,102,18.181818181818183,33,13.559322033898304,59
+Veil of Summer,Testboard,Priority in,"Hohe frühe WR, aber nur elf Einsätze. Gegen Blau und Schwarz gezielt interessant.",35.64356435643564,101,27.27272727272727,11,27.450980392156865,51
+Tamiyo's Safekeeping,Testboard,Priority in,"Played und T4 gut, aber nur Einzelzielschutz. Einsatz ist situationsabhängig.",26.732673267326735,101,30.23255813953488,43,20.754716981132077,53
+Boros Charm,Testboard,Test in,"Played 50.0 bei nur zehn Einsätzen, Drawn 21.0 und T4 12.8. Flexibel, aber Evidenz widersprüchlich.",21.0,100,50.0,10,12.76595744680851,47
+Get Lost,Testboard,Test in,"Günstig, aber Played 19.7 und T4 15.5. Zwei Maps können Gegnern Ressourcen liefern.",27.61904761904762,105,19.696969696969695,66,15.517241379310345,58
+Displacer Kitten,Testboard,Priority in,Mögliche Blink- und Mana-Synergien; niedrige T4-WR und hohe Played-WR sprechen für eine genaue Einsatzprüfung.,27.77777777777778,108,37.096774193548384,62,5.357142857142857,56
+Mana Drain,Testboard,Priority in,Schwache bisherige WRs und nur 21 Einsätze. Doppelt Blau ist eine reale Hürde; der Mana-Tempo-Effekt bleibt prüfenswert.,18.81188118811881,101,9.523809523809524,21,14.285714285714285,56
+Mystical Tutor,Testboard,Test in,"T4 17.9 und übrige Werte mittelmässig. Günstige Tutor-Flexibilität, aber Karte erst auf die Bibliothek.",26.41509433962264,106,26.31578947368421,95,17.91044776119403,67
+"Narset, Parter of Veils",Testboard,Test in,"Played 30.9 bei 68 Einsätzen, Drawn und T4 mittelmässig. Draw-Auswahl und Hate brauchen Boardschutz.",26.923076923076923,104,30.88235294117647,68,15.625,64
+Rhystic Study,Testboard,Priority in,"Drawn 21.6 und T4 14.1 sind niedrig. Langfristiger Draw kann wertvoll sein, im schnellen B4-Fenster unklar.",21.568627450980394,102,22.89156626506024,83,14.0625,64
+Jeska's Will,Testboard,Priority in,"Played 30.6 bei 72 Einsätzen, T4 13.8. Mit Commander hoher Ertrag, ohne ihn weniger flexibel.",23.364485981308412,107,30.555555555555557,72,13.846153846153847,65
+Crop Rotation,Testboard,Test in,"T4 19.4 ist gut, übrige Werte mittelmässig. Cradle-Suche kann wertvoll sein, kostet aber ein Land.",25.742574257425744,101,25.742574257425744,101,19.35483870967742,62
+Seedborn Muse,Testboard,Priority in,Hohe Played-WR bei 68 Einsätzen. Wert hängt von nutzbaren Aktivierungen und Instants ab.,31.132075471698112,106,38.23529411764706,68,17.02127659574468,47
+Survival of the Fittest,Testboard,Priority in,Wiederholbarer Kreaturentutor passt; T4 ist sehr niedrig. Abwurfkosten und Pilotnutzung prüfen.,24.752475247524753,101,22.22222222222222,90,5.263157894736842,57
+Sylvan Primordial,Testboard,Test in,"Played 34.4 bei 32 Einsätzen, Drawn 21.2. Sieben Mana und fehlende Human-Synergie begrenzen die Sicherheit.",21.153846153846153,104,34.375,32,16.923076923076923,65
+Grand Arbiter Augustin IV,Testboard,Priority in,"Played 33.3, T4 15.5. Kostensenkung für Weiss/Blau und Tax sind nützlich, der Effekt hängt vom Pod ab.",28.155339805825243,103,33.33333333333333,72,15.517241379310345,58
+Ancient Tomb,Testboard,Test in,"Drawn 23.8, Played 20.7 und T4 10.0. Farblose Beschleunigung ist im Vierfarbendeck begrenzt.",23.762376237623762,101,20.73170731707317,82,10.0,60
+Chrome Mox,Testboard,Priority in,"Drawn und Played mittelmässig, T4 15.0. Kostenloses Fixing kostet eine Handkarte.",25.961538461538463,104,26.605504587155966,109,15.0,60
+Grim Monolith,Testboard,Priority in,"Played 30.9 bei 94 Einsätzen, T4 15.1. Farblose Einmal-Beschleunigung und Enttappkosten begrenzen den Nutzen.",30.476190476190478,105,30.851063829787233,94,15.09433962264151,53
+Mana Vault,Testboard,Test in,"T4 8.6 bei 58 frühen Zugriffen, übrige Werte solide. Einmaliges farbloses Tempo ist nicht immer nutzbar.",28.999999999999996,100,27.368421052631582,95,8.620689655172415,58
+Mox Amber,Testboard,Test in,Alle Werte mittelmässig. Kostenloses Mana benötigt bereits ein legendäres Permanent in passender Farbe.,25.688073394495415,109,26.605504587155966,109,14.925373134328357,67
+Mox Diamond,Testboard,Priority in,"Drawn 20.0 und T4 13.3 sind niedrig. Kostenloses Vierfarben-Mana kostet ein Land, Handqualität entscheidend.",20.0,100,22.388059701492537,67,13.333333333333334,60
+"Katilda, Dawnhart Prime",Testboard,Priority in,Human-Mana ist zentral. Sehr niedrige Werte bei vielen Einsätzen sprechen für gezielte Prüfung der Mana-Nutzung.,14.150943396226415,106,17.11229946524064,187,12.857142857142856,70
+Hero of Precinct One,Testboard,Test in,"T4 13.0 und sonst mittelmässige WR. Human-Tokens passen, aber der Ertrag hängt von mehrfarbigen Spells ab.",25.24271844660194,103,25.925925925925924,81,12.962962962962962,54
+"Ragavan, Nimble Pilferer",Testboard,Priority in,"Drawn 31.7 und T4 19.2 sind gut, Combat-Treffer und fehlende Human-Synergie begrenzen die Verlässlichkeit.",31.683168316831683,101,29.333333333333332,75,19.230769230769234,52
+"Myrel, Shield of Argive",Testboard,Priority in,Vorerst behalten und gezielt als In testen. Eigene Züge sind geschützt; Angriffstokens skalieren mit vorhandenen Soldiers. Die mässigen WRs machen den tatsächlichen Ertrag offen.,23.0,100,22.033898305084744,59,13.559322033898304,59
+"Neheb, Dreadhorde Champion",Testboard,Priority in,Combat kann Hand und Mana erneuern. Sehr hohe Played-WR beruht auf nur 35 Einsätzen; Treffer und rote Kosten sind entscheidend.,35.64356435643564,101,65.71428571428571,35,28.333333333333332,60
+Saffi Eriksdotter,Testboard,Priority in,"Played 32.1 und T4 18.8 solide. Schutz gegen Sterben ist wertvoll, aber nicht gegen Exile.",30.097087378640776,103,32.142857142857146,84,18.75,64
+Aven Mindcensor,Testboard,Priority in,"Drawn 35.5, Played 30.0 bei 40 Einsätzen und T4 15.3. Tutor-Hate ist podabhängig.",35.51401869158878,107,30.0,40,15.254237288135593,59
+Faerie Mastermind,Testboard,Test in,"T4 20.0, Played 21.2. Flash und Draw sind nützlich, aber gegnerische zweite Karten sind nicht garantiert.",26.0,100,21.21212121212121,66,20.0,50
+"Rocco, Cabaretti Caterer",Testboard,Priority in,Tutort direkt aufs Feld; Played ist hoch bei 48 Einsätzen. Drei Farben und Zusatzmana begrenzen frühe Nutzung.,23.58490566037736,106,45.83333333333333,48,10.526315789473683,57
+General Ferrous Rokiric,Testboard,Test in,"Drawn 28.4 und Played 29.3, T4 14.0. Mehrfarbige Spells erzeugen grosse Tokens, braucht weitere Spells.",28.431372549019606,102,29.333333333333332,75,14.000000000000002,50
+"Sigarda, Font of Blessings",Testboard,Priority in,"Played 37.5 bei 40 Einsätzen, T4 11.5. Schutz und Topdeck-Humans brauchen Zeit und passende Karten.",28.999999999999996,100,37.5,40,11.538461538461538,52
+"Aurelia, the Warleader",Testboard,Priority in,"Hohe Played-WR bei nur 23 Einsätzen. Zusätzlicher Kampf ist wertvoll, sechs Mana und rote Kosten sind hoch.",33.00970873786408,103,47.82608695652174,23,16.666666666666664,48
+"Thalia, Heretic Cathar",Testboard,Test in,"Played 31.5, T4 13.8. Tempo-Stax kann stark sein, hängt aber von gegnerischer Entwicklung ab.",27.358490566037734,106,31.506849315068493,73,13.793103448275861,58
+Meddling Mage,Testboard,Test in,"Drawn 22.3, Played 25.8 und T4 16.7. Benannter Spell kann wichtig sein, setzt Wissen über den Pod voraus.",22.330097087378643,103,25.757575757575758,66,16.666666666666664,66
+Guardian of Faith,Testboard,Priority in,"Played 29.2 bei 48 Einsätzen, T4 8.1. Phasing schützt vor Exile, braucht aber einen passenden Zeitpunkt.",22.330097087378643,103,29.166666666666668,48,8.064516129032258,62
+Eternal Witness,Testboard,Test in,"Alle Werte mittelmässig. Flexible Rückholung passt, benötigt ein relevantes Friedhofsziel.",25.0,100,27.27272727272727,55,16.666666666666664,60
+Hero of Bladehold,Testboard,Test in,"Played 34.0, Drawn 24.8 und T4 15.6. Tokens helfen, aber vier Mana und Angriff sind nötig.",24.752475247524753,101,33.9622641509434,53,15.625,64
+Elvish Spirit Guide,Testboard,Priority in,"Drawn 31.7, T4 13.5. Played fehlt bei Einmal-Mana aus der Hand; Nutzungszuordnung prüfen.",31.683168316831683,101,,0,13.461538461538462,52
+Mystic Remora,Testboard,Test in,"Drawn 24.0 und Played 25.3, T4 11.7. Günstiger Draw gegen Noncreatures, abhängig vom Pod und Unterhalt.",24.0,100,25.274725274725274,91,11.666666666666666,60
+Eldritch Evolution,Testboard,Test in,"Played 31.0, Drawn 22.0 und T4 13.8. Opferkosten und Zielbedarf machen den Einsatz situational.",22.0,100,30.985915492957744,71,13.846153846153847,65
+Neoform,Testboard,Priority in,"Played 33.7 bei 83 Einsätzen, übrige Werte mittelmässig. Exakter Mana-Wert und Opfer begrenzen.",26.666666666666668,105,33.734939759036145,83,16.666666666666664,72
+Reconnaissance,Testboard,Priority in,Combat-Interaktion für null Aktivierungsmana ist interessant. Played N 0 verlangt Prüfung der Erfassung.,32.69230769230769,104,,0,16.363636363636363,55
+Nature's Will,Testboard,Priority in,"Gute frühe WR, Played N 0. Enttappen nach Combat kann Mana freigeben; Nutzung prüfen.",29.7029702970297,101,,0,25.454545454545453,55
+Silence,Testboard,Test in,"Drawn 26.2 und Played 24.7, T4 11.9. Ein-Zug-Schutz ist situativ und kann eigene Reaktionen einschränken.",26.21359223300971,103,24.731182795698924,93,11.864406779661017,59
