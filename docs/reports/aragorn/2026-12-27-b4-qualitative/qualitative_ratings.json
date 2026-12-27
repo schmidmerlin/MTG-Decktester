@@ -1,0 +1,1269 @@
+[
+  {
+    "card": "Adeline, Resplendent Cathar",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Angriff erzeugt Human-Tokens für Ramp und Anthems.",
+    "high_situationality": false
+  },
+  {
+    "card": "Arcane Denial",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Günstiger Counter ersetzt sich selbst.",
+    "high_situationality": false
+  },
+  {
+    "card": "Arcane Signet",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Zuverlässiges Vierfarben-Fixing für zwei Mana.",
+    "high_situationality": false
+  },
+  {
+    "card": "Archivist of Oghma",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Günstiger Human mit Karten gegen Tutorlastigkeit, im Pod abhängig von Suchen.",
+    "high_situationality": true
+  },
+  {
+    "card": "Arid Mesa",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet passende Duals und stabilisiert Farben.",
+    "high_situationality": false
+  },
+  {
+    "card": "Aura Shards",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Kreaturen und Tokens liefern wiederholtes Artefakt- und Enchantment-Removal.",
+    "high_situationality": false
+  },
+  {
+    "card": "Avacyn's Pilgrim",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Ein-Mana-Human beschleunigt und fixt Weiss.",
+    "high_situationality": false
+  },
+  {
+    "card": "Beast Whisperer",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Kreaturenlastige Liste nutzt wiederholten Kartennachschub.",
+    "high_situationality": false
+  },
+  {
+    "card": "Beregond of the Guard",
+    "origin": "Main",
+    "tag": "Weak",
+    "reason": "Vier Mana für einen temporären Human-Buff ohne eigenen Token oder Kartenvorteil.",
+    "high_situationality": false
+  },
+  {
+    "card": "Birds of Paradise",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Ein-Mana-Fixing in alle vier Farben.",
+    "high_situationality": false
+  },
+  {
+    "card": "Bloodstained Mire",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet Mountain-Duals in den relevanten Farben.",
+    "high_situationality": false
+  },
+  {
+    "card": "Bloom Tender",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Mehrfarbige Permanents ermöglichen starken Manaertrag.",
+    "high_situationality": false
+  },
+  {
+    "card": "Boromir, Warden of the Tower",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Schutz und Antwort auf kostenlose Spells auf einem Human.",
+    "high_situationality": false
+  },
+  {
+    "card": "Boseiju, Who Endures",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Grünes Land mit flexibel einsetzbarem Removal.",
+    "high_situationality": false
+  },
+  {
+    "card": "Bountiful Promenade",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Meist ungetapptes Zweifarbenland im Viererpod.",
+    "high_situationality": false
+  },
+  {
+    "card": "Breeding Pool",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetchbares grünes und blaues Dual.",
+    "high_situationality": false
+  },
+  {
+    "card": "Captain Sisay",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Starker legendärer Tutor, vier Mana und Tap-Verzögerung.",
+    "high_situationality": false
+  },
+  {
+    "card": "Chulane, Teller of Tales",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Kreaturen liefern Karten und Länder, mit Rücknahmeoption.",
+    "high_situationality": false
+  },
+  {
+    "card": "City of Brass",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Ungetapptes Vierfarben-Fixing gegen Lebenspunkte.",
+    "high_situationality": false
+  },
+  {
+    "card": "Command Tower",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Verlässliches ungetapptes Vierfarben-Fixing.",
+    "high_situationality": false
+  },
+  {
+    "card": "Containment Priest",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Stoppt Reanimation und manche Combo-Linien, kann eigene Zugänge stören.",
+    "high_situationality": true
+  },
+  {
+    "card": "Delighted Halfling",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Frühes Ramp mit sicherem Mana für legendäre Spells.",
+    "high_situationality": false
+  },
+  {
+    "card": "Dennick, Pious Apprentice",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Human mit Lebensgewinn und späterer Disturb-Option, wenig unmittelbarer Druck.",
+    "high_situationality": false
+  },
+  {
+    "card": "Drannith Magistrate",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Günstiger Human mit breiter Einschränkung gegnerischer Casts.",
+    "high_situationality": false
+  },
+  {
+    "card": "Eladamri's Call",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Flexibler Instant-Tutor für die passende Kreaturenrolle.",
+    "high_situationality": false
+  },
+  {
+    "card": "Elvish Mystic",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Ein-Mana-Ramp legt früh Tempo vor.",
+    "high_situationality": false
+  },
+  {
+    "card": "Enduring Vitality",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Macht Kreaturen zu Manaquellen und bleibt nach Kreaturenverlust als Enchantment.",
+    "high_situationality": false
+  },
+  {
+    "card": "Erode",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Sehr günstiges Removal, kann gegnerischen Ramp geben.",
+    "high_situationality": false
+  },
+  {
+    "card": "Esper Sentinel",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Früher Human mit wiederkehrendem Kartendruck.",
+    "high_situationality": false
+  },
+  {
+    "card": "Exotic Orchard",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Meist gutes Fixing im mehrfarbigen Viererpod.",
+    "high_situationality": false
+  },
+  {
+    "card": "Fierce Guardianship",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Kostenloser Noncreature-Counter bei kontrolliertem Commander.",
+    "high_situationality": false
+  },
+  {
+    "card": "Flare of Fortitude",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Schützt auch vor vielen nicht zielenden Effekten und ermöglicht kostenlose Interaktion gegen Kreaturenopfer.",
+    "high_situationality": false
+  },
+  {
+    "card": "Flawless Maneuver",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Kostenlose Board-Absicherung mit Commander.",
+    "high_situationality": false
+  },
+  {
+    "card": "Flooded Strand",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetchbarkeit und blaue oder weisse Duals helfen beim Fixing.",
+    "high_situationality": false
+  },
+  {
+    "card": "Forest",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Verlässliches ungetapptes Grün und Fetch-Ziel.",
+    "high_situationality": false
+  },
+  {
+    "card": "Forth Eorlingas!",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Haste-Tokens und Monarch liefern Druck und Karten.",
+    "high_situationality": false
+  },
+  {
+    "card": "Fyndhorn Elves",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Ein-Mana-Ramp für die frühe Entwicklung.",
+    "high_situationality": false
+  },
+  {
+    "card": "Gaea's Cradle",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Kreaturenboard skaliert zu sehr viel grünem Mana.",
+    "high_situationality": false
+  },
+  {
+    "card": "Galadriel, Light of Valinor",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Alliance nutzt Tokens und liefert Karten, Mana oder Counter.",
+    "high_situationality": false
+  },
+  {
+    "card": "Gemstone Caverns",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Sehr stark in der passenden Starthand, sonst farblos.",
+    "high_situationality": true
+  },
+  {
+    "card": "Grand Abolisher",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Schützt eigene Züge und Combo-Fenster auf einem Human.",
+    "high_situationality": false
+  },
+  {
+    "card": "Green Sun's Zenith",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Flexibler Kreaturentutor aufs Feld, auch früh nutzbar.",
+    "high_situationality": false
+  },
+  {
+    "card": "Greymond, Avacyn's Stalwart",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Human-Buff mit guter Skalierung, aber vier Mana und Boardbedarf.",
+    "high_situationality": false
+  },
+  {
+    "card": "Hallowed Fountain",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetchbares weisses und blaues Dual.",
+    "high_situationality": false
+  },
+  {
+    "card": "Henneth Annûn",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Fixing hängt von vorhandenen Ländern ab.",
+    "high_situationality": false
+  },
+  {
+    "card": "Heronblade Elite",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Human-Dichte steigert den wiederholten Manaertrag.",
+    "high_situationality": false
+  },
+  {
+    "card": "Horn of Gondor",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Human-Tokens durch aktiv genutzte Farben des Decks.",
+    "high_situationality": false
+  },
+  {
+    "card": "Hushwood Verge",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Landet ungetappt, Weiss nach passender Landentwicklung.",
+    "high_situationality": false
+  },
+  {
+    "card": "Inga and Esika",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Kreaturen-Ramp und Vigilance sind stark, fünf Mana und Draw-Bedingung bremsen.",
+    "high_situationality": false
+  },
+  {
+    "card": "Intruder Alarm",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Hohe Combo-Synergie mit Tap-Kreaturen, verhindert normales Enttappen und hilft Gegnern.",
+    "high_situationality": true
+  },
+  {
+    "card": "Island",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Ungetapptes blaues Land.",
+    "high_situationality": false
+  },
+  {
+    "card": "Jetmir, Nexus of Revels",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Human- und Token-Board erhält starke offensive Abschlussfähigkeit.",
+    "high_situationality": false
+  },
+  {
+    "card": "Kinnan, Bonder Prodigy",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Ramp-Verstärkung und Mana-Sink auf günstiger Kreatur.",
+    "high_situationality": false
+  },
+  {
+    "card": "Kutzil, Malamet Exemplar",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Schützt eigene Züge und belohnt verstärkte Angreifer mit Karten.",
+    "high_situationality": false
+  },
+  {
+    "card": "Kyler, Sigardian Emissary",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Human-Skalierung ist gut, verlangt Aufbau vor dem Ertrag.",
+    "high_situationality": false
+  },
+  {
+    "card": "Lavinia, Azorius Renegade",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Stax gegen Nichtkreaturen und Gratis-Spells, Nutzen hängt vom Gegner ab.",
+    "high_situationality": true
+  },
+  {
+    "card": "Llanowar Elves",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Ein-Mana-Ramp für frühe Entwicklung.",
+    "high_situationality": false
+  },
+  {
+    "card": "Mana Confluence",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Flexibles ungetapptes Fixing gegen Lebenspunkte.",
+    "high_situationality": false
+  },
+  {
+    "card": "Marsh Flats",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet relevante Plains-Duals.",
+    "high_situationality": false
+  },
+  {
+    "card": "Mass Appeal",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Human-Dichte ermöglicht günstigen Kartennachschub.",
+    "high_situationality": false
+  },
+  {
+    "card": "Mentor of the Meek",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Zusätzlicher Kartennachschub, benötigt kleine Kreaturen und Mana.",
+    "high_situationality": false
+  },
+  {
+    "card": "Misty Rainforest",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet grüne und blaue Duals.",
+    "high_situationality": false
+  },
+  {
+    "card": "Mother of Runes",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Günstiger Human schützt wiederholt wichtige Kreaturen.",
+    "high_situationality": false
+  },
+  {
+    "card": "Mountain",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Verlässliches ungetapptes Rot und Fetch-Ziel.",
+    "high_situationality": false
+  },
+  {
+    "card": "Noble Hierarch",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Ein-Mana-Fixing auf Human, Exalted hilft Einzelangriffen.",
+    "high_situationality": false
+  },
+  {
+    "card": "Otawara, Soaring City",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Blaues Land mit flexibler Channel-Antwort.",
+    "high_situationality": false
+  },
+  {
+    "card": "Overwhelming Stampede",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Wandelt vorhandenes Board in einen direkten Combat-Finisher.",
+    "high_situationality": false
+  },
+  {
+    "card": "Paladin Danse, Steel Maverick",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Human- und Artefaktschutz ist nützlich, kostet zum Einsatz die Kreatur.",
+    "high_situationality": false
+  },
+  {
+    "card": "Path to Exile",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Günstiges Exile-Removal gegen Kreaturen.",
+    "high_situationality": false
+  },
+  {
+    "card": "Paths of the Dead",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Human-Fixing und Schutz gegen Counter für Kreaturenspells.",
+    "high_situationality": false
+  },
+  {
+    "card": "Plains",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Verlässliches Weiss und Fetch-Ziel.",
+    "high_situationality": false
+  },
+  {
+    "card": "Plaza of Heroes",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fixing für Legends und Schutz für den Commander.",
+    "high_situationality": false
+  },
+  {
+    "card": "Professional Face-Breaker",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Combat erzeugt Mana oder Karten auf einem Human.",
+    "high_situationality": false
+  },
+  {
+    "card": "Ranger-Captain of Eos",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Tutort frühe Mana- oder Schutzkreaturen und bietet Interaktion.",
+    "high_situationality": false
+  },
+  {
+    "card": "Recruiter of the Guard",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Flexibler Human-Tutor für wichtige kleinere Kreaturen.",
+    "high_situationality": false
+  },
+  {
+    "card": "Rejuvenating Springs",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Im Viererpod meist ungetapptes grün-blaues Fixing.",
+    "high_situationality": false
+  },
+  {
+    "card": "Roaming Throne",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Verdoppelt viele ausgelöste Human- und Commander-Fähigkeiten.",
+    "high_situationality": false
+  },
+  {
+    "card": "Sacred Foundry",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetchbares rotes und weisses Dual.",
+    "high_situationality": false
+  },
+  {
+    "card": "Samut, Hazoret's Champion",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Haste beschleunigt Mana-Humans und Combat.",
+    "high_situationality": false
+  },
+  {
+    "card": "Scalding Tarn",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet blaue und rote Duals.",
+    "high_situationality": false
+  },
+  {
+    "card": "Sea of Clouds",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Meist ungetapptes blau-weisses Fixing.",
+    "high_situationality": false
+  },
+  {
+    "card": "Selvala, Heart of the Wilds",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Kreaturen liefern flexibles Mana und können Karten nachziehen.",
+    "high_situationality": false
+  },
+  {
+    "card": "Sink into Stupor",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Frühe Interaktion oder blaues Land als Flexslot.",
+    "high_situationality": false
+  },
+  {
+    "card": "Sol Ring",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Sehr effiziente frühe Beschleunigung.",
+    "high_situationality": false
+  },
+  {
+    "card": "Spectator Seating",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Meist ungetapptes rot-weisses Fixing.",
+    "high_situationality": false
+  },
+  {
+    "card": "Stomping Ground",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetchbares rot-grünes Dual.",
+    "high_situationality": false
+  },
+  {
+    "card": "Swan Song",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Günstiger Counter gegen wichtige Noncreature-Spells.",
+    "high_situationality": false
+  },
+  {
+    "card": "Swords to Plowshares",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Günstiges Exile-Removal ohne gegnerisches Ramp.",
+    "high_situationality": false
+  },
+  {
+    "card": "Temple Garden",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetchbares grün-weisses Dual.",
+    "high_situationality": false
+  },
+  {
+    "card": "Thalia, Guardian of Thraben",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Früher Human-Stax, beste Wirkung gegen spelllastige Gegner, trifft eigene Spells.",
+    "high_situationality": false
+  },
+  {
+    "card": "The One Ring",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Wiederholter Kartennachschub und Zeitgewinn beim Ausspielen.",
+    "high_situationality": false
+  },
+  {
+    "card": "The Queen of Dale",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Günstiger Human liefert im Viererpod wiederholt Kartenauswahl und Human-Tokens.",
+    "high_situationality": false
+  },
+  {
+    "card": "Torens, Fist of the Angels",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Kreaturenspells erzeugen Humans und tragen den Boardaufbau.",
+    "high_situationality": false
+  },
+  {
+    "card": "Voice of Victory",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Schützt eigene Züge und erzeugt angreifende Tokens.",
+    "high_situationality": false
+  },
+  {
+    "card": "Welcoming Vampire",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Häufige kleine Kreaturen ermöglichen wiederholten Kartennachschub.",
+    "high_situationality": false
+  },
+  {
+    "card": "Windswept Heath",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet grüne und weisse Duals.",
+    "high_situationality": false
+  },
+  {
+    "card": "Witch Enchanter",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Land-Flexibilität und Removal auf einer Kreatur.",
+    "high_situationality": false
+  },
+  {
+    "card": "Wooded Foothills",
+    "origin": "Main",
+    "tag": "Strong",
+    "reason": "Fetch findet grüne und rote Duals.",
+    "high_situationality": false
+  },
+  {
+    "card": "Yavimaya, Cradle of Growth",
+    "origin": "Main",
+    "tag": "Uncertain",
+    "reason": "Verbessert Grün-Fixing, kostet einen Slot ohne direkten Vierfarben-Zugang.",
+    "high_situationality": false
+  },
+  {
+    "card": "Aragorn and Arwen, Wed",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Human-Tokens und Wachstumszähler passen, sechs Mana ist spät.",
+    "high_situationality": false
+  },
+  {
+    "card": "Skullclamp",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Viele 1/1-Tokens und Mana-Humans können günstig in Karten umgewandelt werden.",
+    "high_situationality": false
+  },
+  {
+    "card": "Lightning Greaves",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Haste hilft Mana-Humans sofort, Shroud behindert eigene gezielte Effekte.",
+    "high_situationality": false
+  },
+  {
+    "card": "Éowyn, Shieldmaiden",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Human-Synergie liefert Haste-Tokens und später Karten.",
+    "high_situationality": false
+  },
+  {
+    "card": "King T'Challa",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Wiederholtes Ziehen bei zweiten Karten verschiedener Spieler, Human mit optionaler Transformation.",
+    "high_situationality": false
+  },
+  {
+    "card": "March of Otherworldly Light",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Flexibles Exile-Removal, teurer gegen grosse Ziele oder Kartenverlust für Tempo.",
+    "high_situationality": false
+  },
+  {
+    "card": "Generous Gift",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Breites Instant-Removal, der 3/3-Token ist meist tragbar.",
+    "high_situationality": false
+  },
+  {
+    "card": "Beast Within",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Breites Instant-Removal in Grün, mit 3/3-Token als Nachteil.",
+    "high_situationality": false
+  },
+  {
+    "card": "Chaos Warp",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Trifft fast jedes Permanent, Zufallsergebnis kann Gegner stärken.",
+    "high_situationality": false
+  },
+  {
+    "card": "Resculpt",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Exile für Artefakt oder Kreatur, 4/4-Ersatz begrenzt Tempo gegen kleine Ziele.",
+    "high_situationality": false
+  },
+  {
+    "card": "Dovin's Veto",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Sehr effiziente Absicherung wichtiger Noncreature-Spells.",
+    "high_situationality": false
+  },
+  {
+    "card": "Flusterstorm",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Stark gegen Counter und Spell-Ketten, trifft keine Permanents.",
+    "high_situationality": true
+  },
+  {
+    "card": "An Offer You Can't Refuse",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Ein Mana ist effizient, zwei gegnerische Treasures können entscheidend sein.",
+    "high_situationality": true
+  },
+  {
+    "card": "Teferi's Protection",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Breiter Schutz vor vielen Wipes und zielenden Effekten.",
+    "high_situationality": false
+  },
+  {
+    "card": "Heroic Intervention",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Günstiger Schutz des gesamten Boards vor Zerstörung und gezielten Effekten.",
+    "high_situationality": false
+  },
+  {
+    "card": "Veil of Summer",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Sehr effizient gegen Blau und Schwarz, in anderen Situationen begrenzt.",
+    "high_situationality": true
+  },
+  {
+    "card": "Tamiyo's Safekeeping",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Günstiger Schutz eines Permanents, wenig gegen Boardwipes.",
+    "high_situationality": false
+  },
+  {
+    "card": "Boros Charm",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Boardschutz und Double Strike flexibel, Rot-Weiss offen halten ist nötig.",
+    "high_situationality": false
+  },
+  {
+    "card": "Get Lost",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Günstiges Removal mit zwei Maps für den Gegner.",
+    "high_situationality": false
+  },
+  {
+    "card": "Enlightened Tutor",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Günstiger Tutor für zentrale Artefakte und Enchantments, Karte landet oben.",
+    "high_situationality": false
+  },
+  {
+    "card": "Farewell",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Exiliert breite Permanents, kostet sechs Mana und räumt eigenes Board ab.",
+    "high_situationality": false
+  },
+  {
+    "card": "Smothering Tithe",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Wiederholtes Mana durch gegnerische Draws finanziert teure Züge.",
+    "high_situationality": false
+  },
+  {
+    "card": "Cyclonic Rift",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Flexibles Tempo-Removal mit starkem späterem Overload.",
+    "high_situationality": false
+  },
+  {
+    "card": "Displacer Kitten",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Starke Blink-Synergien mit ETBs und Spells, benötigt weitere wertvolle Ziele.",
+    "high_situationality": false
+  },
+  {
+    "card": "Force of Will",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Kostenloser universeller Counter gegen kritische Spells bei blauer Karte.",
+    "high_situationality": false
+  },
+  {
+    "card": "Mana Drain",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Counter mit möglichem Mana-Tempo, braucht zwei blaue Mana.",
+    "high_situationality": false
+  },
+  {
+    "card": "Mystical Tutor",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Günstiger Tutor für gezielte Interaktion und Finisher, verzögerter Zugriff.",
+    "high_situationality": false
+  },
+  {
+    "card": "Narset, Parter of Veils",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Draw-Auswahl und gegnerische Einschränkung, braucht Schutz und Noncreature-Treffer.",
+    "high_situationality": false
+  },
+  {
+    "card": "Rhystic Study",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Wiederholte günstige Kartenquelle in einem aktiven Viererpod.",
+    "high_situationality": false
+  },
+  {
+    "card": "Gamble",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Günstiger universeller Tutor mit zufälligem Abwurf und zusätzlichem Kartenverlust.",
+    "high_situationality": false
+  },
+  {
+    "card": "Jeska's Will",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Liefert Tempo und Karten, besonders stark mit liegendem Commander.",
+    "high_situationality": false
+  },
+  {
+    "card": "Crop Rotation",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Findet situativ Cradle oder Fixing, kostet allerdings ein Land.",
+    "high_situationality": true
+  },
+  {
+    "card": "Natural Order",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Frühe starke Kreaturentutor-Linie, braucht grünes Opfer und gutes Ziel.",
+    "high_situationality": true
+  },
+  {
+    "card": "Seedborn Muse",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Enttappt Mana in gegnerischen Zügen, hoher Preis ohne passende Aktivierungen.",
+    "high_situationality": false
+  },
+  {
+    "card": "Survival of the Fittest",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Wiederholbarer Kreaturentutor mit hoher Zielauswahl, braucht Kreaturen auf der Hand.",
+    "high_situationality": false
+  },
+  {
+    "card": "Sylvan Primordial",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Starker ETB gegen mehrere Gegner, sieben Mana und kein Human.",
+    "high_situationality": false
+  },
+  {
+    "card": "Worldly Tutor",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Günstiger flexibler Kreaturentutor, Karte kommt auf die Bibliothek.",
+    "high_situationality": true
+  },
+  {
+    "card": "Grand Arbiter Augustin IV",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Human reduziert weisse und blaue Spells und verteuert gegnerische Spells.",
+    "high_situationality": true
+  },
+  {
+    "card": "Ancient Tomb",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Starkes frühes Mana, Farbanforderungen eines Vierfarbendecks begrenzen Nutzen.",
+    "high_situationality": false
+  },
+  {
+    "card": "Chrome Mox",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Kostenloses farbiges Mana gegen eine Karte, hoher Tempo-Gewinn.",
+    "high_situationality": false
+  },
+  {
+    "card": "Grim Monolith",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Drei farblose Mana mit Enttappkosten, hilft bei farbintensiven Spells weniger.",
+    "high_situationality": false
+  },
+  {
+    "card": "Mana Vault",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Früher Mana-Schub, wenig dauerhafte Farben und Enttappkosten.",
+    "high_situationality": false
+  },
+  {
+    "card": "Mox Amber",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Kostenloses Mana erst mit legendärem Permanent in passender Farbe.",
+    "high_situationality": false
+  },
+  {
+    "card": "Mox Diamond",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Kostenloses Vierfarben-Fixing bei ausreichender Landhand.",
+    "high_situationality": false
+  },
+  {
+    "card": "Katilda, Dawnhart Prime",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Macht Humans zu Manaquellen und bietet später Boardwachstum.",
+    "high_situationality": false
+  },
+  {
+    "card": "Faeburrow Elder",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Vigilance-Mana skaliert mit der Farbvielfalt des Decks.",
+    "high_situationality": false
+  },
+  {
+    "card": "Hero of Precinct One",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Günstiger Human erzeugt durch mehrfarbige Spells zusätzliche Humans.",
+    "high_situationality": false
+  },
+  {
+    "card": "Imperial Recruiter",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Kreaturentutor auf einer Kreatur mit vielen passenden Zielen.",
+    "high_situationality": false
+  },
+  {
+    "card": "Spellseeker",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Tutor für Interaktion oder Utility auf einem Human.",
+    "high_situationality": false
+  },
+  {
+    "card": "Ragavan, Nimble Pilferer",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Günstiges Tempo bei erfolgreichem Angriff, wenig Human-Synergie und blockierbar.",
+    "high_situationality": false
+  },
+  {
+    "card": "Loran of the Third Path",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Human mit Removal und optionalem Kartentausch.",
+    "high_situationality": false
+  },
+  {
+    "card": "Delney, Streetwise Lookout",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Verstärkt Trigger kleiner Kreaturen und erleichtert deren Angriffe.",
+    "high_situationality": false
+  },
+  {
+    "card": "Myrel, Shield of Argive",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Schützt eigene Züge und produziert skalierende Tokens.",
+    "high_situationality": false
+  },
+  {
+    "card": "Faramir, Steward of Gondor",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Human mit Monarch und Tokens, braucht teure Legends und Boardkontrolle.",
+    "high_situationality": false
+  },
+  {
+    "card": "Neheb, Dreadhorde Champion",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Combat-abhängige Handfilterung und rotes Mana, vier Mana und Trefferrisiko.",
+    "high_situationality": true
+  },
+  {
+    "card": "Saffi Eriksdotter",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Günstiger Human schützt vor Graveyard-Verlusten durch Sterben, hilft nur mit passenden Zielen.",
+    "high_situationality": true
+  },
+  {
+    "card": "Aven Mindcensor",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Flash-Flyer stört Tutor-Pods, geringer Eigenwert ohne Suchaktionen.",
+    "high_situationality": true
+  },
+  {
+    "card": "Faerie Mastermind",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Günstige Draw-Chance und Flash, Auslöser hängen von gegnerischem Draw ab.",
+    "high_situationality": false
+  },
+  {
+    "card": "Rocco, Cabaretti Caterer",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Flexibler Kreaturentutor aufs Feld, benötigt viel farbiges Mana.",
+    "high_situationality": false
+  },
+  {
+    "card": "General Ferrous Rokiric",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Mehrfarbige Spells erzeugen grosse Artefaktkreaturen, ergänzt Combat-Plan.",
+    "high_situationality": false
+  },
+  {
+    "card": "Sigarda, Font of Blessings",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Schützt andere Permanents und ermöglicht Human-Spells vom Deck.",
+    "high_situationality": false
+  },
+  {
+    "card": "Aurelia, the Warleader",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Zusätzlicher Kampf ist stark, sechs Mana und rote Farbanforderungen sind hoch.",
+    "high_situationality": false
+  },
+  {
+    "card": "Éowyn, Fearless Knight",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Haste und Removal auf Human, Exile benötigt ein stärkeres Ziel als Éowyn.",
+    "high_situationality": false
+  },
+  {
+    "card": "Thalia, Heretic Cathar",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Human mit Stax gegen Kreaturen und Nonbasic-Länder, Nutzen ist metabhängig.",
+    "high_situationality": true
+  },
+  {
+    "card": "Meddling Mage",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Human stoppt einen benannten Spell, benötigt Wissen über gegnerische Pläne.",
+    "high_situationality": true
+  },
+  {
+    "card": "Guardian of Faith",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Flash schützt andere Kreaturen auch vor Exile und ermöglicht Wiederaufbau.",
+    "high_situationality": false
+  },
+  {
+    "card": "Dauntless Bodyguard",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Günstiger Human bietet Schutz und kann mit Ramp weiterverwendet werden.",
+    "high_situationality": false
+  },
+  {
+    "card": "Eternal Witness",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Human holt beliebige Karte aus dem Friedhof zurück.",
+    "high_situationality": false
+  },
+  {
+    "card": "Ledger Shredder",
+    "origin": "Testboard",
+    "tag": "Weak",
+    "reason": "Filtert ohne zusätzlichen Kartenvorteil und trägt wenig zum Human-Plan bei.",
+    "high_situationality": false
+  },
+  {
+    "card": "Toski, Bearer of Secrets",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Unzerstörbarer Combat-Draw belohnt viele Angreifer.",
+    "high_situationality": false
+  },
+  {
+    "card": "Ohran Frostfang",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Deathtouch und Combat-Draw sind stark, fünf Mana und kein Human.",
+    "high_situationality": false
+  },
+  {
+    "card": "Hero of Bladehold",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Human mit wiederkehrenden angreifenden Tokens und Battle Cry.",
+    "high_situationality": false
+  },
+  {
+    "card": "Elvish Spirit Guide",
+    "origin": "Testboard",
+    "tag": "Weak",
+    "reason": "Einmaliges grünes Mana kostet eine Karte und liefert keinen bleibenden Boardbeitrag.",
+    "high_situationality": false
+  },
+  {
+    "card": "Ruby, Daring Tracker",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Haste-Human liefert sofort zwei relevante Manafarben.",
+    "high_situationality": false
+  },
+  {
+    "card": "Mystic Remora",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Sehr günstiger Kartennachschub gegen häufige Noncreature-Spells, mit steigenden Kosten.",
+    "high_situationality": false
+  },
+  {
+    "card": "Finale of Devastation",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Kreaturentutor und skalierender Combat-Finisher in einer Karte.",
+    "high_situationality": false
+  },
+  {
+    "card": "Eldritch Evolution",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Flexibler Kreaturentutor aufs Feld, benötigt Opfer und drei Mana.",
+    "high_situationality": true
+  },
+  {
+    "card": "Neoform",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Günstiger Kreaturentutor aufs Feld, Opfer und exakter Mana-Wert schränken ein.",
+    "high_situationality": true
+  },
+  {
+    "card": "Reconnaissance",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Günstiges Enchantment erlaubt kostenloses Herausnehmen und Enttappen von Angreifern.",
+    "high_situationality": false
+  },
+  {
+    "card": "Nature's Will",
+    "origin": "Testboard",
+    "tag": "Uncertain",
+    "reason": "Mana-Rückgewinn und gegnerische Tap-Tempo nach Combat, braucht Treffer und vier Mana.",
+    "high_situationality": true
+  },
+  {
+    "card": "Chord of Calling",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Instant-Tutor direkt aufs Feld, Tokens können die Kosten mittragen.",
+    "high_situationality": false
+  },
+  {
+    "card": "Silence",
+    "origin": "Testboard",
+    "tag": "Strong",
+    "reason": "Ein Mana sichert einen kritischen Zug, schützt die eigene Entwicklung vor Interaktion.",
+    "high_situationality": false
+  }
+]

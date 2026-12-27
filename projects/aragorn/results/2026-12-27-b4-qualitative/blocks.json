@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 0,
+    "games": 16,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 1,
+    "games": 16,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 2,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 3,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 4,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 5,
+    "games": 16,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 6,
+    "games": 16,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 7,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 8,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 9,
+    "games": 12,
+    "mean_drawn": 3.5,
+    "cap_hit": false
+  },
+  {
+    "id": 10,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 11,
+    "games": 8,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 12,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 13,
+    "games": 16,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 14,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 15,
+    "games": 8,
+    "mean_drawn": 3.5,
+    "cap_hit": false
+  },
+  {
+    "id": 16,
+    "games": 16,
+    "mean_drawn": 3.3,
+    "cap_hit": false
+  },
+  {
+    "id": 17,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 18,
+    "games": 16,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 19,
+    "games": 8,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 20,
+    "games": 16,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 21,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 22,
+    "games": 12,
+    "mean_drawn": 3.0,
+    "cap_hit": false
+  },
+  {
+    "id": 23,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 24,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 25,
+    "games": 16,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 26,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 27,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 28,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 29,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 30,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 31,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 32,
+    "games": 16,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 33,
+    "games": 8,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 34,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 35,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 36,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 37,
+    "games": 8,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 38,
+    "games": 20,
+    "mean_drawn": 2.8,
+    "cap_hit": false
+  },
+  {
+    "id": 39,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 40,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 41,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 42,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 43,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 44,
+    "games": 12,
+    "mean_drawn": 3.0,
+    "cap_hit": false
+  },
+  {
+    "id": 45,
+    "games": 12,
+    "mean_drawn": 3.8,
+    "cap_hit": false
+  },
+  {
+    "id": 46,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 47,
+    "games": 8,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 48,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 49,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 50,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 51,
+    "games": 16,
+    "mean_drawn": 3.4,
+    "cap_hit": false
+  },
+  {
+    "id": 52,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 53,
+    "games": 16,
+    "mean_drawn": 3.0,
+    "cap_hit": false
+  },
+  {
+    "id": 54,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 55,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 56,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 57,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 58,
+    "games": 16,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 59,
+    "games": 16,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 60,
+    "games": 16,
+    "mean_drawn": 3.1,
+    "cap_hit": false
+  },
+  {
+    "id": 61,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 62,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 63,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 64,
+    "games": 16,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 65,
+    "games": 12,
+    "mean_drawn": 2.9,
+    "cap_hit": false
+  },
+  {
+    "id": 66,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 67,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 68,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 69,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 70,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 71,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 72,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 73,
+    "games": 12,
+    "mean_drawn": 3.2,
+    "cap_hit": false
+  },
+  {
+    "id": 74,
+    "games": 16,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 75,
+    "games": 16,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 76,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 77,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 78,
+    "games": 12,
+    "mean_drawn": 2.9,
+    "cap_hit": false
+  },
+  {
+    "id": 79,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 80,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 81,
+    "games": 16,
+    "mean_drawn": 2.9,
+    "cap_hit": false
+  },
+  {
+    "id": 82,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 83,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 84,
+    "games": 12,
+    "mean_drawn": 2.8,
+    "cap_hit": false
+  },
+  {
+    "id": 85,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 86,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 87,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 88,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 89,
+    "games": 8,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 90,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 91,
+    "games": 12,
+    "mean_drawn": 3.0,
+    "cap_hit": false
+  },
+  {
+    "id": 92,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 93,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 94,
+    "games": 8,
+    "mean_drawn": 2.8,
+    "cap_hit": false
+  },
+  {
+    "id": 95,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 96,
+    "games": 8,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 97,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 98,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 99,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 100,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 101,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 102,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 103,
+    "games": 20,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 104,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 105,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 106,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 107,
+    "games": 12,
+    "mean_drawn": 3.0,
+    "cap_hit": false
+  },
+  {
+    "id": 108,
+    "games": 16,
+    "mean_drawn": 3.0,
+    "cap_hit": false
+  },
+  {
+    "id": 109,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 110,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 111,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 112,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 113,
+    "games": 16,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 114,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 115,
+    "games": 12,
+    "mean_drawn": 2.8,
+    "cap_hit": false
+  },
+  {
+    "id": 116,
+    "games": 8,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 117,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 118,
+    "games": 8,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 119,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 120,
+    "games": 8,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 121,
+    "games": 16,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 122,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 123,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 124,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 125,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 126,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 127,
+    "games": 16,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 128,
+    "games": 16,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 129,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 130,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 131,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 132,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 133,
+    "games": 16,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 134,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 135,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 136,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 137,
+    "games": 12,
+    "mean_drawn": 2.8,
+    "cap_hit": false
+  },
+  {
+    "id": 138,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 139,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 140,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 141,
+    "games": 20,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 142,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 143,
+    "games": 8,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 144,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 145,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 146,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 147,
+    "games": 16,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 148,
+    "games": 16,
+    "mean_drawn": 3.5,
+    "cap_hit": false
+  },
+  {
+    "id": 149,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 150,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 151,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 152,
+    "games": 16,
+    "mean_drawn": 2.9,
+    "cap_hit": false
+  },
+  {
+    "id": 153,
+    "games": 16,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 154,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 155,
+    "games": 8,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 156,
+    "games": 8,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 157,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 158,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 159,
+    "games": 16,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 160,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 161,
+    "games": 16,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 162,
+    "games": 16,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 163,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 164,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 165,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 166,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 167,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 168,
+    "games": 16,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 169,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 170,
+    "games": 8,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 171,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 172,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 173,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 174,
+    "games": 16,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 175,
+    "games": 16,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 176,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 177,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 178,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 179,
+    "games": 16,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 180,
+    "games": 16,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 181,
+    "games": 12,
+    "mean_drawn": 3.2,
+    "cap_hit": false
+  },
+  {
+    "id": 182,
+    "games": 20,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 183,
+    "games": 12,
+    "mean_drawn": 2.9,
+    "cap_hit": false
+  },
+  {
+    "id": 184,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 185,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 186,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 187,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 188,
+    "games": 20,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 189,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 190,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 191,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 192,
+    "games": 16,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 193,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 194,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 195,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 196,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 197,
+    "games": 8,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 198,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 199,
+    "games": 8,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 200,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 201,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 202,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 203,
+    "games": 12,
+    "mean_drawn": 3.0,
+    "cap_hit": false
+  },
+  {
+    "id": 204,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 205,
+    "games": 16,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 206,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 207,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 208,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 209,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 210,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 211,
+    "games": 16,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 212,
+    "games": 16,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 213,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 214,
+    "games": 12,
+    "mean_drawn": 3.2,
+    "cap_hit": false
+  },
+  {
+    "id": 215,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 216,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 217,
+    "games": 8,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 218,
+    "games": 8,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 219,
+    "games": 12,
+    "mean_drawn": 2.8,
+    "cap_hit": false
+  },
+  {
+    "id": 220,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 221,
+    "games": 16,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 222,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 223,
+    "games": 8,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 224,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 225,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 226,
+    "games": 16,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 227,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 228,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 229,
+    "games": 16,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 230,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 231,
+    "games": 16,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 232,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 233,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 234,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 235,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 236,
+    "games": 16,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 237,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 238,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 239,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 240,
+    "games": 16,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 241,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 242,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 243,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 244,
+    "games": 16,
+    "mean_drawn": 3.9,
+    "cap_hit": false
+  },
+  {
+    "id": 245,
+    "games": 16,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 246,
+    "games": 16,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 247,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 248,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 249,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 250,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 251,
+    "games": 16,
+    "mean_drawn": 2.9,
+    "cap_hit": false
+  },
+  {
+    "id": 252,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 253,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 254,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 255,
+    "games": 8,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 256,
+    "games": 12,
+    "mean_drawn": 2.9,
+    "cap_hit": false
+  },
+  {
+    "id": 257,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 258,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 259,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 260,
+    "games": 8,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 261,
+    "games": 8,
+    "mean_drawn": 2.9,
+    "cap_hit": false
+  },
+  {
+    "id": 262,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 263,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 264,
+    "games": 16,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 265,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 266,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 267,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 268,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 269,
+    "games": 20,
+    "mean_drawn": 3.0,
+    "cap_hit": false
+  },
+  {
+    "id": 270,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 271,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 272,
+    "games": 16,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 273,
+    "games": 12,
+    "mean_drawn": 2.8,
+    "cap_hit": false
+  },
+  {
+    "id": 274,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 275,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 276,
+    "games": 8,
+    "mean_drawn": 3.2,
+    "cap_hit": false
+  },
+  {
+    "id": 277,
+    "games": 12,
+    "mean_drawn": 3.0,
+    "cap_hit": false
+  },
+  {
+    "id": 278,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 279,
+    "games": 8,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 280,
+    "games": 12,
+    "mean_drawn": 3.4,
+    "cap_hit": false
+  },
+  {
+    "id": 281,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 282,
+    "games": 8,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 283,
+    "games": 16,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 284,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 285,
+    "games": 16,
+    "mean_drawn": 3.5,
+    "cap_hit": false
+  },
+  {
+    "id": 286,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 287,
+    "games": 8,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 288,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 289,
+    "games": 16,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 290,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 291,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 292,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 293,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 294,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 295,
+    "games": 16,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 296,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 297,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 298,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 299,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 300,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 301,
+    "games": 8,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 302,
+    "games": 12,
+    "mean_drawn": 2.9,
+    "cap_hit": false
+  },
+  {
+    "id": 303,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 304,
+    "games": 16,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 305,
+    "games": 16,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 306,
+    "games": 16,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 307,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 308,
+    "games": 16,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 309,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 310,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 311,
+    "games": 16,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 312,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 313,
+    "games": 16,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 314,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 315,
+    "games": 12,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 316,
+    "games": 16,
+    "mean_drawn": 3.2,
+    "cap_hit": false
+  },
+  {
+    "id": 317,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 318,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 319,
+    "games": 16,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 320,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 321,
+    "games": 16,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 322,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 323,
+    "games": 16,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 324,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 325,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 326,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 327,
+    "games": 16,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 328,
+    "games": 16,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 329,
+    "games": 12,
+    "mean_drawn": 2.2,
+    "cap_hit": false
+  },
+  {
+    "id": 330,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 331,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 332,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 333,
+    "games": 16,
+    "mean_drawn": 3.0,
+    "cap_hit": false
+  },
+  {
+    "id": 334,
+    "games": 8,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  },
+  {
+    "id": 335,
+    "games": 12,
+    "mean_drawn": 2.6,
+    "cap_hit": false
+  },
+  {
+    "id": 336,
+    "games": 16,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 337,
+    "games": 16,
+    "mean_drawn": 3.0,
+    "cap_hit": false
+  },
+  {
+    "id": 338,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 339,
+    "games": 12,
+    "mean_drawn": 2.4,
+    "cap_hit": false
+  },
+  {
+    "id": 340,
+    "games": 12,
+    "mean_drawn": 2.7,
+    "cap_hit": false
+  },
+  {
+    "id": 341,
+    "games": 16,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 342,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 343,
+    "games": 16,
+    "mean_drawn": 2.9,
+    "cap_hit": false
+  },
+  {
+    "id": 344,
+    "games": 12,
+    "mean_drawn": 2.3,
+    "cap_hit": false
+  },
+  {
+    "id": 345,
+    "games": 8,
+    "mean_drawn": 2.0,
+    "cap_hit": false
+  },
+  {
+    "id": 346,
+    "games": 16,
+    "mean_drawn": 2.8,
+    "cap_hit": false
+  },
+  {
+    "id": 347,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 348,
+    "games": 12,
+    "mean_drawn": 2.5,
+    "cap_hit": false
+  },
+  {
+    "id": 349,
+    "games": 12,
+    "mean_drawn": 2.1,
+    "cap_hit": false
+  }
+]

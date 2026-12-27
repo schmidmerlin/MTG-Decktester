@@ -77,3 +77,11 @@ variantenweise gezogene Teilstichprobe und eine getrennte Referenz.
 Qualitative Einstufung und Situationality bleiben separat von den drei
 statistischen Kennzahlen. Eine geringe Stichprobe oder fehlende Variation
 erlaubt keine belastbare Einzelkartenwirkung.
+
+## Qualitative Kartenbewertung
+
+Die kombinierte Liste zeigt den im Chat festgelegten qualitativen Tag und
+seine Begründung. High Situationality separat anzeigen. Drawn, Played, T4,
+Stichproben und Rangsumme bleiben als Messwerte sichtbar. Frühere Modell-Tags
+klar als historische Diagnostik kennzeichnen. Nutzer-Overrides getrennt
+speichern und anzeigen.

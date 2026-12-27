@@ -17,3 +17,7 @@ deck-specific priorities and integration tests in the deck project. Run targeted
 tests and quick games, fix failures and repeat. Then run the authorised test,
 check coverage, report and publish. Stop only for a genuine blocker that cannot
 be resolved within the task scope. Never fabricate results or bypass validation.
+
+## Qualitative card ratings
+
+Set Strong, Uncertain and Weak in the chat using card text and deck fit. Record a short reason for every card. Keep measured statistics and model diagnostics separate. Follow docs/SWAP_TESTS.md for overrides and reporting.

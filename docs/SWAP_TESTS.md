@@ -37,7 +37,26 @@ Bei einer WR um 50 % beträgt die ungefähre 95%-Fehlerspanne bei unabhängigen 
 
 ## Card Classification
 
-Nach Exploratory Swaps alle Karten klassifizieren, einschliesslich neuer Testboard-Karten. Jede Karte anhand ihres Textes und Deckplans auf die Funktionen `Interaction`, `Protection` und `Removal` prüfen. Mehrere passende Funktionstags sind möglich. `High Situationality` bei fachlich bestätigter Situationsabhängigkeit ergänzen, nicht allein aus einer WR-Differenz ableiten. Die kombinierte Liste zeigt die ursprüngliche Einstufung, Unsicherheit und allfällige manuelle Overrides. Die drei automatischen Tags heissen `Weak`, `Uncertain` und `Strong`. Ausreichende Beobachtungen und Unsicherheit der Unterschiede berücksichtigen. Bei unklarer Evidenz `Uncertain` verwenden. Keine feste Zahl schwacher Karten erzwingen.
+Die Einstufung wird im Chat qualitativ für den gesamten Kartenpool festgelegt.
+Kartentext, Deckplan, Rolle, Manakosten, Zuverlässigkeit, Synergien und
+Opportunitätskosten beurteilen. Erwartungen vor der Betrachtung der
+Testergebnisse formulieren. Für jede Karte Tag und kurze Begründung speichern.
+
+- `Strong` bezeichnet einen verlässlich guten Beitrag zum konkreten Deck.
+- `Uncertain` bezeichnet einen sinnvollen Beitrag mit relevanten Nachteilen
+  oder ungeklärter Passung.
+- `Weak` bezeichnet geringe Passung oder einen klaren Nachteil gegenüber
+  verfügbaren Alternativen.
+- `High Situationality` bleibt ein separates fachliches Flag und kann mit
+  jedem der drei Tags kombiniert werden.
+
+Mainboard und Testboard nach denselben qualitativen Kriterien beurteilen.
+Keine feste Verteilung erzwingen. Drawn, Played und T4 samt N und
+Austauschabdeckung separat zeigen. Die Zahlen können Anlass für eine erneute
+fachliche Prüfung sein. Sie erzeugen keine Tags und ersetzen keine
+Begründung. Fehlende Messwerte bleiben leer. Regression und Intervalle
+bleiben optionale Diagnostik. Statistische Schwellen sind keine
+Qualifikationskriterien.
 
 Der Nutzer kann anschliessend einzelne Karten mit `Protected` vor dem Entfernen schützen oder mit `Strong` als strategisch wichtig markieren, etwa eine situative Lieblingskarte. Originaltag, Override und Begründung bleiben sichtbar. Ein Override verändert keine gemessene WR. `Protected` verhindert Out-Swaps, bis der Nutzer den Schutz aufhebt. `Strong` wird bei der Auswahl berücksichtigt. Der Nutzer kann jederzeit sämtliche Flags überschreiben, ändern oder zurücksetzen, einschliesslich Stress- und späterer Einstufungen. Overrides gelten für die aktuelle Deckversion und werden nicht still auf andere Decks übertragen.
 
@@ -51,7 +70,7 @@ Bracket Contrast ist ein eigener Zusatztest für dieselbe Grundliste in zwei Bra
 
 Nach Klassifikation und gegebenenfalls Stresstests kann der Nutzer den Suchraum festlegen. Beispielweise dürfen im Maindeck nur Weak und Uncertain heraus und aus dem Sideboard nur Uncertain und Strong hinein. Die tatsächliche Auswahl folgt den wirksamen Tags inklusive Nutzer-Overrides. Andere Grenzen sind auf Nutzeranweisung möglich.
 
-Das explorative Verfahren mit zufälligen Mehrfachswaps und Abdeckungszählern kann innerhalb dieses Pools erneut laufen. Nur Beobachtungen des aktuellen Durchlaufs für dessen Bericht und Klassifikation verwenden. Frühere Durchläufe separat zugänglich halten. Eine Zusammenführung ist ausschliesslich als ausdrücklich beauftragte Sample Extension zulässig. Auswahlbedingungen und Version festhalten. Einstufungen erneut berechnen. Strong kann zu Uncertain und Uncertain zu Weak wechseln. Frühere Tags und Messwerte bleiben nachvollziehbar. Nutzer-Overrides werden nur durch den Nutzer geändert.
+Das explorative Verfahren mit zufälligen Mehrfachswaps und Abdeckungszählern kann innerhalb dieses Pools erneut laufen. Nur Beobachtungen des aktuellen Durchlaufs für dessen Bericht und Klassifikation verwenden. Frühere Durchläufe separat zugänglich halten. Eine Zusammenführung ist ausschliesslich als ausdrücklich beauftragte Sample Extension zulässig. Auswahlbedingungen und Version festhalten. Einstufungen bei Bedarf im Chat fachlich erneut prüfen und begründen. Strong kann zu Uncertain und Uncertain zu Weak wechseln. Frühere Tags und Messwerte bleiben nachvollziehbar. Nutzer-Overrides werden nur durch den Nutzer geändert.
 
 ## Constrained Swaps
 
@@ -180,31 +199,11 @@ durch parallele Partien überschritten werden. Aragorn verwendet
 `projects/aragorn/tests/run_block_exploratory.py`. Frühere Läufe bleiben
 getrennt.
 
-## Evidence rules for In and Out
+## In- und Out-Entscheidungen
 
-Die Herkunft einer Karte bleibt sichtbar. Für beide Pools gelten dieselbe
-praktische Effektgrenze und dieselben drei Berichtsmetriken Drawn, Played
-und T4. Die Bootstrap-Stabilitätsgrenzen unterscheiden sich nach Herkunft.
-
-- Testboard-In: 90 % Intervall für die explorative Vorauswahl.
-- Mainboard-Out: 95 % Intervall und tatsächliche Entnahmeabdeckung.
-- Für beide gelten Drawn N ≥ 100, T4 N ≥ 40 und mindestens 20 geänderte
-  Deckblöcke. Für Mainboard zusätzlich mindestens 100 Partien ohne die Karte.
-  Diese Mindestwerte sind vorläufige Arbeitsgrenzen.
-- Strong und Weak verlangen ein Intervall vollständig oberhalb bzw. unterhalb
-  der praktischen Effektzone. Sonst Uncertain. Fehlende Abdeckung ergibt
-  Unassessed. Die Effektzone beträgt vorläufig das Maximum aus 2.5 % der
-  Modell-Grund-WR und 50 % des Medians der absoluten variierenden Beiträge.
-- Für In-Vorschläge den gemeinsamen Modellkontrast gegen Mainboard-Karten
-  prüfen. Für eine Out-Empfehlung sind zusätzlich ein Weak-Out-Tag und ein
-  positiver 95-%-Kontrast oberhalb der Effektgrenze erforderlich. Vorschläge
-  bleiben bis zur Nutzerfreigabe unverbindlich.
-- Drawn-, Played- und T4-WR samt N zeigen. Gegenläufige deutliche Abweichungen
-  von den jeweiligen Pool-Medianen markieren und fachlich prüfen. Diese
-  deskriptive Prüfung ersetzt keine Effektmessung. High Situationality
-  fachlich beurteilen. Nutzer-Overrides bleiben erhalten.
-
-Bootstrap über ganze Varianten beschreibt Modellstabilität. Adaptive Auswahl,
-mehrfache Vergleiche und Kartenwechselwirkungen begrenzen die Aussagekraft.
-Die Grenzen sind keine kalibrierten kausalen Konfidenzgrenzen. Der Aragorn-Runner
-und die Auswertung stehen in `projects/aragorn/tests/classify_block_candidates.py`.
+Die qualitative Einstufung gilt für beide Pools. In-Kandidaten dürfen als
+plausible Alternativen vorgemerkt werden. Für Out-Empfehlungen zusätzlich
+konkrete Alternativen, Rollenabdeckung und tatsächliche Entnahmebeobachtungen
+prüfen. Eine geringe Stichprobe begrenzt die Aussagekraft der Messung und
+ändert das qualitative Urteil nicht automatisch. Austauschvorschläge werden
+zur Nutzerentscheidung vorgelegt. Nutzer-Overrides bleiben erhalten.
