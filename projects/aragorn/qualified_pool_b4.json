@@ -275,7 +275,7 @@
         "pilot_ready": false,
         "pilot_pending_reason": "Opponent spell triggers and mana-payment decisions"
       },
-      "qualification": "Strong"
+      "qualification": "Uncertain"
     },
     {
       "name": "Gamble",
@@ -988,5 +988,5 @@
     "The Tabernacle at Pendrell Vale",
     "Underworld Breach"
   ],
-  "qualification_source": "projects/aragorn/results/2026-12-27-b4-swap-signal-review/cards.csv"
+  "qualification_source": "projects/aragorn/results/2026-12-27-b4-review-swaps/cards.csv"
 }
