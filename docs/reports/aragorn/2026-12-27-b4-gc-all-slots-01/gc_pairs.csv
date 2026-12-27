@@ -1,0 +1,75 @@
+incoming,outgoing,kind,removed,added,lands,gc,fast_mana,n,swap_wr,baseline_wr,delta_pp,lo,hi,excluded,swap_only,baseline_only
+Jeska's Will,Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,Jeska's Will | Spire Garden,36,6,1,300,26.333333333333332,26.0,0.33333333333333337,-5.180819882986549,5.847486549653216,0,36,35
+"Narset, Parter of Veils",Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,"Narset, Parter of Veils | Spire Garden",36,6,1,300,25.333333333333332,26.0,-0.6666666666666667,-6.219132334341683,4.88579900100835,0,35,37
+Gamble,Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,Gamble | Spire Garden,36,6,1,300,25.333333333333332,26.0,-0.6666666666666667,-6.141457160834942,4.808123827501609,0,34,36
+Force of Will,Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,Force of Will | Spire Garden,36,6,1,300,25.0,26.0,-1.0,-6.434880041935987,4.434880041935987,0,33,36
+Cyclonic Rift,Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,Cyclonic Rift | Spire Garden,36,6,1,300,24.666666666666668,26.0,-1.3333333333333335,-6.884256149406016,4.21758948273935,0,34,38
+Natural Order,Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,Natural Order | Spire Garden,36,6,1,300,24.666666666666668,26.0,-1.3333333333333335,-6.727743035853837,4.06107636918717,0,32,36
+Smothering Tithe,Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,Smothering Tithe | Spire Garden,36,6,1,299,24.08026755852843,25.752508361204015,-1.6722408026755853,-7.043530672316699,3.699049066965528,1,31,36
+Seedborn Muse,Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,Seedborn Muse | Spire Garden,36,6,1,300,24.0,26.0,-2.0,-7.470616839668631,3.4706168396686303,0,32,38
+Displacer Kitten,Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,Displacer Kitten | Spire Garden,36,6,1,300,24.0,26.0,-2.0,-7.391762658981896,3.3917626589818965,0,31,37
+Chrome Mox,Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,Chrome Mox | Spire Garden,36,6,2,300,23.666666666666668,26.0,-2.3333333333333335,-7.762957457941084,3.0962907912744173,0,31,38
+Teferi's Protection,Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,Teferi's Protection | Spire Garden,36,6,1,300,23.666666666666668,26.0,-2.3333333333333335,-7.84126962292465,3.1746029562579823,0,32,39
+Jeska's Will,Aura Shards,one_for_one,Aura Shards,Jeska's Will,36,6,2,300,23.666666666666668,26.0,-2.3333333333333335,-8.289559184007885,3.6228925173412168,0,38,45
+Enlightened Tutor,Gemstone Caverns,gemstone_compensated,Gemstone Caverns | Arcane Signet,Enlightened Tutor | Spire Garden,36,6,1,299,23.411371237458194,25.752508361204015,-2.341137123745819,-7.709204541420266,3.0269302939286273,1,30,37
+Natural Order,Fierce Guardianship,one_for_one,Fierce Guardianship,Natural Order,36,6,2,300,23.333333333333332,26.0,-2.666666666666667,-8.36379828340954,3.0304649500762064,0,34,42
+Jeska's Will,Gemstone Caverns,gemstone_only,Gemstone Caverns,Jeska's Will,35,6,1,300,23.333333333333332,26.0,-2.666666666666667,-8.656949197665446,3.323615864332112,0,38,46
+Natural Order,Aura Shards,one_for_one,Aura Shards,Natural Order,36,6,2,300,23.0,26.0,-3.0,-8.952389775180594,2.952389775180593,0,37,46
+Gamble,Aura Shards,one_for_one,Aura Shards,Gamble,36,6,2,300,23.0,26.0,-3.0,-8.88,2.880000000000001,0,36,45
+Force of Will,Drannith Magistrate,one_for_one,Drannith Magistrate,Force of Will,36,6,2,300,22.666666666666668,26.0,-3.3333333333333335,-9.025952766981678,2.3592861003150114,0,33,43
+Teferi's Protection,Aura Shards,one_for_one,Aura Shards,Teferi's Protection,36,6,2,300,22.666666666666668,26.0,-3.3333333333333335,-9.319324659675921,2.652657993009253,0,37,47
+Force of Will,Aura Shards,one_for_one,Aura Shards,Force of Will,36,6,2,300,22.333333333333332,26.0,-3.6666666666666665,-9.541808968286974,2.208475634953641,0,35,46
+Smothering Tithe,Gaea's Cradle,cradle_land_loss,Gaea's Cradle,Smothering Tithe,35,6,1,300,22.333333333333332,26.0,-3.6666666666666665,-9.39416254121249,2.0608292078791566,0,33,44
+Smothering Tithe,Fierce Guardianship,one_for_one,Fierce Guardianship,Smothering Tithe,36,6,2,300,22.333333333333332,26.0,-3.6666666666666665,-9.4684554450189,2.135122111685566,0,34,45
+Force of Will,Fierce Guardianship,one_for_one,Fierce Guardianship,Force of Will,36,6,2,300,22.333333333333332,26.0,-3.6666666666666665,-9.39416254121249,2.0608292078791566,0,33,44
+Chrome Mox,Gemstone Caverns,gemstone_only,Gemstone Caverns,Chrome Mox,35,6,2,300,22.333333333333332,26.0,-3.6666666666666665,-9.614257868150073,2.2809245348167404,0,36,47
+"Narset, Parter of Veils",Gaea's Cradle,cradle_land_loss,Gaea's Cradle,"Narset, Parter of Veils",35,6,1,300,22.0,26.0,-4.0,-9.761913468869734,1.761913468869735,0,33,45
+Smothering Tithe,Aura Shards,one_for_one,Aura Shards,Smothering Tithe,36,6,2,300,22.0,26.0,-4.0,-9.835768232068245,1.835768232068246,0,34,46
+"Narset, Parter of Veils",Aura Shards,one_for_one,Aura Shards,"Narset, Parter of Veils",36,6,2,300,22.0,26.0,-4.0,-9.761913468869734,1.761913468869735,0,33,45
+Jeska's Will,Drannith Magistrate,one_for_one,Drannith Magistrate,Jeska's Will,36,6,2,300,22.0,26.0,-4.0,-9.687099681478074,1.6870996814780728,0,32,44
+Teferi's Protection,Fierce Guardianship,one_for_one,Fierce Guardianship,Teferi's Protection,36,6,2,300,22.0,26.0,-4.0,-9.980742339356032,1.9807423393560335,0,36,48
+Seedborn Muse,Fierce Guardianship,one_for_one,Fierce Guardianship,Seedborn Muse,36,6,2,300,22.0,26.0,-4.0,-9.687099681478074,1.6870996814780728,0,32,44
+Displacer Kitten,Aura Shards,one_for_one,Aura Shards,Displacer Kitten,36,6,2,300,22.0,26.0,-4.0,-9.908699932649434,1.9086999326494332,0,35,47
+Cyclonic Rift,The One Ring,one_for_one,The One Ring,Cyclonic Rift,36,6,2,300,21.666666666666668,26.0,-4.333333333333334,-8.69578458226368,0.029117915597012822,0,16,29
+Natural Order,Drannith Magistrate,one_for_one,Drannith Magistrate,Natural Order,36,6,2,300,21.666666666666668,26.0,-4.333333333333334,-9.979494988334986,1.312828321668319,0,31,44
+Force of Will,Gaea's Cradle,cradle_land_loss,Gaea's Cradle,Force of Will,35,6,1,300,21.666666666666668,26.0,-4.333333333333334,-9.979494988334986,1.312828321668319,0,31,44
+Displacer Kitten,Gaea's Cradle,cradle_land_loss,Gaea's Cradle,Displacer Kitten,35,6,1,300,21.666666666666668,26.0,-4.333333333333334,-10.129213724245481,1.4625470575788133,0,33,46
+Jeska's Will,Fierce Guardianship,one_for_one,Fierce Guardianship,Jeska's Will,36,6,2,300,21.666666666666668,26.0,-4.333333333333334,-10.202641089911992,1.5359744232453252,0,34,47
+Displacer Kitten,Fierce Guardianship,one_for_one,Fierce Guardianship,Displacer Kitten,36,6,2,300,21.333333333333332,26.0,-4.666666666666667,-10.347236089765277,1.013902756431944,0,31,45
+Cyclonic Rift,Gaea's Cradle,cradle_land_loss,Gaea's Cradle,Cyclonic Rift,35,6,1,300,21.333333333333332,26.0,-4.666666666666667,-10.422134762861567,1.0888014295282336,0,32,46
+Jeska's Will,Gaea's Cradle,cradle_land_loss,Gaea's Cradle,Jeska's Will,35,6,1,300,21.333333333333332,26.0,-4.666666666666667,-10.422134762861567,1.0888014295282336,0,32,46
+Smothering Tithe,The One Ring,one_for_one,The One Ring,Smothering Tithe,36,6,2,300,21.333333333333332,26.0,-4.666666666666667,-8.975281803790352,-0.3580515295429812,0,15,29
+"Narset, Parter of Veils",Fierce Guardianship,one_for_one,Fierce Guardianship,"Narset, Parter of Veils",36,6,2,300,21.333333333333332,26.0,-4.666666666666667,-10.422134762861567,1.0888014295282336,0,32,46
+Teferi's Protection,Drannith Magistrate,one_for_one,Drannith Magistrate,Teferi's Protection,36,6,2,300,21.333333333333332,26.0,-4.666666666666667,-10.496071185311074,1.1627378519777396,0,33,47
+Gamble,Fierce Guardianship,one_for_one,Fierce Guardianship,Gamble,36,6,2,300,21.333333333333332,26.0,-4.666666666666667,-10.347236089765277,1.013902756431944,0,31,45
+Chrome Mox,Fierce Guardianship,one_for_one,Fierce Guardianship,Chrome Mox,36,6,3,300,21.333333333333332,26.0,-4.666666666666667,-10.347236089765277,1.013902756431944,0,31,45
+Seedborn Muse,Gaea's Cradle,cradle_land_loss,Gaea's Cradle,Seedborn Muse,35,6,1,300,21.333333333333332,26.0,-4.666666666666667,-10.422134762861567,1.0888014295282336,0,32,46
+Natural Order,Gaea's Cradle,cradle_land_loss,Gaea's Cradle,Natural Order,35,6,1,300,21.333333333333332,26.0,-4.666666666666667,-10.496071185311074,1.1627378519777396,0,33,47
+Chrome Mox,Gaea's Cradle,cradle_land_loss,Gaea's Cradle,Chrome Mox,35,6,2,300,21.333333333333332,26.0,-4.666666666666667,-10.422134762861567,1.0888014295282336,0,32,46
+Chrome Mox,Aura Shards,one_for_one,Aura Shards,Chrome Mox,36,6,3,299,21.40468227424749,26.08695652173913,-4.682274247491638,-10.531127279207963,1.1665787842246873,1,33,47
+Seedborn Muse,Aura Shards,one_for_one,Aura Shards,Seedborn Muse,36,6,2,300,21.0,26.0,-5.0,-10.862493448306628,0.8624934483066269,0,33,48
+Seedborn Muse,The One Ring,one_for_one,The One Ring,Seedborn Muse,36,6,2,300,21.0,26.0,-5.0,-9.353278854989382,-0.646721145010619,0,15,30
+Smothering Tithe,Drannith Magistrate,one_for_one,Drannith Magistrate,Smothering Tithe,36,6,2,300,21.0,26.0,-5.0,-10.639077701576271,0.6390777015762704,0,30,45
+Enlightened Tutor,Gaea's Cradle,cradle_land_loss,Gaea's Cradle,Enlightened Tutor,35,6,1,300,21.0,26.0,-5.0,-10.788979650660698,0.7889796506606976,0,32,47
+Natural Order,The One Ring,one_for_one,The One Ring,Natural Order,36,6,2,300,21.0,26.0,-5.0,-9.253762188183913,-0.7462378118160875,0,14,29
+Enlightened Tutor,Fierce Guardianship,one_for_one,Fierce Guardianship,Enlightened Tutor,36,6,2,300,21.0,26.0,-5.0,-10.714520221338725,0.7145202213387242,0,31,46
+Cyclonic Rift,Fierce Guardianship,one_for_one,Fierce Guardianship,Cyclonic Rift,36,6,2,300,21.0,26.0,-5.0,-10.639077701576271,0.6390777015762704,0,30,45
+Teferi's Protection,Gaea's Cradle,cradle_land_loss,Gaea's Cradle,Teferi's Protection,35,6,1,300,21.0,26.0,-5.0,-10.788979650660698,0.7889796506606976,0,32,47
+Chrome Mox,Drannith Magistrate,one_for_one,Drannith Magistrate,Chrome Mox,36,6,3,300,21.0,26.0,-5.0,-10.639077701576271,0.6390777015762704,0,30,45
+Gamble,Drannith Magistrate,one_for_one,Drannith Magistrate,Gamble,36,6,2,300,21.0,26.0,-5.0,-10.40643738680023,0.4064373868002298,0,27,42
+Cyclonic Rift,Aura Shards,one_for_one,Aura Shards,Cyclonic Rift,36,6,2,300,21.0,26.0,-5.0,-10.935096752969795,0.935096752969794,0,34,49
+Displacer Kitten,Drannith Magistrate,one_for_one,Drannith Magistrate,Displacer Kitten,36,6,2,300,21.0,26.0,-5.0,-10.562612092240501,0.5626120922405005,0,29,44
+Enlightened Tutor,Aura Shards,one_for_one,Aura Shards,Enlightened Tutor,36,6,2,299,20.735785953177256,25.752508361204015,-5.016722408026756,-10.97161148330409,0.9381666672505777,1,34,49
+Force of Will,The One Ring,one_for_one,The One Ring,Force of Will,36,6,2,300,20.666666666666668,26.0,-5.333333333333334,-9.730497650476641,-0.9361690161900256,0,15,31
+Jeska's Will,The One Ring,one_for_one,The One Ring,Jeska's Will,36,6,2,300,20.666666666666668,26.0,-5.333333333333334,-9.730497650476641,-0.9361690161900256,0,15,31
+Enlightened Tutor,The One Ring,one_for_one,The One Ring,Enlightened Tutor,36,6,2,300,20.666666666666668,26.0,-5.333333333333334,-9.826839544259592,-0.8398271224070761,0,16,32
+Gamble,Gaea's Cradle,cradle_land_loss,Gaea's Cradle,Gamble,35,6,1,300,20.666666666666668,26.0,-5.333333333333334,-10.930356696818693,0.26369003015202575,0,29,45
+Displacer Kitten,The One Ring,one_for_one,The One Ring,Displacer Kitten,36,6,2,300,20.666666666666668,26.0,-5.333333333333334,-9.730497650476641,-0.9361690161900256,0,15,31
+Seedborn Muse,Drannith Magistrate,one_for_one,Drannith Magistrate,Seedborn Muse,36,6,2,300,20.666666666666668,26.0,-5.333333333333334,-10.853308559339922,0.18664189267325534,0,28,44
+"Narset, Parter of Veils",Drannith Magistrate,one_for_one,Drannith Magistrate,"Narset, Parter of Veils",36,6,2,300,20.333333333333332,26.0,-5.666666666666666,-11.143412466494073,-0.18992086683925838,0,27,44
+"Narset, Parter of Veils",The One Ring,one_for_one,The One Ring,"Narset, Parter of Veils",36,6,2,300,20.333333333333332,26.0,-5.666666666666666,-10.00943906366827,-1.3238942696650629,0,14,31
+Gamble,The One Ring,one_for_one,The One Ring,Gamble,36,6,2,300,20.333333333333332,26.0,-5.666666666666666,-10.00943906366827,-1.3238942696650629,0,14,31
+Chrome Mox,The One Ring,one_for_one,The One Ring,Chrome Mox,36,6,3,300,20.333333333333332,26.0,-5.666666666666666,-9.909675982763508,-1.4236573505698256,0,13,30
+Enlightened Tutor,Drannith Magistrate,one_for_one,Drannith Magistrate,Enlightened Tutor,36,6,2,300,20.0,26.0,-6.0,-11.432909668800159,-0.5670903311998404,0,26,44
+Cyclonic Rift,Drannith Magistrate,one_for_one,Drannith Magistrate,Cyclonic Rift,36,6,2,300,20.0,26.0,-6.0,-11.664462867418735,-0.3355371325812657,0,29,47
+Teferi's Protection,The One Ring,one_for_one,The One Ring,Teferi's Protection,36,6,2,300,19.333333333333332,26.0,-6.666666666666667,-11.137240175632934,-2.1960931577003984,0,14,34

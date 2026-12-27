@@ -769,6 +769,17 @@
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_eowyn"
       ]
+    },
+    "Spire Garden": {
+      "rules": [
+        "baseline_v06/engine/multiplayer_land_rules.py",
+        "baseline_v06/engine/sim.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_multiplayer_lands.py::MultiplayerLandTests.test_spire_garden_two_opponents",
+        "projects/aragorn/tests/test_multiplayer_lands.py::MultiplayerLandTests.test_spire_garden_one_or_zero_opponents",
+        "projects/aragorn/tests/test_multiplayer_lands.py::MultiplayerLandTests.test_existing_dual_condition"
+      ]
     }
   }
 }

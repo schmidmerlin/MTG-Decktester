@@ -105,4 +105,9 @@ def main():
                     str(a.out),str(a.out/'report'),'--pool',
                     str(ROOT/'projects/aragorn/accepted_exploratory_pool.json')],check=True,cwd=ROOT)
 
+
+# Shared multiplayer land entry conditions.
+import multiplayer_land_rules
+multiplayer_land_rules.install(base.engine.bridge.Hero)
+
 if __name__=='__main__':main()

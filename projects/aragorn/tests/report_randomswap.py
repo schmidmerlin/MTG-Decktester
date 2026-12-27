@@ -68,6 +68,13 @@ def main():
             limits[(b,r.get('route') or o)]['n']+=1
             continue
         win=int(o=='win');deck=decks[v]
+        if 'cards' in r:
+            # Compact archives retain every accessed or played card.
+            r['records']={n:dict(played=None) for n in deck}
+            r['access']={}
+            for n,access,played in r['cards']:
+                r['records'][n]['played']=played
+                if access is not None:r['access'][n]=access
         for metric,count in sizes[v].items():
             distributions[(b,metric,count)]['n']+=1
             distributions[(b,metric,count)]['w']+=win

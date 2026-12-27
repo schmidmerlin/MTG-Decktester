@@ -1,0 +1,30 @@
+[
+  {
+    "incoming": "Chrome Mox",
+    "comparison": "compensated minus Gemstone only",
+    "n": 300,
+    "candidate_wins": 71,
+    "reference_wins": 67,
+    "candidate_only": 38,
+    "reference_only": 34,
+    "candidate_wr": 23.666666666666668,
+    "reference_wr": 22.333333333333332,
+    "delta_pp": 1.3333333333333335,
+    "lo": -4.21758948273935,
+    "hi": 6.884256149406016
+  },
+  {
+    "incoming": "Jeska's Will",
+    "comparison": "compensated minus Gemstone only",
+    "n": 300,
+    "candidate_wins": 79,
+    "reference_wins": 70,
+    "candidate_only": 42,
+    "reference_only": 33,
+    "candidate_wr": 26.333333333333332,
+    "reference_wr": 23.333333333333332,
+    "delta_pp": 3.0,
+    "lo": -2.6572756599777416,
+    "hi": 8.657275659977742
+  }
+]
