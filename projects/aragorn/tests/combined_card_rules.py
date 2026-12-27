@@ -77,7 +77,7 @@ def rift(g, overloaded=False):
     t = g.table
     t.mirror()
     targets = [x for x in t.pieces() if t.owner(x) != 0 and
-               "land" not in x.card_types and t.legal(x, "bounce", 0)]
+               "land" not in x.card_types and (overloaded or t.legal(x, "bounce", 0))]
     if not overloaded:
         targets = [max(targets, key=t.value)] if targets else []
         if targets and not t.targeted(0, targets[0], "bounce"):

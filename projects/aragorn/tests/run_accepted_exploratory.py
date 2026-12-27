@@ -37,6 +37,8 @@ import combat_triggers
 combat_triggers.install()
 import counter_policy
 counter_policy.install()
+import equipment_rules
+equipment_rules.install()
 
 def validate():
     import sys

@@ -202,7 +202,7 @@ class Adapter:
    if q['cre']:
     x.power=g.effective_power(q);x.tough=g.effective_toughness(q)
     x.traits=tuple(k for k,v in [('flying',n=='Birds of Paradise'),('first',g.first(q)),('double',g.jet()==3),('lifelink',n in ('Paladin Danse, Steel Maverick','Dennick, Pious Apprentice') or q['human'] and g.has("Greymond, Avacyn's Stalwart")),('hexproof',g.shroud(q)),('indestructible',n=='Toski, Bearer of Secrets' and not g.orb)] if v)
-   x.traits+=tuple({'G':'green','B':'black','R':'red','W':'white','U':'blue'}[c] for c in spellcols(n)) if not q['token'] else ('white',)
+   x.traits+=tuple({'G':'green','B':'black','R':'red','W':'white','U':'blue'}[c] for c in spellcols(n)) if not q['token'] else {'golem':('red','white'),'zombie':('black',),'knight':('red','white')}.get(q['token'],('white',))
    p.board.append(x)
 
   wide=len(t.units(0))>=4
@@ -230,6 +230,7 @@ class Adapter:
    q=x.ref;g=t.g
    if q in g.board:
     g.board.remove(q)
+    if mode in ('destroy','sacrifice') and hasattr(g,'creature_died'):g.creature_died(q)
     if mode=='bounce':g.bounce(q)
     if mode=='phase' and not q['token']:t.phased.append(q)
     if q['n']=='Enduring Vitality' and mode in ('destroy','sacrifice'):g.restore()

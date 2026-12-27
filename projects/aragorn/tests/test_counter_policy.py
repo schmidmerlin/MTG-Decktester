@@ -43,3 +43,24 @@ class CounterTests(unittest.TestCase):
                     self.assertNotEqual(result['outcome'],'error',result.get('error'))
                     self.assertEqual(seen,[True])
                 finally:four.__init__=original
+
+    def test_force_and_drain(self):
+        for card,other,mana in [('Force of Will','Arcane Denial',''),('Mana Drain',None,'UU')]:
+            with self.subTest(card=card):
+                four=r.base.engine.common.Four;original=four.__init__;seen=[]
+                def setup(t,*args,**kwargs):
+                    original(t,*args,**kwargs);g=t.g
+                    g.hand=[card]+([other] if other else [])
+                    g.pool.extend(mana);g.floats.extend(Counter() for _ in mana)
+                    t.plans[1]['line']='spell';t.line='spell';t.caster=1;life=g.life
+                    self.assertTrue(t.answer(0,'counter','combo'))
+                    if card=='Force of Will':
+                        self.assertEqual(g.life,life-1);self.assertNotIn(other,g.hand)
+                    else:self.assertEqual(g._drain_mana,6)
+                    seen.append(True)
+                four.__init__=setup
+                try:
+                    result=r.base.engine.task(('B4',dict(id=0,removed=[],added=[]),12033))
+                    self.assertNotEqual(result['outcome'],'error',result.get('error'))
+                    self.assertTrue(seen)
+                finally:four.__init__=original

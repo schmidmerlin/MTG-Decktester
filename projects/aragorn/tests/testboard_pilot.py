@@ -37,6 +37,36 @@ def can_target(n,x):
     if n==RES:return bool(types & {'artifact','creature'})
     return 'land' not in types if n==GIFT else n in (BEAST,CHAOS)
 
+def march_payment(g, target_value):
+    import sim
+    white=sorted((n for n in g.hand if n!=MARCH and not sim.land(n)
+                  and 'W' in sim.spellcols(n)),key=g.bottom_score)
+    tax=int(g.has('Thalia, Guardian of Thraben'))
+    for count in range(len(white)+1):
+        cost=max(0,target_value+tax-2*count)
+        plan=g.paycost((cost,['W'],[]))
+        if plan:return plan,white[:count]
+    return None,[]
+
+
+def chaos_replacement(t,owner):
+    # The opponent library is abstract. Sample a permanent type from the
+    # documented generic replacement distribution; spells yield no permanent.
+    roll=t.r.random()
+    if roll<.38:
+        t.players[owner].lands+=1
+        p=t.add(owner,'land');p.card_types={'land'}
+        t.note('shuffle_replacement',player=owner,type='land')
+    elif roll<.68:
+        t.add(owner,'unit',3,3)
+    elif roll<.83:
+        t.add(owner,'gear')
+    elif roll<.95:
+        p=t.add(owner,'gear');p.card_types={'enchantment'}
+    else:
+        t.note('shuffle_replacement',player=owner,type='nonpermanent')
+
+
 def install():
     import bridge, b3, b4
     H=bridge.Hero
@@ -75,18 +105,20 @@ def install():
 
     def draw(g,k=1,source=None):
         result=old_draw(g,k,source)
-        if hasattr(g,'table') and g.has(KING) and source!=KING:
+        if hasattr(g,'table'):
             t=g.table; key=(t.round,t.active)
             counts=getattr(g,'_king_draws',Counter());g._king_draws=counts
             before=counts[key];counts[key]+=min(k,max(0,len(g.lib)+k))
-            if before<2<=counts[key]:g.draw(source=KING)
+            if before<2<=counts[key] and any(not p.get('king_transformed') for p in g.permanents(KING)):
+                g.draw(source=KING)
         return result
 
     def opponent_start(original):
         def start(t,i):
+            before=t.players[i].extra_draws
             result=original(t,i)
             g=t.g
-            if g.has(KING) and t.pieces(i,'engine'):
+            if any(not p.get('king_transformed') for p in g.permanents(KING)) and t.players[i].extra_draws>before:
                 key=(t.round,i)
                 if getattr(g,'_king_opp_key',None)!=key:
                     g._king_opp_key=key;g.draw(source=KING)
@@ -114,7 +146,7 @@ def install():
 
     def extra(g):
         for p in g.permanents(KING):
-            if not p.get('king_transformed') and not g.combat_done:
+            if not g.orb and not p.get('king_transformed') and not g.combat_done:
                 plan=g.payment(KING,0)
                 # The front costs 1WU; transforming costs 4WU.
                 src,used,rem,spent=plan if plan else (None,None,None,None)
@@ -127,17 +159,6 @@ def install():
                     g.pay(plan);p['king_transformed']=True;p['p']=3;p['t']=3;p['double']=True
                     g.table.note('transform',card=KING)
                     return True
-        clamps=g.permanents(CLAMP)
-        if clamps and not g.combat_done:
-            q=clamps[0]
-            choices=[p for p in g.creatures() if p['id']!=getattr(g,'clamp_id',None)]
-            if choices:
-                plan=g.paycost((1,[],[]))
-                if plan:
-                    target=min(choices,key=lambda p:(not p['token'],g.effective_power(p),p['n']==simcmd()))
-                    if target['token'] and g.effective_toughness(target)<=1:
-                        g.pay(plan);g.clamp_id=target['id'];g.board.remove(target)
-                        g.draw(2,source=CLAMP);g.clamp_id=None;return True
         if g.has(GREAVES):
             opts=[p for p in g.creatures() if p['id']!=g.greaves_id]
             if opts and not g.combat_done:
@@ -160,7 +181,7 @@ def install():
         return old_power(g,p)+int(p['id']==getattr(g,'clamp_id',None))
     def tough(g,p):
         base=old_tough(g,p)-int(p['id']==getattr(g,'clamp_id',None))
-        return 1000 if p.get('king_transformed') else base
+        return base
 
     def options(g,kind,ps,des=False):
         opts=old_options(g,kind,ps,des)
@@ -195,29 +216,31 @@ def install():
 
     def spot(t,x):
         if not t.players[0].alive:return
-        g=t.g; opts=[]
+        g=t.g; opts=[]; exiles={}
         for n in REMOVAL:
             if n not in g.hand or not can_target(n,x):continue
-            mode='destroy' if n in (GET,GIFT,BEAST) else 'exile'
+            mode='destroy' if n in (GET,GIFT,BEAST) else 'shuffle' if n==CHAOS else 'exile'
             if not t.legal(x,mode,0):continue
             if n==MARCH:
                 # X is the target's mana value, or zero for tokens.
                 import sim
                 mv=0 if x.token else 2 if x.kind=='mana_rock' else 4
-                plan=g.payment(n,mv)
+                plan,exiles[n]=march_payment(g,mv)
             else:plan=g.payment(n)
             if plan:opts.append((n,plan,mode))
         if not opts:return old_spot(t,x)
         n,plan,mode=min(opts,key=lambda a:len(a[1][1]))
         owner=t.owner(x)
-        g.pay(plan);g.hand.remove(n);g.cast_log.append((g.turn,n));g.cast_triggers(n)
+        g.pay(plan)
+        for card in exiles.get(n,[]):g.hand.remove(card)
+        g.hand.remove(n);g.cast_log.append((g.turn,n));g.cast_triggers(n)
         if t.targeted(0,x,mode):
             if n in (GIFT,BEAST,RES):
                 t.add(owner,'unit',4 if n==RES else 3,4 if n==RES else 3,token=True)
             if n==GET:
                 for _ in range(2):t.add(owner,'gear',token=True).name='Map'
             if n==CHAOS:
-                t.note('abstract_shuffle_replacement',player=owner)
+                chaos_replacement(t,owner)
         t.note('pilot_interaction',name=n)
 
     def stop(t,i):

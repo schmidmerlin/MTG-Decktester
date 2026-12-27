@@ -108,7 +108,7 @@ class Game:
   self.tokens+=1
   p=self.addperm('@'+kind,token=kind) if False else None
   self.nonce+=1
-  p={'id':self.nonce,'n':'@'+kind,'cre':True,'human':kind in ('human','knight','twotone'),'p':4 if kind=='golem' else 2 if kind=='knight' else 1,'t':4 if kind=='golem' else 2 if kind=='knight' else 1,'turn':self.turn,
+  p={'id':self.nonce,'n':'@'+kind,'cre':True,'human':kind in ('human','knight','twotone'),'p':4 if kind=='golem' else 2 if kind in ('knight','zombie') else 1,'t':4 if kind=='golem' else 2 if kind in ('knight','zombie') else 1,'turn':self.turn,
      'tap':False,'token':kind,'counters':0,'buff':0,'equip':None,'land':False}
   self.board.append(p);self.enter_cre(p);return p
  def enter_cre(self,p):

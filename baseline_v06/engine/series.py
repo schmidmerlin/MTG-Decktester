@@ -108,7 +108,7 @@ class Trial(Game):
   for p in sorted(a,key=lambda p:(p['n']==cmd,g.effective_power(p)),reverse=True):
    live=[i for i in g.live() if hp[i]>0 and cd[i]<21]
    if not g.live():break
-   i=g.assign(p,live,hp,cd,groups) if hasattr(g,"assign") else p.get('defender',(live or g.live())[-1]);d=g.effective_power(p)*(1+bool(p.get('double')))
+   i=g.assign(p,live,hp,cd,groups) if hasattr(g,"assign") else p.get('defender',(live or g.live())[-1]);d=g.effective_power(p)*(1+bool(p.get('double') or p.get('king_transformed')))
    groups[i].append((p,d));hp[i]-=d
    if p['n']==cmd and not g.infect:cd[i]+=d
    if not (p.get('vigilance') or g.jet()>=1 or g.has('Inga and Esika') or (p['human'] and g.has(grem)) or (not p['token'] and 'Vigilance' in oracle(p['n']))):p['tap']=True
@@ -123,7 +123,7 @@ class Trial(Game):
     if u and (u[0]>=g.effective_toughness(p) or hp[i]<=0 or cd[i]>=21 or d>=5):
      blocked=u[0];available.remove(u);g.flags['block']+=1
      if d>=u[0] or g.has('Ohran Frostfang'):g.units[i].remove(u)
-     if p['n']!='Toski, Bearer of Secrets' and u[0]>=g.effective_toughness(p) and not (p.get('double') and d//2>=u[0] or g.first(p) and d>=u[0]):dead.append(p)
+     if p['n']!='Toski, Bearer of Secrets' and not p.get('king_transformed') and u[0]>=g.effective_toughness(p) and not (p.get('double') and d//2>=u[0] or g.first(p) and d>=u[0]):dead.append(p)
      d=max(0,d-u[0]) if p['token']=='knight' or g.jet()>=2 or g.stamp else 0
     if blocked:g.record_block(p,blocked,d)
     if d:
@@ -142,6 +142,7 @@ class Trial(Game):
   for p in dead:
    if g.turn<=4:g.stats['earlyAttackToken' if p['token'] else 'earlyAttackCard']+=1
    g.board.remove(p)
+   if hasattr(g,'creature_died'):g.creature_died(p)
  def opponent(g,i,e,t):
   g.startenemy(i,t)
   if not g.has('Intruder Alarm'):
@@ -168,9 +169,10 @@ class Trial(Game):
     p=max(options,key=lambda p:(g.effective_toughness(p)>u[0],g.effective_power(p)));avail.remove(p)
     if p['n']==PD:g.life+=g.effective_power(p)
     if g.effective_power(p)>=u[0]:g.units[i].remove(u)
-    if p['n']!='Toski, Bearer of Secrets' and g.effective_toughness(p)<=u[0] and not (g.first(p) and g.effective_power(p)>=u[0]):
+    if p['n']!='Toski, Bearer of Secrets' and not p.get('king_transformed') and g.effective_toughness(p)<=u[0] and not (g.first(p) and g.effective_power(p)>=u[0]):
      if t<=4:g.stats['earlyBlockToken' if p['token'] else 'earlyBlockCard']+=1
      g.board.remove(p)
+     if hasattr(g,'creature_died'):g.creature_died(p)
    elif not getattr(g,"safe",False):g.incoming(u[0])
   b=pick(random.Random(g.seed*10000+t*100+20+i).randrange(100),blocks[g.soft][g.prof])
   if g.hp[i]>0 and t>=2 and b<3:g.units[i].append([4 if b==2 else 2,int(b==1),g.has('Thalia, Heretic Cathar'),t])

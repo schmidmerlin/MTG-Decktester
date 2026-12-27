@@ -16,6 +16,16 @@ def choose(g, names):
     return max(sorted(names), key=lambda n: (g.priority(n), -sim.mv(n)), default=None)
 
 
+def chasm_upkeep(g):
+    for p in list(g.permanents('Glacial Chasm')):
+        p['age']=p.get('age',0)+1
+        cost=2*p['age']
+        if g.life>cost:
+            g.life-=cost
+        else:
+            g.board.remove(p);g.grave.append(p['n'])
+
+
 def install():
     import bridge
     H = bridge.Hero
@@ -198,6 +208,7 @@ def install():
         return enemycast(g,i)
 
     def turn(g,t,e):
+        chasm_upkeep(g)
         for p in list(g.permanents("Underworld Breach")):
             g.board.remove(p);g.grave.append(p["n"])
         # Restore special mana rocks only through their paid untap ability.
@@ -231,27 +242,7 @@ def install():
         return 1+p["counters"]+p["buff"] if g.has("Humility") else tough(g,p)
 
     def answer(g, choices):
-        counter_window = any(n in choices for n in ("Swan Song", "Fierce Guardianship",
-                             "Arcane Denial", "Sink into Stupor", "Flusterstorm"))
-        if counter_window:
-            n = "Force of Will"
-            if n in g.hand:
-                blue = [x for x in g.hand if x != n and "U" in sim.spellcols(x) and not sim.landopt(x)]
-                if blue and g.life > 1 and not g.silenced():
-                    x=min(blue,key=g.bottom_score)
-                    g.hand.remove(x);g.hand.remove(n);g.life-=1
-                    g.cast_log.append((g.turn,n));g.cast_triggers(n)
-                    return n
-            n = "Mana Drain"
-            if n in g.hand and not g.silenced():
-                plan=g.payment(n)
-                if plan:
-                    g.pay(plan);g.hand.remove(n)
-                    g.cast_log.append((g.turn,n));g.cast_triggers(n)
-                    g._drain_due = g.turn+1
-                    g._drain_mana = 3  # abstract opponent spell mana value
-                    return n
-        return react(g,choices)
+        return react(g, choices)
 
     old_casttriggers = H.cast_triggers
     def triggers(g,n):
@@ -293,12 +284,13 @@ def install():
         if g.has("The Tabernacle at Pendrell Vale") and getattr(g,"_tab_turn",None)!=g.turn:
             g._tab_turn=g.turn
             for p in list(g.creatures()):
+                if p['n']=='Toski, Bearer of Secrets' and not g.orb:continue
                 plan=g.generic_payment(1)
                 if plan and (p["n"]==sim.cmd or g.effective_power(p)>=2):
                     g.pay(plan)
                 elif p in g.board:
                     g.board.remove(p)
-                    if not p["token"]:g.grave.append(p["n"])
+                    if not p["token"] and p['n']!=sim.cmd:g.grave.append(p["n"])
         if getattr(g,"_drain_due",None)==g.turn:
             amount=getattr(g,"_drain_mana",0)
             g.pool.extend("C"*amount)

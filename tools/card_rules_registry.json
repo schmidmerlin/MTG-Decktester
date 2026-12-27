@@ -327,6 +327,137 @@
       "tests": [
         "projects/aragorn/tests/test_counter_policy.py::CounterTests.test_offer_compensation"
       ]
+    },
+    "Cyclonic Rift": {
+      "rules": [
+        "projects/aragorn/tests/combined_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_wipe_rules.py::WipeTests.test_overload_ignores_hexproof",
+        "projects/aragorn/tests/test_wipe_rules.py::WipeTests.test_single_rift_respects_hexproof"
+      ]
+    },
+    "Farewell": {
+      "rules": [
+        "projects/aragorn/tests/combined_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_wipe_rules.py::WipeTests.test_farewell_exiles_without_targeting"
+      ]
+    },
+    "Grim Monolith": {
+      "rules": [
+        "baseline_v06/engine/all_ramp.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_fast_mana.py::FastManaTests.test_monolith"
+      ]
+    },
+    "Mana Vault": {
+      "rules": [
+        "baseline_v06/engine/all_ramp.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_fast_mana.py::FastManaTests.test_vault"
+      ]
+    },
+    "Chrome Mox": {
+      "rules": [
+        "baseline_v06/engine/sim.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_fast_mana.py::FastManaTests.test_chrome_imprints"
+      ]
+    },
+    "Mox Diamond": {
+      "rules": [
+        "baseline_v06/engine/sim.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_fast_mana.py::FastManaTests.test_diamond_discards_land"
+      ]
+    },
+    "Force of Will": {
+      "rules": [
+        "projects/aragorn/tests/counter_policy.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_counter_policy.py::CounterTests.test_force_and_drain"
+      ]
+    },
+    "Mana Drain": {
+      "rules": [
+        "projects/aragorn/tests/counter_policy.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_counter_policy.py::CounterTests.test_force_and_drain"
+      ]
+    },
+    "Field of the Dead": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_special_permanents.py::SpecialPermanentTests.test_field_creates_two_two"
+      ]
+    },
+    "Glacial Chasm": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_special_permanents.py::SpecialPermanentTests.test_chasm_upkeep"
+      ]
+    },
+    "The Tabernacle at Pendrell Vale": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_special_permanents.py::SpecialPermanentTests.test_tabernacle_preserves_indestructible"
+      ]
+    },
+    "Skullclamp": {
+      "rules": [
+        "baseline_v06/engine/equipment_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_equipment.py::EquipmentTests.test_clamp_persists_on_creature",
+        "projects/aragorn/tests/test_equipment.py::EquipmentTests.test_clamp_token_dies_and_draws"
+      ]
+    },
+    "Lightning Greaves": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_equipment.py::EquipmentTests.test_greaves_haste_and_shroud"
+      ]
+    },
+    "March of Otherworldly Light": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_extra_removal.py::ExtraRemovalTests.test_march_exiles_white_to_reduce_generic"
+      ]
+    },
+    "Chaos Warp": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_extra_removal.py::ExtraRemovalTests.test_chaos_shuffles_and_replaces"
+      ]
+    },
+    "King T'Challa": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_king.py::KingTests.test_second_draw_after_king_enters",
+        "projects/aragorn/tests/test_king.py::KingTests.test_transform"
+      ]
     }
   }
 }
