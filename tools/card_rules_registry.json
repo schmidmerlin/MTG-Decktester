@@ -1,4 +1,41 @@
 {
   "description": "Shared implemented card rules and targeted executable tests. Add entries only after implementing the rules.",
-  "cards": {}
+  "cards": {
+    "Spellseeker": {
+      "rules": [
+        "baseline_v06/engine/creature_tutor_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_creature_tutor_rules.py::CreatureTutorTests.test_spellseeker_legal_targets",
+        "projects/aragorn/tests/test_creature_tutor_rules.py::CreatureTutorTests.test_spellseeker_integration"
+      ]
+    },
+    "Eternal Witness": {
+      "rules": [
+        "baseline_v06/engine/creature_tutor_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_creature_tutor_rules.py::CreatureTutorTests.test_return_is_not_draw_or_tutor",
+        "projects/aragorn/tests/test_creature_tutor_rules.py::CreatureTutorTests.test_witness_integration"
+      ]
+    },
+    "Neoform": {
+      "rules": [
+        "baseline_v06/engine/sac_tutor_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_sac_tutor_rules.py::SacTutorTests.test_exact_and_maximum",
+        "projects/aragorn/tests/test_sac_tutor_rules.py::SacTutorTests.test_neoform_integration"
+      ]
+    },
+    "Eldritch Evolution": {
+      "rules": [
+        "baseline_v06/engine/sac_tutor_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_sac_tutor_rules.py::SacTutorTests.test_exact_and_maximum",
+        "projects/aragorn/tests/test_sac_tutor_rules.py::SacTutorTests.test_evolution_integration"
+      ]
+    }
+  }
 }

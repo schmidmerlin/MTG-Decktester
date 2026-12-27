@@ -23,6 +23,12 @@ for c in entries:
     base.gc.metadata.cards[c['name']]=m
     base.engine.bridge.PIPS[c['name']]=re.findall(r'\{([^}]+)\}',m.get('mana_cost') or '')
 
+import creature_tutor_rules
+from research_pilot import choose
+creature_tutor_rules.install(choose)
+import sac_tutor_rules
+sac_tutor_rules.install(choose)
+
 def validate():
     import sys
     sys.path.insert(0,str(ROOT/'tools'))

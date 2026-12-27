@@ -17,6 +17,6 @@ class AcceptedPoolTests(unittest.TestCase):
             self.assertEqual(len(deck),99)
             self.assertEqual(sum(map(accepted.base.is_land,deck)),36)
     def test_no_metadata_only_readiness(self):
-        self.assertIn('Spellseeker',accepted.validate()['missing'])
+        self.assertIn('Katilda, Dawnhart Prime',accepted.validate()['missing'])
 
 if __name__=='__main__':unittest.main()
