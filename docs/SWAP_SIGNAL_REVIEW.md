@@ -76,3 +76,8 @@ The cutoff is optional and does not replace qualitative qualification.
 The user can override any tag. An explicit override takes precedence over
 the suggested qualification and must retain its source and previous tag.
 For the complete retest and swap history use [Review Swaps](REVIEW_SWAPS.md).
+
+For new reviews, use the unified [Review Swaps](REVIEW_SWAPS.md) sequence.
+Its user-selected Drawn reference and review mode precede the reassessment
+of Uncertain cards in both pools. Signal Review remains a check for
+strategically important mixed signals.
