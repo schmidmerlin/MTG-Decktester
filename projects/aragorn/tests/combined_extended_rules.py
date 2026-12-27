@@ -150,8 +150,8 @@ def install():
                 # Opponent hand sizes are estimated from their turns and draws.
                 size=max((max(1,7+p.turns+p.extra_draws-len(p.board)*2) for p in g.table.players[1:] if p.alive),default=0)
                 g.pool.extend("R"*size);g.floats.extend(Counter() for _ in range(size))
+            ex=[]
             if commander or len(g.hand)<3:
-                ex=[]
                 for _ in range(min(3,len(g.lib))):ex.append(g.lib.pop())
                 for x in ex:g.plotted[x]=g.turn-1
             g._jeska_exile=set(ex)

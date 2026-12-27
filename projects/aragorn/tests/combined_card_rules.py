@@ -165,6 +165,10 @@ def install():
                 target = choose(g, targets)
                 if g.priority(target) > g.priority(discard) + 2:
                     plan = g.paycost((0, ["G"], []))
+                    if plan and discard=="Elvish Spirit Guide" and any(plan[0][i][2]=="spirit_guide" for i in plan[1]):
+                        alternatives=[n for n in cards if n!=discard]
+                        if not alternatives:return old_extra(g)
+                        discard=min(alternatives,key=g.bottom_score)
                     if plan:
                         g.pay(plan)
                         g.hand.remove(discard)

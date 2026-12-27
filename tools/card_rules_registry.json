@@ -627,6 +627,142 @@
         "projects/aragorn/tests/test_humility_narset.py::StaticTests.test_narset_loyalty",
         "projects/aragorn/tests/test_humility_narset.py::StaticTests.test_narset_limits_extra_draws"
       ]
+    },
+    "Chord of Calling": {
+      "rules": [
+        "projects/aragorn/tests/spell_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_chord"
+      ]
+    },
+    "Elvish Spirit Guide": {
+      "rules": [
+        "projects/aragorn/tests/spell_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_spirit_guide"
+      ]
+    },
+    "Silence": {
+      "rules": [
+        "projects/aragorn/tests/spell_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_silence"
+      ]
+    },
+    "Mystic Remora": {
+      "rules": [
+        "projects/aragorn/tests/spell_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_remora"
+      ]
+    },
+    "Dauntless Bodyguard": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_bodyguard"
+      ]
+    },
+    "Saffi Eriksdotter": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_saffi"
+      ]
+    },
+    "Guardian of Faith": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_guardian"
+      ]
+    },
+    "Sigarda, Font of Blessings": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_sigarda"
+      ]
+    },
+    "Thalia, Heretic Cathar": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_thalia"
+      ]
+    },
+    "Meddling Mage": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_meddling"
+      ]
+    },
+    "Ledger Shredder": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_ledger"
+      ]
+    },
+    "Ragavan, Nimble Pilferer": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_ragavan"
+      ]
+    },
+    "Reconnaissance": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_reconnaissance"
+      ]
+    },
+    "Delney, Streetwise Lookout": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_delney"
+      ]
+    },
+    "Aven Mindcensor": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_aven"
+      ]
+    },
+    "Faerie Mastermind": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_faerie"
+      ]
+    },
+    "Éowyn, Fearless Knight": {
+      "rules": [
+        "projects/aragorn/tests/utility_creature_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_eowyn"
+      ]
     }
   }
 }

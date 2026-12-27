@@ -518,12 +518,12 @@ class Game:
    available=[n for n in self.hand if not land(n) and n!='Sink into Stupor']
    if not self.combat_done:available += [n for n,t in self.plotted.items() if t<self.turn]
    if not self.has(cmd):available.append(cmd)
-   if self.lib and iscre(self.lib[-1]) and (self.has('Elven Chorus') or self.has('Realmwalker') and human(self.lib[-1])):available.append(self.lib[-1])
+   if self.lib and iscre(self.lib[-1]) and (self.has('Elven Chorus') or self.has('Realmwalker') and human(self.lib[-1]) or self.has('Sigarda, Font of Blessings') and (human(self.lib[-1]) or 'Angel' in typ(self.lib[-1]))):available.append(self.lib[-1])
    options=sorted(available,key=lambda n:(self.priority(n),-mv(n)),reverse=True)
    chosen=None
    for n in options:
     if self.priority(n)<0:continue
-    if n not in self.hand and n!=cmd and n not in self.plotted and not (self.lib and n==self.lib[-1] and (self.has('Elven Chorus') or self.has('Realmwalker') and human(n))):continue
+    if n not in self.hand and n!=cmd and n not in self.plotted and not (self.lib and n==self.lib[-1] and (self.has('Elven Chorus') or self.has('Realmwalker') and human(n) or self.has('Sigarda, Font of Blessings') and (human(n) or 'Angel' in typ(n)))):continue
     x=self.xtarget(n);plan=self.payment(n,x)
     if plan and n=='Mox Diamond' and not any(land(x) for x in self.hand):continue
     if plan and n=='Chrome Mox' and not any(x!=n and not landopt(x) and 'Artifact' not in typ(x) and spellcols(x) for x in self.hand):continue

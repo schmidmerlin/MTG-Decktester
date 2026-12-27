@@ -325,7 +325,7 @@ class Adapter:
      t.players[0].turns+=1;g.board.extend(t.phased);t.phased=[]
      t.pressure_pending=True
      g.hero(rnd,4);t.push()
-     assert cmd not in g.hand+g.lib and not (g.cmdcasts and g.cmdcasts!=sum(n==cmd for _,n in g.cast_log))
+     assert cmd not in g.hand+g.lib and not (g.cmdcasts and g.cmdcasts!=sum(n==cmd for _,n in g.cast_log)), (cmd in g.hand, cmd in g.lib, g.cmdcasts, sum(n==cmd for _,n in g.cast_log))
      t.note('pilot',life=g.life,board=len(g.creatures()),hand=len(g.hand),hp=g.hp[:],casts=[x[1] for x in g.cast_log if x[0]==rnd])
     else:
      g.opp=i-1

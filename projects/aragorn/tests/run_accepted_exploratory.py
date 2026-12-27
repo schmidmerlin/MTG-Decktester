@@ -47,6 +47,10 @@ import attack_rules
 attack_rules.install()
 import humility_rules
 humility_rules.install()
+import spell_rules
+spell_rules.install(choose)
+import utility_creature_rules
+utility_creature_rules.install()
 
 def validate():
     import sys

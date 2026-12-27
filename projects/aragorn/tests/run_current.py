@@ -39,7 +39,7 @@ try:
     from dual import Four, PLANS
 finally:
     os.chdir(_cwd)
-from sim import typ, spellcols, landopt, iscre, ACCEL
+from sim import typ, spellcols, landopt, iscre, ACCEL, cmd
 
 FLARE = "Flare of Fortitude"
 old_options = bridge.Hero.options
@@ -109,7 +109,7 @@ def defend(g, ps, opts, i):
         return None, set()
     if sacrifice:
         g.board.remove(sacrifice)
-        g.grave.append(sacrifice["n"])
+        if sacrifice["n"]!=cmd:g.grave.append(sacrifice["n"])
     g.pay(plan)
     g.hand.remove(FLARE)
     g.cast_log.append((g.turn, FLARE))

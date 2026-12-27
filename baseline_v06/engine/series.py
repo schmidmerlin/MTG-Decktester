@@ -117,7 +117,7 @@ class Trial(Game):
    available=[u for u in g.units[i] if not u[2] and not unblock]
    if any(p['n']==king for p in a) and available:available.pop()
    for p,d in group:
-    choices=[u for u in available if u[1] or not (g.evasion or p['n']=='Birds of Paradise')]
+    choices=[u for u in available if (u[1] or not (g.evasion or p['n']=='Birds of Paradise')) and not (g.has('Delney, Streetwise Lookout') and not g.orb and not g.has('Humility') and g.effective_power(p)<=2 and u[0]>=3)]
     blocked=0;u=max(choices,key=lambda u:u[0]) if choices else None
     if p['n']=='Professional Face-Breaker' and len(choices)<2:u=None
     if u and (u[0]>=g.effective_toughness(p) or hp[i]<=0 or cd[i]>=21 or d>=5):
