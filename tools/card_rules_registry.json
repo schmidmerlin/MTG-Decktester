@@ -207,6 +207,62 @@
       "tests": [
         "projects/aragorn/tests/test_legacy_tutors.py::LegacyTutorTests.test_gamble_discards"
       ]
+    },
+    "Toski, Bearer of Secrets": {
+      "rules": [
+        "baseline_v06/engine/combat_triggers.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_combat_triggers.py::CombatTriggerTests.test_toski"
+      ]
+    },
+    "Ohran Frostfang": {
+      "rules": [
+        "baseline_v06/engine/combat_triggers.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_combat_triggers.py::CombatTriggerTests.test_ohran"
+      ]
+    },
+    "Nature's Will": {
+      "rules": [
+        "baseline_v06/engine/combat_triggers.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_combat_triggers.py::CombatTriggerTests.test_natures_will"
+      ]
+    },
+    "Seedborn Muse": {
+      "rules": [
+        "projects/aragorn/tests/combined_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_engine_permanents.py::PermanentTests.test_seedborn_untaps_on_opponent_turn"
+      ]
+    },
+    "Rhystic Study": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_engine_permanents.py::PermanentTests.test_rhystic_pays_or_draws"
+      ]
+    },
+    "Smothering Tithe": {
+      "rules": [
+        "projects/aragorn/tests/combined_extended_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_engine_permanents.py::PermanentTests.test_tithe_creates_spendable_treasure"
+      ]
+    },
+    "Survival of the Fittest": {
+      "rules": [
+        "projects/aragorn/tests/combined_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_engine_permanents.py::PermanentTests.test_survival_discards_and_searches"
+      ]
     }
   }
 }

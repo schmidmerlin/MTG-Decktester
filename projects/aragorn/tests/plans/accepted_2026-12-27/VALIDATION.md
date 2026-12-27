@@ -1,7 +1,7 @@
 # Validation status
 
 The full exploratory performance run has not been executed. The executable
-readiness check currently covers 25 of 82 pool cards; 57 still require targeted
+readiness check currently covers 32 of 82 pool cards; 50 still require targeted
 rule validation and, where necessary, implementation. Existing rules may
 already cover some of those cards. A successful cast alone cannot certify them.
 

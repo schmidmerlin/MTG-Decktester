@@ -188,6 +188,8 @@ def install():
             p=g.table.players[i+1]
             if p.mana>=2:p.mana-=2
             else:treasure(g)
+    # The shared table owns Rhystic payment. Disable the legacy estimate.
+    H.study=lambda g,i: None
     def enemy(g,i):
         p=g.table.players[i+1]
         if g.has("Rhystic Study"):

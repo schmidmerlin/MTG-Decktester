@@ -33,6 +33,8 @@ import multicolor_triggers
 multicolor_triggers.install()
 import finale_rules
 finale_rules.install(choose)
+import combat_triggers
+combat_triggers.install()
 
 def validate():
     import sys
