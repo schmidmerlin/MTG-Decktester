@@ -36,27 +36,14 @@ def main():
   with (root/'cards.csv').open('w',newline='') as f:
    w=csv.DictWriter(f,fieldnames=fields+extra);w.writeheader();w.writerows(rows)
   by={r['card']:r for r in rows}
-  s=(a.run/'report/report.html').read_text()
-  start=s.index('</style>')+len('</style>');end=s.index('<h1>',start)
-  intro=f"""<h1>Aragorn · B4 constrained swaps</h1>
-<p>{cfg['games_completed']} attempts, {cfg['blocks']} blocks, four swaps per block.
-Only reviewed Uncertain cards enter the swap pool. Ten mainboard cards remain
-protected. Land count is preserved. This cohort is not pooled with earlier runs.</p>
-<p>Review covers 85 uncertain cards. Weak means a proposed exclusion from the
-next test pool, subject to user approval. Carried tags are historical and were
-not reassessed. No deck changes were made.</p>
-<p><a href="run.json">Coverage and configuration</a> · <a href="blocks.json">Blocks</a> ·
-<a href="judgments.json">Chat judgments</a> ·
-<a href="https://schmidmerlin.github.io/MTG-Decktester/reports/aragorn/2026-12-27-b4-uncertain-review/report.html">Pre-test review</a></p>
-"""
-  s=s[:start]+intro+s[end+len('<h1>Aragorn · Exploratory swaps</h1>'):]
-  s=s.replace('<th tabindex="0">Coverage</th>','<th tabindex="0">Coverage</th>'+''.join('<th tabindex="0">'+e+'</th>' for e in ['Assessment','Status','Recommendation','In blocks','Out blocks','Out games','Reason']))
-  def add(m):
-   r=by[html.unescape(m.group(1))]
-   vals=[r[k] for k in ('assessment','assessment_status','recommendation','in_blocks','out_blocks','out_games','reason')]
-   return m.group(0).replace('</tr>',''.join('<td>'+html.escape(str(v))+'</td>' for v in vals)+'</tr>')
-  s=re.sub(r'<tr style="background:[^"]+"><td>.*?data-card="([^"]+)".*?</tr>',add,s)
-  (root/'report.html').write_text(s)
+  import sys
+  sys.path.insert(0,str(ROOT/'tools'))
+  from render_report_shell import render_run
+  description=(f"{cfg['games_completed']} attempts, {cfg['blocks']} blocks. "
+               "Constrained swap results. Earlier cohorts remain separate. "
+               "Assessments and recommendations do not change the deck.")
+  (root/'report.html').write_text(render_run(root,'B4',
+      'Aragorn · B4 constrained swaps',description),encoding='utf8')
  raw=a.dest/'raw';raw.mkdir()
  with (a.run/'games.jsonl').open() as f:
   index=0
