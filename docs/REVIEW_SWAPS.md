@@ -28,14 +28,15 @@ Swap Signal Review is a decision check within this command.
    alternatives. Above can support Strong and below can support Weak.
    Equal, missing or conflicting evidence can remain Uncertain. Do not
    automatically exclude a mainboard card or change a deck list.
-6. Apply the **Top 50 Drawn WR Override** when requested or enabled for the
-   review. Rank mainboard and swapboard together in the same compatible
-   cohort, excluding the commander and cards with fewer than 100 Drawn
-   observations. Rank by exact wins/N, then higher N, then card name.
-   Mark the top 50 Strong, including previously Weak cards, unless an
-   explicit user override takes precedence. Leave all other tags unchanged.
-   Record the rank, N, prior tag, final tag and source. This is a screening
-   rule and does not prove causal impact or authorise deck changes.
+6. Use **Top 50 Drawn WR** as a review signal. Rank mainboard and swapboard
+   together in the same compatible cohort, excluding the commander and
+   cards with fewer than 100 Drawn observations. Rank by exact wins/N,
+   then higher N, then card name. A top-50 card should not be recommended
+   Weak. Revisit any Weak assessment and consider Strong or Uncertain
+   using role, Played, T4 and sample sizes. Record the reasoning. Do not
+   automatically promote cards to Strong or change the active pool.
+   Explicit user decisions remain separate and take precedence.
+
 7. Use the selected review mode below. Preserve prior observations and tags.
    Ask for confirmation only for a few strategically important borderline
    cards with at least one supportive metric. Respect existing user overrides.
@@ -69,10 +70,10 @@ an explicitly requested extension under identical conditions.
 
 ## Scope and safeguards
 
-The Top 50 override applies only when enabled for the review. The cutoff
-can split equal WRs using the documented tie-break. Do not rank using a
-different cohort for cards absent from the retest. Keep their prior tags.
-A user may override any tag after the ranking.
+The Top 50 is a review aid. The cutoff can split equal WRs using the
+documented tie-break. Do not rank cards from different cohorts together.
+Keep prior tags for cards absent from the retest until reviewed separately.
+A user may override any tag after the review.
 
 The default reference split applies to Uncertain cards only. Strong cards can
 be checked for mixed signals with Swap Signal Review. High observed win rates
@@ -87,8 +88,8 @@ tags are separate from approval to change the deck.
 
 - Combined sortable card table with current tags, metrics, N and reasons.
 - Pre-retest to final tag history and user overrides, with cohort provenance.
-- When enabled, the Top 50 Drawn WR ranking and all changed tags, including
-  ties and any user override that takes precedence.
+- The Top 50 Drawn WR ranking, reviewed Weak candidates, reasons for any
+  tag changes, ties and explicit user overrides.
 - Retest configuration, outcomes and all tested swap sets.
 - Reference card, split, qualitative exceptions and open confirmations.
 - Proposed, approved and rejected deck changes. Explicitly state when none

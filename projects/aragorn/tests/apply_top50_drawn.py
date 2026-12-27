@@ -1,5 +1,7 @@
 """Apply the requested Top 50 Drawn WR override to the named B4 review.
 
+Historical B4 implementation. Its automatic Strong promotion is superseded
+by the review signal in docs/REVIEW_SWAPS.md. Do not use for new reviews.
 Rebuild the report from the frozen review, without running games. Use
 --update-active to also update the current B4 manifest and card register.
 """

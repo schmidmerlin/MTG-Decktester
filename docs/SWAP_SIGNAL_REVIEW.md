@@ -84,9 +84,10 @@ Its user-selected Drawn reference and review mode precede the reassessment
 of Uncertain cards in both pools. Signal Review remains a check for
 strategically important mixed signals.
 
-## Top 50 Drawn WR override
+## Top 50 Drawn WR review signal
 
-When requested, apply the [Review Swaps](REVIEW_SWAPS.md) Top 50 Drawn WR
-Override after signal assessment and before final user overrides. Rank both
-pools in one compatible cohort. Preserve explicit user choices and record
-all prior tags. This does not approve deck changes.
+Use the Top 50 ranking in [Review Swaps](REVIEW_SWAPS.md) to flag cards
+for reconsideration before recommending Weak. A top-50 card can remain
+Uncertain or be judged Strong after review. The ranking never automatically
+sets Strong. Keep explicit user overrides separate and record reasons.
+Earlier B4 Top 50 override outputs remain historical records.

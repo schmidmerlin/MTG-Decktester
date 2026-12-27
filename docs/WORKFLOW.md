@@ -22,14 +22,17 @@ cohort before reassessing Uncertain cards in both pools. Keep missing and equal
 values separate. Reassess roles, alternatives, pilot coverage and all three
 metrics together. Strong, Uncertain and Weak are judgments, not causal effects.
 Use a single qualification pass. Check strategically important mixed signals
-within it. Apply Top 50 Drawn WR Override only when requested or enabled for
-this review, using the documented same-cohort ranking and N floor in
-[Review Swaps](REVIEW_SWAPS.md). Preserve prior tags and reasons.
+within it. Use the Top 50 Drawn WR as a review signal within the same
+compatible cohort. Do not recommend Weak for those cards on the strength of
+the ranking alone. Reassess any proposed Weak rating, considering role,
+other metrics and N. Strong and Uncertain both remain possible. Record
+exceptions and the reasoning in [Review Swaps](REVIEW_SWAPS.md).
 
 ## 3. User Overrides
 
 Ask about a small set of consequential borderline choices. Apply explicit user
-choices after automated screening and retain the original judgment. A tag
+choices after screening and retain the original judgment. The Top 50 signal
+is a review suggestion, not a user override. A tag
 change does not approve a deck change. Preserve excluded cards with reasons
 and evidence in the registry.
 
