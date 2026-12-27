@@ -1,0 +1,471 @@
+{
+  "status": "finished",
+  "bracket": "B4",
+  "swaps": 4,
+  "mean_drawn_per_block": 2,
+  "workers": 8,
+  "batch": 4,
+  "block_cap": 300,
+  "max_games": 20000,
+  "selection_seed": 20270101,
+  "game_seed_start": 600000,
+  "in_pool": [
+    "Aragorn and Arwen, Wed",
+    "Lightning Greaves",
+    "Generous Gift",
+    "Beast Within",
+    "Chaos Warp",
+    "Dovin's Veto",
+    "Flusterstorm",
+    "An Offer You Can't Refuse",
+    "Teferi's Protection",
+    "Veil of Summer",
+    "Tamiyo's Safekeeping",
+    "Boros Charm",
+    "Get Lost",
+    "Displacer Kitten",
+    "Mana Drain",
+    "Mystical Tutor",
+    "Narset, Parter of Veils",
+    "Rhystic Study",
+    "Jeska's Will",
+    "Crop Rotation",
+    "Seedborn Muse",
+    "Survival of the Fittest",
+    "Sylvan Primordial",
+    "Grand Arbiter Augustin IV",
+    "Ancient Tomb",
+    "Chrome Mox",
+    "Grim Monolith",
+    "Mana Vault",
+    "Mox Amber",
+    "Mox Diamond",
+    "Katilda, Dawnhart Prime",
+    "Hero of Precinct One",
+    "Ragavan, Nimble Pilferer",
+    "Myrel, Shield of Argive",
+    "Neheb, Dreadhorde Champion",
+    "Saffi Eriksdotter",
+    "Aven Mindcensor",
+    "Faerie Mastermind",
+    "Rocco, Cabaretti Caterer",
+    "General Ferrous Rokiric",
+    "Sigarda, Font of Blessings",
+    "Aurelia, the Warleader",
+    "Thalia, Heretic Cathar",
+    "Meddling Mage",
+    "Guardian of Faith",
+    "Eternal Witness",
+    "Hero of Bladehold",
+    "Elvish Spirit Guide",
+    "Mystic Remora",
+    "Eldritch Evolution",
+    "Neoform",
+    "Reconnaissance",
+    "Nature's Will",
+    "Silence"
+  ],
+  "out_pool": [
+    "Arcane Denial",
+    "Arcane Signet",
+    "Archivist of Oghma",
+    "Bountiful Promenade",
+    "Breeding Pool",
+    "Delighted Halfling",
+    "Dennick, Pious Apprentice",
+    "Erode",
+    "Exotic Orchard",
+    "Flare of Fortitude",
+    "Hallowed Fountain",
+    "Heronblade Elite",
+    "Hushwood Verge",
+    "Mentor of the Meek",
+    "Sacred Foundry",
+    "Swan Song",
+    "Temple Garden",
+    "Thalia, Guardian of Thraben",
+    "The Queen of Dale",
+    "Welcoming Vampire",
+    "Yavimaya, Cradle of Growth"
+  ],
+  "review": "2026-12-27-b4-uncertain-review",
+  "in_targets": {
+    "drawn": 100,
+    "t4": 40,
+    "blocks": 20
+  },
+  "out_targets": {
+    "absent_games": 100,
+    "blocks": 20
+  },
+  "land_count": 36,
+  "gc_limits": false,
+  "selection": "Uniform within undercovered groups, random fillers; exact land count",
+  "games_completed": 7556,
+  "outcomes": {
+    "loss": 5994,
+    "win": 1553,
+    "limit": 9
+  },
+  "blocks": 610,
+  "in_counts": {
+    "Aragorn and Arwen, Wed": {
+      "drawn": 100,
+      "t4": 58,
+      "blocks": 41
+    },
+    "Lightning Greaves": {
+      "drawn": 101,
+      "t4": 58,
+      "blocks": 39
+    },
+    "Generous Gift": {
+      "drawn": 100,
+      "blocks": 38,
+      "t4": 49
+    },
+    "Beast Within": {
+      "drawn": 100,
+      "t4": 51,
+      "blocks": 46
+    },
+    "Chaos Warp": {
+      "drawn": 102,
+      "t4": 56,
+      "blocks": 36
+    },
+    "Dovin's Veto": {
+      "drawn": 100,
+      "t4": 65,
+      "blocks": 35
+    },
+    "Flusterstorm": {
+      "drawn": 103,
+      "t4": 64,
+      "blocks": 44
+    },
+    "An Offer You Can't Refuse": {
+      "drawn": 100,
+      "t4": 58,
+      "blocks": 42
+    },
+    "Teferi's Protection": {
+      "drawn": 100,
+      "t4": 51,
+      "blocks": 45
+    },
+    "Veil of Summer": {
+      "drawn": 102,
+      "t4": 58,
+      "blocks": 48
+    },
+    "Tamiyo's Safekeeping": {
+      "drawn": 102,
+      "t4": 54,
+      "blocks": 47
+    },
+    "Boros Charm": {
+      "drawn": 100,
+      "t4": 64,
+      "blocks": 37
+    },
+    "Get Lost": {
+      "drawn": 102,
+      "t4": 66,
+      "blocks": 36
+    },
+    "Displacer Kitten": {
+      "drawn": 100,
+      "blocks": 44,
+      "t4": 50
+    },
+    "Mana Drain": {
+      "drawn": 101,
+      "t4": 58,
+      "blocks": 45
+    },
+    "Mystical Tutor": {
+      "blocks": 38,
+      "drawn": 102,
+      "t4": 58
+    },
+    "Narset, Parter of Veils": {
+      "drawn": 100,
+      "t4": 57,
+      "blocks": 48
+    },
+    "Rhystic Study": {
+      "drawn": 101,
+      "blocks": 43,
+      "t4": 51
+    },
+    "Jeska's Will": {
+      "drawn": 103,
+      "t4": 55,
+      "blocks": 47
+    },
+    "Crop Rotation": {
+      "drawn": 104,
+      "t4": 60,
+      "blocks": 36
+    },
+    "Seedborn Muse": {
+      "drawn": 103,
+      "t4": 53,
+      "blocks": 46
+    },
+    "Survival of the Fittest": {
+      "drawn": 105,
+      "t4": 53,
+      "blocks": 42
+    },
+    "Sylvan Primordial": {
+      "drawn": 100,
+      "t4": 55,
+      "blocks": 42
+    },
+    "Grand Arbiter Augustin IV": {
+      "drawn": 101,
+      "t4": 57,
+      "blocks": 44
+    },
+    "Ancient Tomb": {
+      "drawn": 384,
+      "t4": 228,
+      "blocks": 160
+    },
+    "Chrome Mox": {
+      "drawn": 102,
+      "t4": 66,
+      "blocks": 39
+    },
+    "Grim Monolith": {
+      "drawn": 101,
+      "t4": 51,
+      "blocks": 36
+    },
+    "Mana Vault": {
+      "drawn": 102,
+      "t4": 62,
+      "blocks": 40
+    },
+    "Mox Amber": {
+      "drawn": 102,
+      "blocks": 44,
+      "t4": 58
+    },
+    "Mox Diamond": {
+      "drawn": 101,
+      "blocks": 44,
+      "t4": 56
+    },
+    "Katilda, Dawnhart Prime": {
+      "drawn": 101,
+      "t4": 66,
+      "blocks": 51
+    },
+    "Hero of Precinct One": {
+      "drawn": 100,
+      "t4": 63,
+      "blocks": 44
+    },
+    "Ragavan, Nimble Pilferer": {
+      "drawn": 100,
+      "t4": 55,
+      "blocks": 43
+    },
+    "Myrel, Shield of Argive": {
+      "drawn": 102,
+      "t4": 60,
+      "blocks": 38
+    },
+    "Neheb, Dreadhorde Champion": {
+      "drawn": 101,
+      "t4": 56,
+      "blocks": 46
+    },
+    "Saffi Eriksdotter": {
+      "drawn": 102,
+      "t4": 59,
+      "blocks": 47
+    },
+    "Aven Mindcensor": {
+      "drawn": 103,
+      "blocks": 45,
+      "t4": 47
+    },
+    "Faerie Mastermind": {
+      "drawn": 100,
+      "t4": 57,
+      "blocks": 39
+    },
+    "Rocco, Cabaretti Caterer": {
+      "drawn": 102,
+      "t4": 57,
+      "blocks": 42
+    },
+    "General Ferrous Rokiric": {
+      "drawn": 101,
+      "t4": 57,
+      "blocks": 41
+    },
+    "Sigarda, Font of Blessings": {
+      "drawn": 101,
+      "t4": 54,
+      "blocks": 56
+    },
+    "Aurelia, the Warleader": {
+      "drawn": 101,
+      "blocks": 48,
+      "t4": 49
+    },
+    "Thalia, Heretic Cathar": {
+      "drawn": 100,
+      "t4": 53,
+      "blocks": 45
+    },
+    "Meddling Mage": {
+      "drawn": 100,
+      "t4": 52,
+      "blocks": 44
+    },
+    "Guardian of Faith": {
+      "drawn": 101,
+      "t4": 60,
+      "blocks": 46
+    },
+    "Eternal Witness": {
+      "drawn": 100,
+      "t4": 49,
+      "blocks": 43
+    },
+    "Hero of Bladehold": {
+      "drawn": 107,
+      "blocks": 46,
+      "t4": 61
+    },
+    "Elvish Spirit Guide": {
+      "drawn": 100,
+      "t4": 57,
+      "blocks": 47
+    },
+    "Mystic Remora": {
+      "drawn": 103,
+      "t4": 53,
+      "blocks": 42
+    },
+    "Eldritch Evolution": {
+      "drawn": 103,
+      "t4": 56,
+      "blocks": 46
+    },
+    "Neoform": {
+      "drawn": 106,
+      "t4": 75,
+      "blocks": 45
+    },
+    "Reconnaissance": {
+      "drawn": 101,
+      "t4": 59,
+      "blocks": 40
+    },
+    "Nature's Will": {
+      "drawn": 100,
+      "blocks": 47,
+      "t4": 51
+    },
+    "Silence": {
+      "drawn": 104,
+      "t4": 61,
+      "blocks": 37
+    }
+  },
+  "out_counts": {
+    "Arcane Denial": {
+      "games": 2186,
+      "blocks": 178
+    },
+    "Arcane Signet": {
+      "games": 2180,
+      "blocks": 182
+    },
+    "Archivist of Oghma": {
+      "games": 2061,
+      "blocks": 165
+    },
+    "Bountiful Promenade": {
+      "games": 280,
+      "blocks": 20
+    },
+    "Breeding Pool": {
+      "games": 227,
+      "blocks": 20
+    },
+    "Delighted Halfling": {
+      "games": 2055,
+      "blocks": 171
+    },
+    "Dennick, Pious Apprentice": {
+      "games": 2441,
+      "blocks": 198
+    },
+    "Erode": {
+      "games": 2214,
+      "blocks": 175
+    },
+    "Exotic Orchard": {
+      "games": 248,
+      "blocks": 20
+    },
+    "Flare of Fortitude": {
+      "games": 2224,
+      "blocks": 179
+    },
+    "Hallowed Fountain": {
+      "games": 264,
+      "blocks": 20
+    },
+    "Heronblade Elite": {
+      "games": 1905,
+      "blocks": 156
+    },
+    "Hushwood Verge": {
+      "games": 252,
+      "blocks": 20
+    },
+    "Mentor of the Meek": {
+      "games": 2080,
+      "blocks": 164
+    },
+    "Sacred Foundry": {
+      "games": 268,
+      "blocks": 20
+    },
+    "Swan Song": {
+      "games": 2080,
+      "blocks": 164
+    },
+    "Temple Garden": {
+      "games": 260,
+      "blocks": 20
+    },
+    "Thalia, Guardian of Thraben": {
+      "games": 2195,
+      "blocks": 180
+    },
+    "The Queen of Dale": {
+      "games": 2154,
+      "blocks": 170
+    },
+    "Welcoming Vampire": {
+      "games": 2386,
+      "blocks": 198
+    },
+    "Yavimaya, Cradle of Growth": {
+      "games": 228,
+      "blocks": 20
+    }
+  },
+  "remaining_in": [],
+  "remaining_out": []
+}

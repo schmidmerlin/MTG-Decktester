@@ -1,0 +1,427 @@
+{
+  "Arcane Denial": {
+    "tag": "Uncertain",
+    "reason": "Drawn 35.2 und T4 21.4 sind gut, Played 27.5 weniger auffällig. Der gegnerische Kartenzug bleibt ein Nachteil.",
+    "action": "Test out"
+  },
+  "Arcane Signet": {
+    "tag": "Uncertain",
+    "reason": "Played 29.7 bei 990 Einsätzen, T4 19.1. Fixing ist verlässlich, ein klarer Einzelbeitrag bleibt schwer messbar.",
+    "action": "Test out"
+  },
+  "Archivist of Oghma": {
+    "tag": "Uncertain",
+    "reason": "Alle drei Werte sind solide bis gut. Der Human zieht vor allem in Tutor-Pods.",
+    "action": "Test out"
+  },
+  "Bountiful Promenade": {
+    "tag": "Uncertain",
+    "reason": "Ungetapptes Pod-Fixing ist verlässlich. Die drei WRs messen die Landwahl nur indirekt.",
+    "action": "Test out"
+  },
+  "Breeding Pool": {
+    "tag": "Uncertain",
+    "reason": "Played 23.6 ist niedriger, T4 19.0 solide. Fetchbarkeit und Farbanforderungen schützen vor vorschnellem Cut.",
+    "action": "Test out"
+  },
+  "Delighted Halfling": {
+    "tag": "Uncertain",
+    "reason": "Drawn 33.0, Played 32.8 und T4 22.8 stützen den frühen Legend-Ramp. Ein klarer Cut ist nicht begründet.",
+    "action": "Test out"
+  },
+  "Dennick, Pious Apprentice": {
+    "tag": "Uncertain",
+    "reason": "Played 35.3 und T4 21.0 stützen den günstigen Human. Der Graveyard-Nutzen hängt vom Pod ab.",
+    "action": "Test out"
+  },
+  "Erode": {
+    "tag": "Uncertain",
+    "reason": "Played 22.9 bleibt mässig, Drawn 31.2 und T4 19.1 sind besser. Günstiges Removal gibt dem Gegner potenziell Mana.",
+    "action": "Test out"
+  },
+  "Exotic Orchard": {
+    "tag": "Uncertain",
+    "reason": "Gute Werte für Fixing, die tatsächlichen Farben bleiben gegnerabhängig. Manabasis separat beurteilen.",
+    "action": "Test out"
+  },
+  "Flare of Fortitude": {
+    "tag": "Uncertain",
+    "reason": "Played 23.3 bei 472 Einsätzen ist mässig. Lebens- und Board-Schutz kann in kritischen Wipe-Zügen entscheidend sein.",
+    "action": "Test out"
+  },
+  "Hallowed Fountain": {
+    "tag": "Uncertain",
+    "reason": "Played 24.8, T4 19.5. Fetchbares Dual erfüllt eine wichtige Farbrolle; WRs isolieren das nicht.",
+    "action": "Test out"
+  },
+  "Heronblade Elite": {
+    "tag": "Uncertain",
+    "reason": "Played 30.5 bei 1'330 Einsätzen, Drawn 34.0. Skalierendes Human-Mana ist plausibel; Vergleich mit günstigeren Dorks bleibt offen.",
+    "action": "Test out"
+  },
+  "Hushwood Verge": {
+    "tag": "Uncertain",
+    "reason": "Alle Werte ordentlich, Weiss bleibt an Landtypen gebunden. Kein klarer isolierter Austauschvorteil.",
+    "action": "Test out"
+  },
+  "Mentor of the Meek": {
+    "tag": "Uncertain",
+    "reason": "Played 34.5 und T4 21.8 stützen Draw. Die zusätzlichen Mana-Kosten konkurrieren mit Entwicklung.",
+    "action": "Test out"
+  },
+  "Sacred Foundry": {
+    "tag": "Uncertain",
+    "reason": "Played 25.8 und T4 20.9. Fetchbarkeit für Rot/Weiss ist wichtiger als eine isolierte bedingte WR.",
+    "action": "Test out"
+  },
+  "Swan Song": {
+    "tag": "Uncertain",
+    "reason": "Drawn 35.1, Played 25.6 und T4 20.7. Günstige Interaktion mit begrenzten Zielen und einem gegnerischen Bird.",
+    "action": "Test out"
+  },
+  "Temple Garden": {
+    "tag": "Uncertain",
+    "reason": "Drawn 24.9 und Played 23.9 bleiben mässig, T4 21.4 ist gut. Fetchbare Farben müssen erhalten bleiben.",
+    "action": "Test out"
+  },
+  "Thalia, Guardian of Thraben": {
+    "tag": "Uncertain",
+    "reason": "Played 28.6, T4 17.4. Gegnertax kann helfen, verteuert aber auch eigene Noncreatures.",
+    "action": "Test out"
+  },
+  "The Queen of Dale": {
+    "tag": "Uncertain",
+    "reason": "Drawn 33.1, Played 34.1 und T4 23.8 stützen den günstigen Human mit Kartenauswahl und Token-Potenzial.",
+    "action": "Test out"
+  },
+  "Welcoming Vampire": {
+    "tag": "Uncertain",
+    "reason": "Played 36.9 bei 455 Einsätzen, T4 15.8. Wiederholter Draw braucht kleine eintretende Kreaturen.",
+    "action": "Test out"
+  },
+  "Yavimaya, Cradle of Growth": {
+    "tag": "Uncertain",
+    "reason": "T4 20.9 ist ordentlich. Grün-Fixing und Nutzen für Fetches müssen gegen den farbneutralen Slot abgewogen werden.",
+    "action": "Test out"
+  },
+  "Containment Priest": {
+    "tag": "Uncertain",
+    "reason": "Drawn 30.1 und Played 29.8. Gegen passende Combo-Linien wichtig; kann eigene Feld-Tutoren stören.",
+    "action": "Keep in main"
+  },
+  "Esper Sentinel": {
+    "tag": "Uncertain",
+    "reason": "Played 34.0 und T4 26.8 stützen die frühe Kartensteuer. Vorerst geschützt.",
+    "action": "Keep in main"
+  },
+  "Fierce Guardianship": {
+    "tag": "Uncertain",
+    "reason": "Drawn 35.2 und T4 21.1 stützen kostenlose Interaktion. Commander-Bedingung bleibt relevant.",
+    "action": "Keep in main"
+  },
+  "Flawless Maneuver": {
+    "tag": "Uncertain",
+    "reason": "Gute Drawn-, Played- und T4-WR stützen den situativen Boardschutz. Zerstörungsschutz hilft gegen bestimmte Wipes.",
+    "action": "Keep in main"
+  },
+  "Gemstone Caverns": {
+    "tag": "Uncertain",
+    "reason": "T4 23.5 und Played 32.2 sind gut. Der Startspielervorteil lässt sich nur separat messen.",
+    "action": "Keep in main"
+  },
+  "Intruder Alarm": {
+    "tag": "Uncertain",
+    "reason": "Played 35.5 bei 1'200 Einsätzen, T4 20.8. Tap- und ETB-Synergie bleibt interessant, Gegner können profitieren.",
+    "action": "Keep in main"
+  },
+  "Lavinia, Azorius Renegade": {
+    "tag": "Uncertain",
+    "reason": "Played 33.8 und T4 20.5 stützen die Stax-Rolle. Nutzen hängt von gegnerischen Spells ab.",
+    "action": "Keep in main"
+  },
+  "Path to Exile": {
+    "tag": "Uncertain",
+    "reason": "Drawn 30.8, Played 23.3 und T4 17.8. Exile bleibt wichtig, Ramp-Nachteil beachten.",
+    "action": "Keep in main"
+  },
+  "Swords to Plowshares": {
+    "tag": "Uncertain",
+    "reason": "Played 21.2 und T4 16.6 bleiben mässig. Günstiges Exile erfüllt eine wichtige Interaktionsrolle.",
+    "action": "Keep in main"
+  },
+  "Voice of Victory": {
+    "tag": "Uncertain",
+    "reason": "Drawn 32.3 und Played 32.8 stützen Schutz eigener Züge. Als Human mit Mobilize vorerst behalten.",
+    "action": "Keep in main"
+  },
+  "Aragorn and Arwen, Wed": {
+    "tag": "Uncertain",
+    "reason": "Played 51.1 bei 45 Einsätzen und T4 27.6 stützen Human-Synergie. Sechs Mana bleiben teuer.",
+    "action": "Priority in"
+  },
+  "Lightning Greaves": {
+    "tag": "Uncertain",
+    "reason": "Drawn 35.6, Played 37.0 und T4 25.9 sind gut. Haste für Mana-Humans hilft, Shroud behindert eigene Ziele.",
+    "action": "Priority in"
+  },
+  "Flusterstorm": {
+    "tag": "Uncertain",
+    "reason": "Drawn 35.0 und T4 29.7 sind gut, Played 15.4 bei nur 13 Einsätzen. Gegen passende Spell-Ketten gezielt prüfen.",
+    "action": "Priority in"
+  },
+  "Teferi's Protection": {
+    "tag": "Uncertain",
+    "reason": "Played 40.7 bei nur 27 Einsätzen und T4 19.6 stützen situativen Schutz. Phasing ist gegen viele Wipes relevant.",
+    "action": "Priority in"
+  },
+  "Veil of Summer": {
+    "tag": "Uncertain",
+    "reason": "Drawn 32.4, Played 36.4 bei elf Einsätzen, T4 17.2. Gegen Blau/Schwarz interessant, kleines Nutzungs-N.",
+    "action": "Priority in"
+  },
+  "Tamiyo's Safekeeping": {
+    "tag": "Uncertain",
+    "reason": "Played 19.5 und T4 14.8 bleiben mässig. Günstiger Einzelzielschutz kann wichtige Permanents retten.",
+    "action": "Priority in"
+  },
+  "Displacer Kitten": {
+    "tag": "Uncertain",
+    "reason": "Played 39.1 bei 69 Einsätzen und T4 18.0 stützen Blink-Synergien. Wert hängt von nutzbaren Nichtkreaturen und ETBs ab.",
+    "action": "Priority in"
+  },
+  "Mana Drain": {
+    "tag": "Uncertain",
+    "reason": "Drawn 33.7 und T4 29.3, Played 20.7 bei 29 Einsätzen. Doppelt Blau und Mana-Rückfluss gesondert prüfen.",
+    "action": "Priority in"
+  },
+  "Rhystic Study": {
+    "tag": "Uncertain",
+    "reason": "Drawn 35.6 und Played 38.0 stützen Draw. T4 17.6 ist weniger auffällig; langsamerer Value bleibt relevant.",
+    "action": "Priority in"
+  },
+  "Jeska's Will": {
+    "tag": "Uncertain",
+    "reason": "Played 46.8 bei 79 Einsätzen, T4 20.0. Commander erhöht den Nutzen beider Modi.",
+    "action": "Priority in"
+  },
+  "Seedborn Muse": {
+    "tag": "Uncertain",
+    "reason": "Played 44.4 und T4 20.8 stützen wiederholtes Enttappen. Der Ertrag hängt von Aktivierungen und offenen Spells ab.",
+    "action": "Priority in"
+  },
+  "Survival of the Fittest": {
+    "tag": "Uncertain",
+    "reason": "T4 1.9 bei 53 frühen Zugriffen ist sehr niedrig. Wiederholter Kreaturentutor passt, Abwurf und Pilotnutzung gezielt prüfen.",
+    "action": "Priority in"
+  },
+  "Grand Arbiter Augustin IV": {
+    "tag": "Uncertain",
+    "reason": "Played 34.9 und T4 19.3 stützen Tax und Kostenreduktion. Wirkung variiert mit dem Pod.",
+    "action": "Priority in"
+  },
+  "Chrome Mox": {
+    "tag": "Uncertain",
+    "reason": "Drawn 33.3, Played 32.7 und T4 22.7 stützen frühes Tempo. Kartenverlust bleibt relevant.",
+    "action": "Priority in"
+  },
+  "Grim Monolith": {
+    "tag": "Uncertain",
+    "reason": "Drawn 37.6 und T4 29.4 sind gut. Farblose Beschleunigung und Enttappkosten begrenzen die Nutzung.",
+    "action": "Priority in"
+  },
+  "Mox Diamond": {
+    "tag": "Uncertain",
+    "reason": "Alle drei Werte sind gut. Landabwurf und Handqualität bestimmen, ob das kostenlose Fixing sinnvoll ist.",
+    "action": "Priority in"
+  },
+  "Katilda, Dawnhart Prime": {
+    "tag": "Uncertain",
+    "reason": "Drawn 22.8 und T4 9.1 sind schwach, Played 27.2 bei 195 Einsätzen. Human-Mana bleibt interessant; Nutzung prüfen.",
+    "action": "Priority in"
+  },
+  "Ragavan, Nimble Pilferer": {
+    "tag": "Uncertain",
+    "reason": "Drawn 39.0 und T4 23.6 sind gut. Combat-Treffer und fehlende Human-Synergie begrenzen die Sicherheit.",
+    "action": "Priority in"
+  },
+  "Myrel, Shield of Argive": {
+    "tag": "Uncertain",
+    "reason": "Drawn 33.3, Played 31.1 und T4 25.0 stützen den Human-Plan. Schutz eigener Züge und skalierende Soldiers bleiben interessant.",
+    "action": "Priority in"
+  },
+  "Neheb, Dreadhorde Champion": {
+    "tag": "Uncertain",
+    "reason": "Played 33.3 bei 42 Einsätzen und T4 10.7. Combat-abhängiges Mana und Karten sind situational interessant.",
+    "action": "Priority in"
+  },
+  "Saffi Eriksdotter": {
+    "tag": "Uncertain",
+    "reason": "Drawn 41.2, Played 39.7 und T4 27.1 stützen günstigen Kreaturenschutz. Exile wird nicht abgefangen.",
+    "action": "Priority in"
+  },
+  "Aven Mindcensor": {
+    "tag": "Uncertain",
+    "reason": "Played 37.8 und T4 25.5 stützen Flash-Hate. Gegnerische Suchen bestimmen den Nutzen.",
+    "action": "Priority in"
+  },
+  "Rocco, Cabaretti Caterer": {
+    "tag": "Uncertain",
+    "reason": "Played 35.7 bei 42 Einsätzen, T4 15.8. Direkter Kreaturentutor ist stark, drei Farben und X kosten Tempo.",
+    "action": "Priority in"
+  },
+  "Sigarda, Font of Blessings": {
+    "tag": "Uncertain",
+    "reason": "Played 41.7 bei 48 Einsätzen, T4 20.4. Schutz und Human-Topdeck-Zugriff brauchen passende Karten.",
+    "action": "Priority in"
+  },
+  "Aurelia, the Warleader": {
+    "tag": "Uncertain",
+    "reason": "Played 63.6 bei nur 22 Einsätzen, Drawn 36.6. Zusätzlicher Kampf ist wertvoll, die Kosten sind hoch.",
+    "action": "Priority in"
+  },
+  "Guardian of Faith": {
+    "tag": "Uncertain",
+    "reason": "Played 39.3 und T4 18.3 stützen Flash-Phasing. Zeitpunkt und fehlende Human-Synergie bleiben relevant.",
+    "action": "Priority in"
+  },
+  "Elvish Spirit Guide": {
+    "tag": "Uncertain",
+    "reason": "Drawn 38.0 und T4 26.3, Played N 0. Einmal-Mana aus der Hand braucht eine eigene Nutzungsprüfung.",
+    "action": "Priority in"
+  },
+  "Neoform": {
+    "tag": "Uncertain",
+    "reason": "Played 28.7 und T4 14.7 sind mässig. Günstiger Feld-Tutor verlangt Opfer und exakten Mana-Wert.",
+    "action": "Priority in"
+  },
+  "Reconnaissance": {
+    "tag": "Uncertain",
+    "reason": "Drawn 32.7 und T4 16.4, Played N 0. Combat-Tricks sind interessant, die tatsächliche Nutzung ist ungeklärt.",
+    "action": "Priority in"
+  },
+  "Nature's Will": {
+    "tag": "Uncertain",
+    "reason": "T4 25.5, Drawn 41.0, Played N 0. Mana-Rückgewinn nach Combat ist interessant, Nutzung prüfen.",
+    "action": "Priority in"
+  },
+  "Silence": {
+    "tag": "Uncertain",
+    "reason": "Drawn 23.1, Played 21.9 und T4 11.5 sind schwach. Als günstiger Zugschutz situativ wichtig; Schutzbedarf gezielt prüfen.",
+    "action": "Test in"
+  },
+  "Generous Gift": {
+    "tag": "Uncertain",
+    "reason": "Drawn 35.0, Played 25.4 und T4 14.3. Breites Removal bleibt nützlich, kostet drei Mana und gibt einen Körper.",
+    "action": "Test in"
+  },
+  "Beast Within": {
+    "tag": "Uncertain",
+    "reason": "Drawn 35.0 und T4 21.6, Played 22.5 bei 40 Einsätzen. Flexibles Removal mit Token-Nachteil.",
+    "action": "Test in"
+  },
+  "Chaos Warp": {
+    "tag": "Uncertain",
+    "reason": "Drawn 40.2, Played 26.1 bei 23 Einsätzen und T4 26.8. Zufälliger Ersatz bleibt riskant.",
+    "action": "Test in"
+  },
+  "Dovin's Veto": {
+    "tag": "Uncertain",
+    "reason": "Drawn 32.0 und T4 20.0, Played 22.6 bei 31 Einsätzen. Sicherer Noncreature-Counter mit engerem Zielbereich.",
+    "action": "Test in"
+  },
+  "An Offer You Can't Refuse": {
+    "tag": "Uncertain",
+    "reason": "Drawn 40.0, Played 33.3 und T4 24.1 stützen günstige Interaktion. Zwei Treasures können den Gegner beschleunigen.",
+    "action": "Test in"
+  },
+  "Boros Charm": {
+    "tag": "Uncertain",
+    "reason": "Played 41.7 bei 24 Einsätzen, T4 17.2. Board-Schutz und Double Strike sind flexibel, Drawn 28.0 bleibt mässig.",
+    "action": "Test in"
+  },
+  "Get Lost": {
+    "tag": "Uncertain",
+    "reason": "Drawn 33.3, Played 28.2 und T4 22.7. Günstiges Removal, die Maps geben dem Gegner Ressourcen.",
+    "action": "Test in"
+  },
+  "Mystical Tutor": {
+    "tag": "Uncertain",
+    "reason": "Drawn 31.4, Played 30.6, T4 10.3. Flexibler Tutor, der erst auf die Bibliothek legt.",
+    "action": "Test in"
+  },
+  "Narset, Parter of Veils": {
+    "tag": "Uncertain",
+    "reason": "Drawn 37.0 und Played 45.3 bei 64 Einsätzen. Draw-Auswahl und Hate sind interessant, Boardschutz fehlt.",
+    "action": "Test in"
+  },
+  "Crop Rotation": {
+    "tag": "Uncertain",
+    "reason": "Alle drei Werte sind ordentlich. Cradle-Suche kann stark sein, kostet aber ein Land und eine Karte.",
+    "action": "Test in"
+  },
+  "Sylvan Primordial": {
+    "tag": "Weak",
+    "reason": "Drawn 20.0 und T4 9.1 sind schwach. Played 35.3 beruht auf 34 Einsätzen. Sieben Mana und fehlende Human-Synergie sprechen gegen den Slot.",
+    "action": "Test in"
+  },
+  "Ancient Tomb": {
+    "tag": "Uncertain",
+    "reason": "Drawn 30.5 und T4 22.4 stützen Tempo. Die Landvergleiche sind auf die verfügbaren Farben begrenzt.",
+    "action": "Test in"
+  },
+  "Mana Vault": {
+    "tag": "Weak",
+    "reason": "Drawn und Played liegen bei 21.6, T4 bei 14.5. Einmaliges farbloses Tempo und Enttappkosten liefern gegenüber den Alternativen keinen klaren Beitrag.",
+    "action": "Test in"
+  },
+  "Mox Amber": {
+    "tag": "Uncertain",
+    "reason": "Drawn 30.4, Played 30.1 und T4 20.7. Kostenloses Mana braucht ein passendes legendäres Permanent.",
+    "action": "Test in"
+  },
+  "Hero of Precinct One": {
+    "tag": "Uncertain",
+    "reason": "Drawn 26.0, Played 28.4 und T4 17.5 sind mässig. Human-Tokens passen, benötigen aber weitere mehrfarbige Spells.",
+    "action": "Test in"
+  },
+  "Faerie Mastermind": {
+    "tag": "Uncertain",
+    "reason": "T4 19.3, Played 25.0. Flash und Draw helfen, Auslöser hängen von gegnerischen Karten ab.",
+    "action": "Test in"
+  },
+  "General Ferrous Rokiric": {
+    "tag": "Uncertain",
+    "reason": "Played 36.1 und T4 22.8 stützen Golem-Tokens. Mehrfarbige Folgespells sind nötig.",
+    "action": "Test in"
+  },
+  "Thalia, Heretic Cathar": {
+    "tag": "Uncertain",
+    "reason": "Drawn 37.0, Played 40.7 und T4 26.4 stützen den Human-Stax-Plan. Wirkung hängt von gegnerischem Tempo ab.",
+    "action": "Test in"
+  },
+  "Meddling Mage": {
+    "tag": "Uncertain",
+    "reason": "Played 30.1 und T4 11.5 bleiben gemischt. Die Wahl des richtigen Spells ist stark podabhängig.",
+    "action": "Test in"
+  },
+  "Eternal Witness": {
+    "tag": "Uncertain",
+    "reason": "Drawn 44.0 und Played 52.7 bei 55 Einsätzen sind auffällig gut. Human mit flexibler Rückholung, T4 20.4 stützt das Signal.",
+    "action": "Test in"
+  },
+  "Hero of Bladehold": {
+    "tag": "Uncertain",
+    "reason": "Played 37.9 und T4 19.7 stützen Combat. Vier Mana und ein erfolgreicher Angriff sind nötig.",
+    "action": "Test in"
+  },
+  "Mystic Remora": {
+    "tag": "Uncertain",
+    "reason": "Drawn 46.6, Played 47.2 und T4 37.7 sind auffällig gut. Noncreature-Dichte und Unterhalt bleiben wichtige Bedingungen.",
+    "action": "Test in"
+  },
+  "Eldritch Evolution": {
+    "tag": "Uncertain",
+    "reason": "Played 37.3 und T4 23.2 stützen Tutor-Linien. Opferkosten und passende Ziele begrenzen die Flexibilität.",
+    "action": "Test in"
+  }
+}

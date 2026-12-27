@@ -22,3 +22,6 @@ Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](../../../docs/GITHUB_PAGES.m
 - [Qualitative B4 classification](../../../docs/reports/aragorn/2026-12-27-b4-qualitative/report.html)
 
 - [Integrated qualitative B4 review](../../../docs/reports/aragorn/2026-12-27-b4-integrated/report.html)
+
+- [Uncertain review](../../../docs/reports/aragorn/2026-12-27-b4-uncertain-review/report.html)
+- [Constrained B4 four-swap test](../../../docs/reports/aragorn/2026-12-27-b4-constrained4/report.html)

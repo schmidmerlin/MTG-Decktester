@@ -1,0 +1,2470 @@
+bracket,card,origin,source,n,wins,wr
+B4,"Adeline, Resplendent Cathar",extra,Arcane Denial,2,1,50.0
+B4,"Adeline, Resplendent Cathar",extra,Archivist of Oghma,13,2,15.384615384615385
+B4,"Adeline, Resplendent Cathar",extra,Beast Whisperer,78,44,56.41025641025641
+B4,"Adeline, Resplendent Cathar",extra,"Chulane, Teller of Tales",51,43,84.31372549019608
+B4,"Adeline, Resplendent Cathar",extra,Esper Sentinel,28,10,35.714285714285715
+B4,"Adeline, Resplendent Cathar",extra,"Galadriel, Light of Valinor",16,9,56.25
+B4,"Adeline, Resplendent Cathar",extra,Inga and Esika,29,23,79.3103448275862
+B4,"Adeline, Resplendent Cathar",extra,Kutzil,22,20,90.9090909090909
+B4,"Adeline, Resplendent Cathar",extra,Mass Appeal,33,20,60.60606060606061
+B4,"Adeline, Resplendent Cathar",extra,Mentor of the Meek,21,9,42.857142857142854
+B4,"Adeline, Resplendent Cathar",extra,Mystic Remora,6,3,50.0
+B4,"Adeline, Resplendent Cathar",extra,Rhystic Study,1,0,0.0
+B4,"Adeline, Resplendent Cathar",extra,"Selvala, Heart of the Wilds",14,4,28.571428571428573
+B4,"Adeline, Resplendent Cathar",extra,The One Ring,43,24,55.81395348837209
+B4,"Adeline, Resplendent Cathar",extra,The Queen of Dale,23,5,21.73913043478261
+B4,"Adeline, Resplendent Cathar",extra,Veil of Summer,1,0,0.0
+B4,"Adeline, Resplendent Cathar",normal,,594,143,24.074074074074073
+B4,"Adeline, Resplendent Cathar",opening,,427,92,21.54566744730679
+B4,An Offer You Can't Refuse,extra,Archivist of Oghma,1,0,0.0
+B4,An Offer You Can't Refuse,extra,Beast Whisperer,5,3,60.0
+B4,An Offer You Can't Refuse,extra,"Chulane, Teller of Tales",4,4,100.0
+B4,An Offer You Can't Refuse,extra,Esper Sentinel,1,0,0.0
+B4,An Offer You Can't Refuse,extra,Faerie Mastermind,1,0,0.0
+B4,An Offer You Can't Refuse,extra,"Galadriel, Light of Valinor",4,4,100.0
+B4,An Offer You Can't Refuse,extra,Inga and Esika,1,1,100.0
+B4,An Offer You Can't Refuse,extra,Kutzil,2,1,50.0
+B4,An Offer You Can't Refuse,extra,Mass Appeal,3,3,100.0
+B4,An Offer You Can't Refuse,extra,Mentor of the Meek,1,1,100.0
+B4,An Offer You Can't Refuse,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,An Offer You Can't Refuse,extra,The One Ring,3,3,100.0
+B4,An Offer You Can't Refuse,extra,The Queen of Dale,4,2,50.0
+B4,An Offer You Can't Refuse,normal,,38,11,28.94736842105263
+B4,An Offer You Can't Refuse,opening,,31,7,22.580645161290324
+B4,Ancient Tomb,extra,Archivist of Oghma,2,1,50.0
+B4,Ancient Tomb,extra,Beast Whisperer,16,9,56.25
+B4,Ancient Tomb,extra,"Chulane, Teller of Tales",15,6,40.0
+B4,Ancient Tomb,extra,Esper Sentinel,8,3,37.5
+B4,Ancient Tomb,extra,Inga and Esika,5,3,60.0
+B4,Ancient Tomb,extra,Kutzil,9,9,100.0
+B4,Ancient Tomb,extra,Mass Appeal,14,3,21.428571428571427
+B4,Ancient Tomb,extra,Mentor of the Meek,12,7,58.333333333333336
+B4,Ancient Tomb,extra,"Selvala, Heart of the Wilds",8,1,12.5
+B4,Ancient Tomb,extra,The One Ring,6,6,100.0
+B4,Ancient Tomb,extra,The Queen of Dale,2,1,50.0
+B4,Ancient Tomb,normal,,154,39,25.324675324675326
+B4,Ancient Tomb,opening,,133,29,21.804511278195488
+B4,"Aragorn and Arwen, Wed",extra,Arcane Denial,2,0,0.0
+B4,"Aragorn and Arwen, Wed",extra,Archivist of Oghma,1,0,0.0
+B4,"Aragorn and Arwen, Wed",extra,Beast Whisperer,2,0,0.0
+B4,"Aragorn and Arwen, Wed",extra,"Chulane, Teller of Tales",2,2,100.0
+B4,"Aragorn and Arwen, Wed",extra,Esper Sentinel,2,0,0.0
+B4,"Aragorn and Arwen, Wed",extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,"Aragorn and Arwen, Wed",extra,Inga and Esika,4,3,75.0
+B4,"Aragorn and Arwen, Wed",extra,Kutzil,3,2,66.66666666666667
+B4,"Aragorn and Arwen, Wed",extra,Mass Appeal,5,2,40.0
+B4,"Aragorn and Arwen, Wed",extra,"Selvala, Heart of the Wilds",2,0,0.0
+B4,"Aragorn and Arwen, Wed",extra,The One Ring,2,1,50.0
+B4,"Aragorn and Arwen, Wed",extra,The Queen of Dale,2,2,100.0
+B4,"Aragorn and Arwen, Wed",normal,,44,12,27.272727272727273
+B4,"Aragorn and Arwen, Wed",opening,,28,7,25.0
+B4,"Aragorn and Arwen, Wed",tutor,,1,1,100.0
+B4,Arcane Denial,extra,Archivist of Oghma,2,1,50.0
+B4,Arcane Denial,extra,Beast Whisperer,55,39,70.9090909090909
+B4,Arcane Denial,extra,"Chulane, Teller of Tales",43,32,74.4186046511628
+B4,Arcane Denial,extra,Esper Sentinel,21,13,61.904761904761905
+B4,Arcane Denial,extra,"Galadriel, Light of Valinor",14,8,57.142857142857146
+B4,Arcane Denial,extra,Inga and Esika,19,15,78.94736842105263
+B4,Arcane Denial,extra,Kutzil,15,15,100.0
+B4,Arcane Denial,extra,Mass Appeal,36,27,75.0
+B4,Arcane Denial,extra,Mentor of the Meek,23,9,39.130434782608695
+B4,Arcane Denial,extra,Mystic Remora,1,1,100.0
+B4,Arcane Denial,extra,"Selvala, Heart of the Wilds",9,5,55.55555555555556
+B4,Arcane Denial,extra,The One Ring,24,14,58.333333333333336
+B4,Arcane Denial,extra,The Queen of Dale,14,3,21.428571428571427
+B4,Arcane Denial,normal,,403,105,26.054590570719604
+B4,Arcane Denial,opening,,327,67,20.489296636085626
+B4,Arcane Denial,tutor,,1,0,0.0
+B4,Arcane Signet,extra,Arcane Denial,2,0,0.0
+B4,Arcane Signet,extra,Archivist of Oghma,9,3,33.333333333333336
+B4,Arcane Signet,extra,Beast Whisperer,52,32,61.53846153846154
+B4,Arcane Signet,extra,"Chulane, Teller of Tales",39,25,64.1025641025641
+B4,Arcane Signet,extra,Esper Sentinel,18,10,55.55555555555556
+B4,Arcane Signet,extra,Faerie Mastermind,1,1,100.0
+B4,Arcane Signet,extra,"Galadriel, Light of Valinor",10,4,40.0
+B4,Arcane Signet,extra,Inga and Esika,18,14,77.77777777777777
+B4,Arcane Signet,extra,Kutzil,25,20,80.0
+B4,Arcane Signet,extra,Mass Appeal,28,21,75.0
+B4,Arcane Signet,extra,Mentor of the Meek,23,11,47.82608695652174
+B4,Arcane Signet,extra,Mystic Remora,1,0,0.0
+B4,Arcane Signet,extra,"Selvala, Heart of the Wilds",6,3,50.0
+B4,Arcane Signet,extra,The One Ring,24,10,41.666666666666664
+B4,Arcane Signet,extra,The Queen of Dale,17,3,17.647058823529413
+B4,Arcane Signet,normal,,375,80,21.333333333333332
+B4,Arcane Signet,opening,,441,87,19.727891156462587
+B4,Arcane Signet,tutor,,1,1,100.0
+B4,Archivist of Oghma,extra,Arcane Denial,6,1,16.666666666666668
+B4,Archivist of Oghma,extra,Beast Whisperer,62,38,61.29032258064516
+B4,Archivist of Oghma,extra,"Chulane, Teller of Tales",36,32,88.88888888888889
+B4,Archivist of Oghma,extra,Esper Sentinel,24,7,29.166666666666668
+B4,Archivist of Oghma,extra,Faerie Mastermind,1,0,0.0
+B4,Archivist of Oghma,extra,"Galadriel, Light of Valinor",8,4,50.0
+B4,Archivist of Oghma,extra,Inga and Esika,17,14,82.3529411764706
+B4,Archivist of Oghma,extra,Kutzil,9,9,100.0
+B4,Archivist of Oghma,extra,Mass Appeal,21,14,66.66666666666667
+B4,Archivist of Oghma,extra,Mentor of the Meek,25,15,60.0
+B4,Archivist of Oghma,extra,Mystic Remora,1,0,0.0
+B4,Archivist of Oghma,extra,"Neheb, Dreadhorde Champion",1,0,0.0
+B4,Archivist of Oghma,extra,"Selvala, Heart of the Wilds",9,2,22.22222222222222
+B4,Archivist of Oghma,extra,The One Ring,44,22,50.0
+B4,Archivist of Oghma,extra,The Queen of Dale,20,9,45.0
+B4,Archivist of Oghma,normal,,423,103,24.34988179669031
+B4,Archivist of Oghma,opening,,445,113,25.39325842696629
+B4,Arid Mesa,extra,Arcane Denial,8,2,25.0
+B4,Arid Mesa,extra,Archivist of Oghma,7,1,14.285714285714286
+B4,Arid Mesa,extra,Beast Whisperer,71,42,59.15492957746479
+B4,Arid Mesa,extra,"Chulane, Teller of Tales",43,34,79.06976744186046
+B4,Arid Mesa,extra,Esper Sentinel,27,10,37.03703703703704
+B4,Arid Mesa,extra,Inga and Esika,28,23,82.14285714285714
+B4,Arid Mesa,extra,Kutzil,19,13,68.42105263157895
+B4,Arid Mesa,extra,Mass Appeal,33,18,54.54545454545455
+B4,Arid Mesa,extra,Mentor of the Meek,48,28,58.333333333333336
+B4,Arid Mesa,extra,Rhystic Study,2,0,0.0
+B4,Arid Mesa,extra,"Selvala, Heart of the Wilds",14,6,42.857142857142854
+B4,Arid Mesa,extra,The One Ring,47,25,53.191489361702125
+B4,Arid Mesa,extra,The Queen of Dale,23,8,34.78260869565217
+B4,Arid Mesa,normal,,554,130,23.465703971119133
+B4,Arid Mesa,opening,,702,131,18.66096866096866
+B4,Aura Shards,extra,Arcane Denial,7,3,42.857142857142854
+B4,Aura Shards,extra,Archivist of Oghma,13,6,46.15384615384615
+B4,Aura Shards,extra,Beast Whisperer,92,61,66.30434782608695
+B4,Aura Shards,extra,"Chulane, Teller of Tales",41,27,65.85365853658537
+B4,Aura Shards,extra,Esper Sentinel,23,8,34.78260869565217
+B4,Aura Shards,extra,Faerie Mastermind,1,0,0.0
+B4,Aura Shards,extra,"Galadriel, Light of Valinor",19,11,57.89473684210526
+B4,Aura Shards,extra,Inga and Esika,24,16,66.66666666666667
+B4,Aura Shards,extra,Kutzil,16,13,81.25
+B4,Aura Shards,extra,Mass Appeal,41,29,70.73170731707317
+B4,Aura Shards,extra,Mentor of the Meek,29,21,72.41379310344827
+B4,Aura Shards,extra,Mystic Remora,4,2,50.0
+B4,Aura Shards,extra,"Selvala, Heart of the Wilds",10,4,40.0
+B4,Aura Shards,extra,The One Ring,45,18,40.0
+B4,Aura Shards,extra,The Queen of Dale,33,10,30.303030303030305
+B4,Aura Shards,normal,,565,132,23.36283185840708
+B4,Aura Shards,opening,,413,76,18.401937046004843
+B4,Aura Shards,tutor,,6,3,50.0
+B4,"Aurelia, the Warleader",extra,Archivist of Oghma,2,0,0.0
+B4,"Aurelia, the Warleader",extra,Beast Whisperer,10,7,70.0
+B4,"Aurelia, the Warleader",extra,"Chulane, Teller of Tales",5,5,100.0
+B4,"Aurelia, the Warleader",extra,Esper Sentinel,4,1,25.0
+B4,"Aurelia, the Warleader",extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,"Aurelia, the Warleader",extra,Inga and Esika,2,2,100.0
+B4,"Aurelia, the Warleader",extra,Kutzil,2,2,100.0
+B4,"Aurelia, the Warleader",extra,Mass Appeal,7,3,42.857142857142854
+B4,"Aurelia, the Warleader",extra,Mentor of the Meek,4,3,75.0
+B4,"Aurelia, the Warleader",extra,The One Ring,1,0,0.0
+B4,"Aurelia, the Warleader",extra,The Queen of Dale,1,0,0.0
+B4,"Aurelia, the Warleader",normal,,33,7,21.21212121212121
+B4,"Aurelia, the Warleader",opening,,28,6,21.428571428571427
+B4,Avacyn's Pilgrim,extra,Arcane Denial,10,4,40.0
+B4,Avacyn's Pilgrim,extra,Archivist of Oghma,10,3,30.0
+B4,Avacyn's Pilgrim,extra,Beast Whisperer,72,44,61.111111111111114
+B4,Avacyn's Pilgrim,extra,"Chulane, Teller of Tales",46,36,78.26086956521739
+B4,Avacyn's Pilgrim,extra,Esper Sentinel,23,6,26.08695652173913
+B4,Avacyn's Pilgrim,extra,"Galadriel, Light of Valinor",21,11,52.38095238095238
+B4,Avacyn's Pilgrim,extra,Inga and Esika,34,20,58.8235294117647
+B4,Avacyn's Pilgrim,extra,Kutzil,17,15,88.23529411764706
+B4,Avacyn's Pilgrim,extra,Mass Appeal,52,32,61.53846153846154
+B4,Avacyn's Pilgrim,extra,Mentor of the Meek,30,17,56.666666666666664
+B4,Avacyn's Pilgrim,extra,Mystic Remora,5,0,0.0
+B4,Avacyn's Pilgrim,extra,Rhystic Study,1,1,100.0
+B4,Avacyn's Pilgrim,extra,"Selvala, Heart of the Wilds",9,2,22.22222222222222
+B4,Avacyn's Pilgrim,extra,The One Ring,35,18,51.42857142857143
+B4,Avacyn's Pilgrim,extra,The Queen of Dale,25,8,32.0
+B4,Avacyn's Pilgrim,extra,Veil of Summer,1,1,100.0
+B4,Avacyn's Pilgrim,normal,,582,133,22.852233676975946
+B4,Avacyn's Pilgrim,opening,,627,114,18.181818181818183
+B4,Avacyn's Pilgrim,return,,1,0,0.0
+B4,Avacyn's Pilgrim,tutor,,9,1,11.11111111111111
+B4,Avacyn's Pilgrim,tutor,Eladamri's Call,1,1,100.0
+B4,Avacyn's Pilgrim,tutor,Ranger-Captain of Eos,24,15,62.5
+B4,Avacyn's Pilgrim,tutor,Recruiter of the Guard,14,9,64.28571428571429
+B4,Aven Mindcensor,extra,Beast Whisperer,5,2,40.0
+B4,Aven Mindcensor,extra,"Chulane, Teller of Tales",5,4,80.0
+B4,Aven Mindcensor,extra,"Galadriel, Light of Valinor",4,1,25.0
+B4,Aven Mindcensor,extra,Inga and Esika,3,2,66.66666666666667
+B4,Aven Mindcensor,extra,Kutzil,2,0,0.0
+B4,Aven Mindcensor,extra,Mass Appeal,1,0,0.0
+B4,Aven Mindcensor,extra,Mentor of the Meek,2,1,50.0
+B4,Aven Mindcensor,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,Aven Mindcensor,extra,The One Ring,5,1,20.0
+B4,Aven Mindcensor,normal,,48,12,25.0
+B4,Aven Mindcensor,opening,,27,6,22.22222222222222
+B4,Beast Whisperer,extra,Arcane Denial,6,1,16.666666666666668
+B4,Beast Whisperer,extra,Archivist of Oghma,8,1,12.5
+B4,Beast Whisperer,extra,"Chulane, Teller of Tales",51,43,84.31372549019608
+B4,Beast Whisperer,extra,Esper Sentinel,33,18,54.54545454545455
+B4,Beast Whisperer,extra,Faerie Mastermind,1,0,0.0
+B4,Beast Whisperer,extra,"Galadriel, Light of Valinor",32,18,56.25
+B4,Beast Whisperer,extra,Inga and Esika,27,16,59.25925925925926
+B4,Beast Whisperer,extra,Kutzil,23,18,78.26086956521739
+B4,Beast Whisperer,extra,Mass Appeal,32,22,68.75
+B4,Beast Whisperer,extra,Mentor of the Meek,26,14,53.84615384615385
+B4,Beast Whisperer,extra,Mystic Remora,3,1,33.333333333333336
+B4,Beast Whisperer,extra,"Neheb, Dreadhorde Champion",2,0,0.0
+B4,Beast Whisperer,extra,Rhystic Study,1,0,0.0
+B4,Beast Whisperer,extra,"Selvala, Heart of the Wilds",12,6,50.0
+B4,Beast Whisperer,extra,The One Ring,30,13,43.333333333333336
+B4,Beast Whisperer,extra,The Queen of Dale,16,6,37.5
+B4,Beast Whisperer,normal,,550,163,29.636363636363637
+B4,Beast Whisperer,opening,,473,91,19.23890063424947
+B4,Beast Whisperer,tutor,,44,3,6.818181818181818
+B4,Beast Whisperer,tutor,Eladamri's Call,453,83,18.322295805739515
+B4,Beast Within,extra,Arcane Denial,1,1,100.0
+B4,Beast Within,extra,Beast Whisperer,4,4,100.0
+B4,Beast Within,extra,"Chulane, Teller of Tales",7,5,71.42857142857143
+B4,Beast Within,extra,Esper Sentinel,1,0,0.0
+B4,Beast Within,extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,Beast Within,extra,Inga and Esika,4,3,75.0
+B4,Beast Within,extra,Kutzil,2,1,50.0
+B4,Beast Within,extra,Mass Appeal,3,3,100.0
+B4,Beast Within,extra,Mentor of the Meek,3,2,66.66666666666667
+B4,Beast Within,extra,"Selvala, Heart of the Wilds",1,1,100.0
+B4,Beast Within,extra,The One Ring,1,1,100.0
+B4,Beast Within,extra,The Queen of Dale,2,0,0.0
+B4,Beast Within,normal,,44,8,18.181818181818183
+B4,Beast Within,opening,,26,6,23.076923076923077
+B4,Beregond of the Guard,extra,Arcane Denial,7,3,42.857142857142854
+B4,Beregond of the Guard,extra,Archivist of Oghma,12,5,41.666666666666664
+B4,Beregond of the Guard,extra,Beast Whisperer,90,59,65.55555555555556
+B4,Beregond of the Guard,extra,"Chulane, Teller of Tales",62,50,80.64516129032258
+B4,Beregond of the Guard,extra,Esper Sentinel,34,16,47.05882352941177
+B4,Beregond of the Guard,extra,"Galadriel, Light of Valinor",22,16,72.72727272727273
+B4,Beregond of the Guard,extra,Inga and Esika,29,23,79.3103448275862
+B4,Beregond of the Guard,extra,Kutzil,13,10,76.92307692307692
+B4,Beregond of the Guard,extra,Mass Appeal,41,22,53.65853658536585
+B4,Beregond of the Guard,extra,Mentor of the Meek,33,24,72.72727272727273
+B4,Beregond of the Guard,extra,Mystic Remora,2,1,50.0
+B4,Beregond of the Guard,extra,"Selvala, Heart of the Wilds",10,6,60.0
+B4,Beregond of the Guard,extra,The One Ring,48,25,52.083333333333336
+B4,Beregond of the Guard,extra,The Queen of Dale,27,8,29.62962962962963
+B4,Beregond of the Guard,normal,,589,172,29.202037351443124
+B4,Beregond of the Guard,opening,,407,79,19.41031941031941
+B4,Birds of Paradise,extra,Arcane Denial,4,0,0.0
+B4,Birds of Paradise,extra,Archivist of Oghma,12,3,25.0
+B4,Birds of Paradise,extra,Beast Whisperer,70,42,60.0
+B4,Birds of Paradise,extra,"Chulane, Teller of Tales",41,30,73.17073170731707
+B4,Birds of Paradise,extra,Esper Sentinel,19,6,31.57894736842105
+B4,Birds of Paradise,extra,Faerie Mastermind,2,0,0.0
+B4,Birds of Paradise,extra,"Galadriel, Light of Valinor",16,7,43.75
+B4,Birds of Paradise,extra,Inga and Esika,18,12,66.66666666666667
+B4,Birds of Paradise,extra,Kutzil,16,12,75.0
+B4,Birds of Paradise,extra,Mass Appeal,34,21,61.76470588235294
+B4,Birds of Paradise,extra,Mentor of the Meek,42,24,57.142857142857146
+B4,Birds of Paradise,extra,Mystic Remora,2,0,0.0
+B4,Birds of Paradise,extra,Rhystic Study,1,1,100.0
+B4,Birds of Paradise,extra,"Selvala, Heart of the Wilds",8,3,37.5
+B4,Birds of Paradise,extra,The One Ring,42,16,38.095238095238095
+B4,Birds of Paradise,extra,The Queen of Dale,18,7,38.888888888888886
+B4,Birds of Paradise,normal,,490,98,20.0
+B4,Birds of Paradise,opening,,561,110,19.607843137254903
+B4,Birds of Paradise,return,,13,1,7.6923076923076925
+B4,Birds of Paradise,tutor,,12,0,0.0
+B4,Birds of Paradise,tutor,Eladamri's Call,4,1,25.0
+B4,Birds of Paradise,tutor,Ranger-Captain of Eos,254,93,36.61417322834646
+B4,Birds of Paradise,tutor,Recruiter of the Guard,23,7,30.434782608695652
+B4,Bloodstained Mire,extra,Arcane Denial,6,1,16.666666666666668
+B4,Bloodstained Mire,extra,Archivist of Oghma,17,5,29.41176470588235
+B4,Bloodstained Mire,extra,Beast Whisperer,61,32,52.459016393442624
+B4,Bloodstained Mire,extra,"Chulane, Teller of Tales",49,35,71.42857142857143
+B4,Bloodstained Mire,extra,Esper Sentinel,25,7,28.0
+B4,Bloodstained Mire,extra,Faerie Mastermind,1,0,0.0
+B4,Bloodstained Mire,extra,"Galadriel, Light of Valinor",2,2,100.0
+B4,Bloodstained Mire,extra,Inga and Esika,22,17,77.27272727272727
+B4,Bloodstained Mire,extra,Kutzil,12,11,91.66666666666667
+B4,Bloodstained Mire,extra,Mass Appeal,24,14,58.333333333333336
+B4,Bloodstained Mire,extra,Mentor of the Meek,28,21,75.0
+B4,Bloodstained Mire,extra,Mystic Remora,2,1,50.0
+B4,Bloodstained Mire,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Bloodstained Mire,extra,Rhystic Study,2,1,50.0
+B4,Bloodstained Mire,extra,"Selvala, Heart of the Wilds",19,3,15.789473684210526
+B4,Bloodstained Mire,extra,The One Ring,35,20,57.142857142857146
+B4,Bloodstained Mire,extra,The Queen of Dale,20,10,50.0
+B4,Bloodstained Mire,normal,,560,136,24.285714285714285
+B4,Bloodstained Mire,opening,,691,137,19.826338639652676
+B4,Bloom Tender,extra,Arcane Denial,6,3,50.0
+B4,Bloom Tender,extra,Archivist of Oghma,16,5,31.25
+B4,Bloom Tender,extra,Beast Whisperer,62,42,67.74193548387096
+B4,Bloom Tender,extra,"Chulane, Teller of Tales",59,50,84.7457627118644
+B4,Bloom Tender,extra,Esper Sentinel,29,13,44.827586206896555
+B4,Bloom Tender,extra,Faerie Mastermind,1,0,0.0
+B4,Bloom Tender,extra,"Galadriel, Light of Valinor",21,14,66.66666666666667
+B4,Bloom Tender,extra,Inga and Esika,23,13,56.52173913043478
+B4,Bloom Tender,extra,Kutzil,14,13,92.85714285714286
+B4,Bloom Tender,extra,Mass Appeal,45,31,68.88888888888889
+B4,Bloom Tender,extra,Mentor of the Meek,23,13,56.52173913043478
+B4,Bloom Tender,extra,Mystic Remora,2,0,0.0
+B4,Bloom Tender,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Bloom Tender,extra,Rhystic Study,2,1,50.0
+B4,Bloom Tender,extra,"Selvala, Heart of the Wilds",9,2,22.22222222222222
+B4,Bloom Tender,extra,The One Ring,37,14,37.83783783783784
+B4,Bloom Tender,extra,The Queen of Dale,24,8,33.333333333333336
+B4,Bloom Tender,normal,,520,136,26.153846153846153
+B4,Bloom Tender,opening,,595,139,23.361344537815125
+B4,Bloom Tender,tutor,,45,8,17.77777777777778
+B4,"Boromir, Warden of the Tower",extra,Arcane Denial,4,3,75.0
+B4,"Boromir, Warden of the Tower",extra,Archivist of Oghma,12,3,25.0
+B4,"Boromir, Warden of the Tower",extra,Beast Whisperer,81,55,67.90123456790124
+B4,"Boromir, Warden of the Tower",extra,"Chulane, Teller of Tales",47,34,72.34042553191489
+B4,"Boromir, Warden of the Tower",extra,Esper Sentinel,21,8,38.095238095238095
+B4,"Boromir, Warden of the Tower",extra,Faerie Mastermind,1,0,0.0
+B4,"Boromir, Warden of the Tower",extra,"Galadriel, Light of Valinor",20,15,75.0
+B4,"Boromir, Warden of the Tower",extra,Inga and Esika,20,13,65.0
+B4,"Boromir, Warden of the Tower",extra,Kutzil,21,17,80.95238095238095
+B4,"Boromir, Warden of the Tower",extra,Mass Appeal,52,26,50.0
+B4,"Boromir, Warden of the Tower",extra,Mentor of the Meek,27,14,51.851851851851855
+B4,"Boromir, Warden of the Tower",extra,Mystic Remora,3,0,0.0
+B4,"Boromir, Warden of the Tower",extra,"Selvala, Heart of the Wilds",11,5,45.45454545454545
+B4,"Boromir, Warden of the Tower",extra,The One Ring,36,18,50.0
+B4,"Boromir, Warden of the Tower",extra,The Queen of Dale,25,8,32.0
+B4,"Boromir, Warden of the Tower",normal,,564,156,27.659574468085108
+B4,"Boromir, Warden of the Tower",opening,,423,104,24.58628841607565
+B4,"Boromir, Warden of the Tower",tutor,,87,64,73.5632183908046
+B4,Boros Charm,extra,Beast Whisperer,7,4,57.142857142857146
+B4,Boros Charm,extra,"Chulane, Teller of Tales",6,2,33.333333333333336
+B4,Boros Charm,extra,Esper Sentinel,2,1,50.0
+B4,Boros Charm,extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,Boros Charm,extra,Inga and Esika,1,0,0.0
+B4,Boros Charm,extra,Kutzil,2,2,100.0
+B4,Boros Charm,extra,Mass Appeal,1,1,100.0
+B4,Boros Charm,extra,Mentor of the Meek,2,1,50.0
+B4,Boros Charm,extra,"Selvala, Heart of the Wilds",2,1,50.0
+B4,Boros Charm,extra,The One Ring,2,1,50.0
+B4,Boros Charm,normal,,36,9,25.0
+B4,Boros Charm,opening,,38,6,15.789473684210526
+B4,"Boseiju, Who Endures",extra,Arcane Denial,8,3,37.5
+B4,"Boseiju, Who Endures",extra,Archivist of Oghma,8,6,75.0
+B4,"Boseiju, Who Endures",extra,Beast Whisperer,69,42,60.869565217391305
+B4,"Boseiju, Who Endures",extra,"Chulane, Teller of Tales",53,37,69.81132075471699
+B4,"Boseiju, Who Endures",extra,Esper Sentinel,24,6,25.0
+B4,"Boseiju, Who Endures",extra,"Galadriel, Light of Valinor",4,2,50.0
+B4,"Boseiju, Who Endures",extra,Inga and Esika,24,18,75.0
+B4,"Boseiju, Who Endures",extra,Kutzil,26,18,69.23076923076923
+B4,"Boseiju, Who Endures",extra,Mass Appeal,32,15,46.875
+B4,"Boseiju, Who Endures",extra,Mentor of the Meek,27,19,70.37037037037037
+B4,"Boseiju, Who Endures",extra,Rhystic Study,2,1,50.0
+B4,"Boseiju, Who Endures",extra,"Selvala, Heart of the Wilds",13,1,7.6923076923076925
+B4,"Boseiju, Who Endures",extra,The One Ring,54,32,59.25925925925926
+B4,"Boseiju, Who Endures",extra,The Queen of Dale,32,9,28.125
+B4,"Boseiju, Who Endures",normal,,564,135,23.93617021276596
+B4,"Boseiju, Who Endures",opening,,524,119,22.709923664122137
+B4,Bountiful Promenade,extra,Arcane Denial,2,1,50.0
+B4,Bountiful Promenade,extra,Archivist of Oghma,8,3,37.5
+B4,Bountiful Promenade,extra,Beast Whisperer,48,23,47.916666666666664
+B4,Bountiful Promenade,extra,"Chulane, Teller of Tales",60,50,83.33333333333333
+B4,Bountiful Promenade,extra,Esper Sentinel,26,11,42.30769230769231
+B4,Bountiful Promenade,extra,Faerie Mastermind,1,0,0.0
+B4,Bountiful Promenade,extra,"Galadriel, Light of Valinor",5,3,60.0
+B4,Bountiful Promenade,extra,Inga and Esika,28,21,75.0
+B4,Bountiful Promenade,extra,Kutzil,21,14,66.66666666666667
+B4,Bountiful Promenade,extra,Mass Appeal,32,20,62.5
+B4,Bountiful Promenade,extra,Mentor of the Meek,29,17,58.62068965517241
+B4,Bountiful Promenade,extra,Mystic Remora,3,2,66.66666666666667
+B4,Bountiful Promenade,extra,"Neheb, Dreadhorde Champion",1,0,0.0
+B4,Bountiful Promenade,extra,Rhystic Study,1,1,100.0
+B4,Bountiful Promenade,extra,"Selvala, Heart of the Wilds",10,3,30.0
+B4,Bountiful Promenade,extra,The One Ring,44,21,47.72727272727273
+B4,Bountiful Promenade,extra,The Queen of Dale,29,7,24.137931034482758
+B4,Bountiful Promenade,extra,Veil of Summer,1,0,0.0
+B4,Bountiful Promenade,normal,,553,115,20.795660036166364
+B4,Bountiful Promenade,opening,,578,129,22.31833910034602
+B4,Breeding Pool,extra,Arcane Denial,2,0,0.0
+B4,Breeding Pool,extra,Archivist of Oghma,4,0,0.0
+B4,Breeding Pool,extra,Beast Whisperer,34,21,61.76470588235294
+B4,Breeding Pool,extra,"Chulane, Teller of Tales",26,18,69.23076923076923
+B4,Breeding Pool,extra,Esper Sentinel,15,6,40.0
+B4,Breeding Pool,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Breeding Pool,extra,Inga and Esika,12,7,58.333333333333336
+B4,Breeding Pool,extra,Kutzil,7,6,85.71428571428571
+B4,Breeding Pool,extra,Mass Appeal,35,21,60.0
+B4,Breeding Pool,extra,Mentor of the Meek,15,7,46.666666666666664
+B4,Breeding Pool,extra,Mystic Remora,1,0,0.0
+B4,Breeding Pool,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Breeding Pool,extra,"Selvala, Heart of the Wilds",6,0,0.0
+B4,Breeding Pool,extra,The One Ring,24,10,41.666666666666664
+B4,Breeding Pool,extra,The Queen of Dale,11,4,36.36363636363637
+B4,Breeding Pool,normal,,465,97,20.86021505376344
+B4,Breeding Pool,opening,,584,121,20.71917808219178
+B4,Captain Sisay,extra,Arcane Denial,8,1,12.5
+B4,Captain Sisay,extra,Archivist of Oghma,7,2,28.571428571428573
+B4,Captain Sisay,extra,Beast Whisperer,84,58,69.04761904761905
+B4,Captain Sisay,extra,"Chulane, Teller of Tales",45,34,75.55555555555556
+B4,Captain Sisay,extra,Esper Sentinel,33,8,24.242424242424242
+B4,Captain Sisay,extra,Faerie Mastermind,1,1,100.0
+B4,Captain Sisay,extra,"Galadriel, Light of Valinor",16,14,87.5
+B4,Captain Sisay,extra,Inga and Esika,21,15,71.42857142857143
+B4,Captain Sisay,extra,Kutzil,20,18,90.0
+B4,Captain Sisay,extra,Mass Appeal,47,33,70.2127659574468
+B4,Captain Sisay,extra,Mentor of the Meek,41,27,65.85365853658537
+B4,Captain Sisay,extra,Mystic Remora,7,2,28.571428571428573
+B4,Captain Sisay,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Captain Sisay,extra,Rhystic Study,2,1,50.0
+B4,Captain Sisay,extra,"Selvala, Heart of the Wilds",10,7,70.0
+B4,Captain Sisay,extra,The One Ring,39,18,46.15384615384615
+B4,Captain Sisay,extra,The Queen of Dale,20,6,30.0
+B4,Captain Sisay,normal,,594,156,26.262626262626263
+B4,Captain Sisay,opening,,361,84,23.26869806094183
+B4,Captain Sisay,tutor,,4,4,100.0
+B4,Chaos Warp,extra,Arcane Denial,2,1,50.0
+B4,Chaos Warp,extra,Archivist of Oghma,3,1,33.333333333333336
+B4,Chaos Warp,extra,Beast Whisperer,8,6,75.0
+B4,Chaos Warp,extra,"Chulane, Teller of Tales",6,5,83.33333333333333
+B4,Chaos Warp,extra,Esper Sentinel,3,0,0.0
+B4,Chaos Warp,extra,"Galadriel, Light of Valinor",4,2,50.0
+B4,Chaos Warp,extra,Inga and Esika,1,1,100.0
+B4,Chaos Warp,extra,Kutzil,1,1,100.0
+B4,Chaos Warp,extra,Mass Appeal,3,2,66.66666666666667
+B4,Chaos Warp,extra,Mentor of the Meek,1,1,100.0
+B4,Chaos Warp,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,Chaos Warp,extra,The One Ring,1,1,100.0
+B4,Chaos Warp,extra,The Queen of Dale,2,2,100.0
+B4,Chaos Warp,normal,,39,11,28.205128205128204
+B4,Chaos Warp,opening,,27,7,25.925925925925927
+B4,Chaos Warp,tutor,,1,1,100.0
+B4,Chrome Mox,extra,Beast Whisperer,4,4,100.0
+B4,Chrome Mox,extra,"Chulane, Teller of Tales",2,1,50.0
+B4,Chrome Mox,extra,Esper Sentinel,1,0,0.0
+B4,Chrome Mox,extra,Inga and Esika,1,1,100.0
+B4,Chrome Mox,extra,Mass Appeal,1,0,0.0
+B4,Chrome Mox,extra,Mentor of the Meek,5,4,80.0
+B4,Chrome Mox,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Chrome Mox,extra,The One Ring,6,3,50.0
+B4,Chrome Mox,extra,The Queen of Dale,3,0,0.0
+B4,Chrome Mox,normal,,33,7,21.21212121212121
+B4,Chrome Mox,opening,,45,13,28.88888888888889
+B4,"Chulane, Teller of Tales",extra,Arcane Denial,6,0,0.0
+B4,"Chulane, Teller of Tales",extra,Archivist of Oghma,13,5,38.46153846153846
+B4,"Chulane, Teller of Tales",extra,Beast Whisperer,61,37,60.65573770491803
+B4,"Chulane, Teller of Tales",extra,Esper Sentinel,22,10,45.45454545454545
+B4,"Chulane, Teller of Tales",extra,Faerie Mastermind,1,0,0.0
+B4,"Chulane, Teller of Tales",extra,"Galadriel, Light of Valinor",11,6,54.54545454545455
+B4,"Chulane, Teller of Tales",extra,Inga and Esika,25,13,52.0
+B4,"Chulane, Teller of Tales",extra,Kutzil,23,20,86.95652173913044
+B4,"Chulane, Teller of Tales",extra,Mass Appeal,56,34,60.714285714285715
+B4,"Chulane, Teller of Tales",extra,Mentor of the Meek,32,19,59.375
+B4,"Chulane, Teller of Tales",extra,Mystic Remora,4,2,50.0
+B4,"Chulane, Teller of Tales",extra,"Selvala, Heart of the Wilds",13,4,30.76923076923077
+B4,"Chulane, Teller of Tales",extra,The One Ring,41,23,56.09756097560975
+B4,"Chulane, Teller of Tales",extra,The Queen of Dale,22,3,13.636363636363637
+B4,"Chulane, Teller of Tales",normal,,562,152,27.04626334519573
+B4,"Chulane, Teller of Tales",opening,,365,90,24.65753424657534
+B4,"Chulane, Teller of Tales",tutor,,36,30,83.33333333333333
+B4,City of Brass,extra,Arcane Denial,3,1,33.333333333333336
+B4,City of Brass,extra,Archivist of Oghma,10,2,20.0
+B4,City of Brass,extra,Beast Whisperer,79,55,69.62025316455696
+B4,City of Brass,extra,"Chulane, Teller of Tales",50,40,80.0
+B4,City of Brass,extra,Esper Sentinel,18,9,50.0
+B4,City of Brass,extra,Faerie Mastermind,1,0,0.0
+B4,City of Brass,extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,City of Brass,extra,Inga and Esika,17,13,76.47058823529412
+B4,City of Brass,extra,Kutzil,17,14,82.3529411764706
+B4,City of Brass,extra,Mass Appeal,42,32,76.19047619047619
+B4,City of Brass,extra,Mentor of the Meek,25,13,52.0
+B4,City of Brass,extra,Mystic Remora,1,0,0.0
+B4,City of Brass,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,City of Brass,extra,Rhystic Study,1,1,100.0
+B4,City of Brass,extra,"Selvala, Heart of the Wilds",12,3,25.0
+B4,City of Brass,extra,The One Ring,38,18,47.36842105263158
+B4,City of Brass,extra,The Queen of Dale,30,10,33.333333333333336
+B4,City of Brass,normal,,523,121,23.135755258126196
+B4,City of Brass,opening,,720,138,19.166666666666668
+B4,Command Tower,extra,Arcane Denial,6,2,33.333333333333336
+B4,Command Tower,extra,Archivist of Oghma,7,3,42.857142857142854
+B4,Command Tower,extra,Beast Whisperer,65,39,60.0
+B4,Command Tower,extra,"Chulane, Teller of Tales",45,35,77.77777777777777
+B4,Command Tower,extra,Esper Sentinel,31,10,32.25806451612903
+B4,Command Tower,extra,Faerie Mastermind,1,0,0.0
+B4,Command Tower,extra,Inga and Esika,28,18,64.28571428571429
+B4,Command Tower,extra,Kutzil,25,19,76.0
+B4,Command Tower,extra,Mass Appeal,24,14,58.333333333333336
+B4,Command Tower,extra,Mentor of the Meek,29,21,72.41379310344827
+B4,Command Tower,extra,Mystic Remora,5,2,40.0
+B4,Command Tower,extra,"Selvala, Heart of the Wilds",14,6,42.857142857142854
+B4,Command Tower,extra,The One Ring,37,22,59.45945945945946
+B4,Command Tower,extra,The Queen of Dale,17,5,29.41176470588235
+B4,Command Tower,normal,,553,155,28.028933092224232
+B4,Command Tower,opening,,708,161,22.740112994350284
+B4,Containment Priest,extra,Arcane Denial,9,2,22.22222222222222
+B4,Containment Priest,extra,Archivist of Oghma,15,5,33.333333333333336
+B4,Containment Priest,extra,Beast Whisperer,77,49,63.63636363636363
+B4,Containment Priest,extra,"Chulane, Teller of Tales",63,51,80.95238095238095
+B4,Containment Priest,extra,Esper Sentinel,17,3,17.647058823529413
+B4,Containment Priest,extra,"Galadriel, Light of Valinor",15,11,73.33333333333333
+B4,Containment Priest,extra,Inga and Esika,27,17,62.96296296296296
+B4,Containment Priest,extra,Kutzil,22,17,77.27272727272727
+B4,Containment Priest,extra,Mass Appeal,33,19,57.57575757575758
+B4,Containment Priest,extra,Mentor of the Meek,42,31,73.80952380952381
+B4,Containment Priest,extra,Mystic Remora,4,1,25.0
+B4,Containment Priest,extra,"Selvala, Heart of the Wilds",12,4,33.333333333333336
+B4,Containment Priest,extra,The One Ring,40,25,62.5
+B4,Containment Priest,extra,The Queen of Dale,21,8,38.095238095238095
+B4,Containment Priest,normal,,566,116,20.49469964664311
+B4,Containment Priest,opening,,484,77,15.909090909090908
+B4,Crop Rotation,extra,Archivist of Oghma,2,0,0.0
+B4,Crop Rotation,extra,Beast Whisperer,3,3,100.0
+B4,Crop Rotation,extra,"Chulane, Teller of Tales",5,2,40.0
+B4,Crop Rotation,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Crop Rotation,extra,Inga and Esika,1,0,0.0
+B4,Crop Rotation,extra,Kutzil,1,1,100.0
+B4,Crop Rotation,extra,Mass Appeal,3,3,100.0
+B4,Crop Rotation,extra,Mentor of the Meek,3,3,100.0
+B4,Crop Rotation,extra,The One Ring,1,0,0.0
+B4,Crop Rotation,extra,The Queen of Dale,2,1,50.0
+B4,Crop Rotation,normal,,48,11,22.916666666666668
+B4,Crop Rotation,opening,,33,4,12.121212121212121
+B4,Delighted Halfling,extra,Arcane Denial,8,1,12.5
+B4,Delighted Halfling,extra,Archivist of Oghma,4,4,100.0
+B4,Delighted Halfling,extra,Beast Whisperer,49,35,71.42857142857143
+B4,Delighted Halfling,extra,"Chulane, Teller of Tales",41,31,75.60975609756098
+B4,Delighted Halfling,extra,Esper Sentinel,15,6,40.0
+B4,Delighted Halfling,extra,"Galadriel, Light of Valinor",9,5,55.55555555555556
+B4,Delighted Halfling,extra,Inga and Esika,18,12,66.66666666666667
+B4,Delighted Halfling,extra,Kutzil,11,11,100.0
+B4,Delighted Halfling,extra,Mass Appeal,33,22,66.66666666666667
+B4,Delighted Halfling,extra,Mentor of the Meek,27,17,62.96296296296296
+B4,Delighted Halfling,extra,Mystic Remora,1,0,0.0
+B4,Delighted Halfling,extra,"Neheb, Dreadhorde Champion",1,0,0.0
+B4,Delighted Halfling,extra,Rhystic Study,1,0,0.0
+B4,Delighted Halfling,extra,"Selvala, Heart of the Wilds",10,2,20.0
+B4,Delighted Halfling,extra,The One Ring,27,14,51.851851851851855
+B4,Delighted Halfling,extra,The Queen of Dale,28,8,28.571428571428573
+B4,Delighted Halfling,normal,,438,118,26.940639269406393
+B4,Delighted Halfling,opening,,463,105,22.67818574514039
+B4,Delighted Halfling,tutor,Ranger-Captain of Eos,3,3,100.0
+B4,Delighted Halfling,tutor,Recruiter of the Guard,2,2,100.0
+B4,"Dennick, Pious Apprentice",extra,Arcane Denial,2,0,0.0
+B4,"Dennick, Pious Apprentice",extra,Archivist of Oghma,8,2,25.0
+B4,"Dennick, Pious Apprentice",extra,Beast Whisperer,42,21,50.0
+B4,"Dennick, Pious Apprentice",extra,"Chulane, Teller of Tales",37,28,75.67567567567568
+B4,"Dennick, Pious Apprentice",extra,Esper Sentinel,25,8,32.0
+B4,"Dennick, Pious Apprentice",extra,"Galadriel, Light of Valinor",14,9,64.28571428571429
+B4,"Dennick, Pious Apprentice",extra,Inga and Esika,20,12,60.0
+B4,"Dennick, Pious Apprentice",extra,Kutzil,11,9,81.81818181818181
+B4,"Dennick, Pious Apprentice",extra,Mass Appeal,23,17,73.91304347826087
+B4,"Dennick, Pious Apprentice",extra,Mentor of the Meek,18,15,83.33333333333333
+B4,"Dennick, Pious Apprentice",extra,Mystic Remora,3,1,33.333333333333336
+B4,"Dennick, Pious Apprentice",extra,"Selvala, Heart of the Wilds",6,3,50.0
+B4,"Dennick, Pious Apprentice",extra,The One Ring,27,15,55.55555555555556
+B4,"Dennick, Pious Apprentice",extra,The Queen of Dale,23,7,30.434782608695652
+B4,"Dennick, Pious Apprentice",normal,,391,101,25.831202046035806
+B4,"Dennick, Pious Apprentice",opening,,327,65,19.877675840978593
+B4,"Dennick, Pious Apprentice",tutor,,15,14,93.33333333333333
+B4,Displacer Kitten,extra,Arcane Denial,2,1,50.0
+B4,Displacer Kitten,extra,Beast Whisperer,7,5,71.42857142857143
+B4,Displacer Kitten,extra,"Chulane, Teller of Tales",4,4,100.0
+B4,Displacer Kitten,extra,Esper Sentinel,1,1,100.0
+B4,Displacer Kitten,extra,Inga and Esika,1,0,0.0
+B4,Displacer Kitten,extra,Kutzil,2,1,50.0
+B4,Displacer Kitten,extra,Mass Appeal,3,3,100.0
+B4,Displacer Kitten,extra,Mentor of the Meek,2,1,50.0
+B4,Displacer Kitten,extra,The One Ring,5,1,20.0
+B4,Displacer Kitten,extra,The Queen of Dale,1,0,0.0
+B4,Displacer Kitten,normal,,45,11,24.444444444444443
+B4,Displacer Kitten,opening,,27,5,18.51851851851852
+B4,Dovin's Veto,extra,Arcane Denial,1,0,0.0
+B4,Dovin's Veto,extra,Beast Whisperer,2,2,100.0
+B4,Dovin's Veto,extra,"Chulane, Teller of Tales",2,2,100.0
+B4,Dovin's Veto,extra,Esper Sentinel,3,1,33.333333333333336
+B4,Dovin's Veto,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Dovin's Veto,extra,Inga and Esika,2,2,100.0
+B4,Dovin's Veto,extra,Kutzil,2,2,100.0
+B4,Dovin's Veto,extra,Mass Appeal,4,3,75.0
+B4,Dovin's Veto,extra,Mentor of the Meek,4,3,75.0
+B4,Dovin's Veto,extra,The One Ring,5,2,40.0
+B4,Dovin's Veto,extra,The Queen of Dale,1,0,0.0
+B4,Dovin's Veto,normal,,38,11,28.94736842105263
+B4,Dovin's Veto,opening,,35,3,8.571428571428571
+B4,Drannith Magistrate,extra,Arcane Denial,4,0,0.0
+B4,Drannith Magistrate,extra,Archivist of Oghma,17,8,47.05882352941177
+B4,Drannith Magistrate,extra,Beast Whisperer,82,50,60.97560975609756
+B4,Drannith Magistrate,extra,"Chulane, Teller of Tales",48,38,79.16666666666667
+B4,Drannith Magistrate,extra,Esper Sentinel,37,19,51.351351351351354
+B4,Drannith Magistrate,extra,Faerie Mastermind,1,0,0.0
+B4,Drannith Magistrate,extra,"Galadriel, Light of Valinor",20,14,70.0
+B4,Drannith Magistrate,extra,Inga and Esika,17,12,70.58823529411765
+B4,Drannith Magistrate,extra,Kutzil,26,21,80.76923076923077
+B4,Drannith Magistrate,extra,Mass Appeal,44,27,61.36363636363637
+B4,Drannith Magistrate,extra,Mentor of the Meek,29,17,58.62068965517241
+B4,Drannith Magistrate,extra,Mystic Remora,7,1,14.285714285714286
+B4,Drannith Magistrate,extra,"Neheb, Dreadhorde Champion",2,2,100.0
+B4,Drannith Magistrate,extra,Rhystic Study,1,1,100.0
+B4,Drannith Magistrate,extra,"Selvala, Heart of the Wilds",19,9,47.36842105263158
+B4,Drannith Magistrate,extra,The One Ring,33,21,63.63636363636363
+B4,Drannith Magistrate,extra,The Queen of Dale,21,7,33.333333333333336
+B4,Drannith Magistrate,normal,,517,146,28.239845261121857
+B4,Drannith Magistrate,opening,,478,109,22.803347280334727
+B4,Eladamri's Call,extra,Arcane Denial,4,0,0.0
+B4,Eladamri's Call,extra,Archivist of Oghma,9,3,33.333333333333336
+B4,Eladamri's Call,extra,Beast Whisperer,58,42,72.41379310344827
+B4,Eladamri's Call,extra,"Chulane, Teller of Tales",63,55,87.3015873015873
+B4,Eladamri's Call,extra,Esper Sentinel,24,9,37.5
+B4,Eladamri's Call,extra,"Galadriel, Light of Valinor",19,14,73.6842105263158
+B4,Eladamri's Call,extra,Inga and Esika,24,16,66.66666666666667
+B4,Eladamri's Call,extra,Kutzil,26,23,88.46153846153847
+B4,Eladamri's Call,extra,Mass Appeal,39,28,71.7948717948718
+B4,Eladamri's Call,extra,Mentor of the Meek,34,23,67.6470588235294
+B4,Eladamri's Call,extra,Mystic Remora,4,2,50.0
+B4,Eladamri's Call,extra,"Selvala, Heart of the Wilds",13,6,46.15384615384615
+B4,Eladamri's Call,extra,The One Ring,42,23,54.76190476190476
+B4,Eladamri's Call,extra,The Queen of Dale,30,6,20.0
+B4,Eladamri's Call,normal,,640,178,27.8125
+B4,Eladamri's Call,opening,,449,90,20.044543429844097
+B4,Eladamri's Call,tutor,,8,3,37.5
+B4,Eldritch Evolution,extra,Beast Whisperer,8,6,75.0
+B4,Eldritch Evolution,extra,"Chulane, Teller of Tales",4,4,100.0
+B4,Eldritch Evolution,extra,Esper Sentinel,3,0,0.0
+B4,Eldritch Evolution,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Eldritch Evolution,extra,Inga and Esika,2,2,100.0
+B4,Eldritch Evolution,extra,Kutzil,1,1,100.0
+B4,Eldritch Evolution,extra,Mass Appeal,5,2,40.0
+B4,Eldritch Evolution,extra,Mentor of the Meek,3,2,66.66666666666667
+B4,Eldritch Evolution,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,Eldritch Evolution,extra,The One Ring,4,1,25.0
+B4,Eldritch Evolution,extra,The Queen of Dale,1,0,0.0
+B4,Eldritch Evolution,normal,,32,10,31.25
+B4,Eldritch Evolution,opening,,37,5,13.513513513513514
+B4,Elvish Mystic,extra,Arcane Denial,7,3,42.857142857142854
+B4,Elvish Mystic,extra,Archivist of Oghma,10,4,40.0
+B4,Elvish Mystic,extra,Beast Whisperer,67,44,65.67164179104478
+B4,Elvish Mystic,extra,"Chulane, Teller of Tales",51,42,82.3529411764706
+B4,Elvish Mystic,extra,Esper Sentinel,33,13,39.39393939393939
+B4,Elvish Mystic,extra,"Galadriel, Light of Valinor",21,12,57.142857142857146
+B4,Elvish Mystic,extra,Inga and Esika,22,14,63.63636363636363
+B4,Elvish Mystic,extra,Kutzil,22,17,77.27272727272727
+B4,Elvish Mystic,extra,Mass Appeal,31,14,45.16129032258065
+B4,Elvish Mystic,extra,Mentor of the Meek,29,21,72.41379310344827
+B4,Elvish Mystic,extra,Mystic Remora,3,3,100.0
+B4,Elvish Mystic,extra,"Neheb, Dreadhorde Champion",2,1,50.0
+B4,Elvish Mystic,extra,Rhystic Study,2,0,0.0
+B4,Elvish Mystic,extra,"Selvala, Heart of the Wilds",9,4,44.44444444444444
+B4,Elvish Mystic,extra,The One Ring,39,23,58.97435897435897
+B4,Elvish Mystic,extra,The Queen of Dale,17,5,29.41176470588235
+B4,Elvish Mystic,normal,,546,132,24.175824175824175
+B4,Elvish Mystic,opening,,593,120,20.236087689713322
+B4,Elvish Mystic,tutor,,1,1,100.0
+B4,Elvish Mystic,tutor,Ranger-Captain of Eos,4,3,75.0
+B4,Elvish Mystic,tutor,Recruiter of the Guard,1,1,100.0
+B4,Elvish Spirit Guide,extra,Beast Whisperer,4,4,100.0
+B4,Elvish Spirit Guide,extra,"Chulane, Teller of Tales",5,5,100.0
+B4,Elvish Spirit Guide,extra,Esper Sentinel,4,1,25.0
+B4,Elvish Spirit Guide,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Elvish Spirit Guide,extra,Inga and Esika,3,2,66.66666666666667
+B4,Elvish Spirit Guide,extra,Kutzil,2,2,100.0
+B4,Elvish Spirit Guide,extra,Mass Appeal,5,2,40.0
+B4,Elvish Spirit Guide,extra,Mentor of the Meek,2,1,50.0
+B4,Elvish Spirit Guide,extra,"Selvala, Heart of the Wilds",4,1,25.0
+B4,Elvish Spirit Guide,extra,The One Ring,2,2,100.0
+B4,Elvish Spirit Guide,extra,The Queen of Dale,1,0,0.0
+B4,Elvish Spirit Guide,normal,,41,13,31.70731707317073
+B4,Elvish Spirit Guide,opening,,25,4,16.0
+B4,Enduring Vitality,extra,Arcane Denial,7,3,42.857142857142854
+B4,Enduring Vitality,extra,Archivist of Oghma,7,3,42.857142857142854
+B4,Enduring Vitality,extra,Beast Whisperer,56,34,60.714285714285715
+B4,Enduring Vitality,extra,"Chulane, Teller of Tales",58,39,67.24137931034483
+B4,Enduring Vitality,extra,Esper Sentinel,29,8,27.586206896551722
+B4,Enduring Vitality,extra,Faerie Mastermind,1,0,0.0
+B4,Enduring Vitality,extra,"Galadriel, Light of Valinor",14,7,50.0
+B4,Enduring Vitality,extra,Inga and Esika,18,14,77.77777777777777
+B4,Enduring Vitality,extra,Kutzil,17,11,64.70588235294117
+B4,Enduring Vitality,extra,Mass Appeal,33,21,63.63636363636363
+B4,Enduring Vitality,extra,Mentor of the Meek,19,10,52.63157894736842
+B4,Enduring Vitality,extra,Mystic Remora,3,0,0.0
+B4,Enduring Vitality,extra,Rhystic Study,1,0,0.0
+B4,Enduring Vitality,extra,"Selvala, Heart of the Wilds",17,5,29.41176470588235
+B4,Enduring Vitality,extra,The One Ring,49,25,51.02040816326531
+B4,Enduring Vitality,extra,The Queen of Dale,32,9,28.125
+B4,Enduring Vitality,normal,,558,157,28.136200716845877
+B4,Enduring Vitality,opening,,415,93,22.40963855421687
+B4,Enduring Vitality,return,,3,0,0.0
+B4,Enduring Vitality,tutor,,39,11,28.205128205128204
+B4,Enduring Vitality,tutor,Eladamri's Call,324,92,28.395061728395063
+B4,Erode,extra,Arcane Denial,7,1,14.285714285714286
+B4,Erode,extra,Archivist of Oghma,7,0,0.0
+B4,Erode,extra,Beast Whisperer,54,35,64.81481481481481
+B4,Erode,extra,"Chulane, Teller of Tales",32,28,87.5
+B4,Erode,extra,Esper Sentinel,18,9,50.0
+B4,Erode,extra,"Galadriel, Light of Valinor",8,7,87.5
+B4,Erode,extra,Inga and Esika,13,8,61.53846153846154
+B4,Erode,extra,Kutzil,21,18,85.71428571428571
+B4,Erode,extra,Mass Appeal,26,17,65.38461538461539
+B4,Erode,extra,Mentor of the Meek,22,11,50.0
+B4,Erode,extra,Mystic Remora,2,1,50.0
+B4,Erode,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Erode,extra,Rhystic Study,2,1,50.0
+B4,Erode,extra,"Selvala, Heart of the Wilds",15,5,33.333333333333336
+B4,Erode,extra,The One Ring,35,20,57.142857142857146
+B4,Erode,extra,The Queen of Dale,20,5,25.0
+B4,Erode,normal,,426,99,23.239436619718308
+B4,Erode,opening,,314,53,16.878980891719745
+B4,Erode,tutor,,2,1,50.0
+B4,Esper Sentinel,extra,Arcane Denial,8,4,50.0
+B4,Esper Sentinel,extra,Archivist of Oghma,14,3,21.428571428571427
+B4,Esper Sentinel,extra,Beast Whisperer,53,33,62.264150943396224
+B4,Esper Sentinel,extra,"Chulane, Teller of Tales",34,23,67.6470588235294
+B4,Esper Sentinel,extra,"Galadriel, Light of Valinor",21,15,71.42857142857143
+B4,Esper Sentinel,extra,Inga and Esika,17,7,41.1764705882353
+B4,Esper Sentinel,extra,Kutzil,18,13,72.22222222222223
+B4,Esper Sentinel,extra,Mass Appeal,28,13,46.42857142857143
+B4,Esper Sentinel,extra,Mentor of the Meek,19,11,57.89473684210526
+B4,Esper Sentinel,extra,Mystic Remora,1,0,0.0
+B4,Esper Sentinel,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Esper Sentinel,extra,Rhystic Study,2,0,0.0
+B4,Esper Sentinel,extra,"Selvala, Heart of the Wilds",15,4,26.666666666666668
+B4,Esper Sentinel,extra,The One Ring,41,18,43.90243902439025
+B4,Esper Sentinel,extra,The Queen of Dale,31,9,29.032258064516128
+B4,Esper Sentinel,normal,,521,153,29.366602687140116
+B4,Esper Sentinel,opening,,585,156,26.666666666666668
+B4,Esper Sentinel,tutor,,27,1,3.7037037037037037
+B4,Esper Sentinel,tutor,Eladamri's Call,11,8,72.72727272727273
+B4,Esper Sentinel,tutor,Ranger-Captain of Eos,644,238,36.95652173913044
+B4,Esper Sentinel,tutor,Recruiter of the Guard,189,41,21.693121693121693
+B4,Eternal Witness,extra,Archivist of Oghma,3,3,100.0
+B4,Eternal Witness,extra,Beast Whisperer,4,4,100.0
+B4,Eternal Witness,extra,"Chulane, Teller of Tales",13,12,92.3076923076923
+B4,Eternal Witness,extra,Esper Sentinel,5,2,40.0
+B4,Eternal Witness,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Eternal Witness,extra,Kutzil,4,4,100.0
+B4,Eternal Witness,extra,Mass Appeal,4,3,75.0
+B4,Eternal Witness,extra,Mentor of the Meek,2,1,50.0
+B4,Eternal Witness,extra,"Selvala, Heart of the Wilds",1,1,100.0
+B4,Eternal Witness,extra,The One Ring,2,2,100.0
+B4,Eternal Witness,normal,,32,5,15.625
+B4,Eternal Witness,opening,,28,6,21.428571428571427
+B4,Exotic Orchard,extra,Arcane Denial,4,1,25.0
+B4,Exotic Orchard,extra,Archivist of Oghma,10,3,30.0
+B4,Exotic Orchard,extra,Beast Whisperer,64,37,57.8125
+B4,Exotic Orchard,extra,"Chulane, Teller of Tales",48,41,85.41666666666667
+B4,Exotic Orchard,extra,Esper Sentinel,26,9,34.61538461538461
+B4,Exotic Orchard,extra,Faerie Mastermind,1,0,0.0
+B4,Exotic Orchard,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Exotic Orchard,extra,Inga and Esika,26,13,50.0
+B4,Exotic Orchard,extra,Kutzil,25,20,80.0
+B4,Exotic Orchard,extra,Mass Appeal,27,15,55.55555555555556
+B4,Exotic Orchard,extra,Mentor of the Meek,31,18,58.064516129032256
+B4,Exotic Orchard,extra,"Neheb, Dreadhorde Champion",2,2,100.0
+B4,Exotic Orchard,extra,"Selvala, Heart of the Wilds",11,1,9.090909090909092
+B4,Exotic Orchard,extra,The One Ring,47,26,55.319148936170215
+B4,Exotic Orchard,extra,The Queen of Dale,22,6,27.272727272727273
+B4,Exotic Orchard,normal,,556,140,25.179856115107913
+B4,Exotic Orchard,opening,,647,149,23.02936630602782
+B4,Faerie Mastermind,extra,Arcane Denial,1,1,100.0
+B4,Faerie Mastermind,extra,Archivist of Oghma,1,0,0.0
+B4,Faerie Mastermind,extra,Beast Whisperer,7,2,28.571428571428573
+B4,Faerie Mastermind,extra,"Chulane, Teller of Tales",2,1,50.0
+B4,Faerie Mastermind,extra,Esper Sentinel,3,2,66.66666666666667
+B4,Faerie Mastermind,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Faerie Mastermind,extra,Inga and Esika,1,0,0.0
+B4,Faerie Mastermind,extra,Kutzil,2,1,50.0
+B4,Faerie Mastermind,extra,Mass Appeal,5,2,40.0
+B4,Faerie Mastermind,extra,The One Ring,3,2,66.66666666666667
+B4,Faerie Mastermind,extra,The Queen of Dale,1,0,0.0
+B4,Faerie Mastermind,normal,,52,15,28.846153846153847
+B4,Faerie Mastermind,opening,,20,1,5.0
+B4,Fierce Guardianship,extra,Arcane Denial,8,3,37.5
+B4,Fierce Guardianship,extra,Archivist of Oghma,10,7,70.0
+B4,Fierce Guardianship,extra,Beast Whisperer,85,58,68.23529411764706
+B4,Fierce Guardianship,extra,"Chulane, Teller of Tales",62,48,77.41935483870968
+B4,Fierce Guardianship,extra,Esper Sentinel,23,11,47.82608695652174
+B4,Fierce Guardianship,extra,"Galadriel, Light of Valinor",16,13,81.25
+B4,Fierce Guardianship,extra,Inga and Esika,34,23,67.6470588235294
+B4,Fierce Guardianship,extra,Kutzil,33,28,84.84848484848484
+B4,Fierce Guardianship,extra,Mass Appeal,36,22,61.111111111111114
+B4,Fierce Guardianship,extra,Mentor of the Meek,29,18,62.06896551724138
+B4,Fierce Guardianship,extra,Mystic Remora,5,2,40.0
+B4,Fierce Guardianship,extra,"Selvala, Heart of the Wilds",8,5,62.5
+B4,Fierce Guardianship,extra,The One Ring,46,24,52.17391304347826
+B4,Fierce Guardianship,extra,The Queen of Dale,27,12,44.44444444444444
+B4,Fierce Guardianship,normal,,575,146,25.391304347826086
+B4,Fierce Guardianship,opening,,468,95,20.299145299145298
+B4,Fierce Guardianship,tutor,,4,2,50.0
+B4,Flare of Fortitude,extra,Arcane Denial,6,2,33.333333333333336
+B4,Flare of Fortitude,extra,Archivist of Oghma,11,5,45.45454545454545
+B4,Flare of Fortitude,extra,Beast Whisperer,49,33,67.34693877551021
+B4,Flare of Fortitude,extra,"Chulane, Teller of Tales",43,35,81.3953488372093
+B4,Flare of Fortitude,extra,Esper Sentinel,11,4,36.36363636363637
+B4,Flare of Fortitude,extra,"Galadriel, Light of Valinor",16,8,50.0
+B4,Flare of Fortitude,extra,Inga and Esika,21,15,71.42857142857143
+B4,Flare of Fortitude,extra,Kutzil,20,19,95.0
+B4,Flare of Fortitude,extra,Mass Appeal,27,18,66.66666666666667
+B4,Flare of Fortitude,extra,Mentor of the Meek,23,12,52.17391304347826
+B4,Flare of Fortitude,extra,Mystic Remora,3,1,33.333333333333336
+B4,Flare of Fortitude,extra,"Selvala, Heart of the Wilds",7,2,28.571428571428573
+B4,Flare of Fortitude,extra,The One Ring,32,17,53.125
+B4,Flare of Fortitude,extra,The Queen of Dale,23,9,39.130434782608695
+B4,Flare of Fortitude,normal,,401,85,21.197007481296758
+B4,Flare of Fortitude,opening,,261,60,22.988505747126435
+B4,Flare of Fortitude,tutor,,1,0,0.0
+B4,Flawless Maneuver,extra,Arcane Denial,7,1,14.285714285714286
+B4,Flawless Maneuver,extra,Archivist of Oghma,11,4,36.36363636363637
+B4,Flawless Maneuver,extra,Beast Whisperer,87,59,67.816091954023
+B4,Flawless Maneuver,extra,"Chulane, Teller of Tales",65,52,80.0
+B4,Flawless Maneuver,extra,Esper Sentinel,26,12,46.15384615384615
+B4,Flawless Maneuver,extra,"Galadriel, Light of Valinor",16,11,68.75
+B4,Flawless Maneuver,extra,Inga and Esika,35,22,62.857142857142854
+B4,Flawless Maneuver,extra,Kutzil,21,18,85.71428571428571
+B4,Flawless Maneuver,extra,Mass Appeal,44,27,61.36363636363637
+B4,Flawless Maneuver,extra,Mentor of the Meek,33,20,60.60606060606061
+B4,Flawless Maneuver,extra,Mystic Remora,3,2,66.66666666666667
+B4,Flawless Maneuver,extra,"Selvala, Heart of the Wilds",12,4,33.333333333333336
+B4,Flawless Maneuver,extra,The One Ring,34,21,61.76470588235294
+B4,Flawless Maneuver,extra,The Queen of Dale,21,7,33.333333333333336
+B4,Flawless Maneuver,normal,,596,140,23.48993288590604
+B4,Flawless Maneuver,opening,,443,96,21.670428893905193
+B4,Flawless Maneuver,tutor,,3,0,0.0
+B4,Flooded Strand,extra,Arcane Denial,1,0,0.0
+B4,Flooded Strand,extra,Archivist of Oghma,10,2,20.0
+B4,Flooded Strand,extra,Beast Whisperer,68,47,69.11764705882354
+B4,Flooded Strand,extra,"Chulane, Teller of Tales",47,39,82.97872340425532
+B4,Flooded Strand,extra,Esper Sentinel,20,9,45.0
+B4,Flooded Strand,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Flooded Strand,extra,Inga and Esika,31,19,61.29032258064516
+B4,Flooded Strand,extra,Kutzil,28,20,71.42857142857143
+B4,Flooded Strand,extra,Mass Appeal,39,26,66.66666666666667
+B4,Flooded Strand,extra,Mentor of the Meek,37,20,54.054054054054056
+B4,Flooded Strand,extra,Mystic Remora,4,1,25.0
+B4,Flooded Strand,extra,"Neheb, Dreadhorde Champion",2,1,50.0
+B4,Flooded Strand,extra,Rhystic Study,2,1,50.0
+B4,Flooded Strand,extra,"Selvala, Heart of the Wilds",6,2,33.333333333333336
+B4,Flooded Strand,extra,The One Ring,44,25,56.81818181818182
+B4,Flooded Strand,extra,The Queen of Dale,25,8,32.0
+B4,Flooded Strand,normal,,545,132,24.220183486238533
+B4,Flooded Strand,opening,,638,117,18.338557993730408
+B4,Flusterstorm,extra,Archivist of Oghma,1,1,100.0
+B4,Flusterstorm,extra,Beast Whisperer,6,5,83.33333333333333
+B4,Flusterstorm,extra,"Chulane, Teller of Tales",3,2,66.66666666666667
+B4,Flusterstorm,extra,Esper Sentinel,1,0,0.0
+B4,Flusterstorm,extra,Inga and Esika,4,1,25.0
+B4,Flusterstorm,extra,Kutzil,4,3,75.0
+B4,Flusterstorm,extra,Mass Appeal,2,1,50.0
+B4,Flusterstorm,extra,The One Ring,1,1,100.0
+B4,Flusterstorm,extra,The Queen of Dale,1,0,0.0
+B4,Flusterstorm,normal,,44,12,27.272727272727273
+B4,Flusterstorm,opening,,36,10,27.77777777777778
+B4,Forest,extra,Arcane Denial,4,1,25.0
+B4,Forest,extra,Archivist of Oghma,11,4,36.36363636363637
+B4,Forest,extra,Beast Whisperer,44,34,77.27272727272727
+B4,Forest,extra,"Chulane, Teller of Tales",42,34,80.95238095238095
+B4,Forest,extra,Esper Sentinel,23,5,21.73913043478261
+B4,Forest,extra,Faerie Mastermind,1,1,100.0
+B4,Forest,extra,"Galadriel, Light of Valinor",2,2,100.0
+B4,Forest,extra,Inga and Esika,23,15,65.21739130434783
+B4,Forest,extra,Kutzil,17,15,88.23529411764706
+B4,Forest,extra,Mass Appeal,31,20,64.51612903225806
+B4,Forest,extra,Mentor of the Meek,23,12,52.17391304347826
+B4,Forest,extra,Mystic Remora,2,1,50.0
+B4,Forest,extra,"Selvala, Heart of the Wilds",11,2,18.181818181818183
+B4,Forest,extra,The One Ring,33,15,45.45454545454545
+B4,Forest,extra,The Queen of Dale,28,7,25.0
+B4,Forest,normal,,560,124,22.142857142857142
+B4,Forest,opening,,552,125,22.644927536231883
+B4,Forth Eorlingas!,extra,Arcane Denial,11,3,27.272727272727273
+B4,Forth Eorlingas!,extra,Archivist of Oghma,7,4,57.142857142857146
+B4,Forth Eorlingas!,extra,Beast Whisperer,79,58,73.41772151898734
+B4,Forth Eorlingas!,extra,"Chulane, Teller of Tales",59,42,71.1864406779661
+B4,Forth Eorlingas!,extra,Esper Sentinel,30,13,43.333333333333336
+B4,Forth Eorlingas!,extra,"Galadriel, Light of Valinor",15,7,46.666666666666664
+B4,Forth Eorlingas!,extra,Inga and Esika,19,15,78.94736842105263
+B4,Forth Eorlingas!,extra,Kutzil,24,22,91.66666666666667
+B4,Forth Eorlingas!,extra,Mass Appeal,36,16,44.44444444444444
+B4,Forth Eorlingas!,extra,Mentor of the Meek,32,23,71.875
+B4,Forth Eorlingas!,extra,Mystic Remora,3,1,33.333333333333336
+B4,Forth Eorlingas!,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Forth Eorlingas!,extra,"Selvala, Heart of the Wilds",11,6,54.54545454545455
+B4,Forth Eorlingas!,extra,The One Ring,45,26,57.77777777777778
+B4,Forth Eorlingas!,extra,The Queen of Dale,25,10,40.0
+B4,Forth Eorlingas!,normal,,576,167,28.993055555555557
+B4,Forth Eorlingas!,opening,,410,78,19.024390243902438
+B4,Forth Eorlingas!,tutor,,3,2,66.66666666666667
+B4,Fyndhorn Elves,extra,Arcane Denial,6,3,50.0
+B4,Fyndhorn Elves,extra,Archivist of Oghma,9,3,33.333333333333336
+B4,Fyndhorn Elves,extra,Beast Whisperer,69,53,76.81159420289855
+B4,Fyndhorn Elves,extra,"Chulane, Teller of Tales",53,36,67.9245283018868
+B4,Fyndhorn Elves,extra,Esper Sentinel,32,10,31.25
+B4,Fyndhorn Elves,extra,"Galadriel, Light of Valinor",16,9,56.25
+B4,Fyndhorn Elves,extra,Inga and Esika,20,14,70.0
+B4,Fyndhorn Elves,extra,Kutzil,19,16,84.21052631578948
+B4,Fyndhorn Elves,extra,Mass Appeal,35,18,51.42857142857143
+B4,Fyndhorn Elves,extra,Mentor of the Meek,32,19,59.375
+B4,Fyndhorn Elves,extra,Mystic Remora,1,1,100.0
+B4,Fyndhorn Elves,extra,Rhystic Study,1,0,0.0
+B4,Fyndhorn Elves,extra,"Selvala, Heart of the Wilds",14,2,14.285714285714286
+B4,Fyndhorn Elves,extra,The One Ring,45,26,57.77777777777778
+B4,Fyndhorn Elves,extra,The Queen of Dale,21,5,23.80952380952381
+B4,Fyndhorn Elves,normal,,632,164,25.949367088607595
+B4,Fyndhorn Elves,opening,,541,106,19.593345656192238
+B4,Fyndhorn Elves,tutor,Eladamri's Call,1,1,100.0
+B4,Fyndhorn Elves,tutor,Ranger-Captain of Eos,4,4,100.0
+B4,Fyndhorn Elves,tutor,Recruiter of the Guard,1,1,100.0
+B4,Gaea's Cradle,extra,Arcane Denial,8,3,37.5
+B4,Gaea's Cradle,extra,Archivist of Oghma,8,3,37.5
+B4,Gaea's Cradle,extra,Beast Whisperer,51,29,56.86274509803921
+B4,Gaea's Cradle,extra,"Chulane, Teller of Tales",29,20,68.96551724137932
+B4,Gaea's Cradle,extra,Esper Sentinel,37,16,43.24324324324324
+B4,Gaea's Cradle,extra,"Galadriel, Light of Valinor",3,3,100.0
+B4,Gaea's Cradle,extra,Inga and Esika,20,16,80.0
+B4,Gaea's Cradle,extra,Kutzil,14,11,78.57142857142857
+B4,Gaea's Cradle,extra,Mass Appeal,31,17,54.83870967741935
+B4,Gaea's Cradle,extra,Mentor of the Meek,27,21,77.77777777777777
+B4,Gaea's Cradle,extra,Mystic Remora,5,2,40.0
+B4,Gaea's Cradle,extra,"Selvala, Heart of the Wilds",7,3,42.857142857142854
+B4,Gaea's Cradle,extra,The One Ring,42,23,54.76190476190476
+B4,Gaea's Cradle,extra,The Queen of Dale,28,5,17.857142857142858
+B4,Gaea's Cradle,normal,,540,152,28.14814814814815
+B4,Gaea's Cradle,opening,,432,104,24.074074074074073
+B4,Gaea's Cradle,tutor,,101,63,62.37623762376238
+B4,"Galadriel, Light of Valinor",extra,Arcane Denial,5,3,60.0
+B4,"Galadriel, Light of Valinor",extra,Archivist of Oghma,6,3,50.0
+B4,"Galadriel, Light of Valinor",extra,Beast Whisperer,63,44,69.84126984126983
+B4,"Galadriel, Light of Valinor",extra,"Chulane, Teller of Tales",54,39,72.22222222222223
+B4,"Galadriel, Light of Valinor",extra,Esper Sentinel,27,7,25.925925925925927
+B4,"Galadriel, Light of Valinor",extra,Inga and Esika,27,19,70.37037037037037
+B4,"Galadriel, Light of Valinor",extra,Kutzil,20,17,85.0
+B4,"Galadriel, Light of Valinor",extra,Mass Appeal,50,28,56.0
+B4,"Galadriel, Light of Valinor",extra,Mentor of the Meek,34,24,70.58823529411765
+B4,"Galadriel, Light of Valinor",extra,Mystic Remora,3,1,33.333333333333336
+B4,"Galadriel, Light of Valinor",extra,"Selvala, Heart of the Wilds",7,3,42.857142857142854
+B4,"Galadriel, Light of Valinor",extra,The One Ring,30,21,70.0
+B4,"Galadriel, Light of Valinor",extra,The Queen of Dale,30,8,26.666666666666668
+B4,"Galadriel, Light of Valinor",normal,,599,171,28.547579298831387
+B4,"Galadriel, Light of Valinor",opening,,356,89,25.0
+B4,"Galadriel, Light of Valinor",tutor,,4,2,50.0
+B4,Gemstone Caverns,extra,Arcane Denial,3,2,66.66666666666667
+B4,Gemstone Caverns,extra,Archivist of Oghma,9,3,33.333333333333336
+B4,Gemstone Caverns,extra,Beast Whisperer,62,39,62.903225806451616
+B4,Gemstone Caverns,extra,"Chulane, Teller of Tales",53,45,84.90566037735849
+B4,Gemstone Caverns,extra,Esper Sentinel,18,8,44.44444444444444
+B4,Gemstone Caverns,extra,Inga and Esika,17,8,47.05882352941177
+B4,Gemstone Caverns,extra,Kutzil,26,21,80.76923076923077
+B4,Gemstone Caverns,extra,Mass Appeal,31,23,74.19354838709677
+B4,Gemstone Caverns,extra,Mentor of the Meek,26,17,65.38461538461539
+B4,Gemstone Caverns,extra,Mystic Remora,3,1,33.333333333333336
+B4,Gemstone Caverns,extra,"Selvala, Heart of the Wilds",11,6,54.54545454545455
+B4,Gemstone Caverns,extra,The One Ring,50,31,62.0
+B4,Gemstone Caverns,extra,The Queen of Dale,29,8,27.586206896551722
+B4,Gemstone Caverns,extra,Veil of Summer,1,0,0.0
+B4,Gemstone Caverns,normal,,550,121,22.0
+B4,Gemstone Caverns,opening,,475,120,25.263157894736842
+B4,General Ferrous Rokiric,extra,Archivist of Oghma,2,1,50.0
+B4,General Ferrous Rokiric,extra,Beast Whisperer,4,1,25.0
+B4,General Ferrous Rokiric,extra,"Chulane, Teller of Tales",1,1,100.0
+B4,General Ferrous Rokiric,extra,Inga and Esika,2,1,50.0
+B4,General Ferrous Rokiric,extra,Kutzil,2,2,100.0
+B4,General Ferrous Rokiric,extra,Mass Appeal,4,0,0.0
+B4,General Ferrous Rokiric,extra,Mentor of the Meek,3,0,0.0
+B4,General Ferrous Rokiric,extra,The One Ring,3,3,100.0
+B4,General Ferrous Rokiric,extra,The Queen of Dale,4,1,25.0
+B4,General Ferrous Rokiric,normal,,45,9,20.0
+B4,General Ferrous Rokiric,opening,,31,8,25.806451612903224
+B4,Generous Gift,extra,Archivist of Oghma,1,0,0.0
+B4,Generous Gift,extra,Beast Whisperer,6,4,66.66666666666667
+B4,Generous Gift,extra,"Chulane, Teller of Tales",5,5,100.0
+B4,Generous Gift,extra,Esper Sentinel,3,1,33.333333333333336
+B4,Generous Gift,extra,"Galadriel, Light of Valinor",4,2,50.0
+B4,Generous Gift,extra,Inga and Esika,1,1,100.0
+B4,Generous Gift,extra,Kutzil,4,3,75.0
+B4,Generous Gift,extra,Mass Appeal,2,0,0.0
+B4,Generous Gift,extra,Mentor of the Meek,5,4,80.0
+B4,Generous Gift,extra,Mystic Remora,1,0,0.0
+B4,Generous Gift,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,Generous Gift,extra,The Queen of Dale,3,1,33.333333333333336
+B4,Generous Gift,normal,,39,10,25.641025641025642
+B4,Generous Gift,opening,,25,4,16.0
+B4,Get Lost,extra,Arcane Denial,1,1,100.0
+B4,Get Lost,extra,Beast Whisperer,3,3,100.0
+B4,Get Lost,extra,"Chulane, Teller of Tales",4,4,100.0
+B4,Get Lost,extra,Esper Sentinel,1,1,100.0
+B4,Get Lost,extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,Get Lost,extra,Kutzil,1,1,100.0
+B4,Get Lost,extra,Mass Appeal,2,1,50.0
+B4,Get Lost,extra,Mentor of the Meek,2,2,100.0
+B4,Get Lost,extra,"Selvala, Heart of the Wilds",1,1,100.0
+B4,Get Lost,extra,The One Ring,3,2,66.66666666666667
+B4,Get Lost,normal,,46,10,21.73913043478261
+B4,Get Lost,opening,,37,8,21.62162162162162
+B4,Grand Abolisher,extra,Arcane Denial,8,3,37.5
+B4,Grand Abolisher,extra,Archivist of Oghma,11,4,36.36363636363637
+B4,Grand Abolisher,extra,Beast Whisperer,79,58,73.41772151898734
+B4,Grand Abolisher,extra,"Chulane, Teller of Tales",57,44,77.19298245614036
+B4,Grand Abolisher,extra,Esper Sentinel,33,12,36.36363636363637
+B4,Grand Abolisher,extra,"Galadriel, Light of Valinor",18,16,88.88888888888889
+B4,Grand Abolisher,extra,Inga and Esika,28,16,57.142857142857146
+B4,Grand Abolisher,extra,Kutzil,29,25,86.20689655172414
+B4,Grand Abolisher,extra,Mass Appeal,44,28,63.63636363636363
+B4,Grand Abolisher,extra,Mentor of the Meek,30,19,63.333333333333336
+B4,Grand Abolisher,extra,Mystic Remora,1,0,0.0
+B4,Grand Abolisher,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Grand Abolisher,extra,"Selvala, Heart of the Wilds",14,3,21.428571428571427
+B4,Grand Abolisher,extra,The One Ring,38,21,55.26315789473684
+B4,Grand Abolisher,extra,The Queen of Dale,24,7,29.166666666666668
+B4,Grand Abolisher,normal,,599,148,24.707846410684475
+B4,Grand Abolisher,opening,,471,86,18.259023354564757
+B4,Grand Abolisher,tutor,,1,0,0.0
+B4,Grand Abolisher,tutor,Eladamri's Call,2,2,100.0
+B4,Grand Arbiter Augustin IV,extra,Arcane Denial,1,0,0.0
+B4,Grand Arbiter Augustin IV,extra,Archivist of Oghma,2,0,0.0
+B4,Grand Arbiter Augustin IV,extra,Beast Whisperer,4,2,50.0
+B4,Grand Arbiter Augustin IV,extra,"Chulane, Teller of Tales",4,4,100.0
+B4,Grand Arbiter Augustin IV,extra,Esper Sentinel,3,1,33.333333333333336
+B4,Grand Arbiter Augustin IV,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Grand Arbiter Augustin IV,extra,Kutzil,1,0,0.0
+B4,Grand Arbiter Augustin IV,extra,Mass Appeal,7,4,57.142857142857146
+B4,Grand Arbiter Augustin IV,extra,Mentor of the Meek,4,2,50.0
+B4,Grand Arbiter Augustin IV,extra,"Selvala, Heart of the Wilds",1,1,100.0
+B4,Grand Arbiter Augustin IV,extra,The One Ring,2,1,50.0
+B4,Grand Arbiter Augustin IV,extra,The Queen of Dale,1,0,0.0
+B4,Grand Arbiter Augustin IV,normal,,40,9,22.5
+B4,Grand Arbiter Augustin IV,opening,,29,6,20.689655172413794
+B4,Green Sun's Zenith,extra,Arcane Denial,12,5,41.666666666666664
+B4,Green Sun's Zenith,extra,Archivist of Oghma,11,7,63.63636363636363
+B4,Green Sun's Zenith,extra,Beast Whisperer,61,37,60.65573770491803
+B4,Green Sun's Zenith,extra,"Chulane, Teller of Tales",56,44,78.57142857142857
+B4,Green Sun's Zenith,extra,Esper Sentinel,27,12,44.44444444444444
+B4,Green Sun's Zenith,extra,"Galadriel, Light of Valinor",27,12,44.44444444444444
+B4,Green Sun's Zenith,extra,Inga and Esika,22,17,77.27272727272727
+B4,Green Sun's Zenith,extra,Kutzil,26,22,84.61538461538461
+B4,Green Sun's Zenith,extra,Mass Appeal,40,27,67.5
+B4,Green Sun's Zenith,extra,Mentor of the Meek,39,29,74.35897435897436
+B4,Green Sun's Zenith,extra,Mystic Remora,1,1,100.0
+B4,Green Sun's Zenith,extra,Rhystic Study,1,0,0.0
+B4,Green Sun's Zenith,extra,"Selvala, Heart of the Wilds",14,5,35.714285714285715
+B4,Green Sun's Zenith,extra,The One Ring,38,22,57.89473684210526
+B4,Green Sun's Zenith,extra,The Queen of Dale,28,11,39.285714285714285
+B4,Green Sun's Zenith,extra,Veil of Summer,1,0,0.0
+B4,Green Sun's Zenith,normal,,615,152,24.715447154471544
+B4,Green Sun's Zenith,opening,,606,119,19.636963696369637
+B4,Green Sun's Zenith,tutor,,6,2,33.333333333333336
+B4,"Greymond, Avacyn's Stalwart",extra,Arcane Denial,7,1,14.285714285714286
+B4,"Greymond, Avacyn's Stalwart",extra,Archivist of Oghma,8,3,37.5
+B4,"Greymond, Avacyn's Stalwart",extra,Beast Whisperer,77,48,62.33766233766234
+B4,"Greymond, Avacyn's Stalwart",extra,"Chulane, Teller of Tales",52,38,73.07692307692308
+B4,"Greymond, Avacyn's Stalwart",extra,Esper Sentinel,31,14,45.16129032258065
+B4,"Greymond, Avacyn's Stalwart",extra,"Galadriel, Light of Valinor",20,13,65.0
+B4,"Greymond, Avacyn's Stalwart",extra,Inga and Esika,32,25,78.125
+B4,"Greymond, Avacyn's Stalwart",extra,Kutzil,16,14,87.5
+B4,"Greymond, Avacyn's Stalwart",extra,Mass Appeal,34,29,85.29411764705883
+B4,"Greymond, Avacyn's Stalwart",extra,Mentor of the Meek,39,25,64.1025641025641
+B4,"Greymond, Avacyn's Stalwart",extra,Mystic Remora,1,0,0.0
+B4,"Greymond, Avacyn's Stalwart",extra,Rhystic Study,1,0,0.0
+B4,"Greymond, Avacyn's Stalwart",extra,"Selvala, Heart of the Wilds",12,7,58.333333333333336
+B4,"Greymond, Avacyn's Stalwart",extra,The One Ring,39,19,48.717948717948715
+B4,"Greymond, Avacyn's Stalwart",extra,The Queen of Dale,25,8,32.0
+B4,"Greymond, Avacyn's Stalwart",normal,,575,173,30.08695652173913
+B4,"Greymond, Avacyn's Stalwart",opening,,376,86,22.872340425531913
+B4,"Greymond, Avacyn's Stalwart",tutor,,123,98,79.67479674796748
+B4,"Greymond, Avacyn's Stalwart",tutor,Eladamri's Call,14,11,78.57142857142857
+B4,Grim Monolith,extra,Beast Whisperer,13,8,61.53846153846154
+B4,Grim Monolith,extra,"Chulane, Teller of Tales",5,4,80.0
+B4,Grim Monolith,extra,Esper Sentinel,2,2,100.0
+B4,Grim Monolith,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Grim Monolith,extra,Inga and Esika,2,2,100.0
+B4,Grim Monolith,extra,Kutzil,2,1,50.0
+B4,Grim Monolith,extra,Mass Appeal,1,1,100.0
+B4,Grim Monolith,extra,Mentor of the Meek,1,1,100.0
+B4,Grim Monolith,extra,The One Ring,4,2,50.0
+B4,Grim Monolith,normal,,40,7,17.5
+B4,Grim Monolith,opening,,30,9,30.0
+B4,Guardian of Faith,extra,Arcane Denial,1,0,0.0
+B4,Guardian of Faith,extra,Archivist of Oghma,2,0,0.0
+B4,Guardian of Faith,extra,Beast Whisperer,3,2,66.66666666666667
+B4,Guardian of Faith,extra,"Chulane, Teller of Tales",5,5,100.0
+B4,Guardian of Faith,extra,Esper Sentinel,1,1,100.0
+B4,Guardian of Faith,extra,"Galadriel, Light of Valinor",3,3,100.0
+B4,Guardian of Faith,extra,Inga and Esika,4,3,75.0
+B4,Guardian of Faith,extra,Kutzil,1,1,100.0
+B4,Guardian of Faith,extra,Mass Appeal,4,2,50.0
+B4,Guardian of Faith,extra,Mentor of the Meek,2,1,50.0
+B4,Guardian of Faith,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,Guardian of Faith,extra,The One Ring,1,0,0.0
+B4,Guardian of Faith,extra,The Queen of Dale,2,0,0.0
+B4,Guardian of Faith,normal,,38,10,26.31578947368421
+B4,Guardian of Faith,opening,,33,5,15.151515151515152
+B4,Hallowed Fountain,extra,Arcane Denial,3,1,33.333333333333336
+B4,Hallowed Fountain,extra,Archivist of Oghma,13,3,23.076923076923077
+B4,Hallowed Fountain,extra,Beast Whisperer,44,26,59.09090909090909
+B4,Hallowed Fountain,extra,"Chulane, Teller of Tales",18,15,83.33333333333333
+B4,Hallowed Fountain,extra,Esper Sentinel,12,4,33.333333333333336
+B4,Hallowed Fountain,extra,Inga and Esika,13,10,76.92307692307692
+B4,Hallowed Fountain,extra,Kutzil,12,6,50.0
+B4,Hallowed Fountain,extra,Mass Appeal,17,13,76.47058823529412
+B4,Hallowed Fountain,extra,Mentor of the Meek,11,7,63.63636363636363
+B4,Hallowed Fountain,extra,Mystic Remora,6,3,50.0
+B4,Hallowed Fountain,extra,"Selvala, Heart of the Wilds",13,3,23.076923076923077
+B4,Hallowed Fountain,extra,The One Ring,34,23,67.6470588235294
+B4,Hallowed Fountain,extra,The Queen of Dale,15,3,20.0
+B4,Hallowed Fountain,normal,,446,107,23.99103139013453
+B4,Hallowed Fountain,opening,,556,102,18.345323741007196
+B4,Henneth Annûn,extra,Arcane Denial,4,0,0.0
+B4,Henneth Annûn,extra,Archivist of Oghma,10,2,20.0
+B4,Henneth Annûn,extra,Beast Whisperer,65,47,72.3076923076923
+B4,Henneth Annûn,extra,"Chulane, Teller of Tales",46,32,69.56521739130434
+B4,Henneth Annûn,extra,Esper Sentinel,20,8,40.0
+B4,Henneth Annûn,extra,Inga and Esika,23,17,73.91304347826087
+B4,Henneth Annûn,extra,Kutzil,19,14,73.6842105263158
+B4,Henneth Annûn,extra,Mass Appeal,32,20,62.5
+B4,Henneth Annûn,extra,Mentor of the Meek,30,20,66.66666666666667
+B4,Henneth Annûn,extra,Mystic Remora,1,0,0.0
+B4,Henneth Annûn,extra,"Neheb, Dreadhorde Champion",2,1,50.0
+B4,Henneth Annûn,extra,"Selvala, Heart of the Wilds",11,1,9.090909090909092
+B4,Henneth Annûn,extra,The One Ring,46,22,47.82608695652174
+B4,Henneth Annûn,extra,The Queen of Dale,23,9,39.130434782608695
+B4,Henneth Annûn,normal,,554,131,23.646209386281587
+B4,Henneth Annûn,opening,,581,119,20.481927710843372
+B4,Hero of Bladehold,extra,Beast Whisperer,4,4,100.0
+B4,Hero of Bladehold,extra,"Chulane, Teller of Tales",6,5,83.33333333333333
+B4,Hero of Bladehold,extra,Esper Sentinel,2,1,50.0
+B4,Hero of Bladehold,extra,Inga and Esika,1,0,0.0
+B4,Hero of Bladehold,extra,Kutzil,4,2,50.0
+B4,Hero of Bladehold,extra,Mass Appeal,3,2,66.66666666666667
+B4,Hero of Bladehold,extra,Mentor of the Meek,3,2,66.66666666666667
+B4,Hero of Bladehold,extra,Mystic Remora,1,0,0.0
+B4,Hero of Bladehold,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,Hero of Bladehold,extra,The One Ring,4,1,25.0
+B4,Hero of Bladehold,extra,The Queen of Dale,3,0,0.0
+B4,Hero of Bladehold,normal,,45,7,15.555555555555555
+B4,Hero of Bladehold,opening,,30,7,23.333333333333332
+B4,Hero of Precinct One,extra,Beast Whisperer,3,3,100.0
+B4,Hero of Precinct One,extra,"Chulane, Teller of Tales",3,2,66.66666666666667
+B4,Hero of Precinct One,extra,Esper Sentinel,4,2,50.0
+B4,Hero of Precinct One,extra,Inga and Esika,3,1,33.333333333333336
+B4,Hero of Precinct One,extra,Mentor of the Meek,2,2,100.0
+B4,Hero of Precinct One,extra,The One Ring,4,1,25.0
+B4,Hero of Precinct One,extra,The Queen of Dale,1,0,0.0
+B4,Hero of Precinct One,normal,,43,10,23.25581395348837
+B4,Hero of Precinct One,opening,,37,5,13.513513513513514
+B4,Heronblade Elite,extra,Arcane Denial,6,2,33.333333333333336
+B4,Heronblade Elite,extra,Archivist of Oghma,8,3,37.5
+B4,Heronblade Elite,extra,Beast Whisperer,44,32,72.72727272727273
+B4,Heronblade Elite,extra,"Chulane, Teller of Tales",36,28,77.77777777777777
+B4,Heronblade Elite,extra,Esper Sentinel,25,9,36.0
+B4,Heronblade Elite,extra,"Galadriel, Light of Valinor",10,4,40.0
+B4,Heronblade Elite,extra,Inga and Esika,12,4,33.333333333333336
+B4,Heronblade Elite,extra,Kutzil,18,15,83.33333333333333
+B4,Heronblade Elite,extra,Mass Appeal,31,20,64.51612903225806
+B4,Heronblade Elite,extra,Mentor of the Meek,24,16,66.66666666666667
+B4,Heronblade Elite,extra,Mystic Remora,2,1,50.0
+B4,Heronblade Elite,extra,Rhystic Study,2,2,100.0
+B4,Heronblade Elite,extra,"Selvala, Heart of the Wilds",9,2,22.22222222222222
+B4,Heronblade Elite,extra,The One Ring,34,13,38.23529411764706
+B4,Heronblade Elite,extra,The Queen of Dale,15,7,46.666666666666664
+B4,Heronblade Elite,normal,,465,137,29.462365591397848
+B4,Heronblade Elite,opening,,304,60,19.736842105263158
+B4,Heronblade Elite,return,,3,1,33.333333333333336
+B4,Heronblade Elite,tutor,,31,4,12.903225806451612
+B4,Heronblade Elite,tutor,Eladamri's Call,24,7,29.166666666666668
+B4,Heronblade Elite,tutor,Recruiter of the Guard,338,72,21.301775147928993
+B4,Horn of Gondor,extra,Arcane Denial,14,5,35.714285714285715
+B4,Horn of Gondor,extra,Archivist of Oghma,14,3,21.428571428571427
+B4,Horn of Gondor,extra,Beast Whisperer,70,47,67.14285714285714
+B4,Horn of Gondor,extra,"Chulane, Teller of Tales",59,47,79.66101694915254
+B4,Horn of Gondor,extra,Esper Sentinel,27,11,40.74074074074074
+B4,Horn of Gondor,extra,"Galadriel, Light of Valinor",17,7,41.1764705882353
+B4,Horn of Gondor,extra,Inga and Esika,36,28,77.77777777777777
+B4,Horn of Gondor,extra,Kutzil,29,22,75.86206896551724
+B4,Horn of Gondor,extra,Mass Appeal,50,38,76.0
+B4,Horn of Gondor,extra,Mentor of the Meek,32,18,56.25
+B4,Horn of Gondor,extra,Mystic Remora,3,1,33.333333333333336
+B4,Horn of Gondor,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Horn of Gondor,extra,"Selvala, Heart of the Wilds",6,2,33.333333333333336
+B4,Horn of Gondor,extra,The One Ring,42,28,66.66666666666667
+B4,Horn of Gondor,extra,The Queen of Dale,24,11,45.833333333333336
+B4,Horn of Gondor,normal,,593,137,23.102866779089375
+B4,Horn of Gondor,opening,,443,93,20.993227990970656
+B4,Horn of Gondor,tutor,,7,6,85.71428571428571
+B4,Hushwood Verge,extra,Arcane Denial,7,2,28.571428571428573
+B4,Hushwood Verge,extra,Archivist of Oghma,8,2,25.0
+B4,Hushwood Verge,extra,Beast Whisperer,59,41,69.49152542372882
+B4,Hushwood Verge,extra,"Chulane, Teller of Tales",41,34,82.92682926829268
+B4,Hushwood Verge,extra,Esper Sentinel,28,11,39.285714285714285
+B4,Hushwood Verge,extra,Faerie Mastermind,1,1,100.0
+B4,Hushwood Verge,extra,"Galadriel, Light of Valinor",4,1,25.0
+B4,Hushwood Verge,extra,Inga and Esika,24,20,83.33333333333333
+B4,Hushwood Verge,extra,Kutzil,20,16,80.0
+B4,Hushwood Verge,extra,Mass Appeal,30,23,76.66666666666667
+B4,Hushwood Verge,extra,Mentor of the Meek,31,17,54.83870967741935
+B4,Hushwood Verge,extra,Mystic Remora,4,1,25.0
+B4,Hushwood Verge,extra,"Selvala, Heart of the Wilds",6,3,50.0
+B4,Hushwood Verge,extra,The One Ring,44,21,47.72727272727273
+B4,Hushwood Verge,extra,The Queen of Dale,26,5,19.23076923076923
+B4,Hushwood Verge,normal,,556,148,26.618705035971225
+B4,Hushwood Verge,opening,,587,131,22.31686541737649
+B4,Inga and Esika,extra,Arcane Denial,7,4,57.142857142857146
+B4,Inga and Esika,extra,Archivist of Oghma,5,2,40.0
+B4,Inga and Esika,extra,Beast Whisperer,49,31,63.265306122448976
+B4,Inga and Esika,extra,"Chulane, Teller of Tales",51,37,72.54901960784314
+B4,Inga and Esika,extra,Esper Sentinel,30,17,56.666666666666664
+B4,Inga and Esika,extra,"Galadriel, Light of Valinor",19,10,52.63157894736842
+B4,Inga and Esika,extra,Kutzil,10,7,70.0
+B4,Inga and Esika,extra,Mass Appeal,42,24,57.142857142857146
+B4,Inga and Esika,extra,Mentor of the Meek,25,14,56.0
+B4,Inga and Esika,extra,Mystic Remora,3,2,66.66666666666667
+B4,Inga and Esika,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Inga and Esika,extra,"Selvala, Heart of the Wilds",19,10,52.63157894736842
+B4,Inga and Esika,extra,The One Ring,42,25,59.523809523809526
+B4,Inga and Esika,extra,The Queen of Dale,16,8,50.0
+B4,Inga and Esika,normal,,568,164,28.87323943661972
+B4,Inga and Esika,opening,,415,127,30.602409638554217
+B4,Inga and Esika,tutor,,145,55,37.93103448275862
+B4,Inga and Esika,tutor,Eladamri's Call,38,10,26.31578947368421
+B4,Intruder Alarm,extra,Arcane Denial,9,3,33.333333333333336
+B4,Intruder Alarm,extra,Archivist of Oghma,11,5,45.45454545454545
+B4,Intruder Alarm,extra,Beast Whisperer,79,48,60.75949367088607
+B4,Intruder Alarm,extra,"Chulane, Teller of Tales",64,54,84.375
+B4,Intruder Alarm,extra,Esper Sentinel,28,8,28.571428571428573
+B4,Intruder Alarm,extra,Faerie Mastermind,1,1,100.0
+B4,Intruder Alarm,extra,"Galadriel, Light of Valinor",17,11,64.70588235294117
+B4,Intruder Alarm,extra,Inga and Esika,18,12,66.66666666666667
+B4,Intruder Alarm,extra,Kutzil,25,17,68.0
+B4,Intruder Alarm,extra,Mass Appeal,39,21,53.84615384615385
+B4,Intruder Alarm,extra,Mentor of the Meek,27,20,74.07407407407408
+B4,Intruder Alarm,extra,Mystic Remora,2,0,0.0
+B4,Intruder Alarm,extra,Rhystic Study,2,1,50.0
+B4,Intruder Alarm,extra,"Selvala, Heart of the Wilds",11,4,36.36363636363637
+B4,Intruder Alarm,extra,The One Ring,56,32,57.142857142857146
+B4,Intruder Alarm,extra,The Queen of Dale,23,5,21.73913043478261
+B4,Intruder Alarm,normal,,542,141,26.014760147601475
+B4,Intruder Alarm,opening,,423,81,19.148936170212767
+B4,Intruder Alarm,tutor,,8,5,62.5
+B4,Island,extra,Arcane Denial,1,1,100.0
+B4,Island,extra,Archivist of Oghma,10,1,10.0
+B4,Island,extra,Beast Whisperer,75,46,61.333333333333336
+B4,Island,extra,"Chulane, Teller of Tales",47,41,87.23404255319149
+B4,Island,extra,Esper Sentinel,22,6,27.272727272727273
+B4,Island,extra,Inga and Esika,24,16,66.66666666666667
+B4,Island,extra,Kutzil,20,17,85.0
+B4,Island,extra,Mass Appeal,40,23,57.5
+B4,Island,extra,Mentor of the Meek,24,18,75.0
+B4,Island,extra,Mystic Remora,2,1,50.0
+B4,Island,extra,"Selvala, Heart of the Wilds",12,5,41.666666666666664
+B4,Island,extra,The One Ring,40,20,50.0
+B4,Island,extra,The Queen of Dale,30,15,50.0
+B4,Island,extra,Veil of Summer,1,1,100.0
+B4,Island,normal,,572,132,23.076923076923077
+B4,Island,opening,,532,97,18.23308270676692
+B4,Jeska's Will,extra,Archivist of Oghma,1,0,0.0
+B4,Jeska's Will,extra,Beast Whisperer,3,3,100.0
+B4,Jeska's Will,extra,"Chulane, Teller of Tales",5,4,80.0
+B4,Jeska's Will,extra,Esper Sentinel,1,1,100.0
+B4,Jeska's Will,extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,Jeska's Will,extra,Inga and Esika,5,3,60.0
+B4,Jeska's Will,extra,Kutzil,2,2,100.0
+B4,Jeska's Will,extra,Mass Appeal,1,1,100.0
+B4,Jeska's Will,extra,Mentor of the Meek,2,0,0.0
+B4,Jeska's Will,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,Jeska's Will,extra,The One Ring,4,4,100.0
+B4,Jeska's Will,extra,The Queen of Dale,2,1,50.0
+B4,Jeska's Will,normal,,47,15,31.914893617021278
+B4,Jeska's Will,opening,,28,5,17.857142857142858
+B4,"Jetmir, Nexus of Revels",extra,Arcane Denial,9,5,55.55555555555556
+B4,"Jetmir, Nexus of Revels",extra,Archivist of Oghma,11,5,45.45454545454545
+B4,"Jetmir, Nexus of Revels",extra,Beast Whisperer,55,44,80.0
+B4,"Jetmir, Nexus of Revels",extra,"Chulane, Teller of Tales",47,32,68.08510638297872
+B4,"Jetmir, Nexus of Revels",extra,Esper Sentinel,25,13,52.0
+B4,"Jetmir, Nexus of Revels",extra,"Galadriel, Light of Valinor",16,12,75.0
+B4,"Jetmir, Nexus of Revels",extra,Inga and Esika,20,17,85.0
+B4,"Jetmir, Nexus of Revels",extra,Kutzil,3,3,100.0
+B4,"Jetmir, Nexus of Revels",extra,Mass Appeal,44,29,65.9090909090909
+B4,"Jetmir, Nexus of Revels",extra,Mentor of the Meek,30,18,60.0
+B4,"Jetmir, Nexus of Revels",extra,Mystic Remora,4,1,25.0
+B4,"Jetmir, Nexus of Revels",extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,"Jetmir, Nexus of Revels",extra,Rhystic Study,2,0,0.0
+B4,"Jetmir, Nexus of Revels",extra,"Selvala, Heart of the Wilds",11,5,45.45454545454545
+B4,"Jetmir, Nexus of Revels",extra,The One Ring,47,27,57.4468085106383
+B4,"Jetmir, Nexus of Revels",extra,The Queen of Dale,32,4,12.5
+B4,"Jetmir, Nexus of Revels",extra,Veil of Summer,1,0,0.0
+B4,"Jetmir, Nexus of Revels",normal,,552,178,32.2463768115942
+B4,"Jetmir, Nexus of Revels",opening,,379,74,19.525065963060687
+B4,"Jetmir, Nexus of Revels",return,,2,0,0.0
+B4,"Jetmir, Nexus of Revels",tutor,,312,219,70.1923076923077
+B4,"Jetmir, Nexus of Revels",tutor,Eladamri's Call,289,204,70.58823529411765
+B4,"Katilda, Dawnhart Prime",extra,Archivist of Oghma,1,0,0.0
+B4,"Katilda, Dawnhart Prime",extra,Beast Whisperer,6,4,66.66666666666667
+B4,"Katilda, Dawnhart Prime",extra,"Chulane, Teller of Tales",1,1,100.0
+B4,"Katilda, Dawnhart Prime",extra,Esper Sentinel,1,1,100.0
+B4,"Katilda, Dawnhart Prime",extra,Inga and Esika,4,3,75.0
+B4,"Katilda, Dawnhart Prime",extra,Kutzil,1,1,100.0
+B4,"Katilda, Dawnhart Prime",extra,Mass Appeal,1,0,0.0
+B4,"Katilda, Dawnhart Prime",extra,Mentor of the Meek,1,0,0.0
+B4,"Katilda, Dawnhart Prime",extra,"Selvala, Heart of the Wilds",2,0,0.0
+B4,"Katilda, Dawnhart Prime",extra,The One Ring,2,2,100.0
+B4,"Katilda, Dawnhart Prime",normal,,45,8,17.77777777777778
+B4,"Katilda, Dawnhart Prime",opening,,36,3,8.333333333333334
+B4,"Katilda, Dawnhart Prime",return,,1,0,0.0
+B4,"Katilda, Dawnhart Prime",tutor,,12,4,33.333333333333336
+B4,"Katilda, Dawnhart Prime",tutor,Eladamri's Call,27,6,22.22222222222222
+B4,"Katilda, Dawnhart Prime",tutor,Recruiter of the Guard,68,23,33.8235294117647
+B4,"Kinnan, Bonder Prodigy",extra,Arcane Denial,11,4,36.36363636363637
+B4,"Kinnan, Bonder Prodigy",extra,Archivist of Oghma,7,2,28.571428571428573
+B4,"Kinnan, Bonder Prodigy",extra,Beast Whisperer,67,48,71.64179104477611
+B4,"Kinnan, Bonder Prodigy",extra,"Chulane, Teller of Tales",48,37,77.08333333333333
+B4,"Kinnan, Bonder Prodigy",extra,Esper Sentinel,31,11,35.483870967741936
+B4,"Kinnan, Bonder Prodigy",extra,"Galadriel, Light of Valinor",22,11,50.0
+B4,"Kinnan, Bonder Prodigy",extra,Inga and Esika,29,19,65.51724137931035
+B4,"Kinnan, Bonder Prodigy",extra,Kutzil,30,27,90.0
+B4,"Kinnan, Bonder Prodigy",extra,Mass Appeal,41,28,68.29268292682927
+B4,"Kinnan, Bonder Prodigy",extra,Mentor of the Meek,29,19,65.51724137931035
+B4,"Kinnan, Bonder Prodigy",extra,Mystic Remora,4,0,0.0
+B4,"Kinnan, Bonder Prodigy",extra,"Selvala, Heart of the Wilds",13,5,38.46153846153846
+B4,"Kinnan, Bonder Prodigy",extra,The One Ring,50,17,34.0
+B4,"Kinnan, Bonder Prodigy",extra,The Queen of Dale,30,7,23.333333333333332
+B4,"Kinnan, Bonder Prodigy",extra,Veil of Summer,1,0,0.0
+B4,"Kinnan, Bonder Prodigy",normal,,590,173,29.322033898305083
+B4,"Kinnan, Bonder Prodigy",opening,,476,111,23.319327731092436
+B4,"Kinnan, Bonder Prodigy",tutor,,23,3,13.043478260869565
+B4,"Kutzil, Malamet Exemplar",extra,Arcane Denial,13,6,46.15384615384615
+B4,"Kutzil, Malamet Exemplar",extra,Archivist of Oghma,13,5,38.46153846153846
+B4,"Kutzil, Malamet Exemplar",extra,Beast Whisperer,56,41,73.21428571428571
+B4,"Kutzil, Malamet Exemplar",extra,"Chulane, Teller of Tales",48,34,70.83333333333333
+B4,"Kutzil, Malamet Exemplar",extra,Esper Sentinel,22,7,31.818181818181817
+B4,"Kutzil, Malamet Exemplar",extra,"Galadriel, Light of Valinor",22,13,59.09090909090909
+B4,"Kutzil, Malamet Exemplar",extra,Inga and Esika,24,18,75.0
+B4,"Kutzil, Malamet Exemplar",extra,Mass Appeal,35,17,48.57142857142857
+B4,"Kutzil, Malamet Exemplar",extra,Mentor of the Meek,34,21,61.76470588235294
+B4,"Kutzil, Malamet Exemplar",extra,Mystic Remora,4,2,50.0
+B4,"Kutzil, Malamet Exemplar",extra,"Neheb, Dreadhorde Champion",1,0,0.0
+B4,"Kutzil, Malamet Exemplar",extra,Rhystic Study,1,0,0.0
+B4,"Kutzil, Malamet Exemplar",extra,"Selvala, Heart of the Wilds",16,5,31.25
+B4,"Kutzil, Malamet Exemplar",extra,The One Ring,47,28,59.57446808510638
+B4,"Kutzil, Malamet Exemplar",extra,The Queen of Dale,21,7,33.333333333333336
+B4,"Kutzil, Malamet Exemplar",normal,,623,147,23.59550561797753
+B4,"Kutzil, Malamet Exemplar",opening,,442,92,20.81447963800905
+B4,"Kutzil, Malamet Exemplar",tutor,,53,47,88.67924528301887
+B4,"Kyler, Sigardian Emissary",extra,Arcane Denial,11,2,18.181818181818183
+B4,"Kyler, Sigardian Emissary",extra,Archivist of Oghma,10,5,50.0
+B4,"Kyler, Sigardian Emissary",extra,Beast Whisperer,73,50,68.4931506849315
+B4,"Kyler, Sigardian Emissary",extra,"Chulane, Teller of Tales",41,29,70.73170731707317
+B4,"Kyler, Sigardian Emissary",extra,Esper Sentinel,21,7,33.333333333333336
+B4,"Kyler, Sigardian Emissary",extra,Faerie Mastermind,1,0,0.0
+B4,"Kyler, Sigardian Emissary",extra,"Galadriel, Light of Valinor",17,12,70.58823529411765
+B4,"Kyler, Sigardian Emissary",extra,Inga and Esika,16,11,68.75
+B4,"Kyler, Sigardian Emissary",extra,Kutzil,22,16,72.72727272727273
+B4,"Kyler, Sigardian Emissary",extra,Mass Appeal,31,22,70.96774193548387
+B4,"Kyler, Sigardian Emissary",extra,Mentor of the Meek,27,13,48.148148148148145
+B4,"Kyler, Sigardian Emissary",extra,Mystic Remora,5,1,20.0
+B4,"Kyler, Sigardian Emissary",extra,Rhystic Study,1,0,0.0
+B4,"Kyler, Sigardian Emissary",extra,"Selvala, Heart of the Wilds",7,4,57.142857142857146
+B4,"Kyler, Sigardian Emissary",extra,The One Ring,40,16,40.0
+B4,"Kyler, Sigardian Emissary",extra,The Queen of Dale,32,13,40.625
+B4,"Kyler, Sigardian Emissary",normal,,572,147,25.6993006993007
+B4,"Kyler, Sigardian Emissary",opening,,343,78,22.740524781341108
+B4,"Kyler, Sigardian Emissary",tutor,,155,126,81.29032258064517
+B4,"Kyler, Sigardian Emissary",tutor,Eladamri's Call,46,34,73.91304347826087
+B4,"Kyler, Sigardian Emissary",tutor,Recruiter of the Guard,404,209,51.73267326732673
+B4,"Lavinia, Azorius Renegade",extra,Arcane Denial,11,3,27.272727272727273
+B4,"Lavinia, Azorius Renegade",extra,Archivist of Oghma,6,2,33.333333333333336
+B4,"Lavinia, Azorius Renegade",extra,Beast Whisperer,69,44,63.768115942028984
+B4,"Lavinia, Azorius Renegade",extra,"Chulane, Teller of Tales",48,34,70.83333333333333
+B4,"Lavinia, Azorius Renegade",extra,Esper Sentinel,21,5,23.80952380952381
+B4,"Lavinia, Azorius Renegade",extra,Faerie Mastermind,1,0,0.0
+B4,"Lavinia, Azorius Renegade",extra,"Galadriel, Light of Valinor",18,11,61.111111111111114
+B4,"Lavinia, Azorius Renegade",extra,Inga and Esika,19,12,63.1578947368421
+B4,"Lavinia, Azorius Renegade",extra,Kutzil,23,21,91.30434782608695
+B4,"Lavinia, Azorius Renegade",extra,Mass Appeal,45,30,66.66666666666667
+B4,"Lavinia, Azorius Renegade",extra,Mentor of the Meek,30,23,76.66666666666667
+B4,"Lavinia, Azorius Renegade",extra,Mystic Remora,2,1,50.0
+B4,"Lavinia, Azorius Renegade",extra,Rhystic Study,2,0,0.0
+B4,"Lavinia, Azorius Renegade",extra,"Selvala, Heart of the Wilds",15,3,20.0
+B4,"Lavinia, Azorius Renegade",extra,The One Ring,49,27,55.10204081632653
+B4,"Lavinia, Azorius Renegade",extra,The Queen of Dale,31,12,38.70967741935484
+B4,"Lavinia, Azorius Renegade",normal,,558,142,25.448028673835125
+B4,"Lavinia, Azorius Renegade",opening,,525,97,18.476190476190474
+B4,"Lavinia, Azorius Renegade",tutor,,26,24,92.3076923076923
+B4,Lightning Greaves,extra,Archivist of Oghma,1,0,0.0
+B4,Lightning Greaves,extra,Beast Whisperer,4,3,75.0
+B4,Lightning Greaves,extra,"Chulane, Teller of Tales",4,3,75.0
+B4,Lightning Greaves,extra,Esper Sentinel,2,2,100.0
+B4,Lightning Greaves,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Lightning Greaves,extra,Inga and Esika,1,1,100.0
+B4,Lightning Greaves,extra,Kutzil,3,2,66.66666666666667
+B4,Lightning Greaves,extra,Mass Appeal,1,1,100.0
+B4,Lightning Greaves,extra,Mentor of the Meek,2,1,50.0
+B4,Lightning Greaves,extra,The One Ring,3,2,66.66666666666667
+B4,Lightning Greaves,normal,,45,11,24.444444444444443
+B4,Lightning Greaves,opening,,34,9,26.470588235294116
+B4,Llanowar Elves,extra,Arcane Denial,10,1,10.0
+B4,Llanowar Elves,extra,Archivist of Oghma,10,1,10.0
+B4,Llanowar Elves,extra,Beast Whisperer,67,42,62.6865671641791
+B4,Llanowar Elves,extra,"Chulane, Teller of Tales",66,51,77.27272727272727
+B4,Llanowar Elves,extra,Esper Sentinel,27,12,44.44444444444444
+B4,Llanowar Elves,extra,"Galadriel, Light of Valinor",14,8,57.142857142857146
+B4,Llanowar Elves,extra,Inga and Esika,20,14,70.0
+B4,Llanowar Elves,extra,Kutzil,23,18,78.26086956521739
+B4,Llanowar Elves,extra,Mass Appeal,39,24,61.53846153846154
+B4,Llanowar Elves,extra,Mentor of the Meek,32,20,62.5
+B4,Llanowar Elves,extra,Mystic Remora,5,2,40.0
+B4,Llanowar Elves,extra,"Neheb, Dreadhorde Champion",2,2,100.0
+B4,Llanowar Elves,extra,"Selvala, Heart of the Wilds",14,4,28.571428571428573
+B4,Llanowar Elves,extra,The One Ring,49,21,42.857142857142854
+B4,Llanowar Elves,extra,The Queen of Dale,21,6,28.571428571428573
+B4,Llanowar Elves,normal,,589,140,23.769100169779286
+B4,Llanowar Elves,opening,,624,133,21.314102564102566
+B4,Llanowar Elves,tutor,,1,0,0.0
+B4,Llanowar Elves,tutor,Recruiter of the Guard,1,1,100.0
+B4,Mana Confluence,extra,Arcane Denial,5,0,0.0
+B4,Mana Confluence,extra,Archivist of Oghma,6,3,50.0
+B4,Mana Confluence,extra,Beast Whisperer,65,41,63.07692307692308
+B4,Mana Confluence,extra,"Chulane, Teller of Tales",55,45,81.81818181818181
+B4,Mana Confluence,extra,Esper Sentinel,32,10,31.25
+B4,Mana Confluence,extra,Faerie Mastermind,2,2,100.0
+B4,Mana Confluence,extra,Inga and Esika,16,12,75.0
+B4,Mana Confluence,extra,Kutzil,28,26,92.85714285714286
+B4,Mana Confluence,extra,Mass Appeal,38,26,68.42105263157895
+B4,Mana Confluence,extra,Mentor of the Meek,26,16,61.53846153846154
+B4,Mana Confluence,extra,Mystic Remora,3,1,33.333333333333336
+B4,Mana Confluence,extra,Rhystic Study,1,1,100.0
+B4,Mana Confluence,extra,"Selvala, Heart of the Wilds",6,3,50.0
+B4,Mana Confluence,extra,The One Ring,40,21,52.5
+B4,Mana Confluence,extra,The Queen of Dale,23,6,26.08695652173913
+B4,Mana Confluence,normal,,516,119,23.06201550387597
+B4,Mana Confluence,opening,,703,140,19.91465149359886
+B4,Mana Drain,extra,Arcane Denial,2,0,0.0
+B4,Mana Drain,extra,Beast Whisperer,2,1,50.0
+B4,Mana Drain,extra,"Chulane, Teller of Tales",3,3,100.0
+B4,Mana Drain,extra,Esper Sentinel,2,0,0.0
+B4,Mana Drain,extra,"Galadriel, Light of Valinor",2,2,100.0
+B4,Mana Drain,extra,Inga and Esika,2,1,50.0
+B4,Mana Drain,extra,Mass Appeal,4,3,75.0
+B4,Mana Drain,extra,The One Ring,4,2,50.0
+B4,Mana Drain,normal,,50,12,24.0
+B4,Mana Drain,opening,,30,10,33.333333333333336
+B4,Mana Drain,tutor,,1,0,0.0
+B4,Mana Vault,extra,Archivist of Oghma,1,0,0.0
+B4,Mana Vault,extra,Beast Whisperer,5,3,60.0
+B4,Mana Vault,extra,"Chulane, Teller of Tales",3,0,0.0
+B4,Mana Vault,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Mana Vault,extra,Inga and Esika,2,0,0.0
+B4,Mana Vault,extra,Mass Appeal,2,1,50.0
+B4,Mana Vault,extra,Mentor of the Meek,3,3,100.0
+B4,Mana Vault,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,Mana Vault,extra,The One Ring,6,5,83.33333333333333
+B4,Mana Vault,extra,The Queen of Dale,2,1,50.0
+B4,Mana Vault,normal,,41,5,12.195121951219512
+B4,Mana Vault,opening,,35,3,8.571428571428571
+B4,Marsh Flats,extra,Arcane Denial,6,1,16.666666666666668
+B4,Marsh Flats,extra,Archivist of Oghma,14,7,50.0
+B4,Marsh Flats,extra,Beast Whisperer,60,43,71.66666666666667
+B4,Marsh Flats,extra,"Chulane, Teller of Tales",53,41,77.35849056603773
+B4,Marsh Flats,extra,Esper Sentinel,19,4,21.05263157894737
+B4,Marsh Flats,extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,Marsh Flats,extra,Inga and Esika,21,14,66.66666666666667
+B4,Marsh Flats,extra,Kutzil,21,17,80.95238095238095
+B4,Marsh Flats,extra,Mass Appeal,28,14,50.0
+B4,Marsh Flats,extra,Mentor of the Meek,35,24,68.57142857142857
+B4,Marsh Flats,extra,Mystic Remora,3,3,100.0
+B4,Marsh Flats,extra,"Selvala, Heart of the Wilds",11,4,36.36363636363637
+B4,Marsh Flats,extra,The One Ring,36,18,50.0
+B4,Marsh Flats,extra,The Queen of Dale,24,4,16.666666666666668
+B4,Marsh Flats,normal,,535,137,25.60747663551402
+B4,Marsh Flats,opening,,653,145,22.2052067381317
+B4,Mass Appeal,extra,Arcane Denial,4,1,25.0
+B4,Mass Appeal,extra,Archivist of Oghma,8,4,50.0
+B4,Mass Appeal,extra,Beast Whisperer,64,42,65.625
+B4,Mass Appeal,extra,"Chulane, Teller of Tales",46,43,93.47826086956522
+B4,Mass Appeal,extra,Esper Sentinel,41,18,43.90243902439025
+B4,Mass Appeal,extra,"Galadriel, Light of Valinor",21,12,57.142857142857146
+B4,Mass Appeal,extra,Inga and Esika,18,11,61.111111111111114
+B4,Mass Appeal,extra,Kutzil,19,16,84.21052631578948
+B4,Mass Appeal,extra,Mentor of the Meek,33,21,63.63636363636363
+B4,Mass Appeal,extra,Mystic Remora,6,2,33.333333333333336
+B4,Mass Appeal,extra,"Neheb, Dreadhorde Champion",1,0,0.0
+B4,Mass Appeal,extra,Rhystic Study,1,0,0.0
+B4,Mass Appeal,extra,"Selvala, Heart of the Wilds",13,7,53.84615384615385
+B4,Mass Appeal,extra,The One Ring,35,21,60.0
+B4,Mass Appeal,extra,The Queen of Dale,21,5,23.80952380952381
+B4,Mass Appeal,normal,,621,172,27.697262479871174
+B4,Mass Appeal,opening,,449,92,20.489977728285076
+B4,Mass Appeal,tutor,,2,2,100.0
+B4,Meddling Mage,extra,Beast Whisperer,3,1,33.333333333333336
+B4,Meddling Mage,extra,"Chulane, Teller of Tales",2,2,100.0
+B4,Meddling Mage,extra,Esper Sentinel,2,0,0.0
+B4,Meddling Mage,extra,"Galadriel, Light of Valinor",2,2,100.0
+B4,Meddling Mage,extra,Mass Appeal,1,1,100.0
+B4,Meddling Mage,extra,Mentor of the Meek,2,2,100.0
+B4,Meddling Mage,extra,The One Ring,5,2,40.0
+B4,Meddling Mage,extra,The Queen of Dale,3,2,66.66666666666667
+B4,Meddling Mage,normal,,49,12,24.489795918367346
+B4,Meddling Mage,opening,,31,4,12.903225806451612
+B4,Mentor of the Meek,extra,Arcane Denial,4,1,25.0
+B4,Mentor of the Meek,extra,Archivist of Oghma,12,3,25.0
+B4,Mentor of the Meek,extra,Beast Whisperer,48,28,58.333333333333336
+B4,Mentor of the Meek,extra,"Chulane, Teller of Tales",43,36,83.72093023255815
+B4,Mentor of the Meek,extra,Esper Sentinel,21,3,14.285714285714286
+B4,Mentor of the Meek,extra,Faerie Mastermind,1,0,0.0
+B4,Mentor of the Meek,extra,"Galadriel, Light of Valinor",13,6,46.15384615384615
+B4,Mentor of the Meek,extra,Inga and Esika,20,15,75.0
+B4,Mentor of the Meek,extra,Kutzil,16,12,75.0
+B4,Mentor of the Meek,extra,Mass Appeal,38,18,47.36842105263158
+B4,Mentor of the Meek,extra,Mystic Remora,2,1,50.0
+B4,Mentor of the Meek,extra,"Selvala, Heart of the Wilds",7,3,42.857142857142854
+B4,Mentor of the Meek,extra,The One Ring,41,14,34.146341463414636
+B4,Mentor of the Meek,extra,The Queen of Dale,20,6,30.0
+B4,Mentor of the Meek,normal,,454,131,28.854625550660792
+B4,Mentor of the Meek,opening,,317,64,20.189274447949526
+B4,Mentor of the Meek,tutor,,3,2,66.66666666666667
+B4,Misty Rainforest,extra,Arcane Denial,4,0,0.0
+B4,Misty Rainforest,extra,Archivist of Oghma,12,2,16.666666666666668
+B4,Misty Rainforest,extra,Beast Whisperer,60,34,56.666666666666664
+B4,Misty Rainforest,extra,"Chulane, Teller of Tales",46,37,80.43478260869566
+B4,Misty Rainforest,extra,Esper Sentinel,29,5,17.24137931034483
+B4,Misty Rainforest,extra,"Galadriel, Light of Valinor",2,2,100.0
+B4,Misty Rainforest,extra,Inga and Esika,29,20,68.96551724137932
+B4,Misty Rainforest,extra,Kutzil,20,16,80.0
+B4,Misty Rainforest,extra,Mass Appeal,35,19,54.285714285714285
+B4,Misty Rainforest,extra,Mentor of the Meek,32,19,59.375
+B4,Misty Rainforest,extra,Mystic Remora,3,1,33.333333333333336
+B4,Misty Rainforest,extra,"Selvala, Heart of the Wilds",10,3,30.0
+B4,Misty Rainforest,extra,The One Ring,42,27,64.28571428571429
+B4,Misty Rainforest,extra,The Queen of Dale,14,7,50.0
+B4,Misty Rainforest,normal,,586,135,23.037542662116042
+B4,Misty Rainforest,opening,,629,141,22.416534181240063
+B4,Mother of Runes,extra,Arcane Denial,5,2,40.0
+B4,Mother of Runes,extra,Archivist of Oghma,13,4,30.76923076923077
+B4,Mother of Runes,extra,Beast Whisperer,68,50,73.52941176470588
+B4,Mother of Runes,extra,"Chulane, Teller of Tales",55,45,81.81818181818181
+B4,Mother of Runes,extra,Esper Sentinel,30,6,20.0
+B4,Mother of Runes,extra,Faerie Mastermind,1,0,0.0
+B4,Mother of Runes,extra,"Galadriel, Light of Valinor",12,8,66.66666666666667
+B4,Mother of Runes,extra,Inga and Esika,29,19,65.51724137931035
+B4,Mother of Runes,extra,Kutzil,26,19,73.07692307692308
+B4,Mother of Runes,extra,Mass Appeal,35,22,62.857142857142854
+B4,Mother of Runes,extra,Mentor of the Meek,25,15,60.0
+B4,Mother of Runes,extra,Mystic Remora,4,2,50.0
+B4,Mother of Runes,extra,"Selvala, Heart of the Wilds",8,2,25.0
+B4,Mother of Runes,extra,The One Ring,43,19,44.18604651162791
+B4,Mother of Runes,extra,The Queen of Dale,27,8,29.62962962962963
+B4,Mother of Runes,normal,,574,168,29.26829268292683
+B4,Mother of Runes,opening,,468,119,25.427350427350426
+B4,Mother of Runes,tutor,Eladamri's Call,1,1,100.0
+B4,Mother of Runes,tutor,Ranger-Captain of Eos,1,1,100.0
+B4,Mountain,extra,Arcane Denial,3,1,33.333333333333336
+B4,Mountain,extra,Archivist of Oghma,14,4,28.571428571428573
+B4,Mountain,extra,Beast Whisperer,47,32,68.08510638297872
+B4,Mountain,extra,"Chulane, Teller of Tales",43,37,86.04651162790698
+B4,Mountain,extra,Esper Sentinel,21,5,23.80952380952381
+B4,Mountain,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Mountain,extra,Inga and Esika,25,18,72.0
+B4,Mountain,extra,Kutzil,22,17,77.27272727272727
+B4,Mountain,extra,Mass Appeal,35,22,62.857142857142854
+B4,Mountain,extra,Mentor of the Meek,29,14,48.275862068965516
+B4,Mountain,extra,Mystic Remora,1,0,0.0
+B4,Mountain,extra,"Selvala, Heart of the Wilds",12,3,25.0
+B4,Mountain,extra,The One Ring,34,17,50.0
+B4,Mountain,extra,The Queen of Dale,19,7,36.8421052631579
+B4,Mountain,normal,,568,139,24.471830985915492
+B4,Mountain,opening,,516,104,20.155038759689923
+B4,Mox Amber,extra,Archivist of Oghma,1,0,0.0
+B4,Mox Amber,extra,Beast Whisperer,5,5,100.0
+B4,Mox Amber,extra,"Chulane, Teller of Tales",4,3,75.0
+B4,Mox Amber,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Mox Amber,extra,Kutzil,1,0,0.0
+B4,Mox Amber,extra,Mass Appeal,5,2,40.0
+B4,Mox Amber,extra,"Selvala, Heart of the Wilds",1,1,100.0
+B4,Mox Amber,extra,The One Ring,2,0,0.0
+B4,Mox Amber,extra,The Queen of Dale,5,2,40.0
+B4,Mox Amber,normal,,38,12,31.57894736842105
+B4,Mox Amber,opening,,39,5,12.820512820512821
+B4,Mox Diamond,extra,Arcane Denial,1,0,0.0
+B4,Mox Diamond,extra,Archivist of Oghma,1,0,0.0
+B4,Mox Diamond,extra,Beast Whisperer,9,6,66.66666666666667
+B4,Mox Diamond,extra,"Chulane, Teller of Tales",3,2,66.66666666666667
+B4,Mox Diamond,extra,Esper Sentinel,2,1,50.0
+B4,Mox Diamond,extra,Inga and Esika,1,1,100.0
+B4,Mox Diamond,extra,Kutzil,3,3,100.0
+B4,Mox Diamond,extra,The One Ring,5,4,80.0
+B4,Mox Diamond,extra,The Queen of Dale,3,1,33.333333333333336
+B4,Mox Diamond,normal,,39,12,30.76923076923077
+B4,Mox Diamond,opening,,34,7,20.58823529411765
+B4,"Myrel, Shield of Argive",extra,Beast Whisperer,3,2,66.66666666666667
+B4,"Myrel, Shield of Argive",extra,"Chulane, Teller of Tales",4,4,100.0
+B4,"Myrel, Shield of Argive",extra,Esper Sentinel,2,1,50.0
+B4,"Myrel, Shield of Argive",extra,"Galadriel, Light of Valinor",2,0,0.0
+B4,"Myrel, Shield of Argive",extra,Inga and Esika,2,1,50.0
+B4,"Myrel, Shield of Argive",extra,Kutzil,1,1,100.0
+B4,"Myrel, Shield of Argive",extra,Mass Appeal,4,2,50.0
+B4,"Myrel, Shield of Argive",extra,Mentor of the Meek,2,1,50.0
+B4,"Myrel, Shield of Argive",extra,The One Ring,4,2,50.0
+B4,"Myrel, Shield of Argive",extra,The Queen of Dale,6,3,50.0
+B4,"Myrel, Shield of Argive",normal,,41,6,14.634146341463415
+B4,"Myrel, Shield of Argive",opening,,31,11,35.483870967741936
+B4,Mystic Remora,extra,Arcane Denial,1,0,0.0
+B4,Mystic Remora,extra,Archivist of Oghma,1,1,100.0
+B4,Mystic Remora,extra,Beast Whisperer,5,4,80.0
+B4,Mystic Remora,extra,"Chulane, Teller of Tales",5,4,80.0
+B4,Mystic Remora,extra,Esper Sentinel,3,0,0.0
+B4,Mystic Remora,extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,Mystic Remora,extra,Inga and Esika,2,1,50.0
+B4,Mystic Remora,extra,Mass Appeal,4,3,75.0
+B4,Mystic Remora,extra,Mentor of the Meek,4,4,100.0
+B4,Mystic Remora,extra,The One Ring,6,3,50.0
+B4,Mystic Remora,extra,The Queen of Dale,2,1,50.0
+B4,Mystic Remora,normal,,42,19,45.23809523809524
+B4,Mystic Remora,opening,,27,8,29.62962962962963
+B4,Mystic Remora,tutor,,1,1,100.0
+B4,Mystical Tutor,extra,Arcane Denial,1,1,100.0
+B4,Mystical Tutor,extra,Archivist of Oghma,2,2,100.0
+B4,Mystical Tutor,extra,Beast Whisperer,6,4,66.66666666666667
+B4,Mystical Tutor,extra,"Chulane, Teller of Tales",5,3,60.0
+B4,Mystical Tutor,extra,Esper Sentinel,1,0,0.0
+B4,Mystical Tutor,extra,"Galadriel, Light of Valinor",2,0,0.0
+B4,Mystical Tutor,extra,Inga and Esika,1,0,0.0
+B4,Mystical Tutor,extra,Kutzil,1,1,100.0
+B4,Mystical Tutor,extra,Mass Appeal,6,6,100.0
+B4,Mystical Tutor,extra,Mentor of the Meek,1,1,100.0
+B4,Mystical Tutor,extra,The One Ring,3,2,66.66666666666667
+B4,Mystical Tutor,extra,The Queen of Dale,1,0,0.0
+B4,Mystical Tutor,normal,,38,8,21.05263157894737
+B4,Mystical Tutor,opening,,34,4,11.764705882352942
+B4,"Narset, Parter of Veils",extra,Beast Whisperer,9,6,66.66666666666667
+B4,"Narset, Parter of Veils",extra,"Chulane, Teller of Tales",3,2,66.66666666666667
+B4,"Narset, Parter of Veils",extra,Esper Sentinel,2,1,50.0
+B4,"Narset, Parter of Veils",extra,"Galadriel, Light of Valinor",3,2,66.66666666666667
+B4,"Narset, Parter of Veils",extra,Inga and Esika,2,0,0.0
+B4,"Narset, Parter of Veils",extra,Kutzil,3,3,100.0
+B4,"Narset, Parter of Veils",extra,Mass Appeal,2,1,50.0
+B4,"Narset, Parter of Veils",extra,Mentor of the Meek,1,0,0.0
+B4,"Narset, Parter of Veils",extra,Mystic Remora,1,0,0.0
+B4,"Narset, Parter of Veils",extra,"Selvala, Heart of the Wilds",1,1,100.0
+B4,"Narset, Parter of Veils",extra,The One Ring,2,2,100.0
+B4,"Narset, Parter of Veils",extra,The Queen of Dale,4,2,50.0
+B4,"Narset, Parter of Veils",normal,,40,10,25.0
+B4,"Narset, Parter of Veils",opening,,27,7,25.925925925925927
+B4,Nature's Will,extra,Beast Whisperer,4,4,100.0
+B4,Nature's Will,extra,"Chulane, Teller of Tales",4,3,75.0
+B4,Nature's Will,extra,Esper Sentinel,2,1,50.0
+B4,Nature's Will,extra,"Galadriel, Light of Valinor",5,5,100.0
+B4,Nature's Will,extra,Inga and Esika,2,2,100.0
+B4,Nature's Will,extra,Kutzil,2,2,100.0
+B4,Nature's Will,extra,Mass Appeal,5,3,60.0
+B4,Nature's Will,extra,Mentor of the Meek,4,3,75.0
+B4,Nature's Will,extra,The One Ring,4,3,75.0
+B4,Nature's Will,normal,,43,8,18.6046511627907
+B4,Nature's Will,opening,,25,7,28.0
+B4,"Neheb, Dreadhorde Champion",extra,Archivist of Oghma,1,0,0.0
+B4,"Neheb, Dreadhorde Champion",extra,Beast Whisperer,8,7,87.5
+B4,"Neheb, Dreadhorde Champion",extra,"Chulane, Teller of Tales",4,2,50.0
+B4,"Neheb, Dreadhorde Champion",extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,"Neheb, Dreadhorde Champion",extra,Inga and Esika,2,2,100.0
+B4,"Neheb, Dreadhorde Champion",extra,Kutzil,2,2,100.0
+B4,"Neheb, Dreadhorde Champion",extra,Mass Appeal,5,2,40.0
+B4,"Neheb, Dreadhorde Champion",extra,Mentor of the Meek,2,1,50.0
+B4,"Neheb, Dreadhorde Champion",extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,"Neheb, Dreadhorde Champion",extra,The One Ring,1,1,100.0
+B4,"Neheb, Dreadhorde Champion",extra,The Queen of Dale,4,0,0.0
+B4,"Neheb, Dreadhorde Champion",normal,,41,9,21.951219512195124
+B4,"Neheb, Dreadhorde Champion",opening,,29,4,13.793103448275861
+B4,Neoform,extra,Beast Whisperer,5,4,80.0
+B4,Neoform,extra,"Chulane, Teller of Tales",3,2,66.66666666666667
+B4,Neoform,extra,Esper Sentinel,1,1,100.0
+B4,Neoform,extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,Neoform,extra,Kutzil,1,0,0.0
+B4,Neoform,extra,Mass Appeal,3,3,100.0
+B4,Neoform,extra,Mentor of the Meek,1,1,100.0
+B4,Neoform,extra,The One Ring,3,0,0.0
+B4,Neoform,normal,,45,11,24.444444444444443
+B4,Neoform,opening,,43,6,13.953488372093023
+B4,Noble Hierarch,extra,Arcane Denial,7,4,57.142857142857146
+B4,Noble Hierarch,extra,Archivist of Oghma,7,2,28.571428571428573
+B4,Noble Hierarch,extra,Beast Whisperer,73,42,57.534246575342465
+B4,Noble Hierarch,extra,"Chulane, Teller of Tales",49,36,73.46938775510205
+B4,Noble Hierarch,extra,Esper Sentinel,21,10,47.61904761904762
+B4,Noble Hierarch,extra,Faerie Mastermind,1,1,100.0
+B4,Noble Hierarch,extra,"Galadriel, Light of Valinor",23,18,78.26086956521739
+B4,Noble Hierarch,extra,Inga and Esika,19,10,52.63157894736842
+B4,Noble Hierarch,extra,Kutzil,17,12,70.58823529411765
+B4,Noble Hierarch,extra,Mass Appeal,39,25,64.1025641025641
+B4,Noble Hierarch,extra,Mentor of the Meek,25,14,56.0
+B4,Noble Hierarch,extra,Mystic Remora,1,1,100.0
+B4,Noble Hierarch,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Noble Hierarch,extra,Rhystic Study,1,0,0.0
+B4,Noble Hierarch,extra,"Selvala, Heart of the Wilds",22,5,22.727272727272727
+B4,Noble Hierarch,extra,The One Ring,46,15,32.608695652173914
+B4,Noble Hierarch,extra,The Queen of Dale,29,9,31.03448275862069
+B4,Noble Hierarch,normal,,553,151,27.305605786618443
+B4,Noble Hierarch,opening,,569,126,22.144112478031634
+B4,Noble Hierarch,return,,2,0,0.0
+B4,Noble Hierarch,tutor,,14,0,0.0
+B4,Noble Hierarch,tutor,Ranger-Captain of Eos,74,38,51.351351351351354
+B4,Noble Hierarch,tutor,Recruiter of the Guard,9,8,88.88888888888889
+B4,"Otawara, Soaring City",extra,Arcane Denial,3,2,66.66666666666667
+B4,"Otawara, Soaring City",extra,Archivist of Oghma,16,6,37.5
+B4,"Otawara, Soaring City",extra,Beast Whisperer,53,33,62.264150943396224
+B4,"Otawara, Soaring City",extra,"Chulane, Teller of Tales",46,30,65.21739130434783
+B4,"Otawara, Soaring City",extra,Esper Sentinel,27,11,40.74074074074074
+B4,"Otawara, Soaring City",extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,"Otawara, Soaring City",extra,Inga and Esika,19,14,73.6842105263158
+B4,"Otawara, Soaring City",extra,Kutzil,23,20,86.95652173913044
+B4,"Otawara, Soaring City",extra,Mass Appeal,35,23,65.71428571428571
+B4,"Otawara, Soaring City",extra,Mentor of the Meek,35,19,54.285714285714285
+B4,"Otawara, Soaring City",extra,Mystic Remora,4,2,50.0
+B4,"Otawara, Soaring City",extra,Rhystic Study,1,0,0.0
+B4,"Otawara, Soaring City",extra,"Selvala, Heart of the Wilds",9,0,0.0
+B4,"Otawara, Soaring City",extra,The One Ring,34,15,44.11764705882353
+B4,"Otawara, Soaring City",extra,The Queen of Dale,23,7,30.434782608695652
+B4,"Otawara, Soaring City",extra,Veil of Summer,1,0,0.0
+B4,"Otawara, Soaring City",normal,,585,129,22.05128205128205
+B4,"Otawara, Soaring City",opening,,510,111,21.764705882352942
+B4,Overwhelming Stampede,extra,Arcane Denial,6,1,16.666666666666668
+B4,Overwhelming Stampede,extra,Archivist of Oghma,11,5,45.45454545454545
+B4,Overwhelming Stampede,extra,Beast Whisperer,95,64,67.36842105263158
+B4,Overwhelming Stampede,extra,"Chulane, Teller of Tales",68,56,82.3529411764706
+B4,Overwhelming Stampede,extra,Esper Sentinel,27,12,44.44444444444444
+B4,Overwhelming Stampede,extra,"Galadriel, Light of Valinor",23,18,78.26086956521739
+B4,Overwhelming Stampede,extra,Inga and Esika,27,20,74.07407407407408
+B4,Overwhelming Stampede,extra,Kutzil,27,25,92.5925925925926
+B4,Overwhelming Stampede,extra,Mass Appeal,42,27,64.28571428571429
+B4,Overwhelming Stampede,extra,Mentor of the Meek,43,27,62.7906976744186
+B4,Overwhelming Stampede,extra,Mystic Remora,2,0,0.0
+B4,Overwhelming Stampede,extra,"Selvala, Heart of the Wilds",8,3,37.5
+B4,Overwhelming Stampede,extra,The One Ring,37,22,59.45945945945946
+B4,Overwhelming Stampede,extra,The Queen of Dale,32,5,15.625
+B4,Overwhelming Stampede,normal,,574,135,23.519163763066203
+B4,Overwhelming Stampede,opening,,377,61,16.180371352785144
+B4,Overwhelming Stampede,tutor,,2,0,0.0
+B4,"Paladin Danse, Steel Maverick",extra,Arcane Denial,7,2,28.571428571428573
+B4,"Paladin Danse, Steel Maverick",extra,Archivist of Oghma,14,9,64.28571428571429
+B4,"Paladin Danse, Steel Maverick",extra,Beast Whisperer,54,32,59.25925925925926
+B4,"Paladin Danse, Steel Maverick",extra,"Chulane, Teller of Tales",61,49,80.32786885245902
+B4,"Paladin Danse, Steel Maverick",extra,Esper Sentinel,29,11,37.93103448275862
+B4,"Paladin Danse, Steel Maverick",extra,"Galadriel, Light of Valinor",20,14,70.0
+B4,"Paladin Danse, Steel Maverick",extra,Inga and Esika,27,17,62.96296296296296
+B4,"Paladin Danse, Steel Maverick",extra,Kutzil,23,19,82.6086956521739
+B4,"Paladin Danse, Steel Maverick",extra,Mass Appeal,49,30,61.224489795918366
+B4,"Paladin Danse, Steel Maverick",extra,Mentor of the Meek,25,15,60.0
+B4,"Paladin Danse, Steel Maverick",extra,Mystic Remora,1,0,0.0
+B4,"Paladin Danse, Steel Maverick",extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,"Paladin Danse, Steel Maverick",extra,"Selvala, Heart of the Wilds",9,3,33.333333333333336
+B4,"Paladin Danse, Steel Maverick",extra,The One Ring,42,18,42.857142857142854
+B4,"Paladin Danse, Steel Maverick",extra,The Queen of Dale,25,8,32.0
+B4,"Paladin Danse, Steel Maverick",normal,,613,153,24.95921696574225
+B4,"Paladin Danse, Steel Maverick",opening,,395,74,18.734177215189874
+B4,"Paladin Danse, Steel Maverick",return,,1,0,0.0
+B4,Path to Exile,extra,Arcane Denial,8,0,0.0
+B4,Path to Exile,extra,Archivist of Oghma,14,5,35.714285714285715
+B4,Path to Exile,extra,Beast Whisperer,86,56,65.11627906976744
+B4,Path to Exile,extra,"Chulane, Teller of Tales",58,46,79.3103448275862
+B4,Path to Exile,extra,Esper Sentinel,25,9,36.0
+B4,Path to Exile,extra,"Galadriel, Light of Valinor",12,8,66.66666666666667
+B4,Path to Exile,extra,Inga and Esika,21,16,76.19047619047619
+B4,Path to Exile,extra,Kutzil,20,14,70.0
+B4,Path to Exile,extra,Mass Appeal,37,21,56.75675675675676
+B4,Path to Exile,extra,Mentor of the Meek,37,25,67.56756756756756
+B4,Path to Exile,extra,Mystic Remora,3,1,33.333333333333336
+B4,Path to Exile,extra,Rhystic Study,2,0,0.0
+B4,Path to Exile,extra,"Selvala, Heart of the Wilds",12,5,41.666666666666664
+B4,Path to Exile,extra,The One Ring,42,25,59.523809523809526
+B4,Path to Exile,extra,The Queen of Dale,19,7,36.8421052631579
+B4,Path to Exile,normal,,602,138,22.92358803986711
+B4,Path to Exile,opening,,518,91,17.56756756756757
+B4,Path to Exile,tutor,,3,2,66.66666666666667
+B4,Paths of the Dead,extra,Arcane Denial,4,2,50.0
+B4,Paths of the Dead,extra,Archivist of Oghma,13,2,15.384615384615385
+B4,Paths of the Dead,extra,Beast Whisperer,64,39,60.9375
+B4,Paths of the Dead,extra,"Chulane, Teller of Tales",42,31,73.80952380952381
+B4,Paths of the Dead,extra,Esper Sentinel,28,11,39.285714285714285
+B4,Paths of the Dead,extra,Faerie Mastermind,1,0,0.0
+B4,Paths of the Dead,extra,"Galadriel, Light of Valinor",2,2,100.0
+B4,Paths of the Dead,extra,Inga and Esika,29,25,86.20689655172414
+B4,Paths of the Dead,extra,Kutzil,16,16,100.0
+B4,Paths of the Dead,extra,Mass Appeal,30,22,73.33333333333333
+B4,Paths of the Dead,extra,Mentor of the Meek,29,15,51.724137931034484
+B4,Paths of the Dead,extra,Mystic Remora,2,1,50.0
+B4,Paths of the Dead,extra,"Selvala, Heart of the Wilds",13,1,7.6923076923076925
+B4,Paths of the Dead,extra,The One Ring,37,14,37.83783783783784
+B4,Paths of the Dead,extra,The Queen of Dale,23,9,39.130434782608695
+B4,Paths of the Dead,normal,,586,146,24.914675767918087
+B4,Paths of the Dead,opening,,488,103,21.10655737704918
+B4,Plains,extra,Arcane Denial,2,0,0.0
+B4,Plains,extra,Archivist of Oghma,15,4,26.666666666666668
+B4,Plains,extra,Beast Whisperer,58,35,60.3448275862069
+B4,Plains,extra,"Chulane, Teller of Tales",41,31,75.60975609756098
+B4,Plains,extra,Esper Sentinel,19,9,47.36842105263158
+B4,Plains,extra,Faerie Mastermind,1,0,0.0
+B4,Plains,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Plains,extra,Inga and Esika,24,14,58.333333333333336
+B4,Plains,extra,Kutzil,15,14,93.33333333333333
+B4,Plains,extra,Mass Appeal,33,21,63.63636363636363
+B4,Plains,extra,Mentor of the Meek,32,24,75.0
+B4,Plains,extra,Mystic Remora,3,2,66.66666666666667
+B4,Plains,extra,Rhystic Study,1,0,0.0
+B4,Plains,extra,"Selvala, Heart of the Wilds",9,4,44.44444444444444
+B4,Plains,extra,The One Ring,38,19,50.0
+B4,Plains,extra,The Queen of Dale,22,6,27.272727272727273
+B4,Plains,normal,,565,129,22.831858407079647
+B4,Plains,opening,,526,99,18.8212927756654
+B4,Plaza of Heroes,extra,Arcane Denial,8,0,0.0
+B4,Plaza of Heroes,extra,Archivist of Oghma,6,1,16.666666666666668
+B4,Plaza of Heroes,extra,Beast Whisperer,61,42,68.85245901639344
+B4,Plaza of Heroes,extra,"Chulane, Teller of Tales",57,40,70.17543859649123
+B4,Plaza of Heroes,extra,Esper Sentinel,25,9,36.0
+B4,Plaza of Heroes,extra,Faerie Mastermind,1,0,0.0
+B4,Plaza of Heroes,extra,Inga and Esika,17,10,58.8235294117647
+B4,Plaza of Heroes,extra,Kutzil,17,13,76.47058823529412
+B4,Plaza of Heroes,extra,Mass Appeal,39,23,58.97435897435897
+B4,Plaza of Heroes,extra,Mentor of the Meek,35,20,57.142857142857146
+B4,Plaza of Heroes,extra,Mystic Remora,2,0,0.0
+B4,Plaza of Heroes,extra,"Selvala, Heart of the Wilds",12,3,25.0
+B4,Plaza of Heroes,extra,The One Ring,42,19,45.23809523809524
+B4,Plaza of Heroes,extra,The Queen of Dale,19,8,42.10526315789474
+B4,Plaza of Heroes,extra,Veil of Summer,1,1,100.0
+B4,Plaza of Heroes,normal,,549,134,24.408014571949
+B4,Plaza of Heroes,opening,,503,107,21.272365805168985
+B4,Professional Face-Breaker,extra,Arcane Denial,6,2,33.333333333333336
+B4,Professional Face-Breaker,extra,Archivist of Oghma,10,2,20.0
+B4,Professional Face-Breaker,extra,Beast Whisperer,80,50,62.5
+B4,Professional Face-Breaker,extra,"Chulane, Teller of Tales",55,42,76.36363636363636
+B4,Professional Face-Breaker,extra,Esper Sentinel,35,10,28.571428571428573
+B4,Professional Face-Breaker,extra,Faerie Mastermind,1,0,0.0
+B4,Professional Face-Breaker,extra,"Galadriel, Light of Valinor",20,7,35.0
+B4,Professional Face-Breaker,extra,Inga and Esika,25,16,64.0
+B4,Professional Face-Breaker,extra,Kutzil,28,23,82.14285714285714
+B4,Professional Face-Breaker,extra,Mass Appeal,50,33,66.0
+B4,Professional Face-Breaker,extra,Mentor of the Meek,32,20,62.5
+B4,Professional Face-Breaker,extra,Mystic Remora,5,0,0.0
+B4,Professional Face-Breaker,extra,"Selvala, Heart of the Wilds",8,1,12.5
+B4,Professional Face-Breaker,extra,The One Ring,44,15,34.09090909090909
+B4,Professional Face-Breaker,extra,The Queen of Dale,19,6,31.57894736842105
+B4,Professional Face-Breaker,extra,Veil of Summer,1,1,100.0
+B4,Professional Face-Breaker,normal,,540,137,25.37037037037037
+B4,Professional Face-Breaker,opening,,421,91,21.61520190023753
+B4,"Ragavan, Nimble Pilferer",extra,Beast Whisperer,8,8,100.0
+B4,"Ragavan, Nimble Pilferer",extra,"Chulane, Teller of Tales",5,3,60.0
+B4,"Ragavan, Nimble Pilferer",extra,Esper Sentinel,1,1,100.0
+B4,"Ragavan, Nimble Pilferer",extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,"Ragavan, Nimble Pilferer",extra,Inga and Esika,1,1,100.0
+B4,"Ragavan, Nimble Pilferer",extra,Kutzil,1,1,100.0
+B4,"Ragavan, Nimble Pilferer",extra,Mass Appeal,3,1,33.333333333333336
+B4,"Ragavan, Nimble Pilferer",extra,Mentor of the Meek,2,2,100.0
+B4,"Ragavan, Nimble Pilferer",extra,"Selvala, Heart of the Wilds",2,2,100.0
+B4,"Ragavan, Nimble Pilferer",extra,The One Ring,3,1,33.333333333333336
+B4,"Ragavan, Nimble Pilferer",normal,,30,11,36.666666666666664
+B4,"Ragavan, Nimble Pilferer",opening,,42,7,16.666666666666668
+B4,Ranger-Captain of Eos,extra,Arcane Denial,4,1,25.0
+B4,Ranger-Captain of Eos,extra,Archivist of Oghma,9,1,11.11111111111111
+B4,Ranger-Captain of Eos,extra,Beast Whisperer,79,55,69.62025316455696
+B4,Ranger-Captain of Eos,extra,"Chulane, Teller of Tales",49,42,85.71428571428571
+B4,Ranger-Captain of Eos,extra,Esper Sentinel,22,8,36.36363636363637
+B4,Ranger-Captain of Eos,extra,Faerie Mastermind,2,0,0.0
+B4,Ranger-Captain of Eos,extra,"Galadriel, Light of Valinor",24,17,70.83333333333333
+B4,Ranger-Captain of Eos,extra,Inga and Esika,23,13,56.52173913043478
+B4,Ranger-Captain of Eos,extra,Kutzil,21,21,100.0
+B4,Ranger-Captain of Eos,extra,Mass Appeal,37,18,48.648648648648646
+B4,Ranger-Captain of Eos,extra,Mentor of the Meek,28,16,57.142857142857146
+B4,Ranger-Captain of Eos,extra,Mystic Remora,4,0,0.0
+B4,Ranger-Captain of Eos,extra,"Selvala, Heart of the Wilds",9,2,22.22222222222222
+B4,Ranger-Captain of Eos,extra,The One Ring,42,19,45.23809523809524
+B4,Ranger-Captain of Eos,extra,The Queen of Dale,16,7,43.75
+B4,Ranger-Captain of Eos,normal,,582,162,27.835051546391753
+B4,Ranger-Captain of Eos,opening,,423,69,16.31205673758865
+B4,Ranger-Captain of Eos,tutor,,1,1,100.0
+B4,Reconnaissance,extra,Arcane Denial,1,0,0.0
+B4,Reconnaissance,extra,Beast Whisperer,5,5,100.0
+B4,Reconnaissance,extra,Esper Sentinel,4,2,50.0
+B4,Reconnaissance,extra,Inga and Esika,1,1,100.0
+B4,Reconnaissance,extra,Mass Appeal,4,2,50.0
+B4,Reconnaissance,extra,Mentor of the Meek,5,3,60.0
+B4,Reconnaissance,extra,The One Ring,5,2,40.0
+B4,Reconnaissance,extra,The Queen of Dale,1,0,0.0
+B4,Reconnaissance,normal,,38,10,26.31578947368421
+B4,Reconnaissance,opening,,37,8,21.62162162162162
+B4,Recruiter of the Guard,extra,Arcane Denial,5,2,40.0
+B4,Recruiter of the Guard,extra,Archivist of Oghma,10,2,20.0
+B4,Recruiter of the Guard,extra,Beast Whisperer,84,55,65.47619047619048
+B4,Recruiter of the Guard,extra,"Chulane, Teller of Tales",53,38,71.69811320754717
+B4,Recruiter of the Guard,extra,Esper Sentinel,22,5,22.727272727272727
+B4,Recruiter of the Guard,extra,Faerie Mastermind,1,1,100.0
+B4,Recruiter of the Guard,extra,"Galadriel, Light of Valinor",23,15,65.21739130434783
+B4,Recruiter of the Guard,extra,Inga and Esika,23,18,78.26086956521739
+B4,Recruiter of the Guard,extra,Kutzil,20,18,90.0
+B4,Recruiter of the Guard,extra,Mass Appeal,44,31,70.45454545454545
+B4,Recruiter of the Guard,extra,Mentor of the Meek,37,21,56.75675675675676
+B4,Recruiter of the Guard,extra,Mystic Remora,2,0,0.0
+B4,Recruiter of the Guard,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Recruiter of the Guard,extra,"Selvala, Heart of the Wilds",7,2,28.571428571428573
+B4,Recruiter of the Guard,extra,The One Ring,53,27,50.943396226415096
+B4,Recruiter of the Guard,extra,The Queen of Dale,29,9,31.03448275862069
+B4,Recruiter of the Guard,normal,,574,152,26.480836236933797
+B4,Recruiter of the Guard,opening,,455,103,22.63736263736264
+B4,Recruiter of the Guard,tutor,,1,1,100.0
+B4,Rejuvenating Springs,extra,Arcane Denial,1,1,100.0
+B4,Rejuvenating Springs,extra,Archivist of Oghma,11,2,18.181818181818183
+B4,Rejuvenating Springs,extra,Beast Whisperer,61,41,67.21311475409836
+B4,Rejuvenating Springs,extra,"Chulane, Teller of Tales",43,33,76.74418604651163
+B4,Rejuvenating Springs,extra,Esper Sentinel,35,11,31.428571428571427
+B4,Rejuvenating Springs,extra,Faerie Mastermind,1,1,100.0
+B4,Rejuvenating Springs,extra,"Galadriel, Light of Valinor",3,2,66.66666666666667
+B4,Rejuvenating Springs,extra,Inga and Esika,18,13,72.22222222222223
+B4,Rejuvenating Springs,extra,Kutzil,21,15,71.42857142857143
+B4,Rejuvenating Springs,extra,Mass Appeal,31,18,58.064516129032256
+B4,Rejuvenating Springs,extra,Mentor of the Meek,28,16,57.142857142857146
+B4,Rejuvenating Springs,extra,Mystic Remora,5,2,40.0
+B4,Rejuvenating Springs,extra,"Neheb, Dreadhorde Champion",1,0,0.0
+B4,Rejuvenating Springs,extra,"Selvala, Heart of the Wilds",7,3,42.857142857142854
+B4,Rejuvenating Springs,extra,The One Ring,41,22,53.65853658536585
+B4,Rejuvenating Springs,extra,The Queen of Dale,25,5,20.0
+B4,Rejuvenating Springs,normal,,555,132,23.783783783783782
+B4,Rejuvenating Springs,opening,,637,135,21.19309262166405
+B4,Rhystic Study,extra,Archivist of Oghma,1,0,0.0
+B4,Rhystic Study,extra,Beast Whisperer,7,5,71.42857142857143
+B4,Rhystic Study,extra,"Chulane, Teller of Tales",4,4,100.0
+B4,Rhystic Study,extra,Esper Sentinel,2,1,50.0
+B4,Rhystic Study,extra,Inga and Esika,1,1,100.0
+B4,Rhystic Study,extra,Kutzil,1,1,100.0
+B4,Rhystic Study,extra,Mass Appeal,4,4,100.0
+B4,Rhystic Study,extra,Mentor of the Meek,3,2,66.66666666666667
+B4,Rhystic Study,extra,The One Ring,4,3,75.0
+B4,Rhystic Study,extra,The Queen of Dale,1,1,100.0
+B4,Rhystic Study,normal,,46,9,19.565217391304348
+B4,Rhystic Study,opening,,27,5,18.51851851851852
+B4,Roaming Throne,extra,Arcane Denial,10,4,40.0
+B4,Roaming Throne,extra,Archivist of Oghma,14,8,57.142857142857146
+B4,Roaming Throne,extra,Beast Whisperer,65,35,53.84615384615385
+B4,Roaming Throne,extra,"Chulane, Teller of Tales",53,40,75.47169811320755
+B4,Roaming Throne,extra,Esper Sentinel,21,5,23.80952380952381
+B4,Roaming Throne,extra,Faerie Mastermind,2,1,50.0
+B4,Roaming Throne,extra,"Galadriel, Light of Valinor",19,12,63.1578947368421
+B4,Roaming Throne,extra,Inga and Esika,24,16,66.66666666666667
+B4,Roaming Throne,extra,Kutzil,18,14,77.77777777777777
+B4,Roaming Throne,extra,Mass Appeal,37,22,59.45945945945946
+B4,Roaming Throne,extra,Mentor of the Meek,32,18,56.25
+B4,Roaming Throne,extra,Mystic Remora,5,0,0.0
+B4,Roaming Throne,extra,Rhystic Study,2,1,50.0
+B4,Roaming Throne,extra,"Selvala, Heart of the Wilds",11,3,27.272727272727273
+B4,Roaming Throne,extra,The One Ring,45,27,60.0
+B4,Roaming Throne,extra,The Queen of Dale,29,10,34.48275862068966
+B4,Roaming Throne,normal,,617,148,23.987034035656404
+B4,Roaming Throne,opening,,396,90,22.727272727272727
+B4,Roaming Throne,return,,1,1,100.0
+B4,"Rocco, Cabaretti Caterer",extra,Arcane Denial,1,1,100.0
+B4,"Rocco, Cabaretti Caterer",extra,Archivist of Oghma,1,0,0.0
+B4,"Rocco, Cabaretti Caterer",extra,Beast Whisperer,2,0,0.0
+B4,"Rocco, Cabaretti Caterer",extra,"Chulane, Teller of Tales",4,2,50.0
+B4,"Rocco, Cabaretti Caterer",extra,Esper Sentinel,4,2,50.0
+B4,"Rocco, Cabaretti Caterer",extra,"Galadriel, Light of Valinor",3,1,33.333333333333336
+B4,"Rocco, Cabaretti Caterer",extra,Inga and Esika,3,1,33.333333333333336
+B4,"Rocco, Cabaretti Caterer",extra,Kutzil,2,2,100.0
+B4,"Rocco, Cabaretti Caterer",extra,Mass Appeal,3,1,33.333333333333336
+B4,"Rocco, Cabaretti Caterer",extra,Mentor of the Meek,1,1,100.0
+B4,"Rocco, Cabaretti Caterer",extra,The One Ring,3,1,33.333333333333336
+B4,"Rocco, Cabaretti Caterer",extra,The Queen of Dale,1,0,0.0
+B4,"Rocco, Cabaretti Caterer",normal,,43,10,23.25581395348837
+B4,"Rocco, Cabaretti Caterer",opening,,31,7,22.580645161290324
+B4,Sacred Foundry,extra,Arcane Denial,4,1,25.0
+B4,Sacred Foundry,extra,Archivist of Oghma,5,3,60.0
+B4,Sacred Foundry,extra,Beast Whisperer,32,22,68.75
+B4,Sacred Foundry,extra,"Chulane, Teller of Tales",24,18,75.0
+B4,Sacred Foundry,extra,Esper Sentinel,26,4,15.384615384615385
+B4,Sacred Foundry,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Sacred Foundry,extra,Inga and Esika,8,5,62.5
+B4,Sacred Foundry,extra,Kutzil,11,10,90.9090909090909
+B4,Sacred Foundry,extra,Mass Appeal,26,15,57.69230769230769
+B4,Sacred Foundry,extra,Mentor of the Meek,20,15,75.0
+B4,Sacred Foundry,extra,Mystic Remora,5,1,20.0
+B4,Sacred Foundry,extra,Rhystic Study,2,1,50.0
+B4,Sacred Foundry,extra,"Selvala, Heart of the Wilds",12,4,33.333333333333336
+B4,Sacred Foundry,extra,The One Ring,36,13,36.111111111111114
+B4,Sacred Foundry,extra,The Queen of Dale,13,3,23.076923076923077
+B4,Sacred Foundry,normal,,408,98,24.019607843137255
+B4,Sacred Foundry,opening,,555,113,20.36036036036036
+B4,Saffi Eriksdotter,extra,Archivist of Oghma,1,1,100.0
+B4,Saffi Eriksdotter,extra,Beast Whisperer,8,8,100.0
+B4,Saffi Eriksdotter,extra,"Chulane, Teller of Tales",4,3,75.0
+B4,Saffi Eriksdotter,extra,Esper Sentinel,4,1,25.0
+B4,Saffi Eriksdotter,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Saffi Eriksdotter,extra,Kutzil,1,1,100.0
+B4,Saffi Eriksdotter,extra,Mass Appeal,1,1,100.0
+B4,Saffi Eriksdotter,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,Saffi Eriksdotter,extra,The One Ring,3,3,100.0
+B4,Saffi Eriksdotter,extra,The Queen of Dale,2,0,0.0
+B4,Saffi Eriksdotter,normal,,36,12,33.333333333333336
+B4,Saffi Eriksdotter,opening,,40,11,27.5
+B4,"Samut, Hazoret's Champion",extra,Arcane Denial,10,2,20.0
+B4,"Samut, Hazoret's Champion",extra,Archivist of Oghma,9,5,55.55555555555556
+B4,"Samut, Hazoret's Champion",extra,Beast Whisperer,58,33,56.89655172413793
+B4,"Samut, Hazoret's Champion",extra,"Chulane, Teller of Tales",55,43,78.18181818181819
+B4,"Samut, Hazoret's Champion",extra,Esper Sentinel,19,7,36.8421052631579
+B4,"Samut, Hazoret's Champion",extra,Faerie Mastermind,2,0,0.0
+B4,"Samut, Hazoret's Champion",extra,"Galadriel, Light of Valinor",24,14,58.333333333333336
+B4,"Samut, Hazoret's Champion",extra,Inga and Esika,24,12,50.0
+B4,"Samut, Hazoret's Champion",extra,Kutzil,20,19,95.0
+B4,"Samut, Hazoret's Champion",extra,Mass Appeal,36,26,72.22222222222223
+B4,"Samut, Hazoret's Champion",extra,Mentor of the Meek,29,18,62.06896551724138
+B4,"Samut, Hazoret's Champion",extra,Mystic Remora,3,0,0.0
+B4,"Samut, Hazoret's Champion",extra,"Selvala, Heart of the Wilds",8,2,25.0
+B4,"Samut, Hazoret's Champion",extra,The One Ring,41,22,53.65853658536585
+B4,"Samut, Hazoret's Champion",extra,The Queen of Dale,33,7,21.21212121212121
+B4,"Samut, Hazoret's Champion",normal,,567,134,23.6331569664903
+B4,"Samut, Hazoret's Champion",opening,,508,118,23.228346456692915
+B4,"Samut, Hazoret's Champion",tutor,,11,6,54.54545454545455
+B4,"Samut, Hazoret's Champion",tutor,Eladamri's Call,10,10,100.0
+B4,"Samut, Hazoret's Champion",tutor,Recruiter of the Guard,89,72,80.89887640449439
+B4,Scalding Tarn,extra,Arcane Denial,10,1,10.0
+B4,Scalding Tarn,extra,Archivist of Oghma,7,0,0.0
+B4,Scalding Tarn,extra,Beast Whisperer,51,39,76.47058823529412
+B4,Scalding Tarn,extra,"Chulane, Teller of Tales",40,25,62.5
+B4,Scalding Tarn,extra,Esper Sentinel,25,8,32.0
+B4,Scalding Tarn,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Scalding Tarn,extra,Inga and Esika,22,16,72.72727272727273
+B4,Scalding Tarn,extra,Kutzil,32,24,75.0
+B4,Scalding Tarn,extra,Mass Appeal,34,21,61.76470588235294
+B4,Scalding Tarn,extra,Mentor of the Meek,29,17,58.62068965517241
+B4,Scalding Tarn,extra,Mystic Remora,1,1,100.0
+B4,Scalding Tarn,extra,"Selvala, Heart of the Wilds",13,3,23.076923076923077
+B4,Scalding Tarn,extra,The One Ring,43,19,44.18604651162791
+B4,Scalding Tarn,extra,The Queen of Dale,22,6,27.272727272727273
+B4,Scalding Tarn,normal,,555,130,23.423423423423422
+B4,Scalding Tarn,opening,,647,117,18.083462132921174
+B4,Sea of Clouds,extra,Arcane Denial,9,4,44.44444444444444
+B4,Sea of Clouds,extra,Archivist of Oghma,10,3,30.0
+B4,Sea of Clouds,extra,Beast Whisperer,63,35,55.55555555555556
+B4,Sea of Clouds,extra,"Chulane, Teller of Tales",35,28,80.0
+B4,Sea of Clouds,extra,Esper Sentinel,22,8,36.36363636363637
+B4,Sea of Clouds,extra,Inga and Esika,30,25,83.33333333333333
+B4,Sea of Clouds,extra,Kutzil,27,21,77.77777777777777
+B4,Sea of Clouds,extra,Mass Appeal,40,23,57.5
+B4,Sea of Clouds,extra,Mentor of the Meek,37,24,64.86486486486487
+B4,Sea of Clouds,extra,Mystic Remora,4,1,25.0
+B4,Sea of Clouds,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Sea of Clouds,extra,Rhystic Study,3,1,33.333333333333336
+B4,Sea of Clouds,extra,"Selvala, Heart of the Wilds",10,5,50.0
+B4,Sea of Clouds,extra,The One Ring,47,24,51.06382978723404
+B4,Sea of Clouds,extra,The Queen of Dale,25,10,40.0
+B4,Sea of Clouds,normal,,532,127,23.872180451127818
+B4,Sea of Clouds,opening,,564,125,22.163120567375888
+B4,Seedborn Muse,extra,Arcane Denial,1,0,0.0
+B4,Seedborn Muse,extra,Archivist of Oghma,1,0,0.0
+B4,Seedborn Muse,extra,Beast Whisperer,2,1,50.0
+B4,Seedborn Muse,extra,"Chulane, Teller of Tales",4,3,75.0
+B4,Seedborn Muse,extra,Esper Sentinel,3,0,0.0
+B4,Seedborn Muse,extra,Faerie Mastermind,1,1,100.0
+B4,Seedborn Muse,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Seedborn Muse,extra,Inga and Esika,2,2,100.0
+B4,Seedborn Muse,extra,Kutzil,4,4,100.0
+B4,Seedborn Muse,extra,Mass Appeal,3,2,66.66666666666667
+B4,Seedborn Muse,extra,Mystic Remora,2,0,0.0
+B4,Seedborn Muse,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,Seedborn Muse,extra,The One Ring,7,2,28.571428571428573
+B4,Seedborn Muse,extra,The Queen of Dale,1,1,100.0
+B4,Seedborn Muse,normal,,42,11,26.19047619047619
+B4,Seedborn Muse,opening,,28,7,25.0
+B4,"Selvala, Heart of the Wilds",extra,Arcane Denial,8,2,25.0
+B4,"Selvala, Heart of the Wilds",extra,Archivist of Oghma,14,7,50.0
+B4,"Selvala, Heart of the Wilds",extra,Beast Whisperer,73,39,53.42465753424658
+B4,"Selvala, Heart of the Wilds",extra,"Chulane, Teller of Tales",53,37,69.81132075471699
+B4,"Selvala, Heart of the Wilds",extra,Esper Sentinel,27,12,44.44444444444444
+B4,"Selvala, Heart of the Wilds",extra,Faerie Mastermind,1,0,0.0
+B4,"Selvala, Heart of the Wilds",extra,"Galadriel, Light of Valinor",17,10,58.8235294117647
+B4,"Selvala, Heart of the Wilds",extra,Inga and Esika,31,21,67.74193548387096
+B4,"Selvala, Heart of the Wilds",extra,Kutzil,27,22,81.48148148148148
+B4,"Selvala, Heart of the Wilds",extra,Mass Appeal,32,17,53.125
+B4,"Selvala, Heart of the Wilds",extra,Mentor of the Meek,36,26,72.22222222222223
+B4,"Selvala, Heart of the Wilds",extra,"Neheb, Dreadhorde Champion",2,2,100.0
+B4,"Selvala, Heart of the Wilds",extra,The One Ring,47,21,44.680851063829785
+B4,"Selvala, Heart of the Wilds",extra,The Queen of Dale,25,11,44.0
+B4,"Selvala, Heart of the Wilds",normal,,572,145,25.34965034965035
+B4,"Selvala, Heart of the Wilds",opening,,412,102,24.75728155339806
+B4,"Selvala, Heart of the Wilds",tutor,,3,3,100.0
+B4,"Sigarda, Font of Blessings",extra,Arcane Denial,2,1,50.0
+B4,"Sigarda, Font of Blessings",extra,Beast Whisperer,4,2,50.0
+B4,"Sigarda, Font of Blessings",extra,"Chulane, Teller of Tales",4,4,100.0
+B4,"Sigarda, Font of Blessings",extra,Esper Sentinel,5,2,40.0
+B4,"Sigarda, Font of Blessings",extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,"Sigarda, Font of Blessings",extra,Inga and Esika,3,2,66.66666666666667
+B4,"Sigarda, Font of Blessings",extra,Kutzil,3,3,100.0
+B4,"Sigarda, Font of Blessings",extra,Mass Appeal,3,1,33.333333333333336
+B4,"Sigarda, Font of Blessings",extra,Mentor of the Meek,1,1,100.0
+B4,"Sigarda, Font of Blessings",extra,"Selvala, Heart of the Wilds",1,1,100.0
+B4,"Sigarda, Font of Blessings",extra,The One Ring,5,2,40.0
+B4,"Sigarda, Font of Blessings",extra,The Queen of Dale,3,1,33.333333333333336
+B4,"Sigarda, Font of Blessings",normal,,37,4,10.81081081081081
+B4,"Sigarda, Font of Blessings",opening,,29,7,24.137931034482758
+B4,Silence,extra,Archivist of Oghma,1,0,0.0
+B4,Silence,extra,Beast Whisperer,5,2,40.0
+B4,Silence,extra,"Chulane, Teller of Tales",7,7,100.0
+B4,Silence,extra,Esper Sentinel,2,0,0.0
+B4,Silence,extra,Inga and Esika,3,3,100.0
+B4,Silence,extra,Mass Appeal,1,0,0.0
+B4,Silence,extra,Mentor of the Meek,2,1,50.0
+B4,Silence,extra,"Selvala, Heart of the Wilds",1,0,0.0
+B4,Silence,extra,The One Ring,6,2,33.333333333333336
+B4,Silence,normal,,38,4,10.526315789473685
+B4,Silence,opening,,38,5,13.157894736842104
+B4,Sink into Stupor,extra,Arcane Denial,9,2,22.22222222222222
+B4,Sink into Stupor,extra,Archivist of Oghma,5,0,0.0
+B4,Sink into Stupor,extra,Beast Whisperer,100,66,66.0
+B4,Sink into Stupor,extra,"Chulane, Teller of Tales",56,46,82.14285714285714
+B4,Sink into Stupor,extra,Esper Sentinel,34,16,47.05882352941177
+B4,Sink into Stupor,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Sink into Stupor,extra,Inga and Esika,25,17,68.0
+B4,Sink into Stupor,extra,Kutzil,24,21,87.5
+B4,Sink into Stupor,extra,Mass Appeal,37,27,72.97297297297297
+B4,Sink into Stupor,extra,Mentor of the Meek,28,16,57.142857142857146
+B4,Sink into Stupor,extra,Mystic Remora,2,2,100.0
+B4,Sink into Stupor,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Sink into Stupor,extra,Rhystic Study,1,1,100.0
+B4,Sink into Stupor,extra,"Selvala, Heart of the Wilds",16,7,43.75
+B4,Sink into Stupor,extra,The One Ring,32,20,62.5
+B4,Sink into Stupor,extra,The Queen of Dale,31,11,35.483870967741936
+B4,Sink into Stupor,normal,,585,156,26.666666666666668
+B4,Sink into Stupor,opening,,525,95,18.095238095238095
+B4,Sink into Stupor,tutor,,1,1,100.0
+B4,Sol Ring,extra,Arcane Denial,12,2,16.666666666666668
+B4,Sol Ring,extra,Archivist of Oghma,10,3,30.0
+B4,Sol Ring,extra,Beast Whisperer,85,60,70.58823529411765
+B4,Sol Ring,extra,"Chulane, Teller of Tales",60,47,78.33333333333333
+B4,Sol Ring,extra,Esper Sentinel,22,6,27.272727272727273
+B4,Sol Ring,extra,"Galadriel, Light of Valinor",13,8,61.53846153846154
+B4,Sol Ring,extra,Inga and Esika,22,16,72.72727272727273
+B4,Sol Ring,extra,Kutzil,21,18,85.71428571428571
+B4,Sol Ring,extra,Mass Appeal,38,21,55.26315789473684
+B4,Sol Ring,extra,Mentor of the Meek,28,18,64.28571428571429
+B4,Sol Ring,extra,Mystic Remora,2,0,0.0
+B4,Sol Ring,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Sol Ring,extra,"Selvala, Heart of the Wilds",18,7,38.888888888888886
+B4,Sol Ring,extra,The One Ring,41,24,58.53658536585366
+B4,Sol Ring,extra,The Queen of Dale,18,6,33.333333333333336
+B4,Sol Ring,normal,,597,154,25.79564489112228
+B4,Sol Ring,opening,,628,124,19.745222929936304
+B4,Sol Ring,tutor,,5,1,20.0
+B4,Spectator Seating,extra,Arcane Denial,7,3,42.857142857142854
+B4,Spectator Seating,extra,Archivist of Oghma,12,7,58.333333333333336
+B4,Spectator Seating,extra,Beast Whisperer,56,33,58.92857142857143
+B4,Spectator Seating,extra,"Chulane, Teller of Tales",59,46,77.96610169491525
+B4,Spectator Seating,extra,Esper Sentinel,26,6,23.076923076923077
+B4,Spectator Seating,extra,"Galadriel, Light of Valinor",3,2,66.66666666666667
+B4,Spectator Seating,extra,Inga and Esika,23,19,82.6086956521739
+B4,Spectator Seating,extra,Kutzil,20,17,85.0
+B4,Spectator Seating,extra,Mass Appeal,38,22,57.89473684210526
+B4,Spectator Seating,extra,Mentor of the Meek,23,13,56.52173913043478
+B4,Spectator Seating,extra,Mystic Remora,2,0,0.0
+B4,Spectator Seating,extra,"Neheb, Dreadhorde Champion",1,0,0.0
+B4,Spectator Seating,extra,"Selvala, Heart of the Wilds",12,2,16.666666666666668
+B4,Spectator Seating,extra,The One Ring,58,32,55.172413793103445
+B4,Spectator Seating,extra,The Queen of Dale,31,10,32.25806451612903
+B4,Spectator Seating,normal,,515,125,24.271844660194176
+B4,Spectator Seating,opening,,554,101,18.231046931407942
+B4,Stomping Ground,extra,Arcane Denial,9,2,22.22222222222222
+B4,Stomping Ground,extra,Archivist of Oghma,22,6,27.272727272727273
+B4,Stomping Ground,extra,Beast Whisperer,54,33,61.111111111111114
+B4,Stomping Ground,extra,"Chulane, Teller of Tales",29,21,72.41379310344827
+B4,Stomping Ground,extra,Esper Sentinel,27,5,18.51851851851852
+B4,Stomping Ground,extra,Inga and Esika,16,10,62.5
+B4,Stomping Ground,extra,Kutzil,24,19,79.16666666666667
+B4,Stomping Ground,extra,Mass Appeal,34,21,61.76470588235294
+B4,Stomping Ground,extra,Mentor of the Meek,25,14,56.0
+B4,Stomping Ground,extra,Mystic Remora,2,0,0.0
+B4,Stomping Ground,extra,"Selvala, Heart of the Wilds",5,1,20.0
+B4,Stomping Ground,extra,The One Ring,42,20,47.61904761904762
+B4,Stomping Ground,extra,The Queen of Dale,14,6,42.857142857142854
+B4,Stomping Ground,normal,,535,115,21.49532710280374
+B4,Stomping Ground,opening,,622,134,21.543408360128616
+B4,Survival of the Fittest,extra,Archivist of Oghma,1,0,0.0
+B4,Survival of the Fittest,extra,Beast Whisperer,5,4,80.0
+B4,Survival of the Fittest,extra,"Chulane, Teller of Tales",4,3,75.0
+B4,Survival of the Fittest,extra,Esper Sentinel,3,0,0.0
+B4,Survival of the Fittest,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Survival of the Fittest,extra,Inga and Esika,3,2,66.66666666666667
+B4,Survival of the Fittest,extra,Kutzil,1,1,100.0
+B4,Survival of the Fittest,extra,Mass Appeal,2,2,100.0
+B4,Survival of the Fittest,extra,Mentor of the Meek,1,1,100.0
+B4,Survival of the Fittest,extra,The One Ring,5,3,60.0
+B4,Survival of the Fittest,normal,,53,9,16.9811320754717
+B4,Survival of the Fittest,opening,,25,0,0.0
+B4,Survival of the Fittest,tutor,,1,0,0.0
+B4,Swan Song,extra,Arcane Denial,5,1,20.0
+B4,Swan Song,extra,Archivist of Oghma,7,4,57.142857142857146
+B4,Swan Song,extra,Beast Whisperer,61,38,62.295081967213115
+B4,Swan Song,extra,"Chulane, Teller of Tales",42,33,78.57142857142857
+B4,Swan Song,extra,Esper Sentinel,20,7,35.0
+B4,Swan Song,extra,"Galadriel, Light of Valinor",11,10,90.9090909090909
+B4,Swan Song,extra,Inga and Esika,24,17,70.83333333333333
+B4,Swan Song,extra,Kutzil,17,14,82.3529411764706
+B4,Swan Song,extra,Mass Appeal,29,17,58.62068965517241
+B4,Swan Song,extra,Mentor of the Meek,23,15,65.21739130434783
+B4,Swan Song,extra,Mystic Remora,1,1,100.0
+B4,Swan Song,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Swan Song,extra,"Selvala, Heart of the Wilds",15,4,26.666666666666668
+B4,Swan Song,extra,The One Ring,36,25,69.44444444444444
+B4,Swan Song,extra,The Queen of Dale,17,5,29.41176470588235
+B4,Swan Song,normal,,388,108,27.835051546391753
+B4,Swan Song,opening,,339,64,18.87905604719764
+B4,Swords to Plowshares,extra,Arcane Denial,6,1,16.666666666666668
+B4,Swords to Plowshares,extra,Archivist of Oghma,10,3,30.0
+B4,Swords to Plowshares,extra,Beast Whisperer,92,57,61.95652173913044
+B4,Swords to Plowshares,extra,"Chulane, Teller of Tales",44,28,63.63636363636363
+B4,Swords to Plowshares,extra,Esper Sentinel,22,10,45.45454545454545
+B4,Swords to Plowshares,extra,"Galadriel, Light of Valinor",20,11,55.0
+B4,Swords to Plowshares,extra,Inga and Esika,27,19,70.37037037037037
+B4,Swords to Plowshares,extra,Kutzil,26,21,80.76923076923077
+B4,Swords to Plowshares,extra,Mass Appeal,53,33,62.264150943396224
+B4,Swords to Plowshares,extra,Mentor of the Meek,20,15,75.0
+B4,Swords to Plowshares,extra,Mystic Remora,5,2,40.0
+B4,Swords to Plowshares,extra,Rhystic Study,1,0,0.0
+B4,Swords to Plowshares,extra,"Selvala, Heart of the Wilds",15,4,26.666666666666668
+B4,Swords to Plowshares,extra,The One Ring,43,18,41.86046511627907
+B4,Swords to Plowshares,extra,The Queen of Dale,26,4,15.384615384615385
+B4,Swords to Plowshares,normal,,625,139,22.24
+B4,Swords to Plowshares,opening,,480,71,14.791666666666666
+B4,Swords to Plowshares,tutor,,2,1,50.0
+B4,Sylvan Primordial,extra,Arcane Denial,1,0,0.0
+B4,Sylvan Primordial,extra,Archivist of Oghma,2,1,50.0
+B4,Sylvan Primordial,extra,Beast Whisperer,6,2,33.333333333333336
+B4,Sylvan Primordial,extra,"Chulane, Teller of Tales",7,5,71.42857142857143
+B4,Sylvan Primordial,extra,Esper Sentinel,2,0,0.0
+B4,Sylvan Primordial,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Sylvan Primordial,extra,Inga and Esika,3,1,33.333333333333336
+B4,Sylvan Primordial,extra,Mass Appeal,3,2,66.66666666666667
+B4,Sylvan Primordial,extra,Mentor of the Meek,2,1,50.0
+B4,Sylvan Primordial,extra,The One Ring,1,0,0.0
+B4,Sylvan Primordial,extra,The Queen of Dale,1,0,0.0
+B4,Sylvan Primordial,normal,,49,4,8.16326530612245
+B4,Sylvan Primordial,opening,,22,3,13.636363636363637
+B4,Tamiyo's Safekeeping,extra,Arcane Denial,2,0,0.0
+B4,Tamiyo's Safekeeping,extra,Archivist of Oghma,1,0,0.0
+B4,Tamiyo's Safekeeping,extra,Beast Whisperer,5,2,40.0
+B4,Tamiyo's Safekeeping,extra,"Chulane, Teller of Tales",5,5,100.0
+B4,Tamiyo's Safekeeping,extra,Esper Sentinel,1,1,100.0
+B4,Tamiyo's Safekeeping,extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,Tamiyo's Safekeeping,extra,Inga and Esika,1,1,100.0
+B4,Tamiyo's Safekeeping,extra,Kutzil,3,2,66.66666666666667
+B4,Tamiyo's Safekeeping,extra,Mass Appeal,2,2,100.0
+B4,Tamiyo's Safekeeping,extra,Mentor of the Meek,2,2,100.0
+B4,Tamiyo's Safekeeping,extra,"Selvala, Heart of the Wilds",1,1,100.0
+B4,Tamiyo's Safekeeping,extra,The One Ring,2,2,100.0
+B4,Tamiyo's Safekeeping,extra,The Queen of Dale,2,0,0.0
+B4,Tamiyo's Safekeeping,normal,,46,7,15.217391304347826
+B4,Tamiyo's Safekeeping,opening,,28,4,14.285714285714286
+B4,Teferi's Protection,extra,Arcane Denial,1,0,0.0
+B4,Teferi's Protection,extra,Beast Whisperer,7,5,71.42857142857143
+B4,Teferi's Protection,extra,"Chulane, Teller of Tales",4,1,25.0
+B4,Teferi's Protection,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Teferi's Protection,extra,Inga and Esika,1,1,100.0
+B4,Teferi's Protection,extra,Mass Appeal,4,2,50.0
+B4,Teferi's Protection,extra,Mentor of the Meek,1,0,0.0
+B4,Teferi's Protection,extra,"Selvala, Heart of the Wilds",2,0,0.0
+B4,Teferi's Protection,extra,The One Ring,4,2,50.0
+B4,Teferi's Protection,extra,The Queen of Dale,3,2,66.66666666666667
+B4,Teferi's Protection,normal,,45,15,33.333333333333336
+B4,Teferi's Protection,opening,,27,4,14.814814814814815
+B4,Temple Garden,extra,Arcane Denial,2,2,100.0
+B4,Temple Garden,extra,Archivist of Oghma,6,1,16.666666666666668
+B4,Temple Garden,extra,Beast Whisperer,14,5,35.714285714285715
+B4,Temple Garden,extra,"Chulane, Teller of Tales",8,6,75.0
+B4,Temple Garden,extra,Esper Sentinel,18,8,44.44444444444444
+B4,Temple Garden,extra,Inga and Esika,8,6,75.0
+B4,Temple Garden,extra,Kutzil,8,7,87.5
+B4,Temple Garden,extra,Mass Appeal,8,3,37.5
+B4,Temple Garden,extra,Mentor of the Meek,7,4,57.142857142857146
+B4,Temple Garden,extra,Mystic Remora,1,1,100.0
+B4,Temple Garden,extra,"Selvala, Heart of the Wilds",5,2,40.0
+B4,Temple Garden,extra,The One Ring,7,5,71.42857142857143
+B4,Temple Garden,extra,The Queen of Dale,9,0,0.0
+B4,Temple Garden,normal,,351,78,22.22222222222222
+B4,Temple Garden,opening,,585,130,22.22222222222222
+B4,"Thalia, Guardian of Thraben",extra,Arcane Denial,4,1,25.0
+B4,"Thalia, Guardian of Thraben",extra,Archivist of Oghma,4,2,50.0
+B4,"Thalia, Guardian of Thraben",extra,Beast Whisperer,45,28,62.22222222222222
+B4,"Thalia, Guardian of Thraben",extra,"Chulane, Teller of Tales",37,33,89.1891891891892
+B4,"Thalia, Guardian of Thraben",extra,Esper Sentinel,22,9,40.90909090909091
+B4,"Thalia, Guardian of Thraben",extra,"Galadriel, Light of Valinor",21,15,71.42857142857143
+B4,"Thalia, Guardian of Thraben",extra,Inga and Esika,20,16,80.0
+B4,"Thalia, Guardian of Thraben",extra,Kutzil,17,11,64.70588235294117
+B4,"Thalia, Guardian of Thraben",extra,Mass Appeal,25,17,68.0
+B4,"Thalia, Guardian of Thraben",extra,Mentor of the Meek,21,11,52.38095238095238
+B4,"Thalia, Guardian of Thraben",extra,Mystic Remora,3,0,0.0
+B4,"Thalia, Guardian of Thraben",extra,"Selvala, Heart of the Wilds",2,0,0.0
+B4,"Thalia, Guardian of Thraben",extra,The One Ring,29,16,55.172413793103445
+B4,"Thalia, Guardian of Thraben",extra,The Queen of Dale,21,6,28.571428571428573
+B4,"Thalia, Guardian of Thraben",normal,,428,78,18.22429906542056
+B4,"Thalia, Guardian of Thraben",opening,,338,55,16.272189349112427
+B4,"Thalia, Heretic Cathar",extra,Beast Whisperer,6,5,83.33333333333333
+B4,"Thalia, Heretic Cathar",extra,"Chulane, Teller of Tales",6,5,83.33333333333333
+B4,"Thalia, Heretic Cathar",extra,Esper Sentinel,6,4,66.66666666666667
+B4,"Thalia, Heretic Cathar",extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,"Thalia, Heretic Cathar",extra,Inga and Esika,1,0,0.0
+B4,"Thalia, Heretic Cathar",extra,Kutzil,3,1,33.333333333333336
+B4,"Thalia, Heretic Cathar",extra,Mass Appeal,2,1,50.0
+B4,"Thalia, Heretic Cathar",extra,Mentor of the Meek,2,0,0.0
+B4,"Thalia, Heretic Cathar",extra,The One Ring,2,1,50.0
+B4,"Thalia, Heretic Cathar",extra,The Queen of Dale,2,0,0.0
+B4,"Thalia, Heretic Cathar",normal,,44,13,29.545454545454547
+B4,"Thalia, Heretic Cathar",opening,,25,6,24.0
+B4,The One Ring,extra,Arcane Denial,10,3,30.0
+B4,The One Ring,extra,Archivist of Oghma,8,3,37.5
+B4,The One Ring,extra,Beast Whisperer,60,26,43.333333333333336
+B4,The One Ring,extra,"Chulane, Teller of Tales",50,41,82.0
+B4,The One Ring,extra,Esper Sentinel,32,8,25.0
+B4,The One Ring,extra,Faerie Mastermind,1,1,100.0
+B4,The One Ring,extra,"Galadriel, Light of Valinor",13,9,69.23076923076923
+B4,The One Ring,extra,Inga and Esika,25,16,64.0
+B4,The One Ring,extra,Kutzil,18,15,83.33333333333333
+B4,The One Ring,extra,Mass Appeal,27,15,55.55555555555556
+B4,The One Ring,extra,Mentor of the Meek,33,23,69.6969696969697
+B4,The One Ring,extra,Mystic Remora,3,2,66.66666666666667
+B4,The One Ring,extra,"Neheb, Dreadhorde Champion",1,0,0.0
+B4,The One Ring,extra,"Selvala, Heart of the Wilds",14,5,35.714285714285715
+B4,The One Ring,extra,The Queen of Dale,31,7,22.580645161290324
+B4,The One Ring,normal,,594,170,28.61952861952862
+B4,The One Ring,opening,,418,92,22.00956937799043
+B4,The One Ring,tutor,,41,31,75.60975609756098
+B4,The Queen of Dale,extra,Arcane Denial,5,0,0.0
+B4,The Queen of Dale,extra,Archivist of Oghma,8,4,50.0
+B4,The Queen of Dale,extra,Beast Whisperer,46,33,71.73913043478261
+B4,The Queen of Dale,extra,"Chulane, Teller of Tales",30,20,66.66666666666667
+B4,The Queen of Dale,extra,Esper Sentinel,17,6,35.294117647058826
+B4,The Queen of Dale,extra,"Galadriel, Light of Valinor",15,11,73.33333333333333
+B4,The Queen of Dale,extra,Inga and Esika,10,7,70.0
+B4,The Queen of Dale,extra,Kutzil,12,9,75.0
+B4,The Queen of Dale,extra,Mass Appeal,21,12,57.142857142857146
+B4,The Queen of Dale,extra,Mentor of the Meek,26,19,73.07692307692308
+B4,The Queen of Dale,extra,Mystic Remora,2,1,50.0
+B4,The Queen of Dale,extra,"Selvala, Heart of the Wilds",12,1,8.333333333333334
+B4,The Queen of Dale,extra,The One Ring,36,23,63.888888888888886
+B4,The Queen of Dale,normal,,442,116,26.244343891402714
+B4,The Queen of Dale,opening,,413,100,24.213075060532688
+B4,The Queen of Dale,tutor,,37,24,64.86486486486487
+B4,The Queen of Dale,tutor,Eladamri's Call,4,1,25.0
+B4,The Queen of Dale,tutor,Recruiter of the Guard,2,1,50.0
+B4,"Torens, Fist of the Angels",extra,Arcane Denial,7,1,14.285714285714286
+B4,"Torens, Fist of the Angels",extra,Archivist of Oghma,13,5,38.46153846153846
+B4,"Torens, Fist of the Angels",extra,Beast Whisperer,62,37,59.67741935483871
+B4,"Torens, Fist of the Angels",extra,"Chulane, Teller of Tales",54,44,81.48148148148148
+B4,"Torens, Fist of the Angels",extra,Esper Sentinel,25,9,36.0
+B4,"Torens, Fist of the Angels",extra,Faerie Mastermind,1,1,100.0
+B4,"Torens, Fist of the Angels",extra,"Galadriel, Light of Valinor",17,13,76.47058823529412
+B4,"Torens, Fist of the Angels",extra,Inga and Esika,28,22,78.57142857142857
+B4,"Torens, Fist of the Angels",extra,Kutzil,15,12,80.0
+B4,"Torens, Fist of the Angels",extra,Mass Appeal,38,25,65.78947368421052
+B4,"Torens, Fist of the Angels",extra,Mentor of the Meek,36,18,50.0
+B4,"Torens, Fist of the Angels",extra,Mystic Remora,4,0,0.0
+B4,"Torens, Fist of the Angels",extra,"Selvala, Heart of the Wilds",12,2,16.666666666666668
+B4,"Torens, Fist of the Angels",extra,The One Ring,38,19,50.0
+B4,"Torens, Fist of the Angels",extra,The Queen of Dale,23,6,26.08695652173913
+B4,"Torens, Fist of the Angels",normal,,561,142,25.311942959001783
+B4,"Torens, Fist of the Angels",opening,,427,92,21.54566744730679
+B4,"Torens, Fist of the Angels",return,,1,0,0.0
+B4,"Torens, Fist of the Angels",tutor,,38,30,78.94736842105263
+B4,"Torens, Fist of the Angels",tutor,Recruiter of the Guard,4,4,100.0
+B4,Veil of Summer,extra,Arcane Denial,1,0,0.0
+B4,Veil of Summer,extra,Archivist of Oghma,2,2,100.0
+B4,Veil of Summer,extra,Beast Whisperer,8,6,75.0
+B4,Veil of Summer,extra,"Chulane, Teller of Tales",2,2,100.0
+B4,Veil of Summer,extra,Esper Sentinel,1,1,100.0
+B4,Veil of Summer,extra,"Galadriel, Light of Valinor",2,1,50.0
+B4,Veil of Summer,extra,Inga and Esika,1,1,100.0
+B4,Veil of Summer,extra,Kutzil,2,2,100.0
+B4,Veil of Summer,extra,Mass Appeal,2,2,100.0
+B4,Veil of Summer,extra,Mentor of the Meek,2,1,50.0
+B4,Veil of Summer,extra,The One Ring,2,0,0.0
+B4,Veil of Summer,extra,The Queen of Dale,1,0,0.0
+B4,Veil of Summer,normal,,42,8,19.047619047619047
+B4,Veil of Summer,opening,,34,7,20.58823529411765
+B4,Veil of Summer,tutor,,1,0,0.0
+B4,Voice of Victory,extra,Arcane Denial,6,1,16.666666666666668
+B4,Voice of Victory,extra,Archivist of Oghma,13,8,61.53846153846154
+B4,Voice of Victory,extra,Beast Whisperer,64,42,65.625
+B4,Voice of Victory,extra,"Chulane, Teller of Tales",50,41,82.0
+B4,Voice of Victory,extra,Esper Sentinel,21,6,28.571428571428573
+B4,Voice of Victory,extra,"Galadriel, Light of Valinor",20,15,75.0
+B4,Voice of Victory,extra,Inga and Esika,37,22,59.45945945945946
+B4,Voice of Victory,extra,Kutzil,19,17,89.47368421052632
+B4,Voice of Victory,extra,Mass Appeal,32,16,50.0
+B4,Voice of Victory,extra,Mentor of the Meek,29,22,75.86206896551724
+B4,Voice of Victory,extra,Mystic Remora,6,4,66.66666666666667
+B4,Voice of Victory,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Voice of Victory,extra,Rhystic Study,1,1,100.0
+B4,Voice of Victory,extra,"Selvala, Heart of the Wilds",9,2,22.22222222222222
+B4,Voice of Victory,extra,The One Ring,37,20,54.054054054054056
+B4,Voice of Victory,extra,The Queen of Dale,27,9,33.333333333333336
+B4,Voice of Victory,normal,,557,138,24.775583482944345
+B4,Voice of Victory,opening,,478,90,18.828451882845187
+B4,Welcoming Vampire,extra,Arcane Denial,5,1,20.0
+B4,Welcoming Vampire,extra,Archivist of Oghma,6,2,33.333333333333336
+B4,Welcoming Vampire,extra,Beast Whisperer,55,35,63.63636363636363
+B4,Welcoming Vampire,extra,"Chulane, Teller of Tales",40,29,72.5
+B4,Welcoming Vampire,extra,Esper Sentinel,21,6,28.571428571428573
+B4,Welcoming Vampire,extra,Faerie Mastermind,1,1,100.0
+B4,Welcoming Vampire,extra,"Galadriel, Light of Valinor",11,6,54.54545454545455
+B4,Welcoming Vampire,extra,Inga and Esika,24,19,79.16666666666667
+B4,Welcoming Vampire,extra,Kutzil,18,12,66.66666666666667
+B4,Welcoming Vampire,extra,Mass Appeal,26,19,73.07692307692308
+B4,Welcoming Vampire,extra,Mentor of the Meek,22,15,68.18181818181819
+B4,Welcoming Vampire,extra,Mystic Remora,2,2,100.0
+B4,Welcoming Vampire,extra,Rhystic Study,2,0,0.0
+B4,Welcoming Vampire,extra,"Selvala, Heart of the Wilds",7,4,57.142857142857146
+B4,Welcoming Vampire,extra,The One Ring,28,18,64.28571428571429
+B4,Welcoming Vampire,extra,The Queen of Dale,13,3,23.076923076923077
+B4,Welcoming Vampire,normal,,393,87,22.137404580152673
+B4,Welcoming Vampire,opening,,277,39,14.07942238267148
+B4,Windswept Heath,extra,Arcane Denial,7,2,28.571428571428573
+B4,Windswept Heath,extra,Archivist of Oghma,9,5,55.55555555555556
+B4,Windswept Heath,extra,Beast Whisperer,56,36,64.28571428571429
+B4,Windswept Heath,extra,"Chulane, Teller of Tales",42,33,78.57142857142857
+B4,Windswept Heath,extra,Esper Sentinel,27,9,33.333333333333336
+B4,Windswept Heath,extra,Faerie Mastermind,1,0,0.0
+B4,Windswept Heath,extra,"Galadriel, Light of Valinor",1,1,100.0
+B4,Windswept Heath,extra,Inga and Esika,24,19,79.16666666666667
+B4,Windswept Heath,extra,Kutzil,14,13,92.85714285714286
+B4,Windswept Heath,extra,Mass Appeal,37,20,54.054054054054056
+B4,Windswept Heath,extra,Mentor of the Meek,34,21,61.76470588235294
+B4,Windswept Heath,extra,Mystic Remora,4,1,25.0
+B4,Windswept Heath,extra,"Selvala, Heart of the Wilds",8,5,62.5
+B4,Windswept Heath,extra,The One Ring,30,13,43.333333333333336
+B4,Windswept Heath,extra,The Queen of Dale,20,4,20.0
+B4,Windswept Heath,normal,,546,131,23.992673992673993
+B4,Windswept Heath,opening,,676,130,19.23076923076923
+B4,Witch Enchanter,extra,Arcane Denial,14,0,0.0
+B4,Witch Enchanter,extra,Archivist of Oghma,9,3,33.333333333333336
+B4,Witch Enchanter,extra,Beast Whisperer,68,37,54.411764705882355
+B4,Witch Enchanter,extra,"Chulane, Teller of Tales",70,57,81.42857142857143
+B4,Witch Enchanter,extra,Esper Sentinel,20,6,30.0
+B4,Witch Enchanter,extra,Faerie Mastermind,1,0,0.0
+B4,Witch Enchanter,extra,Inga and Esika,31,20,64.51612903225806
+B4,Witch Enchanter,extra,Kutzil,15,11,73.33333333333333
+B4,Witch Enchanter,extra,Mass Appeal,36,19,52.77777777777778
+B4,Witch Enchanter,extra,Mentor of the Meek,27,16,59.25925925925926
+B4,Witch Enchanter,extra,Mystic Remora,2,0,0.0
+B4,Witch Enchanter,extra,"Neheb, Dreadhorde Champion",2,1,50.0
+B4,Witch Enchanter,extra,Rhystic Study,1,0,0.0
+B4,Witch Enchanter,extra,"Selvala, Heart of the Wilds",8,0,0.0
+B4,Witch Enchanter,extra,The One Ring,42,23,54.76190476190476
+B4,Witch Enchanter,extra,The Queen of Dale,25,5,20.0
+B4,Witch Enchanter,normal,,564,137,24.29078014184397
+B4,Witch Enchanter,opening,,525,109,20.761904761904763
+B4,Witch Enchanter,tutor,,5,4,80.0
+B4,Wooded Foothills,extra,Arcane Denial,6,1,16.666666666666668
+B4,Wooded Foothills,extra,Archivist of Oghma,11,2,18.181818181818183
+B4,Wooded Foothills,extra,Beast Whisperer,69,34,49.27536231884058
+B4,Wooded Foothills,extra,"Chulane, Teller of Tales",54,43,79.62962962962963
+B4,Wooded Foothills,extra,Esper Sentinel,29,16,55.172413793103445
+B4,Wooded Foothills,extra,Faerie Mastermind,1,1,100.0
+B4,Wooded Foothills,extra,"Galadriel, Light of Valinor",3,2,66.66666666666667
+B4,Wooded Foothills,extra,Inga and Esika,25,12,48.0
+B4,Wooded Foothills,extra,Kutzil,12,10,83.33333333333333
+B4,Wooded Foothills,extra,Mass Appeal,25,16,64.0
+B4,Wooded Foothills,extra,Mentor of the Meek,36,21,58.333333333333336
+B4,Wooded Foothills,extra,Mystic Remora,4,1,25.0
+B4,Wooded Foothills,extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,Wooded Foothills,extra,Rhystic Study,1,1,100.0
+B4,Wooded Foothills,extra,"Selvala, Heart of the Wilds",11,3,27.272727272727273
+B4,Wooded Foothills,extra,The One Ring,30,14,46.666666666666664
+B4,Wooded Foothills,extra,The Queen of Dale,25,6,24.0
+B4,Wooded Foothills,normal,,516,125,24.224806201550386
+B4,Wooded Foothills,opening,,664,121,18.22289156626506
+B4,"Yavimaya, Cradle of Growth",extra,Arcane Denial,5,0,0.0
+B4,"Yavimaya, Cradle of Growth",extra,Archivist of Oghma,11,6,54.54545454545455
+B4,"Yavimaya, Cradle of Growth",extra,Beast Whisperer,47,30,63.829787234042556
+B4,"Yavimaya, Cradle of Growth",extra,"Chulane, Teller of Tales",59,50,84.7457627118644
+B4,"Yavimaya, Cradle of Growth",extra,Esper Sentinel,23,11,47.82608695652174
+B4,"Yavimaya, Cradle of Growth",extra,Faerie Mastermind,1,1,100.0
+B4,"Yavimaya, Cradle of Growth",extra,"Galadriel, Light of Valinor",1,0,0.0
+B4,"Yavimaya, Cradle of Growth",extra,Inga and Esika,12,7,58.333333333333336
+B4,"Yavimaya, Cradle of Growth",extra,Kutzil,17,14,82.3529411764706
+B4,"Yavimaya, Cradle of Growth",extra,Mass Appeal,33,24,72.72727272727273
+B4,"Yavimaya, Cradle of Growth",extra,Mentor of the Meek,27,19,70.37037037037037
+B4,"Yavimaya, Cradle of Growth",extra,Mystic Remora,5,0,0.0
+B4,"Yavimaya, Cradle of Growth",extra,"Neheb, Dreadhorde Champion",1,1,100.0
+B4,"Yavimaya, Cradle of Growth",extra,"Selvala, Heart of the Wilds",11,3,27.272727272727273
+B4,"Yavimaya, Cradle of Growth",extra,The One Ring,33,11,33.333333333333336
+B4,"Yavimaya, Cradle of Growth",extra,The Queen of Dale,20,5,25.0
+B4,"Yavimaya, Cradle of Growth",normal,,536,134,25.0
+B4,"Yavimaya, Cradle of Growth",opening,,550,109,19.818181818181817
