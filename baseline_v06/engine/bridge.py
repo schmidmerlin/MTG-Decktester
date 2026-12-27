@@ -79,7 +79,7 @@ def features(hand,deck):
  draw=any(n in DRAW_ALL and n in castable for n in spells)
  return len(lands),bestcolors,acc,early,draw
 from card06 import Cards06
-class Hero(Cards06,FullRamp):
+class HeroBehavior(Cards06):
  def draw(g,k=1,source=None):
   if hasattr(g,'table') and getattr(g.table,'pressure_pending',False):
    t=g.table;t.mirror();t.pressure_state=t.under_pressure(0);t.note('pressure_state',**t.pressure_state);t.pressure_pending=False
@@ -157,11 +157,19 @@ class Hero(Cards06,FullRamp):
     g.pay(plan);kept.append(p)
    return kept
   return chosen
+def hero_with_policy(policy):
+ # Policies are cooperative mixins. Card mechanics remain ahead of policy
+ # methods in the MRO, and the common game remains the final fallback.
+ return type("Hero", (HeroBehavior, policy, FullRamp), {})
+
+from aragorn_policy06 import AragornPolicy06
+Hero = hero_with_policy(AragornPolicy06)
+
 class Adapter:
  def damage_prevented(t,i):return i==0 and t.g.ringguard
- def __init__(t,seed,pod):
+ def __init__(t,seed,pod,hero_class=None):
   super().__init__(['pilot',*pod],seed,calibrated() if t.postcombat else t.default_config())
-  g=t.g=Hero(seed,'B4',custom=list(MAIN_DECK));g.table=t
+  g=t.g=(hero_class or Hero)(seed,'B4',custom=list(MAIN_DECK));g.table=t
   for rival in g.rivals:rival.enabled=False;rival.combo=False;rival.notice=False
   assert g.seat==seed%4 and cmd not in g.lib+g.hand and len(g.initial)==7-max(0,g.mulls-1)
   t.links={};t.shields=set();t.phased=[];t.pre={}

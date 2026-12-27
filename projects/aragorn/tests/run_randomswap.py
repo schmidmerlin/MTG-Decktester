@@ -96,11 +96,7 @@ def main():
     a.out.mkdir(parents=True,exist_ok=False)
     prior={}
     if a.resume_from:
-        assert json.loads((a.resume_from/'selection.json').read_text())==list(variants(count=a.variants))
-        for line in (a.resume_from/'games.jsonl').open():
-            r=json.loads(line);key=(r['bracket'],r['variant'],r.get('seed'))
-            assert key not in prior and key[2] is not None
-            prior[key]=r
+        p.error("Legacy resume lacks complete model fingerprints. Use run_workflow for new runs.")
     selection=list(variants(count=a.variants))
     (a.out/'selection.json').write_text(json.dumps(selection,indent=2))
     baseline=dict(id=-1,removed=[],added=[])

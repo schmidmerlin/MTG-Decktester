@@ -11,8 +11,7 @@ for n,cost,typ,pt,cols,text in [
  ('Bloodstained Mire','','Land',0,[],'Pay 1 life, sacrifice: Search for a Swamp or Mountain.')]:
  common.cards[n]=dict(name=n,mana_cost=cost,type_line=typ,power=str(pt),toughness=str(3 if n==SEL else pt),colors=cols,color_identity=cols,cmc=5 if n==GAL else 3 if n==SEL else 0,oracle_text=text)
 sim.LANDS[YAV]='G';sim.FETCH['Bloodstained Mire']=('Swamp','Mountain')
-from aragorn_policy06 import AragornPolicy06
-class Cards06(AragornPolicy06):
+class Cards06:
  def land_options(g,p,forcard=None):
   opts,restrict=super().land_options(p,forcard)
   if g.has(YAV):

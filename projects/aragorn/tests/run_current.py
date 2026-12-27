@@ -193,12 +193,14 @@ def one(j):
         return dict(seed=seed, seat=j%4, outcome="error", error=traceback.format_exc())
 
 
+# Conservative model identity includes installed project rules and policies.
+sys.path.insert(0, str(ROOT / "tools"))
+from simulation_fingerprint import model_fingerprint
+_MODEL = model_fingerprint(ROOT, "aragorn", "projects/aragorn/aragorn_policy.py", "B4",
+                           dict(adapter="run_current", metrics="draw tracking v1"))
 CONDITIONS = dict(bracket="B4", scenario="reference", sampling="weighted",
                   deck_sha256=hashlib.sha256(json.dumps(zones["Maindeck"]).encode()).hexdigest(),
-                  code_sha256=hashlib.sha256(Path(__file__).read_bytes() +
-                      b"".join(p.read_bytes() for p in sorted(ENGINE.glob("*.py"))) +
-                      b"".join(p.read_bytes() for p in sorted((ROOT/"baseline_v06/Lab").glob("*.py")))).hexdigest(),
-                  schema=1)
+                  code_sha256=_MODEL["model_sha256"], schema=2)
 COHORT = hashlib.sha256(json.dumps(CONDITIONS, sort_keys=True).encode()).hexdigest()
 
 

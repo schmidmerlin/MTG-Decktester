@@ -57,7 +57,11 @@ def main():
                   Ramp=sum((n in common.ACCEL or n in extra_ramp) and not common.landopt(n) for n in d if n!=cmd),
                   Creatures=sum(common.iscre(n) for n in d if n!=cmd))
            for v,d in decks.items()}
-    for line in (a.run/'games.jsonl').open():
+    import gzip
+    plain = a.run / "games.jsonl"
+    stream = plain.open(encoding="utf8") if plain.exists() else gzip.open(
+        a.run / "games.jsonl.gz", "rt", encoding="utf8")
+    for line in stream:
         r=json.loads(line);b=r['bracket'];v=r['variant'];o=r['outcome']
         outcomes[(b,'baseline' if v==-1 else 'swaps')][o]+=1
         if o not in ('win','loss','draw'):

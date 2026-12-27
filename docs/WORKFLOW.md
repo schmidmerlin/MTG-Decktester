@@ -78,3 +78,36 @@ HTML and machine-readable outputs. Keep source data needed by tools and
 publish approved reports according to [GitHub Pages](GITHUB_PAGES.md).
 [Deck Switch](DECK_SWITCH.md) defines deck onboarding. Shared card mechanics
 belong in the engine, with deck choices supplied by the deck policy.
+
+## Execution and provenance
+
+The Aragorn adapter for the shared runner is
+`projects/aragorn/tests/run_workflow.py`. It plans by default. Pass
+`--execute --out <new-directory>` to run an authorised test. Use
+`--policy aragorn` for the currently supported policy.
+
+From the repository root, examples for planning only
+
+```sh
+python3 projects/aragorn/tests/run_workflow.py --mode explore --bracket B4 \
+  --pool projects/aragorn/qualified_pool_b4.json --land-protected \
+  --variants 20 --swaps 4 --games 40 --seed-start 900000
+python3 projects/aragorn/tests/run_workflow.py --mode contrast --bracket both \
+  --games 300 --seed-start 900000
+```
+
+For individual swaps use `--mode swaps --pool <pool.json> --swaps-file
+<swaps.json>`. The file contains an array of objects with one name each in
+`removed` and `added` arrays. The unchanged baseline and each swap share
+game indices. Exploration uses separate index ranges per variant. Brackets
+share indices for comparison.
+
+The run manifest records content hashes for engine, card data, deck files,
+policy, adapter and tools, plus settings, selection and seed schedule.
+The model hash is deliberately conservative and may change after edits to
+unused source files. The run hash additionally includes selection and seeds.
+Do not merge runs with different model hashes. Legacy results have their
+original provenance and cannot be resumed through the new runner. The
+adapter currently supports the Aragorn pilot and its registered expanded
+pool. Other decks need their own validated adapter. Existing historical
+runners remain available for inspecting old procedures.

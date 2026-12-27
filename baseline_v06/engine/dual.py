@@ -3,8 +3,8 @@ from b4 import High,PLANS
 import itertools,sys,json,traceback,random
 from collections import Counter
 class Four(Adapter,High):
- def __init__(self,seed,pod):
-  super().__init__(seed,pod);self.setup()
+ def __init__(self,seed,pod,hero_class=None):
+  super().__init__(seed,pod,hero_class=hero_class);self.setup()
  def attempt(self,i):
   q=self.plans[i];p=self.players[i];g=self.g
   if not q['enabled'] or q['done'] or p.turns<q['start']:return

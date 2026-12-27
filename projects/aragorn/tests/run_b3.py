@@ -15,8 +15,8 @@ from b3 import Table, sample_profiles, calibrated
 
 
 class Three(Adapter, Table):
-    def __init__(self, seed, pod):
-        super().__init__(seed, pod)
+    def __init__(self, seed, pod, hero_class=None):
+        super().__init__(seed, pod, hero_class=hero_class)
         for player in self.players:
             player.extra_draws = 0
 
