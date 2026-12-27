@@ -179,3 +179,32 @@ Partien begrenzt. Unterdeckung offen ausweisen. Die Durchschnittsgrenze kann
 durch parallele Partien überschritten werden. Aragorn verwendet
 `projects/aragorn/tests/run_block_exploratory.py`. Frühere Läufe bleiben
 getrennt.
+
+## Evidence rules for In and Out
+
+Die Herkunft einer Karte bleibt sichtbar. Für beide Pools gelten dieselbe
+praktische Effektgrenze und dieselben drei Berichtsmetriken Drawn, Played
+und T4. Die Bootstrap-Stabilitätsgrenzen unterscheiden sich nach Herkunft.
+
+- Testboard-In: 90 % Intervall für die explorative Vorauswahl.
+- Mainboard-Out: 95 % Intervall und tatsächliche Entnahmeabdeckung.
+- Für beide gelten Drawn N ≥ 100, T4 N ≥ 40 und mindestens 20 geänderte
+  Deckblöcke. Für Mainboard zusätzlich mindestens 100 Partien ohne die Karte.
+  Diese Mindestwerte sind vorläufige Arbeitsgrenzen.
+- Strong und Weak verlangen ein Intervall vollständig oberhalb bzw. unterhalb
+  der praktischen Effektzone. Sonst Uncertain. Fehlende Abdeckung ergibt
+  Unassessed. Die Effektzone beträgt vorläufig das Maximum aus 2.5 % der
+  Modell-Grund-WR und 50 % des Medians der absoluten variierenden Beiträge.
+- Für In-Vorschläge den gemeinsamen Modellkontrast gegen Mainboard-Karten
+  prüfen. Für eine Out-Empfehlung sind zusätzlich ein Weak-Out-Tag und ein
+  positiver 95-%-Kontrast oberhalb der Effektgrenze erforderlich. Vorschläge
+  bleiben bis zur Nutzerfreigabe unverbindlich.
+- Drawn-, Played- und T4-WR samt N zeigen. Gegenläufige deutliche Abweichungen
+  von den jeweiligen Pool-Medianen markieren und fachlich prüfen. Diese
+  deskriptive Prüfung ersetzt keine Effektmessung. High Situationality
+  fachlich beurteilen. Nutzer-Overrides bleiben erhalten.
+
+Bootstrap über ganze Varianten beschreibt Modellstabilität. Adaptive Auswahl,
+mehrfache Vergleiche und Kartenwechselwirkungen begrenzen die Aussagekraft.
+Die Grenzen sind keine kalibrierten kausalen Konfidenzgrenzen. Der Aragorn-Runner
+und die Auswertung stehen in `projects/aragorn/tests/classify_block_candidates.py`.

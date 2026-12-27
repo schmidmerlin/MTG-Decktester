@@ -16,3 +16,5 @@ Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](../../../docs/GITHUB_PAGES.m
 - [B4 block threshold pilot](../../../docs/reports/aragorn/2026-12-27-b4-block-threshold-pilot/report.html)
 
 - [Full B4 block-2 report](../../../docs/reports/aragorn/2026-12-27-b4-block2-full/report.html) · [Analysis](./2026-12-27-b4-block2-full/analysis.md)
+
+- [Revised B4 classification](../../../docs/reports/aragorn/2026-12-27-b4-block2-classification/report.html)

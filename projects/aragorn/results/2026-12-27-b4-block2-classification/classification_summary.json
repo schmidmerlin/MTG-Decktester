@@ -1,0 +1,37 @@
+{
+  "reference_wr": 0.1760921875377814,
+  "threshold_pp": 0.726478632598472,
+  "bootstrap": 300,
+  "penalty": 4,
+  "metric_medians": {
+    "drawn": 27.038626609442062,
+    "played": 27.373156541739956,
+    "t4": 16.758241758241756
+  },
+  "valid": 4276,
+  "tags": {
+    "Uncertain": 142,
+    "Unassessed": 36,
+    "Weak": 1,
+    "Strong": 2
+  },
+  "by_origin": {
+    "Main": {
+      "Uncertain": 63,
+      "Unassessed": 36
+    },
+    "Testboard": {
+      "Uncertain": 79,
+      "Weak": 1,
+      "Strong": 2
+    }
+  },
+  "pair_candidates": 66,
+  "out_evidence_pairs": 0,
+  "limitations": [
+    "Intervals measure variant bootstrap stability, not causal confidence.",
+    "Adaptive selection and multiple comparisons can inflate apparent evidence.",
+    "Metric review compares conditional WR intervals with pooled metric medians; it is descriptive.",
+    "Tags are provisional and no deck changes are approved."
+  ]
+}
