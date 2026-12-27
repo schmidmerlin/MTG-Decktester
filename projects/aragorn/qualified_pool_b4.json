@@ -29,7 +29,7 @@
       "name": "Beast Within",
       "source": "existing_testboard",
       "priority": "Existing",
-      "qualification": "Strong"
+      "qualification": "Uncertain"
     },
     {
       "name": "Chaos Warp",
@@ -65,7 +65,7 @@
       "name": "Get Lost",
       "source": "existing_testboard",
       "priority": "Existing",
-      "qualification": "Strong"
+      "qualification": "Uncertain"
     },
     {
       "name": "Enlightened Tutor",
@@ -988,5 +988,5 @@
     "The Tabernacle at Pendrell Vale",
     "Underworld Breach"
   ],
-  "qualification_source": "projects/aragorn/results/2026-12-27-b4-drawn-cutoff/judgments.json"
+  "qualification_source": "projects/aragorn/results/2026-12-27-b4-swap-signal-review/cards.csv"
 }
