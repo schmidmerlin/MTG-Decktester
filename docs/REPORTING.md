@@ -97,3 +97,25 @@ separate Felder. Drawn, Played und T4 samt N, Rangsumme und Rollenbegründung
 gemeinsam beurteilen. Bei einer Neubewertung vollständige und eingeschränkte
 Kohorten getrennt ausweisen. Keine zusätzlichen Simulationen allein zum
 Erzwingen eines Tags starten. Veröffentlichung gemäss GITHUB_PAGES.md.
+
+## Reusable single-bracket report shell
+
+Use [templates/report_empty.html](../templates/report_empty.html) as the
+canonical empty shell for single-bracket reports. It follows the constrained
+B4 report layout, including the full sortable table, search, bracket filter,
+desktop layout and card inspector with Scryfall images and interval graphs.
+The shell contains no card measurements. Keep optional composition and
+comparison sections when data exists. Bracket Contrast retains its separate
+two-bracket layout.
+
+Generate a report from a result folder with
+
+```sh
+python3 tools/render_report_shell.py --run projects/aragorn/results/RUN_ID   --bracket B4 --title "Aragorn · B4" --out projects/aragorn/results/RUN_ID/report.html
+```
+
+The renderer reads cards.csv and summary.json, plus sources.csv and
+composition.csv when available. Assessment columns are populated only when
+present. Missing measurements stay blank. The shared single-bracket builder
+and constrained report packager use this shell. Publish the resulting report
+and its linked public files according to [GitHub Pages](GITHUB_PAGES.md).
