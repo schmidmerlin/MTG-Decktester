@@ -1,0 +1,144 @@
+[
+  {
+    "threshold": 2,
+    "games": 1200,
+    "blocks": 77,
+    "unique_decks": 77,
+    "mean_block_games": 15.584415584415584,
+    "mean_achieved_drawn": 2.807792207792208,
+    "cap_hits": 0,
+    "outcomes": {
+      "loss": 1006,
+      "win": 191,
+      "limit": 3
+    },
+    "coverage_100_40": 0,
+    "sideboard_size": 82,
+    "min_drawn": 9,
+    "min_t4": 4,
+    "main_never_removed": 17,
+    "split_half_agreement": {
+      "drawn": {
+        "common": 42,
+        "rho": 0.035511371123160496
+      },
+      "played": {
+        "common": 17,
+        "rho": 0.20468572896851914
+      },
+      "t4": {
+        "common": 5,
+        "rho": 0.9473684210526315
+      }
+    },
+    "seen": 82,
+    "median_drawn": 25.5,
+    "median_t4": 14.0
+  },
+  {
+    "threshold": 4,
+    "games": 1200,
+    "blocks": 48,
+    "unique_decks": 48,
+    "mean_block_games": 25,
+    "mean_achieved_drawn": 4.660416666666666,
+    "cap_hits": 0,
+    "outcomes": {
+      "loss": 990,
+      "win": 208,
+      "limit": 2
+    },
+    "coverage_100_40": 1,
+    "sideboard_size": 82,
+    "min_drawn": 4,
+    "min_t4": 0,
+    "main_never_removed": 20,
+    "split_half_agreement": {
+      "drawn": {
+        "common": 34,
+        "rho": 0.16914016469585036
+      },
+      "played": {
+        "common": 12,
+        "rho": 0.010657210416821238
+      },
+      "t4": {
+        "common": 4,
+        "rho": -0.2
+      }
+    },
+    "seen": 82,
+    "median_drawn": 25.0,
+    "median_t4": 13.0
+  },
+  {
+    "threshold": 8,
+    "games": 1200,
+    "blocks": 27,
+    "unique_decks": 27,
+    "mean_block_games": 44.44444444444444,
+    "mean_achieved_drawn": 8.525925925925925,
+    "cap_hits": 0,
+    "outcomes": {
+      "loss": 982,
+      "win": 218
+    },
+    "coverage_100_40": 1,
+    "sideboard_size": 82,
+    "min_drawn": 0,
+    "min_t4": 0,
+    "main_never_removed": 24,
+    "split_half_agreement": {
+      "drawn": {
+        "common": 27,
+        "rho": 0.07367777438092327
+      },
+      "played": {
+        "common": 13,
+        "rho": -0.34112824568605227
+      },
+      "t4": {
+        "common": 9,
+        "rho": 0.12552411131335844
+      }
+    },
+    "seen": 79,
+    "median_drawn": 25.0,
+    "median_t4": 13.5
+  },
+  {
+    "threshold": 16,
+    "games": 1200,
+    "blocks": 14,
+    "unique_decks": 14,
+    "mean_block_games": 85.71428571428571,
+    "mean_achieved_drawn": 16.042857142857144,
+    "cap_hits": 0,
+    "outcomes": {
+      "loss": 994,
+      "win": 206
+    },
+    "coverage_100_40": 1,
+    "sideboard_size": 82,
+    "min_drawn": 0,
+    "min_t4": 0,
+    "main_never_removed": 34,
+    "split_half_agreement": {
+      "drawn": {
+        "common": 22,
+        "rho": 0.12050923717295942
+      },
+      "played": {
+        "common": 11,
+        "rho": 0.2818181818181818
+      },
+      "t4": {
+        "common": 10,
+        "rho": 0.290128984372584
+      }
+    },
+    "seen": 70,
+    "median_drawn": 25.0,
+    "median_t4": 14.0
+  }
+]

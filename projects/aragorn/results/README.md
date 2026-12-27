@@ -12,3 +12,5 @@ Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](../../../docs/GITHUB_PAGES.m
 [Report](2026-12-27-b4-expanded-exploratory/report.html) · [Analysis](2026-12-27-b4-expanded-exploratory/ANALYSIS.md) · [Pages](https://schmidmerlin.github.io/MTG-Decktester/reports/aragorn/2026-12-27-b4-expanded-exploratory/report.html)
 
 - [Rotating B4 exploratory report](../../../docs/reports/aragorn/2026-12-27-b4-rotating-exploratory/report.html) · [Method comparison](2026-12-27-b4-rotating-exploratory/analysis.md)
+
+- [B4 block threshold pilot](../../../docs/reports/aragorn/2026-12-27-b4-block-threshold-pilot/report.html)

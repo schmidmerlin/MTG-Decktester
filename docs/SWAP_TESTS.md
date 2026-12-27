@@ -155,3 +155,9 @@ die Zielzahl hinaus verlängern. Mainboard-Entnahmen werden protokolliert.
 Für Schlussfolgerungen über einzelne Ersetzungen ist weitere Evidenz nötig.
 Vergleiche mit früheren Kohorten bleiben getrennt und berücksichtigen
 Stichprobengrösse, Kartenabdeckung und die Abweichung der Testbedingungen.
+
+## Block threshold pilot
+
+Beim blockweisen Verfahren wird das Originaldeck nach jedem Block wiederhergestellt. Die Blockgrenze bezieht sich auf den Durchschnitt natürlicher Drawn-Beobachtungen der eingewechselten Karten. Einzelne Karten können darunter liegen. Gesamtziele bleiben Drawn N ≥ 100 und T4 N ≥ 40. Ein Block endet spätestens nach 300 Partien, ein Lauf am dokumentierten Gesamtlimit. Bei fehlender Abdeckung diese ausweisen und bei Bedarf ausdrücklich erweitern. Keine Auswahl nach bisheriger Winrate.
+
+Der Aragorn-Pilot vom 27.12.2026 vergleicht die Grenzen 2, 4, 8 und 16 bei gleichem Budget. Vier ist ein vorläufiger Startwert für weitere Validierung. Die Pilotdaten belegen kein statistisches Optimum. Die Swapzahl folgt der Tabelle unter Exploratory Swaps. Kleine Pools dürfen nicht vollständig in jedem Block eingewechselt werden, wenn dadurch die Vergleichsvariation entfällt.
