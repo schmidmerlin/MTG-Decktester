@@ -40,14 +40,14 @@ Fierce Guardianship,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All
 Flare of Fortitude,maindeck,new,active,,
 Flawless Maneuver,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Flooded Strand,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
-Flusterstorm,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Only 13 played observations in the restricted run; its narrow instant/sorcery targeting loses to broader counters in this pool. | B4 2026-12-27
+Flusterstorm,testboard,new,active,projects/aragorn/results/2026-12-27-b4-top50-drawn/top50_audit.csv,Restored by Top 50 Drawn WR override. Previous exclusion retained in audit.
 Forest,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Forth Eorlingas!,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Fyndhorn Elves,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Gaea's Cradle,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 "Galadriel, Light of Valinor",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Gemstone Caverns,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
-Generous Gift,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Broad destruction costs three mana and gives a 3/3. Cheaper or more efficient answers compete for this slot. | B4 2026-12-27
+Generous Gift,testboard,new,active,projects/aragorn/results/2026-12-27-b4-top50-drawn/top50_audit.csv,Restored by Top 50 Drawn WR override. Previous exclusion retained in audit.
 Get Lost,testboard,new,active,,
 Grand Abolisher,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Green Sun's Zenith,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
@@ -138,7 +138,7 @@ Gamble,testboard,new,active,,
 Jeska's Will,testboard,new,active,,
 Crop Rotation,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 27.88% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Cradle access is valuable, but sacrificing a land makes it a narrow utility choice. | B4 2026-12-27"
 Natural Order,testboard,new,active,,
-Seedborn Muse,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Four mana needs useful activations on opposing turns; the deck has limited repeatable instant-speed mana sinks. | B4 2026-12-27
+Seedborn Muse,testboard,new,active,projects/aragorn/results/2026-12-27-b4-top50-drawn/top50_audit.csv,Restored by Top 50 Drawn WR override. Previous exclusion retained in audit.
 Survival of the Fittest,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,"# OUT | Repeatable tutoring is useful, but newer 25/24/2 and creature-discard costs compete poorly with immediate creature access in this pool. | B4 2026-12-27"
 Sylvan Primordial,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Newer 20/35/9 and seven mana make it a poor fit for the proactive Human plan. | B4 2026-12-27
 Worldly Tutor,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Top-deck delay and weak early contribution compete with tutors that put creatures into hand or play. | B4 2026-12-27
@@ -183,6 +183,6 @@ Finale of Devastation,testboard,new,active,,
 Eldritch Evolution,testboard,new,active,,
 Neoform,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 26.42% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 26/29/15 is mixed; the exact mana-value requirement restricts targets. | B4 2026-12-27"
 Reconnaissance,testboard,new,active,,
-Nature's Will,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Four-mana combat-dependent mana recovery competes with reliable ramp. The promising drawn rate does not show whether the trigger mattered. | B4 2026-12-27
+Nature's Will,testboard,new,active,projects/aragorn/results/2026-12-27-b4-top50-drawn/top50_audit.csv,Restored by Top 50 Drawn WR override. Previous exclusion retained in audit.
 Chord of Calling,testboard,new,active,,
 Silence,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Newer 23/22/11 and a narrow one-turn effect lose to broader protection for this slot. | B4 2026-12-27
