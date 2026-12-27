@@ -1,0 +1,1276 @@
+[
+  {
+    "card": "Aragorn, the Uniter",
+    "origin": "Commander",
+    "assessment": "",
+    "assessment_status": "Carried",
+    "reason": "Commander"
+  },
+  {
+    "card": "Adeline, Resplendent Cathar",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Adeline creates Humans without extra mana and scales with attacks."
+  },
+  {
+    "card": "Arcane Denial",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 26, N=1006). Previous assessment: Uncertain. Newer 35/28/21 supports a useful counter, but the opponent also draws a card."
+  },
+  {
+    "card": "Arcane Signet",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Restored",
+    "reason": "Newer 30/30/19 and reliable four-colour fixing support the slot."
+  },
+  {
+    "card": "Archivist of Oghma",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Newer 33/35/25 supports the cheap Human draw engine; its search trigger remains pod-dependent."
+  },
+  {
+    "card": "Arid Mesa",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Fetches several relevant duals and fixes early colours."
+  },
+  {
+    "card": "Aura Shards",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Repeated permanent removal rewards the creature and token plan."
+  },
+  {
+    "card": "Avacyn's Pilgrim",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "One-mana Human ramp provides white immediately."
+  },
+  {
+    "card": "Beast Whisperer",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Repeated draw on creature casts fits the high creature density."
+  },
+  {
+    "card": "Beregond of the Guard",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "The newer 36/46/23 profile supports the repeatable Human combat trigger; retain despite the four-mana cost."
+  },
+  {
+    "card": "Birds of Paradise",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "One-mana flexible fixing helps cast the four-colour commander."
+  },
+  {
+    "card": "Bloodstained Mire",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Fetches relevant Mountain duals and fixes colours."
+  },
+  {
+    "card": "Bloom Tender",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Two-mana creature ramp scales with the deck's colours."
+  },
+  {
+    "card": "Boromir, Warden of the Tower",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Human protection and free-spell disruption cover important B4 turns."
+  },
+  {
+    "card": "Boseiju, Who Endures",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Green land doubles as efficient artifact and enchantment interaction."
+  },
+  {
+    "card": "Bountiful Promenade",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Restored",
+    "reason": "Reliable untapped fixing in this four-player setting remains valuable."
+  },
+  {
+    "card": "Breeding Pool",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Restored",
+    "reason": "Fetchability and green-blue access matter; newer 26/24/19 alone cannot establish the best dual."
+  },
+  {
+    "card": "Captain Sisay",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 20, N=1357). Previous assessment: Uncertain. Powerful legendary tutor, but four mana and a tap delay restrict access."
+  },
+  {
+    "card": "Chulane, Teller of Tales",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Repeated creature-cast draw and land development fit this deck."
+  },
+  {
+    "card": "City of Brass",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Unconditional four-colour mana at a life cost."
+  },
+  {
+    "card": "Command Tower",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Reliable untapped four-colour mana with no opponent dependency."
+  },
+  {
+    "card": "Containment Priest",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Restored",
+    "reason": "Newer 30/30/17 does not resolve the trade-off between opposing graveyard hate and our own tutor lines."
+  },
+  {
+    "card": "Delighted Halfling",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Newer 33/33/23 supports early ramp and uncounterable legendary spells."
+  },
+  {
+    "card": "Dennick, Pious Apprentice",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Newer 32/35/21 supports a low-cost Human, but graveyard disruption depends on the pod."
+  },
+  {
+    "card": "Drannith Magistrate",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Cheap Human stax stops casting from non-hand zones."
+  },
+  {
+    "card": "Eladamri's Call",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Instant creature access finds ramp, interaction or finishers."
+  },
+  {
+    "card": "Elvish Mystic",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "One-mana acceleration supports early commander development."
+  },
+  {
+    "card": "Enduring Vitality",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Turns creatures into mana and retains value after creature removal."
+  },
+  {
+    "card": "Erode",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Newer 31/23/19 is mixed; cheap exile is useful but can give opponents a land."
+  },
+  {
+    "card": "Esper Sentinel",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Newer 33/34/27 and a cheap Human draw trigger support the slot."
+  },
+  {
+    "card": "Exotic Orchard",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Newer 31/29/22 is competitive, but colour access depends on opposing lands."
+  },
+  {
+    "card": "Fierce Guardianship",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Free counterplay protects decisive turns with Aragorn in play; newer 35/27/21 supports retention."
+  },
+  {
+    "card": "Flare of Fortitude",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 40, N=954). Previous assessment: Uncertain. Newer 34/23/21 is mixed. Sacrificing a creature pays for broad protection, but is a real cost."
+  },
+  {
+    "card": "Flawless Maneuver",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Free indestructibility with the commander protects a developed board; newer 34/34/21 supports it."
+  },
+  {
+    "card": "Flooded Strand",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Fetches several relevant duals or basics."
+  },
+  {
+    "card": "Forest",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Untapped green enables early mana creatures and is fetchable."
+  },
+  {
+    "card": "Forth Eorlingas!",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Hasty Human tokens and monarch convert mana into pressure and cards."
+  },
+  {
+    "card": "Fyndhorn Elves",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "One-mana creature ramp advances the commander."
+  },
+  {
+    "card": "Gaea's Cradle",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Creature density makes this a high-ceiling green source."
+  },
+  {
+    "card": "Galadriel, Light of Valinor",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Alliance rewards token entries with flexible mana, counters or cards."
+  },
+  {
+    "card": "Gemstone Caverns",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Early acceleration has a unique opening-hand role; colourless late draws do not outweigh that role here."
+  },
+  {
+    "card": "Grand Abolisher",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Human prevents opponents interacting during own turn."
+  },
+  {
+    "card": "Green Sun's Zenith",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Scalable green creature tutor serves multiple game stages."
+  },
+  {
+    "card": "Greymond, Avacyn's Stalwart",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "The newer 37/51/24 profile supports the Human payoff, while chosen abilities improve combat."
+  },
+  {
+    "card": "Hallowed Fountain",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Restored",
+    "reason": "Fetchable white-blue mana is reliable, with life payment when needed."
+  },
+  {
+    "card": "Henneth Annûn",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Reflecting Pool fixes only colours other lands can produce; weak as an opening land."
+  },
+  {
+    "card": "Heronblade Elite",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Human-heavy development supports repeated mana; newer 34/31/21 is competitive."
+  },
+  {
+    "card": "Horn of Gondor",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Repeated Human tokens fit the commander and combat payoffs."
+  },
+  {
+    "card": "Hushwood Verge",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Newer 32/31/23 is solid, but untapped white depends on existing Forests or Plains."
+  },
+  {
+    "card": "Inga and Esika",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 12, N=1302). Previous assessment: Uncertain. Creature ramp and vigilance fit, but five mana is a significant investment."
+  },
+  {
+    "card": "Intruder Alarm",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 43, N=1377). Previous assessment: Uncertain. The newer profile is viable, but untapping opponents is a real cost. Keep until actual combo and mana use are verified."
+  },
+  {
+    "card": "Island",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Unconditional blue basic helps untapped mana and fetch targets."
+  },
+  {
+    "card": "Jetmir, Nexus of Revels",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Converts a wide token board into a decisive combat attack."
+  },
+  {
+    "card": "Kinnan, Bonder Prodigy",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Enhances mana artifacts and dorks and provides a late mana sink."
+  },
+  {
+    "card": "Kutzil, Malamet Exemplar",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Protects own turns and rewards modified creatures with cards."
+  },
+  {
+    "card": "Kyler, Sigardian Emissary",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Human entries scale into a threatening combat board."
+  },
+  {
+    "card": "Lavinia, Azorius Renegade",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "32/34/20 supports a niche, but its tax depends on the opposing spell mix."
+  },
+  {
+    "card": "Llanowar Elves",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "One-mana ramp supports early development."
+  },
+  {
+    "card": "Mana Confluence",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Broad untapped fixing at a life cost."
+  },
+  {
+    "card": "Marsh Flats",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Fetchable land finds useful white duals and basics."
+  },
+  {
+    "card": "Mass Appeal",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Human density makes the newer 33/45/21 profile competitive despite the sorcery restriction."
+  },
+  {
+    "card": "Mentor of the Meek",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Newer 32/34/22 is competitive, but extra mana and small-creature limits remain."
+  },
+  {
+    "card": "Misty Rainforest",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Fetchable land accesses relevant green and blue sources."
+  },
+  {
+    "card": "Mother of Runes",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Cheap Human provides repeatable protection for key creatures."
+  },
+  {
+    "card": "Mountain",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Untapped red is a fetchable basic and avoids nonbasic hate."
+  },
+  {
+    "card": "Noble Hierarch",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "One-mana fixing covers three relevant colours."
+  },
+  {
+    "card": "Otawara, Soaring City",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Blue land has a flexible channel interaction mode."
+  },
+  {
+    "card": "Overwhelming Stampede",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Wide boards become lethal through a scalable combat finisher."
+  },
+  {
+    "card": "Paladin Danse, Steel Maverick",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Newer 33/41/20 and sacrifice protection support the Human slot."
+  },
+  {
+    "card": "Path to Exile",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Restored",
+    "reason": "Newer 31/23/18 keeps efficient exile relevant, but the opposing land matters."
+  },
+  {
+    "card": "Paths of the Dead",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Human-only fixing is useful but the land's colour restrictions make replacement uncertain."
+  },
+  {
+    "card": "Plains",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Untapped white basic supplies fetchable mana."
+  },
+  {
+    "card": "Plaza of Heroes",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Restored",
+    "reason": "Fixing for legends and protection for Aragorn justify the land slot."
+  },
+  {
+    "card": "Professional Face-Breaker",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Combat connects convert into treasure or cards on a Human."
+  },
+  {
+    "card": "Ranger-Captain of Eos",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Tutors cheap utility creatures and can protect a critical turn."
+  },
+  {
+    "card": "Recruiter of the Guard",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Human tutor finds key low-toughness creatures."
+  },
+  {
+    "card": "Rejuvenating Springs",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Usually untapped green-blue mana in a four-player pod."
+  },
+  {
+    "card": "Roaming Throne",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Doubles relevant triggered abilities, especially Human triggers."
+  },
+  {
+    "card": "Sacred Foundry",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Restored",
+    "reason": "Fetchable red-white mana supports several colour requirements."
+  },
+  {
+    "card": "Samut, Hazoret's Champion",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Haste helps tap creatures immediately and improves combat sequencing."
+  },
+  {
+    "card": "Scalding Tarn",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Fetches relevant blue and red duals."
+  },
+  {
+    "card": "Sea of Clouds",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Usually untapped blue-white mana in a four-player pod."
+  },
+  {
+    "card": "Selvala, Heart of the Wilds",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Powerful creature-based mana with conditional card access."
+  },
+  {
+    "card": "Sink into Stupor",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Flexible interaction on a land-capable card."
+  },
+  {
+    "card": "Sol Ring",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Exceptional early acceleration even without colour fixing."
+  },
+  {
+    "card": "Spectator Seating",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Usually untapped red-white fixing in a four-player pod."
+  },
+  {
+    "card": "Stomping Ground",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Fetchable red-green dual supports early green and red spells."
+  },
+  {
+    "card": "Swan Song",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 28, N=1036). Previous assessment: Uncertain. Newer 35/26/21 supports cheap interaction, though it cannot counter creatures."
+  },
+  {
+    "card": "Swords to Plowshares",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Restored",
+    "reason": "Newer 29/21/17 remains less distinctive than broader interaction; exile is still valuable."
+  },
+  {
+    "card": "Temple Garden",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Restored",
+    "reason": "Fetchability and untapped colours matter more than a single land's conditional rate."
+  },
+  {
+    "card": "Thalia, Guardian of Thraben",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Restored",
+    "reason": "Newer 29/29/17 does not resolve the tension between stax and our own noncreature spells."
+  },
+  {
+    "card": "The One Ring",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Repeated card advantage and protection make a strong stabiliser."
+  },
+  {
+    "card": "The Queen of Dale",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Newer 33/34/24 supports the Human's repeatable filtering and token potential."
+  },
+  {
+    "card": "Torens, Fist of the Angels",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Repeated Human token production follows creature casts."
+  },
+  {
+    "card": "Voice of Victory",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Newer 32/33/20 supports protection of the turn and evasive attack pressure."
+  },
+  {
+    "card": "Welcoming Vampire",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Newer 31/37/16 supports draw, but its mana and power limits compete with cast triggers."
+  },
+  {
+    "card": "Windswept Heath",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Fetchable green-white sources support early development."
+  },
+  {
+    "card": "Witch Enchanter",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Land flexibility and artifact or enchantment removal on a Human."
+  },
+  {
+    "card": "Wooded Foothills",
+    "origin": "Main",
+    "assessment": "Strong",
+    "assessment_status": "Carried",
+    "reason": "Fetchable red-green sources improve early fixing."
+  },
+  {
+    "card": "Yavimaya, Cradle of Growth",
+    "origin": "Main",
+    "assessment": "Uncertain",
+    "assessment_status": "Restored",
+    "reason": "Green access helps other lands, but the slot does not directly fix all four colours."
+  },
+  {
+    "card": "Aragorn and Arwen, Wed",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Newer 31/51/28 is promising when played, but six mana and a developed board remain costs."
+  },
+  {
+    "card": "Skullclamp",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Equipment needs small creatures and equip mana; fragile mana creatures are not reliable draw fuel alone."
+  },
+  {
+    "card": "Lightning Greaves",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: t4."
+  },
+  {
+    "card": "Éowyn, Shieldmaiden",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, played, t4."
+  },
+  {
+    "card": "King T'Challa",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Human and draw triggers are appealing but compare activation conditions and cost."
+  },
+  {
+    "card": "March of Otherworldly Light",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Flexible exile can require high mana or card disadvantage; cheaper removal competes."
+  },
+  {
+    "card": "Generous Gift",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 33, N=100). Previous assessment: Weak. Broad destruction costs three mana and gives a 3/3. Cheaper or more efficient answers compete for this slot."
+  },
+  {
+    "card": "Beast Within",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 32, N=100). Previous assessment: Uncertain. Broad removal, but Played is much lower than Drawn and the 3/3 concession matters."
+  },
+  {
+    "card": "Chaos Warp",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, t4."
+  },
+  {
+    "card": "Resculpt",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Exiles limited types and grants a 4/4; other removal covers more at better tempo."
+  },
+  {
+    "card": "Dovin's Veto",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Cheap uncounterable noncreature interaction is useful but misses creature spells."
+  },
+  {
+    "card": "Flusterstorm",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 34, N=103). Previous assessment: Weak. Only 13 played observations in the restricted run; its narrow instant/sorcery targeting loses to broader counters in this pool."
+  },
+  {
+    "card": "An Offer You Can't Refuse",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, t4."
+  },
+  {
+    "card": "Teferi's Protection",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Confirmation pending",
+    "reason": "Confirmation requested. Phasing protects broadly; Played is high but N=27 and T4 is middling."
+  },
+  {
+    "card": "Heroic Intervention",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, played, t4."
+  },
+  {
+    "card": "Veil of Summer",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "The effect is excellent against blue and black, but only 11 played observations and the colour restriction leave broader protection preferable for this pool."
+  },
+  {
+    "card": "Tamiyo's Safekeeping",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 28.43% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Single-target protection is narrower than available board protection; hexproof cannot stop a wipe."
+  },
+  {
+    "card": "Boros Charm",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 28.00% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Two colours must stay open and the double-strike mode rarely solves removal. Broader protection is available."
+  },
+  {
+    "card": "Get Lost",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Reviewed",
+    "reason": "Efficient removal, but Played lags Drawn and T4; the opponent receives two Maps."
+  },
+  {
+    "card": "Enlightened Tutor",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Cheap artifact/enchantment access delays the draw and needs valuable targets."
+  },
+  {
+    "card": "Farewell",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Six-mana symmetric exile removes own board and conflicts with proactive development."
+  },
+  {
+    "card": "Smothering Tithe",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Mana production is relevant, but the three-mana investment and opponent choice compete with faster ramp."
+  },
+  {
+    "card": "Cyclonic Rift",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Confirmation pending",
+    "reason": "Confirmation requested. Flexible bounce and overload are valuable; low T4 may reflect its late role."
+  },
+  {
+    "card": "Displacer Kitten",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Newer 33/39/18 supports blink potential; actual ETB targets and noncreature casts need verification."
+  },
+  {
+    "card": "Force of Will",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, t4."
+  },
+  {
+    "card": "Mana Drain",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 44, N=101). Previous assessment: Uncertain. Newer 34/21/29 is mixed. Double blue and situational mana return compete with cheaper counters."
+  },
+  {
+    "card": "Mystical Tutor",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Top-deck access costs a draw step; broader creature tutors and direct access to interaction are more attractive for this creature deck."
+  },
+  {
+    "card": "Narset, Parter of Veils",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, played."
+  },
+  {
+    "card": "Rhystic Study",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "User override",
+    "reason": "User confirmed Uncertain after Swap Signal Review. Previous tag Strong. Explicit user override takes precedence."
+  },
+  {
+    "card": "Gamble",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, played, t4."
+  },
+  {
+    "card": "Jeska's Will",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, played."
+  },
+  {
+    "card": "Crop Rotation",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 27.88% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Cradle access is valuable, but sacrificing a land makes it a narrow utility choice."
+  },
+  {
+    "card": "Natural Order",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, played, t4."
+  },
+  {
+    "card": "Seedborn Muse",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 41, N=103). Previous assessment: Weak. Four mana needs useful activations on opposing turns; the deck has limited repeatable instant-speed mana sinks."
+  },
+  {
+    "card": "Survival of the Fittest",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 24.76% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Repeatable tutoring is useful, but newer 25/24/2 and creature-discard costs compete poorly with immediate creature access in this pool."
+  },
+  {
+    "card": "Sylvan Primordial",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 20.00% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 20/35/9 and seven mana make it a poor fit for the proactive Human plan."
+  },
+  {
+    "card": "Worldly Tutor",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Top-deck delay and weak early contribution compete with tutors that put creatures into hand or play."
+  },
+  {
+    "card": "Grand Arbiter Augustin IV",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 30.69% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Cost reduction and tax are relevant but colour demands and symmetrical own-spell discount need context."
+  },
+  {
+    "card": "Ancient Tomb",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 30.47% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Repeated two-colourless land acceleration can pay for generic costs without spending a card; colour demands remain the trade-off."
+  },
+  {
+    "card": "Chrome Mox",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Confirmation pending",
+    "reason": "Confirmation requested. Free coloured mana is valuable, but observed metrics are mixed and actual mana use is not isolated."
+  },
+  {
+    "card": "Grim Monolith",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 10, N=101). Previous assessment: Uncertain. Newer 38/38/29 is promising for generic mana, but colour requirements and untap cost limit the slot."
+  },
+  {
+    "card": "Mana Vault",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 21.57% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 22/22/15 is weak relative to other acceleration; colourless burst and untap cost make this a lower-priority slot. Actual mana spending remains unmeasured."
+  },
+  {
+    "card": "Mox Amber",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 30.39% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Free mana depends on a suitable legendary permanent already on the battlefield."
+  },
+  {
+    "card": "Mox Diamond",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn."
+  },
+  {
+    "card": "Katilda, Dawnhart Prime",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 22.77% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 23/27/9 and earlier weak results conflict with Human-mana synergy. Check actual taps and sequencing before any exclusion."
+  },
+  {
+    "card": "Faeburrow Elder",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Three-mana mana creature competes with cheaper dorks and Bloom Tender for ramp slots."
+  },
+  {
+    "card": "Hero of Precinct One",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 26.00% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 26/28/17 and dependence on multicolour casts leave this token engine behind stronger Human engines."
+  },
+  {
+    "card": "Imperial Recruiter",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: played."
+  },
+  {
+    "card": "Spellseeker",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, t4."
+  },
+  {
+    "card": "Ragavan, Nimble Pilferer",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 7, N=100). Previous assessment: Uncertain. Newer 39/39/24 is promising, but combat connection and low Human synergy matter; retain for now."
+  },
+  {
+    "card": "Loran of the Third Path",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn."
+  },
+  {
+    "card": "Delney, Streetwise Lookout",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Doubles small-creature triggers and enables attacks, but requires eligible power and triggers."
+  },
+  {
+    "card": "Myrel, Shield of Argive",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: t4."
+  },
+  {
+    "card": "Faramir, Steward of Gondor",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, played, t4."
+  },
+  {
+    "card": "Neheb, Dreadhorde Champion",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 29.70% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Combat damage is required to refresh the hand and make red mana; newer 30/33/11 and the red-heavy cost leave stronger alternatives."
+  },
+  {
+    "card": "Saffi Eriksdotter",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, played, t4."
+  },
+  {
+    "card": "Aven Mindcensor",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 28.16% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 28/38/26 supports a tutor-pod niche. Opponent search implementation is incomplete, so results cannot settle it."
+  },
+  {
+    "card": "Faerie Mastermind",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 28.00% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Flash draw depends on opponents drawing extra cards; its 28/25/19 profile offers little reason to displace the deck’s other draw engines."
+  },
+  {
+    "card": "Rocco, Cabaretti Caterer",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 28.43% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 28/36/16 supports flexible tutoring, but three-colour scaling limits the slot."
+  },
+  {
+    "card": "General Ferrous Rokiric",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 26.73% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Four mana and multicolour-only triggers compete with Human token engines that work with more of the deck."
+  },
+  {
+    "card": "Sigarda, Font of Blessings",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 30.69% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 31/42/20 supports protection and top access; the value depends on Human density and top cards."
+  },
+  {
+    "card": "Aurelia, the Warleader",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 15, N=101). Previous assessment: Uncertain. Newer 37/64/22 looks promising, but played N is only 22. Extra combat needs a hit and heavy red mana."
+  },
+  {
+    "card": "Éowyn, Fearless Knight",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: played, t4."
+  },
+  {
+    "card": "Thalia, Heretic Cathar",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, played, t4."
+  },
+  {
+    "card": "Meddling Mage",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 28.00% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Naming the right spell depends on opponent knowledge; newer 28/30/12 does not resolve that concern."
+  },
+  {
+    "card": "Guardian of Faith",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Three mana must stay open to phase out other creatures; cheaper board protection covers more relevant situations."
+  },
+  {
+    "card": "Dauntless Bodyguard",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: t4."
+  },
+  {
+    "card": "Eternal Witness",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, played."
+  },
+  {
+    "card": "Ledger Shredder",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Filtering without net card advantage and limited Human synergy lose to other value slots."
+  },
+  {
+    "card": "Toski, Bearer of Secrets",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Indestructible combat draw needs player damage and three mana; existing draw engines fit the Human plan better."
+  },
+  {
+    "card": "Ohran Frostfang",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Combat draw and deathtouch are strong but five mana and non-Human status are costly."
+  },
+  {
+    "card": "Hero of Bladehold",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 28.97% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Four-mana combat tokens need an attack and compete with Adeline’s cheaper repeatable token production."
+  },
+  {
+    "card": "Elvish Spirit Guide",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 8, N=100). Previous assessment: Uncertain. Newer 38/—/26 cannot measure mana spent from exile through Played. Check resource use before exclusion."
+  },
+  {
+    "card": "Ruby, Daring Tracker",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Three-mana ramp requires attacking for mana and offers limited synergy versus cheaper dorks."
+  },
+  {
+    "card": "Mystic Remora",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: drawn, played, t4."
+  },
+  {
+    "card": "Finale of Devastation",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Reviewed",
+    "reason": "High relative signal in at least one metric: played."
+  },
+  {
+    "card": "Eldritch Evolution",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Newer 33/37/23 supports direct creature access, but the sacrifice cost competes with other tutors."
+  },
+  {
+    "card": "Neoform",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 26.42% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 26/29/15 is mixed; the exact mana-value requirement restricts targets."
+  },
+  {
+    "card": "Reconnaissance",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Newer 33/—/22 cannot assess activation through Played. Combat sequencing determines its benefit."
+  },
+  {
+    "card": "Nature's Will",
+    "origin": "Testboard",
+    "assessment": "Strong",
+    "assessment_status": "Top 50 override",
+    "reason": "Top 50 Drawn WR override (rank 4, N=100). Previous assessment: Weak. Four-mana combat-dependent mana recovery competes with reliable ramp. The promising drawn rate does not show whether the trigger mattered."
+  },
+  {
+    "card": "Chord of Calling",
+    "origin": "Testboard",
+    "assessment": "Uncertain",
+    "assessment_status": "Carried",
+    "reason": "Instant creature tutor uses convoke but competes with cheaper tutors for mana and board taps."
+  },
+  {
+    "card": "Silence",
+    "origin": "Testboard",
+    "assessment": "Weak",
+    "assessment_status": "OUT",
+    "reason": "Drawn 23.08% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 23/22/11 and a narrow one-turn effect lose to broader protection for this slot."
+  }
+]
