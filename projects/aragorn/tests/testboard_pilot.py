@@ -40,6 +40,8 @@ def can_target(n,x):
 def install():
     import bridge, b3, b4
     H=bridge.Hero
+    if getattr(H,'_testboard_installed',False):return
+    H._testboard_installed=True
     old_priority,old_resolve,old_enter=H.priority,H.resolve,H.enter_cre
     old_combat,old_attacking,old_extra=H.combat,H.attacking,H.extra_actions
     old_draw,old_power,old_tough=H.draw,H.effective_power,H.effective_toughness
@@ -108,13 +110,6 @@ def install():
 
     def combat(g):
         if len(g.board)>200:raise RuntimeError("BoardBudgetExceeded: pilot board exceeds 200")
-        # Éowyn's intervening-if is checked before attackers are declared.
-        for p in list(g.permanents(EOW)):
-            if g.orb:break
-            if any(q is not p and q['human'] and q['turn']==g.turn for q in g.creatures()):
-                for _ in range(2):
-                    q=g.token('knight');q['haste']=True
-                if len(g.humans())>=6:g.draw(source=EOW)
         return old_combat(g)
 
     def extra(g):

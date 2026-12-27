@@ -148,6 +148,24 @@
       "tests": [
         "projects/aragorn/tests/test_mox_sources.py::MoxTests.test_opal_counts_artifact_creatures"
       ]
+    },
+    "Aragorn and Arwen, Wed": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py",
+        "baseline_v06/engine/series.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_arwen.py::ArwenTests.test_enter_and_attack"
+      ]
+    },
+    "Éowyn, Shieldmaiden": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py",
+        "baseline_v06/engine/series.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_eowyn.py::EowynTests.test_combat_trigger_once"
+      ]
     }
   }
 }

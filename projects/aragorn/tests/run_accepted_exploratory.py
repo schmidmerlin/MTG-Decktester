@@ -7,8 +7,6 @@ from collections import Counter
 
 import run_combined_exploratory as base
 import testboard_cards
-import testboard_pilot
-testboard_pilot.install()
 
 ROOT=Path(__file__).resolve().parents[3]
 manifest=json.loads((ROOT/'projects/aragorn/accepted_exploratory_pool.json').read_text())
