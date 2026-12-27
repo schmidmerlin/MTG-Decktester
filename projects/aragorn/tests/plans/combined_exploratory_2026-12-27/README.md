@@ -38,3 +38,16 @@ Complete and test these rules before running the full pool.
 - The Tabernacle at Pendrell Vale — Creature upkeep costs and sacrifice/destruction timing
 - Underworld Breach — Escape permissions, graveyard exile and repeated casting
 - Worldly Tutor — Creature search to top of library
+
+## Pilot development and smoke tests
+
+Additional pilot hooks are in `combined_extended_rules.py`. The smoke test
+`smoke_all_pending.py` injects each of the 56 pool cards into a diagnostic B4
+game, with mana and a synthetic response window where needed. Results are in
+`all_pool_smoke.json`. These games are not measurements of deck performance.
+
+The smoke test checks execution only. It does not establish complete rules
+correctness. In particular, continuous effects under Humility, opponent
+choices and hand sizes, escape and exile permissions, combat damage
+prevention, upkeep timing and stack interactions require targeted validation.
+Do not mark a card ready solely because its smoke game ran.

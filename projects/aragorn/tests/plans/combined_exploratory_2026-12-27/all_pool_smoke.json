@@ -1,0 +1,341 @@
+{
+  "status": "diagnostic_only",
+  "results": [
+    {
+      "card": "Aragorn and Arwen, Wed",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Skullclamp",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Lightning Greaves",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "\u00c9owyn, Shieldmaiden",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "King T'Challa",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "March of Otherworldly Light",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Generous Gift",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Beast Within",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Chaos Warp",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Resculpt",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Dovin's Veto",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Flusterstorm",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "An Offer You Can't Refuse",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Teferi's Protection",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Heroic Intervention",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Veil of Summer",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Tamiyo's Safekeeping",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Boros Charm",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Get Lost",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Ancient Tomb",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Chrome Mox",
+      "outcome": "loss",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Crop Rotation",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Cyclonic Rift",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Displacer Kitten",
+      "outcome": "loss",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Enlightened Tutor",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Farewell",
+      "outcome": "loss",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Field of the Dead",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Force of Will",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Gamble",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Gifts Ungiven",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Glacial Chasm",
+      "outcome": "limit",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Grand Arbiter Augustin IV",
+      "outcome": "loss",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Grim Monolith",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Humility",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Intuition",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Jeska's Will",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Lion's Eye Diamond",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Mana Drain",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Mana Vault",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Mishra's Workshop",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Mox Amber",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Mox Diamond",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Mox Opal",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Mystical Tutor",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Narset, Parter of Veils",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Natural Order",
+      "outcome": "loss",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Rhystic Study",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Seedborn Muse",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Serra's Sanctum",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Smothering Tithe",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Survival of the Fittest",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Sylvan Primordial",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Thassa's Oracle",
+      "outcome": "loss",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "The Tabernacle at Pendrell Vale",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Underworld Breach",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    },
+    {
+      "card": "Worldly Tutor",
+      "outcome": "win",
+      "exercised": true,
+      "error": null
+    }
+  ]
+}

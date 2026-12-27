@@ -18,6 +18,8 @@ from compact_randomswap import compact
 
 import combined_card_rules
 combined_card_rules.install()
+import combined_extended_rules
+combined_extended_rules.install()
 
 engine = gc.engine
 ROOT = Path(__file__).resolve().parents[3]
