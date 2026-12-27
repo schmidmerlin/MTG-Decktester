@@ -119,3 +119,15 @@ composition.csv when available. Assessment columns are populated only when
 present. Missing measurements stay blank. The shared single-bracket builder
 and constrained report packager use this shell. Publish the resulting report
 and its linked public files according to [GitHub Pages](GITHUB_PAGES.md).
+
+## Post-test signal review
+
+For a Swap Signal Review, use the sequence in [SWAP_SIGNAL_REVIEW.md](SWAP_SIGNAL_REVIEW.md).
+The complete table must show current tags, reasons and all available metrics.
+Keep full and restricted cohorts separate. Include the previous tags, user
+overrides and pending confirmations in the linked review data. Publish the
+shared HTML shell and verify the Pages deployment.
+
+The complete [Review Swaps](REVIEW_SWAPS.md) report includes pre-retest
+tags, retest outcomes and all tested swap sets, followed by qualification
+changes, overrides and approved or rejected replacements.
