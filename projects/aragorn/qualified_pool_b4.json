@@ -212,32 +212,6 @@
       "qualification": "Strong"
     },
     {
-      "name": "Mana Drain",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Mana Drain",
-        "color_identity": [
-          "U"
-        ],
-        "mana_cost": "{U}{U}",
-        "cmc": 2,
-        "type_line": "Instant",
-        "oracle_text": "Counter target spell. At the beginning of your next main phase, add an amount of {C} equal to that spell's mana value.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1797246727",
-          "normal": "https://cards.scryfall.io/normal/front/3/c/3c429c40-2389-41e5-8681-4bb274e25eba.jpg?1797246727"
-        },
-        "scryfall_uri": "https://scryfall.com/card/2x2/57/mana-drain?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Counter target spell and delayed mana"
-      },
-      "qualification": "Strong"
-    },
-    {
       "name": "Narset, Parter of Veils",
       "source": "selected_gc",
       "priority": "GC",
@@ -262,32 +236,6 @@
         "pilot_pending_reason": "Loyalty activations and opponent draw restriction"
       },
       "qualification": "Strong"
-    },
-    {
-      "name": "Rhystic Study",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Rhystic Study",
-        "color_identity": [
-          "U"
-        ],
-        "mana_cost": "{2}{U}",
-        "cmc": 3,
-        "type_line": "Enchantment",
-        "oracle_text": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg?1783919146",
-          "normal": "https://cards.scryfall.io/normal/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg?1783919146"
-        },
-        "scryfall_uri": "https://scryfall.com/card/j22/114/rhystic-study?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Opponent spell triggers and mana-payment decisions"
-      },
-      "qualification": "Uncertain"
     },
     {
       "name": "Gamble",
@@ -415,30 +363,6 @@
         "exclusion": null,
         "permanent_fast_mana": true,
         "pilot_ready": true
-      },
-      "qualification": "Strong"
-    },
-    {
-      "name": "Grim Monolith",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Grim Monolith",
-        "color_identity": [],
-        "mana_cost": "{2}",
-        "cmc": 2,
-        "type_line": "Artifact",
-        "oracle_text": "This artifact doesn't untap during your untap step.\n{T}: Add {C}{C}{C}.\n{4}: Untap this artifact.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/9/d/9ddc9fe1-17c8-4e1d-aeb8-c4214e881280.jpg?1783946223",
-          "normal": "https://cards.scryfall.io/normal/front/9/d/9ddc9fe1-17c8-4e1d-aeb8-c4214e881280.jpg?1783946223"
-        },
-        "scryfall_uri": "https://scryfall.com/card/ulg/126/grim-monolith?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": true,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Persistent tapped state and paid untap activation"
       },
       "qualification": "Strong"
     },
@@ -1082,7 +1006,10 @@
     "Thassa's Oracle",
     "The Tabernacle at Pendrell Vale",
     "Underworld Breach",
-    "Mox Diamond"
+    "Mox Diamond",
+    "Grim Monolith",
+    "Mana Drain",
+    "Rhystic Study"
   ],
   "qualification_source": "projects/aragorn/qualification_b4_top50_drawn.json",
   "retention_overrides": {
@@ -1136,7 +1063,10 @@
       "Ruby, Daring Tracker",
       "Neoform",
       "Silence",
-      "Mox Diamond"
+      "Mox Diamond",
+      "Grim Monolith",
+      "Mana Drain",
+      "Rhystic Study"
     ]
   },
   "game_changer_screen_decisions": {
@@ -1145,6 +1075,24 @@
       "previous_qualification": "Strong",
       "reason": "User requested removal: no positive paired deck WR delta in six Game Changer matchups (100 valid pairs each).",
       "evidence": "projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_pairs.json"
+    },
+    "Grim Monolith": {
+      "decision": "OUT",
+      "previous_qualification": "Strong",
+      "reason": "User requested further cuts for poor performance. Land-neutral paired deck WR delta -6.75 pp (N=400); isolated positive pairs exist.",
+      "evidence": "projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json"
+    },
+    "Mana Drain": {
+      "decision": "OUT",
+      "previous_qualification": "Strong",
+      "reason": "User requested further cuts for poor performance. Land-neutral paired deck WR delta -5.25 pp (N=400); isolated positive pairs exist.",
+      "evidence": "projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json"
+    },
+    "Rhystic Study": {
+      "decision": "OUT",
+      "previous_qualification": "Uncertain",
+      "reason": "User requested further cuts for poor performance. Land-neutral paired deck WR delta -5.25 pp (N=400); isolated positive pairs exist.",
+      "evidence": "projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json"
     }
   }
 }

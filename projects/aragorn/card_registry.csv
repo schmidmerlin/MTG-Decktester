@@ -130,10 +130,10 @@ Smothering Tithe,testboard,new,active,,
 Cyclonic Rift,testboard,new,active,,
 Displacer Kitten,testboard,new,active,,
 Force of Will,testboard,new,active,,
-Mana Drain,testboard,new,active,,
+Mana Drain,testboard,new,out,projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json,"# OUT | User requested further cuts for poor performance. Land-neutral paired deck WR delta -5.25 pp (N=400); isolated positive pairs exist."
 Mystical Tutor,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,# OUT | User requested removal after B4 review. Top-deck access costs a draw step; broader creature tutors and direct access to interaction are more attractive for this creature deck.
 "Narset, Parter of Veils",testboard,new,active,,
-Rhystic Study,testboard,new,active,,
+Rhystic Study,testboard,new,out,projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json,"# OUT | User requested further cuts for poor performance. Land-neutral paired deck WR delta -5.25 pp (N=400); isolated positive pairs exist."
 Gamble,testboard,new,active,,
 Jeska's Will,testboard,new,active,,
 Crop Rotation,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 27.88% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Cradle access is valuable, but sacrificing a land makes it a narrow utility choice."
@@ -145,7 +145,7 @@ Worldly Tutor,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.js
 Grand Arbiter Augustin IV,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 30.69% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Cost reduction and tax are relevant but colour demands and symmetrical own-spell discount need context."
 Ancient Tomb,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 30.47% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Repeated two-colourless land acceleration can pay for generic costs without spending a card; colour demands remain the trade-off."
 Chrome Mox,testboard,new,active,,
-Grim Monolith,testboard,new,active,,
+Grim Monolith,testboard,new,out,projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json,"# OUT | User requested further cuts for poor performance. Land-neutral paired deck WR delta -6.75 pp (N=400); isolated positive pairs exist."
 Mana Vault,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 21.57% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 22/22/15 is weak relative to other acceleration; colourless burst and untap cost make this a lower-priority slot. Actual mana spending remains unmeasured."
 Mox Amber,testboard,new,out,projects/aragorn/qualification_b4_top50_drawn.json,"# OUT | User requested removal after B4 review. Drawn 30.39% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Free mana depends on a suitable legendary permanent already on the battlefield."
 Mox Diamond,testboard,new,out,projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_pairs.json,"# OUT | User requested removal: no positive paired deck WR delta in six Game Changer matchups (100 valid pairs each)."

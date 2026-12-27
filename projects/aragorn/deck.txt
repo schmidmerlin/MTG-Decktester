@@ -122,15 +122,12 @@
 1 Cyclonic Rift
 1 Displacer Kitten
 1 Force of Will
-1 Mana Drain
 1 Narset, Parter of Veils
-1 Rhystic Study
 1 Gamble
 1 Jeska's Will
 1 Natural Order
 1 Seedborn Muse
 1 Chrome Mox
-1 Grim Monolith
 1 Imperial Recruiter
 1 Spellseeker
 1 Ragavan, Nimble Pilferer
@@ -190,3 +187,6 @@
 # OUT | 1 Neoform | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
 # OUT | 1 Silence | reason=User requested cut after B4 review | evidence=projects/aragorn/qualification_b4_top50_drawn.json | date=2026-12-27
 # OUT | 1 Mox Diamond | reason=User requested removal: no positive paired deck WR delta in six Game Changer matchups (100 valid pairs each). | evidence=projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_pairs.json | date=2026-12-27
+# OUT | 1 Grim Monolith | reason=User requested further cuts for poor performance. Land-neutral paired deck WR delta -6.75 pp (N=400); isolated positive pairs exist. | evidence=projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json | date=2026-12-27
+# OUT | 1 Mana Drain | reason=User requested further cuts for poor performance. Land-neutral paired deck WR delta -5.25 pp (N=400); isolated positive pairs exist. | evidence=projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json | date=2026-12-27
+# OUT | 1 Rhystic Study | reason=User requested further cuts for poor performance. Land-neutral paired deck WR delta -5.25 pp (N=400); isolated positive pairs exist. | evidence=projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json | date=2026-12-27
