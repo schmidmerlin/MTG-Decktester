@@ -1,0 +1,181 @@
+1 S Adeline creates Humans without extra mana and scales with attacks.
+2 U Efficient broad counter, but the opponent draws; compare with narrower counters.
+3 S Reliable four-colour fixing is important even if its effect is hard to isolate.
+4 U Human draw depends on opposing searches; compare with less pod-dependent draw.
+5 S Fetches several relevant duals and fixes early colours.
+6 S Repeated permanent removal rewards the creature and token plan.
+7 S One-mana Human ramp provides white immediately.
+8 S Repeated draw on creature casts fits the high creature density.
+9 U Human entries grant a temporary team buff and vigilance; four mana needs a follow-up board.
+10 S One-mana flexible fixing helps cast the four-colour commander.
+11 S Fetches relevant Mountain duals and fixes colours.
+12 S Two-mana creature ramp scales with the deck's colours.
+13 S Human protection and free-spell disruption cover important B4 turns.
+14 S Green land doubles as efficient artifact and enchantment interaction.
+15 S Usually untapped two-colour land in a four-player pod.
+16 U Fetchable dual, but check blue-green needs and competing duals before cutting.
+17 U Powerful legendary tutor, but four mana and a tap delay restrict access.
+18 S Repeated creature-cast draw and land development fit this deck.
+19 S Unconditional four-colour mana at a life cost.
+20 S Reliable untapped four-colour mana with no opponent dependency.
+21 U Stops several graveyard and library-entry lines, but can disrupt own tutors.
+22 S Early ramp with protected legendary casts.
+23 U Two-mana Human offers graveyard disruption and later draw, with modest pressure.
+24 S Cheap Human stax stops casting from non-hand zones.
+25 S Instant creature access finds ramp, interaction or finishers.
+26 S One-mana acceleration supports early commander development.
+27 S Turns creatures into mana and retains value after creature removal.
+28 U Cheap exile interaction is useful, but granting an opposing land has a cost.
+29 S Early Human draw taxes opponents' noncreature spells.
+30 U Fixing depends on opposing colours; compare with guaranteed untapped sources.
+31 S Free noncreature interaction protects key turns with commander out.
+32 U Board protection is valuable, but alternative cost sacrifices a creature.
+33 S Free indestructibility with commander protects the established board.
+34 S Fetches several relevant duals or basics.
+35 S Untapped green enables early mana creatures and is fetchable.
+36 S Hasty Human tokens and monarch convert mana into pressure and cards.
+37 S One-mana creature ramp advances the commander.
+38 S Creature density makes this a high-ceiling green source.
+39 S Alliance rewards token entries with flexible mana, counters or cards.
+40 U Opening-hand acceleration is strong but later colourless mana is limited.
+41 S Human prevents opponents interacting during own turn.
+42 S Scalable green creature tutor serves multiple game stages.
+43 U Grants two chosen abilities to Humans and can grow with a developed Human board; four mana competes with finishers.
+44 S Fetchable white-blue dual supports both spells and fixing.
+45 U Reflecting Pool fixes only colours other lands can produce; weak as an opening land.
+46 U Human-triggered ramp fits well but needs setup and survives as a creature.
+47 S Repeated Human tokens fit the commander and combat payoffs.
+48 U Conditional dual has less reliable colour access than unconditional alternatives.
+49 U Creature ramp and vigilance fit, but five mana is a significant investment.
+50 U Untap engine can enable powerful lines but also benefits opponents; check tap decisions.
+51 S Unconditional blue basic helps untapped mana and fetch targets.
+52 S Converts a wide token board into a decisive combat attack.
+53 S Enhances mana artifacts and dorks and provides a late mana sink.
+54 S Protects own turns and rewards modified creatures with cards.
+55 S Human entries scale into a threatening combat board.
+56 U Stax hits important B4 spell lines but depends on opposing game plans.
+57 S One-mana ramp supports early development.
+58 S Broad untapped fixing at a life cost.
+59 S Fetchable land finds useful white duals and basics.
+60 U Human draw is efficient at high density but depends on board survival.
+61 U Draw requires small creatures and spare mana; compare with cast-based draw.
+62 S Fetchable land accesses relevant green and blue sources.
+63 S Cheap Human provides repeatable protection for key creatures.
+64 S Untapped red is a fetchable basic and avoids nonbasic hate.
+65 S One-mana fixing covers three relevant colours.
+66 S Blue land has a flexible channel interaction mode.
+67 S Wide boards become lethal through a scalable combat finisher.
+68 U Protection is useful but requires sacrificing the creature; compare opportunity cost.
+69 U Efficient creature exile remains useful but gives an opponent a basic land.
+70 U Human mana and anti-counter utility depend on the land's conditions.
+71 S Untapped white basic supplies fetchable mana.
+72 U Legendary fixing and protection depend on mana availability and target.
+73 S Combat connects convert into treasure or cards on a Human.
+74 S Tutors cheap utility creatures and can protect a critical turn.
+75 S Human tutor finds key low-toughness creatures.
+76 S Usually untapped green-blue mana in a four-player pod.
+77 S Doubles relevant triggered abilities, especially Human triggers.
+78 S Fetchable red-white dual supplies important colours.
+79 S Haste helps tap creatures immediately and improves combat sequencing.
+80 S Fetches relevant blue and red duals.
+81 S Usually untapped blue-white mana in a four-player pod.
+82 S Powerful creature-based mana with conditional card access.
+83 S Flexible interaction on a land-capable card.
+84 S Exceptional early acceleration even without colour fixing.
+85 S Usually untapped red-white fixing in a four-player pod.
+86 S Fetchable red-green dual supports early green and red spells.
+87 U Cheap counter covers critical spells but cannot stop creature spells.
+88 U Efficient exile, but life granted and target restrictions merit comparison.
+89 U Fetchable green-white dual; check actual colour requirements against alternatives.
+90 U Early Human tax is useful but also taxes own noncreature spells.
+91 S Repeated card advantage and protection make a strong stabiliser.
+92 S Opponents’ first noncreature spells enable filtering and potential Human tokens.
+93 S Repeated Human token production follows creature casts.
+94 S Protects own turns and contributes flying token pressure.
+95 U Draw needs small creatures and additional mana; compare with other engines.
+96 S Fetchable green-white sources support early development.
+97 S Land flexibility and artifact or enchantment removal on a Human.
+98 S Fetchable red-green sources improve early fixing.
+99 U Green fixing is useful but does not directly supply other colours.
+100 U Human token payoff is relevant but six mana competes with finishers.
+101 W Equipment needs small creatures and equip mana; fragile mana creatures are not reliable draw fuel alone.
+102 U Free equip and haste help mana creatures, but shroud can block own targeting.
+103 S Human attacks enable hasty tokens and subsequent card advantage.
+104 U Human and draw triggers are appealing but compare activation conditions and cost.
+105 W Flexible exile can require high mana or card disadvantage; cheaper removal competes.
+106 U Broad permanent removal has a manageable but real token drawback.
+107 U Flexible green removal gives a 3/3; compare against cheaper interaction.
+108 U Broad removal has unpredictable replacement and a small sample of casts.
+109 W Exiles limited types and grants a 4/4; other removal covers more at better tempo.
+110 U Efficient uncounterable noncreature counter, narrow against creature combos.
+111 U Cheap spell-chain interaction is narrow and recorded casts are scarce.
+112 S One-mana broad noncreature counter covers critical turns despite giving treasure.
+113 S Phasing protects permanents and the player from many board-wide effects.
+114 U Cheap board protection covers destruction but not exile or sacrifice.
+115 U Very efficient versus blue or black, limited against other colours.
+116 W Single-permanent protection competes with broader protection and cannot save a board.
+117 U Flexible indestructibility or damage boost, but two specific colours must remain open.
+118 S Two-mana removal covers creatures or enchantments at a map-token cost.
+119 U Cheap artifact/enchantment access delays the draw and needs valuable targets.
+120 W Six-mana symmetric exile removes own board and conflicts with proactive development.
+121 U Repeatable mana can be powerful but costs three mana and gives opponents a tax choice.
+122 S Flexible bounce scales into an asymmetric overloaded reset.
+123 U Blink engine needs worthwhile noncreature spells and ETB targets.
+124 S Free broad counter can stop a decisive spell at the cost of a blue card.
+125 U Counter can generate mana, but double blue and variable targets constrain use.
+126 U Cheap instant/sorcery tutor puts the card on top and costs a draw step.
+127 U Draw selection and opposing draw restriction compete for a protected three-mana slot.
+128 U Strong sustained draw in a spell-heavy pod, but three mana and opponent choice matter.
+129 S Cheap universal tutor can find missing roles despite random discard.
+130 S Burst mana or cards can accelerate a critical turn with a commander in play.
+131 U Land tutor enables Cradle but costs a land and leaves limited flexibility.
+132 S Sacrificing a green creature can find a decisive green threat directly.
+133 U Untaps permanents on opponents' turns but four mana needs useful activations.
+134 U Repeatable creature tutor has strong potential but needs discard fodder and green mana.
+135 W Seven mana and no Human synergy make this slow despite multi-opponent ETB value.
+136 W Top-deck delay and weak early contribution compete with tutors that put creatures into hand or play.
+137 U Human cost reduction and opponent tax help spell-heavy turns but colour cost is high.
+138 U Two colourless mana is strong early, but four-colour fixing is a constraint and life adds up.
+139 S Free coloured mana accelerates early turns at a card cost.
+140 U Three colourless mana is powerful but colour demands and untap cost limit repeat use.
+141 U Burst colourless mana has untap cost; compare actual mana spent on key turns before excluding.
+142 U Free mana needs a legendary permanent of the right colour and is unreliable before one resolves.
+143 S Free four-colour fixing is strong when an opening hand has enough lands.
+144 U Human mana engine fits the deck but early results warrant checking actual tap usage.
+145 U Vigilant mana creature scales with colours, but three mana slows early ramp.
+146 U Human tokens reward multicolour spells, but the slot needs enough multicolour casts.
+147 S Creature tutor finds many important low-power creatures and puts them into hand.
+148 S Human tutor provides cheap access to interaction and utility spells.
+149 U Early treasure and pressure require connecting; limited Human synergy and blockers matter.
+150 S Human removal plus optional card exchange covers two useful roles.
+151 U Doubles small-creature triggers and enables attacks, but requires eligible power and triggers.
+152 S Prevents opponents casting spells on your turn and produces Soldiers when attacking.
+153 S Human creates tokens and monarch access in a deck with legendary permanents.
+154 U Combat damage can refresh hand and mana, but four mana and connecting are required.
+155 S Cheap Human protects a key creature from dying and supports sacrifice lines.
+156 U Flash search disruption depends on opposing searches; check whether pilot models searches.
+157 U Cheap flash draw depends on opponents drawing extra cards.
+158 U Creature tutor places targets on field, but heavy colour cost and mana scaling constrain use.
+159 U Multicolour spells create large tokens, but compare with Human-producing engines.
+160 U Grants other permanents hexproof and enables Human casts from top; needs useful top cards.
+161 U Extra combat can finish games, but six mana, triple red and needing a hit constrain it.
+162 S Hasty Human removes a lower-power opposing creature and adds immediate pressure.
+163 U Human tempo stax slows nonbasic lands and creatures, with matchup-dependent value.
+164 U Human spell denial needs accurate knowledge of opponent threats and naming decisions.
+165 U Flash phasing saves other creatures through wipes, but requires holding three mana.
+166 S One-mana Human protects a key creature and works with the deck's creature synergies.
+167 S Human retrieves any card from graveyard, giving flexible recursion.
+168 W Filtering without net card advantage and limited Human synergy lose to other value slots.
+169 W Indestructible combat draw needs player damage and three mana; existing draw engines fit the Human plan better.
+170 U Combat draw and deathtouch are strong but five mana and non-Human status are costly.
+171 U Human token pressure and battle cry need an attack step and four mana.
+172 U One-shot green mana costs a card; check actual early mana use against persistent ramp.
+173 W Three-mana ramp requires attacking for mana and offers limited synergy versus cheaper dorks.
+174 S One-mana repeatable draw taxes noncreature spells; cumulative upkeep is manageable in short games.
+175 S Flexible creature tutor doubles as a scalable combat finisher.
+176 U Creature tutor provides direct board access but sacrifices a creature and needs suitable targets.
+177 U Cheap tutor to battlefield requires a sacrifice and an exact mana-value match.
+178 U Cheap enchantment can preserve attackers, but value depends on combat sequencing.
+179 U Combat-triggered mana recovery and opposing land taps require dealing damage.
+180 U Instant creature tutor uses convoke but competes with cheaper tutors for mana and board taps.
+181 U One-mana turn protection is useful but narrow and requires choosing the right window.
