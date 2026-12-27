@@ -141,3 +141,5 @@ configuration, selections, measurements and overrides in the repository.
 Optional public exports can be reduced only after checking their consumers
 and removing broken links. Preserve existing report links and historical data.
 See [Review Swaps](REVIEW_SWAPS.md) for the complete workflow.
+
+For every completed test, follow [GitHub Pages](GITHUB_PAGES.md). Include the verified rendered URL in the chat and result summary, or the source link and publication status when deployment is pending.

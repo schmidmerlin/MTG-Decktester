@@ -1,32 +1,59 @@
-# Berichte über GitHub Pages veröffentlichen
+# Publish reports to GitHub Pages
 
-Die Originalberichte bleiben unter `projects/<deck>/results/<run-id>/`. Für die gerenderte Ansicht werden freigegebene Dateien nach `docs/reports/<deck>/<run-id>/` kopiert. GitHub zeigt HTML im normalen Dateibrowser als Quelltext.
+The interactive HTML report is the primary testing output. Store the original
+report and run configuration under `projects/<deck>/results/<run-id>/`.
+Stage only public files under `docs/reports/<deck>/<run-id>/`. GitHub's file
+browser displays HTML source, so share the rendered Pages URL when deployed.
 
-## Einmalige Einrichtung
+## One-time setup
 
-Unter **Settings → Pages → Build and deployment → Source** **GitHub Actions** auswählen. Der Workflow [Publish reports to GitHub Pages](../.github/workflows/publish-reports.yml) erstellt das Pages-Artefakt aus `docs/reports/` und veröffentlicht es. Repository-Administrationsrechte sind für die Einstellung erforderlich.
+In **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**.
+The [Pages workflow](../.github/workflows/publish-reports.yml) requires Pages
+and deployment permissions. Its deployment is restricted to `main`.
 
-## Bei jedem neuen Bericht
+## Every new test report
 
-1. Bericht lokal prüfen. Original und Laufkonfiguration im Ergebnisordner speichern. Nur zur Veröffentlichung bestimmte Dateien kopieren. Keine Rohlogs, Zugangsdaten oder privaten Daten veröffentlichen.
-2. `report.html` und benötigte öffentliche Begleitdateien nach `docs/reports/<deck>/<run-id>/` kopieren. Relative Asset-Pfade erhalten. Bei Bedarf den Index im Workflow ergänzen.
-3. Änderungen auf `main` pushen. Änderungen unter `docs/reports/` starten den Workflow automatisch. Alternativ unter **Actions → Publish reports to GitHub Pages → Run workflow** den Lauf für `main` starten.
-4. Den erfolgreichen Deployment-Lauf unter Actions prüfen. Danach den Pages-Link öffnen und Tabellen, Sortierung sowie verlinkte Dateien kontrollieren. Den geprüften Pages-Link im Chat und in der Ergebnisübersicht angeben. Bei blockiertem Deployment den Grund und vorläufig den Quellenlink nennen.
+1. Check the full report locally, including its sortable table, card inspector
+   and linked files. Keep raw game logs, credentials and private data out of
+   `docs/reports/`.
+2. Stage the report with the [publishing helper](../.github/scripts/report_site.py).
+   List only files intended for public access, including every local file
+   linked by the HTML. The destination must be new.
 
-Beispiel für den Kopiervorgang vom Repository-Stamm aus
+   ```sh
+   deck=aragorn
+   run=2026-12-27-b4-adaptive-02
+   src="projects/$deck/results/$run/report"
+   dst="docs/reports/$deck/$run"
+   python3 .github/scripts/report_site.py stage --source "$src" --dest "$dst" \
+     --files report.html cards.csv sources.csv composition.csv summary.json \
+       run.json selection.json blocks.json analysis.md
+   ```
+
+   Adjust the source and file list to the actual report. The helper rejects
+   missing local links and does not copy unlisted files. For an existing
+   report, update its public files deliberately and rerun the build check.
+3. Commit the original results and staged public files on the working branch.
+   The Pages workflow deploys on a push to `main` affecting reports or the
+   workflow. A feature-branch commit alone does not publish a Pages site.
+   After merging to `main`, or if needed, use **Actions → Publish reports to
+   GitHub Pages → Run workflow** with `main` selected.
+4. Check the Actions run. The deployment job verifies the deployed site
+   fingerprint, index and report links. Open the report and check its table,
+   inspector and downloads. Share the verified Pages URL in the chat and
+   result summary. If deployment is pending or blocked, say so and provide
+   the source link as a fallback.
+
+The standard URL is
+`https://schmidmerlin.github.io/MTG-Decktester/reports/<deck>/<run-id>/report.html`.
+Use the deployment URL for a custom domain. The site index is at the Pages root.
+
+## Local build check
 
 ```sh
-deck=aragorn
-run=2026-12-26-bracket-contrast-500
-src="projects/$deck/results/$run"
-dst="docs/reports/$deck/$run"
-mkdir -p "$dst"
-cp "$src/report.html" "$dst/report.html"
-# Nur vorhandene, freigegebene Begleitdateien kopieren
-cp "$src/cards.csv" "$src/summary.json" "$dst/"
+python3 .github/scripts/report_site.py build --site /tmp/mtg-report-site
 ```
 
-Pages-Link ohne eigene Domain  
-`https://schmidmerlin.github.io/MTG-Decktester/reports/<deck>/<run-id>/report.html`
-
-Bei einer eigenen Domain die in Settings angezeigte Adresse verwenden.
+The build lists missing local links in Actions warnings for historical reports.
+New reports should pass the stricter staging check before publication. This
+local check does not deploy or verify the live site.

@@ -83,12 +83,19 @@ publish approved reports according to [GitHub Pages](GITHUB_PAGES.md).
 [Deck Switch](DECK_SWITCH.md) defines deck onboarding. Shared card mechanics
 belong in the engine, with deck choices supplied by the deck policy.
 
+## Report publication
+
+After each authorised test, follow [GitHub Pages](GITHUB_PAGES.md). Stage the
+interactive report and its public dependencies, check the deployment, and
+share the verified Pages URL in the chat and result summary. Working branches
+do not deploy automatically. If the report is not on main or deployment
+fails, provide the source link and state the publication status.
+
 ## Execution and provenance
 
 The Aragorn adapter for the shared runner is
 `projects/aragorn/tests/run_workflow.py`. It plans by default. Pass
-`--execute --out <new-directory>` to run an authorised test. Use
-`--policy aragorn` for the currently supported policy.
+`--execute --out <new-directory>` to run an authorised test. The currently supported adapter is Aragorn.
 
 From the repository root, examples for planning only
 

@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'docs/reports/**'
+      - '.github/scripts/**'
       - '.github/workflows/publish-reports.yml'
   workflow_dispatch:
 
@@ -19,27 +20,21 @@ concurrency:
 
 jobs:
   build:
+    # Feature branches do not publish reports to the public site.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    outputs:
+      site_sha: ${{ steps.site.outputs.site_sha }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Prepare public report site
+      - name: Test report publishing tools
+        run: python3 -m unittest discover -s .github/scripts -p "test_*.py"
+      - name: Build report site and index
+        id: site
         run: |
-          mkdir -p _site
-          cp -R docs/reports _site/reports
-          python3 - <<'PY'
-          from pathlib import Path
-          from html import escape
-          root = Path('_site')
-          links = []
-          for report in sorted((root / 'reports').glob('*/*/report.html'), reverse=True):
-              href = report.relative_to(root).as_posix()
-              links.append(f'<li><a href="{escape(href, quote=True)}">{escape(href)}</a></li>')
-          (root / 'index.html').write_text(
-              '<!doctype html><html lang="en"><meta charset="utf-8"><title>MTG Decktester Reports</title>'
-              '<h1>MTG Decktester Reports</h1><ul>' + ''.join(links) + '</ul></html>',
-              encoding='utf8')
-          PY
+          python3 .github/scripts/report_site.py build --site _site
+          echo "site_sha=$(cat _site/report-site.sha256)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -50,6 +45,12 @@ jobs:
     runs-on: ubuntu-latest
     needs: build
     steps:
+      - uses: actions/checkout@v4
       - name: Deploy GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify deployed report links
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_SHA: ${{ needs.build.outputs.site_sha }}
+        run: python3 .github/scripts/report_site.py verify --url "$PAGES_URL" --expected-sha "$EXPECTED_SHA"
