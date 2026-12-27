@@ -39,6 +39,7 @@
     },
     "Enlightened Tutor": {
       "rules": [
+        "baseline_v06/engine/top_spell_tutor_rules.py",
         "projects/aragorn/tests/combined_card_rules.py"
       ],
       "tests": [
@@ -47,6 +48,7 @@
     },
     "Mystical Tutor": {
       "rules": [
+        "baseline_v06/engine/top_spell_tutor_rules.py",
         "projects/aragorn/tests/combined_card_rules.py"
       ],
       "tests": [
@@ -55,6 +57,7 @@
     },
     "Worldly Tutor": {
       "rules": [
+        "baseline_v06/engine/top_spell_tutor_rules.py",
         "projects/aragorn/tests/combined_card_rules.py"
       ],
       "tests": [
@@ -178,6 +181,7 @@
     },
     "Natural Order": {
       "rules": [
+        "baseline_v06/engine/top_spell_tutor_rules.py",
         "projects/aragorn/tests/combined_card_rules.py"
       ],
       "tests": [
@@ -186,6 +190,7 @@
     },
     "Crop Rotation": {
       "rules": [
+        "baseline_v06/engine/top_spell_tutor_rules.py",
         "projects/aragorn/tests/combined_card_rules.py"
       ],
       "tests": [
@@ -202,6 +207,7 @@
     },
     "Gamble": {
       "rules": [
+        "baseline_v06/engine/top_spell_tutor_rules.py",
         "projects/aragorn/tests/combined_card_rules.py"
       ],
       "tests": [

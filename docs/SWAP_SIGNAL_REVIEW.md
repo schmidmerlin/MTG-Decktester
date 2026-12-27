@@ -1,3 +1,5 @@
+> Central workflow: [Commander testing workflow](WORKFLOW.md). This document provides detailed methods and historical context.
+
 # Swap Signal Review
 
 Suggested command name `Swap Signal Review`. Use it after a qualification or

@@ -1,3 +1,5 @@
+> Central workflow: [Commander testing workflow](WORKFLOW.md). This document provides detailed methods and historical context.
+
 # Review Swaps
 
 Review Swaps is the post-test review command. It combines the history, the

@@ -1,3 +1,5 @@
+> Central workflow: [Commander testing workflow](WORKFLOW.md). This document provides detailed methods and historical context.
+
 # Swap-Tests
 
 ## Zweck und Umfang

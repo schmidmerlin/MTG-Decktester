@@ -1,3 +1,5 @@
+> Central workflow: [Commander testing workflow](WORKFLOW.md). This document provides detailed methods and historical context.
+
 # Global pool workflow
 
 This applies to every deck and every test type when a card is added to a pool.

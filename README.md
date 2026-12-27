@@ -2,6 +2,7 @@
 
 Import des Commander Lab v0.6 mit B3/B4-Prototypen und Aragorn als Testprojekt. Keine neuen Simulationen beim Import. Die Engine bleibt experimentell; allgemeiner Kern und Aragorn-Pilot sind noch nicht vollständig entkoppelt.
 
+- [Central Commander testing workflow](docs/WORKFLOW.md)
 - [Swap-Testverfahren](docs/SWAP_TESTS.md)
 - [Projektgrundsätze](docs/PRINCIPLES.md)
 - [Anweisung zum Deckwechsel](docs/DECK_SWITCH.md)

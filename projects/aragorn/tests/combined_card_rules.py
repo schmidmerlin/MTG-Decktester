@@ -1,56 +1,13 @@
 """Additional rules for the combined exploratory pilot."""
 import sim
 
-TOP = {"Enlightened Tutor": lambda n: "Artifact" in sim.typ(n) or "Enchantment" in sim.typ(n),
-       "Mystical Tutor": lambda n: "Instant" in sim.typ(n) or "Sorcery" in sim.typ(n),
-       "Worldly Tutor": sim.iscre}
-TUTORS = set(TOP) | {"Gamble", "Natural Order", "Crop Rotation"}
+from top_spell_tutor_rules import TOP, TUTORS, green_creature
+from top_spell_tutor_rules import resolve_tutor as resolve_shared_tutor
+from research_pilot import choose, gamble_candidates, choose_sacrifice
 
 
-def choose(g, names):
-    if not names:
-        return None
-    return max(sorted(names), key=lambda n: (g.priority(n), -sim.mv(n)))
-
-
-def green_creature(p):
-    if p['token']:
-        return p['token'] in ('twotone',)
-    return 'G' in sim.spellcols(p['n'])
-
-
-def resolve_tutor(g, n):
-    if n in TOP:
-        target = choose(g, [x for x in g.lib if TOP[n](x)])
-    elif n == "Gamble":
-        target = choose(g, [x for x in g.lib if not sim.landopt(x) or sum(p['land'] for p in g.board) < 4])
-        if target is None:
-            target = choose(g, g.lib)
-    elif n == "Natural Order":
-        target = choose(g, [x for x in g.lib if sim.iscre(x) and 'G' in sim.spellcols(x)])
-    else:
-        target = choose(g, [x for x in g.lib if sim.land(x) and x not in sim.FETCH])
-    if target is not None:
-        g.lib.remove(target)
-    g.r.shuffle(g.lib)
-    if target is not None:
-        g.logx['tutor'][n]+=1
-        if n in TOP:
-            g.lib.append(target)
-        elif n == "Gamble":
-            g.access(target, "tutor")
-            g.hand.append(target)
-            x = g.r.choice(g.hand)
-            g.hand.remove(x)
-            g.grave.append(x)
-        elif n == "Natural Order":
-            if not g.has("Containment Priest"):
-                if hasattr(g, "origin"): g.origin(target, "direct")
-                g.enter_cre(g.addperm(target))
-        else:
-            g.playland(target)
-            g.board[-1]['ramp'] = n
-    return True
+def resolve_tutor(game, name):
+    return resolve_shared_tutor(game, name, choose, gamble_candidates)
 
 
 def farewell(g):
@@ -139,7 +96,7 @@ def install():
                        p["cre"] and green_creature(p))]
             if not options:
                 raise ValueError("Missing additional cost for " + n)
-            q = min(options, key=lambda p: (p["tap"], g.effective_power(p) if p["cre"] else 0))
+            q = choose_sacrifice(g, options)
             # Mana is produced before sacrificing the permanent.
             g.pay(plan)
             src = []

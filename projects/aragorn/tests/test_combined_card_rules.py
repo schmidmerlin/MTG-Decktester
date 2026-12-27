@@ -26,6 +26,19 @@ class TutorTests(unittest.TestCase):
         self.assertEqual(set(hand + grave), {"Forest", "Sol Ring"})
         self.assertEqual(accesses, [("Sol Ring", "tutor")])
 
+    def test_shared_tutor_accepts_another_decks_choice(self):
+        from top_spell_tutor_rules import resolve_tutor
+        from collections import Counter, defaultdict
+        from random import Random
+        g = SimpleNamespace(lib=["Sol Ring", "Forest"], r=Random(2),
+                            logx=defaultdict(Counter))
+        def choose(game, choices):
+            self.assertEqual(choices, ["Sol Ring"])
+            return choices[0]
+        resolve_tutor(g, "Enlightened Tutor", choose, lambda game: [])
+        self.assertEqual(g.lib[-1], "Sol Ring")
+        self.assertEqual(g.logx["tutor"]["Enlightened Tutor"], 1)
+
     def test_empty_search(self):
         g = SimpleNamespace(lib=[], r=__import__("random").Random(1), board=[])
         self.assertTrue(rules.resolve_tutor(g, "Worldly Tutor"))

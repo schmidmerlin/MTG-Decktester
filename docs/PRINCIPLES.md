@@ -1,5 +1,7 @@
 # Projektgrundsätze
 
+Der zentrale Ablauf steht in [WORKFLOW.md](WORKFLOW.md).
+
 Verbindlicher Stand nach der Projektklärung vom 26.12.2026. Diese Vorgaben ersetzen widersprechende frühere Architekturvorschläge; historische Befunde bleiben historische Befunde.
 
 ## Ziel und Perspektive

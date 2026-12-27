@@ -1,0 +1,77 @@
+# Commander testing workflow
+
+This is the central decision sequence for every deck. Select the deck and
+bracket explicitly. The deck list, candidate pool and user overrides are
+versioned inputs. No step starts a new simulation or changes a deck implicitly.
+
+## 1. Explore
+
+Use a broad legal candidate pool and random multi-card swaps. Record selection,
+seeds, deck hashes, engine and opponent versions, outcomes and coverage.
+Keep Commander separate and preserve deck legality. Apply land protection only
+when selected for the experiment. Validate every card in the selected pool in
+the active pilot before running. Report Drawn, Played and T4 with N, overall
+win rate and rank sum for all cards. Keep incompatible cohorts separate.
+Use the existing selection and reporting tools where possible.
+
+## 2. Review
+
+Choose a review without new samples by default. For a requested signal split,
+ask for the Signal Draw WR reference card and show its measured WR, N and
+cohort before reassessing Uncertain cards in both pools. Keep missing and equal
+values separate. Reassess roles, alternatives, pilot coverage and all three
+metrics together. Strong, Uncertain and Weak are judgments, not causal effects.
+Use a single qualification pass. Check strategically important mixed signals
+within it. Apply Top 50 Drawn WR Override only when requested or enabled for
+this review, using the documented same-cohort ranking and N floor in
+[Review Swaps](REVIEW_SWAPS.md). Preserve prior tags and reasons.
+
+## 3. User Overrides
+
+Ask about a small set of consequential borderline choices. Apply explicit user
+choices after automated screening and retain the original judgment. A tag
+change does not approve a deck change. Preserve excluded cards with reasons
+and evidence in the registry.
+
+## 4. Extend when useful
+
+Use existing evidence first. If uncertainty can change a decision, select
+only the relevant middle group for a new targeted sample. Record the design,
+coverage target and budget before running. A Sample Extension adds new seeds
+to an explicitly named compatible cohort under identical conditions. A
+changed pool or design is a new cohort. Neither operation is automatic.
+
+## 5. Test concrete swaps
+
+Select promising individual replacements. Compare against the unchanged deck
+with matched seeds, seats and opponents, up to 300 games per variant unless
+an explicit compatible extension is authorised. Report deck win-rate changes,
+uncertainty and limits. Test combined accepted candidates together when
+interactions could matter. Multi-card exploration cannot prove a single swap.
+
+## 6. Decide on deck changes
+
+Present proposed changes and evidence. Ask for approval when changing the
+active list. If there are no proposed changes, finish with the review and
+next-step recommendation. Never require a separate approval for routine
+implementation or validation within an authorised test.
+
+## Independent comparisons
+
+[Bracket Contrast](BRACKET_CONTRAST.md) is the preferred optional comparison
+for relative performance across brackets and situational cards. Use the same
+deck and pilot, separate bracket cohorts and report sample sizes. A large
+standardised difference is a signal for review. Targeted
+[stress tests](STRESS_TESTS.md) remain available for a specific unresolved
+mechanic or pressure question and are off by default.
+
+## Implementation and outputs
+
+[Swap Tests](SWAP_TESTS.md) retains selection and sampling details.
+[Review Swaps](REVIEW_SWAPS.md) and [Swap Signal Review](SWAP_SIGNAL_REVIEW.md)
+retain detailed review rules and historical context. They are not additional
+mandatory stages. [Reporting](REPORTING.md) defines the full combined table,
+HTML and machine-readable outputs. Keep source data needed by tools and
+publish approved reports according to [GitHub Pages](GITHUB_PAGES.md).
+[Deck Switch](DECK_SWITCH.md) defines deck onboarding. Shared card mechanics
+belong in the engine, with deck choices supplied by the deck policy.
