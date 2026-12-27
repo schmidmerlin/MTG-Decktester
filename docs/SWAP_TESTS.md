@@ -160,4 +160,22 @@ Stichprobengrösse, Kartenabdeckung und die Abweichung der Testbedingungen.
 
 Beim blockweisen Verfahren wird das Originaldeck nach jedem Block wiederhergestellt. Die Blockgrenze bezieht sich auf den Durchschnitt natürlicher Drawn-Beobachtungen der eingewechselten Karten. Einzelne Karten können darunter liegen. Gesamtziele bleiben Drawn N ≥ 100 und T4 N ≥ 40. Ein Block endet spätestens nach 300 Partien, ein Lauf am dokumentierten Gesamtlimit. Bei fehlender Abdeckung diese ausweisen und bei Bedarf ausdrücklich erweitern. Keine Auswahl nach bisheriger Winrate.
 
-Der Aragorn-Pilot vom 27.12.2026 vergleicht die Grenzen 2, 4, 8 und 16 bei gleichem Budget. Vier ist ein vorläufiger Startwert für weitere Validierung. Die Pilotdaten belegen kein statistisches Optimum. Die Swapzahl folgt der Tabelle unter Exploratory Swaps. Kleine Pools dürfen nicht vollständig in jedem Block eingewechselt werden, wenn dadurch die Vergleichsvariation entfällt.
+Der Aragorn-Pilot vom 27.12.2026 vergleicht die Grenzen 2, 4, 8 und 16 bei gleichem Budget. Der Pilot allein belegt kein Optimum. Die Pilotdaten belegen kein statistisches Optimum. Die Swapzahl folgt der Tabelle unter Exploratory Swaps. Kleine Pools dürfen nicht vollständig in jedem Block eingewechselt werden, wenn dadurch die Vergleichsvariation entfällt.
+
+## Bevorzugte Blockgrenze
+
+Auf Nutzerentscheidung beträgt der bevorzugte Startwert für blockweise
+Exploratory Swaps durchschnittlich zwei natürliche Drawn-Beobachtungen je
+eingewechselter Karte. Nach jedem Block das Originaldeck wiederherstellen.
+Die Gesamtbeobachtungen bleiben erhalten. Die Swapzahl folgt der Tabelle oben,
+bei sehr kleinen Pools höchstens ungefähr der Hälfte des Testboards
+(mindestens eine Karte). Für landgeschützte Hochtests gilt die dokumentierte
+Landregel. Unterrepräsentierte Karten zufällig bevorzugen und übrige Plätze
+zufällig auffüllen. Die Auswahl darf keine Winrates verwenden.
+
+Der Lauf endet, wenn alle Testboard-Karten Drawn N ≥ 100 und T4 N ≥ 40
+erreichen, oder am dokumentierten Spielelimit. Einzelne Blöcke sind auf 300
+Partien begrenzt. Unterdeckung offen ausweisen. Die Durchschnittsgrenze kann
+durch parallele Partien überschritten werden. Aragorn verwendet
+`projects/aragorn/tests/run_block_exploratory.py`. Frühere Läufe bleiben
+getrennt.

@@ -14,3 +14,5 @@ Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](../../../docs/GITHUB_PAGES.m
 - [Rotating B4 exploratory report](../../../docs/reports/aragorn/2026-12-27-b4-rotating-exploratory/report.html) · [Method comparison](2026-12-27-b4-rotating-exploratory/analysis.md)
 
 - [B4 block threshold pilot](../../../docs/reports/aragorn/2026-12-27-b4-block-threshold-pilot/report.html)
+
+- [Full B4 block-2 report](../../../docs/reports/aragorn/2026-12-27-b4-block2-full/report.html) · [Analysis](./2026-12-27-b4-block2-full/analysis.md)
