@@ -35,6 +35,8 @@ import finale_rules
 finale_rules.install(choose)
 import combat_triggers
 combat_triggers.install()
+import counter_policy
+counter_policy.install()
 
 def validate():
     import sys

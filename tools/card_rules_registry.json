@@ -263,6 +263,70 @@
       "tests": [
         "projects/aragorn/tests/test_engine_permanents.py::PermanentTests.test_survival_discards_and_searches"
       ]
+    },
+    "Heroic Intervention": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_protection.py::ProtectionTests.test_heroic"
+      ]
+    },
+    "Boros Charm": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_protection.py::ProtectionTests.test_boros"
+      ]
+    },
+    "Tamiyo's Safekeeping": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_protection.py::ProtectionTests.test_tamiyo"
+      ]
+    },
+    "Veil of Summer": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_protection.py::ProtectionTests.test_veil"
+      ]
+    },
+    "Teferi's Protection": {
+      "rules": [
+        "projects/aragorn/tests/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_protection.py::ProtectionTests.test_teferi"
+      ]
+    },
+    "Dovin's Veto": {
+      "rules": [
+        "projects/aragorn/tests/counter_policy.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_counter_policy.py::CounterTests.test_each_counter_on_spell"
+      ]
+    },
+    "Flusterstorm": {
+      "rules": [
+        "projects/aragorn/tests/counter_policy.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_counter_policy.py::CounterTests.test_each_counter_on_spell"
+      ]
+    },
+    "An Offer You Can't Refuse": {
+      "rules": [
+        "projects/aragorn/tests/counter_policy.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_counter_policy.py::CounterTests.test_offer_compensation"
+      ]
     }
   }
 }

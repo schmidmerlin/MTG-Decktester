@@ -169,7 +169,7 @@ def install():
         try:
             g.held=set();g.lock=set();g.reacting=True
             ids={p['id'] for p in ps}
-            for n in (VETO,FLUSTER,OFFER,TP):
+            for n in (TP,):
                 if n in g.hand and g.payment(n):opts[n]=ids
             for n in (HI,BOROS):
                 if des and n in g.hand and g.payment(n):opts[n]=ids
