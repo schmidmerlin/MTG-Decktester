@@ -50,8 +50,11 @@ def main():
     stats={b:{n:defaultdict(Counter) for n in names} for b in ('B3','B4')}
     outcomes=defaultdict(Counter);source=defaultdict(Counter);ordinal=defaultdict(Counter)
     distributions=defaultdict(Counter);limits=defaultdict(Counter)
+    # Registered acceleration includes conditional and one-shot mana sources.
+    extra_ramp={'Smothering Tithe',"Jeska's Will",'Ragavan, Nimble Pilferer',
+                'Elvish Spirit Guide','Ruby, Daring Tracker'}
     sizes={v:dict(Lands=sum(bool(common.landopt(n)) for n in d if n!=cmd),
-                  Ramp=sum(n in common.ACCEL and not common.landopt(n) for n in d if n!=cmd),
+                  Ramp=sum((n in common.ACCEL or n in extra_ramp) and not common.landopt(n) for n in d if n!=cmd),
                   Creatures=sum(common.iscre(n) for n in d if n!=cmd))
            for v,d in decks.items()}
     for line in (a.run/'games.jsonl').open():
@@ -82,7 +85,8 @@ def main():
                 if acc.get('ordinal') is not None:
                     ordinal[(b,n,orig)][str(acc['ordinal'])]+=1
     rows=[]
-    for b in ('B3','B4'):
+    brackets=sorted({b for b,_ in outcomes})
+    for b in brackets:
         ranks={}
         for m in ('drawn','played','t4'):
             eligible=[n for n in names if stats[b][n][m]['n']>=20]
@@ -152,7 +156,7 @@ def main():
     from card_inspect import attach
     from single_bracket_view import inspect_data
     inspect = {}
-    for b in ('B3','B4'):
+    for b in brackets:
         part = inspect_data([r for r in rows if r['bracket']==b], sources, summary, b)
         for n, rec in part.items():
             inspect.setdefault(n, {'brackets': {}})['brackets'].update(rec['brackets'])

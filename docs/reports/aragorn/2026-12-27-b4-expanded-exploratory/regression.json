@@ -1,0 +1,1647 @@
+{
+  "reference_wr": 0.18003782965636278,
+  "penalty": 4,
+  "threshold_pp": 0.4617638958130721,
+  "bootstrap": 60,
+  "bootstrap_unit": "variant",
+  "excluded": {
+    "limit": 16
+  },
+  "valid": 23984,
+  "cards": [
+    {
+      "card": "Adeline, Resplendent Cathar",
+      "variant_changes": 18,
+      "effect_pp": 1.3712676871099254,
+      "relative_effect": 0.07616553086244465,
+      "lo_pp": -0.16635334818618408,
+      "hi_pp": 2.5175508492376832,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "An Offer You Can't Refuse",
+      "variant_changes": 15,
+      "effect_pp": 3.2679281075394666,
+      "relative_effect": 0.18151341380736163,
+      "lo_pp": -0.43765809656462107,
+      "hi_pp": 2.4300736532038103,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Ancient Tomb",
+      "variant_changes": 37,
+      "effect_pp": 1.0847879441810981,
+      "relative_effect": 0.060253333771664926,
+      "lo_pp": -0.5638102654003874,
+      "hi_pp": 2.020704118550655,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Aragorn and Arwen, Wed",
+      "variant_changes": 6,
+      "effect_pp": 3.1711580524694916,
+      "relative_effect": 0.1761384292691299,
+      "lo_pp": -0.43396366223006555,
+      "hi_pp": 2.5651185068977647,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Arcane Denial",
+      "variant_changes": 13,
+      "effect_pp": -0.7433229500952321,
+      "relative_effect": -0.04128704236848492,
+      "lo_pp": -0.8044220417461626,
+      "hi_pp": 1.2053029821052037,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Arcane Signet",
+      "variant_changes": 15,
+      "effect_pp": -1.0829820236765513,
+      "relative_effect": -0.060153025935917634,
+      "lo_pp": -1.5630290854297781,
+      "hi_pp": 0.13765369524860635,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Archivist of Oghma",
+      "variant_changes": 17,
+      "effect_pp": -2.327773862672966,
+      "relative_effect": -0.12929359719098898,
+      "lo_pp": -1.7846594447115676,
+      "hi_pp": -0.09959093613100944,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Arid Mesa",
+      "variant_changes": 1,
+      "effect_pp": -1.570355467916071,
+      "relative_effect": -0.08722363910481479,
+      "lo_pp": -0.7628652337790227,
+      "hi_pp": 0.010168228791299819,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Aura Shards",
+      "variant_changes": 18,
+      "effect_pp": -1.4910473184891526,
+      "relative_effect": -0.08281855659641678,
+      "lo_pp": -2.3322850120796583,
+      "hi_pp": -0.4852747495700197,
+      "tag": "Weak"
+    },
+    {
+      "card": "Aurelia, the Warleader",
+      "variant_changes": 10,
+      "effect_pp": 1.607882558653323,
+      "relative_effect": 0.08930803941162141,
+      "lo_pp": -1.0505205086743465,
+      "hi_pp": 1.4228224529735127,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Avacyn's Pilgrim",
+      "variant_changes": 15,
+      "effect_pp": -2.1318518806864972,
+      "relative_effect": -0.11841132970529311,
+      "lo_pp": -2.1276272501258866,
+      "hi_pp": 0.047319212170656266,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Aven Mindcensor",
+      "variant_changes": 12,
+      "effect_pp": 0.4751876054804316,
+      "relative_effect": 0.02639376437648796,
+      "lo_pp": -1.079951086250546,
+      "hi_pp": 1.0971326461445994,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Beast Whisperer",
+      "variant_changes": 17,
+      "effect_pp": -0.30048126704276534,
+      "relative_effect": -0.01668989609663104,
+      "lo_pp": -0.9759853057626179,
+      "hi_pp": 1.2066484811829807,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Beast Within",
+      "variant_changes": 13,
+      "effect_pp": -0.7382974741576148,
+      "relative_effect": -0.04100790792506214,
+      "lo_pp": -1.9389944075118932,
+      "hi_pp": 0.04998717137880185,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Beregond of the Guard",
+      "variant_changes": 14,
+      "effect_pp": -1.9752679591237943,
+      "relative_effect": -0.10971405081331947,
+      "lo_pp": -1.8655545226979333,
+      "hi_pp": 0.284875045751678,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Birds of Paradise",
+      "variant_changes": 15,
+      "effect_pp": 0.25918233046804406,
+      "relative_effect": 0.014395992828992881,
+      "lo_pp": -1.0890266661109822,
+      "hi_pp": 1.1213547024984978,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Bloodstained Mire",
+      "variant_changes": 2,
+      "effect_pp": 1.758084949322164,
+      "relative_effect": 0.09765086330344078,
+      "lo_pp": 0.0,
+      "hi_pp": 1.3559198921344884,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Bloom Tender",
+      "variant_changes": 14,
+      "effect_pp": 0.992530285235671,
+      "relative_effect": 0.055128985232165265,
+      "lo_pp": -0.6104502683882367,
+      "hi_pp": 1.784268161166938,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Boromir, Warden of the Tower",
+      "variant_changes": 14,
+      "effect_pp": 1.2247190111182138,
+      "relative_effect": 0.06802564846820405,
+      "lo_pp": -0.5689350593256562,
+      "hi_pp": 1.4775802776538258,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Boros Charm",
+      "variant_changes": 13,
+      "effect_pp": 0.7681907922082065,
+      "relative_effect": 0.042668298861103134,
+      "lo_pp": -0.9799945662092728,
+      "hi_pp": 1.7831945506611038,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Boseiju, Who Endures",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Bountiful Promenade",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Breeding Pool",
+      "variant_changes": 1,
+      "effect_pp": 0.28580380148054696,
+      "relative_effect": 0.015874652678609772,
+      "lo_pp": -0.24941294954374518,
+      "hi_pp": 0.5320377560267935,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Captain Sisay",
+      "variant_changes": 21,
+      "effect_pp": 0.18904537217721562,
+      "relative_effect": 0.010500313880590844,
+      "lo_pp": -0.6272787425897466,
+      "hi_pp": 1.3735023088775546,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Chaos Warp",
+      "variant_changes": 11,
+      "effect_pp": 0.12930196629142576,
+      "relative_effect": 0.007181933182499684,
+      "lo_pp": -1.1301437218874781,
+      "hi_pp": 1.2655952876105903,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Chord of Calling",
+      "variant_changes": 19,
+      "effect_pp": 0.36988216650616357,
+      "relative_effect": 0.020544691480238103,
+      "lo_pp": -0.9085624385538307,
+      "hi_pp": 1.3651204038284994,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Chrome Mox",
+      "variant_changes": 12,
+      "effect_pp": -0.7975833483979677,
+      "relative_effect": -0.04430087553934141,
+      "lo_pp": -1.072630760958828,
+      "hi_pp": 1.0257397441545772,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Chulane, Teller of Tales",
+      "variant_changes": 19,
+      "effect_pp": -1.05523506700555,
+      "relative_effect": -0.05861185224347967,
+      "lo_pp": -1.2693505517671635,
+      "hi_pp": 0.8707862451865335,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "City of Brass",
+      "variant_changes": 1,
+      "effect_pp": 4.387552143703813,
+      "relative_effect": 0.24370167936807,
+      "lo_pp": 0.0,
+      "hi_pp": 2.5755526807565423,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Command Tower",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Containment Priest",
+      "variant_changes": 13,
+      "effect_pp": 0.8445095779144401,
+      "relative_effect": 0.046907340503179296,
+      "lo_pp": -1.2034381184889458,
+      "hi_pp": 1.1913830053005718,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Crop Rotation",
+      "variant_changes": 13,
+      "effect_pp": -0.14451601683616866,
+      "relative_effect": -0.00802698061357469,
+      "lo_pp": -1.047590939544563,
+      "hi_pp": 1.0488594668733802,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Cyclonic Rift",
+      "variant_changes": 13,
+      "effect_pp": 0.013601958341843967,
+      "relative_effect": 0.0007555055716793492,
+      "lo_pp": -1.5104876533407876,
+      "hi_pp": 0.8004830268586541,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Dauntless Bodyguard",
+      "variant_changes": 11,
+      "effect_pp": 0.9622861154696599,
+      "relative_effect": 0.0534491066297772,
+      "lo_pp": -0.6096512817784013,
+      "hi_pp": 1.3310046499057757,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Delighted Halfling",
+      "variant_changes": 21,
+      "effect_pp": 0.6456102939741609,
+      "relative_effect": 0.035859702108519846,
+      "lo_pp": -0.588969277027653,
+      "hi_pp": 1.1660352433951657,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Delney, Streetwise Lookout",
+      "variant_changes": 13,
+      "effect_pp": 4.05143187573832,
+      "relative_effect": 0.22503225480285258,
+      "lo_pp": 0.24637230362747217,
+      "hi_pp": 2.3763925475121654,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Dennick, Pious Apprentice",
+      "variant_changes": 14,
+      "effect_pp": 2.245624716680589,
+      "relative_effect": 0.12473071470405972,
+      "lo_pp": -0.30172852691135205,
+      "hi_pp": 1.3310407101642465,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Displacer Kitten",
+      "variant_changes": 12,
+      "effect_pp": -1.8340120879245636,
+      "relative_effect": -0.10186815134492191,
+      "lo_pp": -1.5917455757218892,
+      "hi_pp": 0.4356313894367027,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Dovin's Veto",
+      "variant_changes": 11,
+      "effect_pp": 2.305145242116197,
+      "relative_effect": 0.12803671575668374,
+      "lo_pp": 0.06767844626156608,
+      "hi_pp": 2.016455749760838,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Drannith Magistrate",
+      "variant_changes": 9,
+      "effect_pp": 0.5773986046118951,
+      "relative_effect": 0.03207096007066807,
+      "lo_pp": -0.8259765482204653,
+      "hi_pp": 1.9665721615372562,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Eladamri's Call",
+      "variant_changes": 10,
+      "effect_pp": -0.48282572561822723,
+      "relative_effect": -0.02681801522156727,
+      "lo_pp": -0.6444126635146834,
+      "hi_pp": 1.3683528951807127,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Eldritch Evolution",
+      "variant_changes": 11,
+      "effect_pp": -0.9689771050400059,
+      "relative_effect": -0.053820750166200464,
+      "lo_pp": -1.773850603655099,
+      "hi_pp": 0.6212119270314893,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Elvish Mystic",
+      "variant_changes": 21,
+      "effect_pp": -1.1640499275985676,
+      "relative_effect": -0.06465585204067296,
+      "lo_pp": -1.2483030551681988,
+      "hi_pp": 0.9486258005188051,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Elvish Spirit Guide",
+      "variant_changes": 9,
+      "effect_pp": 0.007424744030248842,
+      "relative_effect": 0.00041239910769977676,
+      "lo_pp": -0.9006719827280129,
+      "hi_pp": 0.5726471697816725,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Enduring Vitality",
+      "variant_changes": 10,
+      "effect_pp": 1.1492280232578922,
+      "relative_effect": 0.06383258593215756,
+      "lo_pp": -0.4877130192879775,
+      "hi_pp": 1.8266779890837779,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Enlightened Tutor",
+      "variant_changes": 10,
+      "effect_pp": -0.9484613462078351,
+      "relative_effect": -0.05268122527460801,
+      "lo_pp": -1.3453606153578808,
+      "hi_pp": 1.1352359563466712,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Erode",
+      "variant_changes": 17,
+      "effect_pp": 0.07304022987930925,
+      "relative_effect": 0.004056937923475346,
+      "lo_pp": -1.599614169913225,
+      "hi_pp": 0.38911966051897584,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Esper Sentinel",
+      "variant_changes": 19,
+      "effect_pp": 1.1710092900647562,
+      "relative_effect": 0.06504240204960564,
+      "lo_pp": -0.7796469996673038,
+      "hi_pp": 1.41895559210435,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Eternal Witness",
+      "variant_changes": 6,
+      "effect_pp": 1.4613353940454625,
+      "relative_effect": 0.08116824096550737,
+      "lo_pp": -0.1398850675704776,
+      "hi_pp": 1.890388797690726,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Exotic Orchard",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Faeburrow Elder",
+      "variant_changes": 19,
+      "effect_pp": 1.2828807370435125,
+      "relative_effect": 0.07125617652090896,
+      "lo_pp": -0.42841781394336503,
+      "hi_pp": 1.8277532988479013,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Faerie Mastermind",
+      "variant_changes": 13,
+      "effect_pp": -0.11187633855718748,
+      "relative_effect": -0.006214046168559421,
+      "lo_pp": -0.6304576027586966,
+      "hi_pp": 1.502215451276504,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Faramir, Steward of Gondor",
+      "variant_changes": 10,
+      "effect_pp": 0.903892802704459,
+      "relative_effect": 0.05020571534492024,
+      "lo_pp": -0.1526439464036372,
+      "hi_pp": 1.7841806322782814,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Farewell",
+      "variant_changes": 10,
+      "effect_pp": 0.5808697806711643,
+      "relative_effect": 0.03226376266476147,
+      "lo_pp": -1.3595344115296588,
+      "hi_pp": 0.8007378471237059,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Fierce Guardianship",
+      "variant_changes": 18,
+      "effect_pp": -0.03312405303487198,
+      "relative_effect": -0.0018398384993918043,
+      "lo_pp": -1.6183948855784434,
+      "hi_pp": 0.8189299669606643,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Finale of Devastation",
+      "variant_changes": 7,
+      "effect_pp": 0.28024771354642763,
+      "relative_effect": 0.015566045984965209,
+      "lo_pp": -0.6650088592605436,
+      "hi_pp": 1.3136285154377263,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Flare of Fortitude",
+      "variant_changes": 12,
+      "effect_pp": -0.043357222793177774,
+      "relative_effect": -0.002408228474867391,
+      "lo_pp": -1.227770593523924,
+      "hi_pp": 0.8028419938408797,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Flawless Maneuver",
+      "variant_changes": 11,
+      "effect_pp": -1.4160188304077725,
+      "relative_effect": -0.07865118309360426,
+      "lo_pp": -1.4740095823088484,
+      "hi_pp": 0.2797538684730682,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Flooded Strand",
+      "variant_changes": 4,
+      "effect_pp": 1.3828052757803104,
+      "relative_effect": 0.0768063733282979,
+      "lo_pp": -0.6069648987646542,
+      "hi_pp": 1.097157321523623,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Flusterstorm",
+      "variant_changes": 6,
+      "effect_pp": 1.1808417088163852,
+      "relative_effect": 0.06558853275837924,
+      "lo_pp": -0.8449434341286515,
+      "hi_pp": 1.358962831448154,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Force of Will",
+      "variant_changes": 9,
+      "effect_pp": 0.4661831181641235,
+      "relative_effect": 0.025893620193818412,
+      "lo_pp": -0.6281835998419305,
+      "hi_pp": 1.4676534168391666,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Forest",
+      "variant_changes": 1,
+      "effect_pp": -1.0273114838051849,
+      "relative_effect": -0.05706086802790328,
+      "lo_pp": -0.8840260054234712,
+      "hi_pp": 0.018982184772755057,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Forth Eorlingas!",
+      "variant_changes": 8,
+      "effect_pp": 1.9160231134053851,
+      "relative_effect": 0.10642336208242945,
+      "lo_pp": 0.012749630504551177,
+      "hi_pp": 1.8956971615625304,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Fyndhorn Elves",
+      "variant_changes": 17,
+      "effect_pp": 0.25774926860415437,
+      "relative_effect": 0.014316395009655413,
+      "lo_pp": -0.6374243095106256,
+      "hi_pp": 1.7518505548516772,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Gaea's Cradle",
+      "variant_changes": 1,
+      "effect_pp": 0.6391920199801254,
+      "relative_effect": 0.03550320625393828,
+      "lo_pp": -0.8496595871685875,
+      "hi_pp": 0.3417986881918295,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Galadriel, Light of Valinor",
+      "variant_changes": 12,
+      "effect_pp": 0.46028599179657737,
+      "relative_effect": 0.02556607090160566,
+      "lo_pp": -0.4237112275343954,
+      "hi_pp": 1.7120082522429425,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Gamble",
+      "variant_changes": 16,
+      "effect_pp": -1.2514091466078487,
+      "relative_effect": -0.06950812220944934,
+      "lo_pp": -1.374840016481774,
+      "hi_pp": 0.2642116990277848,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Gemstone Caverns",
+      "variant_changes": 3,
+      "effect_pp": 1.246250126367035,
+      "relative_effect": 0.0692215701969828,
+      "lo_pp": -0.5449444335344447,
+      "hi_pp": 0.927978732993239,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "General Ferrous Rokiric",
+      "variant_changes": 15,
+      "effect_pp": 0.04261620343781469,
+      "relative_effect": 0.00236706938309332,
+      "lo_pp": -0.7342658371165407,
+      "hi_pp": 1.1875593413639445,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Generous Gift",
+      "variant_changes": 11,
+      "effect_pp": -1.140710482086435,
+      "relative_effect": -0.06335948862879001,
+      "lo_pp": -1.6766400534496726,
+      "hi_pp": 0.1452392102299371,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Get Lost",
+      "variant_changes": 11,
+      "effect_pp": -1.2943538040083968,
+      "relative_effect": -0.07189343520075324,
+      "lo_pp": -1.5357423549520368,
+      "hi_pp": 0.1759412590696794,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Grand Abolisher",
+      "variant_changes": 20,
+      "effect_pp": -0.6442352020553294,
+      "relative_effect": -0.03578332416498119,
+      "lo_pp": -1.2469611692306646,
+      "hi_pp": 0.9891117584045517,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Grand Arbiter Augustin IV",
+      "variant_changes": 13,
+      "effect_pp": 0.420833498363421,
+      "relative_effect": 0.02337472625429131,
+      "lo_pp": -0.6663594755289914,
+      "hi_pp": 1.7551563330247786,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Green Sun's Zenith",
+      "variant_changes": 8,
+      "effect_pp": -0.884006058965392,
+      "relative_effect": -0.04910112839355425,
+      "lo_pp": -1.2445455682641662,
+      "hi_pp": 0.9420785103027857,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Greymond, Avacyn's Stalwart",
+      "variant_changes": 14,
+      "effect_pp": 0.09076611730824413,
+      "relative_effect": 0.005041502526523948,
+      "lo_pp": -0.3066574592885011,
+      "hi_pp": 1.6729213911073832,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Grim Monolith",
+      "variant_changes": 12,
+      "effect_pp": -0.36844575306924643,
+      "relative_effect": -0.02046490750152325,
+      "lo_pp": -1.5551280730235277,
+      "hi_pp": 1.017569455962237,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Guardian of Faith",
+      "variant_changes": 7,
+      "effect_pp": -0.7450631329432328,
+      "relative_effect": -0.04138369887958162,
+      "lo_pp": -1.0677571043973455,
+      "hi_pp": 1.464878406155559,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Hallowed Fountain",
+      "variant_changes": 2,
+      "effect_pp": -1.1199143150593143,
+      "relative_effect": -0.06220438877745241,
+      "lo_pp": -1.0785483605177593,
+      "hi_pp": 0.06813038093990278,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Henneth Annûn",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Hero of Bladehold",
+      "variant_changes": 9,
+      "effect_pp": -0.09533181588346762,
+      "relative_effect": -0.005295099150296742,
+      "lo_pp": -1.5892589948997042,
+      "hi_pp": 0.33750393108698273,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Hero of Precinct One",
+      "variant_changes": 10,
+      "effect_pp": 1.9061425614995686,
+      "relative_effect": 0.10587455787141027,
+      "lo_pp": 0.14562250401816357,
+      "hi_pp": 2.37114780905486,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Heroic Intervention",
+      "variant_changes": 17,
+      "effect_pp": -0.2453127646603187,
+      "relative_effect": -0.013625623299755713,
+      "lo_pp": -1.2744397930508033,
+      "hi_pp": 0.7767348962778321,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Heronblade Elite",
+      "variant_changes": 13,
+      "effect_pp": 1.9159514549278418,
+      "relative_effect": 0.10641938189239493,
+      "lo_pp": -0.7119158002973723,
+      "hi_pp": 1.8008454650238468,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Horn of Gondor",
+      "variant_changes": 11,
+      "effect_pp": -0.03793439261570164,
+      "relative_effect": -0.0021070234343585903,
+      "lo_pp": -1.3862746275944695,
+      "hi_pp": 1.4009873604609286,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Hushwood Verge",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Imperial Recruiter",
+      "variant_changes": 15,
+      "effect_pp": -1.0893681734015699,
+      "relative_effect": -0.06050773748388552,
+      "lo_pp": -0.015931666545822565,
+      "hi_pp": 1.4122072972664979,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Inga and Esika",
+      "variant_changes": 11,
+      "effect_pp": 2.1466089637211554,
+      "relative_effect": 0.11923099538682376,
+      "lo_pp": 0.14718877886264442,
+      "hi_pp": 1.7686115421344946,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Intruder Alarm",
+      "variant_changes": 6,
+      "effect_pp": -2.6073875736987606,
+      "relative_effect": -0.1448244282146406,
+      "lo_pp": -2.1292594555712228,
+      "hi_pp": -0.54817633291129,
+      "tag": "Weak"
+    },
+    {
+      "card": "Island",
+      "variant_changes": 3,
+      "effect_pp": -1.3734496517181227,
+      "relative_effect": -0.07628672564758297,
+      "lo_pp": -1.8669827250941753,
+      "hi_pp": 0.0,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Jeska's Will",
+      "variant_changes": 10,
+      "effect_pp": 1.7479732136083392,
+      "relative_effect": 0.09708921824622559,
+      "lo_pp": 0.05416874922337584,
+      "hi_pp": 1.9341155284873282,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Jetmir, Nexus of Revels",
+      "variant_changes": 25,
+      "effect_pp": 4.725621629247528,
+      "relative_effect": 0.26247937104481295,
+      "lo_pp": 1.6339195158753776,
+      "hi_pp": 4.261835553830939,
+      "tag": "Strong"
+    },
+    {
+      "card": "Katilda, Dawnhart Prime",
+      "variant_changes": 8,
+      "effect_pp": -2.113340490160537,
+      "relative_effect": -0.11738313521076423,
+      "lo_pp": -1.8705740991462991,
+      "hi_pp": 0.08219772964096758,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "King T'Challa",
+      "variant_changes": 9,
+      "effect_pp": -0.7880326339584937,
+      "relative_effect": -0.04377039178169428,
+      "lo_pp": -1.0669309843184,
+      "hi_pp": 0.9588807711848111,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Kinnan, Bonder Prodigy",
+      "variant_changes": 14,
+      "effect_pp": -0.8960794851752524,
+      "relative_effect": -0.049771733356572576,
+      "lo_pp": -1.4164266200558586,
+      "hi_pp": 0.7977665832819086,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Kutzil, Malamet Exemplar",
+      "variant_changes": 15,
+      "effect_pp": 0.25423446639333547,
+      "relative_effect": 0.014121169249739978,
+      "lo_pp": -1.7837308258668014,
+      "hi_pp": 0.34250538535060326,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Kyler, Sigardian Emissary",
+      "variant_changes": 14,
+      "effect_pp": 0.43201721579239627,
+      "relative_effect": 0.02399591333760161,
+      "lo_pp": -1.1717743356998291,
+      "hi_pp": 1.7064643303283624,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Lavinia, Azorius Renegade",
+      "variant_changes": 17,
+      "effect_pp": 0.7569891133229645,
+      "relative_effect": 0.04204611412878201,
+      "lo_pp": -1.092716778865505,
+      "hi_pp": 0.8522171055444633,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Ledger Shredder",
+      "variant_changes": 15,
+      "effect_pp": -0.879887217666564,
+      "relative_effect": -0.04887235195769688,
+      "lo_pp": -1.7996839706122767,
+      "hi_pp": 0.3761024312071175,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Lightning Greaves",
+      "variant_changes": 9,
+      "effect_pp": -0.9431627805478293,
+      "relative_effect": -0.052386922367817855,
+      "lo_pp": -1.1315965714950094,
+      "hi_pp": 0.679824816352295,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Llanowar Elves",
+      "variant_changes": 9,
+      "effect_pp": -2.1859351440376846,
+      "relative_effect": -0.12141532411326925,
+      "lo_pp": -1.4286893532222869,
+      "hi_pp": 0.9318861562920351,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Loran of the Third Path",
+      "variant_changes": 10,
+      "effect_pp": -0.3801554686020725,
+      "relative_effect": -0.02111531056154549,
+      "lo_pp": -1.1547451897468475,
+      "hi_pp": 0.8228178766812879,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Mana Confluence",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Mana Drain",
+      "variant_changes": 8,
+      "effect_pp": -0.8937131739960663,
+      "relative_effect": -0.049640299247213304,
+      "lo_pp": -1.5029729395801488,
+      "hi_pp": 0.5263022339548595,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Mana Vault",
+      "variant_changes": 13,
+      "effect_pp": -0.5744352228259975,
+      "relative_effect": -0.03190636234187108,
+      "lo_pp": -1.9209204715218033,
+      "hi_pp": 0.9412474789292165,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "March of Otherworldly Light",
+      "variant_changes": 10,
+      "effect_pp": 0.7567452746475328,
+      "relative_effect": 0.04203257038212071,
+      "lo_pp": -0.125530664842531,
+      "hi_pp": 1.5989940185267224,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Marsh Flats",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Mass Appeal",
+      "variant_changes": 16,
+      "effect_pp": -1.0832731573792775,
+      "relative_effect": -0.06016919663200312,
+      "lo_pp": -1.4107640939132267,
+      "hi_pp": 0.5180468646824736,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Meddling Mage",
+      "variant_changes": 14,
+      "effect_pp": -0.6233337077371642,
+      "relative_effect": -0.03462237402699854,
+      "lo_pp": -1.819064740155588,
+      "hi_pp": 0.817184746976699,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Mentor of the Meek",
+      "variant_changes": 15,
+      "effect_pp": -1.2118313318501606,
+      "relative_effect": -0.06730981672924942,
+      "lo_pp": -1.2542242270487296,
+      "hi_pp": 0.8271986767006333,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Misty Rainforest",
+      "variant_changes": 1,
+      "effect_pp": -0.6149272487600999,
+      "relative_effect": -0.034155446659949636,
+      "lo_pp": -0.6357540043964887,
+      "hi_pp": 0.14497474754767017,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Mother of Runes",
+      "variant_changes": 14,
+      "effect_pp": 0.6358681686974482,
+      "relative_effect": 0.035318586649879434,
+      "lo_pp": -0.6732730028734001,
+      "hi_pp": 1.3958523656801154,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Mountain",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Mox Amber",
+      "variant_changes": 13,
+      "effect_pp": -1.0147373954838612,
+      "relative_effect": -0.056362454347549336,
+      "lo_pp": -1.4946373184060822,
+      "hi_pp": 0.7323416790193618,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Mox Diamond",
+      "variant_changes": 10,
+      "effect_pp": -1.0950350089977745,
+      "relative_effect": -0.060822495532625656,
+      "lo_pp": -1.6186852097286166,
+      "hi_pp": 0.5027172658373714,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Myrel, Shield of Argive",
+      "variant_changes": 12,
+      "effect_pp": -0.6680389643636958,
+      "relative_effect": -0.037105477534292546,
+      "lo_pp": -1.7095393052972605,
+      "hi_pp": 0.31812660076609944,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Mystic Remora",
+      "variant_changes": 17,
+      "effect_pp": -1.5656140546142672,
+      "relative_effect": -0.08696028260296994,
+      "lo_pp": -1.4419590386423795,
+      "hi_pp": 0.8494933404587475,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Mystical Tutor",
+      "variant_changes": 11,
+      "effect_pp": -1.2227094472322841,
+      "relative_effect": -0.06791402948847267,
+      "lo_pp": -1.198749226999634,
+      "hi_pp": 0.7601994764950855,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Narset, Parter of Veils",
+      "variant_changes": 11,
+      "effect_pp": 0.7478993686745566,
+      "relative_effect": 0.04154123442290256,
+      "lo_pp": -0.5888472129133995,
+      "hi_pp": 2.022702125822091,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Natural Order",
+      "variant_changes": 15,
+      "effect_pp": -0.4292359617312308,
+      "relative_effect": -0.0238414316896905,
+      "lo_pp": -1.010369057706147,
+      "hi_pp": 0.9499590858497826,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Nature's Will",
+      "variant_changes": 7,
+      "effect_pp": -1.061160467026484,
+      "relative_effect": -0.05894097196416526,
+      "lo_pp": -1.8506950669758369,
+      "hi_pp": 0.5514760904936692,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Neheb, Dreadhorde Champion",
+      "variant_changes": 6,
+      "effect_pp": 0.4209275313090871,
+      "relative_effect": 0.023379949209147276,
+      "lo_pp": -1.2568348293881857,
+      "hi_pp": 0.5569759477574034,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Neoform",
+      "variant_changes": 17,
+      "effect_pp": 0.19840371407827406,
+      "relative_effect": 0.01102011252062781,
+      "lo_pp": -1.3227155150804544,
+      "hi_pp": 0.9672821920835716,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Noble Hierarch",
+      "variant_changes": 16,
+      "effect_pp": 2.376133506187908,
+      "relative_effect": 0.13197967953308595,
+      "lo_pp": -0.21840734850203686,
+      "hi_pp": 1.9681364169087852,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Ohran Frostfang",
+      "variant_changes": 16,
+      "effect_pp": -0.31360155567256576,
+      "relative_effect": -0.01741864786257062,
+      "lo_pp": -1.8620510374573744,
+      "hi_pp": 0.33957175813131424,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Otawara, Soaring City",
+      "variant_changes": 1,
+      "effect_pp": 0.20212738737209468,
+      "relative_effect": 0.011226939791370186,
+      "lo_pp": 0.0,
+      "hi_pp": 0.7847470441428532,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Overwhelming Stampede",
+      "variant_changes": 16,
+      "effect_pp": 0.09078380933129904,
+      "relative_effect": 0.0050424852101681955,
+      "lo_pp": -1.5319120313379513,
+      "hi_pp": 0.9668916473631672,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Paladin Danse, Steel Maverick",
+      "variant_changes": 14,
+      "effect_pp": -1.0071979815365506,
+      "relative_effect": -0.05594368602748566,
+      "lo_pp": -1.5429999857013772,
+      "hi_pp": 0.7339506846503879,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Path to Exile",
+      "variant_changes": 9,
+      "effect_pp": 0.04111513732437955,
+      "relative_effect": 0.002283694343730747,
+      "lo_pp": -1.2336853093295475,
+      "hi_pp": 0.6229056848074881,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Paths of the Dead",
+      "variant_changes": 1,
+      "effect_pp": -1.4468400969439965,
+      "relative_effect": -0.0803631158910087,
+      "lo_pp": -1.0192488320731878,
+      "hi_pp": 0.0,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Plains",
+      "variant_changes": 2,
+      "effect_pp": 1.0955410888857902,
+      "relative_effect": 0.06085060517430383,
+      "lo_pp": -0.19250474945340287,
+      "hi_pp": 1.5208464582673549,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Plaza of Heroes",
+      "variant_changes": 1,
+      "effect_pp": -1.385255195113616,
+      "relative_effect": -0.07694245135911963,
+      "lo_pp": -0.7112562346689468,
+      "hi_pp": 0.16599486107081185,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Professional Face-Breaker",
+      "variant_changes": 22,
+      "effect_pp": 0.8176973233787244,
+      "relative_effect": 0.045418083796025466,
+      "lo_pp": -1.4922625597176677,
+      "hi_pp": 1.4790278004314574,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Ragavan, Nimble Pilferer",
+      "variant_changes": 9,
+      "effect_pp": -1.3448369819782617,
+      "relative_effect": -0.07469746689043878,
+      "lo_pp": -1.714488508084584,
+      "hi_pp": 0.5572900479853614,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Ranger-Captain of Eos",
+      "variant_changes": 16,
+      "effect_pp": -0.4917320778549922,
+      "relative_effect": -0.02731270860094006,
+      "lo_pp": -1.9387391139260108,
+      "hi_pp": 0.11974803089138969,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Reconnaissance",
+      "variant_changes": 7,
+      "effect_pp": -3.2246217117216647,
+      "relative_effect": -0.17910800846002656,
+      "lo_pp": -1.805742625800675,
+      "hi_pp": 0.33524568216361567,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Recruiter of the Guard",
+      "variant_changes": 12,
+      "effect_pp": 1.0003178742703622,
+      "relative_effect": 0.055561538160044666,
+      "lo_pp": -1.0672069109079587,
+      "hi_pp": 0.8931433856172496,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Rejuvenating Springs",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Resculpt",
+      "variant_changes": 13,
+      "effect_pp": -0.1542411891579748,
+      "relative_effect": -0.008567154439285015,
+      "lo_pp": -1.0204285465043426,
+      "hi_pp": 1.5628203375638825,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Rhystic Study",
+      "variant_changes": 10,
+      "effect_pp": -2.554686410821952,
+      "relative_effect": -0.14189720103258674,
+      "lo_pp": -2.090515097873906,
+      "hi_pp": 0.8575839202205517,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Roaming Throne",
+      "variant_changes": 21,
+      "effect_pp": -1.4726391936066507,
+      "relative_effect": -0.08179609787662231,
+      "lo_pp": -1.8174346374106436,
+      "hi_pp": -0.19444596604506947,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Rocco, Cabaretti Caterer",
+      "variant_changes": 12,
+      "effect_pp": 2.737922604988094,
+      "relative_effect": 0.15207485061411546,
+      "lo_pp": -0.04298907885262651,
+      "hi_pp": 2.277780949316656,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Ruby, Daring Tracker",
+      "variant_changes": 12,
+      "effect_pp": 1.6621135986395892,
+      "relative_effect": 0.09232024190760665,
+      "lo_pp": -0.19550997544765683,
+      "hi_pp": 2.050440542372604,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Sacred Foundry",
+      "variant_changes": 2,
+      "effect_pp": -2.820145898282622,
+      "relative_effect": -0.15664185153006005,
+      "lo_pp": -1.7133612606981277,
+      "hi_pp": 0.0,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Saffi Eriksdotter",
+      "variant_changes": 8,
+      "effect_pp": 2.021325352837286,
+      "relative_effect": 0.112272257263675,
+      "lo_pp": -0.41715364479459877,
+      "hi_pp": 1.5166060153423484,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Samut, Hazoret's Champion",
+      "variant_changes": 22,
+      "effect_pp": 0.8358710233585198,
+      "relative_effect": 0.04642752164664183,
+      "lo_pp": -0.4932539877002154,
+      "hi_pp": 1.4819903049307421,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Scalding Tarn",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Sea of Clouds",
+      "variant_changes": 1,
+      "effect_pp": 0.15893318526474243,
+      "relative_effect": 0.008827766118270661,
+      "lo_pp": -0.5271879293824266,
+      "hi_pp": 0.3473086852151139,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Seedborn Muse",
+      "variant_changes": 12,
+      "effect_pp": 0.8255884951684611,
+      "relative_effect": 0.04585639011224792,
+      "lo_pp": -0.6753330803554575,
+      "hi_pp": 1.7823895053867496,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Selvala, Heart of the Wilds",
+      "variant_changes": 13,
+      "effect_pp": 1.1617130561076439,
+      "relative_effect": 0.06452605312589021,
+      "lo_pp": -0.5324888150884587,
+      "hi_pp": 1.541397030896382,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Sigarda, Font of Blessings",
+      "variant_changes": 14,
+      "effect_pp": 0.4535929086659868,
+      "relative_effect": 0.025194311080718818,
+      "lo_pp": -0.3909421791333002,
+      "hi_pp": 1.3503407264558436,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Silence",
+      "variant_changes": 12,
+      "effect_pp": 0.027319039885076446,
+      "relative_effect": 0.0015174055328938448,
+      "lo_pp": -1.3020538475559196,
+      "hi_pp": 0.9547123636826208,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Sink into Stupor",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Skullclamp",
+      "variant_changes": 13,
+      "effect_pp": -1.416783114766329,
+      "relative_effect": -0.07869363441397484,
+      "lo_pp": -1.8138152563467995,
+      "hi_pp": 0.37309303340344785,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Smothering Tithe",
+      "variant_changes": 13,
+      "effect_pp": -2.09782207117844,
+      "relative_effect": -0.11652118197506275,
+      "lo_pp": -2.4180416274894867,
+      "hi_pp": 0.8005293626967128,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Sol Ring",
+      "variant_changes": 14,
+      "effect_pp": -0.6852235321656797,
+      "relative_effect": -0.03805997514375518,
+      "lo_pp": -1.2396767301815428,
+      "hi_pp": 0.7835573434637758,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Spectator Seating",
+      "variant_changes": 1,
+      "effect_pp": -0.39355579143462993,
+      "relative_effect": -0.021859616514251903,
+      "lo_pp": -0.6158452875525169,
+      "hi_pp": 0.2262320403887504,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Spellseeker",
+      "variant_changes": 3,
+      "effect_pp": 1.8711123175979534,
+      "relative_effect": 0.10392884213108629,
+      "lo_pp": -0.843074475982878,
+      "hi_pp": 1.1794092987474225,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Stomping Ground",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Survival of the Fittest",
+      "variant_changes": 16,
+      "effect_pp": 0.22208946186625944,
+      "relative_effect": 0.012335710905322528,
+      "lo_pp": -1.24237695320608,
+      "hi_pp": 1.1568669499684658,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Swan Song",
+      "variant_changes": 13,
+      "effect_pp": -0.17299098997082818,
+      "relative_effect": -0.00960859116670175,
+      "lo_pp": -1.0062303383769116,
+      "hi_pp": 0.4519461605626218,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Swords to Plowshares",
+      "variant_changes": 14,
+      "effect_pp": -1.7804584367607679,
+      "relative_effect": -0.09889357365388812,
+      "lo_pp": -1.4005043250994103,
+      "hi_pp": 0.3544522914767603,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Sylvan Primordial",
+      "variant_changes": 17,
+      "effect_pp": -0.9778240640535674,
+      "relative_effect": -0.054312144615380815,
+      "lo_pp": -1.1094523683568789,
+      "hi_pp": 1.4469682203253185,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Tamiyo's Safekeeping",
+      "variant_changes": 10,
+      "effect_pp": 1.036413649298551,
+      "relative_effect": 0.05756643763573178,
+      "lo_pp": -0.9784396736498238,
+      "hi_pp": 1.5161631117458292,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Teferi's Protection",
+      "variant_changes": 8,
+      "effect_pp": -0.5288282997852972,
+      "relative_effect": -0.029373176781494693,
+      "lo_pp": -1.589792122181322,
+      "hi_pp": 0.5548395366511959,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Temple Garden",
+      "variant_changes": 4,
+      "effect_pp": 0.29340981144128364,
+      "relative_effect": 0.01629711999979745,
+      "lo_pp": -1.2440485189867805,
+      "hi_pp": 0.49320817417504076,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Thalia, Guardian of Thraben",
+      "variant_changes": 13,
+      "effect_pp": -0.06767248650211555,
+      "relative_effect": -0.0037587926177116023,
+      "lo_pp": -1.3967346417959916,
+      "hi_pp": 0.5294124139037236,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Thalia, Heretic Cathar",
+      "variant_changes": 9,
+      "effect_pp": -2.4009672740831265,
+      "relative_effect": -0.13335904341136745,
+      "lo_pp": -1.6398737930116467,
+      "hi_pp": 0.8214766918052967,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "The One Ring",
+      "variant_changes": 14,
+      "effect_pp": 1.1754940929540159,
+      "relative_effect": 0.06529150541292765,
+      "lo_pp": -0.7817730846207219,
+      "hi_pp": 2.523367216792226,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "The Queen of Dale",
+      "variant_changes": 10,
+      "effect_pp": 0.4759675483788417,
+      "relative_effect": 0.026437085432951413,
+      "lo_pp": -0.8582402276667105,
+      "hi_pp": 1.4184567020990133,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Torens, Fist of the Angels",
+      "variant_changes": 13,
+      "effect_pp": 0.9557779787577714,
+      "relative_effect": 0.053087619450982025,
+      "lo_pp": -1.074078363823166,
+      "hi_pp": 1.3973654364173729,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Toski, Bearer of Secrets",
+      "variant_changes": 12,
+      "effect_pp": 0.07015277474196335,
+      "relative_effect": 0.0038965574555005224,
+      "lo_pp": -0.47863235424773865,
+      "hi_pp": 1.4448025701629121,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Veil of Summer",
+      "variant_changes": 14,
+      "effect_pp": 1.119422682763707,
+      "relative_effect": 0.06217708161114489,
+      "lo_pp": -0.8381108462023519,
+      "hi_pp": 1.6500195691879467,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Voice of Victory",
+      "variant_changes": 12,
+      "effect_pp": -0.43430965059113036,
+      "relative_effect": -0.02412324406598851,
+      "lo_pp": -1.4748704078035688,
+      "hi_pp": 0.49679462592447665,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Welcoming Vampire",
+      "variant_changes": 15,
+      "effect_pp": -0.16536270129886843,
+      "relative_effect": -0.009184886399402575,
+      "lo_pp": -1.7726775453965722,
+      "hi_pp": 0.7300884800551183,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Windswept Heath",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Witch Enchanter",
+      "variant_changes": 0,
+      "effect_pp": null,
+      "relative_effect": null,
+      "lo_pp": null,
+      "hi_pp": null,
+      "tag": "Unassessed"
+    },
+    {
+      "card": "Wooded Foothills",
+      "variant_changes": 3,
+      "effect_pp": -0.10174730737141091,
+      "relative_effect": -0.0056514404536877295,
+      "lo_pp": -0.6705991574436427,
+      "hi_pp": 0.765262083932249,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Worldly Tutor",
+      "variant_changes": 10,
+      "effect_pp": 0.7073003409897888,
+      "relative_effect": 0.03928620681219103,
+      "lo_pp": -0.9181920455323469,
+      "hi_pp": 1.4607211741428534,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Yavimaya, Cradle of Growth",
+      "variant_changes": 1,
+      "effect_pp": 0.3252107228551543,
+      "relative_effect": 0.018063466076872967,
+      "lo_pp": 0.0,
+      "hi_pp": 1.1514674779726544,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Éowyn, Fearless Knight",
+      "variant_changes": 7,
+      "effect_pp": -1.1942395679165774,
+      "relative_effect": -0.0663327018658254,
+      "lo_pp": -1.3701145155268581,
+      "hi_pp": 0.680267091931303,
+      "tag": "Uncertain"
+    },
+    {
+      "card": "Éowyn, Shieldmaiden",
+      "variant_changes": 11,
+      "effect_pp": 2.266637579692163,
+      "relative_effect": 0.12589785069162862,
+      "lo_pp": -0.5046993032272177,
+      "hi_pp": 1.4982462385846598,
+      "tag": "Uncertain"
+    }
+  ],
+  "limitations": [
+    "Reference is model extrapolation; fixed-size swaps do not identify absolute card value.",
+    "Variant bootstrap measures design stability, not causal confidence.",
+    "Opponent mix and seat included. Interactions and pilot limitations remain."
+  ]
+}
