@@ -1,3 +1,5 @@
+> SUPERSEDED: Fixed-variant selection was replaced by adaptive block selection. Do not use this run for decisions.
+
 # Aragorn B4 constrained exploration
 
 20 variants, six random swaps per variant, 40 games each. The land count was

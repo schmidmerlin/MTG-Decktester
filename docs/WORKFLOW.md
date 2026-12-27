@@ -6,7 +6,11 @@ versioned inputs. No step starts a new simulation or changes a deck implicitly.
 
 ## 1. Explore
 
-Use a broad legal candidate pool and random multi-card swaps. Record selection,
+Use a broad legal candidate pool and random multi-card swaps. The default
+exploration uses adaptive blocks with a mean threshold of two natural draws
+per incoming card. Restore the original deck after each block, prioritise
+undercovered cards randomly, and stop at 100 Drawn / 40 T4 per card or the
+game budget. Selection never uses wins or losses. Record selection,
 seeds, deck hashes, engine and opponent versions, outcomes and coverage.
 Keep Commander separate and preserve deck legality. Apply land protection only
 when selected for the experiment. Validate every card in the selected pool in
@@ -91,7 +95,7 @@ From the repository root, examples for planning only
 ```sh
 python3 projects/aragorn/tests/run_workflow.py --mode explore --bracket B4 \
   --pool projects/aragorn/qualified_pool_b4.json --land-protected \
-  --variants 20 --swaps 4 --games 40 --seed-start 900000
+  --threshold 2 --batch 4 --max-games 20000 --seed-start 900000
 python3 projects/aragorn/tests/run_workflow.py --mode contrast --bracket both \
   --games 300 --seed-start 900000
 ```
@@ -99,7 +103,9 @@ python3 projects/aragorn/tests/run_workflow.py --mode contrast --bracket both \
 For individual swaps use `--mode swaps --pool <pool.json> --swaps-file
 <swaps.json>`. The file contains an array of objects with one name each in
 `removed` and `added` arrays. The unchanged baseline and each swap share
-game indices. Exploration uses separate index ranges per variant. Brackets
+game indices. Adaptive exploration uses consecutive game indices and checks the mean draw
+threshold after each batch. In-flight games can overshoot it. Fixed sampling
+remains available with `--sampling fixed --variants N --games N`. Brackets
 share indices for comparison.
 
 The run manifest records content hashes for engine, card data, deck files,

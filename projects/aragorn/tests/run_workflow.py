@@ -33,9 +33,14 @@ def main():
     parser.add_argument("--pool", type=Path, help="Versioned JSON with a cards array")
     parser.add_argument("--swaps-file", type=Path,
                         help="JSON array of objects with one removed and one added card")
+    parser.add_argument("--sampling", choices=("block", "fixed"), default="block",
+                        help="Exploration sampling method (default adaptive block)")
+    parser.add_argument("--threshold", type=int, default=2, help="Mean natural draws per block card")
+    parser.add_argument("--batch", type=int, default=4, help="Games per stopping check")
+    parser.add_argument("--max-games", type=int, default=20000, help="Adaptive exploration budget")
     parser.add_argument("--games", type=int, default=40, help="Games per variant per bracket")
     parser.add_argument("--variants", type=int, default=1)
-    parser.add_argument("--swaps", type=int, default=8)
+    parser.add_argument("--swaps", type=int, help="Cards per side (default from pool size)")
     parser.add_argument("--seed", type=int, default=20261227, help="Selection seed")
     parser.add_argument("--seed-start", type=int, required=True, help="First game index")
     parser.add_argument("--land-protected", action="store_true")
@@ -55,6 +60,9 @@ def main():
         parser.error("seed-start must be nonnegative and workers 1–32")
     if args.execute and not args.out:
         parser.error("--execute requires --out")
+    adaptive = args.mode == "explore" and args.sampling == "block"
+    if adaptive and (args.bracket == "both" or args.threshold < 1 or not 1 <= args.batch <= 32 or args.max_games < 1):
+        parser.error("block exploration requires one bracket, positive threshold and budget, batch 1–32")
     # Install the same existing pilot for both brackets before validation.
     import run_accepted_exploratory as adapter
     main_deck = list(adapter.base.engine.original_main)
@@ -65,6 +73,9 @@ def main():
             parser.error("selected pool must be unique and disjoint from the main deck")
         if not set(pool) <= set(adapter.names):
             parser.error("selected pool contains cards outside the implemented adapter pool")
+    from block_sampling import recommended_swaps
+    if args.swaps is None:
+        args.swaps = recommended_swaps(len(pool)) if pool else 8
     try:
         if args.mode == "explore" and not args.land_protected:
             # Existing sampler preserves land count. Free swaps use the
@@ -91,6 +102,10 @@ def main():
                 plan.append(dict(id=i, removed=removed, added=added))
             if not 1 <= args.games <= 300 or len(pairs) > 1000:
                 raise ValueError("Invalid game or swap count")
+        elif adaptive:
+            if not 1 <= args.swaps <= min(len(main_deck), len(pool)):
+                raise ValueError("Invalid adaptive swap size")
+            plan = []
         else:
             plan = build_plan(args.mode, main_deck, pool, args.games, args.variants,
                               args.swaps, args.seed, land, adapter.base.sample_variants)
@@ -102,12 +117,21 @@ def main():
     models = {b: model_fingerprint(ROOT, "aragorn", "projects/aragorn/aragorn_policy.py", b, settings)
               for b in brackets}
     selection = dict(mode=args.mode, pool=pool, variants=plan, land_protected=args.land_protected)
+    if adaptive:
+        selection = dict(mode="explore", method="adaptive_mean_drawn_blocks", pool=pool,
+                         land_protected=args.land_protected, swaps=args.swaps, threshold=args.threshold,
+                         batch=args.batch, max_games=args.max_games, drawn_target=100, t4_target=40)
     # Each variant gets a distinct game-index range. The same index is used
     # in both brackets, preserving the adapter's seat and seed schedule.
     schedule = dict(start=args.seed_start, games=args.games, selection_seed=args.seed,
                     mapping=("start + offset (matched)" if args.mode == "swaps"
                              else "start + variant_position * games + offset"))
-    stopping = dict(games_per_variant=args.games, technical_limits="adapter")
+    if adaptive:
+        schedule = dict(start=args.seed_start, selection_seed=args.seed, mapping="start + completed games")
+        stopping = dict(max_games=args.max_games, max_games_per_block=300, threshold=args.threshold,
+                        batch=args.batch, drawn_target=100, t4_target=40)
+    else:
+        stopping = dict(games_per_variant=args.games, technical_limits="adapter")
     manifest = dict(schema=1, models=models, selection=selection, seed_schedule=schedule,
                     stopping=stopping, run_sha256={b: run_fingerprint(models[b]["model_sha256"],
                     selection, schedule, stopping) for b in brackets})
@@ -122,6 +146,16 @@ def main():
         if not validation["ready"]:
             parser.error("pool validation failed: " + json.dumps(validation))
     manifest["validation"] = "candidate pool checked" if pool else "unchanged legacy deck"
+    if adaptive:
+        from block_sampling import execute_blocks
+        cfg = execute_blocks(args.out, main_deck, pool, args.swaps, adapter.base.is_land,
+                             adapter.base.engine.task, args.workers, manifest, args.seed, args.seed_start,
+                             threshold=args.threshold, batch=args.batch, max_games=args.max_games,
+                             land_protected=args.land_protected, bracket=args.bracket)
+        print({k: cfg[k] for k in ("status", "games_completed", "outcomes", "blocks", "remaining")})
+        if cfg["status"] != "finished":
+            raise SystemExit(1)
+        return
     jobs = ((b, v, args.seed_start + (0 if args.mode == "swaps" else pos * args.games) + j)
             for pos, v in enumerate(plan) for j in range(args.games) for b in brackets)
     counts = execute(args.out, jobs, adapter.base.engine.task, args.workers, manifest)

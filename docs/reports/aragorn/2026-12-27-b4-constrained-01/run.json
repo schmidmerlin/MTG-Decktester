@@ -736,5 +736,8 @@
     "win": 160,
     "limit": 1
   },
-  "games_completed": 800
+  "games_completed": 800,
+  "disposition": "superseded",
+  "disposition_reason": "Fixed-variant selection omitted preferred adaptive block selection. Exclude from current decisions; retained for provenance.",
+  "superseded_by": "2026-12-27-b4-adaptive-02"
 }
