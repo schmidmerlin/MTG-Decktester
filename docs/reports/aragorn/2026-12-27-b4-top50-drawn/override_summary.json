@@ -1,0 +1,19 @@
+{
+  "eligible": 153,
+  "top": 50,
+  "changes": 16,
+  "counts": {
+    "Main": {
+      "Strong": 83,
+      "Uncertain": 16
+    },
+    "Testboard": {
+      "Uncertain": 13,
+      "Weak": 33,
+      "Strong": 36
+    }
+  },
+  "new_games": 0,
+  "deck_changes": 0,
+  "source": "projects/aragorn/results/2026-12-27-b4-review-swaps"
+}
