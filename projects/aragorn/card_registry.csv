@@ -62,7 +62,7 @@ Inga and Esika,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Card
 Intruder Alarm,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 Island,maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 "Jetmir, Nexus of Revels",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
-"Katilda, Dawnhart Prime",archive,existing,historical_unverified,projects/aragorn/history/B4_03_card_ranks.csv,Historical report; not evidence of a performance exclusion; not pooled with v06.
+"Katilda, Dawnhart Prime",archive,existing,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 22.77% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 23/27/9 and earlier weak results conflict with Human-mana synergy. Check actual taps and sequencing before any exclusion. | B4 2026-12-27"
 King T'Challa,testboard,new,active,,
 "Kinnan, Bonder Prodigy",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
 "Kutzil, Malamet Exemplar",maindeck,existing,active,baseline_v06/engine/Aragorn_v06_All_Cards.csv,
@@ -136,18 +136,18 @@ Mystical Tutor,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalif
 Rhystic Study,testboard,new,active,,
 Gamble,testboard,new,active,,
 Jeska's Will,testboard,new,active,,
-Crop Rotation,testboard,new,active,,
+Crop Rotation,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 27.88% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Cradle access is valuable, but sacrificing a land makes it a narrow utility choice. | B4 2026-12-27"
 Natural Order,testboard,new,active,,
 Seedborn Muse,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Four mana needs useful activations on opposing turns; the deck has limited repeatable instant-speed mana sinks. | B4 2026-12-27
 Survival of the Fittest,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,"# OUT | Repeatable tutoring is useful, but newer 25/24/2 and creature-discard costs compete poorly with immediate creature access in this pool. | B4 2026-12-27"
 Sylvan Primordial,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Newer 20/35/9 and seven mana make it a poor fit for the proactive Human plan. | B4 2026-12-27
 Worldly Tutor,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Top-deck delay and weak early contribution compete with tutors that put creatures into hand or play. | B4 2026-12-27
-Grand Arbiter Augustin IV,testboard,new,active,,
-Ancient Tomb,testboard,new,active,,
+Grand Arbiter Augustin IV,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 30.69% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Cost reduction and tax are relevant but colour demands and symmetrical own-spell discount need context. | B4 2026-12-27"
+Ancient Tomb,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 30.47% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Repeated two-colourless land acceleration can pay for generic costs without spending a card; colour demands remain the trade-off. | B4 2026-12-27"
 Chrome Mox,testboard,new,active,,
 Grim Monolith,testboard,new,active,,
 Mana Vault,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Newer 22/22/15 is weak relative to other acceleration; colourless burst and untap cost make this a lower-priority slot. Actual mana spending remains unmeasured. | B4 2026-12-27
-Mox Amber,testboard,new,active,,
+Mox Amber,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 30.39% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Free mana depends on a suitable legendary permanent already on the battlefield. | B4 2026-12-27"
 Mox Diamond,testboard,new,active,,
 Faeburrow Elder,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Three-mana mana creature competes with cheaper dorks and Bloom Tender for ramp slots. | B4 2026-12-27
 Hero of Precinct One,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Newer 26/28/17 and dependence on multicolour casts leave this token engine behind stronger Human engines. | B4 2026-12-27
@@ -160,15 +160,15 @@ Loran of the Third Path,testboard,new,active,,
 "Faramir, Steward of Gondor",testboard,new,active,,
 "Neheb, Dreadhorde Champion",testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Combat damage is required to refresh the hand and make red mana; newer 30/33/11 and the red-heavy cost leave stronger alternatives. | B4 2026-12-27
 Saffi Eriksdotter,testboard,new,active,,
-Aven Mindcensor,testboard,new,active,,
+Aven Mindcensor,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 28.16% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 28/38/26 supports a tutor-pod niche. Opponent search implementation is incomplete, so results cannot settle it. | B4 2026-12-27"
 Faerie Mastermind,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Flash draw depends on opponents drawing extra cards; its 28/25/19 profile offers little reason to displace the deck’s other draw engines. | B4 2026-12-27
-"Rocco, Cabaretti Caterer",testboard,new,active,,
+"Rocco, Cabaretti Caterer",testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 28.43% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 28/36/16 supports flexible tutoring, but three-colour scaling limits the slot. | B4 2026-12-27"
 General Ferrous Rokiric,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Four mana and multicolour-only triggers compete with Human token engines that work with more of the deck. | B4 2026-12-27
-"Sigarda, Font of Blessings",testboard,new,active,,
+"Sigarda, Font of Blessings",testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 30.69% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 31/42/20 supports protection and top access; the value depends on Human density and top cards. | B4 2026-12-27"
 "Aurelia, the Warleader",testboard,new,active,,
 "Éowyn, Fearless Knight",testboard,new,active,,
 "Thalia, Heretic Cathar",testboard,new,active,,
-Meddling Mage,testboard,new,active,,
+Meddling Mage,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 28.00% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Naming the right spell depends on opponent knowledge; newer 28/30/12 does not resolve that concern. | B4 2026-12-27"
 Guardian of Faith,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Three mana must stay open to phase out other creatures; cheaper board protection covers more relevant situations. | B4 2026-12-27
 Dauntless Bodyguard,testboard,new,active,,
 Eternal Witness,testboard,new,active,,
@@ -181,7 +181,7 @@ Elvish Spirit Guide,testboard,new,active,,
 Mystic Remora,testboard,new,active,,
 Finale of Devastation,testboard,new,active,,
 Eldritch Evolution,testboard,new,active,,
-Neoform,testboard,new,active,,
+Neoform,testboard,new,out,projects/aragorn/results/2026-12-27-b4-drawn-cutoff/cards.csv,"# OUT | Drawn 26.42% is below Aragorn and Arwen, Wed (31.0%). Weak by the requested cutoff. Previous assessment: Newer 26/29/15 is mixed; the exact mana-value requirement restricts targets. | B4 2026-12-27"
 Reconnaissance,testboard,new,active,,
 Nature's Will,testboard,new,out,projects/aragorn/results/2026-12-27-b4-requalification/cards.csv,# OUT | Four-mana combat-dependent mana recovery competes with reliable ramp. The promising drawn rate does not show whether the trigger mattered. | B4 2026-12-27
 Chord of Calling,testboard,new,active,,
