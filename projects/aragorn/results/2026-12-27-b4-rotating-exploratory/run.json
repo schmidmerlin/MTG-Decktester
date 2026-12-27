@@ -1,0 +1,437 @@
+{
+  "status": "finished",
+  "bracket": "B4",
+  "slots": 8,
+  "visit_draws": 4,
+  "drawn_target": 100,
+  "t4_target": 40,
+  "selection_seed": 20261228,
+  "workers": 8,
+  "pool": [
+    "Aragorn and Arwen, Wed",
+    "Skullclamp",
+    "Lightning Greaves",
+    "Éowyn, Shieldmaiden",
+    "King T'Challa",
+    "March of Otherworldly Light",
+    "Generous Gift",
+    "Beast Within",
+    "Chaos Warp",
+    "Resculpt",
+    "Dovin's Veto",
+    "Flusterstorm",
+    "An Offer You Can't Refuse",
+    "Teferi's Protection",
+    "Heroic Intervention",
+    "Veil of Summer",
+    "Tamiyo's Safekeeping",
+    "Boros Charm",
+    "Get Lost",
+    "Enlightened Tutor",
+    "Farewell",
+    "Smothering Tithe",
+    "Cyclonic Rift",
+    "Displacer Kitten",
+    "Force of Will",
+    "Mana Drain",
+    "Mystical Tutor",
+    "Narset, Parter of Veils",
+    "Rhystic Study",
+    "Gamble",
+    "Jeska's Will",
+    "Crop Rotation",
+    "Natural Order",
+    "Seedborn Muse",
+    "Survival of the Fittest",
+    "Sylvan Primordial",
+    "Worldly Tutor",
+    "Grand Arbiter Augustin IV",
+    "Ancient Tomb",
+    "Chrome Mox",
+    "Grim Monolith",
+    "Mana Vault",
+    "Mox Amber",
+    "Mox Diamond",
+    "Katilda, Dawnhart Prime",
+    "Faeburrow Elder",
+    "Hero of Precinct One",
+    "Imperial Recruiter",
+    "Spellseeker",
+    "Ragavan, Nimble Pilferer",
+    "Loran of the Third Path",
+    "Delney, Streetwise Lookout",
+    "Myrel, Shield of Argive",
+    "Faramir, Steward of Gondor",
+    "Neheb, Dreadhorde Champion",
+    "Saffi Eriksdotter",
+    "Aven Mindcensor",
+    "Faerie Mastermind",
+    "Rocco, Cabaretti Caterer",
+    "General Ferrous Rokiric",
+    "Sigarda, Font of Blessings",
+    "Aurelia, the Warleader",
+    "Éowyn, Fearless Knight",
+    "Thalia, Heretic Cathar",
+    "Meddling Mage",
+    "Guardian of Faith",
+    "Dauntless Bodyguard",
+    "Eternal Witness",
+    "Ledger Shredder",
+    "Toski, Bearer of Secrets",
+    "Ohran Frostfang",
+    "Hero of Bladehold",
+    "Elvish Spirit Guide",
+    "Ruby, Daring Tracker",
+    "Mystic Remora",
+    "Finale of Devastation",
+    "Eldritch Evolution",
+    "Neoform",
+    "Reconnaissance",
+    "Nature's Will",
+    "Chord of Calling",
+    "Silence"
+  ],
+  "pool_sha256": "9d050e875d9913732ad2a3ed11639939f52adcff7b81a00aa0371ce19628c408",
+  "land_count": 36,
+  "gc_limits": false,
+  "seed_index_start": 100000,
+  "selection_method": "rotating_individual_visits",
+  "in_flight_limit": 8,
+  "games_completed": 5552,
+  "outcomes": {
+    "loss": 4561,
+    "win": 985,
+    "limit": 6
+  },
+  "variants": 1345,
+  "observation_counts": {
+    "Aragorn and Arwen, Wed": {
+      "drawn": 100,
+      "t4": 48
+    },
+    "Skullclamp": {
+      "drawn": 100,
+      "t4": 59
+    },
+    "Lightning Greaves": {
+      "drawn": 100,
+      "t4": 58
+    },
+    "Éowyn, Shieldmaiden": {
+      "drawn": 102,
+      "t4": 42
+    },
+    "King T'Challa": {
+      "drawn": 102,
+      "t4": 49
+    },
+    "March of Otherworldly Light": {
+      "drawn": 104,
+      "t4": 60
+    },
+    "Generous Gift": {
+      "drawn": 102,
+      "t4": 52
+    },
+    "Beast Within": {
+      "drawn": 100,
+      "t4": 57
+    },
+    "Chaos Warp": {
+      "drawn": 101,
+      "t4": 55
+    },
+    "Resculpt": {
+      "drawn": 100,
+      "t4": 66
+    },
+    "Dovin's Veto": {
+      "drawn": 102,
+      "t4": 53
+    },
+    "Flusterstorm": {
+      "drawn": 100,
+      "t4": 54
+    },
+    "An Offer You Can't Refuse": {
+      "drawn": 102,
+      "t4": 63
+    },
+    "Teferi's Protection": {
+      "drawn": 100,
+      "t4": 58
+    },
+    "Heroic Intervention": {
+      "drawn": 101,
+      "t4": 68
+    },
+    "Veil of Summer": {
+      "drawn": 104,
+      "t4": 58
+    },
+    "Tamiyo's Safekeeping": {
+      "drawn": 102,
+      "t4": 62
+    },
+    "Boros Charm": {
+      "drawn": 100,
+      "t4": 55
+    },
+    "Get Lost": {
+      "drawn": 103,
+      "t4": 71
+    },
+    "Enlightened Tutor": {
+      "drawn": 102,
+      "t4": 59
+    },
+    "Farewell": {
+      "drawn": 100,
+      "t4": 54
+    },
+    "Smothering Tithe": {
+      "drawn": 101,
+      "t4": 47
+    },
+    "Cyclonic Rift": {
+      "drawn": 101,
+      "t4": 53
+    },
+    "Displacer Kitten": {
+      "drawn": 100,
+      "t4": 59
+    },
+    "Force of Will": {
+      "drawn": 102,
+      "t4": 59
+    },
+    "Mana Drain": {
+      "drawn": 102,
+      "t4": 56
+    },
+    "Mystical Tutor": {
+      "drawn": 101,
+      "t4": 54
+    },
+    "Narset, Parter of Veils": {
+      "drawn": 102,
+      "t4": 51
+    },
+    "Rhystic Study": {
+      "drawn": 101,
+      "t4": 57
+    },
+    "Gamble": {
+      "drawn": 100,
+      "t4": 63
+    },
+    "Jeska's Will": {
+      "drawn": 101,
+      "t4": 64
+    },
+    "Crop Rotation": {
+      "drawn": 102,
+      "t4": 65
+    },
+    "Natural Order": {
+      "drawn": 103,
+      "t4": 57
+    },
+    "Seedborn Muse": {
+      "drawn": 100,
+      "t4": 52
+    },
+    "Survival of the Fittest": {
+      "drawn": 103,
+      "t4": 59
+    },
+    "Sylvan Primordial": {
+      "drawn": 102,
+      "t4": 58
+    },
+    "Worldly Tutor": {
+      "drawn": 100,
+      "t4": 58
+    },
+    "Grand Arbiter Augustin IV": {
+      "drawn": 100,
+      "t4": 54
+    },
+    "Ancient Tomb": {
+      "drawn": 102,
+      "t4": 59
+    },
+    "Chrome Mox": {
+      "drawn": 103,
+      "t4": 64
+    },
+    "Grim Monolith": {
+      "drawn": 101,
+      "t4": 68
+    },
+    "Mana Vault": {
+      "drawn": 105,
+      "t4": 70
+    },
+    "Mox Amber": {
+      "drawn": 102,
+      "t4": 70
+    },
+    "Mox Diamond": {
+      "drawn": 100,
+      "t4": 49
+    },
+    "Katilda, Dawnhart Prime": {
+      "drawn": 102,
+      "t4": 62
+    },
+    "Faeburrow Elder": {
+      "drawn": 101,
+      "t4": 55
+    },
+    "Hero of Precinct One": {
+      "drawn": 102,
+      "t4": 57
+    },
+    "Imperial Recruiter": {
+      "drawn": 101,
+      "t4": 54
+    },
+    "Spellseeker": {
+      "drawn": 100,
+      "t4": 56
+    },
+    "Ragavan, Nimble Pilferer": {
+      "drawn": 100,
+      "t4": 54
+    },
+    "Loran of the Third Path": {
+      "drawn": 102,
+      "t4": 59
+    },
+    "Delney, Streetwise Lookout": {
+      "drawn": 101,
+      "t4": 47
+    },
+    "Myrel, Shield of Argive": {
+      "drawn": 101,
+      "t4": 46
+    },
+    "Faramir, Steward of Gondor": {
+      "drawn": 102,
+      "t4": 51
+    },
+    "Neheb, Dreadhorde Champion": {
+      "drawn": 101,
+      "t4": 42
+    },
+    "Saffi Eriksdotter": {
+      "drawn": 104,
+      "t4": 59
+    },
+    "Aven Mindcensor": {
+      "drawn": 101,
+      "t4": 61
+    },
+    "Faerie Mastermind": {
+      "drawn": 101,
+      "t4": 58
+    },
+    "Rocco, Cabaretti Caterer": {
+      "drawn": 101,
+      "t4": 58
+    },
+    "General Ferrous Rokiric": {
+      "drawn": 101,
+      "t4": 44
+    },
+    "Sigarda, Font of Blessings": {
+      "drawn": 100,
+      "t4": 57
+    },
+    "Aurelia, the Warleader": {
+      "drawn": 100,
+      "t4": 56
+    },
+    "Éowyn, Fearless Knight": {
+      "drawn": 102,
+      "t4": 64
+    },
+    "Thalia, Heretic Cathar": {
+      "drawn": 100,
+      "t4": 49
+    },
+    "Meddling Mage": {
+      "drawn": 102,
+      "t4": 53
+    },
+    "Guardian of Faith": {
+      "drawn": 100,
+      "t4": 56
+    },
+    "Dauntless Bodyguard": {
+      "drawn": 100,
+      "t4": 63
+    },
+    "Eternal Witness": {
+      "drawn": 101,
+      "t4": 61
+    },
+    "Ledger Shredder": {
+      "drawn": 103,
+      "t4": 58
+    },
+    "Toski, Bearer of Secrets": {
+      "drawn": 100,
+      "t4": 58
+    },
+    "Ohran Frostfang": {
+      "drawn": 100,
+      "t4": 54
+    },
+    "Hero of Bladehold": {
+      "drawn": 101,
+      "t4": 56
+    },
+    "Elvish Spirit Guide": {
+      "drawn": 100,
+      "t4": 52
+    },
+    "Ruby, Daring Tracker": {
+      "drawn": 103,
+      "t4": 59
+    },
+    "Mystic Remora": {
+      "drawn": 101,
+      "t4": 59
+    },
+    "Finale of Devastation": {
+      "drawn": 102,
+      "t4": 52
+    },
+    "Eldritch Evolution": {
+      "drawn": 101,
+      "t4": 48
+    },
+    "Neoform": {
+      "drawn": 104,
+      "t4": 53
+    },
+    "Reconnaissance": {
+      "drawn": 100,
+      "t4": 48
+    },
+    "Nature's Will": {
+      "drawn": 100,
+      "t4": 49
+    },
+    "Chord of Calling": {
+      "drawn": 101,
+      "t4": 54
+    },
+    "Silence": {
+      "drawn": 102,
+      "t4": 59
+    }
+  }
+}

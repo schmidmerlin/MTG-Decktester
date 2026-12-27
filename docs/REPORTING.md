@@ -66,3 +66,14 @@ image loads only when the card is inspected. Cached image URLs are preferred,
 with an exact-name image request as fallback. Images require network access.
 Single-bracket reports use `tools/single_bracket_view.py`; bracket contrast
 and exploratory swap generators also attach the inspector.
+
+## Rotierende Exploration
+
+Drawn, Played und T4 werden pro Karte über ihre Besuche innerhalb derselben
+Kohorte zusammengefasst. Die Auswahlhistorie, Spielzahl, Besuchsschwelle und
+Anzahl unterschiedlicher Decklisten gehören zur Laufdokumentation.
+Vergleiche mit fixen Varianten zeigen zusätzlich eine gleich grosse,
+variantenweise gezogene Teilstichprobe und eine getrennte Referenz.
+Qualitative Einstufung und Situationality bleiben separat von den drei
+statistischen Kennzahlen. Eine geringe Stichprobe oder fehlende Variation
+erlaubt keine belastbare Einzelkartenwirkung.

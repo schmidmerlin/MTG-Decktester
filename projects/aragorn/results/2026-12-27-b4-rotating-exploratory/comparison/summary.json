@@ -1,0 +1,89 @@
+{
+  "adaptive_attempts": 5552,
+  "adaptive_valid": 5546,
+  "fixed_full_attempts": 24000,
+  "fixed_matched_valid": 5548,
+  "fixed_holdout_valid": 18436,
+  "adaptive_deck_states": 1345,
+  "adaptive_played_states": 1345,
+  "fixed_variants": 120,
+  "adaptive_coverage": 82,
+  "fixed_matched_coverage": 42,
+  "pool_size": 82,
+  "agreement": {
+    "All": {
+      "drawn": {
+        "common": 181,
+        "adaptive_vs_holdout": 0.47577125099156564,
+        "fixed_matched_vs_holdout": 0.4812058910610015
+      },
+      "played": {
+        "common": 171,
+        "adaptive_vs_holdout": 0.7946420107251327,
+        "fixed_matched_vs_holdout": 0.7874952975180652
+      },
+      "t4": {
+        "common": 179,
+        "adaptive_vs_holdout": 0.3755566424759347,
+        "fixed_matched_vs_holdout": 0.3282636613187839
+      },
+      "rank_sum": {
+        "common": 171,
+        "adaptive_vs_holdout": 0.5572254619741195,
+        "fixed_matched_vs_holdout": 0.5844962589328471
+      }
+    },
+    "Testboard": {
+      "drawn": {
+        "common": 82,
+        "adaptive_vs_holdout": 0.24868928882034047,
+        "fixed_matched_vs_holdout": 0.3135272229750328
+      },
+      "played": {
+        "common": 72,
+        "adaptive_vs_holdout": 0.6722675569205222,
+        "fixed_matched_vs_holdout": 0.6318920757229189
+      },
+      "t4": {
+        "common": 80,
+        "adaptive_vs_holdout": 0.29753887637390597,
+        "fixed_matched_vs_holdout": 0.22834737979023859
+      },
+      "rank_sum": {
+        "common": 72,
+        "adaptive_vs_holdout": 0.32755820722441775,
+        "fixed_matched_vs_holdout": 0.426654554136726
+      }
+    },
+    "Main": {
+      "drawn": {
+        "common": 99,
+        "adaptive_vs_holdout": 0.8334570191713049,
+        "fixed_matched_vs_holdout": 0.797526283240569
+      },
+      "played": {
+        "common": 99,
+        "adaptive_vs_holdout": 0.9553370439084725,
+        "fixed_matched_vs_holdout": 0.9384910327767471
+      },
+      "t4": {
+        "common": 99,
+        "adaptive_vs_holdout": 0.5130859616573902,
+        "fixed_matched_vs_holdout": 0.49668675537267554
+      },
+      "rank_sum": {
+        "common": 99,
+        "adaptive_vs_holdout": 0.8286338953438299,
+        "fixed_matched_vs_holdout": 0.814105517743466
+      }
+    }
+  },
+  "notes": [
+    "Coverage targets are Drawn 100 and T4 40.",
+    "Fixed matched subset and fixed holdout use disjoint games.",
+    "Spearman correlations use cards with N >= 20 in the relevant metric.",
+    "Holdout is a noisy reference, not ground truth. Rank sum is lower-is-better.",
+    "Adaptive in-flight games can exceed the visit target. No outcomes drive selection.",
+    "Mainboard removal exposure is recorded but is not a stopping criterion."
+  ]
+}

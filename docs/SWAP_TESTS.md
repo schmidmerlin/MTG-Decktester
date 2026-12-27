@@ -139,3 +139,19 @@ Für den aktuellen Pool beträgt der Startwert acht Swaps je Seite. Zunächst 12
 
 Der Runner liegt unter `projects/aragorn/tests/run_combined_exploratory.py`. Mit `--plan-only` kann die Auswahl ohne Partien erstellt werden. Ohne diesen Schalter stoppt der Vorabcheck bei noch offenen Karten. Erst nach Implementierung und Regeltests aller Karten den Lauf starten. Ergebnisse gemäss [Reporting](REPORTING.md) und [GitHub Pages](GITHUB_PAGES.md) veröffentlichen.
 
+## Rotating exploratory sampling
+
+Als optionale Explorationsmethode können einzelne Testboard-Karten nach drei
+oder vier natürlichen Drawn-Beobachtungen je Besuch ausgetauscht werden.
+Die Partie endet vor jeder Änderung. Die Karte kehrt in den Auswahlpool zurück,
+bis sie insgesamt Drawn N ≥ 100 und T4 N ≥ 40 erreicht. Played wird separat
+erfasst. Die Auswahl verwendet keine Siege oder Verluste. Mainboard-Entnahmen
+werden bei einem neuen Besuch zufällig neu gewählt. Die Landanzahl bleibt
+konstant, Game-Changer-Limits gelten in der Exploration nicht.
+
+Der Aragorn-Runner führt höchstens die eingestellte Anzahl aktiver Swaps.
+Bereits gestartete Partien behalten ihre Liste und können den Besuch über
+die Zielzahl hinaus verlängern. Mainboard-Entnahmen werden protokolliert.
+Für Schlussfolgerungen über einzelne Ersetzungen ist weitere Evidenz nötig.
+Vergleiche mit früheren Kohorten bleiben getrennt und berücksichtigen
+Stichprobengrösse, Kartenabdeckung und die Abweichung der Testbedingungen.
