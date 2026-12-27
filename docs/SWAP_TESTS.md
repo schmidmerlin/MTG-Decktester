@@ -37,35 +37,46 @@ Bei einer WR um 50 % beträgt die ungefähre 95%-Fehlerspanne bei unabhängigen 
 
 ## Card Classification
 
-Die Einstufung wird im Chat als qualitative Gesamtbewertung des gesamten
-Mainboard- und Testboard-Pools festgelegt. Kartentext, Rolle, Decksynergie,
-Manakosten, Zuverlässigkeit und verfügbare Alternativen gemeinsam mit den
-Ergebnissen des aktuellen Durchlaufs beurteilen. Drawn-, Played- und
-T4-WR samt N und Rangsumme berücksichtigen. Die Erwartungen an die Karte
-möglichst vor Sichtung der Messwerte formulieren. Für jede Karte eine kurze
-Begründung speichern.
+Die qualitative Bewertung betrachtet den gesamten getesteten Mainboard- und
+Testboard-Pool aus Sicht des Testdecks. Entscheidend ist, ob eine Karte unter
+den verfügbaren Alternativen einen knappen Deckslot verdient. Eine spielbare
+Karte ist nicht automatisch konkurrenzfähig. Es gibt genau drei Tags.
 
-- `Strong` bezeichnet einen überzeugenden Deckbeitrag, den Funktion und
-  Messwerte gemeinsam stützen. Bei situativen Karten kann eine wichtige
-  Funktion schwächere Gesamtwerte rechtfertigen.
-- `Uncertain` bezeichnet gemischte Ergebnisse, begrenzte Evidenz oder
-  eine ungeklärte Rolle. Bei kleinem N eine mögliche Sample Extension nennen.
-- `Weak` bezeichnet schwache Performance bei ausreichender Evidenz, für
-  die Rolle, Einsatzbedingungen und Alternativen keine überzeugende Erklärung
-  für den Deckslot liefern.
-- `High Situationality` bleibt ein separates fachliches Flag. Es schützt
-  eine Karte nicht automatisch vor Weak.
+- `Strong` bedeutet, dass Rolle, Decksynergie und Messwerte gemeinsam einen
+  konkurrenzfähigen Beitrag stützen. Im aktiven Pool behalten.
+- `Uncertain` setzt eine konkrete offene Entscheidung voraus. Die Karte hat
+  eine realistische Chance auf einen Slot und zusätzliche Evidenz könnte das
+  Urteil ändern. Den offenen Punkt und gegebenenfalls den kleinsten sinnvollen
+  Folgetest nennen. Keine pauschale Verlängerung aller Uncertain-Karten.
+- `Weak` bedeutet, dass die Karte im Vergleich zu verfügbaren Alternativen
+  voraussichtlich keinen Slot verdient. Aus dem aktiven Testpool ausschliessen,
+  mit `# OUT`, Begründung und Ergebnisreferenz im Register dokumentieren.
+  Ein Ausschluss ändert keine Deckliste automatisch.
 
-Interpretationshilfen sind keine automatischen Regeln. Drawn, Played und T4
-sind bedingte und teilweise überlappende Beobachtungen. Hohe Played-WR bei
-tiefer Drawn-WR kann etwa Einsatzselektion anzeigen. Bei späten Finishern
-ist eine tiefe T4-WR anders zu beurteilen als bei frühem Ramp. Wenn die
-Karte wenig situational ist, sollen konsistent schwache Messwerte stärker
-ins Urteil einfliessen. Kleine Stichproben und fehlende Einsatzdaten offen
-ausweisen. Keine feste Zahl von Tags erzwingen. Regression bleibt optionale
-Diagnostik. Sie vergibt keine gültigen Tags.
+Zuerst Rolle, Kosten, Einsatzbedingungen und Alternativen unabhängig von den
+Messwerten beurteilen. Danach Drawn-, Played- und T4-WR mit jeweiligem N,
+Intervallen und Rangsumme gemeinsam prüfen. Die Verteilung des gesamten
+vergleichbaren Pools und die Konkurrenz für dieselbe Funktion als dynamische
+Referenz nutzen. Keine festen Tag-Quoten oder universellen WR-Grenzen erzwingen.
+Die drei bedingten, überlappenden Kennzahlen sind keine unabhängigen Belege
+für einen kausalen Karteneffekt. Bei Mehrfachswaps Wechselwirkungen und
+tatsächliche Entnahmeexposition beachten. Regression ist optionale Diagnostik.
 
-Der Nutzer kann anschliessend einzelne Karten mit `Protected` vor dem Entfernen schützen oder mit `Strong` als strategisch wichtig markieren, etwa eine situative Lieblingskarte. Originaltag, Override und Begründung bleiben sichtbar. Ein Override verändert keine gemessene WR. `Protected` verhindert Out-Swaps, bis der Nutzer den Schutz aufhebt. `Strong` wird bei der Auswahl berücksichtigt. Der Nutzer kann jederzeit sämtliche Flags überschreiben, ändern oder zurücksetzen, einschliesslich Stress- und späterer Einstufungen. Overrides gelten für die aktuelle Deckversion und werden nicht still auf andere Decks übertragen.
+Die Entscheidung darf bei begrenztem N getroffen werden, wenn Rolle,
+Alternativen und Ergebnisse auch bei plausibel günstigeren Werten keinen
+überzeugenden Slot erwarten lassen. Unsicherheit bei kleinen oder fehlenden
+Stichproben, unvollständiger Pilotlogik oder entscheidenden Wechselwirkungen
+offenlegen. Hohe Played-WR kann günstige Einsatzselektion widerspiegeln.
+Ein tiefer T4-Wert ist für einen späten Finisher anders zu bewerten als für Ramp.
+`High Situationality` bleibt ein separates fachliches Flag und schützt nicht
+automatisch vor Weak. Es ist kein vierter Tag.
+
+Nutzer können alle Tags und Flags überschreiben. `Protected` verhindert
+Entnahme bis zur Aufhebung. Ein `Strong`-Override kennzeichnet strategische
+Priorität. Originalurteil, Override und Begründung getrennt erhalten. Overrides
+verändern keine Messwerte. Frühere Läufe getrennt halten. Bei einer erneuten
+Gesamtbewertung zuerst den letzten vollständigen Pool prüfen, danach bei Bedarf
+neuere eingeschränkte Läufe separat heranziehen und Änderungen begründen.
 
 ## Stress Tests
 
@@ -208,9 +219,14 @@ getrennt.
 
 ## In- und Out-Entscheidungen
 
-Die qualitative Einstufung gilt für beide Pools. In-Kandidaten dürfen als
-plausible Alternativen vorgemerkt werden. Für Out-Empfehlungen zurückhaltender
-entscheiden und Rollenabdeckung, konkrete Alternativen sowie tatsächliche
+Die gleiche Wettbewerbsfrage gilt für Mainboard und Testboard. Bei
+Out-Empfehlungen Rollenabdeckung, Alternativen und tatsächliche
 Entnahmebeobachtungen prüfen. Ein hoher Drawn-N allein belegt keinen
 Austauscheffekt. Vorschläge bleiben bis zur Nutzerfreigabe unverbindlich.
 Nutzer-Overrides bleiben erhalten.
+
+Bei einem qualifizierten Pool ist dessen versioniertes Auswahlmanifest für
+folgende Läufe zu verwenden. Bei Aragorn ist dies
+`projects/aragorn/qualified_pool_b4.json`. Historische Vollpools bleiben
+erhalten. Ein erneutes Einbeziehen von OUT-Karten setzt eine neue begründete
+Qualifikation oder einen Nutzer-Override voraus.
