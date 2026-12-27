@@ -38,7 +38,7 @@ def install(choose):
             g.pay(plan)
             g._sac_tutor_value=creature_value(sacrifice)
             g.board.remove(sacrifice)
-            if not sacrifice['token']:g.grave.append(sacrifice['n'])
+            if not sacrifice['token'] and sacrifice['n']!=sim.cmd:g.grave.append(sacrifice['n'])
             plan=([],{},g.pool[:],[])
         return old_cast(g,n,plan)
 

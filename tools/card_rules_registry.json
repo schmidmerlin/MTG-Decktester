@@ -166,6 +166,47 @@
       "tests": [
         "projects/aragorn/tests/test_eowyn.py::EowynTests.test_combat_trigger_once"
       ]
+    },
+    "Finale of Devastation": {
+      "rules": [
+        "baseline_v06/engine/finale_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_finale.py::FinaleTests.test_grave_small",
+        "projects/aragorn/tests/test_finale.py::FinaleTests.test_library_large"
+      ]
+    },
+    "Natural Order": {
+      "rules": [
+        "projects/aragorn/tests/combined_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_cost_tutors.py::CostTutorTests.test_natural_order"
+      ]
+    },
+    "Crop Rotation": {
+      "rules": [
+        "projects/aragorn/tests/combined_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_cost_tutors.py::CostTutorTests.test_crop_rotation"
+      ]
+    },
+    "Imperial Recruiter": {
+      "rules": [
+        "baseline_v06/engine/sim.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_legacy_tutors.py::LegacyTutorTests.test_imperial"
+      ]
+    },
+    "Gamble": {
+      "rules": [
+        "projects/aragorn/tests/combined_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_legacy_tutors.py::LegacyTutorTests.test_gamble_discards"
+      ]
     }
   }
 }

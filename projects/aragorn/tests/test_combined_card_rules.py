@@ -8,7 +8,7 @@ import combined_card_rules as rules
 class TutorTests(unittest.TestCase):
     def test_top_tutor_shuffles_then_puts_target_on_top(self):
         g = SimpleNamespace(lib=["Sol Ring", "Forest"], r=__import__("random").Random(1),
-                            priority=lambda n: 1, board=[])
+                            priority=lambda n: 1, board=[], logx=__import__('collections').defaultdict(__import__('collections').Counter))
         with patch.object(rules.sim, "mv", return_value=1):
             rules.resolve_tutor(g, "Enlightened Tutor")
         self.assertEqual(g.lib[-1], "Sol Ring")
@@ -18,7 +18,7 @@ class TutorTests(unittest.TestCase):
         hand, grave, accesses = ["Forest"], [], []
         g = SimpleNamespace(lib=["Sol Ring"], hand=hand, grave=grave, board=[],
                             r=__import__("random").Random(1),
-                            priority=lambda n: 1, access=lambda n, s: accesses.append((n,s)))
+                            priority=lambda n: 1, access=lambda n, s: accesses.append((n,s)), logx=__import__('collections').defaultdict(__import__('collections').Counter))
         with patch.object(rules.sim, "mv", return_value=1):
             rules.resolve_tutor(g, "Gamble")
         self.assertEqual(len(hand), 1)

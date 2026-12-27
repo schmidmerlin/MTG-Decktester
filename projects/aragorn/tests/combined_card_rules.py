@@ -13,6 +13,12 @@ def choose(g, names):
     return max(sorted(names), key=lambda n: (g.priority(n), -sim.mv(n)))
 
 
+def green_creature(p):
+    if p['token']:
+        return p['token'] in ('twotone',)
+    return 'G' in sim.spellcols(p['n'])
+
+
 def resolve_tutor(g, n):
     if n in TOP:
         target = choose(g, [x for x in g.lib if TOP[n](x)])
@@ -28,6 +34,7 @@ def resolve_tutor(g, n):
         g.lib.remove(target)
     g.r.shuffle(g.lib)
     if target is not None:
+        g.logx['tutor'][n]+=1
         if n in TOP:
             g.lib.append(target)
         elif n == "Gamble":
@@ -96,7 +103,7 @@ def install():
         if n in ("Farewell", "Cyclonic Rift"):
             return 8 if any(p.alive for p in g.table.players[1:]) else -100
         if n in TUTORS:
-            if n == "Natural Order" and not any("G" in sim.spellcols(p["n"]) for p in g.creatures() if not p["token"]):
+            if n == "Natural Order" and not any(green_creature(p) for p in g.creatures()):
                 return -100
             if n == "Crop Rotation" and not any(p["land"] for p in g.board):
                 return -100
@@ -129,7 +136,7 @@ def install():
             g._rift_cast_overload = plan is getattr(g, "_rift_plan", None)
         if n in ("Natural Order", "Crop Rotation"):
             options = [p for p in g.board if (p["land"] if n == "Crop Rotation" else
-                       p["cre"] and not p["token"] and "G" in sim.spellcols(p["n"]))]
+                       p["cre"] and green_creature(p))]
             if not options:
                 raise ValueError("Missing additional cost for " + n)
             q = min(options, key=lambda p: (p["tap"], g.effective_power(p) if p["cre"] else 0))
@@ -138,7 +145,7 @@ def install():
             src = []
             plan = (src, {}, g.pool[:], [])
             g.board.remove(q)
-            if not q["token"]:
+            if not q["token"] and q['n']!=sim.cmd:
                 g.grave.append(q["n"])
         return old_cast(g, n, plan)
     def resolve(g, n):

@@ -31,6 +31,8 @@ import sac_tutor_rules
 sac_tutor_rules.install(choose)
 import multicolor_triggers
 multicolor_triggers.install()
+import finale_rules
+finale_rules.install(choose)
 
 def validate():
     import sys
