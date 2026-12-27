@@ -6,7 +6,7 @@ Explorative Swaps erfassen breite Daten über Karten und Deckzusammensetzungen. 
 
 ## Exploratory Swaps
 
-- Ausgangsliste und Testboard vor dem Start registrieren. Commander bleibt separat. Aus dem Maindeck und dem verfügbaren Testboard gleich viele Karten zufällig ohne Zurücklegen ziehen und austauschen. Länder dürfen gegen Nichtländer und umgekehrt getauscht werden. Keine Kategorien, Ranglisten, geschützten Slots oder festen Paare vorgeben. Decklegalität, Farbidentität, Singleton und Deckgrösse bleiben zwingend.
+- Ausgangsliste und Testboard vor dem Start registrieren. Commander bleibt separat. Aus dem Maindeck und dem verfügbaren Testboard gleich viele Karten zufällig ohne Zurücklegen ziehen und austauschen. Im normalen freien Verfahren dürfen Länder gegen Nichtländer und umgekehrt getauscht werden. Für ausdrücklich landgeschützte Hochtests gilt die Ausnahme unten. Keine Kategorien, Ranglisten, geschützten Slots oder festen Paare vorgeben. Decklegalität, Farbidentität, Singleton und Deckgrösse bleiben zwingend.
 - Startgrenzen für die maximale Anzahl gleichzeitig getauschter Karten pro Seite sind vorläufige praktische Werte. Sie sind keine statistisch bewiesenen Optima.
 
 | Testboard-Grösse | Maximaler Startwert |
@@ -109,16 +109,31 @@ Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](GITHUB_PAGES.md) veröffentl
 ## Game Changer swaps
 
 Use the dated official Game Changer list and Commander colour identity and
-legality to build the eligible pool. Enforce at most six GCs and the B4
-permanent-fast-mana limit of three. Record the source and card-rule readiness
+legality to build the eligible pool. For later individual swaps enforce at most six GCs and the B4
+permanent-fast-mana limit of three. These limits do not apply to exploratory high tests. Record the source and card-rule readiness
 separately. Never treat an unimplemented card as a valid simulation.
 
 For Aragorn, `projects/aragorn/tests/run_gc_swap.py` replaces each incumbent
-GC in turn with each pilot-ready candidate, using matched seed positions per
+GC in turn with each candidate after all candidates are implemented, using matched seed positions per
 slot. The reference is simulated once per seed. Report paired deck-WR changes
 per slot and pooled across balanced GC slots. Keep technical limits separate.
-The current pilot does not support every eligible card. The pool manifest
-lists pending rules and no results are imputed for those cards.
+The pool manifest lists pending rules. The runner stops before simulation
+while any candidate remains unimplemented. No results are imputed.
 
 Run and report commands are documented in the GC result README. No test
 changes the active deck automatically.
+
+## Implementierung vor Tests
+
+Alle Karten des gewählten Testpools müssen vor der ersten Partie im verwendeten Pilotmodell implementiert und anhand gezielter Spielsituationen geprüft sein. Dazu gehören Typen, Kosten, Bedingungen, Entscheidungen und relevante Folgeeffekte. Keine Platzhalter, stillen Ausschlüsse oder Auswertung nicht implementierter Karten. Fehlende Regeln mit Kartennamen melden und den Lauf vor der Simulation stoppen. Eine reine Metadatenregistrierung reicht nicht. Bereits implementierte Karten bei Änderungen an gemeinsamen Regeln erneut gezielt prüfen.
+
+## Landgeschützte kombinierte Hochtests für Aragorn
+
+Diese ausdrücklich gewählte Variante verwendet den vollständigen deduplizierten Pool aus Testboard und farblich zulässigen Game Changern ausserhalb des Maindecks. Keine Rangfilter. Die GC-Anzahl und die Fast-Mana-Anzahl werden in diesem Hochtest weder begrenzt noch zur Auswahl verwendet. Die Grenzen gelten wieder bei späteren individuellen Swaps. Farbidentität, Singleton, 99 Karten und die exakte Anzahl landfähiger Karten bleiben erhalten. MDFCs zählen gemäss der dokumentierten Landklassifikation einmal.
+
+Länder können gegen Länder getauscht werden. Die Zufallsauswahl ist gleichverteilt über alle zulässigen Paare aus gleich grossen Entnahme- und Zugabemengen mit gleicher Landanzahl. Die Zahl der getauschten Länder wird entsprechend der Anzahl möglicher Kombinationen gezogen. Danach werden die Karten innerhalb der Gruppen zufällig ausgewählt. Es gibt keine festen Kartenpaare.
+
+Für den aktuellen Pool beträgt der Startwert acht Swaps je Seite. Zunächst 120 Varianten mit 40 Partien gegen B4 und den etablierten Gegnergewichten planen. Dies sind 4 800 Partien insgesamt, maximal 300 pro Variante. Die Abdeckung pro Karte prüfen und bei Bedarf weitere Varianten separat kennzeichnen. Die Planung allein erzeugt keine Messergebnisse.
+
+Der Runner liegt unter `projects/aragorn/tests/run_combined_exploratory.py`. Mit `--plan-only` kann die Auswahl ohne Partien erstellt werden. Ohne diesen Schalter stoppt der Vorabcheck bei noch offenen Karten. Erst nach Implementierung und Regeltests aller Karten den Lauf starten. Ergebnisse gemäss [Reporting](REPORTING.md) und [GitHub Pages](GITHUB_PAGES.md) veröffentlichen.
+

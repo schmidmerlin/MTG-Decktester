@@ -1,0 +1,2882 @@
+[
+  {
+    "id": 0,
+    "removed": [
+      "Breeding Pool",
+      "Plaza of Heroes",
+      "Beregond of the Guard",
+      "Sol Ring",
+      "Samut, Hazoret's Champion",
+      "Delighted Halfling",
+      "Recruiter of the Guard",
+      "Eladamri's Call"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Glacial Chasm",
+      "Generous Gift",
+      "Rhystic Study",
+      "Veil of Summer",
+      "Natural Order",
+      "Chrome Mox",
+      "Force of Will"
+    ],
+    "deck_sha256": "c29c08ac63647f30efe5e550d33f583e340a5d8a0f11327d5b2d467b84338450"
+  },
+  {
+    "id": 1,
+    "removed": [
+      "Wooded Foothills",
+      "Rejuvenating Springs",
+      "Samut, Hazoret's Champion",
+      "Ranger-Captain of Eos",
+      "Beregond of the Guard",
+      "Drannith Magistrate",
+      "Mentor of the Meek",
+      "Chulane, Teller of Tales"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Glacial Chasm",
+      "Worldly Tutor",
+      "Grand Arbiter Augustin IV",
+      "Grim Monolith",
+      "Dovin's Veto",
+      "King T'Challa",
+      "Intuition"
+    ],
+    "deck_sha256": "a5859eb248222a6b8ab1ab76d3feed0ee7ba87dda4b68cd3f974ea72043fb788"
+  },
+  {
+    "id": 2,
+    "removed": [
+      "Samut, Hazoret's Champion",
+      "Fierce Guardianship",
+      "Inga and Esika",
+      "Arcane Denial",
+      "Overwhelming Stampede",
+      "Dennick, Pious Apprentice",
+      "Sol Ring",
+      "Eladamri's Call"
+    ],
+    "added": [
+      "Mana Vault",
+      "Gamble",
+      "Worldly Tutor",
+      "Chaos Warp",
+      "Veil of Summer",
+      "Crop Rotation",
+      "Cyclonic Rift",
+      "Teferi's Protection"
+    ],
+    "deck_sha256": "f2722d7db56c6b256d3703d304a6f7e8ccf7743a0d2d595113dc39c5e1e996b7"
+  },
+  {
+    "id": 3,
+    "removed": [
+      "Witch Enchanter",
+      "Avacyn's Pilgrim",
+      "Inga and Esika",
+      "Containment Priest",
+      "Arcane Signet",
+      "Heronblade Elite",
+      "Lavinia, Azorius Renegade",
+      "Captain Sisay"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Boros Charm",
+      "Tamiyo's Safekeeping",
+      "Force of Will",
+      "Farewell",
+      "Resculpt",
+      "Displacer Kitten",
+      "Grim Monolith"
+    ],
+    "deck_sha256": "7b3949cb54e4aea5d8ee81d2115dd2b3f6b2f173fdb3dad934ef5ceff6b8935a"
+  },
+  {
+    "id": 4,
+    "removed": [
+      "Temple Garden",
+      "Gaea's Cradle",
+      "Elvish Mystic",
+      "Flawless Maneuver",
+      "Archivist of Oghma",
+      "Bloom Tender",
+      "Grand Abolisher",
+      "Containment Priest"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Serra's Sanctum",
+      "Lightning Greaves",
+      "Grand Arbiter Augustin IV",
+      "Generous Gift",
+      "Resculpt",
+      "Rhystic Study",
+      "Veil of Summer"
+    ],
+    "deck_sha256": "337b40ded0969d961fe810539eb38d92a09e46d0dd7354f1e7884c8298c24050"
+  },
+  {
+    "id": 5,
+    "removed": [
+      "Marsh Flats",
+      "Flooded Strand",
+      "Rejuvenating Springs",
+      "Mass Appeal",
+      "Enduring Vitality",
+      "Esper Sentinel",
+      "Birds of Paradise",
+      "Forth Eorlingas!"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Field of the Dead",
+      "Mishra's Workshop",
+      "Underworld Breach",
+      "Smothering Tithe",
+      "Generous Gift",
+      "Get Lost",
+      "Mox Diamond"
+    ],
+    "deck_sha256": "b50946001e9725bfdad1a22a0f6137548181e0dda2527d00fb516e9ccf555b09"
+  },
+  {
+    "id": 6,
+    "removed": [
+      "City of Brass",
+      "Sink into Stupor",
+      "Bloom Tender",
+      "Sol Ring",
+      "Voice of Victory",
+      "Archivist of Oghma",
+      "Torens, Fist of the Angels",
+      "Flawless Maneuver"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Ancient Tomb",
+      "Mana Vault",
+      "Lion's Eye Diamond",
+      "Farewell",
+      "Flusterstorm",
+      "Gamble",
+      "Chaos Warp"
+    ],
+    "deck_sha256": "41068dc0026a0d6a820252a7e759e82ede347b7fbe433e3b1c10dff8b512efc0"
+  },
+  {
+    "id": 7,
+    "removed": [
+      "Enduring Vitality",
+      "Intruder Alarm",
+      "Adeline, Resplendent Cathar",
+      "Horn of Gondor",
+      "Birds of Paradise",
+      "Professional Face-Breaker",
+      "Fierce Guardianship",
+      "Erode"
+    ],
+    "added": [
+      "Natural Order",
+      "Thassa's Oracle",
+      "Sylvan Primordial",
+      "Aragorn and Arwen, Wed",
+      "Beast Within",
+      "Flusterstorm",
+      "Grand Arbiter Augustin IV",
+      "Heroic Intervention"
+    ],
+    "deck_sha256": "4781c43be9d607b571e058168195997f29255e0c55a994fb98d5f0d395532da0"
+  },
+  {
+    "id": 8,
+    "removed": [
+      "Mountain",
+      "Erode",
+      "Eladamri's Call",
+      "Fierce Guardianship",
+      "Greymond, Avacyn's Stalwart",
+      "Samut, Hazoret's Champion",
+      "Selvala, Heart of the Wilds",
+      "Boromir, Warden of the Tower"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Survival of the Fittest",
+      "Dovin's Veto",
+      "King T'Challa",
+      "Farewell",
+      "Smothering Tithe",
+      "Grand Arbiter Augustin IV",
+      "Mox Amber"
+    ],
+    "deck_sha256": "345f5f3bd6d0cbd296b30803f88cdae7e1b62aee0474a5398ee90d512fd443b9"
+  },
+  {
+    "id": 9,
+    "removed": [
+      "Arid Mesa",
+      "Mountain",
+      "Galadriel, Light of Valinor",
+      "The Queen of Dale",
+      "Drannith Magistrate",
+      "Kinnan, Bonder Prodigy",
+      "Paladin Danse, Steel Maverick",
+      "Swan Song"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Glacial Chasm",
+      "Heroic Intervention",
+      "Grim Monolith",
+      "Displacer Kitten",
+      "Mana Vault",
+      "Crop Rotation",
+      "Mox Amber"
+    ],
+    "deck_sha256": "170d384faed2766396990ebacbd82d7e2188d05f49b77cf7fdb4c1bb67923966"
+  },
+  {
+    "id": 10,
+    "removed": [
+      "Paths of the Dead",
+      "Captain Sisay",
+      "Enduring Vitality",
+      "Thalia, Guardian of Thraben",
+      "Beast Whisperer",
+      "Kinnan, Bonder Prodigy",
+      "Grand Abolisher",
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Intuition",
+      "March of Otherworldly Light",
+      "Jeska's Will",
+      "Grand Arbiter Augustin IV",
+      "Mana Vault",
+      "Mox Opal",
+      "Resculpt"
+    ],
+    "deck_sha256": "897439bd94cd32cba36df06872db9ba8834492dfb30b91874a906e4b4119ba5a"
+  },
+  {
+    "id": 11,
+    "removed": [
+      "Flooded Strand",
+      "Paladin Danse, Steel Maverick",
+      "Erode",
+      "Boromir, Warden of the Tower",
+      "Kutzil, Malamet Exemplar",
+      "Captain Sisay",
+      "Torens, Fist of the Angels",
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Thassa's Oracle",
+      "Chrome Mox",
+      "Intuition",
+      "Smothering Tithe",
+      "Narset, Parter of Veils",
+      "Farewell",
+      "Aragorn and Arwen, Wed"
+    ],
+    "deck_sha256": "472f3727074af3f1d5aa2c3db665b5545215410865f0164792c18740ad2b56ff"
+  },
+  {
+    "id": 12,
+    "removed": [
+      "Scalding Tarn",
+      "Forth Eorlingas!",
+      "Kutzil, Malamet Exemplar",
+      "Roaming Throne",
+      "Green Sun's Zenith",
+      "The Queen of Dale",
+      "Bloom Tender",
+      "Voice of Victory"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Rhystic Study",
+      "Chaos Warp",
+      "Generous Gift",
+      "Mox Opal",
+      "Farewell",
+      "Heroic Intervention",
+      "Survival of the Fittest"
+    ],
+    "deck_sha256": "62dd3f4d7287d07daeda0f5176e81c6431d4d53c47ac49baf1b196905270ed06"
+  },
+  {
+    "id": 13,
+    "removed": [
+      "Arid Mesa",
+      "Gaea's Cradle",
+      "Beast Whisperer",
+      "Jetmir, Nexus of Revels",
+      "Kutzil, Malamet Exemplar",
+      "Delighted Halfling",
+      "Aura Shards",
+      "Voice of Victory"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Glacial Chasm",
+      "Displacer Kitten",
+      "Rhystic Study",
+      "March of Otherworldly Light",
+      "Mana Drain",
+      "Mystical Tutor",
+      "Resculpt"
+    ],
+    "deck_sha256": "bc7e5a80588badc5a5004104517d16d1726dc830e88ab632ed8f67990393c33c"
+  },
+  {
+    "id": 14,
+    "removed": [
+      "Gemstone Caverns",
+      "Sacred Foundry",
+      "Archivist of Oghma",
+      "Drannith Magistrate",
+      "Eladamri's Call",
+      "Arcane Signet",
+      "Flare of Fortitude",
+      "Birds of Paradise"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Mishra's Workshop",
+      "Beast Within",
+      "Chrome Mox",
+      "Teferi's Protection",
+      "Flusterstorm",
+      "An Offer You Can't Refuse",
+      "Lightning Greaves"
+    ],
+    "deck_sha256": "59f696e1636975518e666693668c29d9aa15f6692d5d577c34617a166679f37a"
+  },
+  {
+    "id": 15,
+    "removed": [
+      "Misty Rainforest",
+      "Intruder Alarm",
+      "Erode",
+      "Beregond of the Guard",
+      "The Queen of Dale",
+      "Swan Song",
+      "Elvish Mystic",
+      "Fyndhorn Elves"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Displacer Kitten",
+      "Natural Order",
+      "Éowyn, Shieldmaiden",
+      "Lightning Greaves",
+      "Mox Diamond",
+      "Mox Opal",
+      "Mana Drain"
+    ],
+    "deck_sha256": "33c169a2d1b9e548730aaad4132291574315cb996ff7b8c47fd146ec453d925b"
+  },
+  {
+    "id": 16,
+    "removed": [
+      "City of Brass",
+      "Fyndhorn Elves",
+      "Lavinia, Azorius Renegade",
+      "Beast Whisperer",
+      "Path to Exile",
+      "Drannith Magistrate",
+      "Adeline, Resplendent Cathar",
+      "Aura Shards"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Mox Diamond",
+      "Grand Arbiter Augustin IV",
+      "Mana Drain",
+      "Chrome Mox",
+      "Smothering Tithe",
+      "Mox Amber",
+      "Natural Order"
+    ],
+    "deck_sha256": "2a8f37b45ad81909a6609e99954ff7f6dfecb6af091c49c2b95e21ec0def894c"
+  },
+  {
+    "id": 17,
+    "removed": [
+      "Yavimaya, Cradle of Growth",
+      "Stomping Ground",
+      "Arcane Denial",
+      "Flare of Fortitude",
+      "Llanowar Elves",
+      "Avacyn's Pilgrim",
+      "Dennick, Pious Apprentice",
+      "Bloom Tender"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Ancient Tomb",
+      "Flusterstorm",
+      "Survival of the Fittest",
+      "Heroic Intervention",
+      "Crop Rotation",
+      "Underworld Breach",
+      "Lion's Eye Diamond"
+    ],
+    "deck_sha256": "c1237278c8d1e7da5472c05d834126554927377e770dbeae6c96d25f4fccf50f"
+  },
+  {
+    "id": 18,
+    "removed": [
+      "Hallowed Fountain",
+      "Bountiful Promenade",
+      "Ranger-Captain of Eos",
+      "The One Ring",
+      "Boromir, Warden of the Tower",
+      "Birds of Paradise",
+      "Samut, Hazoret's Champion",
+      "Inga and Esika"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Serra's Sanctum",
+      "Mystical Tutor",
+      "Aragorn and Arwen, Wed",
+      "Worldly Tutor",
+      "Chaos Warp",
+      "Mox Diamond",
+      "Lion's Eye Diamond"
+    ],
+    "deck_sha256": "93e8601154177cd1d6721c469a5e655bdbcff5c59d83d5f47c9c4cc79181f07d"
+  },
+  {
+    "id": 19,
+    "removed": [
+      "Otawara, Soaring City",
+      "Kinnan, Bonder Prodigy",
+      "Galadriel, Light of Valinor",
+      "Path to Exile",
+      "Elvish Mystic",
+      "Arcane Denial",
+      "Fyndhorn Elves",
+      "Roaming Throne"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Flusterstorm",
+      "Gifts Ungiven",
+      "Get Lost",
+      "Lion's Eye Diamond",
+      "Survival of the Fittest",
+      "March of Otherworldly Light",
+      "Veil of Summer"
+    ],
+    "deck_sha256": "94be3449024326c796f6b130f33ab3f12e57dbdf0dee2e7cf89e38ba5643060f"
+  },
+  {
+    "id": 20,
+    "removed": [
+      "Enduring Vitality",
+      "Noble Hierarch",
+      "Thalia, Guardian of Thraben",
+      "Erode",
+      "Beast Whisperer",
+      "Avacyn's Pilgrim",
+      "Mother of Runes",
+      "Jetmir, Nexus of Revels"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Worldly Tutor",
+      "Teferi's Protection",
+      "Resculpt",
+      "Heroic Intervention",
+      "Crop Rotation",
+      "Get Lost",
+      "Mox Opal"
+    ],
+    "deck_sha256": "76835241011f53e67e55fb4edf96e19d0b80992b4a598130ec3861b46fa826f9"
+  },
+  {
+    "id": 21,
+    "removed": [
+      "Flooded Strand",
+      "Temple Garden",
+      "Arcane Denial",
+      "Forth Eorlingas!",
+      "Avacyn's Pilgrim",
+      "Intruder Alarm",
+      "Erode",
+      "Recruiter of the Guard"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Serra's Sanctum",
+      "Beast Within",
+      "Force of Will",
+      "Mystical Tutor",
+      "Chrome Mox",
+      "Intuition",
+      "Flusterstorm"
+    ],
+    "deck_sha256": "71bd998b56eeb571fb3741564290108b2125369168b292bcec07b7436b9590c2"
+  },
+  {
+    "id": 22,
+    "removed": [
+      "Bountiful Promenade",
+      "Inga and Esika",
+      "Overwhelming Stampede",
+      "Galadriel, Light of Valinor",
+      "The Queen of Dale",
+      "Kinnan, Bonder Prodigy",
+      "Jetmir, Nexus of Revels",
+      "Flare of Fortitude"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "King T'Challa",
+      "Underworld Breach",
+      "Flusterstorm",
+      "Seedborn Muse",
+      "March of Otherworldly Light",
+      "Éowyn, Shieldmaiden",
+      "Grand Arbiter Augustin IV"
+    ],
+    "deck_sha256": "cb5ebde4d976df4c74ee71903b3112e86cffd803341071902f8b9c9dace09f46"
+  },
+  {
+    "id": 23,
+    "removed": [
+      "Witch Enchanter",
+      "Delighted Halfling",
+      "Samut, Hazoret's Champion",
+      "Roaming Throne",
+      "Inga and Esika",
+      "The Queen of Dale",
+      "Paladin Danse, Steel Maverick",
+      "Archivist of Oghma"
+    ],
+    "added": [
+      "Field of the Dead",
+      "An Offer You Can't Refuse",
+      "Mana Vault",
+      "Chrome Mox",
+      "Tamiyo's Safekeeping",
+      "Aragorn and Arwen, Wed",
+      "Grand Arbiter Augustin IV",
+      "Get Lost"
+    ],
+    "deck_sha256": "51ce6f7961456ee85f76c51932b2e9d6ea3a2f28860128f98dccf0f470c915a4"
+  },
+  {
+    "id": 24,
+    "removed": [
+      "Roaming Throne",
+      "Beregond of the Guard",
+      "Noble Hierarch",
+      "Erode",
+      "Kutzil, Malamet Exemplar",
+      "Intruder Alarm",
+      "Captain Sisay",
+      "Horn of Gondor"
+    ],
+    "added": [
+      "Mox Amber",
+      "Natural Order",
+      "Tamiyo's Safekeeping",
+      "Enlightened Tutor",
+      "Thassa's Oracle",
+      "Mox Diamond",
+      "Lightning Greaves",
+      "King T'Challa"
+    ],
+    "deck_sha256": "13f86f7a6d0ea57650417d711f720a934590fb8b01368c43b7612f72757d3b9c"
+  },
+  {
+    "id": 25,
+    "removed": [
+      "Wooded Foothills",
+      "Yavimaya, Cradle of Growth",
+      "Dennick, Pious Apprentice",
+      "Esper Sentinel",
+      "Ranger-Captain of Eos",
+      "Torens, Fist of the Angels",
+      "Eladamri's Call",
+      "The One Ring"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "The Tabernacle at Pendrell Vale",
+      "Beast Within",
+      "March of Otherworldly Light",
+      "Survival of the Fittest",
+      "Cyclonic Rift",
+      "Natural Order",
+      "Mox Amber"
+    ],
+    "deck_sha256": "b10a243c1257e4678f3942c2827aae25c801241fc2a18760aef4e81f01d44964"
+  },
+  {
+    "id": 26,
+    "removed": [
+      "Marsh Flats",
+      "Exotic Orchard",
+      "Thalia, Guardian of Thraben",
+      "Path to Exile",
+      "Arcane Denial",
+      "Flawless Maneuver",
+      "Kinnan, Bonder Prodigy",
+      "Beregond of the Guard"
+    ],
+    "added": [
+      "Field of the Dead",
+      "The Tabernacle at Pendrell Vale",
+      "Crop Rotation",
+      "Mana Vault",
+      "Seedborn Muse",
+      "Enlightened Tutor",
+      "Gamble",
+      "Heroic Intervention"
+    ],
+    "deck_sha256": "5ff25f5b168935ac17d7b48b50ae3cab4a7fae26b2f395a476f05f37bbb6f1ec"
+  },
+  {
+    "id": 27,
+    "removed": [
+      "Boseiju, Who Endures",
+      "Arcane Denial",
+      "Selvala, Heart of the Wilds",
+      "Erode",
+      "Birds of Paradise",
+      "Beregond of the Guard",
+      "Beast Whisperer",
+      "Horn of Gondor"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Displacer Kitten",
+      "Boros Charm",
+      "Flusterstorm",
+      "Gifts Ungiven",
+      "Natural Order",
+      "Narset, Parter of Veils",
+      "Grim Monolith"
+    ],
+    "deck_sha256": "44b9f5f3bfbc482d60f0b5a4d6445fd27b944f99ccd2b6a6d7663d65e4b54d4d"
+  },
+  {
+    "id": 28,
+    "removed": [
+      "Plains",
+      "Plaza of Heroes",
+      "Spectator Seating",
+      "Erode",
+      "Green Sun's Zenith",
+      "Sol Ring",
+      "Kyler, Sigardian Emissary",
+      "Selvala, Heart of the Wilds"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Serra's Sanctum",
+      "Ancient Tomb",
+      "Éowyn, Shieldmaiden",
+      "Mox Amber",
+      "Mox Diamond",
+      "Mana Vault",
+      "Crop Rotation"
+    ],
+    "deck_sha256": "ba077180f29a6271d42a7823048dd5e3419d79a66529761d0b53cd45e217a87b"
+  },
+  {
+    "id": 29,
+    "removed": [
+      "Temple Garden",
+      "Command Tower",
+      "Enduring Vitality",
+      "Thalia, Guardian of Thraben",
+      "Dennick, Pious Apprentice",
+      "Green Sun's Zenith",
+      "Galadriel, Light of Valinor",
+      "Kinnan, Bonder Prodigy"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Field of the Dead",
+      "Grand Arbiter Augustin IV",
+      "An Offer You Can't Refuse",
+      "Force of Will",
+      "Thassa's Oracle",
+      "Resculpt",
+      "Teferi's Protection"
+    ],
+    "deck_sha256": "7d57af5b1bce3883bfc5f2088321756a442fe0bce3b1dafc0be4410348fe9ca8"
+  },
+  {
+    "id": 30,
+    "removed": [
+      "Forest",
+      "Command Tower",
+      "Captain Sisay",
+      "Noble Hierarch",
+      "Adeline, Resplendent Cathar",
+      "Birds of Paradise",
+      "The One Ring",
+      "Containment Priest"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Glacial Chasm",
+      "Teferi's Protection",
+      "Generous Gift",
+      "Gamble",
+      "Gifts Ungiven",
+      "Mox Diamond",
+      "Seedborn Muse"
+    ],
+    "deck_sha256": "236f92f35e8d52b05ef7a4acd2b901df4f5457de3b5bd494877aa3c67a608500"
+  },
+  {
+    "id": 31,
+    "removed": [
+      "Spectator Seating",
+      "Birds of Paradise",
+      "Mentor of the Meek",
+      "Torens, Fist of the Angels",
+      "Esper Sentinel",
+      "Swords to Plowshares",
+      "Jetmir, Nexus of Revels",
+      "Dennick, Pious Apprentice"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Seedborn Muse",
+      "Skullclamp",
+      "Worldly Tutor",
+      "Rhystic Study",
+      "Jeska's Will",
+      "Beast Within",
+      "Heroic Intervention"
+    ],
+    "deck_sha256": "4612336e38ffdf8b0419c65436ccb05507887245af1f4a4f16a20c6baf30e183"
+  },
+  {
+    "id": 32,
+    "removed": [
+      "Otawara, Soaring City",
+      "Elvish Mystic",
+      "Greymond, Avacyn's Stalwart",
+      "Sol Ring",
+      "Welcoming Vampire",
+      "Intruder Alarm",
+      "Captain Sisay",
+      "Kinnan, Bonder Prodigy"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Cyclonic Rift",
+      "Boros Charm",
+      "Tamiyo's Safekeeping",
+      "Displacer Kitten",
+      "Get Lost",
+      "An Offer You Can't Refuse",
+      "Enlightened Tutor"
+    ],
+    "deck_sha256": "b6ec3093686f5982a6e72cb351c4011b139f7b7c24ec86bdbf3b7d676346b50c"
+  },
+  {
+    "id": 33,
+    "removed": [
+      "Breeding Pool",
+      "Boseiju, Who Endures",
+      "Containment Priest",
+      "Chulane, Teller of Tales",
+      "Eladamri's Call",
+      "Recruiter of the Guard",
+      "Mother of Runes",
+      "Swords to Plowshares"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Mishra's Workshop",
+      "Grim Monolith",
+      "Sylvan Primordial",
+      "Jeska's Will",
+      "Heroic Intervention",
+      "Beast Within",
+      "An Offer You Can't Refuse"
+    ],
+    "deck_sha256": "2a7157036b229a4addab2c4626c931ff6f8f0bfa5c801e576bd9a67c29229c18"
+  },
+  {
+    "id": 34,
+    "removed": [
+      "Forest",
+      "Temple Garden",
+      "Noble Hierarch",
+      "Intruder Alarm",
+      "Samut, Hazoret's Champion",
+      "Eladamri's Call",
+      "Ranger-Captain of Eos",
+      "Inga and Esika"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "The Tabernacle at Pendrell Vale",
+      "Thassa's Oracle",
+      "Jeska's Will",
+      "Intuition",
+      "An Offer You Can't Refuse",
+      "Éowyn, Shieldmaiden",
+      "Mystical Tutor"
+    ],
+    "deck_sha256": "96e4eed7274adeb0c72504a728616b1f30097a7aedc1200625fa2beda52d6571"
+  },
+  {
+    "id": 35,
+    "removed": [
+      "Kinnan, Bonder Prodigy",
+      "Noble Hierarch",
+      "Kutzil, Malamet Exemplar",
+      "Elvish Mystic",
+      "Boromir, Warden of the Tower",
+      "Fierce Guardianship",
+      "Beast Whisperer",
+      "Flare of Fortitude"
+    ],
+    "added": [
+      "Displacer Kitten",
+      "Seedborn Muse",
+      "Crop Rotation",
+      "Jeska's Will",
+      "Mox Diamond",
+      "Gifts Ungiven",
+      "An Offer You Can't Refuse",
+      "Sylvan Primordial"
+    ],
+    "deck_sha256": "72a455c7ace564c5a644c6daee3504369061d2e12f009dab1cea63666ab44f4a"
+  },
+  {
+    "id": 36,
+    "removed": [
+      "Sea of Clouds",
+      "Yavimaya, Cradle of Growth",
+      "Fierce Guardianship",
+      "Greymond, Avacyn's Stalwart",
+      "Jetmir, Nexus of Revels",
+      "Noble Hierarch",
+      "Archivist of Oghma",
+      "Forth Eorlingas!"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Mishra's Workshop",
+      "Intuition",
+      "Boros Charm",
+      "King T'Challa",
+      "Grand Arbiter Augustin IV",
+      "Seedborn Muse",
+      "Enlightened Tutor"
+    ],
+    "deck_sha256": "361180fcd158e01bc9356409e33438ba4ff8d0fb977f4c9be6b3268b5d4f0cb0"
+  },
+  {
+    "id": 37,
+    "removed": [
+      "City of Brass",
+      "Samut, Hazoret's Champion",
+      "Dennick, Pious Apprentice",
+      "Beast Whisperer",
+      "Boromir, Warden of the Tower",
+      "Paladin Danse, Steel Maverick",
+      "Greymond, Avacyn's Stalwart",
+      "Jetmir, Nexus of Revels"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Survival of the Fittest",
+      "Crop Rotation",
+      "Resculpt",
+      "Mox Amber",
+      "Chaos Warp",
+      "Get Lost",
+      "Gamble"
+    ],
+    "deck_sha256": "81906879f9195094ffe3c13d7eabf75ac4f2537c5734fbfef3dab47befe471a2"
+  },
+  {
+    "id": 38,
+    "removed": [
+      "Stomping Ground",
+      "Arid Mesa",
+      "Henneth Annûn",
+      "Boromir, Warden of the Tower",
+      "Fyndhorn Elves",
+      "Containment Priest",
+      "Beregond of the Guard",
+      "Mass Appeal"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Mishra's Workshop",
+      "The Tabernacle at Pendrell Vale",
+      "Dovin's Veto",
+      "Heroic Intervention",
+      "Grand Arbiter Augustin IV",
+      "Crop Rotation",
+      "Boros Charm"
+    ],
+    "deck_sha256": "353b150be53777c81a6cc3c199e2b31c4b8642967d87f49acb0a05e6660a31bd"
+  },
+  {
+    "id": 39,
+    "removed": [
+      "Spectator Seating",
+      "Fierce Guardianship",
+      "Fyndhorn Elves",
+      "Grand Abolisher",
+      "Ranger-Captain of Eos",
+      "Arcane Denial",
+      "Mass Appeal",
+      "Kinnan, Bonder Prodigy"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Grand Arbiter Augustin IV",
+      "Grim Monolith",
+      "Cyclonic Rift",
+      "Mana Drain",
+      "Veil of Summer",
+      "Mystical Tutor",
+      "Farewell"
+    ],
+    "deck_sha256": "df3d544c69b325c3367f36dd82aad0256ceaea319fcf59bba0790fb9f616a314"
+  },
+  {
+    "id": 40,
+    "removed": [
+      "Flooded Strand",
+      "Paths of the Dead",
+      "Swan Song",
+      "Chulane, Teller of Tales",
+      "Captain Sisay",
+      "Delighted Halfling",
+      "Containment Priest",
+      "Bloom Tender"
+    ],
+    "added": [
+      "Field of the Dead",
+      "The Tabernacle at Pendrell Vale",
+      "Rhystic Study",
+      "An Offer You Can't Refuse",
+      "Dovin's Veto",
+      "Mox Amber",
+      "Mystical Tutor",
+      "Chrome Mox"
+    ],
+    "deck_sha256": "1e59d25d3453d37de9bd9886e986e7a0014919fa28767442091f7acf8c1983d4"
+  },
+  {
+    "id": 41,
+    "removed": [
+      "Hushwood Verge",
+      "Noble Hierarch",
+      "Eladamri's Call",
+      "Galadriel, Light of Valinor",
+      "Arcane Signet",
+      "Fierce Guardianship",
+      "Horn of Gondor",
+      "Green Sun's Zenith"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Beast Within",
+      "Dovin's Veto",
+      "Thassa's Oracle",
+      "Jeska's Will",
+      "Narset, Parter of Veils",
+      "Displacer Kitten",
+      "Mox Opal"
+    ],
+    "deck_sha256": "f2f2094af7bffd9a505c9236077c6e4c358020b6dc162f5af8e989af796c6474"
+  },
+  {
+    "id": 42,
+    "removed": [
+      "Hushwood Verge",
+      "Fyndhorn Elves",
+      "Roaming Throne",
+      "Kinnan, Bonder Prodigy",
+      "Jetmir, Nexus of Revels",
+      "Greymond, Avacyn's Stalwart",
+      "The One Ring",
+      "Mother of Runes"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Dovin's Veto",
+      "Beast Within",
+      "Narset, Parter of Veils",
+      "Survival of the Fittest",
+      "Gifts Ungiven",
+      "Enlightened Tutor",
+      "Thassa's Oracle"
+    ],
+    "deck_sha256": "1b8c85df16a58f57c443f2af9664b652f40c0ecf599238e3c57229a3dc0fd638"
+  },
+  {
+    "id": 43,
+    "removed": [
+      "Temple Garden",
+      "Breeding Pool",
+      "Eladamri's Call",
+      "Kinnan, Bonder Prodigy",
+      "Galadriel, Light of Valinor",
+      "Roaming Throne",
+      "Captain Sisay",
+      "Esper Sentinel"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Field of the Dead",
+      "Mox Opal",
+      "Force of Will",
+      "Intuition",
+      "Get Lost",
+      "Crop Rotation",
+      "Mana Drain"
+    ],
+    "deck_sha256": "5cae8039b494dde7421aabda65e4555596dbde18156ccabbae1ea2aa7ffac51d"
+  },
+  {
+    "id": 44,
+    "removed": [
+      "Gemstone Caverns",
+      "Flare of Fortitude",
+      "Dennick, Pious Apprentice",
+      "Sol Ring",
+      "Professional Face-Breaker",
+      "Avacyn's Pilgrim",
+      "Elvish Mystic",
+      "Kinnan, Bonder Prodigy"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Smothering Tithe",
+      "Chaos Warp",
+      "Enlightened Tutor",
+      "March of Otherworldly Light",
+      "Jeska's Will",
+      "Gamble",
+      "Displacer Kitten"
+    ],
+    "deck_sha256": "a0b3b0a6d7d7b330e933a59fa1cc96e03dff1d60bf11208ee0bbd33f88aaa006"
+  },
+  {
+    "id": 45,
+    "removed": [
+      "Misty Rainforest",
+      "Marsh Flats",
+      "Overwhelming Stampede",
+      "Flare of Fortitude",
+      "Mentor of the Meek",
+      "The One Ring",
+      "Adeline, Resplendent Cathar",
+      "Roaming Throne"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Ancient Tomb",
+      "Mystical Tutor",
+      "Worldly Tutor",
+      "Enlightened Tutor",
+      "Underworld Breach",
+      "Heroic Intervention",
+      "Seedborn Muse"
+    ],
+    "deck_sha256": "79cb10dc1db6918e2c1de4f31ad08ebcccb6007c09fce12e8dfcd0ae0963dc9f"
+  },
+  {
+    "id": 46,
+    "removed": [
+      "Misty Rainforest",
+      "Stomping Ground",
+      "Swords to Plowshares",
+      "Thalia, Guardian of Thraben",
+      "Esper Sentinel",
+      "Containment Priest",
+      "Dennick, Pious Apprentice",
+      "Adeline, Resplendent Cathar"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Field of the Dead",
+      "Survival of the Fittest",
+      "Sylvan Primordial",
+      "Skullclamp",
+      "Smothering Tithe",
+      "Force of Will",
+      "An Offer You Can't Refuse"
+    ],
+    "deck_sha256": "258f93f4943b742fcfef0da14b61814150f655d6afb8ae32f11fa7f5373f1b47"
+  },
+  {
+    "id": 47,
+    "removed": [
+      "Henneth Annûn",
+      "Flooded Strand",
+      "Mother of Runes",
+      "Thalia, Guardian of Thraben",
+      "Selvala, Heart of the Wilds",
+      "Mass Appeal",
+      "Galadriel, Light of Valinor",
+      "Aura Shards"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Mishra's Workshop",
+      "Mana Drain",
+      "Sylvan Primordial",
+      "March of Otherworldly Light",
+      "Mox Opal",
+      "Mana Vault",
+      "Get Lost"
+    ],
+    "deck_sha256": "69fd36b69ee287d6f38848912f199bb3650daca74c70cfd881c58e0f0eafb3bb"
+  },
+  {
+    "id": 48,
+    "removed": [
+      "Yavimaya, Cradle of Growth",
+      "Misty Rainforest",
+      "Erode",
+      "Swan Song",
+      "Arcane Signet",
+      "Fierce Guardianship",
+      "Path to Exile",
+      "Recruiter of the Guard"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Ancient Tomb",
+      "Crop Rotation",
+      "Mox Diamond",
+      "Flusterstorm",
+      "Sylvan Primordial",
+      "Jeska's Will",
+      "Enlightened Tutor"
+    ],
+    "deck_sha256": "bbb2a72fe66932590013729422d817616b4ec0e096fbcf748191f31b13257d58"
+  },
+  {
+    "id": 49,
+    "removed": [
+      "Henneth Annûn",
+      "Aura Shards",
+      "Ranger-Captain of Eos",
+      "Kinnan, Bonder Prodigy",
+      "Swords to Plowshares",
+      "Noble Hierarch",
+      "Thalia, Guardian of Thraben",
+      "Delighted Halfling"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Lightning Greaves",
+      "Intuition",
+      "Worldly Tutor",
+      "Mana Vault",
+      "Rhystic Study",
+      "Veil of Summer",
+      "Sylvan Primordial"
+    ],
+    "deck_sha256": "194e48030c366d2063cfd2efe3aa6d69f856e3edde70adc9583d25058dc59b99"
+  },
+  {
+    "id": 50,
+    "removed": [
+      "Henneth Annûn",
+      "Mana Confluence",
+      "Captain Sisay",
+      "Bloom Tender",
+      "Beast Whisperer",
+      "Galadriel, Light of Valinor",
+      "Erode",
+      "Jetmir, Nexus of Revels"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Serra's Sanctum",
+      "Boros Charm",
+      "Intuition",
+      "Mox Amber",
+      "Veil of Summer",
+      "Grand Arbiter Augustin IV",
+      "March of Otherworldly Light"
+    ],
+    "deck_sha256": "09b68c87867df9d46cb126c6d215ab2c2f937898bebdafa79ffb2914daf767e6"
+  },
+  {
+    "id": 51,
+    "removed": [
+      "Noble Hierarch",
+      "Enduring Vitality",
+      "Aura Shards",
+      "The One Ring",
+      "Beast Whisperer",
+      "Paladin Danse, Steel Maverick",
+      "Fierce Guardianship",
+      "Bloom Tender"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Seedborn Muse",
+      "Displacer Kitten",
+      "Farewell",
+      "Smothering Tithe",
+      "Flusterstorm",
+      "An Offer You Can't Refuse",
+      "Heroic Intervention"
+    ],
+    "deck_sha256": "3ba0effbb624fdb11186cddaa8ff1365150eda390d5e085676b38517f6d56263"
+  },
+  {
+    "id": 52,
+    "removed": [
+      "Plains",
+      "Sol Ring",
+      "Dennick, Pious Apprentice",
+      "Torens, Fist of the Angels",
+      "Arcane Denial",
+      "Grand Abolisher",
+      "Mass Appeal",
+      "Lavinia, Azorius Renegade"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Seedborn Muse",
+      "Narset, Parter of Veils",
+      "Force of Will",
+      "Enlightened Tutor",
+      "Displacer Kitten",
+      "Gamble",
+      "Flusterstorm"
+    ],
+    "deck_sha256": "d24e324c9b24c1ace4da802f8d5330f2a8a1735ca0a6e38181acbb8370fac71e"
+  },
+  {
+    "id": 53,
+    "removed": [
+      "Mountain",
+      "Otawara, Soaring City",
+      "Bountiful Promenade",
+      "Birds of Paradise",
+      "Flare of Fortitude",
+      "Aura Shards",
+      "Boromir, Warden of the Tower",
+      "Kyler, Sigardian Emissary"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Field of the Dead",
+      "Mishra's Workshop",
+      "Beast Within",
+      "An Offer You Can't Refuse",
+      "Éowyn, Shieldmaiden",
+      "Sylvan Primordial",
+      "Generous Gift"
+    ],
+    "deck_sha256": "dfcd00e6e703fb7dcc8b8ae0ae5d5fa056313b72bd4f0148bb3b8095025d74b1"
+  },
+  {
+    "id": 54,
+    "removed": [
+      "Breeding Pool",
+      "Enduring Vitality",
+      "Flawless Maneuver",
+      "Forth Eorlingas!",
+      "Aura Shards",
+      "Esper Sentinel",
+      "Boromir, Warden of the Tower",
+      "Mother of Runes"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Grim Monolith",
+      "An Offer You Can't Refuse",
+      "Heroic Intervention",
+      "Tamiyo's Safekeeping",
+      "Natural Order",
+      "Mana Drain",
+      "Mox Diamond"
+    ],
+    "deck_sha256": "326683b272152231b16b0a1afdce4746fbcbc1d890d6162203f81d07f7e69f00"
+  },
+  {
+    "id": 55,
+    "removed": [
+      "Mountain",
+      "Torens, Fist of the Angels",
+      "Swords to Plowshares",
+      "Swan Song",
+      "Recruiter of the Guard",
+      "Samut, Hazoret's Champion",
+      "Sol Ring",
+      "Aura Shards"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "March of Otherworldly Light",
+      "Mox Diamond",
+      "Get Lost",
+      "Veil of Summer",
+      "Worldly Tutor",
+      "Mox Opal",
+      "Aragorn and Arwen, Wed"
+    ],
+    "deck_sha256": "4bd5878e0d304bd73d5c7b3b50aed785d0093d98be74ac2593769f1bd3edd4a6"
+  },
+  {
+    "id": 56,
+    "removed": [
+      "Flooded Strand",
+      "Stomping Ground",
+      "Bloom Tender",
+      "Captain Sisay",
+      "Fierce Guardianship",
+      "Enduring Vitality",
+      "Beregond of the Guard",
+      "Selvala, Heart of the Wilds"
+    ],
+    "added": [
+      "Field of the Dead",
+      "The Tabernacle at Pendrell Vale",
+      "Narset, Parter of Veils",
+      "Gamble",
+      "Force of Will",
+      "King T'Challa",
+      "Heroic Intervention",
+      "Beast Within"
+    ],
+    "deck_sha256": "9698d5aa0e4cc5a6edac026038282e436f542df08ac827eecbf60fcfeea40460"
+  },
+  {
+    "id": 57,
+    "removed": [
+      "Arid Mesa",
+      "Noble Hierarch",
+      "Thalia, Guardian of Thraben",
+      "Mass Appeal",
+      "Esper Sentinel",
+      "Archivist of Oghma",
+      "Arcane Signet",
+      "Kinnan, Bonder Prodigy"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Teferi's Protection",
+      "King T'Challa",
+      "Flusterstorm",
+      "Get Lost",
+      "Grand Arbiter Augustin IV",
+      "Grim Monolith",
+      "Intuition"
+    ],
+    "deck_sha256": "82d7172947508d2468bd2ee9753b068ff7238666476d6a79cc9e6bed58dc36b3"
+  },
+  {
+    "id": 58,
+    "removed": [
+      "Bountiful Promenade",
+      "Exotic Orchard",
+      "Forth Eorlingas!",
+      "Adeline, Resplendent Cathar",
+      "Recruiter of the Guard",
+      "Bloom Tender",
+      "Avacyn's Pilgrim",
+      "Horn of Gondor"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Glacial Chasm",
+      "Gifts Ungiven",
+      "Get Lost",
+      "Éowyn, Shieldmaiden",
+      "Cyclonic Rift",
+      "Veil of Summer",
+      "Sylvan Primordial"
+    ],
+    "deck_sha256": "503d4df2f1d3e235964bfeecc590e2d7bb76e799e955cc8b415c979cc73729c7"
+  },
+  {
+    "id": 59,
+    "removed": [
+      "Arid Mesa",
+      "Spectator Seating",
+      "The One Ring",
+      "Noble Hierarch",
+      "Intruder Alarm",
+      "Green Sun's Zenith",
+      "Esper Sentinel",
+      "Arcane Signet"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "The Tabernacle at Pendrell Vale",
+      "Sylvan Primordial",
+      "Resculpt",
+      "March of Otherworldly Light",
+      "Dovin's Veto",
+      "Thassa's Oracle",
+      "Get Lost"
+    ],
+    "deck_sha256": "3fb56c89f85df131cabda5902698201746befbe45349649e46f4306b9f1c1fb1"
+  },
+  {
+    "id": 60,
+    "removed": [
+      "Llanowar Elves",
+      "Swan Song",
+      "Intruder Alarm",
+      "Bloom Tender",
+      "Galadriel, Light of Valinor",
+      "Swords to Plowshares",
+      "Adeline, Resplendent Cathar",
+      "Drannith Magistrate"
+    ],
+    "added": [
+      "Mana Vault",
+      "Force of Will",
+      "Grand Arbiter Augustin IV",
+      "Survival of the Fittest",
+      "Dovin's Veto",
+      "Beast Within",
+      "An Offer You Can't Refuse",
+      "Rhystic Study"
+    ],
+    "deck_sha256": "7c87ab4fa77c89a995ceea99fa70aff2333ca20e2ff2cc72dd753e0d05d39817"
+  },
+  {
+    "id": 61,
+    "removed": [
+      "Arid Mesa",
+      "Yavimaya, Cradle of Growth",
+      "Intruder Alarm",
+      "Enduring Vitality",
+      "The Queen of Dale",
+      "Birds of Paradise",
+      "Captain Sisay",
+      "Swords to Plowshares"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Ancient Tomb",
+      "Chrome Mox",
+      "Force of Will",
+      "King T'Challa",
+      "Seedborn Muse",
+      "Narset, Parter of Veils",
+      "Grim Monolith"
+    ],
+    "deck_sha256": "594627e087add3d4a30b1539e8d168459efbdc53e25b2ceafb52c66e40e7002e"
+  },
+  {
+    "id": 62,
+    "removed": [
+      "Hallowed Fountain",
+      "Archivist of Oghma",
+      "Esper Sentinel",
+      "Mass Appeal",
+      "Greymond, Avacyn's Stalwart",
+      "Overwhelming Stampede",
+      "Thalia, Guardian of Thraben",
+      "Containment Priest"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Veil of Summer",
+      "Skullclamp",
+      "Chaos Warp",
+      "Tamiyo's Safekeeping",
+      "Humility",
+      "Lightning Greaves",
+      "Dovin's Veto"
+    ],
+    "deck_sha256": "f88adc577ccc1eb7f92ce654c30fc32022df7ef10a4da97298b4682637758449"
+  },
+  {
+    "id": 63,
+    "removed": [
+      "Flooded Strand",
+      "Paladin Danse, Steel Maverick",
+      "Roaming Throne",
+      "Elvish Mystic",
+      "Overwhelming Stampede",
+      "Greymond, Avacyn's Stalwart",
+      "Chulane, Teller of Tales",
+      "Fyndhorn Elves"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Mox Amber",
+      "Intuition",
+      "Thassa's Oracle",
+      "Jeska's Will",
+      "Underworld Breach",
+      "Aragorn and Arwen, Wed",
+      "Survival of the Fittest"
+    ],
+    "deck_sha256": "3ee4b89538ee6b7bf9f0d660f8f921bf85f95e975ca3ef2a35bdc1fae4f11b26"
+  },
+  {
+    "id": 64,
+    "removed": [
+      "Command Tower",
+      "Mass Appeal",
+      "Kutzil, Malamet Exemplar",
+      "Birds of Paradise",
+      "Recruiter of the Guard",
+      "Containment Priest",
+      "Avacyn's Pilgrim",
+      "Beregond of the Guard"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Seedborn Muse",
+      "Flusterstorm",
+      "Mystical Tutor",
+      "Grim Monolith",
+      "Intuition",
+      "Tamiyo's Safekeeping",
+      "Boros Charm"
+    ],
+    "deck_sha256": "c526808aa0d161843e9565800112583a1b0bb4f2dcdf69b17a317f41ef8ca1cf"
+  },
+  {
+    "id": 65,
+    "removed": [
+      "Plains",
+      "Fierce Guardianship",
+      "Aura Shards",
+      "Selvala, Heart of the Wilds",
+      "Grand Abolisher",
+      "Samut, Hazoret's Champion",
+      "Heronblade Elite",
+      "Arcane Denial"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Seedborn Muse",
+      "Underworld Breach",
+      "March of Otherworldly Light",
+      "Mana Drain",
+      "Smothering Tithe",
+      "Force of Will",
+      "Intuition"
+    ],
+    "deck_sha256": "8ef20cafe621f4c04d54f4495e752b3ea476952fd625c9523363a726651388c7"
+  },
+  {
+    "id": 66,
+    "removed": [
+      "Misty Rainforest",
+      "Windswept Heath",
+      "Enduring Vitality",
+      "Noble Hierarch",
+      "Kyler, Sigardian Emissary",
+      "Beregond of the Guard",
+      "Roaming Throne",
+      "Eladamri's Call"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Field of the Dead",
+      "Thassa's Oracle",
+      "Narset, Parter of Veils",
+      "March of Otherworldly Light",
+      "Mox Diamond",
+      "Dovin's Veto",
+      "Get Lost"
+    ],
+    "deck_sha256": "08ed1c3b33575c30bdea32ff057ddec6d6b3d74b30a41e5c268a98051dc625c2"
+  },
+  {
+    "id": 67,
+    "removed": [
+      "Command Tower",
+      "Bountiful Promenade",
+      "Professional Face-Breaker",
+      "Arcane Denial",
+      "Selvala, Heart of the Wilds",
+      "Arcane Signet",
+      "Heronblade Elite",
+      "Swan Song"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Serra's Sanctum",
+      "Grim Monolith",
+      "Survival of the Fittest",
+      "Crop Rotation",
+      "Thassa's Oracle",
+      "Natural Order",
+      "Farewell"
+    ],
+    "deck_sha256": "8f4a03eae51ca1b7776284478a6350e5bd50f30c05111b9df7a497b3669a5edd"
+  },
+  {
+    "id": 68,
+    "removed": [
+      "Wooded Foothills",
+      "Sea of Clouds",
+      "Greymond, Avacyn's Stalwart",
+      "Chulane, Teller of Tales",
+      "Mother of Runes",
+      "Overwhelming Stampede",
+      "Fierce Guardianship",
+      "Bloom Tender"
+    ],
+    "added": [
+      "Field of the Dead",
+      "The Tabernacle at Pendrell Vale",
+      "Mana Drain",
+      "Grand Arbiter Augustin IV",
+      "Worldly Tutor",
+      "Mystical Tutor",
+      "Veil of Summer",
+      "Beast Within"
+    ],
+    "deck_sha256": "5e053d6f04e6d04d34af5dc958c5d3a63951b832eb471d990ba95ead01405537"
+  },
+  {
+    "id": 69,
+    "removed": [
+      "Temple Garden",
+      "Swan Song",
+      "Professional Face-Breaker",
+      "Lavinia, Azorius Renegade",
+      "Erode",
+      "Voice of Victory",
+      "Swords to Plowshares",
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Displacer Kitten",
+      "Generous Gift",
+      "Beast Within",
+      "Crop Rotation",
+      "Thassa's Oracle",
+      "Lion's Eye Diamond",
+      "Gifts Ungiven"
+    ],
+    "deck_sha256": "393ce5314d30f4fe0dfc8e083b8696d7e5a3a52ad0db43515e80d8606dae83b5"
+  },
+  {
+    "id": 70,
+    "removed": [
+      "Flooded Strand",
+      "Roaming Throne",
+      "Esper Sentinel",
+      "Drannith Magistrate",
+      "Horn of Gondor",
+      "Fierce Guardianship",
+      "Ranger-Captain of Eos",
+      "Mass Appeal"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Boros Charm",
+      "Narset, Parter of Veils",
+      "Sylvan Primordial",
+      "Tamiyo's Safekeeping",
+      "Force of Will",
+      "Worldly Tutor",
+      "Gifts Ungiven"
+    ],
+    "deck_sha256": "a03cf9b2db0f65ccf34447f0bae7d5cd01ead47f628753031952493b16022c58"
+  },
+  {
+    "id": 71,
+    "removed": [
+      "City of Brass",
+      "Stomping Ground",
+      "Overwhelming Stampede",
+      "Lavinia, Azorius Renegade",
+      "Erode",
+      "Voice of Victory",
+      "Samut, Hazoret's Champion",
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Field of the Dead",
+      "An Offer You Can't Refuse",
+      "Resculpt",
+      "Narset, Parter of Veils",
+      "Humility",
+      "Thassa's Oracle",
+      "Lightning Greaves"
+    ],
+    "deck_sha256": "77e611ee9c97c5755058ec83bce860969e2c0999505df54ffbf7580afa02dea6"
+  },
+  {
+    "id": 72,
+    "removed": [
+      "Bountiful Promenade",
+      "Green Sun's Zenith",
+      "Drannith Magistrate",
+      "Roaming Throne",
+      "Flare of Fortitude",
+      "Torens, Fist of the Angels",
+      "Kinnan, Bonder Prodigy",
+      "Arcane Denial"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Chaos Warp",
+      "Natural Order",
+      "Generous Gift",
+      "Narset, Parter of Veils",
+      "Veil of Summer",
+      "An Offer You Can't Refuse",
+      "Crop Rotation"
+    ],
+    "deck_sha256": "00cd56712ca544552b1dfe3a12321e6c0bad069fbb0cb7bbd999033c72d6702b"
+  },
+  {
+    "id": 73,
+    "removed": [
+      "Forest",
+      "The Queen of Dale",
+      "Swan Song",
+      "Overwhelming Stampede",
+      "Forth Eorlingas!",
+      "Drannith Magistrate",
+      "Delighted Halfling",
+      "Containment Priest"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Get Lost",
+      "Survival of the Fittest",
+      "Enlightened Tutor",
+      "Crop Rotation",
+      "Gifts Ungiven",
+      "Natural Order",
+      "Smothering Tithe"
+    ],
+    "deck_sha256": "75132a3fa64fcc322f2bf40e2850de38acafac5e06e72e5045ab3f45e6634ea1"
+  },
+  {
+    "id": 74,
+    "removed": [
+      "Witch Enchanter",
+      "Torens, Fist of the Angels",
+      "Noble Hierarch",
+      "Greymond, Avacyn's Stalwart",
+      "Kinnan, Bonder Prodigy",
+      "Thalia, Guardian of Thraben",
+      "Elvish Mystic",
+      "Roaming Throne"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Resculpt",
+      "Cyclonic Rift",
+      "Mox Amber",
+      "Jeska's Will",
+      "Veil of Summer",
+      "Underworld Breach",
+      "Crop Rotation"
+    ],
+    "deck_sha256": "116beb7d406fba05c4221711d9898af89bd1a761eb55fd65369fef75b483ed18"
+  },
+  {
+    "id": 75,
+    "removed": [
+      "Exotic Orchard",
+      "Grand Abolisher",
+      "Chulane, Teller of Tales",
+      "Eladamri's Call",
+      "Professional Face-Breaker",
+      "Forth Eorlingas!",
+      "Mass Appeal",
+      "Elvish Mystic"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Seedborn Muse",
+      "Chrome Mox",
+      "Grim Monolith",
+      "Teferi's Protection",
+      "Crop Rotation",
+      "Jeska's Will",
+      "Skullclamp"
+    ],
+    "deck_sha256": "b85c61c983af0c5277b363f69af17985b733193a166dc58995acf6075cb471b5"
+  },
+  {
+    "id": 76,
+    "removed": [
+      "Flooded Strand",
+      "Paths of the Dead",
+      "Fierce Guardianship",
+      "Horn of Gondor",
+      "Kinnan, Bonder Prodigy",
+      "Arcane Denial",
+      "Captain Sisay",
+      "Greymond, Avacyn's Stalwart"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Glacial Chasm",
+      "Lion's Eye Diamond",
+      "Rhystic Study",
+      "Seedborn Muse",
+      "Beast Within",
+      "King T'Challa",
+      "Chrome Mox"
+    ],
+    "deck_sha256": "7ac1557208e4201811a0ee5e177e3b0c985c79aa97d33e6ab4fbdc3d4d40c4bf"
+  },
+  {
+    "id": 77,
+    "removed": [
+      "Yavimaya, Cradle of Growth",
+      "Heronblade Elite",
+      "Fyndhorn Elves",
+      "Samut, Hazoret's Champion",
+      "Mother of Runes",
+      "Lavinia, Azorius Renegade",
+      "Boromir, Warden of the Tower",
+      "Llanowar Elves"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Beast Within",
+      "Narset, Parter of Veils",
+      "Survival of the Fittest",
+      "Seedborn Muse",
+      "Gamble",
+      "Farewell",
+      "Force of Will"
+    ],
+    "deck_sha256": "6fb2306b93b465710c0ff1f22c821de7fe1b8bd537ea1c6825914c027b2a200f"
+  },
+  {
+    "id": 78,
+    "removed": [
+      "Sacred Foundry",
+      "Boseiju, Who Endures",
+      "Bloom Tender",
+      "Esper Sentinel",
+      "Swords to Plowshares",
+      "Jetmir, Nexus of Revels",
+      "Beast Whisperer",
+      "Elvish Mystic"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Glacial Chasm",
+      "Éowyn, Shieldmaiden",
+      "Skullclamp",
+      "Grand Arbiter Augustin IV",
+      "Chaos Warp",
+      "Mana Vault",
+      "Veil of Summer"
+    ],
+    "deck_sha256": "613de795789dedae633e5a4372492c00a8a76d08859d5a679c1d9b1a7504b5be"
+  },
+  {
+    "id": 79,
+    "removed": [
+      "Sea of Clouds",
+      "Grand Abolisher",
+      "Dennick, Pious Apprentice",
+      "Esper Sentinel",
+      "Boromir, Warden of the Tower",
+      "Selvala, Heart of the Wilds",
+      "Samut, Hazoret's Champion",
+      "Flawless Maneuver"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Cyclonic Rift",
+      "Veil of Summer",
+      "Éowyn, Shieldmaiden",
+      "Gamble",
+      "Grim Monolith",
+      "March of Otherworldly Light",
+      "Gifts Ungiven"
+    ],
+    "deck_sha256": "5194775d99c4b9ed7963a26a0eb4e5b2cc2e952e42cf574ca8d938a0442b20c2"
+  },
+  {
+    "id": 80,
+    "removed": [
+      "Misty Rainforest",
+      "Samut, Hazoret's Champion",
+      "Chulane, Teller of Tales",
+      "Jetmir, Nexus of Revels",
+      "Noble Hierarch",
+      "Recruiter of the Guard",
+      "Beast Whisperer",
+      "Fierce Guardianship"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Farewell",
+      "Grand Arbiter Augustin IV",
+      "Mystical Tutor",
+      "Natural Order",
+      "Displacer Kitten",
+      "Generous Gift",
+      "Skullclamp"
+    ],
+    "deck_sha256": "d2b0109e4b355ad82a0890a877fab7f00ddcfc7897efea206d1d1763cc7ef63d"
+  },
+  {
+    "id": 81,
+    "removed": [
+      "Sacred Foundry",
+      "Misty Rainforest",
+      "Kinnan, Bonder Prodigy",
+      "Intruder Alarm",
+      "Recruiter of the Guard",
+      "Flare of Fortitude",
+      "Esper Sentinel",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Serra's Sanctum",
+      "March of Otherworldly Light",
+      "Worldly Tutor",
+      "Éowyn, Shieldmaiden",
+      "Chaos Warp",
+      "Cyclonic Rift",
+      "Enlightened Tutor"
+    ],
+    "deck_sha256": "121534607cbc531a305d891b58fcc1be2464492a07f748d04e25c16eeea2c74f"
+  },
+  {
+    "id": 82,
+    "removed": [
+      "Paths of the Dead",
+      "Wooded Foothills",
+      "Heronblade Elite",
+      "Captain Sisay",
+      "Kyler, Sigardian Emissary",
+      "Mass Appeal",
+      "Flawless Maneuver",
+      "Greymond, Avacyn's Stalwart"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Glacial Chasm",
+      "Generous Gift",
+      "Intuition",
+      "King T'Challa",
+      "Chaos Warp",
+      "Sylvan Primordial",
+      "Narset, Parter of Veils"
+    ],
+    "deck_sha256": "24e5d11bb96a10ca442751f6d62663f8e8e6787b68e319e69fec6a43d5a56a4b"
+  },
+  {
+    "id": 83,
+    "removed": [
+      "Rejuvenating Springs",
+      "Hallowed Fountain",
+      "Eladamri's Call",
+      "Bloom Tender",
+      "Grand Abolisher",
+      "Flawless Maneuver",
+      "Forth Eorlingas!",
+      "Arcane Denial"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Serra's Sanctum",
+      "Intuition",
+      "King T'Challa",
+      "Tamiyo's Safekeeping",
+      "Chrome Mox",
+      "Thassa's Oracle",
+      "Gifts Ungiven"
+    ],
+    "deck_sha256": "a8312a7fb327bd2d91dbecdbe7717d5d4fd2350d55716a2a886b81066a365c7e"
+  },
+  {
+    "id": 84,
+    "removed": [
+      "Scalding Tarn",
+      "Arcane Denial",
+      "Grand Abolisher",
+      "Birds of Paradise",
+      "Kyler, Sigardian Emissary",
+      "Adeline, Resplendent Cathar",
+      "Jetmir, Nexus of Revels",
+      "Archivist of Oghma"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Mana Vault",
+      "Survival of the Fittest",
+      "Natural Order",
+      "Chrome Mox",
+      "Lightning Greaves",
+      "Underworld Breach",
+      "Mystical Tutor"
+    ],
+    "deck_sha256": "2c96146485148780301635bb65c09519d52e0d336b62899eec02b2bfd8028de3"
+  },
+  {
+    "id": 85,
+    "removed": [
+      "Sea of Clouds",
+      "Selvala, Heart of the Wilds",
+      "Lavinia, Azorius Renegade",
+      "Aura Shards",
+      "Delighted Halfling",
+      "Erode",
+      "Arcane Signet",
+      "Captain Sisay"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Mystical Tutor",
+      "Thassa's Oracle",
+      "Farewell",
+      "An Offer You Can't Refuse",
+      "Survival of the Fittest",
+      "Mox Diamond",
+      "Rhystic Study"
+    ],
+    "deck_sha256": "1e22c5ee062c5af3e1191b25276e9a5164b6464fe616fbc49182116bc674c99e"
+  },
+  {
+    "id": 86,
+    "removed": [
+      "Bloodstained Mire",
+      "Windswept Heath",
+      "Grand Abolisher",
+      "Samut, Hazoret's Champion",
+      "Birds of Paradise",
+      "Kutzil, Malamet Exemplar",
+      "Llanowar Elves",
+      "Mentor of the Meek"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Field of the Dead",
+      "Jeska's Will",
+      "Mystical Tutor",
+      "Mox Opal",
+      "Sylvan Primordial",
+      "Mox Amber",
+      "Smothering Tithe"
+    ],
+    "deck_sha256": "e27e7c30040968fd9e9bcde6bcde0fa853aefe5fb7f29805930e213d592ecb74"
+  },
+  {
+    "id": 87,
+    "removed": [
+      "Island",
+      "Marsh Flats",
+      "Eladamri's Call",
+      "Delighted Halfling",
+      "Intruder Alarm",
+      "Mass Appeal",
+      "Samut, Hazoret's Champion",
+      "Kyler, Sigardian Emissary"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Ancient Tomb",
+      "Mox Opal",
+      "King T'Challa",
+      "An Offer You Can't Refuse",
+      "Worldly Tutor",
+      "Seedborn Muse",
+      "Natural Order"
+    ],
+    "deck_sha256": "d37b08348fe30d37aa47429a1575c7b66849c50b9f13b03143c6590b3d8e1d99"
+  },
+  {
+    "id": 88,
+    "removed": [
+      "Bloodstained Mire",
+      "Plains",
+      "Erode",
+      "Green Sun's Zenith",
+      "Paladin Danse, Steel Maverick",
+      "Forth Eorlingas!",
+      "Birds of Paradise",
+      "Bloom Tender"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Mishra's Workshop",
+      "Aragorn and Arwen, Wed",
+      "Mana Drain",
+      "Get Lost",
+      "Chaos Warp",
+      "Skullclamp",
+      "Seedborn Muse"
+    ],
+    "deck_sha256": "75376e4e779fc1049b2dac0f46ad44efb85d789fe6ba15b5effbaaf53f3f642f"
+  },
+  {
+    "id": 89,
+    "removed": [
+      "Scalding Tarn",
+      "Flawless Maneuver",
+      "Paladin Danse, Steel Maverick",
+      "Samut, Hazoret's Champion",
+      "Aura Shards",
+      "Torens, Fist of the Angels",
+      "Thalia, Guardian of Thraben",
+      "Professional Face-Breaker"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Cyclonic Rift",
+      "Éowyn, Shieldmaiden",
+      "Gifts Ungiven",
+      "Resculpt",
+      "Sylvan Primordial",
+      "Displacer Kitten",
+      "King T'Challa"
+    ],
+    "deck_sha256": "3e11bc0682f1c8f9ad9dc484bb357fcb8a74e779897ab21aa8b254cb44837a07"
+  },
+  {
+    "id": 90,
+    "removed": [
+      "Sea of Clouds",
+      "Henneth Annûn",
+      "Fierce Guardianship",
+      "Paladin Danse, Steel Maverick",
+      "Kutzil, Malamet Exemplar",
+      "Beregond of the Guard",
+      "Delighted Halfling",
+      "Arcane Denial"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "Mishra's Workshop",
+      "Mox Amber",
+      "Flusterstorm",
+      "Generous Gift",
+      "Cyclonic Rift",
+      "Rhystic Study",
+      "Farewell"
+    ],
+    "deck_sha256": "9841682d09792ec281811f679639fc702a01ac8545f8820763f9d336fd1758cb"
+  },
+  {
+    "id": 91,
+    "removed": [
+      "Hushwood Verge",
+      "Welcoming Vampire",
+      "Boromir, Warden of the Tower",
+      "Green Sun's Zenith",
+      "Greymond, Avacyn's Stalwart",
+      "Delighted Halfling",
+      "Llanowar Elves",
+      "Noble Hierarch"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Heroic Intervention",
+      "Mana Vault",
+      "Grim Monolith",
+      "Mystical Tutor",
+      "Chrome Mox",
+      "Narset, Parter of Veils",
+      "Flusterstorm"
+    ],
+    "deck_sha256": "60206428b7cc56522b1682195953a9845b97678bc30045ce14e947e570903147"
+  },
+  {
+    "id": 92,
+    "removed": [
+      "Sol Ring",
+      "Selvala, Heart of the Wilds",
+      "Samut, Hazoret's Champion",
+      "Fierce Guardianship",
+      "Elvish Mystic",
+      "Heronblade Elite",
+      "Erode",
+      "Dennick, Pious Apprentice"
+    ],
+    "added": [
+      "Underworld Breach",
+      "Mana Vault",
+      "Crop Rotation",
+      "Mystical Tutor",
+      "Mox Opal",
+      "Rhystic Study",
+      "Cyclonic Rift",
+      "Grand Arbiter Augustin IV"
+    ],
+    "deck_sha256": "66c652c4db57b2930918446f1095697f3a9997e0c2dcac528297da23e1055b6f"
+  },
+  {
+    "id": 93,
+    "removed": [
+      "Plains",
+      "Noble Hierarch",
+      "Roaming Throne",
+      "Selvala, Heart of the Wilds",
+      "Kyler, Sigardian Emissary",
+      "Arcane Denial",
+      "Flawless Maneuver",
+      "Green Sun's Zenith"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Worldly Tutor",
+      "Chaos Warp",
+      "Force of Will",
+      "Mana Vault",
+      "Get Lost",
+      "Enlightened Tutor",
+      "Generous Gift"
+    ],
+    "deck_sha256": "af58c48f1085e3dc9058f4ab41725c4b24a0ac7ee2c4e6cba72109139ef1b79a"
+  },
+  {
+    "id": 94,
+    "removed": [
+      "Windswept Heath",
+      "Yavimaya, Cradle of Growth",
+      "Llanowar Elves",
+      "Kutzil, Malamet Exemplar",
+      "Eladamri's Call",
+      "Forth Eorlingas!",
+      "Flawless Maneuver",
+      "Torens, Fist of the Angels"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Glacial Chasm",
+      "Underworld Breach",
+      "An Offer You Can't Refuse",
+      "Mana Drain",
+      "Farewell",
+      "March of Otherworldly Light",
+      "Skullclamp"
+    ],
+    "deck_sha256": "e8579c912c4bc7741c5fef43344c2da09d058f6621e3a00a88c426b7d65c2907"
+  },
+  {
+    "id": 95,
+    "removed": [
+      "Sink into Stupor",
+      "Plaza of Heroes",
+      "Breeding Pool",
+      "Henneth Annûn",
+      "Ranger-Captain of Eos",
+      "Noble Hierarch",
+      "The One Ring",
+      "Adeline, Resplendent Cathar"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Glacial Chasm",
+      "Serra's Sanctum",
+      "Ancient Tomb",
+      "Lion's Eye Diamond",
+      "March of Otherworldly Light",
+      "Seedborn Muse",
+      "Natural Order"
+    ],
+    "deck_sha256": "1686b1fbd3a4a2a9f6b70aec7a83a7053be51766fd5fb2351bc8b40c74674f0b"
+  },
+  {
+    "id": 96,
+    "removed": [
+      "Mana Confluence",
+      "The Queen of Dale",
+      "Recruiter of the Guard",
+      "Heronblade Elite",
+      "Lavinia, Azorius Renegade",
+      "Kyler, Sigardian Emissary",
+      "Mother of Runes",
+      "Kinnan, Bonder Prodigy"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Veil of Summer",
+      "Humility",
+      "Mana Drain",
+      "Narset, Parter of Veils",
+      "Sylvan Primordial",
+      "Beast Within",
+      "Skullclamp"
+    ],
+    "deck_sha256": "644479f23ba04403b956b67bccac6e606ab2ee192f96ace2d5bbf7620949d9eb"
+  },
+  {
+    "id": 97,
+    "removed": [
+      "Hushwood Verge",
+      "Plaza of Heroes",
+      "Thalia, Guardian of Thraben",
+      "Fierce Guardianship",
+      "Green Sun's Zenith",
+      "Captain Sisay",
+      "Greymond, Avacyn's Stalwart",
+      "Birds of Paradise"
+    ],
+    "added": [
+      "Field of the Dead",
+      "Glacial Chasm",
+      "Jeska's Will",
+      "Get Lost",
+      "Natural Order",
+      "Dovin's Veto",
+      "Mox Diamond",
+      "Boros Charm"
+    ],
+    "deck_sha256": "5a2c5b7f982f0a48902d5aaf5f70b955634d4d28b3d99d72074940142316cf82"
+  },
+  {
+    "id": 98,
+    "removed": [
+      "Island",
+      "Misty Rainforest",
+      "Enduring Vitality",
+      "Grand Abolisher",
+      "Intruder Alarm",
+      "Chulane, Teller of Tales",
+      "Voice of Victory",
+      "Samut, Hazoret's Champion"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Ancient Tomb",
+      "Mox Diamond",
+      "Worldly Tutor",
+      "Cyclonic Rift",
+      "Underworld Breach",
+      "Grand Arbiter Augustin IV",
+      "Veil of Summer"
+    ],
+    "deck_sha256": "0e29f4bb865885a0064fd8c1a4d78bd67e4141b2240a62cdfb52bf0df038d0b5"
+  },
+  {
+    "id": 99,
+    "removed": [
+      "Boseiju, Who Endures",
+      "Ranger-Captain of Eos",
+      "Grand Abolisher",
+      "Mentor of the Meek",
+      "Arcane Signet",
+      "Bloom Tender",
+      "Containment Priest",
+      "Adeline, Resplendent Cathar"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Gifts Ungiven",
+      "Lion's Eye Diamond",
+      "Force of Will",
+      "Cyclonic Rift",
+      "Boros Charm",
+      "Dovin's Veto",
+      "Beast Within"
+    ],
+    "deck_sha256": "d84eee5ee3f3c49aa0b00f2d68eaeb6d205fa4d16d7116642b22ff9f0e7d69f1"
+  },
+  {
+    "id": 100,
+    "removed": [
+      "Plains",
+      "Stomping Ground",
+      "Breeding Pool",
+      "Swan Song",
+      "Fyndhorn Elves",
+      "Arcane Signet",
+      "Selvala, Heart of the Wilds",
+      "The One Ring"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "The Tabernacle at Pendrell Vale",
+      "Field of the Dead",
+      "Aragorn and Arwen, Wed",
+      "Humility",
+      "Grand Arbiter Augustin IV",
+      "Get Lost",
+      "Underworld Breach"
+    ],
+    "deck_sha256": "ac83ea331b9b1c460635b3881a6b0af9d5dc49b23c88097e73f65b2e2f961cc4"
+  },
+  {
+    "id": 101,
+    "removed": [
+      "Roaming Throne",
+      "Containment Priest",
+      "Captain Sisay",
+      "Adeline, Resplendent Cathar",
+      "Inga and Esika",
+      "Recruiter of the Guard",
+      "Paladin Danse, Steel Maverick",
+      "Noble Hierarch"
+    ],
+    "added": [
+      "Narset, Parter of Veils",
+      "Force of Will",
+      "Grand Arbiter Augustin IV",
+      "Gamble",
+      "Mana Vault",
+      "Heroic Intervention",
+      "Lion's Eye Diamond",
+      "Teferi's Protection"
+    ],
+    "deck_sha256": "d67f19ed17731d80e3845c18bfbe728096f0df920a44331337519aad5fb4a49a"
+  },
+  {
+    "id": 102,
+    "removed": [
+      "Stomping Ground",
+      "Henneth Annûn",
+      "Avacyn's Pilgrim",
+      "Swan Song",
+      "Delighted Halfling",
+      "Voice of Victory",
+      "Llanowar Elves",
+      "Heronblade Elite"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "The Tabernacle at Pendrell Vale",
+      "Gamble",
+      "Smothering Tithe",
+      "Rhystic Study",
+      "Gifts Ungiven",
+      "Heroic Intervention",
+      "Lion's Eye Diamond"
+    ],
+    "deck_sha256": "f2663581ee5c4ae187a2517f6e8802817a7c586be7cd2480ffcb2ec9fcb4566d"
+  },
+  {
+    "id": 103,
+    "removed": [
+      "Spectator Seating",
+      "Voice of Victory",
+      "Paladin Danse, Steel Maverick",
+      "Bloom Tender",
+      "Ranger-Captain of Eos",
+      "Welcoming Vampire",
+      "Erode",
+      "Mass Appeal"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Mox Opal",
+      "Worldly Tutor",
+      "Displacer Kitten",
+      "Jeska's Will",
+      "Farewell",
+      "Rhystic Study",
+      "Mana Vault"
+    ],
+    "deck_sha256": "f685a86606cef4f04129d96bd27f0718880926aa6fa2365efbbd704617a4fe3a"
+  },
+  {
+    "id": 104,
+    "removed": [
+      "Breeding Pool",
+      "Welcoming Vampire",
+      "Ranger-Captain of Eos",
+      "Bloom Tender",
+      "Voice of Victory",
+      "Grand Abolisher",
+      "Flawless Maneuver",
+      "Mother of Runes"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Force of Will",
+      "Teferi's Protection",
+      "Gamble",
+      "Tamiyo's Safekeeping",
+      "Thassa's Oracle",
+      "Rhystic Study",
+      "Skullclamp"
+    ],
+    "deck_sha256": "3df08d69bad27df7ad8b57c72fe4ff174b25b4ab712a078f60346ab36b514017"
+  },
+  {
+    "id": 105,
+    "removed": [
+      "Arid Mesa",
+      "Island",
+      "Professional Face-Breaker",
+      "Path to Exile",
+      "Fyndhorn Elves",
+      "Roaming Throne",
+      "Swan Song",
+      "Selvala, Heart of the Wilds"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Glacial Chasm",
+      "Mox Amber",
+      "Gamble",
+      "Teferi's Protection",
+      "Beast Within",
+      "King T'Challa",
+      "Survival of the Fittest"
+    ],
+    "deck_sha256": "bb7869da461d7429c282a35d104891613e1c9228d5aa77adc9d2542dcf4b222c"
+  },
+  {
+    "id": 106,
+    "removed": [
+      "Gemstone Caverns",
+      "Sol Ring",
+      "Birds of Paradise",
+      "Voice of Victory",
+      "Swan Song",
+      "Bloom Tender",
+      "Arcane Signet",
+      "Dennick, Pious Apprentice"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Gifts Ungiven",
+      "Lightning Greaves",
+      "Éowyn, Shieldmaiden",
+      "Resculpt",
+      "Generous Gift",
+      "Lion's Eye Diamond",
+      "Mox Diamond"
+    ],
+    "deck_sha256": "80122767697caded20eaa3644291d90bf0f56860447868cba3f84fa85ec7735e"
+  },
+  {
+    "id": 107,
+    "removed": [
+      "Selvala, Heart of the Wilds",
+      "Llanowar Elves",
+      "Grand Abolisher",
+      "Path to Exile",
+      "Kutzil, Malamet Exemplar",
+      "Kinnan, Bonder Prodigy",
+      "Recruiter of the Guard",
+      "Heronblade Elite"
+    ],
+    "added": [
+      "Grand Arbiter Augustin IV",
+      "Thassa's Oracle",
+      "Natural Order",
+      "Flusterstorm",
+      "Beast Within",
+      "Force of Will",
+      "Mox Opal",
+      "Generous Gift"
+    ],
+    "deck_sha256": "91f4cb506aecd4fe7652f9facd4f050bab80fbff73c7818b4e9e82a555ba0ebe"
+  },
+  {
+    "id": 108,
+    "removed": [
+      "Breeding Pool",
+      "Fierce Guardianship",
+      "Torens, Fist of the Angels",
+      "Overwhelming Stampede",
+      "Eladamri's Call",
+      "Paladin Danse, Steel Maverick",
+      "Fyndhorn Elves",
+      "Enduring Vitality"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Flusterstorm",
+      "Smothering Tithe",
+      "Get Lost",
+      "Rhystic Study",
+      "Boros Charm",
+      "Worldly Tutor",
+      "Lion's Eye Diamond"
+    ],
+    "deck_sha256": "e243b6a0ee0044e61976d469d7c289e9d92a87a6c3238c9d5727df50ba1fe979"
+  },
+  {
+    "id": 109,
+    "removed": [
+      "Witch Enchanter",
+      "Bountiful Promenade",
+      "Overwhelming Stampede",
+      "Kyler, Sigardian Emissary",
+      "Fyndhorn Elves",
+      "Path to Exile",
+      "Lavinia, Azorius Renegade",
+      "The Queen of Dale"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Ancient Tomb",
+      "Humility",
+      "Éowyn, Shieldmaiden",
+      "Mana Vault",
+      "Flusterstorm",
+      "Force of Will",
+      "Natural Order"
+    ],
+    "deck_sha256": "e0cdeb8b19f8a7a5b28331d237525c80ce8eeb52db24a98c3865ccd93e4515a9"
+  },
+  {
+    "id": 110,
+    "removed": [
+      "Scalding Tarn",
+      "Forest",
+      "Inga and Esika",
+      "Boromir, Warden of the Tower",
+      "Mass Appeal",
+      "Green Sun's Zenith",
+      "Kutzil, Malamet Exemplar",
+      "Greymond, Avacyn's Stalwart"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Field of the Dead",
+      "Survival of the Fittest",
+      "Get Lost",
+      "Dovin's Veto",
+      "Grim Monolith",
+      "Thassa's Oracle",
+      "March of Otherworldly Light"
+    ],
+    "deck_sha256": "b0498d81696755027c6c76c4f781237e0abba1caa35ec59c37caf2f523613420"
+  },
+  {
+    "id": 111,
+    "removed": [
+      "Hallowed Fountain",
+      "Gaea's Cradle",
+      "Mass Appeal",
+      "Thalia, Guardian of Thraben",
+      "Mother of Runes",
+      "Arcane Signet",
+      "Intruder Alarm",
+      "Sol Ring"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Serra's Sanctum",
+      "Survival of the Fittest",
+      "Sylvan Primordial",
+      "Mystical Tutor",
+      "Mox Diamond",
+      "Gamble",
+      "Seedborn Muse"
+    ],
+    "deck_sha256": "cdb661e67c190cad6fd9988f190cbd8061629a00f7210eafb10a3b89d31f70c8"
+  },
+  {
+    "id": 112,
+    "removed": [
+      "Spectator Seating",
+      "Boseiju, Who Endures",
+      "Heronblade Elite",
+      "Green Sun's Zenith",
+      "Birds of Paradise",
+      "Mother of Runes",
+      "Recruiter of the Guard",
+      "Llanowar Elves"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Ancient Tomb",
+      "Gifts Ungiven",
+      "Smothering Tithe",
+      "Narset, Parter of Veils",
+      "Mana Drain",
+      "Jeska's Will",
+      "Thassa's Oracle"
+    ],
+    "deck_sha256": "57d0edcec7bd2c8cbfb948a818179656770c212d910eca276ee631f12fceef67"
+  },
+  {
+    "id": 113,
+    "removed": [
+      "Gaea's Cradle",
+      "Forest",
+      "Selvala, Heart of the Wilds",
+      "Birds of Paradise",
+      "Flawless Maneuver",
+      "Ranger-Captain of Eos",
+      "Adeline, Resplendent Cathar",
+      "Thalia, Guardian of Thraben"
+    ],
+    "added": [
+      "Ancient Tomb",
+      "Field of the Dead",
+      "Chrome Mox",
+      "Tamiyo's Safekeeping",
+      "Aragorn and Arwen, Wed",
+      "Lightning Greaves",
+      "Skullclamp",
+      "Grand Arbiter Augustin IV"
+    ],
+    "deck_sha256": "de23aa5c39045a3ad791065617449b286c02a049cda758b7686ebd4993eca6dd"
+  },
+  {
+    "id": 114,
+    "removed": [
+      "Marsh Flats",
+      "Jetmir, Nexus of Revels",
+      "Birds of Paradise",
+      "Captain Sisay",
+      "Ranger-Captain of Eos",
+      "Paladin Danse, Steel Maverick",
+      "Elvish Mystic",
+      "Green Sun's Zenith"
+    ],
+    "added": [
+      "Serra's Sanctum",
+      "Displacer Kitten",
+      "Mystical Tutor",
+      "Underworld Breach",
+      "Farewell",
+      "Tamiyo's Safekeeping",
+      "Lion's Eye Diamond",
+      "Gamble"
+    ],
+    "deck_sha256": "bffb6e6fb54e5d0c33a115dc30066db5d725a4cea62a828fbf6dda7e0ae69167"
+  },
+  {
+    "id": 115,
+    "removed": [
+      "Breeding Pool",
+      "Rejuvenating Springs",
+      "Overwhelming Stampede",
+      "Kutzil, Malamet Exemplar",
+      "Swords to Plowshares",
+      "Intruder Alarm",
+      "Captain Sisay",
+      "Birds of Paradise"
+    ],
+    "added": [
+      "Glacial Chasm",
+      "The Tabernacle at Pendrell Vale",
+      "Tamiyo's Safekeeping",
+      "Dovin's Veto",
+      "Get Lost",
+      "Éowyn, Shieldmaiden",
+      "Underworld Breach",
+      "Seedborn Muse"
+    ],
+    "deck_sha256": "8800844e7bfbe2ba874736b4a00e28bf524bba7cf6f844e7317b8117b59ec483"
+  },
+  {
+    "id": 116,
+    "removed": [
+      "Paths of the Dead",
+      "Mountain",
+      "Beregond of the Guard",
+      "Aura Shards",
+      "Mass Appeal",
+      "Boromir, Warden of the Tower",
+      "Chulane, Teller of Tales",
+      "Green Sun's Zenith"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Mishra's Workshop",
+      "March of Otherworldly Light",
+      "Heroic Intervention",
+      "Chrome Mox",
+      "An Offer You Can't Refuse",
+      "Humility",
+      "Mox Amber"
+    ],
+    "deck_sha256": "3226b1d3a116b08ff9ee43f0d6eb3a7f7c5cf70b6c0d8df0ba047c9fda21cc9c"
+  },
+  {
+    "id": 117,
+    "removed": [
+      "Wooded Foothills",
+      "The Queen of Dale",
+      "Kyler, Sigardian Emissary",
+      "Flare of Fortitude",
+      "Forth Eorlingas!",
+      "Enduring Vitality",
+      "Inga and Esika",
+      "Thalia, Guardian of Thraben"
+    ],
+    "added": [
+      "The Tabernacle at Pendrell Vale",
+      "Force of Will",
+      "Chrome Mox",
+      "Dovin's Veto",
+      "Generous Gift",
+      "Grand Arbiter Augustin IV",
+      "Gamble",
+      "Beast Within"
+    ],
+    "deck_sha256": "3f02ac422611f2a71ad479bf841d61b0e88fff5da6e58ad0d52e201ba58962c3"
+  },
+  {
+    "id": 118,
+    "removed": [
+      "Henneth Annûn",
+      "Plaza of Heroes",
+      "Beast Whisperer",
+      "Noble Hierarch",
+      "Drannith Magistrate",
+      "Delighted Halfling",
+      "Grand Abolisher",
+      "Path to Exile"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Field of the Dead",
+      "Crop Rotation",
+      "Narset, Parter of Veils",
+      "Dovin's Veto",
+      "March of Otherworldly Light",
+      "King T'Challa",
+      "Flusterstorm"
+    ],
+    "deck_sha256": "d6edd8cfc233181bf7d33eb8096e9fca341b52614512ca31d20a5cd928f129b2"
+  },
+  {
+    "id": 119,
+    "removed": [
+      "Exotic Orchard",
+      "Enduring Vitality",
+      "Kutzil, Malamet Exemplar",
+      "Fierce Guardianship",
+      "Dennick, Pious Apprentice",
+      "Kyler, Sigardian Emissary",
+      "Samut, Hazoret's Champion",
+      "Greymond, Avacyn's Stalwart"
+    ],
+    "added": [
+      "Mishra's Workshop",
+      "Éowyn, Shieldmaiden",
+      "Teferi's Protection",
+      "Aragorn and Arwen, Wed",
+      "Boros Charm",
+      "Force of Will",
+      "Intuition",
+      "Enlightened Tutor"
+    ],
+    "deck_sha256": "99c62a155645d12bbb3973d71c6cfa561fd3c8df17d1b26945643ebc490aed94"
+  }
+]

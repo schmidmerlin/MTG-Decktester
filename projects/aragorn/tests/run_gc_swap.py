@@ -40,6 +40,9 @@ def main():
     p.add_argument('--smoke',action='store_true')
     a=p.parse_args()
     if not 1<=a.games_per_slot<=300:p.error('1–300 games per slot')
+    pending=[n for n in candidates if not cards[n]["pilot_ready"]]
+    if pending:
+        p.exit(2, "Unimplemented pool cards; no games run:\n" + "\n".join(pending) + "\n")
     assert len(incumbents)<=6
     count=lambda deck:sum(n in cards and cards[n]['eligible'] for n in deck)
     fast=lambda deck:sum(n in cards and cards[n]['permanent_fast_mana'] for n in deck)
