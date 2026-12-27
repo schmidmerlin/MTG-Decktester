@@ -1,53 +1,108 @@
 # Review Swaps
 
-`Review Swaps` is the complete post-test review command. It includes the
-pre-retest state, the retest, all tested swaps and subsequent qualification
-and user decisions. `Swap Signal Review` is one step within it.
+Review Swaps is the post-test review command. It combines the history, the
+retest, the qualification decision and the proposed changes in one report.
+Swap Signal Review is a decision check within this command.
 
 ## Workflow
 
-1. Record the deck version, active swapboard, tags, overrides and reasons
-   immediately before the retest. Compare these with the previous full-pool
-   qualification. Preserve every card and prior result.
-2. Record the authorised retest design, pool, bracket, engine, opponents,
-   seats, seeds, swap count, land and legality constraints. Run the retest only
-   if authorised. If an existing retest is named, reuse it. Report valid
-   games, wins, losses, draws, limits and errors separately.
-3. Include every tested variant or block with its added and removed sets,
-   game counts and deck identifier. Simultaneous swaps are sets of cards.
-   Do not invent individual pairs. Record actual individual replacements
-   only when they were explicitly tested as pairs.
-4. Compare Drawn, Played and T4 with N and rank sum within each compatible
-   cohort. Keep full-pool and restricted results separate. Requalify from
-   the full pool, then use the retest as a separate evidence source.
-5. Apply an optional Drawn cutoff only on explicit instruction. Record the
-   reference, exact threshold and scope. Default to the swapboard. The
-   Aragorn and Arwen 31.0% reference belongs to its specific B4 run.
-6. Perform [Swap Signal Review](SWAP_SIGNAL_REVIEW.md) on Strong swapboard
-   cards. Keep high-performing cards Strong even if situational. Move clear
-   mixed signals to Uncertain. Ask for confirmation only for a few important
-   borderline cards with at least one supportive metric.
-7. Apply user overrides and preserve pending decisions. Show all tag changes
-   and all proposed, approved and rejected replacements separately. Mark
-   excluded cards OUT with reasons and evidence. Update the active pool
-   without deleting historical entries. Do not change the deck without
+1. Record the deck version, active pools, tags and overrides immediately
+   before the retest. Compare with the previous full-pool qualification.
+2. Reuse the authorised retest or run it only when authorised. Record the
+   bracket, engine, opponents, seats, seeds, constraints and outcomes.
+   Include all tested swap sets and their deck hashes. Simultaneous swaps are
+   sets, not individually proven pairs.
+3. Review the full-pool and retest evidence separately. Compare Drawn, Played
+   and T4 with their Ns, rank sums, roles and actual pilot coverage. Form card
+   expectations from the deck and card text before interpreting the results.
+4. Before redoing Uncertain cards, ask the user for the **Signal Draw WR
+   reference card** and the review mode. Show the reference card's Drawn WR,
+   N and cohort. Use an actual measured card in the same bracket and cohort.
+   Do not choose a reference silently. If the card has no Drawn observations,
+   request another reference.
+5. Split Uncertain cards from both the mainboard and swapboard above, below
+   and equal to the reference. Keep missing values separate. This is a
+   screening split. Qualify with all three metrics, sample sizes, role and
+   alternatives. Above can support Strong and below can support Weak.
+   Equal, missing or conflicting evidence can remain Uncertain. Do not
+   automatically exclude a mainboard card or change a deck list.
+6. Use the selected review mode below. Preserve prior observations and tags.
+   Ask for confirmation only for a few strategically important borderline
+   cards with at least one supportive metric. Respect existing user overrides.
+7. Record the new tags and reasons. Keep proposed, approved and rejected
+   replacements separate. Update the active swapboard manifest and register.
+   Preserve OUT cards with reasons and evidence. No deck change without
    approval.
-8. Publish the complete report with the shared HTML shell and verify GitHub
-   Pages. Include the pre/post history and tested swaps. Offer the relevant
-   next steps from [SWAP_TESTS.md](SWAP_TESTS.md). Do not start another run
-   automatically.
+8. Publish the complete shared HTML report and verify GitHub Pages. Include
+   pre/post tags, retest outcomes, tested swap sets, split and reference,
+   qualitative review, pending decisions and approved changes. Offer relevant
+   next steps from SWAP_TESTS.md without starting another run.
+
+## Review modes
+
+### Review without new samples
+
+Reclassify Uncertain cards from both pools using existing compatible results.
+Keep cohorts separate and explain remaining uncertainty. No simulation runs.
+
+### Review with a new sample for the middle
+
+First perform the same review using existing data. Only cards still Uncertain
+form the middle group for a new targeted sample. Record which cards can move,
+the chosen swap design, reference, N targets and game budget before the run.
+Use the documented swap limits and implementation preflight. If a reference
+can be measured in the same new cohort, do so. Otherwise label its original
+cohort and keep comparisons separate. Do not automatically rerun Strong or
+Weak cards. Reclassify the middle group after the sample and report remaining
+uncertainty. A new design is a new cohort. Sample Extension is reserved for
+an explicitly requested extension under identical conditions.
+
+## Scope and safeguards
+
+The default reference split applies to Uncertain cards only. Strong cards can
+be checked for mixed signals with Swap Signal Review. High observed win rates
+in a well-sampled metric can support Strong even for situational cards. A high
+conditional rate does not prove causal impact or statistical significance.
+
+The Aragorn B4 reference of 31.0% was a specific earlier user choice.
+Never reuse it automatically for another deck or run. Mainboard and swapboard
+tags are separate from approval to change the deck.
 
 ## Required outputs
 
-- A combined, sortable card table with current tags, metrics, N and reasons.
-- A card-level history from before the retest through each qualification and
-  user override. Label restored tags and keep mainboard changes separate.
-- Retest configuration, outcomes and a complete list of tested swap sets.
-- A separate decision record for proposed, approved and rejected deck changes.
-  If none exist, say so.
-- A concise explanation of how the active pool changed and which few
-  confirmations remain open.
+- Combined sortable card table with current tags, metrics, N and reasons.
+- Pre-retest to final tag history and user overrides, with cohort provenance.
+- Retest configuration, outcomes and all tested swap sets.
+- Reference card, split, qualitative exceptions and open confirmations.
+- Proposed, approved and rejected deck changes. Explicitly state when none
+  exist. Explain how the active pool changed.
 
-Never infer individual card effects from conditional win rates or
-multi-card swaps. Missing metrics remain blank. Keep incompatible cohorts
-separate and retain all original reports.
+## Workflow economy
+
+Use one qualification pass with the reference split and signal checks.
+A cutoff and a signal review are decision aids within that pass, not mandatory
+separate runs. Repeated Exploratory Swaps is a choice of pool and sampling
+parameters. Keep Sample Extension, Stress Test, Bracket Contrast and controlled
+individual swaps available for distinct questions. Do not run them by default.
+
+## Storage and outputs
+
+Keep machine-readable run configuration, selections and measurements in the
+repository for reproducibility and subsequent analysis. The HTML embeds the
+inspector data and is the primary user view. It does not fetch CSV or JSON
+files to update itself. CSV exports support spreadsheet analysis and Python
+readers. JSON supports run configuration, selection, metrics, overrides and
+report generation. Keep public downloads only where useful or linked. Do not
+remove files consumed by scripts or break existing report links.
+
+## Current implementation check
+
+The Aragorn B4 review script reproduces a named historical snapshot.
+The existing constrained runner reads its historical decisions.json and the
+block runner uses its configured full pool. The qualified_pool_b4.json file
+is not automatically consumed by those runners. Before any new middle-group
+sample, connect the selected current pool explicitly and verify the planned
+selection. Do not silently rerun an older pool.
+
+The qualitative assessment of the B4 workflow and output usage is in
+[the Aragorn review](../projects/aragorn/reviews/b4_workflow_assessment.md).
