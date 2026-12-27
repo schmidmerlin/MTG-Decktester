@@ -25,7 +25,7 @@ for c in entries:
     base.engine.bridge.PIPS[c['name']]=re.findall(r'\{([^}]+)\}',m.get('mana_cost') or '')
 
 import creature_tutor_rules
-from research_pilot import choose
+from aragorn_policy import choose, choose_x, blink_target, spell_priority
 creature_tutor_rules.install(choose)
 import sac_tutor_rules
 sac_tutor_rules.install(choose)
@@ -42,15 +42,16 @@ equipment_rules.install()
 import color_mana_rules
 color_mana_rules.install()
 import creature_rules
-creature_rules.install(choose)
+creature_rules.install(choose, choose_x, blink_target)
 import attack_rules
 attack_rules.install()
 import humility_rules
 humility_rules.install()
 import spell_rules
-spell_rules.install(choose)
+spell_rules.install(choose, choose_x, spell_priority)
 import utility_creature_rules
-utility_creature_rules.install()
+from aragorn_policy import (meddling_name, bodyguard_target, protect_permanent, activate_faerie)
+utility_creature_rules.install(choose, meddling_name, bodyguard_target, protect_permanent, activate_faerie)
 
 def validate():
     import sys

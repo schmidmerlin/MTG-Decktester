@@ -22,3 +22,124 @@ class AragornPolicy06:
     x=max(opts,key=lambda q:(q['n']==sim.cmd,g.effective_power(q)))
     g.greaves_id=x['id'];g.table.note('greaves_haste',card=x['n'])
   super().combat()
+
+
+"""Aragorn-specific choices for shared card rules."""
+def choose(game, cards):
+    import sim
+    return max(sorted(cards), key=lambda n: (game.priority(n), -sim.mv(n)), default=None)
+
+
+def gamble_candidates(game):
+    """Aragorn prefers nonlands after reaching four lands."""
+    import sim
+    return [n for n in game.lib if not sim.landopt(n) or
+            sum(p["land"] for p in game.board) < 4]
+
+
+def choose_sacrifice(game, options):
+    """Prefer untapped, expendable permanents for additional costs."""
+    import sim
+    return min(options, key=lambda p: (
+        p["tap"], game.effective_power(p) if p["cre"] else 0))
+
+def choose_x(game, name):
+    for amount in range(6, -1, -1):
+        if game.payment(name, amount):
+            return amount
+    return 0
+
+
+def blink_target(game):
+    useful = {'Loran of the Third Path', 'Spellseeker', 'Eternal Witness',
+              'Imperial Recruiter', 'Recruiter of the Guard', 'Ranger-Captain of Eos',
+              'Aragorn and Arwen, Wed'}
+    choices = [p for p in game.board if not p['land'] and not p['token']
+               and p['n'] in useful and p['n'] != 'Displacer Kitten']
+    return max(choices, key=lambda p: game.priority(p['n']), default=None)
+
+
+def combined_priority(game, name):
+    from top_spell_tutor_rules import TUTORS, green_creature
+    if name == "Seedborn Muse":
+        return 9 if len(game.board) >= 3 else 6
+    if name == "Survival of the Fittest":
+        return 8 if sum(sim.iscre(x) for x in game.hand) >= 2 else 4
+    if name in ("Farewell", "Cyclonic Rift"):
+        return 8 if any(p.alive for p in game.table.players[1:]) else -100
+    if name in TUTORS:
+        if name == "Natural Order" and not any(green_creature(p) for p in game.creatures()):
+            return -100
+        if name == "Crop Rotation" and not any(p["land"] for p in game.board):
+            return -100
+        return 7
+    return None
+
+
+def expanded_priority(game, name):
+    if name in {"Field of the Dead", "Glacial Chasm", "The Tabernacle at Pendrell Vale"}:
+        return -100
+    if name in {"Grim Monolith", "Mana Vault"}:
+        return 10 if game.turn <= 4 else 6
+    if name in {"Intuition", "Gifts Ungiven", "Jeska's Will"}:
+        return 7 if name != "Jeska's Will" or game.turn >= 3 else 4
+    if name in {"Humility", "Smothering Tithe", "Rhystic Study", "Underworld Breach",
+                "Grand Arbiter Augustin IV", "Displacer Kitten", "Narset, Parter of Veils"}:
+        return 4 if name == "Humility" else 8
+    if name == "Sylvan Primordial":
+        return 7 if any(game.table.players[i].board for i in range(1, 4)) else 3
+    if name == "Thassa's Oracle":
+        return 10 if len(game.lib) <= 2 else 3
+    if name == "Lion's Eye Diamond":
+        return 5 if len(game.hand) <= 2 or game.has("Underworld Breach") else -100
+    return None
+
+
+def spell_priority(game, name):
+    if name == 'Elvish Spirit Guide':
+        return -100
+    if name == 'Chord of Calling':
+        return 8
+    if name == 'Silence':
+        return 8 if game.turn >= 2 and len(game.hand) >= 2 else -10
+    if name == 'Mystic Remora':
+        return 9 if game.turn <= 4 else 5
+    return None
+
+def farewell_modes(game, pieces):
+    table = game.table
+    modes = []
+    for typ in ("artifact", "creature", "enchantment"):
+        targets = [x for x in pieces if typ in x.card_types]
+        gain = sum((1 if table.owner(x) else -1) * max(1, table.value(x)) for x in targets)
+        if gain >= 3:
+            modes.append(typ)
+    return modes or ["creature"]
+
+
+def rift_target(table, targets):
+    return max(targets, key=table.value) if targets else None
+
+def meddling_name(game):
+    profiles = [s.archetype for s in game.table.players[1:] if s.alive]
+    if 'board' in profiles:
+        return 'Aurelia, the Warleader'
+    if 'control' not in profiles:
+        return 'Swords to Plowshares'
+    return "Y'shtola, Night's Blessed"
+
+
+def bodyguard_target(game, options):
+    return max(options, key=lambda q: 0 if q['token'] else game.priority(q['n']), default=None)
+
+
+def protect_permanent(game, permanent):
+    return not permanent['token'] and (
+        game.priority(permanent['n']) >= 4 or permanent['n'] == 'Aragorn, the Uniter')
+
+
+def activate_faerie(game):
+    return (len(game.lib) > game.buffer() + 10
+            and getattr(game, '_faerie_activation', None) != game.turn
+            and len(game.hand) < 3
+            and sum(game.table.players[i].alive for i in range(1, 4)) <= 2)

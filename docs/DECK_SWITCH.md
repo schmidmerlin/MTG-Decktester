@@ -20,3 +20,16 @@ Für spätere Variantenvergleiche gilt [SWAP_TESTS.md](SWAP_TESTS.md). Ein Deckw
 ## Veröffentlichung
 
 Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.
+
+## Shared rules and policy callbacks
+
+The expanded spell, creature, search, permanent and utility rule modules live
+in `baseline_v06/engine/expanded_*_rules.py`. Their installers accept
+policy callbacks for choices such as tutor targets, X values, priority,
+protection and mode selection. The Aragorn implementations live in
+`projects/aragorn/aragorn_policy.py`. Historical import names remain as
+compatibility adapters.
+
+For another deck, reuse the shared mechanics and supply its own callbacks.
+Verify the adapter and its active rules before running games. Some legacy
+pilot behaviour and the testboard adapter still contain mixed responsibilities.

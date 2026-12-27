@@ -19,7 +19,8 @@ from compact_randomswap import compact
 import combined_card_rules
 combined_card_rules.install()
 import combined_extended_rules
-combined_extended_rules.install()
+from aragorn_policy import choose, expanded_priority
+combined_extended_rules.install(choose, expanded_priority)
 
 engine = gc.engine
 ROOT = Path(__file__).resolve().parents[3]

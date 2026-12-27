@@ -40,7 +40,7 @@
     "Enlightened Tutor": {
       "rules": [
         "baseline_v06/engine/top_spell_tutor_rules.py",
-        "projects/aragorn/tests/combined_card_rules.py"
+        "baseline_v06/engine/expanded_search_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_top_tutors.py::TopTutorTests.test_enlightened"
@@ -49,7 +49,7 @@
     "Mystical Tutor": {
       "rules": [
         "baseline_v06/engine/top_spell_tutor_rules.py",
-        "projects/aragorn/tests/combined_card_rules.py"
+        "baseline_v06/engine/expanded_search_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_top_tutors.py::TopTutorTests.test_mystical"
@@ -58,7 +58,7 @@
     "Worldly Tutor": {
       "rules": [
         "baseline_v06/engine/top_spell_tutor_rules.py",
-        "projects/aragorn/tests/combined_card_rules.py"
+        "baseline_v06/engine/expanded_search_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_top_tutors.py::TopTutorTests.test_worldly"
@@ -182,7 +182,7 @@
     "Natural Order": {
       "rules": [
         "baseline_v06/engine/top_spell_tutor_rules.py",
-        "projects/aragorn/tests/combined_card_rules.py"
+        "baseline_v06/engine/expanded_search_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_cost_tutors.py::CostTutorTests.test_natural_order"
@@ -191,7 +191,7 @@
     "Crop Rotation": {
       "rules": [
         "baseline_v06/engine/top_spell_tutor_rules.py",
-        "projects/aragorn/tests/combined_card_rules.py"
+        "baseline_v06/engine/expanded_search_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_cost_tutors.py::CostTutorTests.test_crop_rotation"
@@ -208,7 +208,7 @@
     "Gamble": {
       "rules": [
         "baseline_v06/engine/top_spell_tutor_rules.py",
-        "projects/aragorn/tests/combined_card_rules.py"
+        "baseline_v06/engine/expanded_search_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_legacy_tutors.py::LegacyTutorTests.test_gamble_discards"
@@ -240,7 +240,7 @@
     },
     "Seedborn Muse": {
       "rules": [
-        "projects/aragorn/tests/combined_card_rules.py"
+        "baseline_v06/engine/expanded_search_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_engine_permanents.py::PermanentTests.test_seedborn_untaps_on_opponent_turn"
@@ -248,7 +248,7 @@
     },
     "Rhystic Study": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_engine_permanents.py::PermanentTests.test_rhystic_pays_or_draws"
@@ -256,7 +256,7 @@
     },
     "Smothering Tithe": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_engine_permanents.py::PermanentTests.test_tithe_creates_spendable_treasure"
@@ -264,7 +264,7 @@
     },
     "Survival of the Fittest": {
       "rules": [
-        "projects/aragorn/tests/combined_card_rules.py"
+        "baseline_v06/engine/expanded_search_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_engine_permanents.py::PermanentTests.test_survival_discards_and_searches"
@@ -336,7 +336,7 @@
     },
     "Cyclonic Rift": {
       "rules": [
-        "projects/aragorn/tests/combined_card_rules.py"
+        "baseline_v06/engine/expanded_search_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_wipe_rules.py::WipeTests.test_overload_ignores_hexproof",
@@ -345,7 +345,7 @@
     },
     "Farewell": {
       "rules": [
-        "projects/aragorn/tests/combined_card_rules.py"
+        "baseline_v06/engine/expanded_search_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_wipe_rules.py::WipeTests.test_farewell_exiles_without_targeting"
@@ -401,7 +401,7 @@
     },
     "Field of the Dead": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_special_permanents.py::SpecialPermanentTests.test_field_creates_two_two"
@@ -409,7 +409,7 @@
     },
     "Glacial Chasm": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_special_permanents.py::SpecialPermanentTests.test_chasm_upkeep"
@@ -417,7 +417,7 @@
     },
     "The Tabernacle at Pendrell Vale": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_special_permanents.py::SpecialPermanentTests.test_tabernacle_preserves_indestructible"
@@ -483,7 +483,7 @@
     },
     "Loran of the Third Path": {
       "rules": [
-        "projects/aragorn/tests/creature_rules.py"
+        "baseline_v06/engine/expanded_creature_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_creature_etb.py::CreatureEtbTests.test_loran_destroy_and_draw"
@@ -491,7 +491,7 @@
     },
     "Rocco, Cabaretti Caterer": {
       "rules": [
-        "projects/aragorn/tests/creature_rules.py"
+        "baseline_v06/engine/expanded_creature_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_creature_etb.py::CreatureEtbTests.test_rocco_only_when_cast"
@@ -547,7 +547,7 @@
     },
     "Grand Arbiter Augustin IV": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_arbiter_costs"
@@ -555,7 +555,7 @@
     },
     "Sylvan Primordial": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_sylvan_destroys_noncreature"
@@ -563,7 +563,7 @@
     },
     "Displacer Kitten": {
       "rules": [
-        "projects/aragorn/tests/creature_rules.py"
+        "baseline_v06/engine/expanded_creature_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_kitten_blinks_etb"
@@ -571,7 +571,7 @@
     },
     "Gifts Ungiven": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_gifts_and_intuition"
@@ -579,7 +579,7 @@
     },
     "Intuition": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_gifts_and_intuition"
@@ -587,7 +587,7 @@
     },
     "Jeska's Will": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_jeska_both_modes"
@@ -595,7 +595,7 @@
     },
     "Thassa's Oracle": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_oracle_wins_when_library_empty"
@@ -603,7 +603,7 @@
     },
     "Underworld Breach": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_breach_escape_and_led"
@@ -611,7 +611,7 @@
     },
     "Lion's Eye Diamond": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_extended_rules.py::ExtendedTests.test_breach_escape_and_led"
@@ -627,7 +627,7 @@
     },
     "Narset, Parter of Veils": {
       "rules": [
-        "projects/aragorn/tests/combined_extended_rules.py"
+        "baseline_v06/engine/expanded_permanent_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_humility_narset.py::StaticTests.test_narset_loyalty",
@@ -636,7 +636,7 @@
     },
     "Chord of Calling": {
       "rules": [
-        "projects/aragorn/tests/spell_rules.py"
+        "baseline_v06/engine/expanded_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_chord"
@@ -644,7 +644,7 @@
     },
     "Elvish Spirit Guide": {
       "rules": [
-        "projects/aragorn/tests/spell_rules.py"
+        "baseline_v06/engine/expanded_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_spirit_guide"
@@ -652,7 +652,7 @@
     },
     "Silence": {
       "rules": [
-        "projects/aragorn/tests/spell_rules.py"
+        "baseline_v06/engine/expanded_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_silence"
@@ -660,7 +660,7 @@
     },
     "Mystic Remora": {
       "rules": [
-        "projects/aragorn/tests/spell_rules.py"
+        "baseline_v06/engine/expanded_spell_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_remora"
@@ -668,7 +668,7 @@
     },
     "Dauntless Bodyguard": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_bodyguard"
@@ -676,7 +676,7 @@
     },
     "Saffi Eriksdotter": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_saffi"
@@ -684,7 +684,7 @@
     },
     "Guardian of Faith": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_guardian"
@@ -692,7 +692,7 @@
     },
     "Sigarda, Font of Blessings": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_sigarda"
@@ -700,7 +700,7 @@
     },
     "Thalia, Heretic Cathar": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_thalia"
@@ -708,7 +708,7 @@
     },
     "Meddling Mage": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_meddling"
@@ -716,7 +716,7 @@
     },
     "Ledger Shredder": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_ledger"
@@ -724,7 +724,7 @@
     },
     "Ragavan, Nimble Pilferer": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_ragavan"
@@ -732,7 +732,7 @@
     },
     "Reconnaissance": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_reconnaissance"
@@ -740,7 +740,7 @@
     },
     "Delney, Streetwise Lookout": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_delney"
@@ -748,7 +748,7 @@
     },
     "Aven Mindcensor": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_aven"
@@ -756,7 +756,7 @@
     },
     "Faerie Mastermind": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_faerie"
@@ -764,7 +764,7 @@
     },
     "Éowyn, Fearless Knight": {
       "rules": [
-        "projects/aragorn/tests/utility_creature_rules.py"
+        "baseline_v06/engine/expanded_utility_rules.py"
       ],
       "tests": [
         "projects/aragorn/tests/test_expanded_utility.py::ExpandedUtilityTests.test_eowyn"
