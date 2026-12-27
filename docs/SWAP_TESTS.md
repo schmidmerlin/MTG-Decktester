@@ -230,3 +230,11 @@ folgende Läufe zu verwenden. Bei Aragorn ist dies
 `projects/aragorn/qualified_pool_b4.json`. Historische Vollpools bleiben
 erhalten. Ein erneutes Einbeziehen von OUT-Karten setzt eine neue begründete
 Qualifikation oder einen Nutzer-Override voraus.
+
+## Swap Signal Review
+
+Use [Swap Signal Review](SWAP_SIGNAL_REVIEW.md) to reassess Strong swapboard
+cards against all three metrics. Keep high-performing cards Strong even when
+situational. Seek confirmation only for the few strategically important
+borderline cards described in the procedure. The mainboard remains unchanged
+unless explicitly included.
