@@ -85,3 +85,15 @@ festgelegten qualitativen Tag und seine Begründung. High Situationality separat
 Stichproben und Rangsumme bleiben als Messwerte sichtbar. Frühere Modell-Tags
 klar als historische Diagnostik kennzeichnen. Nutzer-Overrides getrennt
 speichern und anzeigen.
+
+
+## Wettbewerbsorientierte Qualifikation
+
+Genau Strong, Uncertain und Weak verwenden. Uncertain braucht eine konkrete
+entscheidungsrelevante offene Frage. Weak bedeutet mangelnde Konkurrenzfähigkeit
+für diesen Pool und wird mit # OUT, Begründung und Ergebnisreferenz registriert.
+Keine festen Quoten erzwingen. High Situationality und Nutzer-Overrides bleiben
+separate Felder. Drawn, Played und T4 samt N, Rangsumme und Rollenbegründung
+gemeinsam beurteilen. Bei einer Neubewertung vollständige und eingeschränkte
+Kohorten getrennt ausweisen. Keine zusätzlichen Simulationen allein zum
+Erzwingen eines Tags starten. Veröffentlichung gemäss GITHUB_PAGES.md.
