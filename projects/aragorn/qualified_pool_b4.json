@@ -443,29 +443,6 @@
       "qualification": "Strong"
     },
     {
-      "name": "Mox Diamond",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Mox Diamond",
-        "color_identity": [],
-        "mana_cost": "{0}",
-        "cmc": 0,
-        "type_line": "Artifact",
-        "oracle_text": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/b/f/bf9fecfd-d122-422f-bd0a-5bf69b434dfe.jpg?1783938445",
-          "normal": "https://cards.scryfall.io/normal/front/b/f/bf9fecfd-d122-422f-bd0a-5bf69b434dfe.jpg?1783938445"
-        },
-        "scryfall_uri": "https://scryfall.com/card/tpr/228/mox-diamond?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": true,
-        "pilot_ready": true
-      },
-      "qualification": "Strong"
-    },
-    {
       "name": "Imperial Recruiter",
       "source": "research",
       "priority": "A",
@@ -1104,7 +1081,8 @@
     "Serra's Sanctum",
     "Thassa's Oracle",
     "The Tabernacle at Pendrell Vale",
-    "Underworld Breach"
+    "Underworld Breach",
+    "Mox Diamond"
   ],
   "qualification_source": "projects/aragorn/qualification_b4_top50_drawn.json",
   "retention_overrides": {
@@ -1157,7 +1135,16 @@
       "Hero of Bladehold",
       "Ruby, Daring Tracker",
       "Neoform",
-      "Silence"
+      "Silence",
+      "Mox Diamond"
     ]
+  },
+  "game_changer_screen_decisions": {
+    "Mox Diamond": {
+      "decision": "OUT",
+      "previous_qualification": "Strong",
+      "reason": "User requested removal: no positive paired deck WR delta in six Game Changer matchups (100 valid pairs each).",
+      "evidence": "projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_pairs.json"
+    }
   }
 }
