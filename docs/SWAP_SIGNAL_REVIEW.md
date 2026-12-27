@@ -81,3 +81,10 @@ For new reviews, use the unified [Review Swaps](REVIEW_SWAPS.md) sequence.
 Its user-selected Drawn reference and review mode precede the reassessment
 of Uncertain cards in both pools. Signal Review remains a check for
 strategically important mixed signals.
+
+## Top 50 Drawn WR override
+
+When requested, apply the [Review Swaps](REVIEW_SWAPS.md) Top 50 Drawn WR
+Override after signal assessment and before final user overrides. Rank both
+pools in one compatible cohort. Preserve explicit user choices and record
+all prior tags. This does not approve deck changes.
