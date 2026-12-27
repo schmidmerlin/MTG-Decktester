@@ -1,0 +1,2298 @@
+{
+  "schema": 1,
+  "status": "finished",
+  "bracket": "B4",
+  "model": {
+    "model_sha256": "f0b2bb7e06f50b557730b73c9a5e714d794aa2b0865ecedcf39e0823574d8a96",
+    "schema": 1,
+    "deck": "aragorn",
+    "policy": "projects/aragorn/aragorn_policy.py",
+    "bracket": "B4",
+    "settings": {
+      "pilot": "accepted-expanded",
+      "method": "noncreature_interaction_all_slots",
+      "games": 300,
+      "seed_start": 2026170000,
+      "order_seed": 20261231
+    },
+    "sources": {
+      "baseline_v06/Lab/aggro_policy.py": "42bb5890e0486d02e360ac238abc9e4108194ec6182d5afc031f2d71f6ce11e0",
+      "baseline_v06/Lab/b3.py": "85acafd29903c308080ddbd77f4bf0017fa7fa209bd768d6ad101794deed089d",
+      "baseline_v06/Lab/b4.py": "03e9a8b915afdfc194353f6f377df95e90d79f8399d748227245311cdd418fbe",
+      "baseline_v06/Lab/combat_blueprint.py": "cb4ccda8fe3792187ad8fdbbb9bfc4dc21e3439b94bd118fd8121317b5371f86",
+      "baseline_v06/Lab/core.py": "8fb44d63b727a203953ceedc02b1230bf09f5409463aaa1a7154561d592ebfd3",
+      "baseline_v06/Lab/instructions/cards_Reusable.csv": "734ad9c209f0602de69689dd8ed4406747999b118a89051fea765c29320f86dd",
+      "baseline_v06/Lab/instructions/general_Play.csv": "8d2d88c7a7e9810ebc9c46c599f902e51ef2015b6929fe8725502d66b57204eb",
+      "baseline_v06/Lab/instructions/profile_Aragorn.csv": "0462fe1a30004a4bb615c5588f93def06eb8467b22d1ab630cdb2b3bd91ff646",
+      "baseline_v06/Lab/instructions/profile_Kastral.csv": "ad4696111457a82b47cf93c2007f8497b6d6042fc49190b93455305dde8df31e",
+      "baseline_v06/Lab/instructions/protocol_Measurement.csv": "700966e79d852285a7c0e55e64298b020a5eb15fca0a9cb8c7fca3ded24aa88b",
+      "baseline_v06/Lab/lookup.py": "2a2d2841f27eb48a3a133f4da2c12af861a3025ad53be12492eeaff66c40e0ac",
+      "baseline_v06/Lab/pilot.py": "0c9cb00b39f0d81cae1c18919077c51d0bfeb8bbd8e27e735542677e1188676b",
+      "baseline_v06/Lab/planned.py": "ab4db9ffa3a6bfe082c8c2f2c690b45b50385b597dc08b61a69699817b0fa21b",
+      "baseline_v06/Lab/portable_updates.py": "d3985d0180061a6df94f02b24573605beb886ad83349ea54a8ad726618acf39d",
+      "baseline_v06/Lab/probe.json": "e5f13dfdfa024c3b5c7f9ef06ca305223d8a4e2232b622c149f37aa85abac4b6",
+      "baseline_v06/Lab/profile_answers.py": "4dadac05d778b571958422bed176a068aa3e54e8850975715982a7b5fc75e5d3",
+      "baseline_v06/Lab/records.py": "4d7f9bcae971a5d87a3d14bc369bb0f8f850911d15cb7765ff7b027f00361eb1",
+      "baseline_v06/Lab/run.py": "531c1ad3b710671e5edf0e76e9ab1444a439ccf38555fdce0b9ce59382746b6a",
+      "baseline_v06/Lab/run_report.py": "6ebb892f0751b3072a3f3dda4ebdc4e8a5703b828c032aac433bb0a0227e2e20",
+      "baseline_v06/Lab/schedule.py": "fea2d36799e304739f56c1a6ddbd1ffc217f83abbe80babae8f0146200bd0959",
+      "baseline_v06/Lab/snapshots.json": "6e61425eb3a40a97f5fe1f2b6c9fbf62a83ac01f371fed3b6a0d4ff07dcffd04",
+      "baseline_v06/Lab/stress_report.py": "a098bd76b83af75b6245a6385fee91231e325ebbc0084331deaacd0deaa435b6",
+      "baseline_v06/Lab/swap_batch.py": "bb024cbf0f2fd9bfa9f949cfc11a9994285179d031dffd326c8cb24887877c63",
+      "baseline_v06/Lab/swap_regression.py": "a4074ba1274a3b94230831af93b952eccfba0b586ee5bd0ee5372383d073db01",
+      "baseline_v06/Lab/swap_variants.py": "4dbc8927554ff8567284cf6cd8fd24ee9348fb3077fd6477cda7ebb9c849c2e5",
+      "baseline_v06/Lab/test_b4_revision.py": "3a379293993ab47d7eebaee224eb75883923dfb0e52bca41c4d82554d0acf3ff",
+      "baseline_v06/Lab/test_blueprint06.py": "b3cb24a8bf4280fd64b2c3b8e5b5576f0fffcbb7e69d93771070bfd2becc5471",
+      "baseline_v06/Lab/test_combo05.py": "195e82c49d8e3da4141f79ec187a3a12628c079ddeb0ab5e65c04ab59f20da27",
+      "baseline_v06/Lab/test_core04.py": "df88617a58f8a474231ec7c2d3aa8b8e4f1e37cf5e3bd53ac0f79d73371124f6",
+      "baseline_v06/Lab/test_lab.py": "401181cada05ba36a486c93724dd85041e248f9ee5f4e8c0ad03a0d9646f2787",
+      "baseline_v06/Lab/test_profile_answers.py": "d9e526b928e0f4b65c2e859dc1349412bc7b5f5d87a577f2f9986ca5fc4115e8",
+      "baseline_v06/Lab/test_report_view.py": "7cd2e766eeb50ca2a384f70b21c34e378ad09b1f38ed055790caca5f026aa65d",
+      "baseline_v06/Lab/test_swap_regression.py": "eba0b43425fb52dceb9f6a1cb3613d87436f29a0a3ae4c85732ce3768d6b5358",
+      "baseline_v06/Lab/test_target_types.py": "577e708b9822400cb0708a091579136e060081520579c4a8d88f1248b69cd6c5",
+      "baseline_v06/Lab/validation.txt": "3b7e2d0910f61c12659a0d9481ea0eb1cbd12239de170c65e9a063016c0750f7",
+      "baseline_v06/engine/Aragorn_100.txt": "89849dee9aed0efb68b3467d15a59a72ec8d2d11d0194fafbaae9fbae165904b",
+      "baseline_v06/engine/Aragorn_Main_Deckliste.txt": "fa46f6cf85a21742c37705c1b5395f802d4931f69a0368979846ec701c667c91",
+      "baseline_v06/engine/Aragorn_v06_All_Cards.csv": "41da6e5149573c0dbf06cd2c61e567cc4426a449b75ddc6988486efa3fd9dde5",
+      "baseline_v06/engine/Aragorn_v06_Summary.json": "18df7ac96c6b598104735062ab6664977daec152463c23cf44337e3471ab4766",
+      "baseline_v06/engine/aliases.json": "1cef4016faf70bd614bbf484990501ce9fe7fc45f0eb20a5cca5a66aa73f783e",
+      "baseline_v06/engine/all_ramp.py": "718635dcd4bff819b5089e1588c2d3f504cb79e1917b75f8a3296bf67de5b16a",
+      "baseline_v06/engine/analyse.py": "1872f7e6887c0ba6ed92a53d6892e99572f97e66350331c4dd6468fb2c3eb228",
+      "baseline_v06/engine/aragorn_main.py": "4ccf5f5bdf55b8d86fd09ba73b795efb183f632fd4c052b845886a5e4f0acb6b",
+      "baseline_v06/engine/aragorn_policy06.py": "a42b032b582b89c4f6b85880024f94db3c6888b05ac138dfd9f529f18434d8cd",
+      "baseline_v06/engine/arbor_alternativen.py": "6f1319569de7b6474066fd091c3edbe697e454ca7cc697896fb6b5e4d7608169",
+      "baseline_v06/engine/balance.py": "f1612364215dab0850ee9f8242c5899b34d0e11967f590497c690ab7a81a008b",
+      "baseline_v06/engine/bridge.py": "092ff359b02817aba1bf76d76d640c33efb2a36063399717f88043ce46fea3f0",
+      "baseline_v06/engine/card06.py": "55331e3226acb7791ec842abb9cf6949a76e9e287f09be0fed57c41cf7a04290",
+      "baseline_v06/engine/cards.json": "59b8e05f83ed986a8c349c38ef72e6c7b3ef2b76e1449733ada78515d76509a9",
+      "baseline_v06/engine/categories.py": "56a8fbd7554f4ca0a726d62d5d4b95ae149a6d61f0991f96a28c9f07df59a4e2",
+      "baseline_v06/engine/checks.py": "11860106efe6817d671962910114b20fee722785771e2b02a5a0348fb08c820a",
+      "baseline_v06/engine/color_mana_rules.py": "7971692aed37dfea9821b05b53db445853bc7e9d784822b7593f894471424936",
+      "baseline_v06/engine/combat.py": "bdc66964737d8a50399ac16932310197ce4bb80fbb0b95b8e2e975d5affb2b80",
+      "baseline_v06/engine/combat_triggers.py": "4edc8f65317accec73cdc6d3d1e55d492ff1cce9b726786bc6059ad9d5160a06",
+      "baseline_v06/engine/combo.py": "09b75b2041d84e400a1994037b1217e83abc507f1cbd914e65532d9ca1a38320",
+      "baseline_v06/engine/common.py": "e463757976d63793e76ec139c308198273213d815ebf9487bdf297ad10b9371d",
+      "baseline_v06/engine/compare.py": "28fd12e08f7d6878a137b15df769991791506e732072d38ba37277b20917e8dc",
+      "baseline_v06/engine/config.py": "2800113db8154ba76d6bfd7f9007b70d3c3ce3aa54d08d8fea9ff703cbd84fcb",
+      "baseline_v06/engine/counter_rules.py": "63af4eccc8a9b27d001054a3a02f22b1bbc019dc0b1c248956f9d7c263a84877",
+      "baseline_v06/engine/creature_tutor_rules.py": "a23b117ee64237efee9a92eff7796fd089f64be488c9391fbe1eb0abbf1e33bb",
+      "baseline_v06/engine/curve.py": "48585e1512866b8fe8e9b7c5a8d5bc870f4aea52ac1f52a36f71daf14bc8aa24",
+      "baseline_v06/engine/dual.py": "9c737fd1ca3c655bf599fab275f89966df18faadcd38da1d7634427c337e09f8",
+      "baseline_v06/engine/equipment_rules.py": "056501e5a31afc34803ac6f09464517afbb4db3787f655a307a7dd648bda960d",
+      "baseline_v06/engine/evaluation.py": "51f04f59933209a20fd603f6d68d5d24a565dc43995327df0d4e388f1561c807",
+      "baseline_v06/engine/events107.py": "9a3cfdbb8f49dd256479264971bbfb68555beb1433d68a436e8112b45981ab80",
+      "baseline_v06/engine/exchange.py": "755ec4c884e4d5247b221f5788e5cf4974f6fa35dc4bf5437a0e5270606ede26",
+      "baseline_v06/engine/expanded_creature_rules.py": "ea8e1784e72e214ee8d0804e854bd24cc4fd6afa10cfd5ce81e6b450e9a1a365",
+      "baseline_v06/engine/expanded_permanent_spell_rules.py": "7be5b2ac6402915c877a5e8c864451787618c0966342679d8964d3b2dc50694c",
+      "baseline_v06/engine/expanded_search_rules.py": "b8f0c082cb2579b3b77f37b1e5b4b0fe22b9cbc04730145c3887b3590d561184",
+      "baseline_v06/engine/expanded_spell_rules.py": "31ceae3c5aba69e4467ec7405afa3756515d9882c6015d3d38b139921f96d464",
+      "baseline_v06/engine/expanded_utility_rules.py": "b4c2f652f84f524da7949ed4694efc49caaf3ce56e9d635e962c6c0b59bb45b4",
+      "baseline_v06/engine/experiment_elands.py": "4fb9c8d30cdcde1f6146225bbf4665924a4c5fd43e90638222e546d51110f4a4",
+      "baseline_v06/engine/extra_cards.json": "196ea2db2a72416f4396e86368695af48a9b26627e95af58c3720d27ccedbf53",
+      "baseline_v06/engine/final.py": "4b2d9b4b06ab497856182daeb7b1da5a94bb0edba9616a67875237f35560747c",
+      "baseline_v06/engine/finale_rules.py": "d6a9b2036b948ba4caa714e9491693a480d325dc648d1ed38d8ddb018a680ead",
+      "baseline_v06/engine/hand.py": "78581d0b22d1f90eab984fe8684374a27301126a45b1c9981d623836b2874bfc",
+      "baseline_v06/engine/legacy_card_rules.py": "c75aaad54c4c2e38eb87aa3cfea23a543be4d4ceeb89eb06c72e4d3e83b165e3",
+      "baseline_v06/engine/mana.py": "57025cbb2b7b892d9539162775628f1e05258ff327f56e9059b2ca633808d60a",
+      "baseline_v06/engine/multicolor_triggers.py": "b9a3bd6f1fd319a697b9839e389763bec95db3acd6eec88d6d3779a61b1584ee",
+      "baseline_v06/engine/multiplayer_land_rules.py": "91774b0c9322d9564353d023019ccdffc0c5b79230cac70e0ec665acc4ca2284",
+      "baseline_v06/engine/native.py": "d2591b8ee6ced732e8f887d7fbc55d17abe74dbb7d846c281c5e840dfc9dedef",
+      "baseline_v06/engine/next.py": "5f6efb4af5d8dae4a0e3a4a4dda5a6c003d7e5a3913a43aab395f265a950bab4",
+      "baseline_v06/engine/p0.py": "74d040fae987ef153e3dfab5c6409e744527ed470d70d9d95b4941fd3052a1bd",
+      "baseline_v06/engine/pilot.py": "b47a4d2e82446fdfa590c4683301a22bbe74137b29a72da31a4112f51b25f12c",
+      "baseline_v06/engine/pod.py": "2c4af70547b7b00ce6775f8979c594ee8bed565d6616abe87c9c21a7742e0a1e",
+      "baseline_v06/engine/pool.txt": "fafbfa6b87388faedfa4120b0f326912c7317df8257643b41bbc722aba0440f7",
+      "baseline_v06/engine/priority.py": "d2c70adc15a933a2a55afc12af6cdca48505501a9cb49fb866cfc55d8ed94ba5",
+      "baseline_v06/engine/ramp.py": "24c2a4d1501c85b68c553c39804912822b38bbe115dcfa7008757d2457e99a4e",
+      "baseline_v06/engine/ramp_pool.py": "41b666127b77e08c80d9a4f782fd2ca8079494df00865ab8a619ea43b4875ccd",
+      "baseline_v06/engine/report06.py": "462eb79886073f67d86dbfa3ffdd4e6e5238f94a273a6b072062926890b5d113",
+      "baseline_v06/engine/run06.py": "b5cf82b2e370b433157d1b3dd9e13a0f8b4e4e271527a43120293e8349a87727",
+      "baseline_v06/engine/run109.py": "d3baa7b9e215e060648450da55fc629d880c028e7a30002d5d4a68f0a2bc9312",
+      "baseline_v06/engine/sac_tutor_rules.py": "20de59b2acc9717e9bee0ea371019a724a10fadd8131e55567a08784a8caac22",
+      "baseline_v06/engine/series.py": "306900520d9647e7201da067d9d4eca5e6975496e12a3f41adb18f8ba4c4b97e",
+      "baseline_v06/engine/sim.py": "149f73e989dd7aacd6b3ea2cbfa75abf4d5dc1da5fcf4203be2acd7d257e2632",
+      "baseline_v06/engine/slots.txt": "a8d8de3f0ce5034a448b6e678315fb651ed39a281566f19c094eca653ef4af58",
+      "baseline_v06/engine/study.py": "59370f6454c83405698b7196478f275ff590cb2d3b2bca7856dc2e61f6a45c75",
+      "baseline_v06/engine/submitted.txt": "98d980a3a3e5c9139bb0047742056f37b114200b487b050d9b90a608a9b06b27",
+      "baseline_v06/engine/suite.py": "68683d12d284de3993b858cd9e3d08656d0f1f089944417bcb6df9a4c1b553d9",
+      "baseline_v06/engine/swaps.py": "6451f71c717cdeaa4100d33d80bff777c086317ff79b3a87421e730a269a3584",
+      "baseline_v06/engine/tempo.py": "14cad8da76771f10da7353457b4881ef7cd45d7a766c54a206e4bb7e73b5c977",
+      "baseline_v06/engine/test.py": "e73a7e0e63891365b92053d5d944eb3ab3c18ee8ed585a23f8aa8be502ac514d",
+      "baseline_v06/engine/test_cards06.py": "6b640b15a9c7d5156a6a4f5308dc2fd807c88e70353a09e66e6d6b63e5ee32f6",
+      "baseline_v06/engine/testboard_rules.py": "dae5f30ce2368078cd37c4736702dff78cd529a0535fd0450620defa0ad4913d",
+      "baseline_v06/engine/top_spell_tutor_rules.py": "fb7a414248f4b85e127e8f7faf7bdc9489fcbef5dabcc752b8df9ffc9b9bb898",
+      "baseline_v06/engine/trackers.py": "6824254333e89fc44717ff01bfd14cc8de7be0a7461a22befdf5efc63602377c",
+      "baseline_v06/engine/value.py": "66067720803efb3b4abb4850ab0e4b258d376583ca6d78e05d17e3031614b661",
+      "projects/aragorn/accepted_exploratory_pool.json": "1649a542d9d5418538e8591e49c915c0fb21071c5dfe393b35ab113036afc245",
+      "projects/aragorn/aragorn_policy.py": "cc20b5b1eda8e0be8a0c5414ef1321150d6e6f084754ebc9429532756fb1488e",
+      "projects/aragorn/card_registry.csv": "a748eac4f3d820407afa0df4f402eb62a76d11bc17f97178f1125e94de8cbdfe",
+      "projects/aragorn/constrained_judgments_b4.json": "3813811904abeaa7fcf8d694f449f360ca193efaf86076b14e3b01475d35f72f",
+      "projects/aragorn/deck.txt": "b78a51b60305d8a8bee968df12ed1f2d374351c7c210a7bc6add3d0b54e0b287",
+      "projects/aragorn/gc_pool.json": "96726cb24a4a738f72cfe8364fe2bb537bb633b777109cbfb84c0965771eeb7c",
+      "projects/aragorn/pilot_validation.json": "b1f198a7894f74745c617a945691805913a3a742c6d5a96bf55f29d4d87c4bf2",
+      "projects/aragorn/qualification_b4_drawn_cutoff.json": "596aee2ba58256654028f2f621c3c3bc0b30026baa9fc22a4183276ef5d551f5",
+      "projects/aragorn/qualification_b4_swap_signal_review.json": "ab749fd5d82b0740621b6c8eb83822f246b258cabad30fa1961f0043c2c03fc3",
+      "projects/aragorn/qualification_b4_top50_drawn.json": "e90a645d1df5dbb732f766a920f0de5ce98a54283a2441a1c7e738cab6298bc6",
+      "projects/aragorn/qualification_overrides_b4.json": "ee6217a6917d6076d3b089ba7a9349599a61d2c2bff9996e824f073b8dace61b",
+      "projects/aragorn/qualified_pool_b4.json": "aa7b801bf089fbca6376e523c94e6d39e3edc45b50e376d6599fc4d1e6d05e06",
+      "projects/aragorn/qualitative_classification.json": "c6282a1f94df9df2c5e8b9ea24f3a74410dc6d4cdfd00eb7dee95bbc6e52c4fb",
+      "projects/aragorn/qualitative_review_b4.json": "e624df66f01eb4b3623b5f0651b407efa109f5c766629f74e2b5caa0582bf1bd",
+      "projects/aragorn/reviews/b4_full_review_notes.txt": "35cd6a056b0e870a0baa033da1f02faf6bb22a2a1fdf5757ac070c05835c3777",
+      "projects/aragorn/reviews/b4_restricted_review_notes.txt": "15beb5edf4128303f1af81db60d7135ab190a6cee66b9d29f0f490adeb825505",
+      "projects/aragorn/slotgroups_b4.json": "fa56df8d00b0e27067b5a82b6cab04865caf91cbcedd1e1d2e7d5f39e8a3f9ab",
+      "projects/aragorn/slotgroups_b4_sample_01.json": "e3d77759bf0ecc4fc2ac0e76cb614300cd9339ce94130e4dfee37d8a4f9b01b0",
+      "projects/aragorn/testboard.json": "c46ef2a9d1bae0c38a32debc49bb4c833cc4e12d731680cabacab974646a8c58",
+      "projects/aragorn/tests/analyze_extension.py": "e241d2daf7603999dade1dd5369b57bbb361d5acc47448972b7de606c53ce235",
+      "projects/aragorn/tests/apply_drawn_cutoff.py": "207bd5c50c1954d9686a70316f2e7261a34c106adf44b30fd14498be0d08fff9",
+      "projects/aragorn/tests/apply_top50_drawn.py": "c77cb808bbffc7f9211aba4508376aa37a4b05f9e2c3e31b8d3081f9d6884fe7",
+      "projects/aragorn/tests/attack_rules.py": "881449c69872b53bd7a13008fd84e88c7429ed4b46957d1f5d9e991772f204ab",
+      "projects/aragorn/tests/audit_contrast_500.py": "1deace887cbf09649c4508e9657addf08b312e696dd574c7342e1618eb453b9f",
+      "projects/aragorn/tests/audit_targeting.py": "982cd24731890a14dc588bd17b783b5ffc13a6bd052d4e438295af846198088c",
+      "projects/aragorn/tests/classify_block_candidates.py": "21c04ee795afecd1ea59193d572545a65ac8eb72be2fd7d0caa551ab41d87495",
+      "projects/aragorn/tests/combined_card_rules.py": "70709e9f47507ecf494542716d0a16ff8756f68cd4c73556b70fa4f13227a32d",
+      "projects/aragorn/tests/combined_extended_rules.py": "c3df2db64df56e418505a55fd42488267660553d2dc57e47b87cbe0a760c2309",
+      "projects/aragorn/tests/compact_randomswap.py": "bddbf16106cadb3ace72e5991d5d08e05958dac56732931abe6f34ab601229bf",
+      "projects/aragorn/tests/compare_rotating_exploratory.py": "125ee2c90f4c6a075f6e025d85b23c8305a13b5f044740131051785fe80d9520",
+      "projects/aragorn/tests/counter_policy.py": "a82d024743ba23a42836257a299dc5279c786144f1670a14746806817a4b3687",
+      "projects/aragorn/tests/creature_rules.py": "a0d7ab04912bb94569dc78d3aea2f7c71ce8049639daa12dca16730f9777321a",
+      "projects/aragorn/tests/draw_tracking.py": "4a378336f5bad7dffceb077064aeb29d5f14cceab26eb8edecf0dd1588493fea",
+      "projects/aragorn/tests/extend_accepted_exploratory.py": "d3fa3886db3e8e984460eb0c92cd530cbe894ea721406e6682e755ffacc54458",
+      "projects/aragorn/tests/finalize_accepted_report.py": "73464631f1411485ff748724ed1ed46427baca2afdd1d584ce61ce3f9349ccbd",
+      "projects/aragorn/tests/humility_rules.py": "75fd89ef244e9c5e2b015327de94ab13bac4e748c5195cbd803b1e962f69e6fe",
+      "projects/aragorn/tests/package_block_exploratory.py": "13cdc2ea4609ab42155184188a751f7eb2d8c0091906cd3d018cb12a3ad6495d",
+      "projects/aragorn/tests/package_constrained_review.py": "b665e0af23049ba54f5bf626ff1e1899a58dde63b5c8289344c62c1576a38618",
+      "projects/aragorn/tests/plans/accepted_2026-12-27/cast_probe.json": "d2149179be897cf91f4132b68ed9262a411a760b1617c7f68e69d3bd9461c385",
+      "projects/aragorn/tests/plans/accepted_2026-12-27/run.json": "ce237aa3d3590393bb7b6ff9f9e9c0ab7215de79050cc852ae3df729e659a1d6",
+      "projects/aragorn/tests/plans/combined_exploratory_2026-12-27/all_pool_smoke.json": "178ee4f8dde02cd5bad480628c6b7e07f082db7770153f8bd977ec229b577ffb",
+      "projects/aragorn/tests/plans/combined_exploratory_2026-12-27/diagnostic_smoke.json": "17ed4cd1dd68129d16a70570499093806a01fa2c73dace20f8654e267bd3af80",
+      "projects/aragorn/tests/plans/combined_exploratory_2026-12-27/run.json": "673c193bd5b36e56e07a9dbd2e522d4641b628a063f2ecdd1c40605cfa2a49ff",
+      "projects/aragorn/tests/plans/combined_exploratory_2026-12-27/selection.json": "97d8fee7b376215cc9d8e91a97b16918c916c5ee972452fe22aa7efbd0195699",
+      "projects/aragorn/tests/prepare_rotating_report.py": "d1f62342ddd74a4c2d015b7f5514416ab292bd2a7bacc4855218516ffaa0d3e0",
+      "projects/aragorn/tests/probe_accepted_pool.py": "7462238d771daa8b9343cd4a0d52ceb2a8b9b363cdfea02fea30c769ecb932b5",
+      "projects/aragorn/tests/regress_accepted_exploratory.py": "73bbf171f3047418326638d850e0fd80df132dab246b903308bd1383e80bfb6b",
+      "projects/aragorn/tests/render_block_classification.py": "45d12b0ce640a80a3e11f6b8b67ef5bd92b77e7f9fba7581e13924295f9e739c",
+      "projects/aragorn/tests/render_integrated_classification.py": "86772a4553889478df0fc6b11dc13aa8d3a23af1b6b851103c53c6e4cb492181",
+      "projects/aragorn/tests/render_pool_requalification.py": "d46019e10f61bdd66225ce7c824d6f2e02f9dd18fdf8bdd18bf2257576f095b9",
+      "projects/aragorn/tests/render_qualitative_classification.py": "d74e2734f2e14db390f251a11482564c5d934f39b4914ca85bad14efedeb3996",
+      "projects/aragorn/tests/render_uncertain_review.py": "82fc4d69923f274eb74b30354e3b1002750da8a748aa2116eadada1f58a93807",
+      "projects/aragorn/tests/report_block_threshold_pilot.py": "69e61cc1be36aa6b322259e5f09e2b8733b46212b38c330be9f7d393aeaa2ae6",
+      "projects/aragorn/tests/report_game_changer_screen.py": "d2fdbe04f068914d7b862bc05a19f3db6643b0e482104939572122140d217251",
+      "projects/aragorn/tests/report_gc_swap.py": "1a8a395f16ed170321546c5fa5301a7d9d9f7dc7f70e704657346d5edacc8e50",
+      "projects/aragorn/tests/report_randomswap.py": "a76764d768a289597fe80d655555256a37269680849f86e8f3bf3b2db5a5da7d",
+      "projects/aragorn/tests/research_pilot.py": "3919586ffefceccc62965c2376201e0519fcab91ae45b416320d8fbd5adde459",
+      "projects/aragorn/tests/review_swap_signals.py": "891d74fded8827a84769d340fa024cc348314848628730be880820be6e3a499c",
+      "projects/aragorn/tests/review_swaps.py": "e855e6f89ce6080088385d03ac00459a490e80d25aafc200d3c9ed8b6e0a4afd",
+      "projects/aragorn/tests/robustness_rotating.py": "bb4e7aa46631b408546de94315f2773445c8b2d14281a0800aa5d257d368b05e",
+      "projects/aragorn/tests/run_accepted_exploratory.py": "e8b198ebaa93f24b4e20c7c3589fd21fbaba519abe44dde7b8757e578061a1a9",
+      "projects/aragorn/tests/run_b3.py": "39c504ddbc3ef16c389fca7a12cfef638ae24673812489258022da9fe3f32677",
+      "projects/aragorn/tests/run_block_exploratory.py": "3e64ae7d98f4237f3c498c537f76ed93cf9de7a92f32d6238f58f0f819dcc6a5",
+      "projects/aragorn/tests/run_block_threshold_pilot.py": "a6d3216ea401b27516a98a9b2c85cc47981e6dd576006c38622b95c7193805df",
+      "projects/aragorn/tests/run_combined_exploratory.py": "b79f6cfcc4276b7829f77f26ff0981c9cfe74adc06bc79e879d226809f49078b",
+      "projects/aragorn/tests/run_constrained_uncertain.py": "3529246c9b770b50af20ba51dca6546101c171d2ec4de66600bd55f21d03268f",
+      "projects/aragorn/tests/run_contrast_500.py": "7e98a6ded22b893814811b9aefab332748e681641b193c17cb019e4f8197ad46",
+      "projects/aragorn/tests/run_current.py": "9fba3c82977874eab782383b261499579b2d316464fc7f306472761774ea249e",
+      "projects/aragorn/tests/run_extension.py": "bf02e7e72cf7fecf2f33b2c0d23289d7e3e68c4951a649774d81c5c8f64249a9",
+      "projects/aragorn/tests/run_game_changer_screen.py": "acf72d62136f7974a68243f3eed4793e520b5d0558f9e50b28c1eacaac686aae",
+      "projects/aragorn/tests/run_gc_all_slots.py": "e70e07c8d9e420e74072e31b0313a0de824f40599209dcaebb5d5c00eff8808b",
+      "projects/aragorn/tests/run_gc_swap.py": "ac895bbf6fe19b4ea52c1000471151dec524b4e6c92d94fe3a4c62aefbda5432",
+      "projects/aragorn/tests/run_interaction_slots.py": "9c47d34127a02c7adfc55e212c2e8e72f1f4511e1f7577af587413513225aa0d",
+      "projects/aragorn/tests/run_profile_contrast.py": "63ccb5489922ae279ec5d71204404c5d547a009605fbc5518c78e59fe76be477",
+      "projects/aragorn/tests/run_randomswap.py": "69286fd7b05b471eab3a60e48a29653e809a0a1d1c4d6a694bfe7e5757345346",
+      "projects/aragorn/tests/run_rotating_exploratory.py": "f3156ab02953a535a6292d7654b463ffa42d8838339634e916e48e82a3b527d1",
+      "projects/aragorn/tests/run_workflow.py": "17385c5f06ad295e1c8763fa1217c1bf7403ac7e2f69227dbec0cf8649a22af0",
+      "projects/aragorn/tests/sample_slotgroups.py": "36de45d0dda85c387ca669a77fdb2028c183b88a244a61c29a29a361c637d97f",
+      "projects/aragorn/tests/smoke_all_pending.py": "ce84d0c0d74632bb5a20cddd046da4a2488afa45f8e2c3fb1aca77ba82ec9515",
+      "projects/aragorn/tests/smoke_combined_rules.py": "168d57f9d88e9ffce4785862eb1df1c6e22cbb45bf56ed74d335a244869e6c65",
+      "projects/aragorn/tests/spell_rules.py": "ffd4cf6d293ff9dc52f44526a06f64706ea674c4d01e47c5d9b1d4ccdf5f714f",
+      "projects/aragorn/tests/test_accepted_pool.py": "b5f482653a76f0d011554de8d84b3c683da64e2da4ab53190434a055dca2e415",
+      "projects/aragorn/tests/test_adapter_types.py": "42d2415e77592d912bc89757b4352f1b0ec9070bb6982242921d5860ec618b51",
+      "projects/aragorn/tests/test_aragorn_decisions.py": "ae6bb326e5c4c765db76665f7adfbde203000858b41167d625bef155fef18ebd",
+      "projects/aragorn/tests/test_arwen.py": "951e3588a9101862a5b4f7ac90f0e4d0af57ff9aa1ee64ddd2780b71499ead5a",
+      "projects/aragorn/tests/test_attack_rules.py": "223b6cd01a347a4660a73367914b18c516610c32e190415e60a651602ff503d3",
+      "projects/aragorn/tests/test_color_mana.py": "e7cbd5ff3fc15cdb33845cb1fd66fe7880b7930d150071e93b213484b96042d6",
+      "projects/aragorn/tests/test_combat_triggers.py": "26ff01aac0ed35da5a4314c2fdc93fae79e8ca4fe1e626d511ca40738c863fb2",
+      "projects/aragorn/tests/test_combined_card_rules.py": "96cb10b613a355a59cb24cb082b0cf7b8d671797d7367f7b2cf277e66a02c2d7",
+      "projects/aragorn/tests/test_combined_exploratory.py": "837da465b425845b10b1665b4b60c92aa41a89f061bb268efca3c1e3454054ed",
+      "projects/aragorn/tests/test_constrained_uncertain.py": "9947f587edaa97d6fef3f0fc82b9e3abbfe3e76c366114e007edb8c6b44a7148",
+      "projects/aragorn/tests/test_cost_tutors.py": "a4e2b2f369701f2119619476ab652e671e64f7110231fb98e0219bcc8bbaa141",
+      "projects/aragorn/tests/test_counter_policy.py": "2da02e868423a397942d92a3e59afe298221a1b197314c9b9b07735f1ab81afa",
+      "projects/aragorn/tests/test_creature_etb.py": "6c96afbbca497b1225933a116fceb4e28126364d30c1ead65ce488825fc3dab1",
+      "projects/aragorn/tests/test_creature_tutor_rules.py": "5cff8998f1159e64f5ad4d65aadde9ad0069f598cbc49bd7a23dcc66ef9d961c",
+      "projects/aragorn/tests/test_draw_tracking.py": "1b89455b9c447a08dc11ee7e25146ce52d766ab7660530e41845818aff56d029",
+      "projects/aragorn/tests/test_engine_permanents.py": "0af2810701751c39e5959f1b19a9955cebe844649c932b46b61899a6684132b6",
+      "projects/aragorn/tests/test_eowyn.py": "a0901e819b1b11f274ba5b2aefc99c863f8322f853a1623d2c558a4211e6ce6c",
+      "projects/aragorn/tests/test_equipment.py": "05424103e0492d68db753629446b7fd7040e4b720fe2b28137d76fba413e8bce",
+      "projects/aragorn/tests/test_expanded_utility.py": "68aa295bd78eaa695bfc41236e94be1701ef9fe2b31a4fba29980c930e8c670f",
+      "projects/aragorn/tests/test_extended_rules.py": "8bd371ee0e0a97d5c3f9165e50b949a58be0efc1d27d8cdb7b1507c29e491564",
+      "projects/aragorn/tests/test_extra_removal.py": "eb20094570f62b560c924ac4feaa34a61371aa9a0bd10046b8a6d6a99af3ba53",
+      "projects/aragorn/tests/test_fast_mana.py": "ca9b0f565f7f2254d0013ad9096b4c3ad2368b91ac50951768d2f7edf797c6b6",
+      "projects/aragorn/tests/test_finale.py": "ca944617f4a77c1148c651cb86c54ffeb60868644d91414a0bb5475c56155f62",
+      "projects/aragorn/tests/test_flare_payment.py": "624cad5be42ef86a851cf8f37b85874dfbcf822bc47cc556f4ffa796b13455dc",
+      "projects/aragorn/tests/test_humility_narset.py": "a3a2fe989c4b04196048bb7ad674f264cb9e417df3338ba07819225d27e91d81",
+      "projects/aragorn/tests/test_integrated_review.py": "52771cf97d0dd79079c56476d5cc0f455afe3b1f7336582d4b3e2c2edc24148c",
+      "projects/aragorn/tests/test_king.py": "4b6d672d8364e40f66c840cd8f9e6f2a35e73a16399a50dc678df8ba08a03236",
+      "projects/aragorn/tests/test_legacy_tutors.py": "6ff5307054af8291a5af647e2ee9e91ca15b4fd53bde8c00f5b003ad1400bf57",
+      "projects/aragorn/tests/test_mox_sources.py": "93870ce6652cb2d22c3c05500e7ce6f15050c9d336ddbcf506db1ea34048241e",
+      "projects/aragorn/tests/test_multicolor_triggers.py": "a556c8088bec2de51ddf1b7907071c1fbd9c33e73f372e3859d0fb9cde647d73",
+      "projects/aragorn/tests/test_multiplayer_lands.py": "1b8543aab2a94b2408722e138eb84f2af2b5f38d1e1901778fd1502f41aa60ad",
+      "projects/aragorn/tests/test_policy_selection.py": "ba7868f4137e46414800001829e9747ba7a4d3756f05d4e763518cf208dbea1b",
+      "projects/aragorn/tests/test_prepare_block_exploratory.py": "e14bb065015df2e88bb46d6391f7c5f7f6f1bf729c13a19643fbc41b775d2604",
+      "projects/aragorn/tests/test_protection.py": "8a4b3398c90bf169ab445616a022d8bbf04290d1246ac5d5898c63c2752fced0",
+      "projects/aragorn/tests/test_randomswap.py": "81adfb6f11ff33aa442007cfb8ac952d386c69ccfa90d1d61ea3ee202383fd2a",
+      "projects/aragorn/tests/test_sac_tutor_rules.py": "72b7c247c25034acb6c52872a2699cff9cab4264320cd1a595196f633e99e8f4",
+      "projects/aragorn/tests/test_special_lands.py": "c1c9a0e3d649560473e57fd424cbf03fac2ed622804c6471bac49e0284cab3a1",
+      "projects/aragorn/tests/test_special_permanents.py": "22349cd208427e8ddea5d1025576bc9f6b7fbe5a13da0bd796a0917adb0a2430",
+      "projects/aragorn/tests/test_testboard_interaction.py": "a764a659b08d863cd4bf485e4ce1a597dff7794944bfad6726aa1e4ba8139eaa",
+      "projects/aragorn/tests/test_top_tutors.py": "a06e726b56f70b4f73f2a2be5790f0b77dac2c7282176456f1042629e9bd936a",
+      "projects/aragorn/tests/test_wipe_rules.py": "3e207947e967b3b78d73091b9ab2ff45f144e2b7775ea589c35a4a7d121c9f80",
+      "projects/aragorn/tests/testboard_cards.py": "a8d9268316fb15bc1fb5e1930953bb92cd523beb0c91002050d2216c3699829c",
+      "projects/aragorn/tests/testboard_pilot.py": "fb29896888106a6f2b615382fd4420bf5ef2bc9900f178ef2e7818129de0a793",
+      "projects/aragorn/tests/utility_creature_rules.py": "c45a7279f50265f8fd0965b34aa6ca98f951baffd228c3fc243404222e54134e",
+      "projects/aragorn/uncertain_review_b4.json": "51d50ddd7e0b78020a9d3db05a05f0258f9ca932ad04c61206cf8d80228e9a02",
+      "tools/block_sampling.py": "431a3eabdad27c1d3a45497a4338d915c84655a50e7a62d51780a91adab0cb81",
+      "tools/bracket_contrast.py": "8ecc9507e6f8e1b8460343104fb26caf3d09fb314163250926f4051ac6e8e127",
+      "tools/bracket_contrast_views.py": "db29a7f558178b426797c31f6cc7aedb60478e9799f6f8d852b94a8b7f1ac955",
+      "tools/card_inspect.py": "d85440052da31aed77973174e022015062911c4188a9f91d25264113427384a7",
+      "tools/card_rules_registry.json": "29e83852f445229f32ac86473a3e72abb8c11963df2f82ef7e311392cf62996b",
+      "tools/pool_readiness.py": "3e92e753547e9fd888e5165cf44fc1477d3df86d8e09a0ed1c5acd3bf86a8ace",
+      "tools/render_report_shell.py": "d1df6079a8164f1641d5444351a10fc1d824ba539bf5a405cb4e7348152663d9",
+      "tools/simulation_fingerprint.py": "76dc265cb1d30b6a9e14d49e089ddc8b1361e4268da2036eda6d85dacb63aa0c",
+      "tools/simulation_runner.py": "483620c3d4522325f231d1784f67abee0aee1a798c456fa803d9c5263c91b2c8",
+      "tools/single_bracket_view.py": "664dcf9ceed784c8b04dde535c1c6f90e42f2fb8f1526e9a718401e079ef946a",
+      "tools/test_block_sampling.py": "bce5f1658ab52456b46e11100f23924972a5a5207fe5fe53c41393de55e6907e",
+      "tools/test_bracket_contrast.py": "461e1e4b0aed10a0f85c3777b91bc1a0ae2d61cbf45f6d796ecc7a134ffead6a",
+      "tools/test_bracket_contrast_views.py": "9e7c1e38ff686951d48821301d63080bfcee89f0cb47e713761a37d6b67924a0",
+      "tools/test_pool_readiness.py": "866684f431cdde0fc66c429fc60ed92e5b06330c4326194d80b6229ec3b361f7",
+      "tools/test_report_shell.py": "95d637ad4ed58d190adf8b4d1c8a0fd96a453af1c75f7f964b419a3be96b7cac",
+      "tools/test_simulation_fingerprint.py": "1eeccc624c315a806eae5f6313c1a91df93a500efd9819588fa0daae83a0e474"
+    }
+  },
+  "run_sha256": "6597954285f6c850fdfecabb8973eb6b430c96ae233e1c48633ffb1806796577",
+  "games_per_variant": 300,
+  "incoming": [
+    "Dovin's Veto",
+    "Flusterstorm",
+    "An Offer You Can't Refuse",
+    "Lightning Greaves",
+    "Heroic Intervention",
+    "Tamiyo's Safekeeping",
+    "Boros Charm",
+    "Generous Gift",
+    "Beast Within",
+    "Chaos Warp",
+    "Get Lost"
+  ],
+  "outgoing": [
+    "Arcane Denial",
+    "Fierce Guardianship",
+    "Swan Song",
+    "Flare of Fortitude",
+    "Flawless Maneuver",
+    "Erode",
+    "Path to Exile",
+    "Swords to Plowshares",
+    "Aura Shards"
+  ],
+  "seed_start": 2026170000,
+  "validation": {
+    "ready": true,
+    "missing": [],
+    "test_error": null
+  },
+  "baseline_lands": 36,
+  "results": [
+    {
+      "id": 58,
+      "outcomes": {
+        "loss": 237,
+        "win": 62,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 62,
+        "reference_wins": 67,
+        "candidate_only": 31,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 20.735785953177256,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -1.6722408026755853,
+        "lo": -7.043530672316699,
+        "hi": 3.699049066965528
+      }
+    },
+    {
+      "id": 48,
+      "outcomes": {
+        "loss": 237,
+        "win": 62,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 62,
+        "reference_wins": 67,
+        "candidate_only": 32,
+        "reference_only": 37,
+        "excluded": 1,
+        "candidate_wr": 20.735785953177256,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -1.6722408026755853,
+        "lo": -7.123208378902104,
+        "hi": 3.7787267735509333
+      }
+    },
+    {
+      "id": 97,
+      "outcomes": {
+        "loss": 238,
+        "win": 62
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 62,
+        "reference_wins": 68,
+        "candidate_only": 27,
+        "reference_only": 33,
+        "candidate_wr": 20.666666666666668,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.0,
+        "lo": -7.064082190100557,
+        "hi": 3.0640821901005566
+      }
+    },
+    {
+      "id": 79,
+      "outcomes": {
+        "loss": 237,
+        "win": 63
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 63,
+        "reference_wins": 68,
+        "candidate_only": 27,
+        "reference_only": 32,
+        "candidate_wr": 21.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -1.6666666666666667,
+        "lo": -6.689848896844774,
+        "hi": 3.356515563511442
+      }
+    },
+    {
+      "id": 22,
+      "outcomes": {
+        "loss": 235,
+        "win": 64,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 64,
+        "reference_wins": 67,
+        "candidate_only": 33,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 21.40468227424749,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -1.0033444816053512,
+        "lo": -6.456427911410328,
+        "hi": 4.449738948199626
+      }
+    },
+    {
+      "id": 51,
+      "outcomes": {
+        "loss": 240,
+        "win": 60
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 60,
+        "reference_wins": 68,
+        "candidate_only": 25,
+        "reference_only": 33,
+        "candidate_wr": 20.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.666666666666667,
+        "lo": -7.6414442835477505,
+        "hi": 2.3081109502144166
+      }
+    },
+    {
+      "id": 76,
+      "outcomes": {
+        "loss": 234,
+        "win": 65,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 65,
+        "reference_wins": 67,
+        "candidate_only": 33,
+        "reference_only": 35,
+        "excluded": 1,
+        "candidate_wr": 21.73913043478261,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -0.6688963210702341,
+        "lo": -6.082968944384948,
+        "hi": 4.74517630224448
+      }
+    },
+    {
+      "id": 25,
+      "outcomes": {
+        "loss": 232,
+        "win": 68
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 68,
+        "reference_wins": 68,
+        "candidate_only": 31,
+        "reference_only": 31,
+        "candidate_wr": 22.666666666666668,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": 0.0,
+        "lo": -5.15294722522059,
+        "hi": 5.15294722522059
+      }
+    },
+    {
+      "id": 2,
+      "outcomes": {
+        "loss": 236,
+        "win": 64
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 64,
+        "reference_wins": 68,
+        "candidate_only": 28,
+        "reference_only": 32,
+        "candidate_wr": 21.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -1.3333333333333335,
+        "lo": -6.400233756269377,
+        "hi": 3.73356708960271
+      }
+    },
+    {
+      "id": 50,
+      "outcomes": {
+        "loss": 232,
+        "win": 67,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 67,
+        "reference_wins": 67,
+        "candidate_only": 35,
+        "reference_only": 35,
+        "excluded": 1,
+        "candidate_wr": 22.40802675585284,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": 0.0,
+        "lo": -5.493654782357972,
+        "hi": 5.493654782357972
+      }
+    },
+    {
+      "id": 73,
+      "outcomes": {
+        "loss": 239,
+        "win": 60,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 60,
+        "reference_wins": 67,
+        "candidate_only": 31,
+        "reference_only": 38,
+        "excluded": 1,
+        "candidate_wr": 20.066889632107024,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -2.341137123745819,
+        "lo": -7.788929378784696,
+        "hi": 3.106655131293056
+      }
+    },
+    {
+      "id": 89,
+      "outcomes": {
+        "loss": 230,
+        "win": 69,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 69,
+        "reference_wins": 68,
+        "candidate_only": 40,
+        "reference_only": 39,
+        "excluded": 1,
+        "candidate_wr": 23.076923076923077,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 0.33444816053511706,
+        "lo": -5.501570846193858,
+        "hi": 6.170467167264092
+      }
+    },
+    {
+      "id": 42,
+      "outcomes": {
+        "loss": 243,
+        "win": 57
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 57,
+        "reference_wins": 68,
+        "candidate_only": 25,
+        "reference_only": 36,
+        "candidate_wr": 19.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.6666666666666665,
+        "lo": -8.760963154656315,
+        "hi": 1.4276298213229817
+      }
+    },
+    {
+      "id": 28,
+      "outcomes": {
+        "loss": 243,
+        "win": 56,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 56,
+        "reference_wins": 67,
+        "candidate_only": 27,
+        "reference_only": 38,
+        "excluded": 1,
+        "candidate_wr": 18.729096989966557,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -3.678929765886288,
+        "lo": -8.956242904056193,
+        "hi": 1.598383372283617
+      }
+    },
+    {
+      "id": 10,
+      "outcomes": {
+        "loss": 239,
+        "win": 60,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 60,
+        "reference_wins": 67,
+        "candidate_only": 30,
+        "reference_only": 37,
+        "excluded": 1,
+        "candidate_wr": 20.066889632107024,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -2.341137123745819,
+        "lo": -7.709204541420266,
+        "hi": 3.0269302939286273
+      }
+    },
+    {
+      "id": 32,
+      "outcomes": {
+        "loss": 232,
+        "win": 67,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 67,
+        "reference_wins": 67,
+        "candidate_only": 35,
+        "reference_only": 35,
+        "excluded": 1,
+        "candidate_wr": 22.40802675585284,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": 0.0,
+        "lo": -5.493654782357972,
+        "hi": 5.493654782357972
+      }
+    },
+    {
+      "id": 43,
+      "outcomes": {
+        "loss": 239,
+        "win": 61
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 61,
+        "reference_wins": 68,
+        "candidate_only": 27,
+        "reference_only": 34,
+        "candidate_wr": 20.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.3333333333333335,
+        "lo": -7.437708122847188,
+        "hi": 2.771041456180521
+      }
+    },
+    {
+      "id": 9,
+      "outcomes": {
+        "loss": 230,
+        "win": 69,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 69,
+        "reference_wins": 68,
+        "candidate_only": 38,
+        "reference_only": 37,
+        "excluded": 1,
+        "candidate_wr": 23.076923076923077,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 0.33444816053511706,
+        "lo": -5.351897989689536,
+        "hi": 6.0207943107597695
+      }
+    },
+    {
+      "id": 8,
+      "outcomes": {
+        "loss": 229,
+        "win": 70,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 70,
+        "reference_wins": 68,
+        "candidate_only": 41,
+        "reference_only": 39,
+        "excluded": 1,
+        "candidate_wr": 23.411371237458194,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 0.6688963210702341,
+        "lo": -5.203576606982073,
+        "hi": 6.54136924912254
+      }
+    },
+    {
+      "id": 49,
+      "outcomes": {
+        "loss": 235,
+        "win": 64,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 64,
+        "reference_wins": 67,
+        "candidate_only": 33,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 21.40468227424749,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -1.0033444816053512,
+        "lo": -6.456427911410328,
+        "hi": 4.449738948199626
+      }
+    },
+    {
+      "id": 75,
+      "outcomes": {
+        "loss": 236,
+        "win": 63,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 63,
+        "reference_wins": 67,
+        "candidate_only": 32,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 21.070234113712374,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -1.3377926421404682,
+        "lo": -6.7502670151994515,
+        "hi": 4.074681730918515
+      }
+    },
+    {
+      "id": 62,
+      "outcomes": {
+        "loss": 230,
+        "win": 69,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 69,
+        "reference_wins": 68,
+        "candidate_only": 39,
+        "reference_only": 38,
+        "excluded": 1,
+        "candidate_wr": 23.076923076923077,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 0.33444816053511706,
+        "lo": -5.427220451380904,
+        "hi": 6.096116772451138
+      }
+    },
+    {
+      "id": 65,
+      "outcomes": {
+        "loss": 242,
+        "win": 58
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 58,
+        "reference_wins": 68,
+        "candidate_only": 24,
+        "reference_only": 34,
+        "candidate_wr": 19.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.3333333333333335,
+        "lo": -8.302942945292866,
+        "hi": 1.6362762786261982
+      }
+    },
+    {
+      "id": 0,
+      "outcomes": {
+        "loss": 232,
+        "win": 66,
+        "limit": 2
+      },
+      "paired": {
+        "n": 298,
+        "candidate_wins": 66,
+        "reference_wins": 68,
+        "candidate_only": 36,
+        "reference_only": 38,
+        "excluded": 2,
+        "candidate_wr": 22.14765100671141,
+        "reference_wr": 22.818791946308725,
+        "delta_pp": -0.6711409395973155,
+        "lo": -6.338049208854269,
+        "hi": 4.995767329659637
+      }
+    },
+    {
+      "id": 38,
+      "outcomes": {
+        "loss": 240,
+        "win": 60
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 60,
+        "reference_wins": 68,
+        "candidate_only": 26,
+        "reference_only": 34,
+        "candidate_wr": 20.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.666666666666667,
+        "lo": -7.726800693853645,
+        "hi": 2.393467360520311
+      }
+    },
+    {
+      "id": 35,
+      "outcomes": {
+        "loss": 230,
+        "win": 69,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 69,
+        "reference_wins": 68,
+        "candidate_only": 40,
+        "reference_only": 39,
+        "excluded": 1,
+        "candidate_wr": 23.076923076923077,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 0.33444816053511706,
+        "lo": -5.501570846193858,
+        "hi": 6.170467167264092
+      }
+    },
+    {
+      "id": 4,
+      "outcomes": {
+        "loss": 236,
+        "win": 63,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 63,
+        "reference_wins": 67,
+        "candidate_only": 32,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 21.070234113712374,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -1.3377926421404682,
+        "lo": -6.7502670151994515,
+        "hi": 4.074681730918515
+      }
+    },
+    {
+      "id": 88,
+      "outcomes": {
+        "loss": 235,
+        "win": 65
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 65,
+        "reference_wins": 68,
+        "candidate_only": 29,
+        "reference_only": 32,
+        "candidate_wr": 21.666666666666668,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -1.0,
+        "lo": -6.109965256979369,
+        "hi": 4.109965256979369
+      }
+    },
+    {
+      "id": 71,
+      "outcomes": {
+        "loss": 231,
+        "win": 68,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 68,
+        "reference_wins": 68,
+        "candidate_only": 40,
+        "reference_only": 40,
+        "excluded": 1,
+        "candidate_wr": 22.74247491638796,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 0.0,
+        "lo": -5.872963999084486,
+        "hi": 5.872963999084486
+      }
+    },
+    {
+      "id": 21,
+      "outcomes": {
+        "loss": 236,
+        "win": 63,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 63,
+        "reference_wins": 67,
+        "candidate_only": 33,
+        "reference_only": 37,
+        "excluded": 1,
+        "candidate_wr": 21.070234113712374,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -1.3377926421404682,
+        "lo": -6.829347202771165,
+        "hi": 4.153761918490228
+      }
+    },
+    {
+      "id": 26,
+      "outcomes": {
+        "loss": 224,
+        "win": 75,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 75,
+        "reference_wins": 68,
+        "candidate_only": 43,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 25.08361204013378,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 2.341137123745819,
+        "lo": -3.4889489580268473,
+        "hi": 8.171223205518485
+      }
+    },
+    {
+      "id": 6,
+      "outcomes": {
+        "loss": 242,
+        "win": 58
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 58,
+        "reference_wins": 68,
+        "candidate_only": 24,
+        "reference_only": 34,
+        "candidate_wr": 19.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.3333333333333335,
+        "lo": -8.302942945292866,
+        "hi": 1.6362762786261982
+      }
+    },
+    {
+      "id": 81,
+      "outcomes": {
+        "loss": 233,
+        "win": 66,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 66,
+        "reference_wins": 68,
+        "candidate_only": 36,
+        "reference_only": 38,
+        "excluded": 1,
+        "candidate_wr": 22.073578595317727,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": -0.6688963210702341,
+        "lo": -6.316821633130987,
+        "hi": 4.979028990990518
+      }
+    },
+    {
+      "id": 41,
+      "outcomes": {
+        "loss": 232,
+        "win": 67,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 67,
+        "reference_wins": 67,
+        "candidate_only": 36,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 22.40802675585284,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": 0.0,
+        "lo": -5.571582855983405,
+        "hi": 5.571582855983405
+      }
+    },
+    {
+      "id": 44,
+      "outcomes": {
+        "loss": 232,
+        "win": 67,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 67,
+        "reference_wins": 68,
+        "candidate_only": 39,
+        "reference_only": 40,
+        "excluded": 1,
+        "candidate_wr": 22.40802675585284,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": -0.33444816053511706,
+        "lo": -6.170467167264092,
+        "hi": 5.501570846193858
+      }
+    },
+    {
+      "id": 72,
+      "outcomes": {
+        "loss": 234,
+        "win": 65,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 65,
+        "reference_wins": 68,
+        "candidate_only": 35,
+        "reference_only": 38,
+        "excluded": 1,
+        "candidate_wr": 21.73913043478261,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": -1.0033444816053512,
+        "lo": -6.612328721121519,
+        "hi": 4.605639757910816
+      }
+    },
+    {
+      "id": 29,
+      "outcomes": {
+        "loss": 240,
+        "win": 60
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 60,
+        "reference_wins": 68,
+        "candidate_only": 23,
+        "reference_only": 31,
+        "candidate_wr": 20.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.666666666666667,
+        "lo": -7.466179586335922,
+        "hi": 2.132846253002588
+      }
+    },
+    {
+      "id": 14,
+      "outcomes": {
+        "loss": 230,
+        "win": 69,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 69,
+        "reference_wins": 67,
+        "candidate_only": 37,
+        "reference_only": 35,
+        "excluded": 1,
+        "candidate_wr": 23.076923076923077,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": 0.6688963210702341,
+        "lo": -4.90216889819017,
+        "hi": 6.239961540330639
+      }
+    },
+    {
+      "id": 11,
+      "outcomes": {
+        "loss": 238,
+        "win": 62
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 62,
+        "reference_wins": 68,
+        "candidate_only": 26,
+        "reference_only": 32,
+        "candidate_wr": 20.666666666666668,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.0,
+        "lo": -6.9787934675400205,
+        "hi": 2.97879346754002
+      }
+    },
+    {
+      "id": 84,
+      "outcomes": {
+        "loss": 236,
+        "win": 64
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 64,
+        "reference_wins": 68,
+        "candidate_only": 32,
+        "reference_only": 36,
+        "candidate_wr": 21.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -1.3333333333333335,
+        "lo": -6.727743035853837,
+        "hi": 4.06107636918717
+      }
+    },
+    {
+      "id": 5,
+      "outcomes": {
+        "loss": 233,
+        "win": 66,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 66,
+        "reference_wins": 67,
+        "candidate_only": 35,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 22.073578595317727,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -0.33444816053511706,
+        "lo": -5.867073869314594,
+        "hi": 5.19817754824436
+      }
+    },
+    {
+      "id": 61,
+      "outcomes": {
+        "loss": 234,
+        "win": 66
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 66,
+        "reference_wins": 68,
+        "candidate_only": 29,
+        "reference_only": 31,
+        "candidate_wr": 22.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -0.6666666666666667,
+        "lo": -5.735257277148337,
+        "hi": 4.401923943815003
+      }
+    },
+    {
+      "id": 30,
+      "outcomes": {
+        "loss": 238,
+        "win": 61,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 61,
+        "reference_wins": 67,
+        "candidate_only": 29,
+        "reference_only": 35,
+        "excluded": 1,
+        "candidate_wr": 20.401337792642142,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -2.0066889632107023,
+        "lo": -7.254684229321093,
+        "hi": 3.2413063028996887
+      }
+    },
+    {
+      "id": 70,
+      "outcomes": {
+        "loss": 241,
+        "win": 59
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 59,
+        "reference_wins": 68,
+        "candidate_only": 25,
+        "reference_only": 34,
+        "candidate_wr": 19.666666666666668,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.0,
+        "lo": -8.015218400785834,
+        "hi": 2.015218400785835
+      }
+    },
+    {
+      "id": 53,
+      "outcomes": {
+        "loss": 226,
+        "win": 73,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 73,
+        "reference_wins": 68,
+        "candidate_only": 42,
+        "reference_only": 37,
+        "excluded": 1,
+        "candidate_wr": 24.414715719063544,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 1.6722408026755853,
+        "lo": -4.1608124958886075,
+        "hi": 7.505294101239778
+      }
+    },
+    {
+      "id": 59,
+      "outcomes": {
+        "loss": 234,
+        "win": 65,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 65,
+        "reference_wins": 67,
+        "candidate_only": 37,
+        "reference_only": 39,
+        "excluded": 1,
+        "candidate_wr": 21.73913043478261,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -0.6688963210702341,
+        "lo": -6.392649721067486,
+        "hi": 5.054857078927018
+      }
+    },
+    {
+      "id": 37,
+      "outcomes": {
+        "loss": 240,
+        "win": 59,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 59,
+        "reference_wins": 67,
+        "candidate_only": 32,
+        "reference_only": 40,
+        "excluded": 1,
+        "candidate_wr": 19.732441471571907,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -2.6755852842809364,
+        "lo": -8.238880173078838,
+        "hi": 2.887709604516966
+      }
+    },
+    {
+      "id": 45,
+      "outcomes": {
+        "loss": 232,
+        "win": 67,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 67,
+        "reference_wins": 68,
+        "candidate_only": 35,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 22.40802675585284,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": -0.33444816053511706,
+        "lo": -5.867073869314594,
+        "hi": 5.19817754824436
+      }
+    },
+    {
+      "id": 55,
+      "outcomes": {
+        "loss": 242,
+        "win": 57,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 57,
+        "reference_wins": 67,
+        "candidate_only": 30,
+        "reference_only": 40,
+        "excluded": 1,
+        "candidate_wr": 19.06354515050167,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -3.3444816053511706,
+        "lo": -8.824996797542909,
+        "hi": 2.1360335868405667
+      }
+    },
+    {
+      "id": 93,
+      "outcomes": {
+        "loss": 239,
+        "win": 61
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 61,
+        "reference_wins": 68,
+        "candidate_only": 30,
+        "reference_only": 37,
+        "candidate_wr": 20.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.3333333333333335,
+        "lo": -7.683499134394831,
+        "hi": 3.0168324677281633
+      }
+    },
+    {
+      "id": 17,
+      "outcomes": {
+        "loss": 227,
+        "win": 72,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 72,
+        "reference_wins": 68,
+        "candidate_only": 41,
+        "reference_only": 37,
+        "excluded": 1,
+        "candidate_wr": 24.08026755852843,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 1.3377926421404682,
+        "lo": -4.459305089124552,
+        "hi": 7.134890373405487
+      }
+    },
+    {
+      "id": 77,
+      "outcomes": {
+        "loss": 231,
+        "win": 68,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 68,
+        "reference_wins": 67,
+        "candidate_only": 37,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 22.74247491638796,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": 0.33444816053511706,
+        "lo": -5.275564307081258,
+        "hi": 5.944460628151492
+      }
+    },
+    {
+      "id": 78,
+      "outcomes": {
+        "loss": 243,
+        "win": 57
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 57,
+        "reference_wins": 68,
+        "candidate_only": 23,
+        "reference_only": 34,
+        "candidate_wr": 19.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.6666666666666665,
+        "lo": -8.589955063276673,
+        "hi": 1.2566217299433387
+      }
+    },
+    {
+      "id": 54,
+      "outcomes": {
+        "loss": 232,
+        "win": 67,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 67,
+        "reference_wins": 68,
+        "candidate_only": 35,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 22.40802675585284,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": -0.33444816053511706,
+        "lo": -5.867073869314594,
+        "hi": 5.19817754824436
+      }
+    },
+    {
+      "id": 3,
+      "outcomes": {
+        "loss": 238,
+        "win": 61,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 61,
+        "reference_wins": 67,
+        "candidate_only": 31,
+        "reference_only": 37,
+        "excluded": 1,
+        "candidate_wr": 20.401337792642142,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -2.0066889632107023,
+        "lo": -7.416498536554685,
+        "hi": 3.40312061013328
+      }
+    },
+    {
+      "id": 12,
+      "outcomes": {
+        "loss": 236,
+        "win": 63,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 63,
+        "reference_wins": 67,
+        "candidate_only": 31,
+        "reference_only": 35,
+        "excluded": 1,
+        "candidate_wr": 21.070234113712374,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -1.3377926421404682,
+        "lo": -6.67001414782238,
+        "hi": 3.9944288635414438
+      }
+    },
+    {
+      "id": 13,
+      "outcomes": {
+        "loss": 234,
+        "win": 65,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 65,
+        "reference_wins": 67,
+        "candidate_only": 32,
+        "reference_only": 34,
+        "excluded": 1,
+        "candidate_wr": 21.73913043478261,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -0.6688963210702341,
+        "lo": -6.002740124291538,
+        "hi": 4.66494748215107
+      }
+    },
+    {
+      "id": 80,
+      "outcomes": {
+        "loss": 230,
+        "win": 69,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 69,
+        "reference_wins": 68,
+        "candidate_only": 40,
+        "reference_only": 39,
+        "excluded": 1,
+        "candidate_wr": 23.076923076923077,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 0.33444816053511706,
+        "lo": -5.501570846193858,
+        "hi": 6.170467167264092
+      }
+    },
+    {
+      "id": 56,
+      "outcomes": {
+        "loss": 236,
+        "win": 64
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 64,
+        "reference_wins": 68,
+        "candidate_only": 27,
+        "reference_only": 31,
+        "candidate_wr": 21.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -1.3333333333333335,
+        "lo": -6.314993283618478,
+        "hi": 3.648326616951811
+      }
+    },
+    {
+      "id": 36,
+      "outcomes": {
+        "loss": 234,
+        "win": 65,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 65,
+        "reference_wins": 68,
+        "candidate_only": 34,
+        "reference_only": 37,
+        "excluded": 1,
+        "candidate_wr": 21.73913043478261,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": -1.0033444816053512,
+        "lo": -6.534927577408685,
+        "hi": 4.528238614197982
+      }
+    },
+    {
+      "id": 69,
+      "outcomes": {
+        "loss": 243,
+        "win": 57
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 57,
+        "reference_wins": 68,
+        "candidate_only": 23,
+        "reference_only": 34,
+        "candidate_wr": 19.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.6666666666666665,
+        "lo": -8.589955063276673,
+        "hi": 1.2566217299433387
+      }
+    },
+    {
+      "id": 60,
+      "outcomes": {
+        "loss": 242,
+        "win": 58
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 58,
+        "reference_wins": 68,
+        "candidate_only": 25,
+        "reference_only": 35,
+        "candidate_wr": 19.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.3333333333333335,
+        "lo": -8.388386619991648,
+        "hi": 1.7217199533249814
+      }
+    },
+    {
+      "id": 20,
+      "outcomes": {
+        "loss": 232,
+        "win": 68
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 68,
+        "reference_wins": 68,
+        "candidate_only": 30,
+        "reference_only": 30,
+        "candidate_wr": 22.666666666666668,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": 0.0,
+        "lo": -5.069153881096343,
+        "hi": 5.069153881096343
+      }
+    },
+    {
+      "id": 83,
+      "outcomes": {
+        "loss": 237,
+        "win": 63
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 63,
+        "reference_wins": 68,
+        "candidate_only": 27,
+        "reference_only": 32,
+        "candidate_wr": 21.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -1.6666666666666667,
+        "lo": -6.689848896844774,
+        "hi": 3.356515563511442
+      }
+    },
+    {
+      "id": 47,
+      "outcomes": {
+        "loss": 237,
+        "win": 63
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 63,
+        "reference_wins": 68,
+        "candidate_only": 28,
+        "reference_only": 33,
+        "candidate_wr": 21.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -1.6666666666666667,
+        "lo": -6.774396470919392,
+        "hi": 3.4410631375860574
+      }
+    },
+    {
+      "id": 27,
+      "outcomes": {
+        "loss": 233,
+        "win": 66,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 66,
+        "reference_wins": 68,
+        "candidate_only": 35,
+        "reference_only": 37,
+        "excluded": 1,
+        "candidate_wr": 22.073578595317727,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": -0.6688963210702341,
+        "lo": -6.239961540330639,
+        "hi": 4.90216889819017
+      }
+    },
+    {
+      "id": 23,
+      "outcomes": {
+        "loss": 231,
+        "win": 68,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 68,
+        "reference_wins": 67,
+        "candidate_only": 37,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 22.74247491638796,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": 0.33444816053511706,
+        "lo": -5.275564307081258,
+        "hi": 5.944460628151492
+      }
+    },
+    {
+      "id": 52,
+      "outcomes": {
+        "loss": 237,
+        "win": 63
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 63,
+        "reference_wins": 68,
+        "candidate_only": 29,
+        "reference_only": 34,
+        "candidate_wr": 21.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -1.6666666666666667,
+        "lo": -6.857567146248803,
+        "hi": 3.5242338129154698
+      }
+    },
+    {
+      "id": 95,
+      "outcomes": {
+        "loss": 231,
+        "win": 69
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 69,
+        "reference_wins": 68,
+        "candidate_only": 35,
+        "reference_only": 34,
+        "candidate_wr": 23.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": 0.33333333333333337,
+        "lo": -5.102597282244503,
+        "hi": 5.76926394891117
+      }
+    },
+    {
+      "id": 68,
+      "outcomes": {
+        "loss": 234,
+        "win": 66
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 66,
+        "reference_wins": 68,
+        "candidate_only": 35,
+        "reference_only": 37,
+        "candidate_wr": 22.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -0.6666666666666667,
+        "lo": -6.219132334341683,
+        "hi": 4.88579900100835
+      }
+    },
+    {
+      "id": 19,
+      "outcomes": {
+        "loss": 240,
+        "win": 59,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 59,
+        "reference_wins": 67,
+        "candidate_only": 31,
+        "reference_only": 39,
+        "excluded": 1,
+        "candidate_wr": 19.732441471571907,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -2.6755852842809364,
+        "lo": -8.160834354866637,
+        "hi": 2.8096637863047653
+      }
+    },
+    {
+      "id": 87,
+      "outcomes": {
+        "loss": 243,
+        "win": 57
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 57,
+        "reference_wins": 68,
+        "candidate_only": 23,
+        "reference_only": 34,
+        "candidate_wr": 19.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.6666666666666665,
+        "lo": -8.589955063276673,
+        "hi": 1.2566217299433387
+      }
+    },
+    {
+      "id": 63,
+      "outcomes": {
+        "loss": 236,
+        "win": 63,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 63,
+        "reference_wins": 68,
+        "candidate_only": 33,
+        "reference_only": 38,
+        "excluded": 1,
+        "candidate_wr": 21.070234113712374,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": -1.6722408026755853,
+        "lo": -7.201738082757777,
+        "hi": 3.857256477406608
+      }
+    },
+    {
+      "id": 91,
+      "outcomes": {
+        "loss": 242,
+        "win": 58
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 58,
+        "reference_wins": 68,
+        "candidate_only": 29,
+        "reference_only": 39,
+        "candidate_wr": 19.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.3333333333333335,
+        "lo": -8.716616706299401,
+        "hi": 2.0499500396327344
+      }
+    },
+    {
+      "id": 18,
+      "outcomes": {
+        "loss": 227,
+        "win": 72,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 72,
+        "reference_wins": 68,
+        "candidate_only": 39,
+        "reference_only": 35,
+        "excluded": 1,
+        "candidate_wr": 24.08026755852843,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 1.3377926421404682,
+        "lo": -4.308600613656627,
+        "hi": 6.984185897937563
+      }
+    },
+    {
+      "id": 67,
+      "outcomes": {
+        "loss": 238,
+        "win": 62
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 62,
+        "reference_wins": 68,
+        "candidate_only": 30,
+        "reference_only": 36,
+        "candidate_wr": 20.666666666666668,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.0,
+        "lo": -7.3117379957144975,
+        "hi": 3.311737995714496
+      }
+    },
+    {
+      "id": 86,
+      "outcomes": {
+        "loss": 231,
+        "win": 69
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 69,
+        "reference_wins": 68,
+        "candidate_only": 37,
+        "reference_only": 36,
+        "candidate_wr": 23.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": 0.33333333333333337,
+        "lo": -5.257948248623114,
+        "hi": 5.92461491528978
+      }
+    },
+    {
+      "id": 82,
+      "outcomes": {
+        "loss": 239,
+        "win": 61
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 61,
+        "reference_wins": 68,
+        "candidate_only": 31,
+        "reference_only": 38,
+        "candidate_wr": 20.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.3333333333333335,
+        "lo": -7.762957457941084,
+        "hi": 3.0962907912744173
+      }
+    },
+    {
+      "id": 40,
+      "outcomes": {
+        "loss": 236,
+        "win": 63,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 63,
+        "reference_wins": 67,
+        "candidate_only": 32,
+        "reference_only": 36,
+        "excluded": 1,
+        "candidate_wr": 21.070234113712374,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -1.3377926421404682,
+        "lo": -6.7502670151994515,
+        "hi": 4.074681730918515
+      }
+    },
+    {
+      "id": 31,
+      "outcomes": {
+        "loss": 236,
+        "win": 63,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 63,
+        "reference_wins": 67,
+        "candidate_only": 30,
+        "reference_only": 34,
+        "excluded": 1,
+        "candidate_wr": 21.070234113712374,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -1.3377926421404682,
+        "lo": -6.5885348308499,
+        "hi": 3.912949546568964
+      }
+    },
+    {
+      "id": 90,
+      "outcomes": {
+        "loss": 234,
+        "win": 65,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 65,
+        "reference_wins": 68,
+        "candidate_only": 34,
+        "reference_only": 37,
+        "excluded": 1,
+        "candidate_wr": 21.73913043478261,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": -1.0033444816053512,
+        "lo": -6.534927577408685,
+        "hi": 4.528238614197982
+      }
+    },
+    {
+      "id": 64,
+      "outcomes": {
+        "loss": 243,
+        "win": 57
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 57,
+        "reference_wins": 68,
+        "candidate_only": 28,
+        "reference_only": 39,
+        "candidate_wr": 19.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.6666666666666665,
+        "lo": -9.007218025334335,
+        "hi": 1.6738846920010015
+      }
+    },
+    {
+      "id": 66,
+      "outcomes": {
+        "loss": 240,
+        "win": 60
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 60,
+        "reference_wins": 68,
+        "candidate_only": 29,
+        "reference_only": 37,
+        "candidate_wr": 20.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.666666666666667,
+        "lo": -7.974640713336348,
+        "hi": 2.6413073800030147
+      }
+    },
+    {
+      "id": 46,
+      "outcomes": {
+        "loss": 240,
+        "win": 59,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 59,
+        "reference_wins": 67,
+        "candidate_only": 31,
+        "reference_only": 39,
+        "excluded": 1,
+        "candidate_wr": 19.732441471571907,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -2.6755852842809364,
+        "lo": -8.160834354866637,
+        "hi": 2.8096637863047653
+      }
+    },
+    {
+      "id": 96,
+      "outcomes": {
+        "loss": 242,
+        "win": 58
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 58,
+        "reference_wins": 68,
+        "candidate_only": 24,
+        "reference_only": 34,
+        "candidate_wr": 19.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.3333333333333335,
+        "lo": -8.302942945292866,
+        "hi": 1.6362762786261982
+      }
+    },
+    {
+      "id": 94,
+      "outcomes": {
+        "loss": 237,
+        "win": 63
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 63,
+        "reference_wins": 68,
+        "candidate_only": 31,
+        "reference_only": 36,
+        "candidate_wr": 21.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -1.6666666666666667,
+        "lo": -7.020033444711582,
+        "hi": 3.686700111378248
+      }
+    },
+    {
+      "id": 15,
+      "outcomes": {
+        "loss": 243,
+        "win": 57
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 57,
+        "reference_wins": 68,
+        "candidate_only": 23,
+        "reference_only": 34,
+        "candidate_wr": 19.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.6666666666666665,
+        "lo": -8.589955063276673,
+        "hi": 1.2566217299433387
+      }
+    },
+    {
+      "id": 16,
+      "outcomes": {
+        "loss": 237,
+        "win": 63
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 63,
+        "reference_wins": 68,
+        "candidate_only": 27,
+        "reference_only": 32,
+        "candidate_wr": 21.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -1.6666666666666667,
+        "lo": -6.689848896844774,
+        "hi": 3.356515563511442
+      }
+    },
+    {
+      "id": 24,
+      "outcomes": {
+        "loss": 242,
+        "win": 58
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 58,
+        "reference_wins": 68,
+        "candidate_only": 24,
+        "reference_only": 34,
+        "candidate_wr": 19.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.3333333333333335,
+        "lo": -8.302942945292866,
+        "hi": 1.6362762786261982
+      }
+    },
+    {
+      "id": 39,
+      "outcomes": {
+        "loss": 238,
+        "win": 61,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 61,
+        "reference_wins": 67,
+        "candidate_only": 32,
+        "reference_only": 38,
+        "excluded": 1,
+        "candidate_wr": 20.401337792642142,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -2.0066889632107023,
+        "lo": -7.495617116612581,
+        "hi": 3.482239190191176
+      }
+    },
+    {
+      "id": 74,
+      "outcomes": {
+        "loss": 238,
+        "win": 62
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 62,
+        "reference_wins": 68,
+        "candidate_only": 26,
+        "reference_only": 32,
+        "candidate_wr": 20.666666666666668,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.0,
+        "lo": -6.9787934675400205,
+        "hi": 2.97879346754002
+      }
+    },
+    {
+      "id": 7,
+      "outcomes": {
+        "loss": 234,
+        "win": 66
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 66,
+        "reference_wins": 68,
+        "candidate_only": 29,
+        "reference_only": 31,
+        "candidate_wr": 22.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -0.6666666666666667,
+        "lo": -5.735257277148337,
+        "hi": 4.401923943815003
+      }
+    },
+    {
+      "id": 33,
+      "outcomes": {
+        "loss": 242,
+        "win": 58
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 58,
+        "reference_wins": 68,
+        "candidate_only": 25,
+        "reference_only": 35,
+        "candidate_wr": 19.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -3.3333333333333335,
+        "lo": -8.388386619991648,
+        "hi": 1.7217199533249814
+      }
+    },
+    {
+      "id": 57,
+      "outcomes": {
+        "loss": 240,
+        "win": 59,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 59,
+        "reference_wins": 67,
+        "candidate_only": 30,
+        "reference_only": 38,
+        "excluded": 1,
+        "candidate_wr": 19.732441471571907,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -2.6755852842809364,
+        "lo": -8.081661931258646,
+        "hi": 2.7304913626967724
+      }
+    },
+    {
+      "id": 1,
+      "outcomes": {
+        "loss": 242,
+        "win": 57,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 57,
+        "reference_wins": 67,
+        "candidate_only": 29,
+        "reference_only": 39,
+        "excluded": 1,
+        "candidate_wr": 19.06354515050167,
+        "reference_wr": 22.40802675585284,
+        "delta_pp": -3.3444816053511706,
+        "lo": -8.745754984701717,
+        "hi": 2.0567917739993766
+      }
+    },
+    {
+      "id": 85,
+      "outcomes": {
+        "loss": 234,
+        "win": 66
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 66,
+        "reference_wins": 68,
+        "candidate_only": 33,
+        "reference_only": 35,
+        "candidate_wr": 22.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -0.6666666666666667,
+        "lo": -6.062663972018184,
+        "hi": 4.729330638684851
+      }
+    },
+    {
+      "id": 92,
+      "outcomes": {
+        "loss": 240,
+        "win": 60
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 60,
+        "reference_wins": 68,
+        "candidate_only": 26,
+        "reference_only": 34,
+        "candidate_wr": 20.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.666666666666667,
+        "lo": -7.726800693853645,
+        "hi": 2.393467360520311
+      }
+    },
+    {
+      "id": 98,
+      "outcomes": {
+        "loss": 231,
+        "win": 68,
+        "limit": 1
+      },
+      "paired": {
+        "n": 299,
+        "candidate_wins": 68,
+        "reference_wins": 68,
+        "candidate_only": 40,
+        "reference_only": 40,
+        "excluded": 1,
+        "candidate_wr": 22.74247491638796,
+        "reference_wr": 22.74247491638796,
+        "delta_pp": 0.0,
+        "lo": -5.872963999084486,
+        "hi": 5.872963999084486
+      }
+    },
+    {
+      "id": 34,
+      "outcomes": {
+        "loss": 239,
+        "win": 61
+      },
+      "paired": {
+        "n": 300,
+        "candidate_wins": 61,
+        "reference_wins": 68,
+        "candidate_only": 25,
+        "reference_only": 32,
+        "candidate_wr": 20.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -2.3333333333333335,
+        "lo": -7.267049368987966,
+        "hi": 2.600382702321298
+      }
+    }
+  ],
+  "baseline": {
+    "win": 68,
+    "loss": 232
+  }
+}

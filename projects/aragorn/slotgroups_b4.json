@@ -1,12 +1,9 @@
 {
-  "description": "Primary functional slots for exploratory B4 one-for-one random swaps. Creature cards share the creature group, except those retained in other established functional slots. Noncreature protection, removal and counters share one interaction group. Main lists are eligible comparators, not proposed cuts.",
+  "description": "Primary functional slots for the active B4 candidate pool. Game Changers are deferred or excluded by user decision; mainboard slots remain unchanged.",
   "groups": [
     {
       "name": "Mana acceleration",
       "testboard": [
-        "Jeska's Will",
-        "Smothering Tithe",
-        "Chrome Mox",
         "Ragavan, Nimble Pilferer",
         "Elvish Spirit Guide",
         "Katilda, Dawnhart Prime",
@@ -48,9 +45,6 @@
     {
       "name": "Tutors and creature access",
       "testboard": [
-        "Enlightened Tutor",
-        "Gamble",
-        "Natural Order",
         "Imperial Recruiter",
         "Spellseeker",
         "Finale of Devastation",
@@ -71,16 +65,13 @@
         "Dovin's Veto",
         "Flusterstorm",
         "An Offer You Can't Refuse",
-        "Force of Will",
         "Lightning Greaves",
-        "Teferi's Protection",
         "Heroic Intervention",
         "Tamiyo's Safekeeping",
         "Boros Charm",
         "Generous Gift",
         "Beast Within",
         "Chaos Warp",
-        "Cyclonic Rift",
         "Get Lost"
       ],
       "mainboard": [
@@ -105,9 +96,7 @@
         "Faramir, Steward of Gondor",
         "Aragorn and Arwen, Wed",
         "Aurelia, the Warleader",
-        "Displacer Kitten",
         "Eternal Witness",
-        "Seedborn Muse",
         "King T'Challa",
         "Delney, Streetwise Lookout",
         "Loran of the Third Path",
@@ -144,7 +133,6 @@
     {
       "name": "Persistent disruption",
       "testboard": [
-        "Narset, Parter of Veils",
         "Thalia, Heretic Cathar"
       ],
       "mainboard": [
@@ -160,20 +148,7 @@
     {
       "name": "Game Changer",
       "source": "projects/aragorn/gc_pool.json",
-      "testboard": [
-        "Teferi's Protection",
-        "Enlightened Tutor",
-        "Smothering Tithe",
-        "Cyclonic Rift",
-        "Displacer Kitten",
-        "Force of Will",
-        "Narset, Parter of Veils",
-        "Gamble",
-        "Jeska's Will",
-        "Natural Order",
-        "Seedborn Muse",
-        "Chrome Mox"
-      ],
+      "testboard": [],
       "mainboard": [
         "Drannith Magistrate",
         "Fierce Guardianship",

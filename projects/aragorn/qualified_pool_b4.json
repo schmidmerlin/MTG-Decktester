@@ -1,5 +1,5 @@
 {
-  "description": "Active B4 testboard after user selection. Weak cards excluded except four explicit retentions.",
+  "description": "Active B4 candidate pool. Game Changers removed from active testing by user decision; Jeska’s Will is deferred for the final phase.",
   "cards": [
     {
       "name": "Aragorn and Arwen, Wed",
@@ -62,12 +62,6 @@
       "qualification": "Strong"
     },
     {
-      "name": "Teferi's Protection",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Strong"
-    },
-    {
       "name": "Heroic Intervention",
       "source": "existing_testboard",
       "priority": "Existing",
@@ -78,293 +72,6 @@
       "source": "existing_testboard",
       "priority": "Existing",
       "qualification": "Uncertain"
-    },
-    {
-      "name": "Enlightened Tutor",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Enlightened Tutor",
-        "color_identity": [
-          "W"
-        ],
-        "mana_cost": "{W}",
-        "cmc": 1,
-        "type_line": "Instant",
-        "oracle_text": "Search your library for an artifact or enchantment card, reveal it, then shuffle and put that card on top.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/1/c/1c9675fb-1a89-420f-aea8-50e0642f549c.jpg?1783918516",
-          "normal": "https://cards.scryfall.io/normal/front/1/c/1c9675fb-1a89-420f-aea8-50e0642f549c.jpg?1783918516"
-        },
-        "scryfall_uri": "https://scryfall.com/card/dmr/6/enlightened-tutor?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Artifact/enchantment search to top of library"
-      },
-      "qualification": "Uncertain"
-    },
-    {
-      "name": "Smothering Tithe",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Smothering Tithe",
-        "color_identity": [
-          "W"
-        ],
-        "mana_cost": "{3}{W}",
-        "cmc": 4,
-        "type_line": "Enchantment",
-        "oracle_text": "Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405",
-          "normal": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405"
-        },
-        "scryfall_uri": "https://scryfall.com/card/cmm/57/smothering-tithe?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Opponent draw triggers, payment and Treasure tokens"
-      },
-      "qualification": "Uncertain"
-    },
-    {
-      "name": "Cyclonic Rift",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Cyclonic Rift",
-        "color_identity": [
-          "U"
-        ],
-        "mana_cost": "{1}{U}",
-        "cmc": 2,
-        "type_line": "Instant",
-        "oracle_text": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg?1783913339",
-          "normal": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg?1783913339"
-        },
-        "scryfall_uri": "https://scryfall.com/card/rvr/40/cyclonic-rift?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Overload and asymmetric permanent bounce"
-      },
-      "qualification": "Strong"
-    },
-    {
-      "name": "Displacer Kitten",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Displacer Kitten",
-        "color_identity": [
-          "U"
-        ],
-        "mana_cost": "{3}{U}",
-        "cmc": 4,
-        "type_line": "Creature — Cat Beast",
-        "oracle_text": "Avoidance — Whenever you cast a noncreature spell, exile up to one target nonland permanent you control, then return that card to the battlefield under its owner's control.",
-        "power": "2",
-        "toughness": "2",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765",
-          "normal": "https://cards.scryfall.io/normal/front/c/7/c7a401b8-29fb-46ef-a663-427f66724d5c.jpg?1797249765"
-        },
-        "scryfall_uri": "https://scryfall.com/card/clb/63/displacer-kitten?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Noncreature cast triggers and blink ETB interactions"
-      },
-      "qualification": "Uncertain"
-    },
-    {
-      "name": "Force of Will",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Force of Will",
-        "color_identity": [
-          "U"
-        ],
-        "mana_cost": "{3}{U}{U}",
-        "cmc": 5,
-        "type_line": "Instant",
-        "oracle_text": "You may pay 1 life and exile a blue card from your hand rather than pay this spell's mana cost.\nCounter target spell.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964",
-          "normal": "https://cards.scryfall.io/normal/front/8/9/89f612d6-7c59-4a7b-a87d-45f789e88ba5.jpg?1789015964"
-        },
-        "scryfall_uri": "https://scryfall.com/card/dmr/50/force-of-will?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Alternative cost, blue-card exile and counter timing"
-      },
-      "qualification": "Strong"
-    },
-    {
-      "name": "Narset, Parter of Veils",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Narset, Parter of Veils",
-        "color_identity": [
-          "U"
-        ],
-        "mana_cost": "{1}{U}{U}",
-        "cmc": 3,
-        "type_line": "Legendary Planeswalker — Narset",
-        "oracle_text": "Each opponent can't draw more than one card each turn.\n−2: Look at the top four cards of your library. You may reveal a noncreature, nonland card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/4/e/4e6e5c63-b6e5-4756-bf23-6c6f8669442d.jpg?1783915440",
-          "normal": "https://cards.scryfall.io/normal/front/4/e/4e6e5c63-b6e5-4756-bf23-6c6f8669442d.jpg?1783915440"
-        },
-        "scryfall_uri": "https://scryfall.com/card/cmm/853/narset-parter-of-veils?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Loyalty activations and opponent draw restriction"
-      },
-      "qualification": "Strong"
-    },
-    {
-      "name": "Gamble",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Gamble",
-        "color_identity": [
-          "R"
-        ],
-        "mana_cost": "{R}",
-        "cmc": 1,
-        "type_line": "Sorcery",
-        "oracle_text": "Search your library for a card, put that card into your hand, discard a card at random, then shuffle.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/8/e/8e37fae5-ddd0-4e16-8581-71579f89d9c5.jpg?1783918462",
-          "normal": "https://cards.scryfall.io/normal/front/8/e/8e37fae5-ddd0-4e16-8581-71579f89d9c5.jpg?1783918462"
-        },
-        "scryfall_uri": "https://scryfall.com/card/dmr/121/gamble?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Tutor to hand and random discard"
-      },
-      "qualification": "Strong"
-    },
-    {
-      "name": "Jeska's Will",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Jeska's Will",
-        "color_identity": [
-          "R"
-        ],
-        "mana_cost": "{2}{R}",
-        "cmc": 3,
-        "type_line": "Sorcery",
-        "oracle_text": "Choose one. If you control a commander as you cast this spell, you may choose both instead.\n• Add {R} for each card in target opponent's hand.\n• Exile the top three cards of your library. You may play them this turn.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg?1797249574",
-          "normal": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg?1797249574"
-        },
-        "scryfall_uri": "https://scryfall.com/card/mkc/156/jeskas-will?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Modal mana and exile-play access with commander condition"
-      },
-      "qualification": "Strong"
-    },
-    {
-      "name": "Natural Order",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Natural Order",
-        "color_identity": [
-          "G"
-        ],
-        "mana_cost": "{2}{G}{G}",
-        "cmc": 4,
-        "type_line": "Sorcery",
-        "oracle_text": "As an additional cost to cast this spell, sacrifice a green creature.\nSearch your library for a green creature card, put it onto the battlefield, then shuffle.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/b/f/bfe3329c-7faa-4925-b9d2-075a1ab27e80.jpg?1797249492",
-          "normal": "https://cards.scryfall.io/normal/front/b/f/bfe3329c-7faa-4925-b9d2-075a1ab27e80.jpg?1797249492"
-        },
-        "scryfall_uri": "https://scryfall.com/card/ema/177/natural-order?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Green creature sacrifice and battlefield search"
-      },
-      "qualification": "Strong"
-    },
-    {
-      "name": "Seedborn Muse",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Seedborn Muse",
-        "color_identity": [
-          "G"
-        ],
-        "mana_cost": "{3}{G}{G}",
-        "cmc": 5,
-        "type_line": "Creature — Spirit",
-        "oracle_text": "Untap all permanents you control during each other player's untap step.",
-        "power": "2",
-        "toughness": "4",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/7/6/76f58441-5674-4f1e-af9b-94e14ab7e619.jpg?1783907041",
-          "normal": "https://cards.scryfall.io/normal/front/7/6/76f58441-5674-4f1e-af9b-94e14ab7e619.jpg?1783907041"
-        },
-        "scryfall_uri": "https://scryfall.com/card/tdc/268/seedborn-muse?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": false,
-        "pilot_ready": false,
-        "pilot_pending_reason": "Untap permanents during opponent untap steps"
-      },
-      "qualification": "Strong"
-    },
-    {
-      "name": "Chrome Mox",
-      "source": "selected_gc",
-      "priority": "GC",
-      "metadata": {
-        "name": "Chrome Mox",
-        "color_identity": [],
-        "mana_cost": "{0}",
-        "cmc": 0,
-        "type_line": "Artifact",
-        "oracle_text": "Imprint — When this artifact enters, you may exile a nonartifact, nonland card from your hand.\n{T}: Add one mana of any of the exiled card's colors.",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/f/3/f340cbf7-5bbe-45b9-a4bf-d1caa500ff93.jpg?1783930116",
-          "normal": "https://cards.scryfall.io/normal/front/f/3/f340cbf7-5bbe-45b9-a4bf-d1caa500ff93.jpg?1783930116"
-        },
-        "scryfall_uri": "https://scryfall.com/card/2xm/240/chrome-mox?utm_source=api",
-        "eligible": true,
-        "exclusion": null,
-        "permanent_fast_mana": true,
-        "pilot_ready": true
-      },
-      "qualification": "Strong"
     },
     {
       "name": "Imperial Recruiter",
@@ -1009,7 +716,18 @@
     "Mox Diamond",
     "Grim Monolith",
     "Mana Drain",
-    "Rhystic Study"
+    "Rhystic Study",
+    "Teferi's Protection",
+    "Enlightened Tutor",
+    "Smothering Tithe",
+    "Cyclonic Rift",
+    "Displacer Kitten",
+    "Force of Will",
+    "Narset, Parter of Veils",
+    "Gamble",
+    "Natural Order",
+    "Seedborn Muse",
+    "Chrome Mox"
   ],
   "qualification_source": "projects/aragorn/qualification_b4_top50_drawn.json",
   "retention_overrides": {
@@ -1094,5 +812,52 @@
       "reason": "User requested further cuts for poor performance. Land-neutral paired deck WR delta -5.25 pp (N=400); isolated positive pairs exist.",
       "evidence": "projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json"
     }
+  },
+  "user_gc_decision": {
+    "source": "User decision after exhaustive GC slot screen",
+    "evidence": "projects/aragorn/results/2026-12-27-b4-gc-all-slots-01/report/gc_pairs.json",
+    "gemstone_land_policy": "When replacing Gemstone Caverns with a nonland, add one land. Tested compensation: Arcane Signet -> Spire Garden.",
+    "deferred": [
+      {
+        "name": "Jeska's Will",
+        "source": "selected_gc",
+        "priority": "GC",
+        "metadata": {
+          "name": "Jeska's Will",
+          "color_identity": [
+            "R"
+          ],
+          "mana_cost": "{2}{R}",
+          "cmc": 3,
+          "type_line": "Sorcery",
+          "oracle_text": "Choose one. If you control a commander as you cast this spell, you may choose both instead.\n• Add {R} for each card in target opponent's hand.\n• Exile the top three cards of your library. You may play them this turn.",
+          "image_uris": {
+            "small": "https://cards.scryfall.io/small/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg?1797249574",
+            "normal": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg?1797249574"
+          },
+          "scryfall_uri": "https://scryfall.com/card/mkc/156/jeskas-will?utm_source=api",
+          "eligible": true,
+          "exclusion": null,
+          "permanent_fast_mana": false,
+          "pilot_ready": false,
+          "pilot_pending_reason": "Modal mana and exile-play access with commander condition"
+        },
+        "qualification": "Strong"
+      }
+    ],
+    "excluded": [
+      "Teferi's Protection",
+      "Enlightened Tutor",
+      "Smothering Tithe",
+      "Cyclonic Rift",
+      "Displacer Kitten",
+      "Force of Will",
+      "Narset, Parter of Veils",
+      "Gamble",
+      "Natural Order",
+      "Seedborn Muse",
+      "Chrome Mox"
+    ],
+    "reason": "User removed other Game Changers from the candidate pool. Mainboard unchanged. Jeska’s Will for Gemstone remains an open final-phase option."
   }
 }
