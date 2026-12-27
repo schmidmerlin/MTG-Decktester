@@ -131,3 +131,13 @@ shared HTML shell and verify the Pages deployment.
 The complete [Review Swaps](REVIEW_SWAPS.md) report includes pre-retest
 tags, retest outcomes and all tested swap sets, followed by qualification
 changes, overrides and approved or rejected replacements.
+
+## Review Swaps outputs
+
+The primary user output is the interactive HTML report. The inspector data is
+embedded in the page. CSV and JSON are used by the Python report and review
+pipeline, and do not update a published page automatically. Keep run
+configuration, selections, measurements and overrides in the repository.
+Optional public exports can be reduced only after checking their consumers
+and removing broken links. Preserve existing report links and historical data.
+See [Review Swaps](REVIEW_SWAPS.md) for the complete workflow.
