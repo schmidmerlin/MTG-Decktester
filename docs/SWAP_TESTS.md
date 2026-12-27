@@ -238,3 +238,8 @@ cards against all three metrics. Keep high-performing cards Strong even when
 situational. Seek confirmation only for the few strategically important
 borderline cards described in the procedure. The mainboard remains unchanged
 unless explicitly included.
+
+## Review Swaps
+
+Use [Review Swaps](REVIEW_SWAPS.md) for the complete before/retest/after
+workflow. Swap Signal Review is its final qualification step.
