@@ -1,5 +1,5 @@
 {
-  "description": "B4 active testboard after requested Drawn cutoff. OUT cards remain in the registry.",
+  "description": "B4 active testboard after Top 50 Drawn WR override. OUT cards remain in the register.",
   "cards": [
     {
       "name": "Aragorn and Arwen, Wed",
@@ -26,10 +26,16 @@
       "qualification": "Uncertain"
     },
     {
+      "name": "Generous Gift",
+      "source": "existing_testboard",
+      "priority": "Existing",
+      "qualification": "Strong"
+    },
+    {
       "name": "Beast Within",
       "source": "existing_testboard",
       "priority": "Existing",
-      "qualification": "Uncertain"
+      "qualification": "Strong"
     },
     {
       "name": "Chaos Warp",
@@ -42,6 +48,12 @@
       "source": "existing_testboard",
       "priority": "Existing",
       "qualification": "Uncertain"
+    },
+    {
+      "name": "Flusterstorm",
+      "source": "existing_testboard",
+      "priority": "Existing",
+      "qualification": "Strong"
     },
     {
       "name": "An Offer You Can't Refuse",
@@ -223,7 +235,7 @@
         "pilot_ready": false,
         "pilot_pending_reason": "Counter target spell and delayed mana"
       },
-      "qualification": "Uncertain"
+      "qualification": "Strong"
     },
     {
       "name": "Narset, Parter of Veils",
@@ -356,6 +368,34 @@
       "qualification": "Strong"
     },
     {
+      "name": "Seedborn Muse",
+      "source": "selected_gc",
+      "priority": "GC",
+      "metadata": {
+        "name": "Seedborn Muse",
+        "color_identity": [
+          "G"
+        ],
+        "mana_cost": "{3}{G}{G}",
+        "cmc": 5.0,
+        "type_line": "Creature — Spirit",
+        "oracle_text": "Untap all permanents you control during each other player's untap step.",
+        "power": "2",
+        "toughness": "4",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/7/6/76f58441-5674-4f1e-af9b-94e14ab7e619.jpg?1783907041",
+          "normal": "https://cards.scryfall.io/normal/front/7/6/76f58441-5674-4f1e-af9b-94e14ab7e619.jpg?1783907041"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/268/seedborn-muse?utm_source=api",
+        "eligible": true,
+        "exclusion": null,
+        "permanent_fast_mana": false,
+        "pilot_ready": false,
+        "pilot_pending_reason": "Untap permanents during opponent untap steps"
+      },
+      "qualification": "Strong"
+    },
+    {
       "name": "Chrome Mox",
       "source": "selected_gc",
       "priority": "GC",
@@ -400,7 +440,7 @@
         "pilot_ready": false,
         "pilot_pending_reason": "Persistent tapped state and paid untap activation"
       },
-      "qualification": "Uncertain"
+      "qualification": "Strong"
     },
     {
       "name": "Mox Diamond",
@@ -504,7 +544,7 @@
         }
       },
       "pilot_ready": false,
-      "qualification": "Uncertain"
+      "qualification": "Strong"
     },
     {
       "name": "Loran of the Third Path",
@@ -672,7 +712,7 @@
         }
       },
       "pilot_ready": false,
-      "qualification": "Uncertain"
+      "qualification": "Strong"
     },
     {
       "name": "Éowyn, Fearless Knight",
@@ -836,7 +876,7 @@
         }
       },
       "pilot_ready": false,
-      "qualification": "Uncertain"
+      "qualification": "Strong"
     },
     {
       "name": "Mystic Remora",
@@ -947,6 +987,33 @@
       "qualification": "Uncertain"
     },
     {
+      "name": "Nature's Will",
+      "source": "research",
+      "priority": "Utility",
+      "metadata": {
+        "name": "Nature's Will",
+        "mana_cost": "{2}{G}{G}",
+        "cmc": 4.0,
+        "type_line": "Enchantment",
+        "oracle_text": "Whenever one or more creatures you control deal combat damage to a player, tap all lands that player controls and untap all lands you control.",
+        "power": null,
+        "toughness": null,
+        "color_identity": [
+          "G"
+        ],
+        "colors": [
+          "G"
+        ],
+        "scryfall_uri": "https://scryfall.com/card/chk/230/natures-will?utm_source=api",
+        "image_uris": {
+          "small": "https://cards.scryfall.io/small/front/7/5/75a291a0-db0d-4ccc-b7ae-240cafa41883.jpg?1783944286",
+          "normal": "https://cards.scryfall.io/normal/front/7/5/75a291a0-db0d-4ccc-b7ae-240cafa41883.jpg?1783944286"
+        }
+      },
+      "pilot_ready": false,
+      "qualification": "Strong"
+    },
+    {
       "name": "Chord of Calling",
       "source": "research",
       "priority": "Utility",
@@ -988,5 +1055,5 @@
     "The Tabernacle at Pendrell Vale",
     "Underworld Breach"
   ],
-  "qualification_source": "projects/aragorn/results/2026-12-27-b4-review-swaps/cards.csv"
+  "qualification_source": "projects/aragorn/qualification_b4_top50_drawn.json"
 }
