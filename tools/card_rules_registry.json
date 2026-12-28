@@ -821,6 +821,42 @@
       "tests": [
         "projects/aragorn/tests/test_saved_pool_rules.py::SavedPoolRulesTests.test_heronblade_mana"
       ]
+    },
+    "Welcoming Vampire": {
+      "rules": [
+        "baseline_v06/engine/branch_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_branch_card_rules.py::BranchCardRulesTests.test_vampire_other_small_once_each_turn"
+      ]
+    },
+    "Torens, Fist of the Angels": {
+      "rules": [
+        "baseline_v06/engine/sim.py",
+        "baseline_v06/engine/test.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_branch_card_rules.py::BranchCardRulesTests.test_torens_training_needs_larger_attacker",
+        "projects/aragorn/tests/test_branch_card_rules.py::BranchCardRulesTests.test_torens_creature_cast_creates_token"
+      ]
+    },
+    "Forth Eorlingas!": {
+      "rules": [
+        "baseline_v06/engine/sim.py",
+        "baseline_v06/engine/branch_card_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_branch_card_rules.py::BranchCardRulesTests.test_forth_creates_hasty_knights",
+        "projects/aragorn/tests/test_branch_card_rules.py::BranchCardRulesTests.test_forth_monarch_only_on_damage"
+      ]
+    },
+    "Arcane Signet": {
+      "rules": [
+        "baseline_v06/engine/sim.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_branch_card_rules.py::BranchCardRulesTests.test_signet_mana"
+      ]
     }
   }
 }

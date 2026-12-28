@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "variants": 13,
+  "games_per_variant": 500,
+  "run_sha256": "ef552d238e3e87cafe7011eac20097b20410ed6d1c5f81416fd033f26dc7a0bf",
+  "reference_wr": 23.29317269076305,
+  "excluded": "V2 and V3b both remove Torens; no second replacement specified",
+  "method": "All rows compared with V0; interactions are differences of paired differences."
+}

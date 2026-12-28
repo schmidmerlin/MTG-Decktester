@@ -16,7 +16,7 @@ class Pilot(Test):
   if a:
    high=max(g.effective_power(p) for p in a)
    for p in a:
-    if (p['token']=='twotone' or p['n']=='Torens, Fist of the Angels') and g.effective_power(p)<high:p['counters']+=1
+    if p['n']=='Torens, Fist of the Angels' and g.effective_power(p)<high:p['counters']+=1
   super().attacking(a)
  def hero(g,t,e):
   g.lock.clear()

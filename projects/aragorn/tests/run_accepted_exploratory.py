@@ -55,6 +55,8 @@ utility_creature_rules.install(choose, meddling_name, bodyguard_target, protect_
 import recon_policy
 import bridge
 recon_policy.install(bridge.Hero)
+import branch_card_rules
+branch_card_rules.install()
 
 def validate():
     import sys

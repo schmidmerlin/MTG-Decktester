@@ -562,7 +562,6 @@ class Game:
    if p.get('double'):dmg*=2
    if dmg>0:self.strike(p,dmg)
   for p in attackers:p.pop('assigned',None)
-  if attackers and getattr(self,'forth_cast',False):self.monarch=True
   if attackers and self.has('Kutzil, Malamet Exemplar') and any(self.effective_power(p)>p['p'] for p in attackers):self.draw(source='Kutzil, Malamet Exemplar')
  def table_events(self):
   # Scripted opponent spells, after our turn. This is a sensitivity scenario.
