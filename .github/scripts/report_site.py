@@ -67,10 +67,14 @@ def stage(src, dest, files):
                 raise ValueError(f"Missing links in {report.name}: {missing}")
         # Every newly staged report must contain a standard card table.
         tables = list(site.rglob("cards.csv"))
-        if not tables:
-            raise ValueError("No standard card report to validate")
+        paired_reports = list(site.rglob("swap_validation.json"))
+        if not tables and not paired_reports:
+            raise ValueError("No standard card or paired-swap report to validate")
         sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
         from report_validation import validate_report
+        from paired_swap_validation import validate_paired_report
+        for marker in paired_reports:
+            validate_paired_report(marker.parent)
         for table in tables:
             with table.open(encoding="utf8", newline="") as f:
                 rows = list(csv.DictReader(f))
