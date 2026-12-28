@@ -1,0 +1,156 @@
+bracket,event,card,context,n,wins,wr
+B3,cast_with,"Aragorn, the Uniter",Bloom Tender,871,611,70.14925373134328
+B3,cast_with,"Aragorn, the Uniter",Intruder Alarm,556,359,64.56834532374101
+B3,cast_with,"Aragorn, the Uniter","Lavinia, Azorius Renegade",416,270,64.90384615384616
+B3,cast_with,Bloom Tender,"Aragorn, the Uniter",636,541,85.062893081761
+B3,cast_with,Bloom Tender,Intruder Alarm,192,166,86.45833333333333
+B3,cast_with,Bloom Tender,"Lavinia, Azorius Renegade",121,99,81.81818181818181
+B3,cast_with,Intruder Alarm,"Aragorn, the Uniter",882,703,79.70521541950113
+B3,cast_with,Intruder Alarm,Bloom Tender,238,201,84.45378151260505
+B3,cast_with,Intruder Alarm,"Lavinia, Azorius Renegade",116,95,81.89655172413794
+B3,cast_with,"Lavinia, Azorius Renegade","Aragorn, the Uniter",812,640,78.81773399014779
+B3,cast_with,"Lavinia, Azorius Renegade",Bloom Tender,218,182,83.4862385321101
+B3,cast_with,"Lavinia, Azorius Renegade",Intruder Alarm,255,208,81.56862745098039
+B3,mana_source,"Aragorn, the Uniter",G,131,104,79.38931297709924
+B3,mana_source,"Aragorn, the Uniter",GG,23,18,78.26086956521739
+B3,mana_source,"Aragorn, the Uniter",R,14,12,85.71428571428571
+B3,mana_source,"Aragorn, the Uniter",RR,3,3,100.0
+B3,mana_source,"Aragorn, the Uniter",U,46,37,80.43478260869566
+B3,mana_source,"Aragorn, the Uniter",UU,7,6,85.71428571428571
+B3,mana_source,"Aragorn, the Uniter",W,713,564,79.1023842917251
+B3,mana_source,"Aragorn, the Uniter",WW,75,71,94.66666666666667
+B3,mana_source,Bloom Tender,G,480,316,65.83333333333333
+B3,mana_source,Bloom Tender,GR,18,15,83.33333333333333
+B3,mana_source,Bloom Tender,GRU,6,4,66.66666666666667
+B3,mana_source,Bloom Tender,GRUG,1,0,0.0
+B3,mana_source,Bloom Tender,GRUW,714,568,79.55182072829132
+B3,mana_source,Bloom Tender,GRUWG,132,115,87.12121212121212
+B3,mana_source,Bloom Tender,GRUWW,5,5,100.0
+B3,mana_source,Bloom Tender,GRW,90,67,74.44444444444444
+B3,mana_source,Bloom Tender,GU,32,26,81.25
+B3,mana_source,Bloom Tender,GUG,31,16,51.61290322580645
+B3,mana_source,Bloom Tender,GUU,1,0,0.0
+B3,mana_source,Bloom Tender,GUW,139,102,73.38129496402878
+B3,mana_source,Bloom Tender,GUWG,43,31,72.09302325581395
+B3,mana_source,Bloom Tender,GW,323,225,69.6594427244582
+B3,mana_source,Bloom Tender,R,20,16,80.0
+B3,mana_source,Bloom Tender,RR,1,1,100.0
+B3,mana_source,Bloom Tender,U,12,12,100.0
+B3,mana_source,Bloom Tender,W,15,10,66.66666666666667
+B3,mana_source,Bloom Tender,WW,3,1,33.333333333333336
+B3,mana_source,"Lavinia, Azorius Renegade",G,34,25,73.52941176470588
+B3,mana_source,"Lavinia, Azorius Renegade",GG,2,2,100.0
+B3,mana_source,"Lavinia, Azorius Renegade",R,12,5,41.666666666666664
+B3,mana_source,"Lavinia, Azorius Renegade",RR,4,3,75.0
+B3,mana_source,"Lavinia, Azorius Renegade",U,22,15,68.18181818181819
+B3,mana_source,"Lavinia, Azorius Renegade",UU,1,1,100.0
+B3,mana_source,"Lavinia, Azorius Renegade",W,125,99,79.2
+B3,mana_source,"Lavinia, Azorius Renegade",WW,17,16,94.11764705882354
+B3,played,"Aragorn, the Uniter",,5837,3637,62.309405516532465
+B3,played,Bloom Tender,,1687,1214,71.96206283343213
+B3,played,Intruder Alarm,,1414,983,69.51909476661952
+B3,played,"Lavinia, Azorius Renegade",,1352,922,68.19526627218934
+B3,removed,"Aragorn, the Uniter",bounce / enemy_wipe,140,67,47.857142857142854
+B3,removed,"Aragorn, the Uniter",creature_damage / removal,3,1,33.333333333333336
+B3,removed,"Aragorn, the Uniter",destroy / combat,729,136,18.655692729766805
+B3,removed,"Aragorn, the Uniter",destroy / enemy_wipe,673,296,43.98216939078752
+B3,removed,"Aragorn, the Uniter",destroy / removal,1626,873,53.690036900369
+B3,removed,"Aragorn, the Uniter",destroy / wipe,446,209,46.860986547085204
+B3,removed,"Aragorn, the Uniter",exile / enemy_wipe,111,46,41.44144144144144
+B3,removed,"Aragorn, the Uniter",exile / removal,1196,652,54.51505016722408
+B3,removed,"Aragorn, the Uniter",exile / wipe,129,59,45.736434108527135
+B3,removed,"Aragorn, the Uniter",shuffle / removal,4,2,50.0
+B3,removed,Bloom Tender,bounce / enemy_wipe,40,15,37.5
+B3,removed,Bloom Tender,destroy / combat,189,56,29.62962962962963
+B3,removed,Bloom Tender,destroy / enemy_wipe,171,87,50.87719298245614
+B3,removed,Bloom Tender,destroy / fight,27,4,14.814814814814815
+B3,removed,Bloom Tender,destroy / removal,5,2,40.0
+B3,removed,Bloom Tender,destroy / wipe,94,33,35.1063829787234
+B3,removed,Bloom Tender,exile / enemy_wipe,18,7,38.888888888888886
+B3,removed,Bloom Tender,exile / removal,2,1,50.0
+B3,removed,Bloom Tender,exile / wipe,20,7,35.0
+B3,removed,"Lavinia, Azorius Renegade",bounce / enemy_wipe,16,7,43.75
+B3,removed,"Lavinia, Azorius Renegade",destroy / combat,216,49,22.685185185185187
+B3,removed,"Lavinia, Azorius Renegade",destroy / enemy_wipe,98,37,37.755102040816325
+B3,removed,"Lavinia, Azorius Renegade",destroy / fight,23,4,17.391304347826086
+B3,removed,"Lavinia, Azorius Renegade",destroy / wipe,47,18,38.297872340425535
+B3,removed,"Lavinia, Azorius Renegade",exile / enemy_wipe,17,8,47.05882352941177
+B3,removed,"Lavinia, Azorius Renegade",exile / wipe,23,9,39.130434782608695
+B4,cast_with,"Aragorn, the Uniter",Bloom Tender,534,195,36.51685393258427
+B4,cast_with,"Aragorn, the Uniter",Intruder Alarm,483,156,32.298136645962735
+B4,cast_with,"Aragorn, the Uniter","Lavinia, Azorius Renegade",383,114,29.765013054830288
+B4,cast_with,Bloom Tender,"Aragorn, the Uniter",332,203,61.144578313253014
+B4,cast_with,Bloom Tender,Intruder Alarm,100,73,73.0
+B4,cast_with,Bloom Tender,"Lavinia, Azorius Renegade",68,37,54.411764705882355
+B4,cast_with,Intruder Alarm,"Aragorn, the Uniter",496,302,60.88709677419355
+B4,cast_with,Intruder Alarm,Bloom Tender,128,81,63.28125
+B4,cast_with,Intruder Alarm,"Lavinia, Azorius Renegade",71,44,61.971830985915496
+B4,cast_with,"Lavinia, Azorius Renegade","Aragorn, the Uniter",511,288,56.360078277886494
+B4,cast_with,"Lavinia, Azorius Renegade",Bloom Tender,109,67,61.46788990825688
+B4,cast_with,"Lavinia, Azorius Renegade",Intruder Alarm,153,102,66.66666666666667
+B4,mana_source,"Aragorn, the Uniter",G,84,43,51.19047619047619
+B4,mana_source,"Aragorn, the Uniter",GG,19,11,57.89473684210526
+B4,mana_source,"Aragorn, the Uniter",R,13,9,69.23076923076923
+B4,mana_source,"Aragorn, the Uniter",RR,3,2,66.66666666666667
+B4,mana_source,"Aragorn, the Uniter",U,33,21,63.63636363636363
+B4,mana_source,"Aragorn, the Uniter",UU,2,1,50.0
+B4,mana_source,"Aragorn, the Uniter",W,439,222,50.569476082004556
+B4,mana_source,"Aragorn, the Uniter",WW,47,32,68.08510638297872
+B4,mana_source,Bloom Tender,G,341,86,25.219941348973606
+B4,mana_source,Bloom Tender,GR,17,4,23.529411764705884
+B4,mana_source,Bloom Tender,GRU,1,1,100.0
+B4,mana_source,Bloom Tender,GRUW,351,186,52.99145299145299
+B4,mana_source,Bloom Tender,GRUWG,69,53,76.81159420289855
+B4,mana_source,Bloom Tender,GRUWW,1,1,100.0
+B4,mana_source,Bloom Tender,GRW,40,13,32.5
+B4,mana_source,Bloom Tender,GU,26,12,46.15384615384615
+B4,mana_source,Bloom Tender,GUG,28,9,32.142857142857146
+B4,mana_source,Bloom Tender,GUW,64,23,35.9375
+B4,mana_source,Bloom Tender,GUWG,36,13,36.111111111111114
+B4,mana_source,Bloom Tender,GW,213,58,27.230046948356808
+B4,mana_source,Bloom Tender,R,12,2,16.666666666666668
+B4,mana_source,Bloom Tender,RR,1,0,0.0
+B4,mana_source,Bloom Tender,U,7,4,57.142857142857146
+B4,mana_source,Bloom Tender,W,4,1,25.0
+B4,mana_source,Bloom Tender,WW,1,0,0.0
+B4,mana_source,"Lavinia, Azorius Renegade",G,29,17,58.62068965517241
+B4,mana_source,"Lavinia, Azorius Renegade",GG,9,5,55.55555555555556
+B4,mana_source,"Lavinia, Azorius Renegade",R,12,7,58.333333333333336
+B4,mana_source,"Lavinia, Azorius Renegade",RR,1,1,100.0
+B4,mana_source,"Lavinia, Azorius Renegade",U,13,8,61.53846153846154
+B4,mana_source,"Lavinia, Azorius Renegade",UU,4,3,75.0
+B4,mana_source,"Lavinia, Azorius Renegade",W,79,39,49.36708860759494
+B4,mana_source,"Lavinia, Azorius Renegade",WW,16,11,68.75
+B4,played,"Aragorn, the Uniter",,6189,1520,24.55970269833576
+B4,played,Bloom Tender,,1417,492,34.7212420606916
+B4,played,Intruder Alarm,,1110,443,39.909909909909906
+B4,played,"Lavinia, Azorius Renegade",,1062,405,38.13559322033898
+B4,removed,"Aragorn, the Uniter",bounce / enemy_wipe,168,23,13.69047619047619
+B4,removed,"Aragorn, the Uniter",destroy / combat,11,0,0.0
+B4,removed,"Aragorn, the Uniter",destroy / enemy_wipe,533,73,13.696060037523452
+B4,removed,"Aragorn, the Uniter",destroy / removal,2083,421,20.211233797407584
+B4,removed,"Aragorn, the Uniter",destroy / wipe,549,78,14.207650273224044
+B4,removed,"Aragorn, the Uniter",exile / enemy_wipe,47,7,14.893617021276595
+B4,removed,"Aragorn, the Uniter",exile / removal,1982,399,20.131180625630677
+B4,removed,"Aragorn, the Uniter",exile / wipe,183,21,11.475409836065573
+B4,removed,"Aragorn, the Uniter",shuffle / removal,1,0,0.0
+B4,removed,Bloom Tender,bounce / enemy_wipe,25,5,20.0
+B4,removed,Bloom Tender,destroy / combat,35,5,14.285714285714286
+B4,removed,Bloom Tender,destroy / enemy_wipe,64,13,20.3125
+B4,removed,Bloom Tender,destroy / fight,18,4,22.22222222222222
+B4,removed,Bloom Tender,destroy / removal,281,55,19.572953736654803
+B4,removed,Bloom Tender,destroy / wipe,61,7,11.475409836065573
+B4,removed,Bloom Tender,exile / enemy_wipe,2,0,0.0
+B4,removed,Bloom Tender,exile / removal,224,41,18.303571428571427
+B4,removed,Bloom Tender,exile / wipe,22,2,9.090909090909092
+B4,removed,Intruder Alarm,destroy / removal,7,0,0.0
+B4,removed,Intruder Alarm,exile / removal,4,2,50.0
+B4,removed,"Lavinia, Azorius Renegade",bounce / enemy_wipe,24,3,12.5
+B4,removed,"Lavinia, Azorius Renegade",destroy / combat,37,6,16.216216216216218
+B4,removed,"Lavinia, Azorius Renegade",destroy / enemy_wipe,68,8,11.764705882352942
+B4,removed,"Lavinia, Azorius Renegade",destroy / fight,35,2,5.714285714285714
+B4,removed,"Lavinia, Azorius Renegade",destroy / removal,13,1,7.6923076923076925
+B4,removed,"Lavinia, Azorius Renegade",destroy / wipe,67,11,16.417910447761194
+B4,removed,"Lavinia, Azorius Renegade",exile / enemy_wipe,10,0,0.0
+B4,removed,"Lavinia, Azorius Renegade",exile / removal,14,0,0.0
+B4,removed,"Lavinia, Azorius Renegade",exile / wipe,21,2,9.523809523809524

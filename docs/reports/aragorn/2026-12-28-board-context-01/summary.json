@@ -1,0 +1,837 @@
+{
+  "outcomes": {
+    "B3": {
+      "win": 3685,
+      "loss": 2654,
+      "limit": 61
+    },
+    "B4": {
+      "win": 1537,
+      "loss": 5356,
+      "limit": 7
+    }
+  },
+  "coverage": {
+    "B3": {
+      "Adeline, Resplendent Cathar": {
+        "drawn": 1636,
+        "early": 673
+      },
+      "Arcane Denial": {
+        "drawn": 1713,
+        "early": 706
+      },
+      "Arcane Signet": {
+        "drawn": 1746,
+        "early": 787
+      },
+      "Archivist of Oghma": {
+        "drawn": 1722,
+        "early": 788
+      },
+      "Arid Mesa": {
+        "drawn": 1694,
+        "early": 827
+      },
+      "Aura Shards": {
+        "drawn": 1695,
+        "early": 663
+      },
+      "Avacyn's Pilgrim": {
+        "drawn": 1715,
+        "early": 834
+      },
+      "Beast Whisperer": {
+        "drawn": 1435,
+        "early": 671
+      },
+      "Beregond of the Guard": {
+        "drawn": 1631,
+        "early": 653
+      },
+      "Birds of Paradise": {
+        "drawn": 1576,
+        "early": 788
+      },
+      "Bloodstained Mire": {
+        "drawn": 1652,
+        "early": 838
+      },
+      "Bloom Tender": {
+        "drawn": 1780,
+        "early": 805
+      },
+      "Boromir, Warden of the Tower": {
+        "drawn": 1477,
+        "early": 613
+      },
+      "Boseiju, Who Endures": {
+        "drawn": 1585,
+        "early": 761
+      },
+      "Bountiful Promenade": {
+        "drawn": 1672,
+        "early": 810
+      },
+      "Breeding Pool": {
+        "drawn": 1264,
+        "early": 779
+      },
+      "Captain Sisay": {
+        "drawn": 1553,
+        "early": 585
+      },
+      "Chulane, Teller of Tales": {
+        "drawn": 1474,
+        "early": 647
+      },
+      "City of Brass": {
+        "drawn": 1674,
+        "early": 874
+      },
+      "Command Tower": {
+        "drawn": 1604,
+        "early": 832
+      },
+      "Containment Priest": {
+        "drawn": 1690,
+        "early": 724
+      },
+      "Delighted Halfling": {
+        "drawn": 1743,
+        "early": 776
+      },
+      "Dennick, Pious Apprentice": {
+        "drawn": 1631,
+        "early": 703
+      },
+      "Drannith Magistrate": {
+        "drawn": 1643,
+        "early": 661
+      },
+      "Eladamri's Call": {
+        "drawn": 1657,
+        "early": 690
+      },
+      "Elvish Mystic": {
+        "drawn": 1763,
+        "early": 828
+      },
+      "Enduring Vitality": {
+        "drawn": 1524,
+        "early": 668
+      },
+      "Erode": {
+        "drawn": 1683,
+        "early": 711
+      },
+      "Esper Sentinel": {
+        "drawn": 1520,
+        "early": 719
+      },
+      "Exotic Orchard": {
+        "drawn": 1724,
+        "early": 881
+      },
+      "Fierce Guardianship": {
+        "drawn": 1626,
+        "early": 606
+      },
+      "Flare of Fortitude": {
+        "drawn": 1647,
+        "early": 672
+      },
+      "Flawless Maneuver": {
+        "drawn": 1620,
+        "early": 657
+      },
+      "Flooded Strand": {
+        "drawn": 1693,
+        "early": 834
+      },
+      "Forest": {
+        "drawn": 1481,
+        "early": 766
+      },
+      "Forth Eorlingas!": {
+        "drawn": 1670,
+        "early": 687
+      },
+      "Fyndhorn Elves": {
+        "drawn": 1721,
+        "early": 756
+      },
+      "Gaea's Cradle": {
+        "drawn": 1515,
+        "early": 716
+      },
+      "Galadriel, Light of Valinor": {
+        "drawn": 1584,
+        "early": 598
+      },
+      "Gemstone Caverns": {
+        "drawn": 1526,
+        "early": 664
+      },
+      "Grand Abolisher": {
+        "drawn": 1702,
+        "early": 723
+      },
+      "Green Sun's Zenith": {
+        "drawn": 1811,
+        "early": 788
+      },
+      "Greymond, Avacyn's Stalwart": {
+        "drawn": 1546,
+        "early": 630
+      },
+      "Hallowed Fountain": {
+        "drawn": 1376,
+        "early": 791
+      },
+      "Henneth Ann\u00fbn": {
+        "drawn": 1616,
+        "early": 770
+      },
+      "Heronblade Elite": {
+        "drawn": 1510,
+        "early": 659
+      },
+      "Horn of Gondor": {
+        "drawn": 1696,
+        "early": 649
+      },
+      "Hushwood Verge": {
+        "drawn": 1601,
+        "early": 758
+      },
+      "Inga and Esika": {
+        "drawn": 1545,
+        "early": 674
+      },
+      "Intruder Alarm": {
+        "drawn": 1579,
+        "early": 641
+      },
+      "Island": {
+        "drawn": 1575,
+        "early": 746
+      },
+      "Jetmir, Nexus of Revels": {
+        "drawn": 1419,
+        "early": 599
+      },
+      "Kinnan, Bonder Prodigy": {
+        "drawn": 1730,
+        "early": 718
+      },
+      "Kutzil, Malamet Exemplar": {
+        "drawn": 1641,
+        "early": 691
+      },
+      "Kyler, Sigardian Emissary": {
+        "drawn": 1382,
+        "early": 598
+      },
+      "Lavinia, Azorius Renegade": {
+        "drawn": 1685,
+        "early": 712
+      },
+      "Llanowar Elves": {
+        "drawn": 1749,
+        "early": 802
+      },
+      "Mana Confluence": {
+        "drawn": 1700,
+        "early": 866
+      },
+      "Marsh Flats": {
+        "drawn": 1670,
+        "early": 859
+      },
+      "Mass Appeal": {
+        "drawn": 1583,
+        "early": 679
+      },
+      "Mentor of the Meek": {
+        "drawn": 1608,
+        "early": 702
+      },
+      "Misty Rainforest": {
+        "drawn": 1616,
+        "early": 830
+      },
+      "Mother of Runes": {
+        "drawn": 1599,
+        "early": 706
+      },
+      "Mountain": {
+        "drawn": 1588,
+        "early": 756
+      },
+      "Noble Hierarch": {
+        "drawn": 1750,
+        "early": 843
+      },
+      "Otawara, Soaring City": {
+        "drawn": 1551,
+        "early": 725
+      },
+      "Overwhelming Stampede": {
+        "drawn": 1597,
+        "early": 619
+      },
+      "Paladin Danse, Steel Maverick": {
+        "drawn": 1584,
+        "early": 652
+      },
+      "Path to Exile": {
+        "drawn": 1683,
+        "early": 681
+      },
+      "Paths of the Dead": {
+        "drawn": 1608,
+        "early": 784
+      },
+      "Plains": {
+        "drawn": 1519,
+        "early": 725
+      },
+      "Plaza of Heroes": {
+        "drawn": 1602,
+        "early": 737
+      },
+      "Professional Face-Breaker": {
+        "drawn": 1607,
+        "early": 636
+      },
+      "Ranger-Captain of Eos": {
+        "drawn": 1630,
+        "early": 680
+      },
+      "Recruiter of the Guard": {
+        "drawn": 1570,
+        "early": 619
+      },
+      "Rejuvenating Springs": {
+        "drawn": 1675,
+        "early": 821
+      },
+      "Roaming Throne": {
+        "drawn": 1583,
+        "early": 615
+      },
+      "Sacred Foundry": {
+        "drawn": 1296,
+        "early": 765
+      },
+      "Samut, Hazoret's Champion": {
+        "drawn": 1659,
+        "early": 714
+      },
+      "Scalding Tarn": {
+        "drawn": 1649,
+        "early": 882
+      },
+      "Sea of Clouds": {
+        "drawn": 1619,
+        "early": 808
+      },
+      "Selvala, Heart of the Wilds": {
+        "drawn": 1610,
+        "early": 630
+      },
+      "Sink into Stupor": {
+        "drawn": 1659,
+        "early": 725
+      },
+      "Sol Ring": {
+        "drawn": 1753,
+        "early": 799
+      },
+      "Spectator Seating": {
+        "drawn": 1630,
+        "early": 817
+      },
+      "Stomping Ground": {
+        "drawn": 1587,
+        "early": 835
+      },
+      "Swan Song": {
+        "drawn": 1704,
+        "early": 716
+      },
+      "Swords to Plowshares": {
+        "drawn": 1726,
+        "early": 727
+      },
+      "Temple Garden": {
+        "drawn": 1012,
+        "early": 761
+      },
+      "Thalia, Guardian of Thraben": {
+        "drawn": 1693,
+        "early": 682
+      },
+      "The One Ring": {
+        "drawn": 1522,
+        "early": 652
+      },
+      "The Queen of Dale": {
+        "drawn": 1625,
+        "early": 771
+      },
+      "Torens, Fist of the Angels": {
+        "drawn": 1615,
+        "early": 687
+      },
+      "Voice of Victory": {
+        "drawn": 1704,
+        "early": 721
+      },
+      "Welcoming Vampire": {
+        "drawn": 1604,
+        "early": 638
+      },
+      "Windswept Heath": {
+        "drawn": 1617,
+        "early": 794
+      },
+      "Witch Enchanter": {
+        "drawn": 1664,
+        "early": 747
+      },
+      "Wooded Foothills": {
+        "drawn": 1641,
+        "early": 767
+      },
+      "Yavimaya, Cradle of Growth": {
+        "drawn": 1567,
+        "early": 736
+      }
+    },
+    "B4": {
+      "Adeline, Resplendent Cathar": {
+        "drawn": 1348,
+        "early": 722
+      },
+      "Arcane Denial": {
+        "drawn": 1339,
+        "early": 746
+      },
+      "Arcane Signet": {
+        "drawn": 1483,
+        "early": 833
+      },
+      "Archivist of Oghma": {
+        "drawn": 1449,
+        "early": 841
+      },
+      "Arid Mesa": {
+        "drawn": 1463,
+        "early": 895
+      },
+      "Aura Shards": {
+        "drawn": 1355,
+        "early": 699
+      },
+      "Avacyn's Pilgrim": {
+        "drawn": 1488,
+        "early": 890
+      },
+      "Beast Whisperer": {
+        "drawn": 1239,
+        "early": 718
+      },
+      "Beregond of the Guard": {
+        "drawn": 1317,
+        "early": 709
+      },
+      "Birds of Paradise": {
+        "drawn": 1386,
+        "early": 858
+      },
+      "Bloodstained Mire": {
+        "drawn": 1426,
+        "early": 897
+      },
+      "Bloom Tender": {
+        "drawn": 1477,
+        "early": 877
+      },
+      "Boromir, Warden of the Tower": {
+        "drawn": 1264,
+        "early": 665
+      },
+      "Boseiju, Who Endures": {
+        "drawn": 1353,
+        "early": 816
+      },
+      "Bountiful Promenade": {
+        "drawn": 1442,
+        "early": 871
+      },
+      "Breeding Pool": {
+        "drawn": 1164,
+        "early": 833
+      },
+      "Captain Sisay": {
+        "drawn": 1252,
+        "early": 626
+      },
+      "Chulane, Teller of Tales": {
+        "drawn": 1254,
+        "early": 696
+      },
+      "City of Brass": {
+        "drawn": 1501,
+        "early": 944
+      },
+      "Command Tower": {
+        "drawn": 1412,
+        "early": 896
+      },
+      "Containment Priest": {
+        "drawn": 1425,
+        "early": 778
+      },
+      "Delighted Halfling": {
+        "drawn": 1457,
+        "early": 853
+      },
+      "Dennick, Pious Apprentice": {
+        "drawn": 1339,
+        "early": 742
+      },
+      "Drannith Magistrate": {
+        "drawn": 1332,
+        "early": 705
+      },
+      "Eladamri's Call": {
+        "drawn": 1337,
+        "early": 742
+      },
+      "Elvish Mystic": {
+        "drawn": 1506,
+        "early": 883
+      },
+      "Enduring Vitality": {
+        "drawn": 1286,
+        "early": 708
+      },
+      "Erode": {
+        "drawn": 1405,
+        "early": 763
+      },
+      "Esper Sentinel": {
+        "drawn": 1332,
+        "early": 785
+      },
+      "Exotic Orchard": {
+        "drawn": 1472,
+        "early": 943
+      },
+      "Fierce Guardianship": {
+        "drawn": 1243,
+        "early": 664
+      },
+      "Flare of Fortitude": {
+        "drawn": 1325,
+        "early": 713
+      },
+      "Flawless Maneuver": {
+        "drawn": 1263,
+        "early": 707
+      },
+      "Flooded Strand": {
+        "drawn": 1418,
+        "early": 919
+      },
+      "Forest": {
+        "drawn": 1310,
+        "early": 829
+      },
+      "Forth Eorlingas!": {
+        "drawn": 1361,
+        "early": 714
+      },
+      "Fyndhorn Elves": {
+        "drawn": 1451,
+        "early": 817
+      },
+      "Gaea's Cradle": {
+        "drawn": 1281,
+        "early": 770
+      },
+      "Galadriel, Light of Valinor": {
+        "drawn": 1242,
+        "early": 649
+      },
+      "Gemstone Caverns": {
+        "drawn": 1265,
+        "early": 721
+      },
+      "Grand Abolisher": {
+        "drawn": 1385,
+        "early": 771
+      },
+      "Green Sun's Zenith": {
+        "drawn": 1482,
+        "early": 863
+      },
+      "Greymond, Avacyn's Stalwart": {
+        "drawn": 1257,
+        "early": 667
+      },
+      "Hallowed Fountain": {
+        "drawn": 1261,
+        "early": 858
+      },
+      "Henneth Ann\u00fbn": {
+        "drawn": 1377,
+        "early": 839
+      },
+      "Heronblade Elite": {
+        "drawn": 1274,
+        "early": 709
+      },
+      "Horn of Gondor": {
+        "drawn": 1365,
+        "early": 702
+      },
+      "Hushwood Verge": {
+        "drawn": 1359,
+        "early": 809
+      },
+      "Inga and Esika": {
+        "drawn": 1296,
+        "early": 727
+      },
+      "Intruder Alarm": {
+        "drawn": 1290,
+        "early": 685
+      },
+      "Island": {
+        "drawn": 1359,
+        "early": 798
+      },
+      "Jetmir, Nexus of Revels": {
+        "drawn": 1200,
+        "early": 645
+      },
+      "Kinnan, Bonder Prodigy": {
+        "drawn": 1391,
+        "early": 773
+      },
+      "Kutzil, Malamet Exemplar": {
+        "drawn": 1317,
+        "early": 738
+      },
+      "Kyler, Sigardian Emissary": {
+        "drawn": 1201,
+        "early": 654
+      },
+      "Lavinia, Azorius Renegade": {
+        "drawn": 1427,
+        "early": 767
+      },
+      "Llanowar Elves": {
+        "drawn": 1449,
+        "early": 878
+      },
+      "Mana Confluence": {
+        "drawn": 1445,
+        "early": 922
+      },
+      "Marsh Flats": {
+        "drawn": 1493,
+        "early": 928
+      },
+      "Mass Appeal": {
+        "drawn": 1338,
+        "early": 739
+      },
+      "Mentor of the Meek": {
+        "drawn": 1320,
+        "early": 751
+      },
+      "Misty Rainforest": {
+        "drawn": 1396,
+        "early": 888
+      },
+      "Mother of Runes": {
+        "drawn": 1360,
+        "early": 774
+      },
+      "Mountain": {
+        "drawn": 1367,
+        "early": 806
+      },
+      "Noble Hierarch": {
+        "drawn": 1436,
+        "early": 879
+      },
+      "Otawara, Soaring City": {
+        "drawn": 1373,
+        "early": 784
+      },
+      "Overwhelming Stampede": {
+        "drawn": 1334,
+        "early": 663
+      },
+      "Paladin Danse, Steel Maverick": {
+        "drawn": 1353,
+        "early": 700
+      },
+      "Path to Exile": {
+        "drawn": 1371,
+        "early": 734
+      },
+      "Paths of the Dead": {
+        "drawn": 1425,
+        "early": 852
+      },
+      "Plains": {
+        "drawn": 1310,
+        "early": 805
+      },
+      "Plaza of Heroes": {
+        "drawn": 1354,
+        "early": 808
+      },
+      "Professional Face-Breaker": {
+        "drawn": 1321,
+        "early": 690
+      },
+      "Ranger-Captain of Eos": {
+        "drawn": 1347,
+        "early": 712
+      },
+      "Recruiter of the Guard": {
+        "drawn": 1261,
+        "early": 667
+      },
+      "Rejuvenating Springs": {
+        "drawn": 1427,
+        "early": 893
+      },
+      "Roaming Throne": {
+        "drawn": 1276,
+        "early": 655
+      },
+      "Sacred Foundry": {
+        "drawn": 1170,
+        "early": 827
+      },
+      "Samut, Hazoret's Champion": {
+        "drawn": 1360,
+        "early": 767
+      },
+      "Scalding Tarn": {
+        "drawn": 1465,
+        "early": 956
+      },
+      "Sea of Clouds": {
+        "drawn": 1377,
+        "early": 868
+      },
+      "Selvala, Heart of the Wilds": {
+        "drawn": 1273,
+        "early": 681
+      },
+      "Sink into Stupor": {
+        "drawn": 1378,
+        "early": 784
+      },
+      "Sol Ring": {
+        "drawn": 1494,
+        "early": 860
+      },
+      "Spectator Seating": {
+        "drawn": 1402,
+        "early": 875
+      },
+      "Stomping Ground": {
+        "drawn": 1373,
+        "early": 893
+      },
+      "Swan Song": {
+        "drawn": 1390,
+        "early": 770
+      },
+      "Swords to Plowshares": {
+        "drawn": 1445,
+        "early": 790
+      },
+      "Temple Garden": {
+        "drawn": 1001,
+        "early": 810
+      },
+      "Thalia, Guardian of Thraben": {
+        "drawn": 1382,
+        "early": 734
+      },
+      "The One Ring": {
+        "drawn": 1303,
+        "early": 710
+      },
+      "The Queen of Dale": {
+        "drawn": 1412,
+        "early": 834
+      },
+      "Torens, Fist of the Angels": {
+        "drawn": 1342,
+        "early": 739
+      },
+      "Voice of Victory": {
+        "drawn": 1377,
+        "early": 794
+      },
+      "Welcoming Vampire": {
+        "drawn": 1291,
+        "early": 692
+      },
+      "Windswept Heath": {
+        "drawn": 1392,
+        "early": 881
+      },
+      "Witch Enchanter": {
+        "drawn": 1391,
+        "early": 802
+      },
+      "Wooded Foothills": {
+        "drawn": 1400,
+        "early": 847
+      },
+      "Yavimaya, Cradle of Growth": {
+        "drawn": 1378,
+        "early": 814
+      }
+    }
+  },
+  "undercovered": {
+    "B3": [],
+    "B4": []
+  },
+  "settings": {
+    "method": "fixed deck board context",
+    "draws": 1000,
+    "early": 150,
+    "budget": 40000,
+    "start": 100000,
+    "batch": 100,
+    "commander": "Aragorn, the Uniter",
+    "focus": [
+      "Aragorn and Arwen, Wed",
+      "Aragorn, the Uniter",
+      "Bloom Tender",
+      "Intruder Alarm",
+      "Lavinia, Azorius Renegade"
+    ],
+    "workers": 8
+  },
+  "model_sha256": {
+    "B3": "2ac8c6313054f84fd4ded04545fac06758ec4385f8d8900d21bf2eb525729880",
+    "B4": "e125f414e3f34a9e6d3c84e20879d9a2e7cdbdeb6ef9285d41eea39124d9e873"
+  }
+}
