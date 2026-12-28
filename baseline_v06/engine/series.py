@@ -121,6 +121,13 @@ class Trial(Game):
     blocked=0;u=max(choices,key=lambda u:u[0]) if choices else None
     if p['n']=='Professional Face-Breaker' and len(choices)<2:u=None
     if u and (u[0]>=g.effective_toughness(p) or hp[i]<=0 or cd[i]>=21 or d>=5):
+     if g.has('Reconnaissance'):
+      from reconnaissance_rules import withdraw_at_block
+      if withdraw_at_block(g,p,u,d,i):
+       available.remove(u)  # still blocking; cannot block another attacker
+       hp[i]+=d  # undo provisional damage allocation
+       if p['n']==cmd and not g.infect:cd[i]-=d
+       continue
      blocked=u[0];available.remove(u);g.flags['block']+=1
      if d>=u[0] or g.has('Ohran Frostfang'):g.units[i].remove(u)
      if p['n']!='Toski, Bearer of Secrets' and not p.get('king_transformed') and u[0]>=g.effective_toughness(p) and not (p.get('double') and d//2>=u[0] or g.first(p) and d>=u[0]):dead.append(p)

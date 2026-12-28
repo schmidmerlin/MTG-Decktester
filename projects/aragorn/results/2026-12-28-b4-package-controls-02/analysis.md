@@ -1,3 +1,5 @@
+> Correction — A2 and D1 did not cast Reconnaissance due to its negative priority. See [the corrected retest](../2026-12-28-b4-recon-review-02/analysis.md).
+
 # Aragorn B4 — package controls
 
 600 paired seed indices per configuration, 12 configurations, 7,200 scheduled

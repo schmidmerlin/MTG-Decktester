@@ -52,6 +52,9 @@ spell_rules.install(choose, choose_x, spell_priority)
 import utility_creature_rules
 from aragorn_policy import (meddling_name, bodyguard_target, protect_permanent, activate_faerie)
 utility_creature_rules.install(choose, meddling_name, bodyguard_target, protect_permanent, activate_faerie)
+import recon_policy
+import bridge
+recon_policy.install(bridge.Hero)
 
 def validate():
     import sys

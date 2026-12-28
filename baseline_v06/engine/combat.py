@@ -103,6 +103,9 @@ class Battle(Final):
     if opts and not (face and len(y)==1):y.remove(max(opts,key=g.effective_toughness))
   if g.big:g.stats['buffAttack']+=int(bool(y))
   if len(a)<=2 and not y:g.stats['smallPass']+=1
+  if g.has('Reconnaissance') and getattr(g,'recon_enabled',True):
+   extend=getattr(g,'recon_extra_attackers',None)
+   if extend:y=extend(a,y)
   return y
  def assign(g,p,live,hp,cd,groups):
   if 'defender' in p:return p['defender']

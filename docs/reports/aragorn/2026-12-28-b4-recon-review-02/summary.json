@@ -1,0 +1,108 @@
+{
+  "arms": {
+    "R0": {
+      "counts": {
+        "loss": 475,
+        "win": 123,
+        "limit": 2
+      },
+      "valid": 598,
+      "wr": 0.205685618729097,
+      "games_cast_recon": 0,
+      "metrics": {}
+    },
+    "A2_old": {
+      "counts": {
+        "loss": 485,
+        "win": 114,
+        "limit": 1
+      },
+      "valid": 599,
+      "wr": 0.19031719532554256,
+      "games_cast_recon": 102,
+      "metrics": {
+        "postcombat_untaps": 331,
+        "mana_activations_after_untap": 4,
+        "mana_generated_after_untap": 6
+      }
+    },
+    "A2_new": {
+      "counts": {
+        "loss": 485,
+        "win": 114,
+        "limit": 1
+      },
+      "valid": 599,
+      "wr": 0.19031719532554256,
+      "games_cast_recon": 102,
+      "metrics": {
+        "postcombat_untaps": 354,
+        "withdrawals": 27,
+        "mana_activations_after_untap": 3,
+        "mana_generated_after_untap": 5
+      }
+    },
+    "D1_old": {
+      "counts": {
+        "loss": 483,
+        "win": 116,
+        "limit": 1
+      },
+      "valid": 599,
+      "wr": 0.19365609348914858,
+      "games_cast_recon": 117,
+      "metrics": {
+        "postcombat_untaps": 366,
+        "mana_activations_after_untap": 5,
+        "mana_generated_after_untap": 5
+      }
+    },
+    "D1_new": {
+      "counts": {
+        "loss": 485,
+        "win": 114,
+        "limit": 1
+      },
+      "valid": 599,
+      "wr": 0.19031719532554256,
+      "games_cast_recon": 117,
+      "metrics": {
+        "postcombat_untaps": 386,
+        "withdrawals": 14,
+        "mana_activations_after_untap": 8,
+        "mana_generated_after_untap": 9
+      }
+    }
+  },
+  "contrasts": {
+    "A2_new minus A2_old": {
+      "n": 599,
+      "difference": 0,
+      "low": 0.0,
+      "high": 0.0,
+      "discordant": 0
+    },
+    "D1_new minus D1_old": {
+      "n": 599,
+      "difference": -0.00333889816360601,
+      "low": -0.00796250418202103,
+      "high": 0.0012847078548090109,
+      "discordant": 2
+    },
+    "A2_new minus R0": {
+      "n": 598,
+      "difference": -0.016722408026755852,
+      "low": -0.030574896262491075,
+      "high": -0.0028699197910206312,
+      "discordant": 18
+    },
+    "D1_new minus R0": {
+      "n": 598,
+      "difference": -0.015050167224080268,
+      "low": -0.029297760911005447,
+      "high": -0.0008025735371550886,
+      "discordant": 19
+    }
+  },
+  "method": "Paired complete seeds, approximate unadjusted 95% normal intervals."
+}

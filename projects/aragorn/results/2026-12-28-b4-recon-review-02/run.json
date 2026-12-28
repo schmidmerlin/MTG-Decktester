@@ -1,0 +1,57 @@
+{
+  "status": "finished",
+  "games_per_arm": 600,
+  "arms": {
+    "R0": [
+      "R0",
+      true
+    ],
+    "A2_old": [
+      "A2",
+      false
+    ],
+    "A2_new": [
+      "A2",
+      true
+    ],
+    "D1_old": [
+      "D1",
+      false
+    ],
+    "D1_new": [
+      "D1",
+      true
+    ]
+  },
+  "bracket": "B4",
+  "seed": "31100000 + 8*(index//4) + index%4",
+  "pod": "weighted PLANS, random.Random(32100000 + index)",
+  "runner_sha256": "16036576861bfea31acbb2659e2cece757c92d14ec71d506d3a9bf81e8102237",
+  "counts": {
+    "R0": {
+      "loss": 475,
+      "win": 123,
+      "limit": 2
+    },
+    "A2_old": {
+      "loss": 485,
+      "win": 114,
+      "limit": 1
+    },
+    "A2_new": {
+      "loss": 485,
+      "win": 114,
+      "limit": 1
+    },
+    "D1_old": {
+      "loss": 483,
+      "win": 116,
+      "limit": 1
+    },
+    "D1_new": {
+      "loss": 485,
+      "win": 114,
+      "limit": 1
+    }
+  }
+}

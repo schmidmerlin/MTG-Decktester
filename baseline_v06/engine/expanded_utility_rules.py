@@ -49,10 +49,17 @@ def install(choose, meddling_name, bodyguard_target, protect_permanent, activate
         return attack(g,a)
     def combats(g):
         g._recon_attackers=set()
+        g._recon_returned=set()
+        g._recon_turn=g.turn
+        from collections import Counter
+        if not hasattr(g,'recon_metrics'):g.recon_metrics=Counter()
         result=combat(g)
         if g.has('Reconnaissance'):
             for p in g.creatures():
-                if p['id'] in g._recon_attackers:p['tap']=False
+                if p['id'] in g._recon_attackers and p['tap']:
+                    p['tap']=False
+                    g._recon_returned.add(p['id'])
+                    g.recon_metrics['postcombat_untaps']+=1
         return result
     def hits(g,i,p,d):
         result=hit(g,i,p,d)
@@ -124,6 +131,18 @@ def install(choose, meddling_name, bodyguard_target, protect_permanent, activate
                 if hasattr(g,'creature_died'):g.creature_died(p)
                 return False
         return False
+    pay=H.pay
+    def payment(g,plan):
+        src,used,_,_=plan
+        returned=getattr(g,'_recon_returned',set()) if getattr(g,'_recon_turn',None)==g.turn and g.combat_done else set()
+        for i,out in used.items():
+            p=src[i][0]
+            if p is not None and p['id'] in returned:
+                g.recon_metrics['mana_activations_after_untap']+=1
+                g.recon_metrics['mana_generated_after_untap']+=len(out)
+                returned.discard(p['id'])
+        return pay(g,plan)
+    H.pay=payment
     H.enter_cre,H.attacking,H.combat,H.recordhit,H.cast_triggers,H.extra_actions=entering,attackers,combats,hits,triggers,actions
     bridge.Adapter.add,Four.legal,bridge.Adapter.intercept=adding,legality,defending
     # Return only creatures that actually died during the marked turn.

@@ -101,6 +101,12 @@ def expanded_priority(game, name):
 
 
 def spell_priority(game, name):
+    if name == 'Reconnaissance':
+        if game.has('Reconnaissance'): return -100
+        ready = sum(not p['tap'] and bool(game.ready(p) or p.get('haste'))
+                    for p in game.creatures())
+        if not game.combat_done and ready >= 1: return 8
+        return 5 if game.has('Aragorn, the Uniter') or len(game.creatures()) >= 2 else 3
     if name == 'Elvish Spirit Guide':
         return -100
     if name == 'Chord of Calling':
