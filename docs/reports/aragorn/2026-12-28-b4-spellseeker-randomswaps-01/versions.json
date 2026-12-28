@@ -1,0 +1,585 @@
+{
+  "0": {
+    "mode": "reference",
+    "block": -1,
+    "removed": [],
+    "added": [],
+    "lands": 36
+  },
+  "1": {
+    "mode": "neutral",
+    "block": 0,
+    "removed": [
+      "Marsh Flats",
+      "Path to Exile",
+      "Torens, Fist of the Angels",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Heronblade Elite",
+      "Starting Town"
+    ],
+    "lands": 36
+  },
+  "2": {
+    "mode": "plus_land",
+    "block": 0,
+    "removed": [
+      "Kyler, Sigardian Emissary",
+      "Marsh Flats",
+      "Path to Exile",
+      "Torens, Fist of the Angels",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "lands": 37
+  },
+  "3": {
+    "mode": "neutral",
+    "block": 1,
+    "removed": [
+      "Bloom Tender",
+      "Hallowed Fountain",
+      "Ranger-Captain of Eos",
+      "Spellseeker"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Reflecting Pool"
+    ],
+    "lands": 36
+  },
+  "4": {
+    "mode": "plus_land",
+    "block": 1,
+    "removed": [
+      "Bloom Tender",
+      "Hallowed Fountain",
+      "Ranger-Captain of Eos",
+      "Spellseeker",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Reflecting Pool",
+      "Spire Garden"
+    ],
+    "lands": 37
+  },
+  "5": {
+    "mode": "neutral",
+    "block": 2,
+    "removed": [
+      "Birds of Paradise",
+      "Boromir, Warden of the Tower",
+      "Jeska's Will",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Simian Spirit Guide"
+    ],
+    "lands": 36
+  },
+  "6": {
+    "mode": "plus_land",
+    "block": 2,
+    "removed": [
+      "Birds of Paradise",
+      "Boromir, Warden of the Tower",
+      "Jeska's Will",
+      "Swords to Plowshares",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden"
+    ],
+    "lands": 37
+  },
+  "7": {
+    "mode": "neutral",
+    "block": 3,
+    "removed": [
+      "Arid Mesa",
+      "Chulane, Teller of Tales",
+      "Scalding Tarn",
+      "Sol Ring"
+    ],
+    "added": [
+      "Elvish Spirit Guide",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "lands": 36
+  },
+  "8": {
+    "mode": "plus_land",
+    "block": 3,
+    "removed": [
+      "Arid Mesa",
+      "Chulane, Teller of Tales",
+      "Kyler, Sigardian Emissary",
+      "Scalding Tarn",
+      "Sol Ring"
+    ],
+    "added": [
+      "Elvish Spirit Guide",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "lands": 37
+  },
+  "9": {
+    "mode": "neutral",
+    "block": 4,
+    "removed": [
+      "Archivist of Oghma",
+      "Containment Priest",
+      "Henneth Annûn",
+      "Mass Appeal"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "lands": 36
+  },
+  "10": {
+    "mode": "plus_land",
+    "block": 4,
+    "removed": [
+      "Archivist of Oghma",
+      "Containment Priest",
+      "Fierce Guardianship",
+      "Henneth Annûn",
+      "Mass Appeal"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "lands": 37
+  },
+  "11": {
+    "mode": "neutral",
+    "block": 5,
+    "removed": [
+      "Beast Whisperer",
+      "Bloodstained Mire",
+      "Jeska's Will",
+      "The Queen of Dale"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Thalia, Heretic Cathar"
+    ],
+    "lands": 36
+  },
+  "12": {
+    "mode": "plus_land",
+    "block": 5,
+    "removed": [
+      "Arcane Denial",
+      "Beast Whisperer",
+      "Bloodstained Mire",
+      "Jeska's Will",
+      "The Queen of Dale"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "lands": 37
+  },
+  "13": {
+    "mode": "neutral",
+    "block": 6,
+    "removed": [
+      "Command Tower",
+      "Jeska's Will",
+      "Mother of Runes",
+      "Sol Ring"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Elvish Spirit Guide",
+      "Heronblade Elite",
+      "Reflecting Pool"
+    ],
+    "lands": 36
+  },
+  "14": {
+    "mode": "plus_land",
+    "block": 6,
+    "removed": [
+      "Command Tower",
+      "Jeska's Will",
+      "Mentor of the Meek",
+      "Mother of Runes",
+      "Sol Ring"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Elvish Spirit Guide",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "lands": 37
+  },
+  "15": {
+    "mode": "neutral",
+    "block": 7,
+    "removed": [
+      "Enduring Vitality",
+      "Kutzil, Malamet Exemplar",
+      "Marsh Flats",
+      "Selvala, Heart of the Wilds"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Spire Garden"
+    ],
+    "lands": 36
+  },
+  "16": {
+    "mode": "plus_land",
+    "block": 7,
+    "removed": [
+      "Beast Whisperer",
+      "Enduring Vitality",
+      "Kutzil, Malamet Exemplar",
+      "Marsh Flats",
+      "Selvala, Heart of the Wilds"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "lands": 37
+  },
+  "17": {
+    "mode": "neutral",
+    "block": 8,
+    "removed": [
+      "Gemstone Caverns",
+      "Professional Face-Breaker",
+      "Samut, Hazoret's Champion",
+      "Sol Ring"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Heronblade Elite",
+      "Ragavan, Nimble Pilferer",
+      "Starting Town"
+    ],
+    "lands": 36
+  },
+  "18": {
+    "mode": "plus_land",
+    "block": 8,
+    "removed": [
+      "Arcane Denial",
+      "Gemstone Caverns",
+      "Professional Face-Breaker",
+      "Samut, Hazoret's Champion",
+      "Sol Ring"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Heronblade Elite",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "lands": 37
+  },
+  "19": {
+    "mode": "neutral",
+    "block": 9,
+    "removed": [
+      "Fierce Guardianship",
+      "Green Sun's Zenith",
+      "Kinnan, Bonder Prodigy",
+      "Lavinia, Azorius Renegade"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite",
+      "Thalia, Heretic Cathar"
+    ],
+    "lands": 36
+  },
+  "20": {
+    "mode": "plus_land",
+    "block": 9,
+    "removed": [
+      "Fierce Guardianship",
+      "Green Sun's Zenith",
+      "Kinnan, Bonder Prodigy",
+      "Lavinia, Azorius Renegade",
+      "Selvala, Heart of the Wilds"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Thalia, Heretic Cathar"
+    ],
+    "lands": 37
+  },
+  "21": {
+    "mode": "neutral",
+    "block": 10,
+    "removed": [
+      "Arcane Denial",
+      "Dennick, Pious Apprentice",
+      "Flooded Strand",
+      "Selvala, Heart of the Wilds"
+    ],
+    "added": [
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite",
+      "Reconnaissance",
+      "Starting Town"
+    ],
+    "lands": 36
+  },
+  "22": {
+    "mode": "plus_land",
+    "block": 10,
+    "removed": [
+      "Arcane Denial",
+      "Dennick, Pious Apprentice",
+      "Flooded Strand",
+      "Selvala, Heart of the Wilds",
+      "The One Ring"
+    ],
+    "added": [
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "lands": 37
+  },
+  "23": {
+    "mode": "neutral",
+    "block": 11,
+    "removed": [
+      "Arcane Denial",
+      "Drannith Magistrate",
+      "Swords to Plowshares",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Heronblade Elite",
+      "Reconnaissance",
+      "Starting Town"
+    ],
+    "lands": 36
+  },
+  "24": {
+    "mode": "plus_land",
+    "block": 11,
+    "removed": [
+      "Arcane Denial",
+      "Drannith Magistrate",
+      "Flare of Fortitude",
+      "Swords to Plowshares",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Heronblade Elite",
+      "Reconnaissance",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "lands": 37
+  },
+  "25": {
+    "mode": "neutral",
+    "block": 12,
+    "removed": [
+      "Arid Mesa",
+      "Elvish Mystic",
+      "Flare of Fortitude",
+      "Forth Eorlingas!"
+    ],
+    "added": [
+      "Aura Shards",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Simian Spirit Guide"
+    ],
+    "lands": 36
+  },
+  "26": {
+    "mode": "plus_land",
+    "block": 12,
+    "removed": [
+      "Arid Mesa",
+      "Elvish Mystic",
+      "Flare of Fortitude",
+      "Forth Eorlingas!",
+      "Jeska's Will"
+    ],
+    "added": [
+      "Aura Shards",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Starting Town"
+    ],
+    "lands": 37
+  },
+  "27": {
+    "mode": "neutral",
+    "block": 13,
+    "removed": [
+      "Bountiful Promenade",
+      "Drannith Magistrate",
+      "Intruder Alarm",
+      "Llanowar Elves"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance",
+      "Reflecting Pool"
+    ],
+    "lands": 36
+  },
+  "28": {
+    "mode": "plus_land",
+    "block": 13,
+    "removed": [
+      "Bountiful Promenade",
+      "Drannith Magistrate",
+      "Intruder Alarm",
+      "Llanowar Elves",
+      "Spellseeker"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Spire Garden"
+    ],
+    "lands": 37
+  },
+  "29": {
+    "mode": "neutral",
+    "block": 14,
+    "removed": [
+      "Arcane Denial",
+      "Green Sun's Zenith",
+      "Noble Hierarch",
+      "Sink into Stupor"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Starting Town"
+    ],
+    "lands": 36
+  },
+  "30": {
+    "mode": "plus_land",
+    "block": 14,
+    "removed": [
+      "Arcane Denial",
+      "Green Sun's Zenith",
+      "Noble Hierarch",
+      "Sink into Stupor",
+      "Thalia, Guardian of Thraben"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "lands": 37
+  },
+  "31": {
+    "mode": "neutral",
+    "block": 15,
+    "removed": [
+      "Bountiful Promenade",
+      "Erode",
+      "Kinnan, Bonder Prodigy",
+      "Swords to Plowshares"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Nature's Will",
+      "Reconnaissance",
+      "Reflecting Pool"
+    ],
+    "lands": 36
+  },
+  "32": {
+    "mode": "plus_land",
+    "block": 15,
+    "removed": [
+      "Bountiful Promenade",
+      "Erode",
+      "Kinnan, Bonder Prodigy",
+      "Roaming Throne",
+      "Swords to Plowshares"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Nature's Will",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "lands": 37
+  }
+}

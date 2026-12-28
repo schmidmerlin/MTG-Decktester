@@ -780,6 +780,47 @@
         "projects/aragorn/tests/test_multiplayer_lands.py::MultiplayerLandTests.test_spire_garden_one_or_zero_opponents",
         "projects/aragorn/tests/test_multiplayer_lands.py::MultiplayerLandTests.test_existing_dual_condition"
       ]
+    },
+    "Simian Spirit Guide": {
+      "rules": [
+        "baseline_v06/engine/saved_pool_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_saved_pool_rules.py::SavedPoolRulesTests.test_simian_exile_for_red"
+      ]
+    },
+    "Starting Town": {
+      "rules": [
+        "baseline_v06/engine/saved_pool_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_saved_pool_rules.py::SavedPoolRulesTests.test_starting_town_entry",
+        "projects/aragorn/tests/test_saved_pool_rules.py::SavedPoolRulesTests.test_starting_town_payment"
+      ]
+    },
+    "Reflecting Pool": {
+      "rules": [
+        "baseline_v06/engine/saved_pool_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_saved_pool_rules.py::SavedPoolRulesTests.test_reflecting_pool"
+      ]
+    },
+    "Aura Shards": {
+      "rules": [
+        "baseline_v06/engine/saved_pool_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_saved_pool_rules.py::SavedPoolRulesTests.test_shards_creature_entry"
+      ]
+    },
+    "Heronblade Elite": {
+      "rules": [
+        "baseline_v06/engine/saved_pool_rules.py"
+      ],
+      "tests": [
+        "projects/aragorn/tests/test_saved_pool_rules.py::SavedPoolRulesTests.test_heronblade_mana"
+      ]
     }
   }
 }
