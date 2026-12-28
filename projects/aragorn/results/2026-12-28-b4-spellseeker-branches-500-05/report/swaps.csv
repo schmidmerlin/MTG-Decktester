@@ -1,0 +1,8 @@
+id,incoming,outgoing,added,comparison,lands,wins,valid,limits,paired_n,candidate_only,reference_only,wr,reference_wr,delta_pp,lo_pp,hi_pp,p,holm_p
+1,V1,Fyndhorn Elves,Starting Town,Reference,37,109,500,0,500,58,65,21.8,23.2,-1.4000000000000001,-5.750110325922251,2.9501103259222514,0.5886880630911518,1
+2,V2a,"Fyndhorn Elves + Torens, Fist of the Angels",Chord of Calling + Starting Town,V1,37,105,500,0,500,30,34,21.0,21.8,-0.8,-3.9383558285531013,2.3383558285531016,0.707980754134764,1
+3,V2b,"Fyndhorn Elves + Torens, Fist of the Angels",Eldritch Evolution + Starting Town,V1,37,102,500,0,500,26,33,20.4,21.8,-1.4000000000000001,-4.4115204530067125,1.6115204530067122,0.4349928051221534,1
+4,V2c,"Fyndhorn Elves + Torens, Fist of the Angels",Nature's Will + Starting Town,V1,37,99,500,0,500,27,37,19.8,21.8,-2.0,-5.134231966533441,1.1342319665334413,0.2604354765766535,1
+5,V3a,Fyndhorn Elves + Welcoming Vampire,"Aragorn and Arwen, Wed + Starting Town",V1,37,105,500,0,500,24,28,21.0,21.8,-0.8,-3.628712424400883,2.0287124244008825,0.6778086391424605,1
+6,V3b,"Fyndhorn Elves + Torens, Fist of the Angels","Aragorn and Arwen, Wed + Starting Town",V1,37,104,500,0,500,27,32,20.8,21.8,-1.0,-4.012747266563255,2.0127472665632555,0.6029232012571503,1
+7,V3c,Forth Eorlingas! + Fyndhorn Elves,"Aragorn and Arwen, Wed + Starting Town",V1,37,105,498,2,498,60,62,21.08433734939759,21.485943775100402,-0.4016064257028112,-4.753004589374875,3.949791737969252,0.92791079960554,1
