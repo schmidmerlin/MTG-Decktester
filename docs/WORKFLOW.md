@@ -131,4 +131,4 @@ runners remain available for inspecting old procedures.
 
 ## Optional Package Discovery
 
-[Package Discovery](PACKAGE_CONTEXT.md) defines opt-in cast-time battlefield collection and exploratory pair analysis. It does not start games automatically.
+[Package Discovery](PACKAGE_CONTEXT.md) defines compact selected-permanent event logging and exploratory pair analysis. The existing snapshot recorder needs updating before the next run. It does not start games automatically.

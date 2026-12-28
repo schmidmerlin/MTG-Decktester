@@ -1,69 +1,59 @@
 # Package Discovery
 
-Collect context for systematic exploration of cards that work together. The
-primary observation is the pilot's battlefield immediately before a spell's
-cast triggers resolve. This is a descriptive dataset. It does not by itself
-establish the causal contribution of a permanent.
+## Collection requirement
 
-## Records
+Use a compact event log for a small, configurable set of candidate permanents.
+Choose the package before the run. Include the commander when relevant.
+Record all pilot spell casts so non-permanent spells can be analysed too.
+Do not store full battlefield snapshots, battlefield age or turn-by-turn state.
 
-The opt-in recorder in `baseline_v06/engine/package_context.py` emits one
-schema-1 record per game. The caller supplies game ID, bracket and outcome.
-Each event has an increasing sequence number and the pilot's current turn.
+Each game has a unique ID, bracket, outcome and model fingerprint. Within a
+game, use an increasing event sequence to preserve order within a turn.
 
-- `spell_cast` contains the spell name and all observed pilot permanents at
-  the cast boundary, after costs have been paid. Each permanent has a game-local
-  ID, name, entry turn, age in turns, land/creature/token flags, tapped state
-  and commander flag. The spell itself has not resolved.
-- `permanent_entered` records the permanent and its entry turn. `cast_turn`
-  is populated when a matching spell is resolving. Lands, tokens and other
-  entries without a linked cast have a null cast turn.
-- The runner also retains the pilot's recorded card access and played turns.
-  Null access can mean no observed access. Preserve origin and turn when
-  interpreting natural draws and tutors.
+- `spell_cast` records the card name, pilot turn and the pilot's cumulative
+  spell number for the game. Count actual casts, including the commander and
+  recasts. Copies that are not cast do not increment the number.
+- `permanent_entered` records the selected permanent's name, game-local
+  instance ID, entry turn and event sequence. Link to its spell number when
+  the entry can be linked to a cast. Lands, tokens and other entries without
+  a cast have no linked spell number.
+- `permanent_left` records the instance ID, turn and event sequence whenever
+  a selected permanent leaves the battlefield. A returning permanent gets a
+  new instance ID or a distinct entry occurrence. Record the exit reason when
+  readily available.
 
-The current pilot models its own battlefield. Opponent permanents are outside
-this dataset. Direct board mutations that bypass the instrumented methods may
-miss entry events. A permanent's recorded entry turn is the engine's turn
-field. Verify coverage for blink, reanimation, copied permanents and unusual
-entry paths before interpreting those cases. A repeated ID is recorded once
-as an entry, so repeated entries of the same object require a future hook.
-The full cast snapshot still reflects the observed board.
+A cast is recorded even if the spell is countered. A permanent is considered
+present only after an observed entry and before its next observed exit.
+Casting a permanent spell alone does not establish battlefield presence.
+For a spell cast, reconstruct the selected permanents active immediately
+before that cast. Event order resolves multiple actions within the same turn.
+A missing or unobserved transition makes presence unknown, rather than absent.
+Validate coverage of sacrifices, destruction, exile, bounce and repeated entry.
 
-## Running
+## Example
 
-Planning is the default. From the repository root
-
-```sh
-python3 projects/aragorn/tests/run_package_context.py --bracket both --start 120000 --games 100
-python3 projects/aragorn/tests/run_package_context.py --bracket both --start 120000 --games 100 --execute --out /tmp/aragorn-package-01
-python3 tools/package_analysis.py /tmp/aragorn-package-01/games.jsonl.gz /tmp/aragorn-package-01/pairs.csv
-python3 tools/test_package_context.py
-```
-
-Choose a fresh seed range and output directory. The runner accepts 1–300 games
-per bracket and records model fingerprints, outcomes and technical limits.
-Use separate compatible batches for a larger collection. Game IDs must be
-unique within each bracket when combining records. Do not pool different model
-fingerprints. Technical limits and errors are excluded from the analysis.
+Bloom Tender is cast on turn 2 as the pilot's second spell. Record the cast
+with turn 2 and spell number 2, then record its entry with its instance ID.
+Intruder Alarm is cast on turn 10 as spell 20. If Bloom Tender has entered
+and no exit was recorded before that cast, it is present for that observation.
+If it left on turn 6, it is absent. If it was countered, it never entered.
+The same check applies when spell 20 is an instant or sorcery.
 
 ## Analysis
 
-For each ordered pair A and B, the tool uses the first cast of A in a game.
-It compares the win rate when B was already on the board with the win rate
-when B was absent at that cast. It reports both denominators and wins. Named
-tokens are retained in the raw data and excluded from the pair table. The
-same-turn and earlier-turn columns describe when B entered. Their win rates
-are reported separately. The reverse pair B then A is a separate observation.
+For each selected permanent B and spell A, compare game outcomes when B
+was present versus absent at A's first cast in the game. Show wins and game
+counts for both groups, bracket, cast turn and spell number. Analyse later
+casts separately if useful. The reverse order is a separate observation.
+Keep unknown presence separate. Retain the raw events for sequencing checks.
 
-The first cast avoids counting a game repeatedly for a given pair. A card
-with no observed co-presence has no pair row. A zero absent count has no absent
-win rate. Cards never cast cannot contribute to this conditional comparison.
-Inspect raw access data to study opportunities and uncast cards.
+This is a descriptive association. Cast timing, game length and board state
+can influence the groups. Check uncertainty and validate promising packages
+on held-out games. Individual ability contributions require additional hooks.
 
-Before ranking packages, stratify by cast turn, bracket and commander presence,
-show uncertainty and check support in both groups. Compare the four groups
-for a separate game-level played-pair interaction analysis. Validate discoveries
-on held-out games and account for searching many pairs. The supplied table is
-an exploratory summary. It cannot establish that B caused the win or enabled A.
-Actual mana, untap, draw and protection contributions need dedicated event hooks.
+## Implementation status
+
+The existing schema-1 recorder and runner use full snapshots and battlefield
+age. They are historical implementations and do not yet meet this compact
+event-log requirement. Update and validate them before using them for new
+Package Discovery runs. No new simulation is implied by this specification.
