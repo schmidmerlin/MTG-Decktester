@@ -1,0 +1,243 @@
+{
+  "bracket": "B4",
+  "games_per_version": 300,
+  "versions": [
+    {
+      "id": 0,
+      "removed": [
+        "Aura Shards"
+      ],
+      "added": [
+        "Jeska's Will"
+      ],
+      "target": null
+    },
+    {
+      "id": 1,
+      "removed": [
+        "Aura Shards",
+        "Welcoming Vampire"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker"
+      ],
+      "target": "Welcoming Vampire"
+    },
+    {
+      "id": 2,
+      "removed": [
+        "Aura Shards",
+        "Beast Whisperer"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker"
+      ],
+      "target": "Beast Whisperer"
+    },
+    {
+      "id": 3,
+      "removed": [
+        "Aura Shards",
+        "Heronblade Elite"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker"
+      ],
+      "target": "Heronblade Elite"
+    },
+    {
+      "id": 4,
+      "removed": [
+        "Aura Shards",
+        "Kutzil, Malamet Exemplar"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker"
+      ],
+      "target": "Kutzil, Malamet Exemplar"
+    },
+    {
+      "id": 5,
+      "removed": [
+        "Aura Shards",
+        "Kinnan, Bonder Prodigy"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker"
+      ],
+      "target": "Kinnan, Bonder Prodigy"
+    },
+    {
+      "id": 6,
+      "removed": [
+        "Aura Shards",
+        "Mass Appeal"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker"
+      ],
+      "target": "Mass Appeal"
+    }
+  ],
+  "results": [
+    {
+      "id": 0,
+      "outcomes": {
+        "loss": 232,
+        "win": 68
+      }
+    },
+    {
+      "id": 1,
+      "outcomes": {
+        "loss": 232,
+        "win": 68
+      },
+      "vs_reference": {
+        "n": 300,
+        "candidate_wins": 68,
+        "reference_wins": 68,
+        "candidate_only": 19,
+        "reference_only": 19,
+        "candidate_wr": 22.666666666666668,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": 0.0,
+        "lo": -4.034146338175518,
+        "hi": 4.034146338175518
+      }
+    },
+    {
+      "id": 2,
+      "outcomes": {
+        "win": 69,
+        "loss": 231
+      },
+      "vs_reference": {
+        "n": 300,
+        "candidate_wins": 69,
+        "reference_wins": 68,
+        "candidate_only": 36,
+        "reference_only": 35,
+        "candidate_wr": 23.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": 0.33333333333333337,
+        "lo": -5.180819882986549,
+        "hi": 5.847486549653216
+      }
+    },
+    {
+      "id": 3,
+      "outcomes": {
+        "win": 79,
+        "loss": 221
+      },
+      "vs_reference": {
+        "n": 300,
+        "candidate_wins": 79,
+        "reference_wins": 68,
+        "candidate_only": 43,
+        "reference_only": 32,
+        "candidate_wr": 26.333333333333332,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": 3.6666666666666665,
+        "lo": -1.985559881983428,
+        "hi": 9.318893215316763
+      }
+    },
+    {
+      "id": 4,
+      "outcomes": {
+        "win": 66,
+        "loss": 234
+      },
+      "vs_reference": {
+        "n": 300,
+        "candidate_wins": 66,
+        "reference_wins": 68,
+        "candidate_only": 35,
+        "reference_only": 37,
+        "candidate_wr": 22.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -0.6666666666666667,
+        "lo": -6.219132334341683,
+        "hi": 4.88579900100835
+      }
+    },
+    {
+      "id": 5,
+      "outcomes": {
+        "win": 63,
+        "loss": 237
+      },
+      "vs_reference": {
+        "n": 300,
+        "candidate_wins": 63,
+        "reference_wins": 68,
+        "candidate_only": 32,
+        "reference_only": 37,
+        "candidate_wr": 21.0,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": -1.6666666666666667,
+        "lo": -7.099444951849071,
+        "hi": 3.766111618515737
+      }
+    },
+    {
+      "id": 6,
+      "outcomes": {
+        "loss": 229,
+        "win": 71
+      },
+      "vs_reference": {
+        "n": 300,
+        "candidate_wins": 71,
+        "reference_wins": 68,
+        "candidate_only": 36,
+        "reference_only": 33,
+        "candidate_wr": 23.666666666666668,
+        "reference_wr": 22.666666666666668,
+        "delta_pp": 1.0,
+        "lo": -4.434880041935987,
+        "hi": 6.434880041935987
+      }
+    }
+  ],
+  "totals": {
+    "0": {
+      "loss": 232,
+      "win": 68
+    },
+    "1": {
+      "loss": 232,
+      "win": 68
+    },
+    "2": {
+      "win": 69,
+      "loss": 231
+    },
+    "3": {
+      "win": 79,
+      "loss": 221
+    },
+    "4": {
+      "win": 66,
+      "loss": 234
+    },
+    "5": {
+      "win": 63,
+      "loss": 237
+    },
+    "6": {
+      "loss": 229,
+      "win": 71
+    }
+  },
+  "run_sha256": "c2dc3827ca0b81105ffeaf5bb4ffb61de8b9ec16cf8f498030d5830229517aa9",
+  "method": "Reference-paired seeds; limits excluded per pair"
+}

@@ -1,0 +1,161 @@
+{
+  "bracket": "B4",
+  "games_per_version": 300,
+  "versions": [
+    {
+      "id": 0,
+      "removed": [
+        "Aura Shards",
+        "Heronblade Elite"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker"
+      ],
+      "step": null
+    },
+    {
+      "id": 1,
+      "removed": [
+        "Aura Shards",
+        "Heronblade Elite",
+        "Mass Appeal"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker",
+        "Éowyn, Shieldmaiden"
+      ],
+      "step": {
+        "out": "Mass Appeal",
+        "in_": "Éowyn, Shieldmaiden"
+      }
+    },
+    {
+      "id": 2,
+      "removed": [
+        "Aura Shards",
+        "Heronblade Elite",
+        "Mass Appeal",
+        "Welcoming Vampire"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker",
+        "Éowyn, Shieldmaiden",
+        "Finale of Devastation"
+      ],
+      "step": {
+        "out": "Welcoming Vampire",
+        "in_": "Finale of Devastation"
+      }
+    },
+    {
+      "id": 3,
+      "removed": [
+        "Aura Shards",
+        "Heronblade Elite",
+        "Mass Appeal",
+        "Welcoming Vampire",
+        "Kinnan, Bonder Prodigy"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker",
+        "Éowyn, Shieldmaiden",
+        "Finale of Devastation",
+        "Imperial Recruiter"
+      ],
+      "step": {
+        "out": "Kinnan, Bonder Prodigy",
+        "in_": "Imperial Recruiter"
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": 0,
+      "outcomes": {
+        "win": 79,
+        "loss": 221
+      }
+    },
+    {
+      "id": 1,
+      "outcomes": {
+        "win": 78,
+        "loss": 222
+      },
+      "adjacent": {
+        "n": 300,
+        "candidate_wins": 78,
+        "reference_wins": 79,
+        "candidate_only": 34,
+        "reference_only": 35,
+        "candidate_wr": 26.0,
+        "reference_wr": 26.333333333333332,
+        "delta_pp": -0.33333333333333337,
+        "lo": -5.76926394891117,
+        "hi": 5.102597282244503
+      }
+    },
+    {
+      "id": 2,
+      "outcomes": {
+        "loss": 237,
+        "win": 63
+      },
+      "adjacent": {
+        "n": 300,
+        "candidate_wins": 63,
+        "reference_wins": 78,
+        "candidate_only": 14,
+        "reference_only": 29,
+        "candidate_wr": 21.0,
+        "reference_wr": 26.0,
+        "delta_pp": -5.0,
+        "lo": -9.253762188183913,
+        "hi": -0.7462378118160875
+      }
+    },
+    {
+      "id": 3,
+      "outcomes": {
+        "win": 76,
+        "loss": 224
+      },
+      "adjacent": {
+        "n": 300,
+        "candidate_wins": 76,
+        "reference_wins": 63,
+        "candidate_only": 40,
+        "reference_only": 27,
+        "candidate_wr": 25.333333333333332,
+        "reference_wr": 21.0,
+        "delta_pp": 4.333333333333334,
+        "lo": -1.0007987696158542,
+        "hi": 9.667465436282521
+      }
+    }
+  ],
+  "totals": {
+    "0": {
+      "win": 79,
+      "loss": 221
+    },
+    "1": {
+      "win": 78,
+      "loss": 222
+    },
+    "2": {
+      "loss": 237,
+      "win": 63
+    },
+    "3": {
+      "win": 76,
+      "loss": 224
+    }
+  },
+  "run_sha256": "7a779cadf67472cdf5465b5e7882609ddcfbe24e778a5da9f40e4a58412b2996",
+  "method": "Adjacent paired seeds; limits excluded per pair"
+}

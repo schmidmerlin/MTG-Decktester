@@ -1,0 +1,708 @@
+version,card,category,in_deck,overall_n,overall_wr,drawn_n,drawn_wr,played_n,played_wr,t4_n,t4_wr
+0,"Adeline, Resplendent Cathar",Creature,True,300,22.67,58,43.1,30,63.33,26,30.77
+0,"Aragorn, the Uniter",Commander,True,300,22.67,0,,268,25.37,0,
+0,Arcane Denial,Interaction/Protection,True,300,22.67,62,33.87,49,22.45,40,25.0
+0,Arcane Signet,Mana/Ramp,True,300,22.67,65,27.69,55,25.45,36,13.89
+0,Archivist of Oghma,Creature,True,300,22.67,53,28.3,42,30.95,30,16.67
+0,Arid Mesa,Land,True,300,22.67,60,31.67,54,31.48,35,20.0
+0,Avacyn's Pilgrim,Mana/Ramp,True,300,22.67,59,27.12,57,29.82,40,17.5
+0,Beast Whisperer,Creature,True,300,22.67,40,40.0,46,39.13,25,40.0
+0,Beregond of the Guard,Creature,True,300,22.67,55,27.27,29,44.83,23,17.39
+0,Birds of Paradise,Mana/Ramp,True,300,22.67,59,33.9,65,36.92,33,24.24
+0,Bloodstained Mire,Land,True,300,22.67,68,35.29,64,35.94,42,33.33
+0,Bloom Tender,Mana/Ramp,True,300,22.67,57,40.35,57,40.35,32,34.38
+0,"Boromir, Warden of the Tower",Interaction/Protection,True,300,22.67,64,35.94,50,36.0,28,17.86
+0,"Boseiju, Who Endures",Land,True,300,22.67,49,32.65,40,27.5,24,12.5
+0,Bountiful Promenade,Land,True,300,22.67,66,22.73,60,25.0,41,21.95
+0,Breeding Pool,Land,True,300,22.67,55,23.64,51,23.53,40,20.0
+0,Captain Sisay,Creature,True,300,22.67,50,48.0,22,68.18,25,40.0
+0,"Chulane, Teller of Tales",Creature,True,300,22.67,57,40.35,36,55.56,36,25.0
+0,City of Brass,Land,True,300,22.67,68,36.76,55,30.91,39,30.77
+0,Command Tower,Land,True,300,22.67,64,28.12,61,26.23,38,15.79
+0,Containment Priest,Creature,True,300,22.67,57,36.84,49,36.73,30,20.0
+0,Delighted Halfling,Mana/Ramp,True,300,22.67,69,39.13,63,34.92,35,28.57
+0,"Dennick, Pious Apprentice",Creature,True,300,22.67,50,32.0,38,23.68,28,7.14
+0,Drannith Magistrate,Creature,True,300,22.67,62,29.03,51,27.45,38,15.79
+0,Eladamri's Call,Utility,True,300,22.67,63,33.33,53,33.96,29,17.24
+0,Elvish Mystic,Mana/Ramp,True,300,22.67,67,31.34,62,30.65,40,30.0
+0,Enduring Vitality,Mana/Ramp,True,300,22.67,58,29.31,66,31.82,36,19.44
+0,Erode,Interaction/Protection,True,300,22.67,59,30.51,37,16.22,33,9.09
+0,Esper Sentinel,Creature,True,300,22.67,59,33.9,84,35.71,33,24.24
+0,Exotic Orchard,Land,True,300,22.67,52,28.85,52,26.92,36,19.44
+0,Fierce Guardianship,Interaction/Protection,True,300,22.67,71,43.66,43,27.91,30,26.67
+0,Flare of Fortitude,Interaction/Protection,True,300,22.67,56,32.14,23,13.04,27,11.11
+0,Flawless Maneuver,Interaction/Protection,True,300,22.67,50,42.0,12,33.33,21,33.33
+0,Flooded Strand,Land,True,300,22.67,57,36.84,50,34.0,33,24.24
+0,Forest,Land,True,300,22.67,69,33.33,55,32.73,43,20.93
+0,Forth Eorlingas!,Utility,True,300,22.67,65,35.38,27,44.44,36,22.22
+0,Fyndhorn Elves,Mana/Ramp,True,300,22.67,66,36.36,63,38.1,43,20.93
+0,Gaea's Cradle,Land,True,300,22.67,56,33.93,55,36.36,33,24.24
+0,"Galadriel, Light of Valinor",Creature,True,300,22.67,61,31.15,46,39.13,38,26.32
+0,Gemstone Caverns,Land,True,300,22.67,44,31.82,28,25.0,19,36.84
+0,Grand Abolisher,Creature,True,300,22.67,62,32.26,44,43.18,35,20.0
+0,Green Sun's Zenith,Mana/Ramp,True,300,22.67,77,37.66,68,39.71,45,28.89
+0,"Greymond, Avacyn's Stalwart",Creature,True,300,22.67,55,34.55,49,46.94,21,23.81
+0,Hallowed Fountain,Land,True,300,22.67,63,23.81,54,20.37,41,19.51
+0,Henneth Annûn,Land,True,300,22.67,63,33.33,46,34.78,33,33.33
+0,Heronblade Elite,Mana/Ramp,True,300,22.67,46,36.96,67,31.34,30,16.67
+0,Horn of Gondor,Utility,True,300,22.67,54,38.89,33,39.39,27,29.63
+0,Hushwood Verge,Land,True,300,22.67,66,33.33,52,34.62,36,19.44
+0,Inga and Esika,Mana/Ramp,True,300,22.67,55,36.36,52,40.38,29,34.48
+0,Intruder Alarm,Utility,True,300,22.67,68,29.41,57,31.58,34,17.65
+0,Island,Land,True,300,22.67,46,36.96,38,39.47,28,25.0
+0,Jeska's Will,Utility,True,300,22.67,64,37.5,46,41.3,36,25.0
+0,"Jetmir, Nexus of Revels",Creature,True,300,22.67,57,36.84,62,61.29,30,26.67
+0,"Kinnan, Bonder Prodigy",Creature,True,300,22.67,50,30.0,48,31.25,30,23.33
+0,"Kutzil, Malamet Exemplar",Creature,True,300,22.67,62,33.87,52,40.38,42,23.81
+0,"Kyler, Sigardian Emissary",Creature,True,300,22.67,50,40.0,57,63.16,31,25.81
+0,"Lavinia, Azorius Renegade",Creature,True,300,22.67,65,32.31,46,34.78,37,13.51
+0,Llanowar Elves,Mana/Ramp,True,300,22.67,69,36.23,64,35.94,38,21.05
+0,Mana Confluence,Land,True,300,22.67,66,27.27,61,27.87,44,20.45
+0,Marsh Flats,Land,True,300,22.67,62,41.94,60,40.0,38,39.47
+0,Mass Appeal,Utility,True,300,22.67,60,38.33,24,50.0,33,27.27
+0,Mentor of the Meek,Creature,True,300,22.67,66,34.85,58,39.66,34,17.65
+0,Misty Rainforest,Land,True,300,22.67,57,33.33,54,33.33,39,20.51
+0,Mother of Runes,Interaction/Protection,True,300,22.67,56,44.64,48,47.92,28,32.14
+0,Mountain,Land,True,300,22.67,68,36.76,54,35.19,42,21.43
+0,Noble Hierarch,Mana/Ramp,True,300,22.67,52,34.62,52,36.54,31,32.26
+0,"Otawara, Soaring City",Land,True,300,22.67,53,32.08,46,28.26,33,21.21
+0,Overwhelming Stampede,Utility,True,300,22.67,62,37.1,40,57.5,35,22.86
+0,"Paladin Danse, Steel Maverick",Creature,True,300,22.67,65,32.31,37,45.95,39,25.64
+0,Path to Exile,Interaction/Protection,True,300,22.67,63,28.57,38,23.68,32,18.75
+0,Paths of the Dead,Land,True,300,22.67,51,23.53,48,18.75,27,11.11
+0,Plains,Land,True,300,22.67,59,37.29,46,34.78,36,25.0
+0,Plaza of Heroes,Land,True,300,22.67,61,40.98,47,40.43,28,28.57
+0,Professional Face-Breaker,Creature,True,300,22.67,74,35.14,48,47.92,41,24.39
+0,Ranger-Captain of Eos,Creature,True,300,22.67,64,32.81,51,39.22,43,32.56
+0,Recruiter of the Guard,Creature,True,300,22.67,61,39.34,49,42.86,35,28.57
+0,Rejuvenating Springs,Land,True,300,22.67,75,36.0,62,32.26,48,25.0
+0,Roaming Throne,Creature,True,300,22.67,58,34.48,30,40.0,30,23.33
+0,Sacred Foundry,Land,True,300,22.67,55,34.55,51,31.37,35,28.57
+0,"Samut, Hazoret's Champion",Creature,True,300,22.67,67,41.79,64,43.75,30,16.67
+0,Scalding Tarn,Land,True,300,22.67,71,35.21,67,34.33,46,26.09
+0,Sea of Clouds,Land,True,300,22.67,66,28.79,58,22.41,42,19.05
+0,"Selvala, Heart of the Wilds",Creature,True,300,22.67,62,33.87,48,41.67,31,22.58
+0,Sink into Stupor,Land,True,300,22.67,59,32.2,49,26.53,34,17.65
+0,Sol Ring,Mana/Ramp,True,300,22.67,66,33.33,66,33.33,42,19.05
+0,Spectator Seating,Land,True,300,22.67,73,34.25,65,29.23,38,28.95
+0,Spellseeker,Creature,False,0,,0,,0,,0,
+0,Stomping Ground,Land,True,300,22.67,43,27.91,36,25.0,25,16.0
+0,Swan Song,Interaction/Protection,True,300,22.67,53,39.62,32,34.38,29,37.93
+0,Swords to Plowshares,Interaction/Protection,True,300,22.67,60,30.0,44,13.64,34,17.65
+0,Temple Garden,Land,True,300,22.67,40,20.0,37,18.92,30,10.0
+0,"Thalia, Guardian of Thraben",Creature,True,300,22.67,59,25.42,48,22.92,31,6.45
+0,The One Ring,Utility,True,300,22.67,62,38.71,51,45.1,35,28.57
+0,The Queen of Dale,Creature,True,300,22.67,45,35.56,44,40.91,28,21.43
+0,"Torens, Fist of the Angels",Creature,True,300,22.67,57,29.82,51,31.37,30,20.0
+0,Voice of Victory,Creature,True,300,22.67,68,29.41,52,26.92,35,11.43
+0,Welcoming Vampire,Creature,True,300,22.67,55,29.09,28,39.29,29,20.69
+0,Windswept Heath,Land,True,300,22.67,58,29.31,53,26.42,38,18.42
+0,Witch Enchanter,Land,True,300,22.67,55,32.73,53,32.08,29,24.14
+0,Wooded Foothills,Land,True,300,22.67,62,30.65,59,28.81,43,25.58
+0,"Yavimaya, Cradle of Growth",Land,True,300,22.67,60,41.67,49,36.73,36,27.78
+1,"Adeline, Resplendent Cathar",Creature,True,300,22.67,61,40.98,32,59.38,29,31.03
+1,"Aragorn, the Uniter",Commander,True,300,22.67,0,,270,25.19,0,
+1,Arcane Denial,Interaction/Protection,True,300,22.67,63,34.92,45,22.22,37,16.22
+1,Arcane Signet,Mana/Ramp,True,300,22.67,65,35.38,56,37.5,37,21.62
+1,Archivist of Oghma,Creature,True,300,22.67,56,37.5,32,46.88,29,20.69
+1,Arid Mesa,Land,True,300,22.67,67,38.81,63,34.92,39,20.51
+1,Avacyn's Pilgrim,Mana/Ramp,True,300,22.67,65,35.38,63,36.51,43,18.6
+1,Beast Whisperer,Creature,True,300,22.67,54,37.04,58,39.66,28,32.14
+1,Beregond of the Guard,Creature,True,300,22.67,59,37.29,36,47.22,24,16.67
+1,Birds of Paradise,Mana/Ramp,True,300,22.67,59,38.98,65,40.0,29,31.03
+1,Bloodstained Mire,Land,True,300,22.67,67,41.79,61,39.34,39,38.46
+1,Bloom Tender,Mana/Ramp,True,300,22.67,68,33.82,63,31.75,30,23.33
+1,"Boromir, Warden of the Tower",Interaction/Protection,True,300,22.67,65,32.31,58,34.48,29,13.79
+1,"Boseiju, Who Endures",Land,True,300,22.67,61,36.07,49,30.61,35,17.14
+1,Bountiful Promenade,Land,True,300,22.67,65,32.31,61,32.79,38,23.68
+1,Breeding Pool,Land,True,300,22.67,60,31.67,55,34.55,41,31.71
+1,Captain Sisay,Creature,True,300,22.67,49,38.78,26,57.69,21,28.57
+1,"Chulane, Teller of Tales",Creature,True,300,22.67,52,42.31,32,56.25,30,23.33
+1,City of Brass,Land,True,300,22.67,56,42.86,48,37.5,33,33.33
+1,Command Tower,Land,True,300,22.67,63,33.33,55,29.09,34,14.71
+1,Containment Priest,Creature,True,300,22.67,58,39.66,49,38.78,30,20.0
+1,Delighted Halfling,Mana/Ramp,True,300,22.67,62,35.48,56,32.14,37,29.73
+1,"Dennick, Pious Apprentice",Creature,True,300,22.67,62,43.55,52,42.31,27,14.81
+1,Drannith Magistrate,Creature,True,300,22.67,70,37.14,57,36.84,41,19.51
+1,Eladamri's Call,Utility,True,300,22.67,59,37.29,53,39.62,28,25.0
+1,Elvish Mystic,Mana/Ramp,True,300,22.67,72,41.67,65,43.08,41,29.27
+1,Enduring Vitality,Mana/Ramp,True,300,22.67,61,37.7,64,37.5,36,22.22
+1,Erode,Interaction/Protection,True,300,22.67,63,38.1,39,30.77,35,17.14
+1,Esper Sentinel,Creature,True,300,22.67,66,39.39,91,39.56,34,32.35
+1,Exotic Orchard,Land,True,300,22.67,51,25.49,48,22.92,38,18.42
+1,Fierce Guardianship,Interaction/Protection,True,300,22.67,64,35.94,52,34.62,32,21.88
+1,Flare of Fortitude,Interaction/Protection,True,300,22.67,55,34.55,21,14.29,25,16.0
+1,Flawless Maneuver,Interaction/Protection,True,300,22.67,54,42.59,15,33.33,24,29.17
+1,Flooded Strand,Land,True,300,22.67,57,33.33,48,27.08,32,18.75
+1,Forest,Land,True,300,22.67,62,30.65,48,29.17,41,24.39
+1,Forth Eorlingas!,Utility,True,300,22.67,72,37.5,23,56.52,36,27.78
+1,Fyndhorn Elves,Mana/Ramp,True,300,22.67,72,43.06,67,41.79,43,25.58
+1,Gaea's Cradle,Land,True,300,22.67,55,38.18,47,40.43,32,28.12
+1,"Galadriel, Light of Valinor",Creature,True,300,22.67,62,45.16,45,57.78,36,30.56
+1,Gemstone Caverns,Land,True,300,22.67,50,40.0,30,40.0,20,30.0
+1,Grand Abolisher,Creature,True,300,22.67,58,32.76,41,29.27,35,11.43
+1,Green Sun's Zenith,Mana/Ramp,True,300,22.67,69,39.13,76,36.84,45,26.67
+1,"Greymond, Avacyn's Stalwart",Creature,True,300,22.67,55,36.36,50,50.0,22,27.27
+1,Hallowed Fountain,Land,True,300,22.67,58,25.86,50,26.0,34,20.59
+1,Henneth Annûn,Land,True,300,22.67,65,38.46,41,41.46,35,28.57
+1,Heronblade Elite,Mana/Ramp,True,300,22.67,52,36.54,66,34.85,29,20.69
+1,Horn of Gondor,Utility,True,300,22.67,58,44.83,32,56.25,27,37.04
+1,Hushwood Verge,Land,True,300,22.67,58,46.55,41,46.34,31,29.03
+1,Inga and Esika,Mana/Ramp,True,300,22.67,57,31.58,55,40.0,30,26.67
+1,Intruder Alarm,Utility,True,300,22.67,59,40.68,54,44.44,32,31.25
+1,Island,Land,True,300,22.67,52,40.38,42,38.1,25,28.0
+1,Jeska's Will,Utility,True,300,22.67,54,37.04,39,38.46,31,22.58
+1,"Jetmir, Nexus of Revels",Creature,True,300,22.67,64,34.38,75,52.0,31,16.13
+1,"Kinnan, Bonder Prodigy",Creature,True,300,22.67,56,37.5,52,36.54,33,24.24
+1,"Kutzil, Malamet Exemplar",Creature,True,300,22.67,63,31.75,62,38.71,39,17.95
+1,"Kyler, Sigardian Emissary",Creature,True,300,22.67,59,33.9,61,54.1,32,12.5
+1,"Lavinia, Azorius Renegade",Creature,True,300,22.67,73,42.47,49,44.9,38,23.68
+1,Llanowar Elves,Mana/Ramp,True,300,22.67,62,35.48,57,33.33,40,22.5
+1,Mana Confluence,Land,True,300,22.67,59,23.73,58,24.14,41,17.07
+1,Marsh Flats,Land,True,300,22.67,66,37.88,60,40.0,39,28.21
+1,Mass Appeal,Utility,True,300,22.67,64,34.38,26,50.0,33,21.21
+1,Mentor of the Meek,Creature,True,300,22.67,61,34.43,52,36.54,30,16.67
+1,Misty Rainforest,Land,True,300,22.67,62,29.03,57,28.07,37,16.22
+1,Mother of Runes,Interaction/Protection,True,300,22.67,64,42.19,54,42.59,25,24.0
+1,Mountain,Land,True,300,22.67,71,30.99,57,22.81,40,17.5
+1,Noble Hierarch,Mana/Ramp,True,300,22.67,50,40.0,50,46.0,34,32.35
+1,"Otawara, Soaring City",Land,True,300,22.67,54,33.33,46,28.26,36,25.0
+1,Overwhelming Stampede,Utility,True,300,22.67,62,38.71,34,55.88,31,25.81
+1,"Paladin Danse, Steel Maverick",Creature,True,300,22.67,69,36.23,34,47.06,42,23.81
+1,Path to Exile,Interaction/Protection,True,300,22.67,59,32.2,37,24.32,32,12.5
+1,Paths of the Dead,Land,True,300,22.67,54,27.78,47,21.28,26,7.69
+1,Plains,Land,True,300,22.67,61,39.34,48,35.42,40,25.0
+1,Plaza of Heroes,Land,True,300,22.67,62,46.77,50,44.0,29,31.03
+1,Professional Face-Breaker,Creature,True,300,22.67,72,38.89,43,55.81,38,26.32
+1,Ranger-Captain of Eos,Creature,True,300,22.67,70,34.29,57,42.11,44,27.27
+1,Recruiter of the Guard,Creature,True,300,22.67,60,33.33,48,41.67,33,15.15
+1,Rejuvenating Springs,Land,True,300,22.67,74,32.43,63,28.57,47,23.4
+1,Roaming Throne,Creature,True,300,22.67,55,41.82,31,58.06,26,30.77
+1,Sacred Foundry,Land,True,300,22.67,59,23.73,55,21.82,39,20.51
+1,"Samut, Hazoret's Champion",Creature,True,300,22.67,64,48.44,60,51.67,33,27.27
+1,Scalding Tarn,Land,True,300,22.67,67,28.36,62,24.19,46,23.91
+1,Sea of Clouds,Land,True,300,22.67,63,36.51,58,32.76,42,28.57
+1,"Selvala, Heart of the Wilds",Creature,True,300,22.67,60,36.67,43,44.19,32,31.25
+1,Sink into Stupor,Land,True,300,22.67,57,29.82,44,20.45,31,9.68
+1,Sol Ring,Mana/Ramp,True,300,22.67,78,37.18,75,37.33,46,23.91
+1,Spectator Seating,Land,True,300,22.67,61,32.79,56,30.36,38,28.95
+1,Spellseeker,Creature,True,300,22.67,60,30.0,31,32.26,34,8.82
+1,Stomping Ground,Land,True,300,22.67,51,39.22,42,38.1,30,26.67
+1,Swan Song,Interaction/Protection,True,300,22.67,50,46.0,32,31.25,27,33.33
+1,Swords to Plowshares,Interaction/Protection,True,300,22.67,62,27.42,44,15.91,35,11.43
+1,Temple Garden,Land,True,300,22.67,44,29.55,39,28.21,30,16.67
+1,"Thalia, Guardian of Thraben",Creature,True,300,22.67,54,35.19,39,35.9,29,13.79
+1,The One Ring,Utility,True,300,22.67,68,42.65,56,51.79,36,38.89
+1,The Queen of Dale,Creature,True,300,22.67,53,33.96,51,39.22,29,24.14
+1,"Torens, Fist of the Angels",Creature,True,300,22.67,60,31.67,55,34.55,29,27.59
+1,Voice of Victory,Creature,True,300,22.67,62,38.71,49,36.73,33,21.21
+1,Welcoming Vampire,Creature,False,0,,0,,0,,0,
+1,Windswept Heath,Land,True,300,22.67,64,26.56,59,27.12,35,14.29
+1,Witch Enchanter,Land,True,300,22.67,65,33.85,58,29.31,38,18.42
+1,Wooded Foothills,Land,True,300,22.67,57,31.58,50,30.0,32,15.62
+1,"Yavimaya, Cradle of Growth",Land,True,300,22.67,69,42.03,63,41.27,44,27.27
+2,"Adeline, Resplendent Cathar",Creature,True,300,23.0,49,44.9,31,64.52,28,42.86
+2,"Aragorn, the Uniter",Commander,True,300,23.0,0,,266,25.94,0,
+2,Arcane Denial,Interaction/Protection,True,300,23.0,58,34.48,36,22.22,33,24.24
+2,Arcane Signet,Mana/Ramp,True,300,23.0,71,30.99,62,29.03,45,20.0
+2,Archivist of Oghma,Creature,True,300,23.0,62,35.48,46,43.48,38,31.58
+2,Arid Mesa,Land,True,300,23.0,64,35.94,59,33.9,42,28.57
+2,Avacyn's Pilgrim,Mana/Ramp,True,300,23.0,68,38.24,64,39.06,48,29.17
+2,Beast Whisperer,Creature,False,0,,0,,0,,0,
+2,Beregond of the Guard,Creature,True,300,23.0,48,29.17,30,40.0,22,18.18
+2,Birds of Paradise,Mana/Ramp,True,300,23.0,51,37.25,63,38.1,33,30.3
+2,Bloodstained Mire,Land,True,300,23.0,53,30.19,49,26.53,36,19.44
+2,Bloom Tender,Mana/Ramp,True,300,23.0,68,36.76,67,37.31,42,23.81
+2,"Boromir, Warden of the Tower",Interaction/Protection,True,300,23.0,57,35.09,45,46.67,29,13.79
+2,"Boseiju, Who Endures",Land,True,300,23.0,59,35.59,48,35.42,39,25.64
+2,Bountiful Promenade,Land,True,300,23.0,56,32.14,46,23.91,31,19.35
+2,Breeding Pool,Land,True,300,23.0,58,24.14,55,23.64,46,19.57
+2,Captain Sisay,Creature,True,300,23.0,58,51.72,35,71.43,29,31.03
+2,"Chulane, Teller of Tales",Creature,True,300,23.0,44,38.64,36,52.78,25,28.0
+2,City of Brass,Land,True,300,23.0,54,33.33,50,28.0,33,21.21
+2,Command Tower,Land,True,300,23.0,62,30.65,59,28.81,40,25.0
+2,Containment Priest,Creature,True,300,23.0,53,33.96,41,39.02,30,26.67
+2,Delighted Halfling,Mana/Ramp,True,300,23.0,49,30.61,44,31.82,28,17.86
+2,"Dennick, Pious Apprentice",Creature,True,300,23.0,69,27.54,55,36.36,43,13.95
+2,Drannith Magistrate,Creature,True,300,23.0,51,35.29,42,40.48,32,40.62
+2,Eladamri's Call,Utility,True,300,23.0,58,37.93,50,38.0,35,25.71
+2,Elvish Mystic,Mana/Ramp,True,300,23.0,48,35.42,43,37.21,26,26.92
+2,Enduring Vitality,Mana/Ramp,True,300,23.0,53,30.19,65,35.38,37,35.14
+2,Erode,Interaction/Protection,True,300,23.0,66,33.33,46,21.74,39,20.51
+2,Esper Sentinel,Creature,True,300,23.0,60,38.33,78,41.03,38,31.58
+2,Exotic Orchard,Land,True,300,23.0,57,40.35,47,31.91,32,18.75
+2,Fierce Guardianship,Interaction/Protection,True,300,23.0,53,28.3,36,16.67,27,11.11
+2,Flare of Fortitude,Interaction/Protection,True,300,23.0,52,23.08,29,20.69,28,14.29
+2,Flawless Maneuver,Interaction/Protection,True,300,23.0,57,33.33,16,31.25,25,12.0
+2,Flooded Strand,Land,True,300,23.0,68,29.41,64,28.12,43,27.91
+2,Forest,Land,True,300,23.0,60,30.0,52,23.08,38,15.79
+2,Forth Eorlingas!,Utility,True,300,23.0,58,34.48,32,46.88,32,12.5
+2,Fyndhorn Elves,Mana/Ramp,True,300,23.0,66,28.79,60,26.67,44,15.91
+2,Gaea's Cradle,Land,True,300,23.0,58,31.03,55,36.36,38,23.68
+2,"Galadriel, Light of Valinor",Creature,True,300,23.0,48,41.67,28,50.0,23,17.39
+2,Gemstone Caverns,Land,True,300,23.0,45,40.0,34,44.12,27,33.33
+2,Grand Abolisher,Creature,True,300,23.0,52,38.46,39,43.59,26,15.38
+2,Green Sun's Zenith,Mana/Ramp,True,300,23.0,63,39.68,69,36.23,39,28.21
+2,"Greymond, Avacyn's Stalwart",Creature,True,300,23.0,62,37.1,55,56.36,27,22.22
+2,Hallowed Fountain,Land,True,300,23.0,44,25.0,37,24.32,30,26.67
+2,Henneth Annûn,Land,True,300,23.0,57,33.33,42,28.57,40,22.5
+2,Heronblade Elite,Mana/Ramp,True,300,23.0,38,42.11,77,28.57,26,34.62
+2,Horn of Gondor,Utility,True,300,23.0,48,35.42,27,55.56,24,20.83
+2,Hushwood Verge,Land,True,300,23.0,56,28.57,50,30.0,40,25.0
+2,Inga and Esika,Mana/Ramp,True,300,23.0,45,33.33,49,36.73,21,33.33
+2,Intruder Alarm,Utility,True,300,23.0,68,42.65,54,46.3,39,30.77
+2,Island,Land,True,300,23.0,65,27.69,50,28.0,37,21.62
+2,Jeska's Will,Utility,True,300,23.0,51,39.22,38,50.0,29,17.24
+2,"Jetmir, Nexus of Revels",Creature,True,300,23.0,50,42.0,60,55.0,21,23.81
+2,"Kinnan, Bonder Prodigy",Creature,True,300,23.0,67,37.31,59,38.98,39,23.08
+2,"Kutzil, Malamet Exemplar",Creature,True,300,23.0,57,40.35,48,52.08,32,31.25
+2,"Kyler, Sigardian Emissary",Creature,True,300,23.0,51,25.49,64,51.56,33,21.21
+2,"Lavinia, Azorius Renegade",Creature,True,300,23.0,57,21.05,44,27.27,33,15.15
+2,Llanowar Elves,Mana/Ramp,True,300,23.0,65,32.31,65,33.85,47,21.28
+2,Mana Confluence,Land,True,300,23.0,61,36.07,56,32.14,42,21.43
+2,Marsh Flats,Land,True,300,23.0,73,28.77,67,25.37,49,18.37
+2,Mass Appeal,Utility,True,300,23.0,61,39.34,31,58.06,35,37.14
+2,Mentor of the Meek,Creature,True,300,23.0,59,44.07,51,47.06,37,32.43
+2,Misty Rainforest,Land,True,300,23.0,62,27.42,61,26.23,40,22.5
+2,Mother of Runes,Interaction/Protection,True,300,23.0,47,40.43,41,39.02,27,29.63
+2,Mountain,Land,True,300,23.0,51,37.25,42,33.33,25,24.0
+2,Noble Hierarch,Mana/Ramp,True,300,23.0,66,25.76,63,25.4,49,20.41
+2,"Otawara, Soaring City",Land,True,300,23.0,55,30.91,43,30.23,34,20.59
+2,Overwhelming Stampede,Utility,True,300,23.0,50,42.0,33,54.55,30,30.0
+2,"Paladin Danse, Steel Maverick",Creature,True,300,23.0,48,41.67,33,42.42,27,29.63
+2,Path to Exile,Interaction/Protection,True,300,23.0,65,32.31,44,27.27,35,28.57
+2,Paths of the Dead,Land,True,300,23.0,51,31.37,50,30.0,33,24.24
+2,Plains,Land,True,300,23.0,55,23.64,50,20.0,40,15.0
+2,Plaza of Heroes,Land,True,300,23.0,51,43.14,40,40.0,33,36.36
+2,Professional Face-Breaker,Creature,True,300,23.0,44,34.09,30,50.0,27,29.63
+2,Ranger-Captain of Eos,Creature,True,300,23.0,57,42.11,44,43.18,35,40.0
+2,Recruiter of the Guard,Creature,True,300,23.0,62,33.87,50,36.0,36,25.0
+2,Rejuvenating Springs,Land,True,300,23.0,62,38.71,56,35.71,37,27.03
+2,Roaming Throne,Creature,True,300,23.0,58,24.14,36,36.11,29,17.24
+2,Sacred Foundry,Land,True,300,23.0,47,27.66,46,28.26,37,24.32
+2,"Samut, Hazoret's Champion",Creature,True,300,23.0,50,38.0,50,40.0,32,31.25
+2,Scalding Tarn,Land,True,300,23.0,61,21.31,57,17.54,39,12.82
+2,Sea of Clouds,Land,True,300,23.0,48,33.33,44,34.09,30,20.0
+2,"Selvala, Heart of the Wilds",Creature,True,300,23.0,61,36.07,47,38.3,37,32.43
+2,Sink into Stupor,Land,True,300,23.0,65,27.69,58,20.69,40,20.0
+2,Sol Ring,Mana/Ramp,True,300,23.0,60,40.0,58,41.38,34,26.47
+2,Spectator Seating,Land,True,300,23.0,55,32.73,51,33.33,41,19.51
+2,Spellseeker,Creature,True,300,23.0,54,31.48,28,39.29,35,17.14
+2,Stomping Ground,Land,True,300,23.0,53,28.3,48,25.0,34,23.53
+2,Swan Song,Interaction/Protection,True,300,23.0,45,31.11,25,28.0,26,23.08
+2,Swords to Plowshares,Interaction/Protection,True,300,23.0,38,39.47,28,32.14,21,19.05
+2,Temple Garden,Land,True,300,23.0,41,29.27,35,28.57,32,31.25
+2,"Thalia, Guardian of Thraben",Creature,True,300,23.0,60,18.33,48,20.83,39,10.26
+2,The One Ring,Utility,True,300,23.0,60,31.67,55,43.64,43,23.26
+2,The Queen of Dale,Creature,True,300,23.0,50,36.0,49,36.73,25,24.0
+2,"Torens, Fist of the Angels",Creature,True,300,23.0,56,33.93,50,38.0,31,25.81
+2,Voice of Victory,Creature,True,300,23.0,45,31.11,32,37.5,23,26.09
+2,Welcoming Vampire,Creature,True,300,23.0,58,27.59,30,36.67,32,18.75
+2,Windswept Heath,Land,True,300,23.0,58,24.14,56,23.21,41,21.95
+2,Witch Enchanter,Land,True,300,23.0,64,37.5,59,38.98,39,23.08
+2,Wooded Foothills,Land,True,300,23.0,51,43.14,47,38.3,29,27.59
+2,"Yavimaya, Cradle of Growth",Land,True,300,23.0,58,31.03,47,27.66,39,17.95
+3,"Adeline, Resplendent Cathar",Creature,True,300,26.33,62,40.32,24,58.33,36,36.11
+3,"Aragorn, the Uniter",Commander,True,300,26.33,0,,271,28.78,0,
+3,Arcane Denial,Interaction/Protection,True,300,26.33,64,40.62,39,30.77,33,21.21
+3,Arcane Signet,Mana/Ramp,True,300,26.33,75,34.67,69,37.68,48,25.0
+3,Archivist of Oghma,Creature,True,300,26.33,63,49.21,45,48.89,40,35.0
+3,Arid Mesa,Land,True,300,26.33,59,28.81,58,27.59,36,25.0
+3,Avacyn's Pilgrim,Mana/Ramp,True,300,26.33,66,36.36,62,38.71,41,29.27
+3,Beast Whisperer,Creature,True,300,26.33,49,32.65,45,33.33,27,22.22
+3,Beregond of the Guard,Creature,True,300,26.33,53,43.4,32,50.0,23,17.39
+3,Birds of Paradise,Mana/Ramp,True,300,26.33,57,35.09,68,30.88,35,31.43
+3,Bloodstained Mire,Land,True,300,26.33,65,35.38,60,35.0,35,28.57
+3,Bloom Tender,Mana/Ramp,True,300,26.33,59,33.9,52,30.77,31,29.03
+3,"Boromir, Warden of the Tower",Interaction/Protection,True,300,26.33,53,41.51,49,48.98,27,37.04
+3,"Boseiju, Who Endures",Land,True,300,26.33,53,37.74,45,37.78,33,30.3
+3,Bountiful Promenade,Land,True,300,26.33,62,37.1,53,37.74,40,32.5
+3,Breeding Pool,Land,True,300,26.33,54,35.19,50,36.0,41,36.59
+3,Captain Sisay,Creature,True,300,26.33,52,44.23,31,61.29,28,28.57
+3,"Chulane, Teller of Tales",Creature,True,300,26.33,48,39.58,36,55.56,23,39.13
+3,City of Brass,Land,True,300,26.33,66,30.3,61,31.15,41,24.39
+3,Command Tower,Land,True,300,26.33,62,32.26,60,33.33,40,22.5
+3,Containment Priest,Creature,True,300,26.33,65,50.77,48,52.08,31,32.26
+3,Delighted Halfling,Mana/Ramp,True,300,26.33,74,41.89,64,37.5,45,35.56
+3,"Dennick, Pious Apprentice",Creature,True,300,26.33,58,39.66,50,44.0,34,23.53
+3,Drannith Magistrate,Creature,True,300,26.33,62,46.77,52,53.85,38,47.37
+3,Eladamri's Call,Utility,True,300,26.33,58,53.45,51,54.9,27,25.93
+3,Elvish Mystic,Mana/Ramp,True,300,26.33,72,34.72,69,34.78,42,23.81
+3,Enduring Vitality,Mana/Ramp,True,300,26.33,56,26.79,61,32.79,35,8.57
+3,Erode,Interaction/Protection,True,300,26.33,61,39.34,37,32.43,32,25.0
+3,Esper Sentinel,Creature,True,300,26.33,49,44.9,88,36.36,29,37.93
+3,Exotic Orchard,Land,True,300,26.33,68,29.41,67,29.85,41,17.07
+3,Fierce Guardianship,Interaction/Protection,True,300,26.33,58,46.55,38,36.84,28,35.71
+3,Flare of Fortitude,Interaction/Protection,True,300,26.33,71,38.03,29,20.69,38,18.42
+3,Flawless Maneuver,Interaction/Protection,True,300,26.33,53,41.51,17,41.18,28,28.57
+3,Flooded Strand,Land,True,300,26.33,61,29.51,55,27.27,35,17.14
+3,Forest,Land,True,300,26.33,56,37.5,48,39.58,34,35.29
+3,Forth Eorlingas!,Utility,True,300,26.33,59,35.59,25,56.0,40,27.5
+3,Fyndhorn Elves,Mana/Ramp,True,300,26.33,60,43.33,59,44.07,38,31.58
+3,Gaea's Cradle,Land,True,300,26.33,49,40.82,47,40.43,27,29.63
+3,"Galadriel, Light of Valinor",Creature,True,300,26.33,54,48.15,38,60.53,27,29.63
+3,Gemstone Caverns,Land,True,300,26.33,54,33.33,30,36.67,31,19.35
+3,Grand Abolisher,Creature,True,300,26.33,62,30.65,46,39.13,29,31.03
+3,Green Sun's Zenith,Mana/Ramp,True,300,26.33,61,52.46,77,45.45,34,38.24
+3,"Greymond, Avacyn's Stalwart",Creature,True,300,26.33,54,46.3,46,63.04,25,28.0
+3,Hallowed Fountain,Land,True,300,26.33,63,34.92,59,33.9,42,30.95
+3,Henneth Annûn,Land,True,300,26.33,54,40.74,41,46.34,28,28.57
+3,Heronblade Elite,Mana/Ramp,False,0,,0,,0,,0,
+3,Horn of Gondor,Utility,True,300,26.33,52,42.31,31,45.16,23,21.74
+3,Hushwood Verge,Land,True,300,26.33,64,40.62,53,41.51,39,30.77
+3,Inga and Esika,Mana/Ramp,True,300,26.33,58,34.48,61,39.34,37,24.32
+3,Intruder Alarm,Utility,True,300,26.33,61,44.26,56,46.43,36,33.33
+3,Island,Land,True,300,26.33,57,29.82,55,27.27,37,21.62
+3,Jeska's Will,Utility,True,300,26.33,52,40.38,37,43.24,31,22.58
+3,"Jetmir, Nexus of Revels",Creature,True,300,26.33,49,36.73,65,55.38,24,25.0
+3,"Kinnan, Bonder Prodigy",Creature,True,300,26.33,67,43.28,64,42.19,38,31.58
+3,"Kutzil, Malamet Exemplar",Creature,True,300,26.33,48,43.75,42,59.52,27,33.33
+3,"Kyler, Sigardian Emissary",Creature,True,300,26.33,59,40.68,69,56.52,32,34.38
+3,"Lavinia, Azorius Renegade",Creature,True,300,26.33,56,37.5,46,41.3,27,14.81
+3,Llanowar Elves,Mana/Ramp,True,300,26.33,79,37.97,77,38.96,37,16.22
+3,Mana Confluence,Land,True,300,26.33,68,30.88,62,30.65,41,26.83
+3,Marsh Flats,Land,True,300,26.33,54,35.19,50,34.0,30,26.67
+3,Mass Appeal,Utility,True,300,26.33,61,36.07,30,33.33,35,22.86
+3,Mentor of the Meek,Creature,True,300,26.33,56,39.29,45,40.0,33,27.27
+3,Misty Rainforest,Land,True,300,26.33,67,37.31,61,34.43,45,28.89
+3,Mother of Runes,Interaction/Protection,True,300,26.33,58,43.1,45,37.78,27,29.63
+3,Mountain,Land,True,300,26.33,52,46.15,44,47.73,24,37.5
+3,Noble Hierarch,Mana/Ramp,True,300,26.33,64,35.94,65,36.92,42,26.19
+3,"Otawara, Soaring City",Land,True,300,26.33,59,37.29,51,39.22,34,32.35
+3,Overwhelming Stampede,Utility,True,300,26.33,58,46.55,36,66.67,32,28.12
+3,"Paladin Danse, Steel Maverick",Creature,True,300,26.33,52,40.38,21,33.33,28,25.0
+3,Path to Exile,Interaction/Protection,True,300,26.33,69,36.23,49,34.69,41,24.39
+3,Paths of the Dead,Land,True,300,26.33,68,33.82,61,34.43,42,23.81
+3,Plains,Land,True,300,26.33,54,33.33,47,36.17,33,27.27
+3,Plaza of Heroes,Land,True,300,26.33,65,46.15,52,48.08,35,28.57
+3,Professional Face-Breaker,Creature,True,300,26.33,49,32.65,29,41.38,30,23.33
+3,Ranger-Captain of Eos,Creature,True,300,26.33,57,26.32,45,26.67,37,21.62
+3,Recruiter of the Guard,Creature,True,300,26.33,65,35.38,50,38.0,48,25.0
+3,Rejuvenating Springs,Land,True,300,26.33,63,33.33,58,34.48,39,25.64
+3,Roaming Throne,Creature,True,300,26.33,58,36.21,31,38.71,26,15.38
+3,Sacred Foundry,Land,True,300,26.33,55,23.64,50,26.0,43,23.26
+3,"Samut, Hazoret's Champion",Creature,True,300,26.33,53,41.51,53,50.94,28,39.29
+3,Scalding Tarn,Land,True,300,26.33,62,29.03,56,26.79,40,15.0
+3,Sea of Clouds,Land,True,300,26.33,62,32.26,58,34.48,40,25.0
+3,"Selvala, Heart of the Wilds",Creature,True,300,26.33,58,50.0,50,44.0,34,35.29
+3,Sink into Stupor,Land,True,300,26.33,62,37.1,55,30.91,31,16.13
+3,Sol Ring,Mana/Ramp,True,300,26.33,61,32.79,62,32.26,38,28.95
+3,Spectator Seating,Land,True,300,26.33,62,38.71,51,35.29,36,19.44
+3,Spellseeker,Creature,True,300,26.33,60,31.67,30,36.67,34,23.53
+3,Stomping Ground,Land,True,300,26.33,58,24.14,56,25.0,47,23.4
+3,Swan Song,Interaction/Protection,True,300,26.33,56,32.14,36,22.22,31,19.35
+3,Swords to Plowshares,Interaction/Protection,True,300,26.33,52,42.31,36,36.11,27,22.22
+3,Temple Garden,Land,True,300,26.33,36,30.56,34,29.41,29,27.59
+3,"Thalia, Guardian of Thraben",Creature,True,300,26.33,55,30.91,46,28.26,29,13.79
+3,The One Ring,Utility,True,300,26.33,62,40.32,58,44.83,35,25.71
+3,The Queen of Dale,Creature,True,300,26.33,60,43.33,61,44.26,25,8.0
+3,"Torens, Fist of the Angels",Creature,True,300,26.33,65,40.0,57,43.86,36,30.56
+3,Voice of Victory,Creature,True,300,26.33,49,34.69,34,26.47,34,17.65
+3,Welcoming Vampire,Creature,True,300,26.33,68,41.18,27,44.44,31,25.81
+3,Windswept Heath,Land,True,300,26.33,71,35.21,67,34.33,47,27.66
+3,Witch Enchanter,Land,True,300,26.33,58,29.31,51,27.45,40,22.5
+3,Wooded Foothills,Land,True,300,26.33,59,40.68,56,39.29,34,29.41
+3,"Yavimaya, Cradle of Growth",Land,True,300,26.33,67,35.82,58,34.48,40,20.0
+4,"Adeline, Resplendent Cathar",Creature,True,300,22.0,59,28.81,29,55.17,32,25.0
+4,"Aragorn, the Uniter",Commander,True,300,22.0,0,,266,23.68,0,
+4,Arcane Denial,Interaction/Protection,True,300,22.0,55,40.0,37,35.14,30,26.67
+4,Arcane Signet,Mana/Ramp,True,300,22.0,71,33.8,61,34.43,42,21.43
+4,Archivist of Oghma,Creature,True,300,22.0,54,35.19,40,35.0,38,39.47
+4,Arid Mesa,Land,True,300,22.0,59,23.73,57,21.05,35,20.0
+4,Avacyn's Pilgrim,Mana/Ramp,True,300,22.0,69,30.43,64,32.81,43,25.58
+4,Beast Whisperer,Creature,True,300,22.0,42,30.95,39,35.9,27,18.52
+4,Beregond of the Guard,Creature,True,300,22.0,46,39.13,34,41.18,22,27.27
+4,Birds of Paradise,Mana/Ramp,True,300,22.0,58,32.76,61,31.15,32,15.62
+4,Bloodstained Mire,Land,True,300,22.0,66,34.85,61,32.79,37,24.32
+4,Bloom Tender,Mana/Ramp,True,300,22.0,55,32.73,53,35.85,36,22.22
+4,"Boromir, Warden of the Tower",Interaction/Protection,True,300,22.0,54,46.3,45,48.89,29,24.14
+4,"Boseiju, Who Endures",Land,True,300,22.0,52,36.54,41,34.15,33,36.36
+4,Bountiful Promenade,Land,True,300,22.0,54,29.63,49,28.57,39,25.64
+4,Breeding Pool,Land,True,300,22.0,59,23.73,51,21.57,40,17.5
+4,Captain Sisay,Creature,True,300,22.0,57,47.37,37,64.86,30,23.33
+4,"Chulane, Teller of Tales",Creature,True,300,22.0,42,40.48,29,51.72,20,40.0
+4,City of Brass,Land,True,300,22.0,70,32.86,62,30.65,44,27.27
+4,Command Tower,Land,True,300,22.0,68,32.35,61,29.51,40,20.0
+4,Containment Priest,Creature,True,300,22.0,58,41.38,42,40.48,35,28.57
+4,Delighted Halfling,Mana/Ramp,True,300,22.0,73,34.25,66,27.27,44,22.73
+4,"Dennick, Pious Apprentice",Creature,True,300,22.0,56,33.93,46,28.26,32,21.88
+4,Drannith Magistrate,Creature,True,300,22.0,63,41.27,48,45.83,38,39.47
+4,Eladamri's Call,Utility,True,300,22.0,53,43.4,50,48.0,28,21.43
+4,Elvish Mystic,Mana/Ramp,True,300,22.0,65,24.62,63,25.4,40,12.5
+4,Enduring Vitality,Mana/Ramp,True,300,22.0,54,25.93,60,28.33,36,11.11
+4,Erode,Interaction/Protection,True,300,22.0,52,30.77,34,20.59,33,12.12
+4,Esper Sentinel,Creature,True,300,22.0,56,37.5,72,34.72,31,22.58
+4,Exotic Orchard,Land,True,300,22.0,65,27.69,59,23.73,41,7.32
+4,Fierce Guardianship,Interaction/Protection,True,300,22.0,50,40.0,35,31.43,27,25.93
+4,Flare of Fortitude,Interaction/Protection,True,300,22.0,66,30.3,30,16.67,36,11.11
+4,Flawless Maneuver,Interaction/Protection,True,300,22.0,44,34.09,9,33.33,21,23.81
+4,Flooded Strand,Land,True,300,22.0,68,23.53,61,19.67,38,15.79
+4,Forest,Land,True,300,22.0,56,32.14,47,27.66,36,27.78
+4,Forth Eorlingas!,Utility,True,300,22.0,58,32.76,27,55.56,36,30.56
+4,Fyndhorn Elves,Mana/Ramp,True,300,22.0,54,38.89,54,40.74,37,21.62
+4,Gaea's Cradle,Land,True,300,22.0,52,42.31,49,42.86,29,34.48
+4,"Galadriel, Light of Valinor",Creature,True,300,22.0,52,42.31,36,55.56,23,26.09
+4,Gemstone Caverns,Land,True,300,22.0,53,30.19,31,35.48,30,23.33
+4,Grand Abolisher,Creature,True,300,22.0,63,30.16,47,34.04,32,15.62
+4,Green Sun's Zenith,Mana/Ramp,True,300,22.0,64,31.25,77,32.47,37,27.03
+4,"Greymond, Avacyn's Stalwart",Creature,True,300,22.0,56,42.86,43,67.44,27,18.52
+4,Hallowed Fountain,Land,True,300,22.0,53,28.3,51,29.41,37,18.92
+4,Henneth Annûn,Land,True,300,22.0,48,33.33,26,26.92,28,25.0
+4,Heronblade Elite,Mana/Ramp,True,300,22.0,47,29.79,71,29.58,24,16.67
+4,Horn of Gondor,Utility,True,300,22.0,51,47.06,27,51.85,26,34.62
+4,Hushwood Verge,Land,True,300,22.0,68,30.88,61,29.51,39,17.95
+4,Inga and Esika,Mana/Ramp,True,300,22.0,53,30.19,53,35.85,35,25.71
+4,Intruder Alarm,Utility,True,300,22.0,61,31.15,48,33.33,35,17.14
+4,Island,Land,True,300,22.0,51,37.25,42,35.71,33,27.27
+4,Jeska's Will,Utility,True,300,22.0,46,36.96,37,32.43,30,20.0
+4,"Jetmir, Nexus of Revels",Creature,True,300,22.0,55,27.27,69,50.72,33,9.09
+4,"Kinnan, Bonder Prodigy",Creature,True,300,22.0,40,42.5,38,42.11,23,39.13
+4,"Kutzil, Malamet Exemplar",Creature,False,0,,0,,0,,0,
+4,"Kyler, Sigardian Emissary",Creature,True,300,22.0,56,30.36,66,54.55,26,19.23
+4,"Lavinia, Azorius Renegade",Creature,True,300,22.0,60,35.0,49,32.65,31,9.68
+4,Llanowar Elves,Mana/Ramp,True,300,22.0,71,35.21,63,34.92,36,16.67
+4,Mana Confluence,Land,True,300,22.0,69,33.33,62,35.48,40,32.5
+4,Marsh Flats,Land,True,300,22.0,54,27.78,50,26.0,37,27.03
+4,Mass Appeal,Utility,True,300,22.0,62,30.65,31,38.71,33,24.24
+4,Mentor of the Meek,Creature,True,300,22.0,58,37.93,48,37.5,34,17.65
+4,Misty Rainforest,Land,True,300,22.0,69,27.54,62,22.58,47,23.4
+4,Mother of Runes,Interaction/Protection,True,300,22.0,56,30.36,48,25.0,31,12.9
+4,Mountain,Land,True,300,22.0,46,21.74,37,21.62,24,16.67
+4,Noble Hierarch,Mana/Ramp,True,300,22.0,60,33.33,60,33.33,45,22.22
+4,"Otawara, Soaring City",Land,True,300,22.0,60,36.67,46,28.26,34,23.53
+4,Overwhelming Stampede,Utility,True,300,22.0,50,36.0,36,47.22,27,22.22
+4,"Paladin Danse, Steel Maverick",Creature,True,300,22.0,53,43.4,32,40.62,27,33.33
+4,Path to Exile,Interaction/Protection,True,300,22.0,64,29.69,42,16.67,39,17.95
+4,Paths of the Dead,Land,True,300,22.0,63,33.33,57,29.82,40,27.5
+4,Plains,Land,True,300,22.0,56,30.36,47,31.91,33,21.21
+4,Plaza of Heroes,Land,True,300,22.0,56,37.5,48,37.5,33,24.24
+4,Professional Face-Breaker,Creature,True,300,22.0,53,35.85,35,42.86,32,28.12
+4,Ranger-Captain of Eos,Creature,True,300,22.0,56,28.57,37,37.84,37,18.92
+4,Recruiter of the Guard,Creature,True,300,22.0,65,35.38,52,40.38,46,23.91
+4,Rejuvenating Springs,Land,True,300,22.0,63,34.92,54,35.19,38,31.58
+4,Roaming Throne,Creature,True,300,22.0,54,31.48,28,32.14,25,16.0
+4,Sacred Foundry,Land,True,300,22.0,61,19.67,55,18.18,42,14.29
+4,"Samut, Hazoret's Champion",Creature,True,300,22.0,52,40.38,50,46.0,25,32.0
+4,Scalding Tarn,Land,True,300,22.0,58,27.59,52,25.0,40,20.0
+4,Sea of Clouds,Land,True,300,22.0,58,24.14,49,20.41,38,13.16
+4,"Selvala, Heart of the Wilds",Creature,True,300,22.0,49,46.94,43,44.19,30,33.33
+4,Sink into Stupor,Land,True,300,22.0,59,23.73,56,23.21,38,21.05
+4,Sol Ring,Mana/Ramp,True,300,22.0,66,36.36,68,38.24,39,30.77
+4,Spectator Seating,Land,True,300,22.0,55,27.27,49,22.45,38,13.16
+4,Spellseeker,Creature,True,300,22.0,64,31.25,31,38.71,37,21.62
+4,Stomping Ground,Land,True,300,22.0,59,23.73,55,21.82,39,17.95
+4,Swan Song,Interaction/Protection,True,300,22.0,55,38.18,36,25.0,32,21.88
+4,Swords to Plowshares,Interaction/Protection,True,300,22.0,52,36.54,36,33.33,28,32.14
+4,Temple Garden,Land,True,300,22.0,43,20.93,40,22.5,34,26.47
+4,"Thalia, Guardian of Thraben",Creature,True,300,22.0,58,32.76,48,31.25,32,12.5
+4,The One Ring,Utility,True,300,22.0,55,27.27,52,36.54,36,13.89
+4,The Queen of Dale,Creature,True,300,22.0,61,42.62,59,42.37,33,21.21
+4,"Torens, Fist of the Angels",Creature,True,300,22.0,58,36.21,55,43.64,31,29.03
+4,Voice of Victory,Creature,True,300,22.0,53,43.4,41,43.9,33,30.3
+4,Welcoming Vampire,Creature,True,300,22.0,64,37.5,30,40.0,32,18.75
+4,Windswept Heath,Land,True,300,22.0,63,19.05,62,17.74,45,17.78
+4,Witch Enchanter,Land,True,300,22.0,62,32.26,59,33.9,39,25.64
+4,Wooded Foothills,Land,True,300,22.0,55,36.36,51,35.29,32,18.75
+4,"Yavimaya, Cradle of Growth",Land,True,300,22.0,63,22.22,53,22.64,43,18.6
+5,"Adeline, Resplendent Cathar",Creature,True,300,21.0,57,26.32,27,48.15,33,24.24
+5,"Aragorn, the Uniter",Commander,True,300,21.0,0,,265,22.64,0,
+5,Arcane Denial,Interaction/Protection,True,300,21.0,55,34.55,38,28.95,30,23.33
+5,Arcane Signet,Mana/Ramp,True,300,21.0,70,32.86,59,32.2,43,23.26
+5,Archivist of Oghma,Creature,True,300,21.0,56,33.93,40,32.5,39,35.9
+5,Arid Mesa,Land,True,300,21.0,60,21.67,56,17.86,34,17.65
+5,Avacyn's Pilgrim,Mana/Ramp,True,300,21.0,66,27.27,62,30.65,43,25.58
+5,Beast Whisperer,Creature,True,300,21.0,43,32.56,40,35.0,27,18.52
+5,Beregond of the Guard,Creature,True,300,21.0,44,36.36,30,36.67,22,27.27
+5,Birds of Paradise,Mana/Ramp,True,300,21.0,61,31.15,64,29.69,34,11.76
+5,Bloodstained Mire,Land,True,300,21.0,64,32.81,59,30.51,38,26.32
+5,Bloom Tender,Mana/Ramp,True,300,21.0,54,31.48,52,34.62,35,20.0
+5,"Boromir, Warden of the Tower",Interaction/Protection,True,300,21.0,51,45.1,42,45.24,29,24.14
+5,"Boseiju, Who Endures",Land,True,300,21.0,52,38.46,42,35.71,34,38.24
+5,Bountiful Promenade,Land,True,300,21.0,55,32.73,49,28.57,39,25.64
+5,Breeding Pool,Land,True,300,21.0,58,24.14,51,21.57,38,15.79
+5,Captain Sisay,Creature,True,300,21.0,55,43.64,35,60.0,29,20.69
+5,"Chulane, Teller of Tales",Creature,True,300,21.0,45,37.78,30,50.0,20,40.0
+5,City of Brass,Land,True,300,21.0,67,29.85,61,27.87,44,27.27
+5,Command Tower,Land,True,300,21.0,65,26.15,61,26.23,40,17.5
+5,Containment Priest,Creature,True,300,21.0,58,36.21,40,35.0,35,22.86
+5,Delighted Halfling,Mana/Ramp,True,300,21.0,70,31.43,65,26.15,45,22.22
+5,"Dennick, Pious Apprentice",Creature,True,300,21.0,56,33.93,44,27.27,33,21.21
+5,Drannith Magistrate,Creature,True,300,21.0,60,36.67,45,42.22,38,36.84
+5,Eladamri's Call,Utility,True,300,21.0,55,41.82,50,46.0,28,17.86
+5,Elvish Mystic,Mana/Ramp,True,300,21.0,68,20.59,64,21.88,43,11.63
+5,Enduring Vitality,Mana/Ramp,True,300,21.0,51,19.61,56,23.21,34,8.82
+5,Erode,Interaction/Protection,True,300,21.0,49,26.53,34,20.59,33,12.12
+5,Esper Sentinel,Creature,True,300,21.0,55,34.55,70,32.86,32,21.88
+5,Exotic Orchard,Land,True,300,21.0,65,26.15,57,21.05,41,7.32
+5,Fierce Guardianship,Interaction/Protection,True,300,21.0,46,36.96,34,32.35,25,24.0
+5,Flare of Fortitude,Interaction/Protection,True,300,21.0,65,26.15,28,10.71,36,11.11
+5,Flawless Maneuver,Interaction/Protection,True,300,21.0,40,25.0,9,22.22,21,19.05
+5,Flooded Strand,Land,True,300,21.0,69,24.64,60,20.0,38,15.79
+5,Forest,Land,True,300,21.0,56,32.14,49,30.61,35,28.57
+5,Forth Eorlingas!,Utility,True,300,21.0,61,31.15,23,47.83,38,23.68
+5,Fyndhorn Elves,Mana/Ramp,True,300,21.0,55,38.18,55,40.0,37,21.62
+5,Gaea's Cradle,Land,True,300,21.0,52,40.38,50,44.0,28,32.14
+5,"Galadriel, Light of Valinor",Creature,True,300,21.0,47,38.3,31,48.39,24,25.0
+5,Gemstone Caverns,Land,True,300,21.0,52,32.69,29,37.93,30,23.33
+5,Grand Abolisher,Creature,True,300,21.0,59,27.12,45,31.11,32,18.75
+5,Green Sun's Zenith,Mana/Ramp,True,300,21.0,64,28.12,74,29.73,37,21.62
+5,"Greymond, Avacyn's Stalwart",Creature,True,300,21.0,61,40.98,44,63.64,28,17.86
+5,Hallowed Fountain,Land,True,300,21.0,54,25.93,51,27.45,38,18.42
+5,Henneth Annûn,Land,True,300,21.0,49,34.69,29,34.48,28,25.0
+5,Heronblade Elite,Mana/Ramp,True,300,21.0,47,29.79,71,28.17,24,16.67
+5,Horn of Gondor,Utility,True,300,21.0,51,45.1,26,50.0,26,38.46
+5,Hushwood Verge,Land,True,300,21.0,70,30.0,62,27.42,39,17.95
+5,Inga and Esika,Mana/Ramp,True,300,21.0,54,27.78,53,33.96,35,22.86
+5,Intruder Alarm,Utility,True,300,21.0,60,26.67,44,27.27,37,18.92
+5,Island,Land,True,300,21.0,52,38.46,43,34.88,32,28.12
+5,Jeska's Will,Utility,True,300,21.0,47,36.17,36,30.56,30,16.67
+5,"Jetmir, Nexus of Revels",Creature,True,300,21.0,52,23.08,67,49.25,33,9.09
+5,"Kinnan, Bonder Prodigy",Creature,False,0,,0,,0,,0,
+5,"Kutzil, Malamet Exemplar",Creature,True,300,21.0,38,36.84,32,53.12,21,28.57
+5,"Kyler, Sigardian Emissary",Creature,True,300,21.0,57,31.58,66,56.06,26,19.23
+5,"Lavinia, Azorius Renegade",Creature,True,300,21.0,59,32.2,47,31.91,30,10.0
+5,Llanowar Elves,Mana/Ramp,True,300,21.0,70,32.86,64,32.81,36,16.67
+5,Mana Confluence,Land,True,300,21.0,67,28.36,61,29.51,41,26.83
+5,Marsh Flats,Land,True,300,21.0,50,28.0,47,25.53,34,23.53
+5,Mass Appeal,Utility,True,300,21.0,60,30.0,29,34.48,33,27.27
+5,Mentor of the Meek,Creature,True,300,21.0,60,36.67,49,36.73,33,15.15
+5,Misty Rainforest,Land,True,300,21.0,65,23.08,61,21.31,47,23.4
+5,Mother of Runes,Interaction/Protection,True,300,21.0,56,30.36,49,28.57,31,16.13
+5,Mountain,Land,True,300,21.0,45,17.78,34,14.71,24,8.33
+5,Noble Hierarch,Mana/Ramp,True,300,21.0,56,26.79,56,28.57,45,20.0
+5,"Otawara, Soaring City",Land,True,300,21.0,58,36.21,47,31.91,33,24.24
+5,Overwhelming Stampede,Utility,True,300,21.0,50,36.0,36,44.44,27,25.93
+5,"Paladin Danse, Steel Maverick",Creature,True,300,21.0,48,35.42,28,32.14,27,25.93
+5,Path to Exile,Interaction/Protection,True,300,21.0,67,28.36,43,16.28,40,17.5
+5,Paths of the Dead,Land,True,300,21.0,63,30.16,57,29.82,40,25.0
+5,Plains,Land,True,300,21.0,58,29.31,49,30.61,34,17.65
+5,Plaza of Heroes,Land,True,300,21.0,54,35.19,47,36.17,34,23.53
+5,Professional Face-Breaker,Creature,True,300,21.0,55,34.55,33,39.39,32,28.12
+5,Ranger-Captain of Eos,Creature,True,300,21.0,54,25.93,36,36.11,37,18.92
+5,Recruiter of the Guard,Creature,True,300,21.0,63,33.33,50,38.0,46,23.91
+5,Rejuvenating Springs,Land,True,300,21.0,64,31.25,55,32.73,39,28.21
+5,Roaming Throne,Creature,True,300,21.0,53,28.3,25,32.0,25,16.0
+5,Sacred Foundry,Land,True,300,21.0,59,20.34,54,18.52,41,14.63
+5,"Samut, Hazoret's Champion",Creature,True,300,21.0,55,41.82,51,45.1,25,32.0
+5,Scalding Tarn,Land,True,300,21.0,54,25.93,49,22.45,40,20.0
+5,Sea of Clouds,Land,True,300,21.0,59,25.42,52,23.08,38,13.16
+5,"Selvala, Heart of the Wilds",Creature,True,300,21.0,48,43.75,42,40.48,30,30.0
+5,Sink into Stupor,Land,True,300,21.0,62,24.19,58,22.41,38,18.42
+5,Sol Ring,Mana/Ramp,True,300,21.0,63,33.33,64,34.38,39,25.64
+5,Spectator Seating,Land,True,300,21.0,54,25.93,50,24.0,38,13.16
+5,Spellseeker,Creature,True,300,21.0,61,29.51,32,43.75,37,24.32
+5,Stomping Ground,Land,True,300,21.0,58,22.41,56,21.43,40,17.5
+5,Swan Song,Interaction/Protection,True,300,21.0,53,35.85,38,26.32,32,25.0
+5,Swords to Plowshares,Interaction/Protection,True,300,21.0,50,34.0,36,30.56,28,32.14
+5,Temple Garden,Land,True,300,21.0,42,21.43,39,23.08,33,27.27
+5,"Thalia, Guardian of Thraben",Creature,True,300,21.0,56,30.36,44,29.55,32,15.62
+5,The One Ring,Utility,True,300,21.0,52,21.15,51,29.41,35,11.43
+5,The Queen of Dale,Creature,True,300,21.0,62,43.55,57,38.6,32,15.62
+5,"Torens, Fist of the Angels",Creature,True,300,21.0,58,34.48,54,42.59,31,25.81
+5,Voice of Victory,Creature,True,300,21.0,53,43.4,38,42.11,33,27.27
+5,Welcoming Vampire,Creature,True,300,21.0,63,31.75,29,34.48,33,15.15
+5,Windswept Heath,Land,True,300,21.0,66,24.24,62,19.35,44,20.45
+5,Witch Enchanter,Land,True,300,21.0,63,31.75,59,33.9,39,25.64
+5,Wooded Foothills,Land,True,300,21.0,55,30.91,51,31.37,33,15.15
+5,"Yavimaya, Cradle of Growth",Land,True,300,21.0,63,22.22,54,22.22,43,18.6
+6,"Adeline, Resplendent Cathar",Creature,True,300,23.67,57,36.84,26,57.69,33,27.27
+6,"Aragorn, the Uniter",Commander,True,300,23.67,0,,269,25.28,0,
+6,Arcane Denial,Interaction/Protection,True,300,23.67,63,36.51,42,26.19,34,20.59
+6,Arcane Signet,Mana/Ramp,True,300,23.67,64,32.81,59,32.2,41,17.07
+6,Archivist of Oghma,Creature,True,300,23.67,60,31.67,44,27.27,42,30.95
+6,Arid Mesa,Land,True,300,23.67,58,36.21,56,33.93,31,29.03
+6,Avacyn's Pilgrim,Mana/Ramp,True,300,23.67,70,37.14,66,36.36,44,34.09
+6,Beast Whisperer,Creature,True,300,23.67,47,38.3,47,36.17,28,25.0
+6,Beregond of the Guard,Creature,True,300,23.67,49,28.57,32,37.5,21,14.29
+6,Birds of Paradise,Mana/Ramp,True,300,23.67,60,31.67,66,33.33,34,20.59
+6,Bloodstained Mire,Land,True,300,23.67,65,38.46,62,37.1,44,40.91
+6,Bloom Tender,Mana/Ramp,True,300,23.67,53,37.74,50,34.0,31,25.81
+6,"Boromir, Warden of the Tower",Interaction/Protection,True,300,23.67,54,38.89,44,45.45,28,21.43
+6,"Boseiju, Who Endures",Land,True,300,23.67,47,31.91,38,28.95,33,27.27
+6,Bountiful Promenade,Land,True,300,23.67,49,24.49,45,22.22,41,17.07
+6,Breeding Pool,Land,True,300,23.67,54,27.78,48,27.08,36,25.0
+6,Captain Sisay,Creature,True,300,23.67,47,55.32,28,71.43,30,36.67
+6,"Chulane, Teller of Tales",Creature,True,300,23.67,50,36.0,33,57.58,23,21.74
+6,City of Brass,Land,True,300,23.67,62,32.26,57,31.58,41,26.83
+6,Command Tower,Land,True,300,23.67,57,36.84,52,34.62,37,21.62
+6,Containment Priest,Creature,True,300,23.67,60,36.67,47,46.81,38,31.58
+6,Delighted Halfling,Mana/Ramp,True,300,23.67,58,32.76,55,30.91,37,37.84
+6,"Dennick, Pious Apprentice",Creature,True,300,23.67,46,30.43,37,40.54,26,23.08
+6,Drannith Magistrate,Creature,True,300,23.67,66,39.39,51,43.14,44,38.64
+6,Eladamri's Call,Utility,True,300,23.67,45,37.78,43,39.53,25,12.0
+6,Elvish Mystic,Mana/Ramp,True,300,23.67,65,27.69,65,30.77,46,28.26
+6,Enduring Vitality,Mana/Ramp,True,300,23.67,58,32.76,61,32.79,37,13.51
+6,Erode,Interaction/Protection,True,300,23.67,53,35.85,34,26.47,34,20.59
+6,Esper Sentinel,Creature,True,300,23.67,55,43.64,68,33.82,29,31.03
+6,Exotic Orchard,Land,True,300,23.67,60,26.67,56,25.0,39,15.38
+6,Fierce Guardianship,Interaction/Protection,True,300,23.67,50,30.0,38,23.68,30,20.0
+6,Flare of Fortitude,Interaction/Protection,True,300,23.67,54,27.78,29,17.24,32,9.38
+6,Flawless Maneuver,Interaction/Protection,True,300,23.67,47,27.66,6,16.67,23,17.39
+6,Flooded Strand,Land,True,300,23.67,69,21.74,65,21.54,38,15.79
+6,Forest,Land,True,300,23.67,50,34.0,44,34.09,39,35.9
+6,Forth Eorlingas!,Utility,True,300,23.67,60,26.67,20,40.0,38,15.79
+6,Fyndhorn Elves,Mana/Ramp,True,300,23.67,57,42.11,56,42.86,39,28.21
+6,Gaea's Cradle,Land,True,300,23.67,52,42.31,53,47.17,25,36.0
+6,"Galadriel, Light of Valinor",Creature,True,300,23.67,46,41.3,29,55.17,22,31.82
+6,Gemstone Caverns,Land,True,300,23.67,52,19.23,32,25.0,27,14.81
+6,Grand Abolisher,Creature,True,300,23.67,56,39.29,45,35.56,34,23.53
+6,Green Sun's Zenith,Mana/Ramp,True,300,23.67,65,24.62,75,25.33,36,11.11
+6,"Greymond, Avacyn's Stalwart",Creature,True,300,23.67,49,38.78,36,61.11,26,15.38
+6,Hallowed Fountain,Land,True,300,23.67,59,28.81,55,27.27,35,22.86
+6,Henneth Annûn,Land,True,300,23.67,49,38.78,32,37.5,29,34.48
+6,Heronblade Elite,Mana/Ramp,True,300,23.67,48,35.42,70,31.43,24,20.83
+6,Horn of Gondor,Utility,True,300,23.67,53,35.85,28,39.29,27,37.04
+6,Hushwood Verge,Land,True,300,23.67,54,29.63,46,28.26,37,18.92
+6,Inga and Esika,Mana/Ramp,True,300,23.67,66,31.82,68,35.29,42,23.81
+6,Intruder Alarm,Utility,True,300,23.67,52,34.62,39,35.9,32,15.62
+6,Island,Land,True,300,23.67,56,33.93,39,38.46,32,28.12
+6,Jeska's Will,Utility,True,300,23.67,55,32.73,42,40.48,28,14.29
+6,"Jetmir, Nexus of Revels",Creature,True,300,23.67,57,33.33,77,57.14,31,12.9
+6,"Kinnan, Bonder Prodigy",Creature,True,300,23.67,40,47.5,38,47.37,22,31.82
+6,"Kutzil, Malamet Exemplar",Creature,True,300,23.67,57,38.6,49,48.98,30,33.33
+6,"Kyler, Sigardian Emissary",Creature,True,300,23.67,56,32.14,63,53.97,31,29.03
+6,"Lavinia, Azorius Renegade",Creature,True,300,23.67,61,36.07,45,42.22,32,15.62
+6,Llanowar Elves,Mana/Ramp,True,300,23.67,64,32.81,61,36.07,37,29.73
+6,Mana Confluence,Land,True,300,23.67,57,33.33,52,32.69,36,27.78
+6,Marsh Flats,Land,True,300,23.67,81,34.57,72,30.56,48,29.17
+6,Mass Appeal,Utility,False,0,,0,,0,,0,
+6,Mentor of the Meek,Creature,True,300,23.67,50,40.0,44,40.91,31,25.81
+6,Misty Rainforest,Land,True,300,23.67,72,27.78,68,27.94,50,28.0
+6,Mother of Runes,Interaction/Protection,True,300,23.67,55,23.64,47,25.53,36,19.44
+6,Mountain,Land,True,300,23.67,40,32.5,31,32.26,19,15.79
+6,Noble Hierarch,Mana/Ramp,True,300,23.67,54,25.93,52,28.85,42,19.05
+6,"Otawara, Soaring City",Land,True,300,23.67,55,34.55,44,34.09,33,30.3
+6,Overwhelming Stampede,Utility,True,300,23.67,43,32.56,29,41.38,25,24.0
+6,"Paladin Danse, Steel Maverick",Creature,True,300,23.67,53,32.08,26,34.62,31,29.03
+6,Path to Exile,Interaction/Protection,True,300,23.67,67,34.33,43,25.58,38,21.05
+6,Paths of the Dead,Land,True,300,23.67,60,31.67,61,31.15,41,21.95
+6,Plains,Land,True,300,23.67,52,28.85,43,27.91,34,17.65
+6,Plaza of Heroes,Land,True,300,23.67,56,33.93,40,32.5,35,28.57
+6,Professional Face-Breaker,Creature,True,300,23.67,50,28.0,31,32.26,33,24.24
+6,Ranger-Captain of Eos,Creature,True,300,23.67,56,23.21,34,26.47,40,12.5
+6,Recruiter of the Guard,Creature,True,300,23.67,65,32.31,52,42.31,47,31.91
+6,Rejuvenating Springs,Land,True,300,23.67,49,34.69,44,36.36,34,38.24
+6,Roaming Throne,Creature,True,300,23.67,56,33.93,30,53.33,28,25.0
+6,Sacred Foundry,Land,True,300,23.67,62,25.81,58,24.14,47,23.4
+6,"Samut, Hazoret's Champion",Creature,True,300,23.67,52,46.15,50,50.0,24,33.33
+6,Scalding Tarn,Land,True,300,23.67,65,32.31,56,25.0,38,18.42
+6,Sea of Clouds,Land,True,300,23.67,56,26.79,52,25.0,39,17.95
+6,"Selvala, Heart of the Wilds",Creature,True,300,23.67,58,41.38,47,44.68,30,33.33
+6,Sink into Stupor,Land,True,300,23.67,64,32.81,60,31.67,40,30.0
+6,Sol Ring,Mana/Ramp,True,300,23.67,68,35.29,68,35.29,37,21.62
+6,Spectator Seating,Land,True,300,23.67,63,33.33,57,29.82,37,16.22
+6,Spellseeker,Creature,True,300,23.67,60,25.0,30,23.33,39,15.38
+6,Stomping Ground,Land,True,300,23.67,67,37.31,61,37.7,43,37.21
+6,Swan Song,Interaction/Protection,True,300,23.67,52,38.46,35,31.43,32,34.38
+6,Swords to Plowshares,Interaction/Protection,True,300,23.67,46,41.3,31,35.48,25,32.0
+6,Temple Garden,Land,True,300,23.67,41,19.51,38,18.42,34,17.65
+6,"Thalia, Guardian of Thraben",Creature,True,300,23.67,56,35.71,43,32.56,30,13.33
+6,The One Ring,Utility,True,300,23.67,55,29.09,44,36.36,32,21.88
+6,The Queen of Dale,Creature,True,300,23.67,54,31.48,53,33.96,32,9.38
+6,"Torens, Fist of the Angels",Creature,True,300,23.67,57,36.84,54,40.74,30,23.33
+6,Voice of Victory,Creature,True,300,23.67,51,37.25,42,42.86,35,31.43
+6,Welcoming Vampire,Creature,True,300,23.67,63,38.1,32,43.75,30,30.0
+6,Windswept Heath,Land,True,300,23.67,71,26.76,68,26.47,39,17.95
+6,Witch Enchanter,Land,True,300,23.67,64,26.56,62,27.42,40,22.5
+6,Wooded Foothills,Land,True,300,23.67,47,27.66,43,27.91,31,22.58
+6,"Yavimaya, Cradle of Growth",Land,True,300,23.67,66,31.82,50,30.0,42,19.05
