@@ -13,7 +13,7 @@ import numpy as np
 from sklearn.feature_extraction import DictVectorizer
 from sklearn.linear_model import LogisticRegression
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[3]
 sys.path.insert(0,str(ROOT/"baseline_v06/engine"))
 sys.path.insert(0,str(ROOT/"projects/aragorn/tests"))
 from package_events import cast_contexts

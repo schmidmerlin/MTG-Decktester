@@ -7,7 +7,7 @@ PROJECT=ROOT/'projects/aragorn'
 class IntegratedReviewTests(unittest.TestCase):
     def setUp(self):
         self.review=json.loads((PROJECT/'qualitative_review_b4.json').read_text())
-        with (PROJECT/'results/2026-12-27-b4-block2-full/cards.csv').open() as f:
+        with (PROJECT.parents[1]/'archive/aragorn/results/2026-12-27-b4-block2-full/cards.csv').open() as f:
             self.cards={r['card']:r for r in csv.DictReader(f) if r['origin']!='Commander'}
     def test_complete(self):
         self.assertEqual(len(self.review),len(self.cards))

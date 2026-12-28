@@ -12,7 +12,7 @@ Noncreature trigger opportunities use the modeled action types. No additional ca
 
 ## Stand
 
-Aragorns aktuelle Liste wurde mit den heuristischen Adaptern gegen B3 und B4 getestet. Die letzten vergleichbaren Läufe enthalten je 300 Partien, B3 193 Siege und B4 123 Siege. Die Berichte stehen unter [Aragorn results](../projects/aragorn/results/README.md) und in den jeweiligen Ergebnisordnern. Keine neuen Kartenwechsel beschlossen. Bracket Contrast verwendet jetzt den absoluten Unterschied der separat standardisierten Effekte, je Drawn, Played und T4. Die früheren Summenberichte bleiben historische Ergebnisse.
+Aragorns aktuelle Liste wurde mit den heuristischen Adaptern gegen B3 und B4 getestet. Die letzten vergleichbaren Läufe enthalten je 300 Partien, B3 193 Siege und B4 123 Siege. Die Berichte stehen unter [Aragorn results](../archive/aragorn/results/README.md) und in den jeweiligen Ergebnisordnern. Keine neuen Kartenwechsel beschlossen. Bracket Contrast verwendet jetzt den absoluten Unterschied der separat standardisierten Effekte, je Drawn, Played und T4. Die früheren Summenberichte bleiben historische Ergebnisse.
 
 Die Simulation ist ein Python-Prototyp. Die Berichte belegen keine vollständige Regelkorrektheit oder kalibrierte reale Winrate. 97 von 100 Karten erhalten im aktuellen Kontrast einen Rang, keine erreicht zugleich 100 Drawn und 40 T4 in beiden Brackets. Ergebnisse bleiben explorativ.
 

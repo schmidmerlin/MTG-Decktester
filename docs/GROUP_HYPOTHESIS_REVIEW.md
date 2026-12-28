@@ -117,8 +117,8 @@ finding questions. Large raw pair win rates, greedy cliques and thousands of
 searched interactions were unstable or explained by developed boards. The
 strongest scenario per group was selected retrospectively. Retain these
 outputs as historical diagnostics, not automatic deck advice. See the
-[package review](../projects/aragorn/results/2026-12-28-b4-package-discovery-01/detailed-analysis.md)
-and [structure review](../projects/aragorn/results/2026-12-28-b4-structure-review-01/analysis.md).
+[package review](../archive/aragorn/results/2026-12-28-b4-package-discovery-01/detailed-analysis.md)
+and [structure review](../archive/aragorn/results/2026-12-28-b4-structure-review-01/analysis.md).
 
 ### Initial Aragorn hypotheses, not confirmed theses
 

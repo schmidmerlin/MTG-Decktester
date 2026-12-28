@@ -58,7 +58,7 @@ def main():
     def writecsv(name,rows):
         with (a.out/name).open('w',newline='',encoding='utf8') as f:
             w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
-    with (ROOT/'projects/aragorn/results/2026-12-26-exploratory-get-lost/cards.csv').open(encoding='utf8') as f:
+    with (ROOT/'archive/aragorn/results/2026-12-26-exploratory-get-lost/cards.csv').open(encoding='utf8') as f:
         categories={r['card']:r['category'] for r in csv.DictReader(f) if r['origin']!='Testboard'}
     def category(n):
         c=gc.get(n,{})

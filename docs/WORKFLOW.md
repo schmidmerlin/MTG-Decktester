@@ -134,6 +134,4 @@ first. Collect strong theses, revisit contradicted assumptions and propose
 targeted tests only when they can change a decision. No games or deck
 changes start automatically.
 
-[Package Discovery](PACKAGE_CONTEXT.md), [Role Prototype](ROLE_PROTOTYPE.md)
-and [Board Context Review](BOARD_CONTEXT_REVIEW.md) document earlier
-collection and diagnostic methods. They are not additional mandatory stages.
+Retired network discovery and earlier prototypes are in [the archive](../archive/README.md). They are not part of the active workflow.

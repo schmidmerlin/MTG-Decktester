@@ -19,7 +19,7 @@ def main():
  a=p.parse_args()
  if not 1<=a.workers<=32 or a.max_games<1:p.error('invalid limits')
  if not r.validate()['ready']:p.error('pool validation failed')
- review=json.loads((ROOT/'projects/aragorn/results/2026-12-27-b4-uncertain-review/decisions.json').read_text())
+ review=json.loads((ROOT/'archive/aragorn/results/2026-12-27-b4-uncertain-review/decisions.json').read_text())
  outs=[x['card'] for x in review if x['action']=='Test out']
  ins=[x['card'] for x in review if x['origin']=='Testboard']
  main=list(r.base.engine.original_main);land=r.base.is_land

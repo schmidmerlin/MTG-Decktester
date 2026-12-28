@@ -25,3 +25,7 @@ Der Aragorn-Adapter liest die aktuelle Projektliste. Die allgemeine Deckanbindun
 ## Veröffentlichung
 
 Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](docs/GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.
+
+## Archive
+
+[Historical runs and retired analysis tools](archive/README.md) are outside the active engine and test directories.
