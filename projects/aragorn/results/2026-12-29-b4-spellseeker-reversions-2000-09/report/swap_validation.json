@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "variants": 3,
+  "games_per_variant": 2000,
+  "source_run_sha256": "fbc397f9f67a21e4b24be479ab6989435d2d7ad647ccff7c2b18a774e1fdad9b",
+  "run_sha256": "5c8975247bc5cfc1e633b35ca5826ba7693e908f745888ec6077e8493c638fce",
+  "method": "All comparisons vs proposed final; fresh paired seeds."
+}

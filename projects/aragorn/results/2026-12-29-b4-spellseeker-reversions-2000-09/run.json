@@ -1,0 +1,113 @@
+{
+  "status": "finished",
+  "games": 2000,
+  "seed_start": 2071000000,
+  "source_run_sha256": "fbc397f9f67a21e4b24be479ab6989435d2d7ad647ccff7c2b18a774e1fdad9b",
+  "model_sha256": "4e9f1614e5992923db1a18e0e97f2012934b9959e240d19bfde3647173e72bc0",
+  "versions": [
+    {
+      "id": 5,
+      "label": "V3a",
+      "removed": [
+        "Welcoming Vampire"
+      ],
+      "added": [
+        "Aragorn and Arwen, Wed"
+      ],
+      "lands": 36,
+      "component2": null,
+      "component3": null
+    },
+    {
+      "id": 2,
+      "label": "V2a",
+      "removed": [
+        "Torens, Fist of the Angels"
+      ],
+      "added": [
+        "Chord of Calling"
+      ],
+      "lands": 36,
+      "component2": null,
+      "component3": null
+    }
+  ],
+  "results": [
+    {
+      "label": "V0",
+      "outcomes": {
+        "win": 490,
+        "loss": 1509,
+        "limit": 1
+      }
+    },
+    {
+      "label": "V2a+V3a",
+      "outcomes": {
+        "win": 489,
+        "loss": 1510,
+        "limit": 1
+      },
+      "comparison": "V0",
+      "paired": {
+        "n": 1998,
+        "candidate_wins": 488,
+        "reference_wins": 489,
+        "candidate_only": 139,
+        "reference_only": 140,
+        "excluded": 2,
+        "candidate_wr": 24.424424424424423,
+        "reference_wr": 24.474474474474473,
+        "delta_pp": -0.050050050050050046,
+        "lo": -1.689020068281245,
+        "hi": 1.588919968181145
+      }
+    },
+    {
+      "label": "V3a",
+      "outcomes": {
+        "win": 495,
+        "loss": 1503,
+        "limit": 2
+      },
+      "comparison": "V2a+V3a",
+      "paired": {
+        "n": 1997,
+        "candidate_wins": 494,
+        "reference_wins": 487,
+        "candidate_only": 164,
+        "reference_only": 157,
+        "excluded": 3,
+        "candidate_wr": 24.73710565848773,
+        "reference_wr": 24.386579869804706,
+        "delta_pp": 0.35052578868302453,
+        "lo": -1.4082994441993013,
+        "hi": 2.1093510215653506
+      }
+    },
+    {
+      "label": "V2a",
+      "outcomes": {
+        "win": 486,
+        "loss": 1513,
+        "limit": 1
+      },
+      "comparison": "V2a+V3a",
+      "paired": {
+        "n": 1998,
+        "candidate_wins": 485,
+        "reference_wins": 488,
+        "candidate_only": 147,
+        "reference_only": 150,
+        "excluded": 2,
+        "candidate_wr": 24.274274274274273,
+        "reference_wr": 24.424424424424423,
+        "delta_pp": -0.15015015015015015,
+        "lo": -1.8411525665990653,
+        "hi": 1.540852266298765
+      }
+    }
+  ],
+  "method": "Fresh confirmation plus two single reversions; comparisons paired on the same seeds.",
+  "run_sha256": "5c8975247bc5cfc1e633b35ca5826ba7693e908f745888ec6077e8493c638fce"
+}
