@@ -54,6 +54,14 @@ class SavedPoolRulesTests(unittest.TestCase):
         g.enter_cre(p)
         self.assertNotIn(enemy,t.players[1].board)
 
+    def test_shards_noncreature_artifact_entry(self):
+        g=self.g;t=self.t
+        g.addperm(rules.SHARDS)
+        enemy=t.add(1,"gear")
+        t.mirror()
+        g.addperm("Arcane Signet")
+        self.assertNotIn(enemy,t.players[1].board)
+
     def test_heronblade_mana(self):
         g=self.g;p=g.addperm("Heronblade Elite");p["turn"]=1
         p["counters"]=2

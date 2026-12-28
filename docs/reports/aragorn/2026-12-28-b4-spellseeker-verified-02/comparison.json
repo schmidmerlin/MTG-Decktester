@@ -1,0 +1,20 @@
+{
+  "outcomes": {
+    "free": {
+      "loss": 1391,
+      "win": 404,
+      "limit": 1
+    },
+    "plus_land": {
+      "loss": 1411,
+      "win": 384,
+      "limit": 1
+    }
+  },
+  "valid_pairs": 1794,
+  "blocks": 147,
+  "delta_pp": -1.0590858416945375,
+  "lo_pp": -3.121026491389404,
+  "hi_pp": 1.0028548080003292,
+  "method": "Paired game outcomes, standard error clustered by adaptive deck block. Approximate interval."
+}

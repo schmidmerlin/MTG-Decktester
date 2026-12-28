@@ -2,6 +2,7 @@
 from collections import Counter
 import re
 import common
+from common import typ
 import sim
 
 SIMIAN="Simian Spirit Guide"
@@ -24,7 +25,7 @@ def install():
     sim.LANDS[TOWN]="WURG"
     sim.LANDS[POOL]="pool"
     bridge.PIPS[SIMIAN]=["2","R"]
-    sources,pay,land_options,playland,enter=H.sources,H.pay,H.land_options,H.playland,H.enter_cre
+    sources,pay,land_options,playland,enter,addperm=H.sources,H.pay,H.land_options,H.playland,H.enter_cre,H.addperm
 
     def lands(g,p,forcard=None):
         if p["n"]==TOWN:return list("CWUBRG"),"starting_town"
@@ -60,9 +61,8 @@ def install():
             if SIMIAN in g.hand:g.hand.remove(SIMIAN)
         g.life-=life
         return result
-    def creature_enter(g,p):
-        result=enter(g,p)
-        if g.orb or not g.has(SHARDS) or not hasattr(g,"table"):return result
+    def shards_trigger(g):
+        if not g.has(SHARDS) or not hasattr(g,"table"):return
         t=g.table;t.mirror()
         for _ in g.permanents(SHARDS):
             targets=[x for i in t.live() if i!=0 for x in t.pieces(i)
@@ -71,5 +71,15 @@ def install():
             if targets:
                 x=max(targets,key=lambda x:t.value(x)+getattr(x,"priority",0))
                 t.remove(x,"destroy",SHARDS,0)
+    def creature_enter(g,p):
+        result=enter(g,p)
+        if not g.orb:shards_trigger(g)
         return result
+    def permanent_enter(g,n,*args,**kwargs):
+        p=addperm(g,n,*args,**kwargs)
+        # Creature artifacts are handled by enter_cre, once per entry.
+        if not p["cre"] and not p["token"] and "Artifact" in typ(n):
+            shards_trigger(g)
+        return p
+    H.addperm=permanent_enter
     H.sources,H.pay,H.land_options,H.playland,H.enter_cre=src,payment,lands,drop,creature_enter

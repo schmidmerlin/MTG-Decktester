@@ -1,4 +1,5 @@
 import json
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -12,10 +13,12 @@ class ReportSiteTests(unittest.TestCase):
             root = Path(tmp)
             src = root / "source"
             src.mkdir()
-            (src / "report.html").write_text('<a href="cards.csv">Cards</a><a href="#table">Table</a>')
-            (src / "cards.csv").write_text("card,wr\n")
+            sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+            from test_report_validation import ReportValidationTests
+            ReportValidationTests().make_report(src)
             dest = root / "reports" / "deck" / "run"
-            stage(src, dest, ["report.html", "cards.csv"])
+            stage(src, dest, ["report.html", "cards.csv", "summary.json", "sources.csv",
+                              "selection.json", "composition.csv"])
             self.assertEqual(missing_links(dest / "report.html", dest), [])
             site = root / "site"
             build(root / "reports", site)

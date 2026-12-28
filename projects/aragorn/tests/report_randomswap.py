@@ -173,4 +173,9 @@ def main():
             inspect.setdefault(n, {'brackets': {}})['brackets'].update(rec['brackets'])
     page = page.replace('</html>', "<script>document.addEventListener('click',e=>{const b=e.target.closest('[data-card]');if(b)window.cardInspect.open(b.dataset.card)});</script></html>")
     (a.out/'report.html').write_text(attach(page, inspect),encoding='utf8')
+    # Refuse a structurally incomplete report before it can be staged.
+    from report_validation import validate_report
+    for b in brackets:
+        validate_report(a.out, names, bracket=b)
+
 if __name__=='__main__':main()

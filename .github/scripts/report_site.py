@@ -3,6 +3,8 @@ import argparse
 import hashlib
 import json
 import shutil
+import sys
+import csv
 import time
 from html import escape
 from html.parser import HTMLParser
@@ -63,6 +65,20 @@ def stage(src, dest, files):
             missing = missing_links(report, site)
             if missing:
                 raise ValueError(f"Missing links in {report.name}: {missing}")
+        # Every newly staged report must contain a standard card table.
+        tables = list(site.rglob("cards.csv"))
+        if not tables:
+            raise ValueError("No standard card report to validate")
+        sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+        from report_validation import validate_report
+        for table in tables:
+            with table.open(encoding="utf8", newline="") as f:
+                rows = list(csv.DictReader(f))
+            if not rows:
+                raise ValueError("Empty card table")
+            for bracket in sorted({r["bracket"] for r in rows}):
+                validate_report(table.parent, [r["card"] for r in rows if r["bracket"] == bracket],
+                                bracket=bracket)
         shutil.move(str(site), dest)
 
 

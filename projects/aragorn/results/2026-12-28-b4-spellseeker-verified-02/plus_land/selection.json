@@ -1,0 +1,3110 @@
+[
+  {
+    "id": 147,
+    "removed": [
+      "Jetmir, Nexus of Revels",
+      "Mother of Runes",
+      "Recruiter of the Guard",
+      "Selvala, Heart of the Wilds",
+      "Stomping Ground"
+    ],
+    "added": [
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 0,
+    "extra_in": "Mana Confluence",
+    "extra_out": "Recruiter of the Guard"
+  },
+  {
+    "id": 148,
+    "removed": [
+      "Forth Eorlingas!",
+      "Jetmir, Nexus of Revels",
+      "Paladin Danse, Steel Maverick",
+      "Spellseeker",
+      "Swan Song"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Heronblade Elite",
+      "Loran of the Third Path",
+      "Reconnaissance",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 1,
+    "extra_in": "Gemstone Caverns",
+    "extra_out": "Swan Song"
+  },
+  {
+    "id": 149,
+    "removed": [
+      "Archivist of Oghma",
+      "Eladamri's Call",
+      "Grand Abolisher",
+      "Intruder Alarm",
+      "Path to Exile",
+      "Voice of Victory"
+    ],
+    "added": [
+      "Aura Shards",
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Spire Garden"
+    ],
+    "paired_block": 2,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Intruder Alarm"
+  },
+  {
+    "id": 150,
+    "removed": [
+      "Archivist of Oghma",
+      "Enduring Vitality",
+      "Flare of Fortitude",
+      "Greymond, Avacyn's Stalwart",
+      "Sacred Foundry"
+    ],
+    "added": [
+      "Nature's Will",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 3,
+    "extra_in": "Scalding Tarn",
+    "extra_out": "Enduring Vitality"
+  },
+  {
+    "id": 151,
+    "removed": [
+      "Bountiful Promenade",
+      "Drannith Magistrate",
+      "Kutzil, Malamet Exemplar",
+      "Mountain",
+      "Thalia, Guardian of Thraben",
+      "Torens, Fist of the Angels"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Loran of the Third Path",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 4,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Drannith Magistrate"
+  },
+  {
+    "id": 152,
+    "removed": [
+      "Boromir, Warden of the Tower",
+      "Gemstone Caverns",
+      "Jeska's Will",
+      "Kutzil, Malamet Exemplar",
+      "Sacred Foundry",
+      "Scalding Tarn"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aura Shards",
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "paired_block": 5,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Boromir, Warden of the Tower"
+  },
+  {
+    "id": 153,
+    "removed": [
+      "Erode",
+      "Forth Eorlingas!",
+      "Greymond, Avacyn's Stalwart",
+      "Kutzil, Malamet Exemplar",
+      "Mother of Runes",
+      "Ranger-Captain of Eos"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Elvish Spirit Guide",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden"
+    ],
+    "paired_block": 6,
+    "extra_in": "Spire Garden",
+    "extra_out": "Forth Eorlingas!"
+  },
+  {
+    "id": 154,
+    "removed": [
+      "Archivist of Oghma",
+      "Boseiju, Who Endures",
+      "Forest",
+      "Marsh Flats",
+      "Mother of Runes",
+      "Spectator Seating"
+    ],
+    "added": [
+      "Aura Shards",
+      "Chord of Calling",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Spire Garden"
+    ],
+    "paired_block": 7,
+    "extra_in": "Spire Garden",
+    "extra_out": "Mother of Runes"
+  },
+  {
+    "id": 155,
+    "removed": [
+      "Command Tower",
+      "Flawless Maneuver",
+      "Intruder Alarm",
+      "Noble Hierarch",
+      "Selvala, Heart of the Wilds",
+      "Wooded Foothills"
+    ],
+    "added": [
+      "Aura Shards",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance",
+      "Spire Garden",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 8,
+    "extra_in": "Spire Garden",
+    "extra_out": "Selvala, Heart of the Wilds"
+  },
+  {
+    "id": 156,
+    "removed": [
+      "Command Tower",
+      "Delighted Halfling",
+      "Green Sun's Zenith",
+      "Misty Rainforest",
+      "Roaming Throne"
+    ],
+    "added": [
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite",
+      "Reflecting Pool"
+    ],
+    "paired_block": 9,
+    "extra_in": "Spectator Seating",
+    "extra_out": "Green Sun's Zenith"
+  },
+  {
+    "id": 157,
+    "removed": [
+      "Green Sun's Zenith",
+      "Llanowar Elves",
+      "Marsh Flats",
+      "Plaza of Heroes",
+      "Scalding Tarn",
+      "Sea of Clouds"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Faramir, Steward of Gondor",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Starting Town"
+    ],
+    "paired_block": 10,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Llanowar Elves"
+  },
+  {
+    "id": 158,
+    "removed": [
+      "Hallowed Fountain",
+      "Jetmir, Nexus of Revels",
+      "Kyler, Sigardian Emissary",
+      "Paladin Danse, Steel Maverick",
+      "Thalia, Guardian of Thraben"
+    ],
+    "added": [
+      "Aura Shards",
+      "Elvish Spirit Guide",
+      "Faramir, Steward of Gondor",
+      "Loran of the Third Path",
+      "Spire Garden"
+    ],
+    "paired_block": 11,
+    "extra_in": "Gemstone Caverns",
+    "extra_out": "Kyler, Sigardian Emissary"
+  },
+  {
+    "id": 159,
+    "removed": [
+      "Green Sun's Zenith",
+      "Island",
+      "Jeska's Will",
+      "Kyler, Sigardian Emissary",
+      "Sea of Clouds"
+    ],
+    "added": [
+      "Aura Shards",
+      "Elvish Spirit Guide",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Reflecting Pool"
+    ],
+    "paired_block": 12,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Reconnaissance"
+  },
+  {
+    "id": 160,
+    "removed": [
+      "Horn of Gondor",
+      "Jetmir, Nexus of Revels",
+      "Kinnan, Bonder Prodigy",
+      "Lavinia, Azorius Renegade",
+      "Mother of Runes",
+      "Mountain"
+    ],
+    "added": [
+      "Faramir, Steward of Gondor",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 13,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Horn of Gondor"
+  },
+  {
+    "id": 161,
+    "removed": [
+      "Beregond of the Guard",
+      "Bountiful Promenade",
+      "Greymond, Avacyn's Stalwart",
+      "Plains",
+      "Scalding Tarn",
+      "Selvala, Heart of the Wilds"
+    ],
+    "added": [
+      "Heronblade Elite",
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "paired_block": 14,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Greymond, Avacyn's Stalwart"
+  },
+  {
+    "id": 162,
+    "removed": [
+      "Galadriel, Light of Valinor",
+      "Gemstone Caverns",
+      "Jetmir, Nexus of Revels",
+      "Thalia, Guardian of Thraben",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Chord of Calling",
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance"
+    ],
+    "paired_block": 15,
+    "extra_in": "Sink into Stupor",
+    "extra_out": "Thalia, Guardian of Thraben"
+  },
+  {
+    "id": 163,
+    "removed": [
+      "Bloom Tender",
+      "Green Sun's Zenith",
+      "Jeska's Will",
+      "Llanowar Elves",
+      "Overwhelming Stampede",
+      "Voice of Victory"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 16,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Green Sun's Zenith"
+  },
+  {
+    "id": 164,
+    "removed": [
+      "Captain Sisay",
+      "Dennick, Pious Apprentice",
+      "Erode",
+      "Gemstone Caverns",
+      "Grand Abolisher",
+      "Kutzil, Malamet Exemplar"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Loran of the Third Path",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Spire Garden"
+    ],
+    "paired_block": 17,
+    "extra_in": "Spire Garden",
+    "extra_out": "Dennick, Pious Apprentice"
+  },
+  {
+    "id": 165,
+    "removed": [
+      "Fierce Guardianship",
+      "Kyler, Sigardian Emissary",
+      "Misty Rainforest",
+      "Mountain",
+      "Selvala, Heart of the Wilds"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Chord of Calling",
+      "Elvish Spirit Guide",
+      "Loran of the Third Path",
+      "Reflecting Pool"
+    ],
+    "paired_block": 18,
+    "extra_in": "Windswept Heath",
+    "extra_out": "Fierce Guardianship"
+  },
+  {
+    "id": 166,
+    "removed": [
+      "Arcane Denial",
+      "Chulane, Teller of Tales",
+      "Erode",
+      "Intruder Alarm",
+      "Overwhelming Stampede",
+      "Spellseeker"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Heronblade Elite",
+      "Nature's Will",
+      "Spire Garden",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 19,
+    "extra_in": "Starting Town",
+    "extra_out": "Overwhelming Stampede"
+  },
+  {
+    "id": 167,
+    "removed": [
+      "Boromir, Warden of the Tower",
+      "Elvish Mystic",
+      "Green Sun's Zenith",
+      "Paths of the Dead",
+      "The Queen of Dale"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Loran of the Third Path",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden"
+    ],
+    "paired_block": 20,
+    "extra_in": "Island",
+    "extra_out": "The Queen of Dale"
+  },
+  {
+    "id": 168,
+    "removed": [
+      "Arcane Denial",
+      "Boseiju, Who Endures",
+      "Delighted Halfling",
+      "Forth Eorlingas!",
+      "Fyndhorn Elves"
+    ],
+    "added": [
+      "Aura Shards",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden"
+    ],
+    "paired_block": 21,
+    "extra_in": "Spire Garden",
+    "extra_out": "Thalia, Heretic Cathar"
+  },
+  {
+    "id": 169,
+    "removed": [
+      "Adeline, Resplendent Cathar",
+      "Galadriel, Light of Valinor",
+      "Kinnan, Bonder Prodigy",
+      "Marsh Flats",
+      "Mass Appeal",
+      "Sol Ring"
+    ],
+    "added": [
+      "Aura Shards",
+      "Chord of Calling",
+      "Faramir, Steward of Gondor",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Spire Garden"
+    ],
+    "paired_block": 22,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Mass Appeal"
+  },
+  {
+    "id": 170,
+    "removed": [
+      "Forth Eorlingas!",
+      "Green Sun's Zenith",
+      "Horn of Gondor",
+      "Llanowar Elves",
+      "Noble Hierarch",
+      "Spectator Seating"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Elvish Spirit Guide",
+      "Simian Spirit Guide",
+      "Spire Garden",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 23,
+    "extra_in": "Spire Garden",
+    "extra_out": "Noble Hierarch"
+  },
+  {
+    "id": 171,
+    "removed": [
+      "Boseiju, Who Endures",
+      "Enduring Vitality",
+      "Hushwood Verge",
+      "Overwhelming Stampede",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Reconnaissance",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 24,
+    "extra_in": "Otawara, Soaring City",
+    "extra_out": "Enduring Vitality"
+  },
+  {
+    "id": 172,
+    "removed": [
+      "Exotic Orchard",
+      "Fierce Guardianship",
+      "Horn of Gondor",
+      "Jeska's Will",
+      "Sea of Clouds",
+      "Thalia, Guardian of Thraben"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Reconnaissance",
+      "Reflecting Pool"
+    ],
+    "paired_block": 25,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Thalia, Guardian of Thraben"
+  },
+  {
+    "id": 173,
+    "removed": [
+      "Beast Whisperer",
+      "Drannith Magistrate",
+      "Enduring Vitality",
+      "Fierce Guardianship",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 26,
+    "extra_in": "Yavimaya, Cradle of Growth",
+    "extra_out": "Welcoming Vampire"
+  },
+  {
+    "id": 174,
+    "removed": [
+      "Gemstone Caverns",
+      "Green Sun's Zenith",
+      "Henneth Annûn",
+      "Roaming Throne",
+      "Swan Song",
+      "Torens, Fist of the Angels"
+    ],
+    "added": [
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Heronblade Elite",
+      "Loran of the Third Path",
+      "Reflecting Pool"
+    ],
+    "paired_block": 27,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Roaming Throne"
+  },
+  {
+    "id": 175,
+    "removed": [
+      "Enduring Vitality",
+      "Flare of Fortitude",
+      "Greymond, Avacyn's Stalwart",
+      "Horn of Gondor",
+      "Jeska's Will",
+      "Plains"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Nature's Will",
+      "Simian Spirit Guide",
+      "Spire Garden"
+    ],
+    "paired_block": 28,
+    "extra_in": "Spire Garden",
+    "extra_out": "Jeska's Will"
+  },
+  {
+    "id": 176,
+    "removed": [
+      "Arid Mesa",
+      "Forth Eorlingas!",
+      "Jeska's Will",
+      "Sink into Stupor",
+      "The Queen of Dale",
+      "Windswept Heath"
+    ],
+    "added": [
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Elvish Spirit Guide",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 29,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Forth Eorlingas!"
+  },
+  {
+    "id": 177,
+    "removed": [
+      "Beast Whisperer",
+      "Eladamri's Call",
+      "Greymond, Avacyn's Stalwart",
+      "Hallowed Fountain",
+      "Spectator Seating",
+      "Temple Garden"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Heronblade Elite",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "paired_block": 30,
+    "extra_in": "Starting Town",
+    "extra_out": "Eladamri's Call"
+  },
+  {
+    "id": 178,
+    "removed": [
+      "Arcane Denial",
+      "Birds of Paradise",
+      "Containment Priest",
+      "Forth Eorlingas!",
+      "Hallowed Fountain",
+      "Professional Face-Breaker"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Elvish Spirit Guide",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 31,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Arcane Denial"
+  },
+  {
+    "id": 179,
+    "removed": [
+      "City of Brass",
+      "Flawless Maneuver",
+      "Galadriel, Light of Valinor",
+      "Henneth Annûn",
+      "Sink into Stupor"
+    ],
+    "added": [
+      "Aura Shards",
+      "Chord of Calling",
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance"
+    ],
+    "paired_block": 32,
+    "extra_in": "Otawara, Soaring City",
+    "extra_out": "Flawless Maneuver"
+  },
+  {
+    "id": 180,
+    "removed": [
+      "Boseiju, Who Endures",
+      "Delighted Halfling",
+      "Galadriel, Light of Valinor",
+      "Grand Abolisher",
+      "Spellseeker",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Reconnaissance",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 33,
+    "extra_in": "Spire Garden",
+    "extra_out": "Spellseeker"
+  },
+  {
+    "id": 181,
+    "removed": [
+      "Avacyn's Pilgrim",
+      "Containment Priest",
+      "Delighted Halfling",
+      "Henneth Annûn",
+      "Swords to Plowshares",
+      "Torens, Fist of the Angels"
+    ],
+    "added": [
+      "Nature's Will",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 34,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Torens, Fist of the Angels"
+  },
+  {
+    "id": 182,
+    "removed": [
+      "Bountiful Promenade",
+      "Lavinia, Azorius Renegade",
+      "Swan Song",
+      "The One Ring",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Loran of the Third Path",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer"
+    ],
+    "paired_block": 35,
+    "extra_in": "Exotic Orchard",
+    "extra_out": "Lavinia, Azorius Renegade"
+  },
+  {
+    "id": 183,
+    "removed": [
+      "Containment Priest",
+      "Flooded Strand",
+      "Fyndhorn Elves",
+      "Kutzil, Malamet Exemplar",
+      "Overwhelming Stampede",
+      "Swords to Plowshares"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 36,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Kutzil, Malamet Exemplar"
+  },
+  {
+    "id": 184,
+    "removed": [
+      "Bloom Tender",
+      "Green Sun's Zenith",
+      "Kinnan, Bonder Prodigy",
+      "Overwhelming Stampede",
+      "Temple Garden"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite",
+      "Ragavan, Nimble Pilferer",
+      "Spire Garden"
+    ],
+    "paired_block": 37,
+    "extra_in": "Paths of the Dead",
+    "extra_out": "Bloom Tender"
+  },
+  {
+    "id": 185,
+    "removed": [
+      "Bloom Tender",
+      "Containment Priest",
+      "Exotic Orchard",
+      "Flawless Maneuver",
+      "Plaza of Heroes",
+      "Samut, Hazoret's Champion"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Faramir, Steward of Gondor",
+      "Loran of the Third Path",
+      "Spire Garden",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 38,
+    "extra_in": "Spire Garden",
+    "extra_out": "Samut, Hazoret's Champion"
+  },
+  {
+    "id": 186,
+    "removed": [
+      "Arcane Denial",
+      "Breeding Pool",
+      "Paladin Danse, Steel Maverick",
+      "Professional Face-Breaker",
+      "Welcoming Vampire",
+      "Wooded Foothills"
+    ],
+    "added": [
+      "Loran of the Third Path",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 39,
+    "extra_in": "Starting Town",
+    "extra_out": "Arcane Denial"
+  },
+  {
+    "id": 187,
+    "removed": [
+      "Beast Whisperer",
+      "Jetmir, Nexus of Revels",
+      "Rejuvenating Springs",
+      "Welcoming Vampire",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Starting Town"
+    ],
+    "paired_block": 40,
+    "extra_in": "Bountiful Promenade",
+    "extra_out": "Jetmir, Nexus of Revels"
+  },
+  {
+    "id": 188,
+    "removed": [
+      "Beast Whisperer",
+      "Horn of Gondor",
+      "Llanowar Elves",
+      "Misty Rainforest",
+      "Otawara, Soaring City",
+      "Rejuvenating Springs"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aura Shards",
+      "Chord of Calling",
+      "Heronblade Elite",
+      "Reconnaissance",
+      "Starting Town"
+    ],
+    "paired_block": 41,
+    "extra_in": "Starting Town",
+    "extra_out": "Horn of Gondor"
+  },
+  {
+    "id": 189,
+    "removed": [
+      "Green Sun's Zenith",
+      "Greymond, Avacyn's Stalwart",
+      "Otawara, Soaring City",
+      "Scalding Tarn",
+      "Swan Song",
+      "Windswept Heath"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Heronblade Elite",
+      "Reconnaissance",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 42,
+    "extra_in": "Starting Town",
+    "extra_out": "Greymond, Avacyn's Stalwart"
+  },
+  {
+    "id": 190,
+    "removed": [
+      "Arcane Denial",
+      "Avacyn's Pilgrim",
+      "City of Brass",
+      "Professional Face-Breaker",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden"
+    ],
+    "paired_block": 43,
+    "extra_in": "Command Tower",
+    "extra_out": "Arcane Denial"
+  },
+  {
+    "id": 191,
+    "removed": [
+      "Command Tower",
+      "Containment Priest",
+      "Elvish Mystic",
+      "Scalding Tarn",
+      "Torens, Fist of the Angels"
+    ],
+    "added": [
+      "Aura Shards",
+      "Chord of Calling",
+      "Faramir, Steward of Gondor",
+      "Simian Spirit Guide",
+      "Spire Garden"
+    ],
+    "paired_block": 44,
+    "extra_in": "Sink into Stupor",
+    "extra_out": "Torens, Fist of the Angels"
+  },
+  {
+    "id": 192,
+    "removed": [
+      "Arid Mesa",
+      "Beast Whisperer",
+      "Elvish Mystic",
+      "Fierce Guardianship",
+      "Misty Rainforest",
+      "Temple Garden"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Elvish Spirit Guide",
+      "Heronblade Elite",
+      "Loran of the Third Path",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 45,
+    "extra_in": "Spire Garden",
+    "extra_out": "Elvish Mystic"
+  },
+  {
+    "id": 193,
+    "removed": [
+      "Birds of Paradise",
+      "Delighted Halfling",
+      "Enduring Vitality",
+      "Otawara, Soaring City",
+      "Plaza of Heroes"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Reconnaissance",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 46,
+    "extra_in": "Gemstone Caverns",
+    "extra_out": "Birds of Paradise"
+  },
+  {
+    "id": 194,
+    "removed": [
+      "Arcane Denial",
+      "Arid Mesa",
+      "Fierce Guardianship",
+      "Hushwood Verge",
+      "Path to Exile",
+      "Voice of Victory"
+    ],
+    "added": [
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Faramir, Steward of Gondor",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 47,
+    "extra_in": "Spire Garden",
+    "extra_out": "Fierce Guardianship"
+  },
+  {
+    "id": 195,
+    "removed": [
+      "Captain Sisay",
+      "Eladamri's Call",
+      "Green Sun's Zenith",
+      "Spellseeker",
+      "Torens, Fist of the Angels",
+      "Voice of Victory"
+    ],
+    "added": [
+      "Aura Shards",
+      "Eldritch Evolution",
+      "Nature's Will",
+      "Reconnaissance",
+      "Simian Spirit Guide",
+      "Spire Garden"
+    ],
+    "paired_block": 48,
+    "extra_in": "Spire Garden",
+    "extra_out": "Eladamri's Call"
+  },
+  {
+    "id": 196,
+    "removed": [
+      "Beregond of the Guard",
+      "Kyler, Sigardian Emissary",
+      "Mother of Runes",
+      "Otawara, Soaring City",
+      "Samut, Hazoret's Champion",
+      "Scalding Tarn"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Heronblade Elite",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Spire Garden"
+    ],
+    "paired_block": 49,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Kyler, Sigardian Emissary"
+  },
+  {
+    "id": 197,
+    "removed": [
+      "Erode",
+      "Fierce Guardianship",
+      "Flare of Fortitude",
+      "Fyndhorn Elves",
+      "Horn of Gondor",
+      "Overwhelming Stampede"
+    ],
+    "added": [
+      "Aura Shards",
+      "Loran of the Third Path",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Starting Town"
+    ],
+    "paired_block": 50,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Fyndhorn Elves"
+  },
+  {
+    "id": 198,
+    "removed": [
+      "Erode",
+      "Gemstone Caverns",
+      "Jeska's Will",
+      "Mother of Runes",
+      "Mountain",
+      "Ranger-Captain of Eos"
+    ],
+    "added": [
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite",
+      "Nature's Will",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 51,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Mother of Runes"
+  },
+  {
+    "id": 199,
+    "removed": [
+      "Erode",
+      "Grand Abolisher",
+      "Intruder Alarm",
+      "Jeska's Will",
+      "Professional Face-Breaker"
+    ],
+    "added": [
+      "Faramir, Steward of Gondor",
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 52,
+    "extra_in": "Command Tower",
+    "extra_out": "Jeska's Will"
+  },
+  {
+    "id": 200,
+    "removed": [
+      "Bloodstained Mire",
+      "Dennick, Pious Apprentice",
+      "Enduring Vitality",
+      "Exotic Orchard",
+      "Jeska's Will",
+      "Sea of Clouds"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Loran of the Third Path",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Spire Garden"
+    ],
+    "paired_block": 53,
+    "extra_in": "Spire Garden",
+    "extra_out": "Jeska's Will"
+  },
+  {
+    "id": 201,
+    "removed": [
+      "Beast Whisperer",
+      "Drannith Magistrate",
+      "Misty Rainforest",
+      "Scalding Tarn",
+      "Sink into Stupor",
+      "Stomping Ground"
+    ],
+    "added": [
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 54,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Beast Whisperer"
+  },
+  {
+    "id": 202,
+    "removed": [
+      "Elvish Mystic",
+      "Green Sun's Zenith",
+      "Kinnan, Bonder Prodigy",
+      "Otawara, Soaring City",
+      "Professional Face-Breaker",
+      "Swords to Plowshares"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Loran of the Third Path",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 55,
+    "extra_in": "Starting Town",
+    "extra_out": "Swords to Plowshares"
+  },
+  {
+    "id": 203,
+    "removed": [
+      "Beregond of the Guard",
+      "Esper Sentinel",
+      "Kinnan, Bonder Prodigy",
+      "Mentor of the Meek",
+      "Professional Face-Breaker"
+    ],
+    "added": [
+      "Heronblade Elite",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 56,
+    "extra_in": "Flooded Strand",
+    "extra_out": "Professional Face-Breaker"
+  },
+  {
+    "id": 204,
+    "removed": [
+      "Beregond of the Guard",
+      "Containment Priest",
+      "Intruder Alarm",
+      "Sol Ring",
+      "The One Ring"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Reconnaissance",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 57,
+    "extra_in": "Misty Rainforest",
+    "extra_out": "Sol Ring"
+  },
+  {
+    "id": 205,
+    "removed": [
+      "Drannith Magistrate",
+      "Erode",
+      "Flawless Maneuver",
+      "Llanowar Elves",
+      "Rejuvenating Springs"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Starting Town"
+    ],
+    "paired_block": 58,
+    "extra_in": "Marsh Flats",
+    "extra_out": "Llanowar Elves"
+  },
+  {
+    "id": 206,
+    "removed": [
+      "Grand Abolisher",
+      "Henneth Annûn",
+      "Jetmir, Nexus of Revels",
+      "Kyler, Sigardian Emissary",
+      "Lavinia, Azorius Renegade",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Chord of Calling",
+      "Loran of the Third Path",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "paired_block": 59,
+    "extra_in": "Starting Town",
+    "extra_out": "Grand Abolisher"
+  },
+  {
+    "id": 207,
+    "removed": [
+      "Delighted Halfling",
+      "Elvish Mystic",
+      "Overwhelming Stampede",
+      "Plaza of Heroes",
+      "Ranger-Captain of Eos",
+      "Sol Ring"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Elvish Spirit Guide",
+      "Reconnaissance",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 60,
+    "extra_in": "Starting Town",
+    "extra_out": "Ranger-Captain of Eos"
+  },
+  {
+    "id": 208,
+    "removed": [
+      "Gaea's Cradle",
+      "Jeska's Will",
+      "Misty Rainforest",
+      "Mother of Runes",
+      "Selvala, Heart of the Wilds",
+      "Temple Garden"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Heronblade Elite",
+      "Starting Town"
+    ],
+    "paired_block": 61,
+    "extra_in": "Starting Town",
+    "extra_out": "Jeska's Will"
+  },
+  {
+    "id": 209,
+    "removed": [
+      "Boseiju, Who Endures",
+      "Command Tower",
+      "Greymond, Avacyn's Stalwart",
+      "Kinnan, Bonder Prodigy",
+      "Voice of Victory",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aura Shards",
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Loran of the Third Path",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "paired_block": 62,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Greymond, Avacyn's Stalwart"
+  },
+  {
+    "id": 210,
+    "removed": [
+      "Henneth Annûn",
+      "Plaza of Heroes",
+      "Rejuvenating Springs",
+      "Swan Song",
+      "Temple Garden",
+      "Thalia, Guardian of Thraben"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Chord of Calling",
+      "Elvish Spirit Guide",
+      "Loran of the Third Path",
+      "Nature's Will",
+      "Starting Town"
+    ],
+    "paired_block": 63,
+    "extra_in": "Starting Town",
+    "extra_out": "Swan Song"
+  },
+  {
+    "id": 211,
+    "removed": [
+      "Drannith Magistrate",
+      "Flare of Fortitude",
+      "Henneth Annûn",
+      "Path to Exile",
+      "Sink into Stupor",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 64,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Flare of Fortitude"
+  },
+  {
+    "id": 212,
+    "removed": [
+      "Fyndhorn Elves",
+      "Island",
+      "Noble Hierarch",
+      "Plaza of Heroes",
+      "Wooded Foothills",
+      "Yavimaya, Cradle of Growth"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Loran of the Third Path",
+      "Reconnaissance",
+      "Spire Garden",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 65,
+    "extra_in": "Starting Town",
+    "extra_out": "Noble Hierarch"
+  },
+  {
+    "id": 213,
+    "removed": [
+      "Bloom Tender",
+      "Enduring Vitality",
+      "Erode",
+      "Lavinia, Azorius Renegade",
+      "Marsh Flats",
+      "The Queen of Dale"
+    ],
+    "added": [
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 66,
+    "extra_in": "Spire Garden",
+    "extra_out": "Bloom Tender"
+  },
+  {
+    "id": 214,
+    "removed": [
+      "Beregond of the Guard",
+      "Forth Eorlingas!",
+      "Henneth Annûn",
+      "Lavinia, Azorius Renegade",
+      "Temple Garden"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Faramir, Steward of Gondor",
+      "Ragavan, Nimble Pilferer"
+    ],
+    "paired_block": 67,
+    "extra_in": "Yavimaya, Cradle of Growth",
+    "extra_out": "Beregond of the Guard"
+  },
+  {
+    "id": 215,
+    "removed": [
+      "Enduring Vitality",
+      "Greymond, Avacyn's Stalwart",
+      "Horn of Gondor",
+      "Professional Face-Breaker",
+      "Sacred Foundry",
+      "Stomping Ground"
+    ],
+    "added": [
+      "Aura Shards",
+      "Eldritch Evolution",
+      "Loran of the Third Path",
+      "Nature's Will",
+      "Reconnaissance",
+      "Starting Town"
+    ],
+    "paired_block": 68,
+    "extra_in": "Starting Town",
+    "extra_out": "Enduring Vitality"
+  },
+  {
+    "id": 216,
+    "removed": [
+      "Delighted Halfling",
+      "Drannith Magistrate",
+      "Elvish Mystic",
+      "Gaea's Cradle",
+      "Path to Exile",
+      "Ranger-Captain of Eos"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Reconnaissance",
+      "Spire Garden"
+    ],
+    "paired_block": 69,
+    "extra_in": "Spire Garden",
+    "extra_out": "Drannith Magistrate"
+  },
+  {
+    "id": 217,
+    "removed": [
+      "Beregond of the Guard",
+      "Elvish Mystic",
+      "Mana Confluence",
+      "Ranger-Captain of Eos",
+      "Yavimaya, Cradle of Growth"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Elvish Spirit Guide",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer"
+    ],
+    "paired_block": 70,
+    "extra_in": "Sea of Clouds",
+    "extra_out": "Elvish Mystic"
+  },
+  {
+    "id": 218,
+    "removed": [
+      "Lavinia, Azorius Renegade",
+      "Llanowar Elves",
+      "Mother of Runes",
+      "Professional Face-Breaker",
+      "Swan Song"
+    ],
+    "added": [
+      "Faramir, Steward of Gondor",
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 71,
+    "extra_in": "Spire Garden",
+    "extra_out": "Aurelia, the Warleader"
+  },
+  {
+    "id": 219,
+    "removed": [
+      "Birds of Paradise",
+      "Flare of Fortitude",
+      "Lavinia, Azorius Renegade",
+      "Mountain",
+      "Path to Exile",
+      "Spellseeker"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Faramir, Steward of Gondor",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 72,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Flare of Fortitude"
+  },
+  {
+    "id": 220,
+    "removed": [
+      "Arcane Denial",
+      "Erode",
+      "Mountain",
+      "Paladin Danse, Steel Maverick",
+      "Plains",
+      "The Queen of Dale"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Heronblade Elite",
+      "Loran of the Third Path",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "paired_block": 73,
+    "extra_in": "Starting Town",
+    "extra_out": "Erode"
+  },
+  {
+    "id": 221,
+    "removed": [
+      "Birds of Paradise",
+      "Elvish Mystic",
+      "Overwhelming Stampede",
+      "Plaza of Heroes",
+      "Recruiter of the Guard",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Elvish Spirit Guide",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 74,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Elvish Mystic"
+  },
+  {
+    "id": 222,
+    "removed": [
+      "Arcane Denial",
+      "City of Brass",
+      "Jetmir, Nexus of Revels",
+      "Mass Appeal",
+      "Otawara, Soaring City",
+      "Ranger-Captain of Eos"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Elvish Spirit Guide",
+      "Heronblade Elite",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 75,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Jetmir, Nexus of Revels"
+  },
+  {
+    "id": 223,
+    "removed": [
+      "Beast Whisperer",
+      "Birds of Paradise",
+      "Esper Sentinel",
+      "Flawless Maneuver",
+      "Galadriel, Light of Valinor",
+      "The One Ring"
+    ],
+    "added": [
+      "Aura Shards",
+      "Heronblade Elite",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "paired_block": 76,
+    "extra_in": "Starting Town",
+    "extra_out": "The One Ring"
+  },
+  {
+    "id": 224,
+    "removed": [
+      "Delighted Halfling",
+      "Forth Eorlingas!",
+      "Gemstone Caverns",
+      "Horn of Gondor",
+      "Inga and Esika",
+      "Kutzil, Malamet Exemplar"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Elvish Spirit Guide",
+      "Loran of the Third Path",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 77,
+    "extra_in": "Spire Garden",
+    "extra_out": "Inga and Esika"
+  },
+  {
+    "id": 225,
+    "removed": [
+      "Esper Sentinel",
+      "Gaea's Cradle",
+      "Paladin Danse, Steel Maverick",
+      "Thalia, Guardian of Thraben",
+      "The Queen of Dale"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Elvish Spirit Guide",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 78,
+    "extra_in": "Forest",
+    "extra_out": "Esper Sentinel"
+  },
+  {
+    "id": 226,
+    "removed": [
+      "Elvish Mystic",
+      "Gaea's Cradle",
+      "Llanowar Elves",
+      "Path to Exile",
+      "Swan Song",
+      "Swords to Plowshares"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Starting Town"
+    ],
+    "paired_block": 79,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Llanowar Elves"
+  },
+  {
+    "id": 227,
+    "removed": [
+      "Beregond of the Guard",
+      "Flooded Strand",
+      "Hallowed Fountain",
+      "Sink into Stupor",
+      "Torens, Fist of the Angels"
+    ],
+    "added": [
+      "Heronblade Elite",
+      "Loran of the Third Path",
+      "Reconnaissance",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 80,
+    "extra_in": "Rejuvenating Springs",
+    "extra_out": "Beregond of the Guard"
+  },
+  {
+    "id": 228,
+    "removed": [
+      "Chulane, Teller of Tales",
+      "Esper Sentinel",
+      "Lavinia, Azorius Renegade",
+      "Llanowar Elves",
+      "Overwhelming Stampede",
+      "Torens, Fist of the Angels"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 81,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Esper Sentinel"
+  },
+  {
+    "id": 229,
+    "removed": [
+      "Eladamri's Call",
+      "Enduring Vitality",
+      "Greymond, Avacyn's Stalwart",
+      "Intruder Alarm",
+      "Noble Hierarch",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Heronblade Elite",
+      "Starting Town"
+    ],
+    "paired_block": 82,
+    "extra_in": "Starting Town",
+    "extra_out": "Eladamri's Call"
+  },
+  {
+    "id": 230,
+    "removed": [
+      "Birds of Paradise",
+      "Fierce Guardianship",
+      "Henneth Annûn",
+      "Recruiter of the Guard",
+      "Roaming Throne",
+      "Voice of Victory"
+    ],
+    "added": [
+      "Aura Shards",
+      "Eldritch Evolution",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden"
+    ],
+    "paired_block": 83,
+    "extra_in": "Spire Garden",
+    "extra_out": "Voice of Victory"
+  },
+  {
+    "id": 231,
+    "removed": [
+      "Beregond of the Guard",
+      "Flare of Fortitude",
+      "Flawless Maneuver",
+      "Mentor of the Meek",
+      "Professional Face-Breaker",
+      "Sea of Clouds"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Faramir, Steward of Gondor",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 84,
+    "extra_in": "Starting Town",
+    "extra_out": "Flawless Maneuver"
+  },
+  {
+    "id": 232,
+    "removed": [
+      "Boromir, Warden of the Tower",
+      "Gaea's Cradle",
+      "Llanowar Elves",
+      "Samut, Hazoret's Champion",
+      "Wooded Foothills"
+    ],
+    "added": [
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 85,
+    "extra_in": "Starting Town",
+    "extra_out": "Simian Spirit Guide"
+  },
+  {
+    "id": 233,
+    "removed": [
+      "Drannith Magistrate",
+      "Fyndhorn Elves",
+      "Greymond, Avacyn's Stalwart",
+      "Horn of Gondor",
+      "Hushwood Verge",
+      "Jeska's Will"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Loran of the Third Path",
+      "Simian Spirit Guide",
+      "Spire Garden",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 86,
+    "extra_in": "Starting Town",
+    "extra_out": "Jeska's Will"
+  },
+  {
+    "id": 234,
+    "removed": [
+      "Command Tower",
+      "Forest",
+      "Llanowar Elves",
+      "Paladin Danse, Steel Maverick",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aura Shards",
+      "Chord of Calling",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer"
+    ],
+    "paired_block": 87,
+    "extra_in": "Plaza of Heroes",
+    "extra_out": "Paladin Danse, Steel Maverick"
+  },
+  {
+    "id": 235,
+    "removed": [
+      "Breeding Pool",
+      "Noble Hierarch",
+      "Selvala, Heart of the Wilds",
+      "Sink into Stupor",
+      "Sol Ring"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 88,
+    "extra_in": "Forest",
+    "extra_out": "Noble Hierarch"
+  },
+  {
+    "id": 236,
+    "removed": [
+      "Beregond of the Guard",
+      "Esper Sentinel",
+      "Fyndhorn Elves",
+      "Mana Confluence",
+      "Ranger-Captain of Eos"
+    ],
+    "added": [
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Starting Town"
+    ],
+    "paired_block": 89,
+    "extra_in": "Scalding Tarn",
+    "extra_out": "Fyndhorn Elves"
+  },
+  {
+    "id": 237,
+    "removed": [
+      "Archivist of Oghma",
+      "Captain Sisay",
+      "Island",
+      "Paladin Danse, Steel Maverick",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aura Shards",
+      "Elvish Spirit Guide",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool"
+    ],
+    "paired_block": 90,
+    "extra_in": "Gemstone Caverns",
+    "extra_out": "Paladin Danse, Steel Maverick"
+  },
+  {
+    "id": 238,
+    "removed": [
+      "Archivist of Oghma",
+      "Beregond of the Guard",
+      "Chulane, Teller of Tales",
+      "Enduring Vitality",
+      "Gemstone Caverns",
+      "Jetmir, Nexus of Revels"
+    ],
+    "added": [
+      "Aura Shards",
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Spire Garden"
+    ],
+    "paired_block": 91,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Chulane, Teller of Tales"
+  },
+  {
+    "id": 239,
+    "removed": [
+      "Forth Eorlingas!",
+      "Fyndhorn Elves",
+      "Mountain",
+      "Paths of the Dead",
+      "Voice of Victory",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 92,
+    "extra_in": "Spire Garden",
+    "extra_out": "Voice of Victory"
+  },
+  {
+    "id": 240,
+    "removed": [
+      "Breeding Pool",
+      "Fyndhorn Elves",
+      "Mentor of the Meek",
+      "Sacred Foundry",
+      "Temple Garden"
+    ],
+    "added": [
+      "Aura Shards",
+      "Elvish Spirit Guide",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance"
+    ],
+    "paired_block": 93,
+    "extra_in": "Bloodstained Mire",
+    "extra_out": "Fyndhorn Elves"
+  },
+  {
+    "id": 241,
+    "removed": [
+      "Horn of Gondor",
+      "Island",
+      "Spellseeker",
+      "Welcoming Vampire",
+      "Yavimaya, Cradle of Growth"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Faramir, Steward of Gondor",
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Spire Garden"
+    ],
+    "paired_block": 94,
+    "extra_in": "Paths of the Dead",
+    "extra_out": "Spellseeker"
+  },
+  {
+    "id": 242,
+    "removed": [
+      "Avacyn's Pilgrim",
+      "Forth Eorlingas!",
+      "Galadriel, Light of Valinor",
+      "Island",
+      "Paladin Danse, Steel Maverick"
+    ],
+    "added": [
+      "Aura Shards",
+      "Chord of Calling",
+      "Heronblade Elite",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 95,
+    "extra_in": "Bountiful Promenade",
+    "extra_out": "Forth Eorlingas!"
+  },
+  {
+    "id": 243,
+    "removed": [
+      "Birds of Paradise",
+      "Bloodstained Mire",
+      "Enduring Vitality",
+      "Fierce Guardianship",
+      "Mentor of the Meek",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Faramir, Steward of Gondor",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 96,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Birds of Paradise"
+  },
+  {
+    "id": 244,
+    "removed": [
+      "Beast Whisperer",
+      "Enduring Vitality",
+      "Mother of Runes",
+      "Noble Hierarch",
+      "Roaming Throne"
+    ],
+    "added": [
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Elvish Spirit Guide",
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite"
+    ],
+    "paired_block": 97,
+    "extra_in": "Windswept Heath",
+    "extra_out": "Enduring Vitality"
+  },
+  {
+    "id": 245,
+    "removed": [
+      "Avacyn's Pilgrim",
+      "Green Sun's Zenith",
+      "Jeska's Will",
+      "Otawara, Soaring City",
+      "Rejuvenating Springs",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Heronblade Elite",
+      "Loran of the Third Path",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 98,
+    "extra_in": "Spire Garden",
+    "extra_out": "Jeska's Will"
+  },
+  {
+    "id": 246,
+    "removed": [
+      "Bloom Tender",
+      "Dennick, Pious Apprentice",
+      "Eladamri's Call",
+      "Flooded Strand",
+      "Intruder Alarm",
+      "Otawara, Soaring City"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Loran of the Third Path",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "paired_block": 99,
+    "extra_in": "Starting Town",
+    "extra_out": "Eladamri's Call"
+  },
+  {
+    "id": 247,
+    "removed": [
+      "Flare of Fortitude",
+      "Henneth Annûn",
+      "Mentor of the Meek",
+      "Roaming Throne",
+      "Swan Song",
+      "Yavimaya, Cradle of Growth"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Faramir, Steward of Gondor",
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance",
+      "Spire Garden"
+    ],
+    "paired_block": 100,
+    "extra_in": "Spire Garden",
+    "extra_out": "Roaming Throne"
+  },
+  {
+    "id": 248,
+    "removed": [
+      "Boromir, Warden of the Tower",
+      "Containment Priest",
+      "Green Sun's Zenith",
+      "Path to Exile",
+      "Paths of the Dead",
+      "Spellseeker"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Reconnaissance",
+      "Simian Spirit Guide",
+      "Starting Town"
+    ],
+    "paired_block": 101,
+    "extra_in": "Starting Town",
+    "extra_out": "Green Sun's Zenith"
+  },
+  {
+    "id": 249,
+    "removed": [
+      "Birds of Paradise",
+      "Horn of Gondor",
+      "Kyler, Sigardian Emissary",
+      "Mentor of the Meek",
+      "Ranger-Captain of Eos",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Aura Shards",
+      "Chord of Calling",
+      "Faramir, Steward of Gondor",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 102,
+    "extra_in": "Spire Garden",
+    "extra_out": "Horn of Gondor"
+  },
+  {
+    "id": 250,
+    "removed": [
+      "Erode",
+      "Green Sun's Zenith",
+      "Kutzil, Malamet Exemplar",
+      "Kyler, Sigardian Emissary",
+      "Lavinia, Azorius Renegade",
+      "Wooded Foothills"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Faramir, Steward of Gondor",
+      "Reflecting Pool",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 103,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Kutzil, Malamet Exemplar"
+  },
+  {
+    "id": 251,
+    "removed": [
+      "Fierce Guardianship",
+      "Flare of Fortitude",
+      "Kutzil, Malamet Exemplar",
+      "Plains",
+      "Selvala, Heart of the Wilds",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite",
+      "Ragavan, Nimble Pilferer",
+      "Spire Garden"
+    ],
+    "paired_block": 104,
+    "extra_in": "Spire Garden",
+    "extra_out": "Kutzil, Malamet Exemplar"
+  },
+  {
+    "id": 252,
+    "removed": [
+      "Eladamri's Call",
+      "Fierce Guardianship",
+      "Kutzil, Malamet Exemplar",
+      "Windswept Heath",
+      "Yavimaya, Cradle of Growth"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Faramir, Steward of Gondor",
+      "Reflecting Pool",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 105,
+    "extra_in": "Breeding Pool",
+    "extra_out": "Kutzil, Malamet Exemplar"
+  },
+  {
+    "id": 253,
+    "removed": [
+      "Adeline, Resplendent Cathar",
+      "Mana Confluence",
+      "Mentor of the Meek",
+      "Recruiter of the Guard",
+      "Selvala, Heart of the Wilds",
+      "Windswept Heath"
+    ],
+    "added": [
+      "Faramir, Steward of Gondor",
+      "Loran of the Third Path",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 106,
+    "extra_in": "Starting Town",
+    "extra_out": "Adeline, Resplendent Cathar"
+  },
+  {
+    "id": 254,
+    "removed": [
+      "Arcane Signet",
+      "Esper Sentinel",
+      "Flooded Strand",
+      "Henneth Annûn",
+      "Plains",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite",
+      "Loran of the Third Path",
+      "Reconnaissance",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "paired_block": 107,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Esper Sentinel"
+  },
+  {
+    "id": 255,
+    "removed": [
+      "Avacyn's Pilgrim",
+      "Birds of Paradise",
+      "Enduring Vitality",
+      "Henneth Annûn",
+      "Windswept Heath"
+    ],
+    "added": [
+      "Aura Shards",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Spire Garden"
+    ],
+    "paired_block": 108,
+    "extra_in": "Hallowed Fountain",
+    "extra_out": "Birds of Paradise"
+  },
+  {
+    "id": 256,
+    "removed": [
+      "Fyndhorn Elves",
+      "Lavinia, Azorius Renegade",
+      "Mentor of the Meek",
+      "Recruiter of the Guard",
+      "Sacred Foundry"
+    ],
+    "added": [
+      "Aura Shards",
+      "Heronblade Elite",
+      "Nature's Will",
+      "Reflecting Pool",
+      "Starting Town"
+    ],
+    "paired_block": 109,
+    "extra_in": "Sink into Stupor",
+    "extra_out": "Recruiter of the Guard"
+  },
+  {
+    "id": 257,
+    "removed": [
+      "Bloom Tender",
+      "Breeding Pool",
+      "Galadriel, Light of Valinor",
+      "Mass Appeal",
+      "Misty Rainforest",
+      "Path to Exile"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Heronblade Elite",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 110,
+    "extra_in": "Spire Garden",
+    "extra_out": "Bloom Tender"
+  },
+  {
+    "id": 258,
+    "removed": [
+      "Boseiju, Who Endures",
+      "Green Sun's Zenith",
+      "Jetmir, Nexus of Revels",
+      "Otawara, Soaring City",
+      "Roaming Throne",
+      "Spellseeker"
+    ],
+    "added": [
+      "Aura Shards",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden"
+    ],
+    "paired_block": 111,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Roaming Throne"
+  },
+  {
+    "id": 259,
+    "removed": [
+      "Bloodstained Mire",
+      "Dennick, Pious Apprentice",
+      "Gemstone Caverns",
+      "Path to Exile",
+      "Paths of the Dead"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Eldritch Evolution",
+      "Heronblade Elite",
+      "Simian Spirit Guide",
+      "Spire Garden"
+    ],
+    "paired_block": 112,
+    "extra_in": "Gaea's Cradle",
+    "extra_out": "Dennick, Pious Apprentice"
+  },
+  {
+    "id": 260,
+    "removed": [
+      "Elvish Mystic",
+      "Grand Abolisher",
+      "Inga and Esika",
+      "Spectator Seating"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Elvish Spirit Guide",
+      "Heronblade Elite",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 113,
+    "extra_in": "Windswept Heath",
+    "extra_out": "Aura Shards"
+  },
+  {
+    "id": 261,
+    "removed": [
+      "Boromir, Warden of the Tower",
+      "Delighted Halfling",
+      "Eladamri's Call",
+      "Selvala, Heart of the Wilds",
+      "Spellseeker"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Elvish Spirit Guide",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 114,
+    "extra_in": "Scalding Tarn",
+    "extra_out": "Eladamri's Call"
+  },
+  {
+    "id": 262,
+    "removed": [
+      "Birds of Paradise",
+      "Fyndhorn Elves",
+      "Intruder Alarm",
+      "Plains",
+      "Samut, Hazoret's Champion"
+    ],
+    "added": [
+      "Heronblade Elite",
+      "Ragavan, Nimble Pilferer",
+      "Simian Spirit Guide",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 115,
+    "extra_in": "Hushwood Verge",
+    "extra_out": "Birds of Paradise"
+  },
+  {
+    "id": 263,
+    "removed": [
+      "Adeline, Resplendent Cathar",
+      "Beast Whisperer",
+      "Fierce Guardianship",
+      "Path to Exile",
+      "Roaming Throne"
+    ],
+    "added": [
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Starting Town"
+    ],
+    "paired_block": 116,
+    "extra_in": "Mana Confluence",
+    "extra_out": "Roaming Throne"
+  },
+  {
+    "id": 264,
+    "removed": [
+      "Birds of Paradise",
+      "Containment Priest",
+      "Esper Sentinel",
+      "Flare of Fortitude",
+      "Galadriel, Light of Valinor",
+      "Swan Song"
+    ],
+    "added": [
+      "Loran of the Third Path",
+      "Nature's Will",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 117,
+    "extra_in": "Spire Garden",
+    "extra_out": "Containment Priest"
+  },
+  {
+    "id": 265,
+    "removed": [
+      "Chulane, Teller of Tales",
+      "Hallowed Fountain",
+      "Henneth Annûn",
+      "Mass Appeal",
+      "Voice of Victory"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Ragavan, Nimble Pilferer",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 118,
+    "extra_in": "Exotic Orchard",
+    "extra_out": "Mass Appeal"
+  },
+  {
+    "id": 266,
+    "removed": [
+      "Delighted Halfling",
+      "Eladamri's Call",
+      "Enduring Vitality",
+      "Gaea's Cradle",
+      "Intruder Alarm",
+      "Sol Ring"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Elvish Spirit Guide",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 119,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Eladamri's Call"
+  },
+  {
+    "id": 267,
+    "removed": [
+      "Beast Whisperer",
+      "Bloom Tender",
+      "Drannith Magistrate",
+      "Island",
+      "Sacred Foundry"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Heronblade Elite",
+      "Ragavan, Nimble Pilferer",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 120,
+    "extra_in": "Windswept Heath",
+    "extra_out": "Drannith Magistrate"
+  },
+  {
+    "id": 268,
+    "removed": [
+      "Birds of Paradise",
+      "Drannith Magistrate",
+      "Flare of Fortitude",
+      "Path to Exile",
+      "Plains",
+      "Thalia, Guardian of Thraben"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aura Shards",
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 121,
+    "extra_in": "Starting Town",
+    "extra_out": "Flare of Fortitude"
+  },
+  {
+    "id": 269,
+    "removed": [
+      "Esper Sentinel",
+      "Henneth Annûn",
+      "Rejuvenating Springs",
+      "Stomping Ground"
+    ],
+    "added": [
+      "Loran of the Third Path",
+      "Ragavan, Nimble Pilferer",
+      "Reflecting Pool",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 122,
+    "extra_in": "Scalding Tarn",
+    "extra_out": "Aragorn and Arwen, Wed"
+  },
+  {
+    "id": 270,
+    "removed": [
+      "Archivist of Oghma",
+      "Birds of Paradise",
+      "Erode",
+      "Forth Eorlingas!",
+      "Green Sun's Zenith",
+      "The One Ring"
+    ],
+    "added": [
+      "Aura Shards",
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Heronblade Elite",
+      "Loran of the Third Path",
+      "Starting Town"
+    ],
+    "paired_block": 123,
+    "extra_in": "Starting Town",
+    "extra_out": "Erode"
+  },
+  {
+    "id": 271,
+    "removed": [
+      "Adeline, Resplendent Cathar",
+      "Chulane, Teller of Tales",
+      "Sink into Stupor",
+      "Stomping Ground",
+      "Witch Enchanter"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Heronblade Elite",
+      "Loran of the Third Path",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 124,
+    "extra_in": "Sea of Clouds",
+    "extra_out": "Adeline, Resplendent Cathar"
+  },
+  {
+    "id": 272,
+    "removed": [
+      "Delighted Halfling",
+      "Fyndhorn Elves",
+      "Mana Confluence",
+      "Noble Hierarch",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Elvish Spirit Guide",
+      "Reflecting Pool"
+    ],
+    "paired_block": 125,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Heronblade Elite"
+  },
+  {
+    "id": 273,
+    "removed": [
+      "Forth Eorlingas!",
+      "Greymond, Avacyn's Stalwart",
+      "Inga and Esika",
+      "Mass Appeal",
+      "Spellseeker",
+      "Torens, Fist of the Angels"
+    ],
+    "added": [
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Heronblade Elite",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 126,
+    "extra_in": "Starting Town",
+    "extra_out": "Mass Appeal"
+  },
+  {
+    "id": 274,
+    "removed": [
+      "Dennick, Pious Apprentice",
+      "Erode",
+      "Fyndhorn Elves",
+      "Path to Exile",
+      "Plains"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Reflecting Pool",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 127,
+    "extra_in": "Gemstone Caverns",
+    "extra_out": "Dennick, Pious Apprentice"
+  },
+  {
+    "id": 275,
+    "removed": [
+      "Arid Mesa",
+      "Elvish Mystic",
+      "Path to Exile",
+      "Selvala, Heart of the Wilds",
+      "Sol Ring",
+      "Swan Song"
+    ],
+    "added": [
+      "Elvish Spirit Guide",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 128,
+    "extra_in": "Spire Garden",
+    "extra_out": "Swan Song"
+  },
+  {
+    "id": 276,
+    "removed": [
+      "Dennick, Pious Apprentice",
+      "Fyndhorn Elves",
+      "Kinnan, Bonder Prodigy",
+      "Overwhelming Stampede",
+      "Paths of the Dead",
+      "Roaming Throne"
+    ],
+    "added": [
+      "Aura Shards",
+      "Chord of Calling",
+      "Elvish Spirit Guide",
+      "Heronblade Elite",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 129,
+    "extra_in": "Starting Town",
+    "extra_out": "Fyndhorn Elves"
+  },
+  {
+    "id": 277,
+    "removed": [
+      "Greymond, Avacyn's Stalwart",
+      "Kinnan, Bonder Prodigy",
+      "Lavinia, Azorius Renegade",
+      "Plains",
+      "Swords to Plowshares"
+    ],
+    "added": [
+      "Elvish Spirit Guide",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 130,
+    "extra_in": "Henneth Annûn",
+    "extra_out": "Lavinia, Azorius Renegade"
+  },
+  {
+    "id": 278,
+    "removed": [
+      "Arcane Denial",
+      "Avacyn's Pilgrim",
+      "City of Brass",
+      "Exotic Orchard",
+      "Noble Hierarch"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Heronblade Elite",
+      "Reflecting Pool"
+    ],
+    "paired_block": 131,
+    "extra_in": "Otawara, Soaring City",
+    "extra_out": "Arcane Denial"
+  },
+  {
+    "id": 279,
+    "removed": [
+      "Captain Sisay",
+      "City of Brass",
+      "Flawless Maneuver",
+      "Green Sun's Zenith",
+      "Spellseeker"
+    ],
+    "added": [
+      "Elvish Spirit Guide",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Starting Town"
+    ],
+    "paired_block": 132,
+    "extra_in": "Exotic Orchard",
+    "extra_out": "Flawless Maneuver"
+  },
+  {
+    "id": 280,
+    "removed": [
+      "Arcane Denial",
+      "Bloodstained Mire",
+      "Galadriel, Light of Valinor",
+      "Llanowar Elves",
+      "Mass Appeal"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aura Shards",
+      "Aurelia, the Warleader",
+      "Reflecting Pool",
+      "Simian Spirit Guide"
+    ],
+    "paired_block": 133,
+    "extra_in": "Hallowed Fountain",
+    "extra_out": "Mass Appeal"
+  },
+  {
+    "id": 281,
+    "removed": [
+      "Containment Priest",
+      "Inga and Esika",
+      "Llanowar Elves",
+      "The One Ring",
+      "Torens, Fist of the Angels"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 134,
+    "extra_in": "Windswept Heath",
+    "extra_out": "Torens, Fist of the Angels"
+  },
+  {
+    "id": 282,
+    "removed": [
+      "Containment Priest",
+      "Green Sun's Zenith",
+      "Inga and Esika",
+      "Samut, Hazoret's Champion",
+      "Spellseeker",
+      "The One Ring"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Elvish Spirit Guide",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 135,
+    "extra_in": "Starting Town",
+    "extra_out": "The One Ring"
+  },
+  {
+    "id": 283,
+    "removed": [
+      "Adeline, Resplendent Cathar",
+      "Erode",
+      "Forth Eorlingas!",
+      "Horn of Gondor",
+      "Inga and Esika"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 136,
+    "extra_in": "Plains",
+    "extra_out": "Erode"
+  },
+  {
+    "id": 284,
+    "removed": [
+      "Chulane, Teller of Tales",
+      "Delighted Halfling",
+      "Enduring Vitality",
+      "Flooded Strand",
+      "Torens, Fist of the Angels"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Reflecting Pool",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 137,
+    "extra_in": "Sacred Foundry",
+    "extra_out": "Chulane, Teller of Tales"
+  },
+  {
+    "id": 285,
+    "removed": [
+      "Arcane Denial",
+      "Bloom Tender",
+      "Lavinia, Azorius Renegade",
+      "Mass Appeal",
+      "Professional Face-Breaker"
+    ],
+    "added": [
+      "Eldritch Evolution",
+      "Simian Spirit Guide",
+      "Spire Garden",
+      "Starting Town",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 138,
+    "extra_in": "Hallowed Fountain",
+    "extra_out": "Bloom Tender"
+  },
+  {
+    "id": 286,
+    "removed": [
+      "Command Tower",
+      "Delighted Halfling",
+      "Fierce Guardianship",
+      "Flawless Maneuver",
+      "Mountain",
+      "Windswept Heath"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 139,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Fierce Guardianship"
+  },
+  {
+    "id": 287,
+    "removed": [
+      "Adeline, Resplendent Cathar",
+      "Drannith Magistrate",
+      "Erode",
+      "Kutzil, Malamet Exemplar",
+      "Plains",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Reflecting Pool",
+      "Spire Garden",
+      "Starting Town"
+    ],
+    "paired_block": 140,
+    "extra_in": "Starting Town",
+    "extra_out": "Welcoming Vampire"
+  },
+  {
+    "id": 288,
+    "removed": [
+      "Chulane, Teller of Tales",
+      "Erode",
+      "Flare of Fortitude",
+      "Inga and Esika",
+      "Jeska's Will"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Chord of Calling",
+      "Eldritch Evolution",
+      "Reflecting Pool"
+    ],
+    "paired_block": 141,
+    "extra_in": "Sink into Stupor",
+    "extra_out": "Jeska's Will"
+  },
+  {
+    "id": 289,
+    "removed": [
+      "Beregond of the Guard",
+      "Fyndhorn Elves",
+      "Intruder Alarm",
+      "Jeska's Will",
+      "Paladin Danse, Steel Maverick",
+      "Welcoming Vampire"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Heronblade Elite",
+      "Reflecting Pool",
+      "Spire Garden"
+    ],
+    "paired_block": 142,
+    "extra_in": "Spire Garden",
+    "extra_out": "Beregond of the Guard"
+  },
+  {
+    "id": 290,
+    "removed": [
+      "Adeline, Resplendent Cathar",
+      "Archivist of Oghma",
+      "Green Sun's Zenith",
+      "Professional Face-Breaker",
+      "Selvala, Heart of the Wilds",
+      "Yavimaya, Cradle of Growth"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Faramir, Steward of Gondor",
+      "Nature's Will",
+      "Reflecting Pool"
+    ],
+    "paired_block": 143,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Adeline, Resplendent Cathar"
+  },
+  {
+    "id": 291,
+    "removed": [
+      "Horn of Gondor",
+      "Kinnan, Bonder Prodigy",
+      "Kyler, Sigardian Emissary",
+      "Torens, Fist of the Angels",
+      "Windswept Heath"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Faramir, Steward of Gondor",
+      "Reconnaissance"
+    ],
+    "paired_block": 144,
+    "extra_in": "Exotic Orchard",
+    "extra_out": "Kinnan, Bonder Prodigy"
+  },
+  {
+    "id": 292,
+    "removed": [
+      "Adeline, Resplendent Cathar",
+      "Captain Sisay",
+      "Greymond, Avacyn's Stalwart",
+      "Hushwood Verge",
+      "Otawara, Soaring City",
+      "Spectator Seating"
+    ],
+    "added": [
+      "Aragorn and Arwen, Wed",
+      "Aurelia, the Warleader",
+      "Eldritch Evolution",
+      "Reflecting Pool",
+      "Simian Spirit Guide",
+      "Starting Town"
+    ],
+    "paired_block": 145,
+    "extra_in": "Reflecting Pool",
+    "extra_out": "Captain Sisay"
+  },
+  {
+    "id": 293,
+    "removed": [
+      "Command Tower",
+      "Flooded Strand",
+      "Gaea's Cradle",
+      "Plaza of Heroes",
+      "Ranger-Captain of Eos",
+      "Swan Song"
+    ],
+    "added": [
+      "Aurelia, the Warleader",
+      "Elvish Spirit Guide",
+      "Ragavan, Nimble Pilferer",
+      "Reconnaissance",
+      "Spire Garden",
+      "Thalia, Heretic Cathar"
+    ],
+    "paired_block": 146,
+    "extra_in": "Spire Garden",
+    "extra_out": "Swan Song"
+  }
+]

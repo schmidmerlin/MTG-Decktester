@@ -143,3 +143,13 @@ and removing broken links. Preserve existing report links and historical data.
 See [Review Swaps](REVIEW_SWAPS.md) for the complete workflow.
 
 For every completed test, follow [GitHub Pages](GITHUB_PAGES.md). Include the verified rendered URL in the chat and result summary, or the source link and publication status when deployment is pending.
+
+## Automated report validation
+
+The exploratory reporter runs `tools/report_validation.py` before publication.
+It rejects missing cards, missing metrics or standard columns, inconsistent
+counts, intervals and rank sums, and missing report dependencies. For adaptive
+exploration, validate the actual candidate coverage against 100 Drawn / 40 T4
+before marking the cohort complete. Paired supplementary arms may have lower
+coverage and must show this explicitly. Technical limits remain separate from
+completed games. A validation pass does not certify the accuracy of the pilot.

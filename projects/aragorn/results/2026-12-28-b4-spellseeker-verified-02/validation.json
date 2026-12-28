@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "outcomes": {
+    "free": {
+      "loss": 1391,
+      "win": 404,
+      "limit": 1
+    },
+    "plus": {
+      "loss": 1411,
+      "win": 384,
+      "limit": 1
+    }
+  },
+  "coverage": {
+    "Aragorn and Arwen, Wed": {
+      "drawn": 100,
+      "t4": 41
+    },
+    "Aura Shards": {
+      "drawn": 100,
+      "t4": 53
+    },
+    "Aurelia, the Warleader": {
+      "drawn": 100,
+      "t4": 52
+    },
+    "Chord of Calling": {
+      "drawn": 103,
+      "t4": 51
+    },
+    "Eldritch Evolution": {
+      "drawn": 102,
+      "t4": 54
+    },
+    "Elvish Spirit Guide": {
+      "drawn": 104,
+      "t4": 55
+    },
+    "Faramir, Steward of Gondor": {
+      "drawn": 104,
+      "t4": 62
+    },
+    "Heronblade Elite": {
+      "drawn": 102,
+      "t4": 62
+    },
+    "Loran of the Third Path": {
+      "drawn": 100,
+      "t4": 53
+    },
+    "Nature's Will": {
+      "drawn": 104,
+      "t4": 46
+    },
+    "Ragavan, Nimble Pilferer": {
+      "drawn": 102,
+      "t4": 58
+    },
+    "Reconnaissance": {
+      "drawn": 103,
+      "t4": 47
+    },
+    "Reflecting Pool": {
+      "drawn": 102,
+      "t4": 64
+    },
+    "Simian Spirit Guide": {
+      "drawn": 104,
+      "t4": 62
+    },
+    "Spire Garden": {
+      "drawn": 100,
+      "t4": 67
+    },
+    "Starting Town": {
+      "drawn": 104,
+      "t4": 62
+    },
+    "Thalia, Heretic Cathar": {
+      "drawn": 104,
+      "t4": 55
+    }
+  },
+  "note": "Paired arms have different decks; conditional card WR is descriptive."
+}

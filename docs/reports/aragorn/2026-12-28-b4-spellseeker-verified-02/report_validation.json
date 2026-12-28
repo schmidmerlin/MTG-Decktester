@@ -1,0 +1,17 @@
+{
+  "free": {
+    "status": "passed",
+    "cards": 117,
+    "below_target": []
+  },
+  "plus_land": {
+    "status": "passed",
+    "cards": 117,
+    "below_target": [
+      "Aurelia, the Warleader",
+      "Faramir, Steward of Gondor",
+      "Heronblade Elite",
+      "Thalia, Heretic Cathar"
+    ]
+  }
+}
