@@ -1,0 +1,9 @@
+{
+  "context": "B4 cumulative sequence through Imperial Recruiter; deferred candidates for future swaps. No automatic mainboard changes.",
+  "deferred": ["Chord of Calling", "Eldritch Evolution", "Ragavan, Nimble Pilferer", "Loran of the Third Path", "Elvish Spirit Guide", "Simian Spirit Guide"],
+  "other_unselected": ["Thalia, Heretic Cathar", "Aurelia, the Warleader", "Faramir, Steward of Gondor", "Aragorn and Arwen, Wed", "Nature's Will", "Reconnaissance"],
+  "removed_in_sequence": ["Aura Shards", "Bloom Tender", "Mass Appeal", "Welcoming Vampire", "Kinnan, Bonder Prodigy"],
+  "land_options_proposed": ["Starting Town", "Spire Garden", "Reflecting Pool"],
+  "land_notes": "Spire Garden was previously tested as Arcane Signet to Spire Garden. Starting Town was requested. Reflecting Pool is a proposed third option. Test land count separately; validate rules before any future simulation.",
+  "status": "Planning only for deferred pool"
+}
