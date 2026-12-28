@@ -1,0 +1,72 @@
+{
+  "bracket": "B4",
+  "games_per_version": 300,
+  "versions": [
+    {
+      "id": 0,
+      "removed": [
+        "Aura Shards",
+        "Heronblade Elite"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker"
+      ],
+      "target": null
+    },
+    {
+      "id": 1,
+      "removed": [
+        "Aura Shards",
+        "Heronblade Elite",
+        "Kinnan, Bonder Prodigy"
+      ],
+      "added": [
+        "Jeska's Will",
+        "Spellseeker",
+        "Imperial Recruiter"
+      ],
+      "target": "Kinnan, Bonder Prodigy"
+    }
+  ],
+  "results": [
+    {
+      "id": 0,
+      "outcomes": {
+        "win": 74,
+        "loss": 226
+      }
+    },
+    {
+      "id": 1,
+      "outcomes": {
+        "loss": 231,
+        "win": 69
+      },
+      "adjacent": {
+        "n": 300,
+        "candidate_wins": 69,
+        "reference_wins": 74,
+        "candidate_only": 31,
+        "reference_only": 36,
+        "candidate_wr": 23.0,
+        "reference_wr": 24.666666666666668,
+        "delta_pp": -1.6666666666666667,
+        "lo": -7.020033444711582,
+        "hi": 3.686700111378248
+      }
+    }
+  ],
+  "totals": {
+    "0": {
+      "win": 74,
+      "loss": 226
+    },
+    "1": {
+      "loss": 231,
+      "win": 69
+    }
+  },
+  "run_sha256": "73b68da2209ba936a76992aab952cc7fc7fcea95c71b410d172a6e86c856395b",
+  "method": "Adjacent paired seeds; limits excluded per pair"
+}
