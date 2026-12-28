@@ -128,3 +128,7 @@ runners remain available for inspecting old procedures.
 ## Optional Board Context Review
 
 [Board Context Review](BOARD_CONTEXT_REVIEW.md) defines fixed-deck baseline planning and opt-in board observations. It does not start simulations automatically.
+
+## Optional Package Discovery
+
+[Package Discovery](PACKAGE_CONTEXT.md) defines opt-in cast-time battlefield collection and exploratory pair analysis. It does not start games automatically.
