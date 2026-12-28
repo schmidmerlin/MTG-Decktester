@@ -1,0 +1,1639 @@
+{
+  "status": "finished",
+  "source_run_sha256": "ef552d238e3e87cafe7011eac20097b20410ed6d1c5f81416fd033f26dc7a0bf",
+  "seed_start": 2061000000,
+  "games": 500,
+  "reference_deck": [
+    "Adeline, Resplendent Cathar",
+    "Arcane Denial",
+    "Arcane Signet",
+    "Archivist of Oghma",
+    "Arid Mesa",
+    "Avacyn's Pilgrim",
+    "Beast Whisperer",
+    "Beregond of the Guard",
+    "Birds of Paradise",
+    "Bloodstained Mire",
+    "Bloom Tender",
+    "Boromir, Warden of the Tower",
+    "Boseiju, Who Endures",
+    "Bountiful Promenade",
+    "Breeding Pool",
+    "Captain Sisay",
+    "Chulane, Teller of Tales",
+    "City of Brass",
+    "Command Tower",
+    "Containment Priest",
+    "Delighted Halfling",
+    "Dennick, Pious Apprentice",
+    "Drannith Magistrate",
+    "Eladamri's Call",
+    "Elvish Mystic",
+    "Enduring Vitality",
+    "Erode",
+    "Esper Sentinel",
+    "Exotic Orchard",
+    "Fierce Guardianship",
+    "Flare of Fortitude",
+    "Flawless Maneuver",
+    "Flooded Strand",
+    "Forest",
+    "Forth Eorlingas!",
+    "Fyndhorn Elves",
+    "Gaea's Cradle",
+    "Galadriel, Light of Valinor",
+    "Gemstone Caverns",
+    "Grand Abolisher",
+    "Green Sun's Zenith",
+    "Greymond, Avacyn's Stalwart",
+    "Hallowed Fountain",
+    "Henneth Annûn",
+    "Horn of Gondor",
+    "Hushwood Verge",
+    "Inga and Esika",
+    "Intruder Alarm",
+    "Island",
+    "Jeska's Will",
+    "Jetmir, Nexus of Revels",
+    "Kinnan, Bonder Prodigy",
+    "Kutzil, Malamet Exemplar",
+    "Kyler, Sigardian Emissary",
+    "Lavinia, Azorius Renegade",
+    "Llanowar Elves",
+    "Mana Confluence",
+    "Marsh Flats",
+    "Mass Appeal",
+    "Mentor of the Meek",
+    "Misty Rainforest",
+    "Mother of Runes",
+    "Mountain",
+    "Noble Hierarch",
+    "Otawara, Soaring City",
+    "Overwhelming Stampede",
+    "Paladin Danse, Steel Maverick",
+    "Path to Exile",
+    "Paths of the Dead",
+    "Plains",
+    "Plaza of Heroes",
+    "Professional Face-Breaker",
+    "Ranger-Captain of Eos",
+    "Recruiter of the Guard",
+    "Rejuvenating Springs",
+    "Roaming Throne",
+    "Sacred Foundry",
+    "Samut, Hazoret's Champion",
+    "Scalding Tarn",
+    "Sea of Clouds",
+    "Selvala, Heart of the Wilds",
+    "Sink into Stupor",
+    "Sol Ring",
+    "Spectator Seating",
+    "Spellseeker",
+    "Stomping Ground",
+    "Swan Song",
+    "Swords to Plowshares",
+    "Temple Garden",
+    "Thalia, Guardian of Thraben",
+    "The One Ring",
+    "The Queen of Dale",
+    "Torens, Fist of the Angels",
+    "Voice of Victory",
+    "Welcoming Vampire",
+    "Windswept Heath",
+    "Witch Enchanter",
+    "Wooded Foothills",
+    "Yavimaya, Cradle of Growth"
+  ],
+  "incoming": [
+    "Aragorn and Arwen, Wed",
+    "Chord of Calling",
+    "Eldritch Evolution",
+    "Nature's Will",
+    "Elvish Spirit Guide"
+  ],
+  "outgoing": [
+    "Arcane Signet",
+    "Birds of Paradise",
+    "Adeline, Resplendent Cathar",
+    "Beregond of the Guard",
+    "Green Sun's Zenith",
+    "Fyndhorn Elves",
+    "Esper Sentinel",
+    "The Queen of Dale",
+    "Flare of Fortitude",
+    "Avacyn's Pilgrim"
+  ],
+  "versions": [
+    {
+      "id": 0,
+      "label": "S1",
+      "removed": [
+        "Arcane Signet"
+      ],
+      "added": [
+        "Aragorn and Arwen, Wed"
+      ]
+    },
+    {
+      "id": 1,
+      "label": "S2",
+      "removed": [
+        "Birds of Paradise"
+      ],
+      "added": [
+        "Aragorn and Arwen, Wed"
+      ]
+    },
+    {
+      "id": 2,
+      "label": "S3",
+      "removed": [
+        "Adeline, Resplendent Cathar"
+      ],
+      "added": [
+        "Aragorn and Arwen, Wed"
+      ]
+    },
+    {
+      "id": 3,
+      "label": "S4",
+      "removed": [
+        "Beregond of the Guard"
+      ],
+      "added": [
+        "Aragorn and Arwen, Wed"
+      ]
+    },
+    {
+      "id": 4,
+      "label": "S5",
+      "removed": [
+        "Green Sun's Zenith"
+      ],
+      "added": [
+        "Aragorn and Arwen, Wed"
+      ]
+    },
+    {
+      "id": 5,
+      "label": "S6",
+      "removed": [
+        "Fyndhorn Elves"
+      ],
+      "added": [
+        "Aragorn and Arwen, Wed"
+      ]
+    },
+    {
+      "id": 6,
+      "label": "S7",
+      "removed": [
+        "Esper Sentinel"
+      ],
+      "added": [
+        "Aragorn and Arwen, Wed"
+      ]
+    },
+    {
+      "id": 7,
+      "label": "S8",
+      "removed": [
+        "The Queen of Dale"
+      ],
+      "added": [
+        "Aragorn and Arwen, Wed"
+      ]
+    },
+    {
+      "id": 8,
+      "label": "S9",
+      "removed": [
+        "Flare of Fortitude"
+      ],
+      "added": [
+        "Aragorn and Arwen, Wed"
+      ]
+    },
+    {
+      "id": 9,
+      "label": "S10",
+      "removed": [
+        "Avacyn's Pilgrim"
+      ],
+      "added": [
+        "Aragorn and Arwen, Wed"
+      ]
+    },
+    {
+      "id": 10,
+      "label": "S11",
+      "removed": [
+        "Arcane Signet"
+      ],
+      "added": [
+        "Chord of Calling"
+      ]
+    },
+    {
+      "id": 11,
+      "label": "S12",
+      "removed": [
+        "Birds of Paradise"
+      ],
+      "added": [
+        "Chord of Calling"
+      ]
+    },
+    {
+      "id": 12,
+      "label": "S13",
+      "removed": [
+        "Adeline, Resplendent Cathar"
+      ],
+      "added": [
+        "Chord of Calling"
+      ]
+    },
+    {
+      "id": 13,
+      "label": "S14",
+      "removed": [
+        "Beregond of the Guard"
+      ],
+      "added": [
+        "Chord of Calling"
+      ]
+    },
+    {
+      "id": 14,
+      "label": "S15",
+      "removed": [
+        "Green Sun's Zenith"
+      ],
+      "added": [
+        "Chord of Calling"
+      ]
+    },
+    {
+      "id": 15,
+      "label": "S16",
+      "removed": [
+        "Fyndhorn Elves"
+      ],
+      "added": [
+        "Chord of Calling"
+      ]
+    },
+    {
+      "id": 16,
+      "label": "S17",
+      "removed": [
+        "Esper Sentinel"
+      ],
+      "added": [
+        "Chord of Calling"
+      ]
+    },
+    {
+      "id": 17,
+      "label": "S18",
+      "removed": [
+        "The Queen of Dale"
+      ],
+      "added": [
+        "Chord of Calling"
+      ]
+    },
+    {
+      "id": 18,
+      "label": "S19",
+      "removed": [
+        "Flare of Fortitude"
+      ],
+      "added": [
+        "Chord of Calling"
+      ]
+    },
+    {
+      "id": 19,
+      "label": "S20",
+      "removed": [
+        "Avacyn's Pilgrim"
+      ],
+      "added": [
+        "Chord of Calling"
+      ]
+    },
+    {
+      "id": 20,
+      "label": "S21",
+      "removed": [
+        "Arcane Signet"
+      ],
+      "added": [
+        "Eldritch Evolution"
+      ]
+    },
+    {
+      "id": 21,
+      "label": "S22",
+      "removed": [
+        "Birds of Paradise"
+      ],
+      "added": [
+        "Eldritch Evolution"
+      ]
+    },
+    {
+      "id": 22,
+      "label": "S23",
+      "removed": [
+        "Adeline, Resplendent Cathar"
+      ],
+      "added": [
+        "Eldritch Evolution"
+      ]
+    },
+    {
+      "id": 23,
+      "label": "S24",
+      "removed": [
+        "Beregond of the Guard"
+      ],
+      "added": [
+        "Eldritch Evolution"
+      ]
+    },
+    {
+      "id": 24,
+      "label": "S25",
+      "removed": [
+        "Green Sun's Zenith"
+      ],
+      "added": [
+        "Eldritch Evolution"
+      ]
+    },
+    {
+      "id": 25,
+      "label": "S26",
+      "removed": [
+        "Fyndhorn Elves"
+      ],
+      "added": [
+        "Eldritch Evolution"
+      ]
+    },
+    {
+      "id": 26,
+      "label": "S27",
+      "removed": [
+        "Esper Sentinel"
+      ],
+      "added": [
+        "Eldritch Evolution"
+      ]
+    },
+    {
+      "id": 27,
+      "label": "S28",
+      "removed": [
+        "The Queen of Dale"
+      ],
+      "added": [
+        "Eldritch Evolution"
+      ]
+    },
+    {
+      "id": 28,
+      "label": "S29",
+      "removed": [
+        "Flare of Fortitude"
+      ],
+      "added": [
+        "Eldritch Evolution"
+      ]
+    },
+    {
+      "id": 29,
+      "label": "S30",
+      "removed": [
+        "Avacyn's Pilgrim"
+      ],
+      "added": [
+        "Eldritch Evolution"
+      ]
+    },
+    {
+      "id": 30,
+      "label": "S31",
+      "removed": [
+        "Arcane Signet"
+      ],
+      "added": [
+        "Nature's Will"
+      ]
+    },
+    {
+      "id": 31,
+      "label": "S32",
+      "removed": [
+        "Birds of Paradise"
+      ],
+      "added": [
+        "Nature's Will"
+      ]
+    },
+    {
+      "id": 32,
+      "label": "S33",
+      "removed": [
+        "Adeline, Resplendent Cathar"
+      ],
+      "added": [
+        "Nature's Will"
+      ]
+    },
+    {
+      "id": 33,
+      "label": "S34",
+      "removed": [
+        "Beregond of the Guard"
+      ],
+      "added": [
+        "Nature's Will"
+      ]
+    },
+    {
+      "id": 34,
+      "label": "S35",
+      "removed": [
+        "Green Sun's Zenith"
+      ],
+      "added": [
+        "Nature's Will"
+      ]
+    },
+    {
+      "id": 35,
+      "label": "S36",
+      "removed": [
+        "Fyndhorn Elves"
+      ],
+      "added": [
+        "Nature's Will"
+      ]
+    },
+    {
+      "id": 36,
+      "label": "S37",
+      "removed": [
+        "Esper Sentinel"
+      ],
+      "added": [
+        "Nature's Will"
+      ]
+    },
+    {
+      "id": 37,
+      "label": "S38",
+      "removed": [
+        "The Queen of Dale"
+      ],
+      "added": [
+        "Nature's Will"
+      ]
+    },
+    {
+      "id": 38,
+      "label": "S39",
+      "removed": [
+        "Flare of Fortitude"
+      ],
+      "added": [
+        "Nature's Will"
+      ]
+    },
+    {
+      "id": 39,
+      "label": "S40",
+      "removed": [
+        "Avacyn's Pilgrim"
+      ],
+      "added": [
+        "Nature's Will"
+      ]
+    },
+    {
+      "id": 40,
+      "label": "S41",
+      "removed": [
+        "Arcane Signet"
+      ],
+      "added": [
+        "Elvish Spirit Guide"
+      ]
+    },
+    {
+      "id": 41,
+      "label": "S42",
+      "removed": [
+        "Birds of Paradise"
+      ],
+      "added": [
+        "Elvish Spirit Guide"
+      ]
+    },
+    {
+      "id": 42,
+      "label": "S43",
+      "removed": [
+        "Adeline, Resplendent Cathar"
+      ],
+      "added": [
+        "Elvish Spirit Guide"
+      ]
+    },
+    {
+      "id": 43,
+      "label": "S44",
+      "removed": [
+        "Beregond of the Guard"
+      ],
+      "added": [
+        "Elvish Spirit Guide"
+      ]
+    },
+    {
+      "id": 44,
+      "label": "S45",
+      "removed": [
+        "Green Sun's Zenith"
+      ],
+      "added": [
+        "Elvish Spirit Guide"
+      ]
+    },
+    {
+      "id": 45,
+      "label": "S46",
+      "removed": [
+        "Fyndhorn Elves"
+      ],
+      "added": [
+        "Elvish Spirit Guide"
+      ]
+    },
+    {
+      "id": 46,
+      "label": "S47",
+      "removed": [
+        "Esper Sentinel"
+      ],
+      "added": [
+        "Elvish Spirit Guide"
+      ]
+    },
+    {
+      "id": 47,
+      "label": "S48",
+      "removed": [
+        "The Queen of Dale"
+      ],
+      "added": [
+        "Elvish Spirit Guide"
+      ]
+    },
+    {
+      "id": 48,
+      "label": "S49",
+      "removed": [
+        "Flare of Fortitude"
+      ],
+      "added": [
+        "Elvish Spirit Guide"
+      ]
+    },
+    {
+      "id": 49,
+      "label": "S50",
+      "removed": [
+        "Avacyn's Pilgrim"
+      ],
+      "added": [
+        "Elvish Spirit Guide"
+      ]
+    }
+  ],
+  "validation": {
+    "ready": true,
+    "missing": [],
+    "test_error": null
+  },
+  "results": [
+    {
+      "label": "S1",
+      "outcomes": {
+        "win": 109,
+        "loss": 391
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 107,
+        "reference_wins": 116,
+        "candidate_only": 59,
+        "reference_only": 68,
+        "excluded": 2,
+        "candidate_wr": 21.485943775100402,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -1.8072289156626504,
+        "lo": -6.244201900594952,
+        "hi": 2.6297440692696514
+      }
+    },
+    {
+      "label": "S2",
+      "outcomes": {
+        "loss": 390,
+        "win": 110
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 108,
+        "reference_wins": 116,
+        "candidate_only": 59,
+        "reference_only": 67,
+        "excluded": 2,
+        "candidate_wr": 21.686746987951807,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -1.6064257028112447,
+        "lo": -6.026472680542468,
+        "hi": 2.813621274919978
+      }
+    },
+    {
+      "label": "S3",
+      "outcomes": {
+        "win": 118,
+        "loss": 382
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 116,
+        "reference_wins": 116,
+        "candidate_only": 64,
+        "reference_only": 64,
+        "excluded": 2,
+        "candidate_wr": 23.29317269076305,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": 0.0,
+        "lo": -4.45726228284712,
+        "hi": 4.45726228284712
+      }
+    },
+    {
+      "label": "S4",
+      "outcomes": {
+        "loss": 392,
+        "win": 108
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 106,
+        "reference_wins": 116,
+        "candidate_only": 58,
+        "reference_only": 68,
+        "excluded": 2,
+        "candidate_wr": 21.285140562248998,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.0080321285140563,
+        "lo": -6.426809687063149,
+        "hi": 2.410745430035037
+      }
+    },
+    {
+      "label": "S5",
+      "outcomes": {
+        "loss": 378,
+        "win": 122
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 120,
+        "reference_wins": 116,
+        "candidate_only": 61,
+        "reference_only": 57,
+        "excluded": 2,
+        "candidate_wr": 24.096385542168676,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": 0.8032128514056224,
+        "lo": -3.475814646220285,
+        "hi": 5.08224034903153
+      }
+    },
+    {
+      "label": "S6",
+      "outcomes": {
+        "loss": 380,
+        "win": 120
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 118,
+        "reference_wins": 116,
+        "candidate_only": 68,
+        "reference_only": 66,
+        "excluded": 2,
+        "candidate_wr": 23.694779116465863,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": 0.4016064257028112,
+        "lo": -4.158789912939772,
+        "hi": 4.962002764345395
+      }
+    },
+    {
+      "label": "S7",
+      "outcomes": {
+        "loss": 392,
+        "win": 108
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 107,
+        "reference_wins": 116,
+        "candidate_only": 58,
+        "reference_only": 67,
+        "excluded": 2,
+        "candidate_wr": 21.485943775100402,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -1.8072289156626504,
+        "lo": -6.209081306558599,
+        "hi": 2.5946234752332975
+      }
+    },
+    {
+      "label": "S8",
+      "outcomes": {
+        "loss": 394,
+        "win": 106
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 105,
+        "reference_wins": 116,
+        "candidate_only": 39,
+        "reference_only": 50,
+        "excluded": 2,
+        "candidate_wr": 21.08433734939759,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.208835341365462,
+        "lo": -5.920464532408047,
+        "hi": 1.5027938496771236
+      }
+    },
+    {
+      "label": "S9",
+      "outcomes": {
+        "loss": 390,
+        "win": 110
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 109,
+        "reference_wins": 116,
+        "candidate_only": 56,
+        "reference_only": 63,
+        "excluded": 2,
+        "candidate_wr": 21.88755020080321,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -1.4056224899598393,
+        "lo": -5.701551209732469,
+        "hi": 2.89030622981279
+      }
+    },
+    {
+      "label": "S10",
+      "outcomes": {
+        "loss": 392,
+        "win": 108
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 106,
+        "reference_wins": 116,
+        "candidate_only": 61,
+        "reference_only": 71,
+        "excluded": 2,
+        "candidate_wr": 21.285140562248998,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.0080321285140563,
+        "lo": -6.530959223359287,
+        "hi": 2.514894966331175
+      }
+    },
+    {
+      "label": "S11",
+      "outcomes": {
+        "win": 110,
+        "loss": 390
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 108,
+        "reference_wins": 116,
+        "candidate_only": 61,
+        "reference_only": 69,
+        "excluded": 2,
+        "candidate_wr": 21.686746987951807,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -1.6064257028112447,
+        "lo": -6.096154523231948,
+        "hi": 2.883303117609458
+      }
+    },
+    {
+      "label": "S12",
+      "outcomes": {
+        "loss": 393,
+        "win": 107
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 105,
+        "reference_wins": 116,
+        "candidate_only": 51,
+        "reference_only": 62,
+        "excluded": 2,
+        "candidate_wr": 21.08433734939759,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.208835341365462,
+        "lo": -6.392289515273859,
+        "hi": 1.974618832542936
+      }
+    },
+    {
+      "label": "S13",
+      "outcomes": {
+        "win": 117,
+        "loss": 383
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 115,
+        "reference_wins": 116,
+        "candidate_only": 65,
+        "reference_only": 66,
+        "excluded": 2,
+        "candidate_wr": 23.092369477911646,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -0.2008032128514056,
+        "lo": -4.709961957371476,
+        "hi": 4.308355531668666
+      }
+    },
+    {
+      "label": "S14",
+      "outcomes": {
+        "loss": 395,
+        "win": 105
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 103,
+        "reference_wins": 116,
+        "candidate_only": 56,
+        "reference_only": 69,
+        "excluded": 2,
+        "candidate_wr": 20.68273092369478,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.610441767068273,
+        "lo": -7.009177651463839,
+        "hi": 1.7882941173272924
+      }
+    },
+    {
+      "label": "S15",
+      "outcomes": {
+        "loss": 381,
+        "win": 119
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 117,
+        "reference_wins": 116,
+        "candidate_only": 60,
+        "reference_only": 59,
+        "excluded": 2,
+        "candidate_wr": 23.49397590361446,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": 0.2008032128514056,
+        "lo": -4.0968663645574654,
+        "hi": 4.4984727902602755
+      }
+    },
+    {
+      "label": "S16",
+      "outcomes": {
+        "loss": 384,
+        "win": 116
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 114,
+        "reference_wins": 116,
+        "candidate_only": 65,
+        "reference_only": 67,
+        "excluded": 2,
+        "candidate_wr": 22.89156626506024,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -0.4016064257028112,
+        "lo": -4.92783995566147,
+        "hi": 4.124627104255847
+      }
+    },
+    {
+      "label": "S17",
+      "outcomes": {
+        "loss": 398,
+        "win": 102
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 101,
+        "reference_wins": 116,
+        "candidate_only": 54,
+        "reference_only": 69,
+        "excluded": 2,
+        "candidate_wr": 20.281124497991968,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -3.0120481927710845,
+        "lo": -7.373355219316954,
+        "hi": 1.349258833774785
+      }
+    },
+    {
+      "label": "S18",
+      "outcomes": {
+        "loss": 396,
+        "win": 104
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 103,
+        "reference_wins": 116,
+        "candidate_only": 39,
+        "reference_only": 52,
+        "excluded": 2,
+        "candidate_wr": 20.68273092369478,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.610441767068273,
+        "lo": -6.361662344208955,
+        "hi": 1.140778810072409
+      }
+    },
+    {
+      "label": "S19",
+      "outcomes": {
+        "loss": 394,
+        "win": 106
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 105,
+        "reference_wins": 116,
+        "candidate_only": 55,
+        "reference_only": 66,
+        "excluded": 2,
+        "candidate_wr": 21.08433734939759,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.208835341365462,
+        "lo": -6.5381526104417675,
+        "hi": 2.1204819277108435
+      }
+    },
+    {
+      "label": "S20",
+      "outcomes": {
+        "loss": 396,
+        "win": 104
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 102,
+        "reference_wins": 116,
+        "candidate_only": 56,
+        "reference_only": 70,
+        "excluded": 2,
+        "candidate_wr": 20.481927710843372,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.8112449799196786,
+        "lo": -7.226635636418852,
+        "hi": 1.6041456765794948
+      }
+    },
+    {
+      "label": "S21",
+      "outcomes": {
+        "win": 104,
+        "loss": 396
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 102,
+        "reference_wins": 116,
+        "candidate_only": 56,
+        "reference_only": 70,
+        "excluded": 2,
+        "candidate_wr": 20.481927710843372,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.8112449799196786,
+        "lo": -7.226635636418852,
+        "hi": 1.6041456765794948
+      }
+    },
+    {
+      "label": "S22",
+      "outcomes": {
+        "loss": 400,
+        "win": 100
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 98,
+        "reference_wins": 116,
+        "candidate_only": 51,
+        "reference_only": 69,
+        "excluded": 2,
+        "candidate_wr": 19.67871485943775,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -3.614457831325301,
+        "lo": -7.918468322278629,
+        "hi": 0.6895526596280281
+      }
+    },
+    {
+      "label": "S23",
+      "outcomes": {
+        "win": 106,
+        "loss": 394
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 104,
+        "reference_wins": 116,
+        "candidate_only": 58,
+        "reference_only": 70,
+        "excluded": 2,
+        "candidate_wr": 20.883534136546185,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.4096385542168677,
+        "lo": -6.861863432234172,
+        "hi": 2.0425863238004363
+      }
+    },
+    {
+      "label": "S24",
+      "outcomes": {
+        "loss": 399,
+        "win": 101
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 99,
+        "reference_wins": 116,
+        "candidate_only": 52,
+        "reference_only": 69,
+        "excluded": 2,
+        "candidate_wr": 19.879518072289155,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -3.413654618473896,
+        "lo": -7.736920421898175,
+        "hi": 0.9096111849503825
+      }
+    },
+    {
+      "label": "S25",
+      "outcomes": {
+        "loss": 382,
+        "win": 118
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 116,
+        "reference_wins": 116,
+        "candidate_only": 59,
+        "reference_only": 59,
+        "excluded": 2,
+        "candidate_wr": 23.29317269076305,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": 0.0,
+        "lo": -4.279610153878285,
+        "hi": 4.279610153878285
+      }
+    },
+    {
+      "label": "S26",
+      "outcomes": {
+        "loss": 384,
+        "win": 115,
+        "limit": 1
+      },
+      "paired": {
+        "n": 497,
+        "candidate_wins": 113,
+        "reference_wins": 116,
+        "candidate_only": 65,
+        "reference_only": 68,
+        "excluded": 3,
+        "candidate_wr": 22.736418511066397,
+        "reference_wr": 23.34004024144869,
+        "delta_pp": -0.6036217303822937,
+        "lo": -5.155947063582652,
+        "hi": 3.948703602818065
+      }
+    },
+    {
+      "label": "S27",
+      "outcomes": {
+        "loss": 401,
+        "win": 99
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 98,
+        "reference_wins": 116,
+        "candidate_only": 54,
+        "reference_only": 72,
+        "excluded": 2,
+        "candidate_wr": 19.67871485943775,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -3.614457831325301,
+        "lo": -8.025328572979873,
+        "hi": 0.7964129103292715
+      }
+    },
+    {
+      "label": "S28",
+      "outcomes": {
+        "loss": 396,
+        "win": 104
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 103,
+        "reference_wins": 116,
+        "candidate_only": 40,
+        "reference_only": 53,
+        "excluded": 2,
+        "candidate_wr": 20.68273092369478,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.610441767068273,
+        "lo": -6.402813138142887,
+        "hi": 1.1819296040063418
+      }
+    },
+    {
+      "label": "S29",
+      "outcomes": {
+        "loss": 398,
+        "win": 101,
+        "limit": 1
+      },
+      "paired": {
+        "n": 497,
+        "candidate_wins": 100,
+        "reference_wins": 116,
+        "candidate_only": 53,
+        "reference_only": 69,
+        "excluded": 3,
+        "candidate_wr": 20.120724346076457,
+        "reference_wr": 23.34004024144869,
+        "delta_pp": -3.2193158953722336,
+        "lo": -7.570407291756817,
+        "hi": 1.1317755010123498
+      }
+    },
+    {
+      "label": "S30",
+      "outcomes": {
+        "loss": 395,
+        "win": 105
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 103,
+        "reference_wins": 116,
+        "candidate_only": 56,
+        "reference_only": 69,
+        "excluded": 2,
+        "candidate_wr": 20.68273092369478,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.610441767068273,
+        "lo": -7.009177651463839,
+        "hi": 1.7882941173272924
+      }
+    },
+    {
+      "label": "S31",
+      "outcomes": {
+        "win": 104,
+        "loss": 396
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 102,
+        "reference_wins": 116,
+        "candidate_only": 59,
+        "reference_only": 73,
+        "excluded": 2,
+        "candidate_wr": 20.481927710843372,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.8112449799196786,
+        "lo": -7.33086322075023,
+        "hi": 1.7083732609108722
+      }
+    },
+    {
+      "label": "S32",
+      "outcomes": {
+        "loss": 392,
+        "win": 108
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 106,
+        "reference_wins": 116,
+        "candidate_only": 59,
+        "reference_only": 69,
+        "excluded": 2,
+        "candidate_wr": 21.285140562248998,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.0080321285140563,
+        "lo": -6.461796818045798,
+        "hi": 2.4457325610176848
+      }
+    },
+    {
+      "label": "S33",
+      "outcomes": {
+        "win": 108,
+        "loss": 392
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 106,
+        "reference_wins": 116,
+        "candidate_only": 59,
+        "reference_only": 69,
+        "excluded": 2,
+        "candidate_wr": 21.285140562248998,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.0080321285140563,
+        "lo": -6.461796818045798,
+        "hi": 2.4457325610176848
+      }
+    },
+    {
+      "label": "S34",
+      "outcomes": {
+        "loss": 391,
+        "win": 109
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 107,
+        "reference_wins": 116,
+        "candidate_only": 57,
+        "reference_only": 66,
+        "excluded": 2,
+        "candidate_wr": 21.485943775100402,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -1.8072289156626504,
+        "lo": -6.1736782367304786,
+        "hi": 2.559220405405178
+      }
+    },
+    {
+      "label": "S35",
+      "outcomes": {
+        "loss": 381,
+        "win": 119
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 117,
+        "reference_wins": 116,
+        "candidate_only": 58,
+        "reference_only": 57,
+        "excluded": 2,
+        "candidate_wr": 23.49397590361446,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": 0.2008032128514056,
+        "lo": -4.024017990586722,
+        "hi": 4.425624416289533
+      }
+    },
+    {
+      "label": "S36",
+      "outcomes": {
+        "loss": 385,
+        "win": 115
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 113,
+        "reference_wins": 116,
+        "candidate_only": 67,
+        "reference_only": 70,
+        "excluded": 2,
+        "candidate_wr": 22.690763052208837,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -0.6024096385542169,
+        "lo": -5.213406667913499,
+        "hi": 4.008587390805065
+      }
+    },
+    {
+      "label": "S37",
+      "outcomes": {
+        "loss": 396,
+        "win": 104
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 103,
+        "reference_wins": 116,
+        "candidate_only": 56,
+        "reference_only": 69,
+        "excluded": 2,
+        "candidate_wr": 20.68273092369478,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.610441767068273,
+        "lo": -7.009177651463839,
+        "hi": 1.7882941173272924
+      }
+    },
+    {
+      "label": "S38",
+      "outcomes": {
+        "loss": 393,
+        "win": 107
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 105,
+        "reference_wins": 116,
+        "candidate_only": 40,
+        "reference_only": 51,
+        "excluded": 2,
+        "candidate_wr": 21.08433734939759,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.208835341365462,
+        "lo": -5.96204943725476,
+        "hi": 1.5443787545238359
+      }
+    },
+    {
+      "label": "S39",
+      "outcomes": {
+        "loss": 399,
+        "win": 101
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 100,
+        "reference_wins": 116,
+        "candidate_only": 50,
+        "reference_only": 66,
+        "excluded": 2,
+        "candidate_wr": 20.080321285140563,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -3.2128514056224895,
+        "lo": -7.446626360856145,
+        "hi": 1.0209235496111662
+      }
+    },
+    {
+      "label": "S40",
+      "outcomes": {
+        "loss": 395,
+        "win": 105
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 103,
+        "reference_wins": 116,
+        "candidate_only": 58,
+        "reference_only": 71,
+        "excluded": 2,
+        "candidate_wr": 20.68273092369478,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.610441767068273,
+        "lo": -7.079191813360255,
+        "hi": 1.858308279223709
+      }
+    },
+    {
+      "label": "S41",
+      "outcomes": {
+        "win": 107,
+        "loss": 393
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 105,
+        "reference_wins": 116,
+        "candidate_only": 57,
+        "reference_only": 68,
+        "excluded": 2,
+        "candidate_wr": 21.08433734939759,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.208835341365462,
+        "lo": -6.609271412016605,
+        "hi": 2.191600729285682
+      }
+    },
+    {
+      "label": "S42",
+      "outcomes": {
+        "loss": 391,
+        "win": 109
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 107,
+        "reference_wins": 116,
+        "candidate_only": 59,
+        "reference_only": 68,
+        "excluded": 2,
+        "candidate_wr": 21.485943775100402,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -1.8072289156626504,
+        "lo": -6.244201900594952,
+        "hi": 2.6297440692696514
+      }
+    },
+    {
+      "label": "S43",
+      "outcomes": {
+        "win": 115,
+        "loss": 385
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 113,
+        "reference_wins": 116,
+        "candidate_only": 63,
+        "reference_only": 66,
+        "excluded": 2,
+        "candidate_wr": 22.690763052208837,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -0.6024096385542169,
+        "lo": -5.076735779285288,
+        "hi": 3.8719165021768545
+      }
+    },
+    {
+      "label": "S44",
+      "outcomes": {
+        "loss": 392,
+        "win": 108
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 106,
+        "reference_wins": 116,
+        "candidate_only": 60,
+        "reference_only": 70,
+        "excluded": 2,
+        "candidate_wr": 21.285140562248998,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.0080321285140563,
+        "lo": -6.496511237020905,
+        "hi": 2.4804469799927933
+      }
+    },
+    {
+      "label": "S45",
+      "outcomes": {
+        "loss": 379,
+        "win": 121
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 119,
+        "reference_wins": 116,
+        "candidate_only": 61,
+        "reference_only": 58,
+        "excluded": 2,
+        "candidate_wr": 23.895582329317268,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": 0.6024096385542169,
+        "lo": -3.6949698448886874,
+        "hi": 4.899789121997121
+      }
+    },
+    {
+      "label": "S46",
+      "outcomes": {
+        "loss": 379,
+        "win": 121
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 119,
+        "reference_wins": 116,
+        "candidate_only": 70,
+        "reference_only": 67,
+        "excluded": 2,
+        "candidate_wr": 23.895582329317268,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": 0.6024096385542169,
+        "lo": -4.008587390805065,
+        "hi": 5.213406667913499
+      }
+    },
+    {
+      "label": "S47",
+      "outcomes": {
+        "loss": 395,
+        "win": 105
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 104,
+        "reference_wins": 116,
+        "candidate_only": 56,
+        "reference_only": 68,
+        "excluded": 2,
+        "candidate_wr": 20.883534136546185,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.4096385542168677,
+        "lo": -6.791585241349293,
+        "hi": 1.9723081329155574
+      }
+    },
+    {
+      "label": "S48",
+      "outcomes": {
+        "loss": 392,
+        "win": 108
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 107,
+        "reference_wins": 116,
+        "candidate_only": 41,
+        "reference_only": 50,
+        "excluded": 2,
+        "candidate_wr": 21.485943775100402,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -1.8072289156626504,
+        "lo": -5.562103468684472,
+        "hi": 1.9476456373591706
+      }
+    },
+    {
+      "label": "S49",
+      "outcomes": {
+        "loss": 391,
+        "win": 109
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 108,
+        "reference_wins": 116,
+        "candidate_only": 58,
+        "reference_only": 66,
+        "excluded": 2,
+        "candidate_wr": 21.686746987951807,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -1.6064257028112447,
+        "lo": -5.991216517384757,
+        "hi": 2.778365111762267
+      }
+    },
+    {
+      "label": "S50",
+      "outcomes": {
+        "loss": 392,
+        "win": 108
+      },
+      "paired": {
+        "n": 498,
+        "candidate_wins": 106,
+        "reference_wins": 116,
+        "candidate_only": 62,
+        "reference_only": 72,
+        "excluded": 2,
+        "candidate_wr": 21.285140562248998,
+        "reference_wr": 23.29317269076305,
+        "delta_pp": -2.0080321285140563,
+        "lo": -6.5651468190905184,
+        "hi": 2.5490825620624062
+      }
+    }
+  ],
+  "model_sha256": "83076895d283c0b5feff92f252807ca63dcc4139a652b745a5d07a12ea7fc984",
+  "run_sha256": "7babdad9acd741817b1089f0544c1b3c0bf88cf95ea041487aebdae402c49078"
+}
