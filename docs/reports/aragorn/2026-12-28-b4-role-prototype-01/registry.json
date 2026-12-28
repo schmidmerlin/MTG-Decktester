@@ -1,0 +1,1303 @@
+{
+  "Aragorn, the Uniter": {
+    "mana_value": 4.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "combat",
+      "combat_payoff",
+      "engine",
+      "tokens",
+      "trigger_engine"
+    ],
+    "key": true,
+    "mana_output": null
+  },
+  "Adeline, Resplendent Cathar": {
+    "mana_value": 3.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "combat",
+      "tokens"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Arcane Denial": {
+    "mana_value": 2.0,
+    "types": [
+      "Instant"
+    ],
+    "curve": "early",
+    "tags": [
+      "advantage",
+      "counter",
+      "draw",
+      "interaction"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Arcane Signet": {
+    "mana_value": 2.0,
+    "types": [
+      "Artifact"
+    ],
+    "curve": "early",
+    "tags": [
+      "mana_artifact",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Archivist of Oghma": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "advantage",
+      "draw"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Arid Mesa": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Aura Shards": {
+    "mana_value": 3.0,
+    "types": [
+      "Enchantment"
+    ],
+    "curve": "mid",
+    "tags": [
+      "interaction",
+      "removal"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Avacyn's Pilgrim": {
+    "mana_value": 1.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "mana_creature",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": [
+      "one",
+      "one_colour",
+      "W",
+      false
+    ]
+  },
+  "Beast Whisperer": {
+    "mana_value": 4.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "advantage",
+      "draw",
+      "engine",
+      "trigger_engine"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Beregond of the Guard": {
+    "mana_value": 4.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "combat",
+      "combat_payoff"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Birds of Paradise": {
+    "mana_value": 1.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "mana_creature",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": [
+      "one",
+      "any_colour",
+      "WUBRG",
+      false
+    ]
+  },
+  "Bloodstained Mire": {
+    "mana_value": 0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Bloom Tender": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "mana_creature",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": [
+      "variable",
+      "multiple_colours",
+      "board colours",
+      true
+    ]
+  },
+  "Boromir, Warden of the Tower": {
+    "mana_value": 3.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "interaction",
+      "protection",
+      "stax",
+      "stax_piece"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Boseiju, Who Endures": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Bountiful Promenade": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Breeding Pool": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Captain Sisay": {
+    "mana_value": 4.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "advantage",
+      "tutor"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Chulane, Teller of Tales": {
+    "mana_value": 5.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "late",
+    "tags": [
+      "advantage",
+      "draw",
+      "engine",
+      "mana_engine",
+      "ramp",
+      "trigger_engine"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "City of Brass": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Command Tower": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Containment Priest": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "stax",
+      "stax_piece"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Delighted Halfling": {
+    "mana_value": 1.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "mana_creature",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": [
+      "one",
+      "conditional_any",
+      "C or legendary spells: WUBRG",
+      true
+    ]
+  },
+  "Dennick, Pious Apprentice": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "stax",
+      "stax_piece"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Drannith Magistrate": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "stax",
+      "stax_piece"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Eladamri's Call": {
+    "mana_value": 2.0,
+    "types": [
+      "Instant"
+    ],
+    "curve": "early",
+    "tags": [
+      "advantage",
+      "tutor"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Elvish Mystic": {
+    "mana_value": 1.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "mana_creature",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": [
+      "one",
+      "one_colour",
+      "G",
+      false
+    ]
+  },
+  "Enduring Vitality": {
+    "mana_value": 3,
+    "types": [
+      "Creature",
+      "Enchantment"
+    ],
+    "curve": "mid",
+    "tags": [
+      "mana_engine",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Erode": {
+    "mana_value": 1,
+    "types": [
+      "Instant"
+    ],
+    "curve": "early",
+    "tags": [
+      "interaction",
+      "removal"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Esper Sentinel": {
+    "mana_value": 1.0,
+    "types": [
+      "Creature",
+      "Artifact"
+    ],
+    "curve": "early",
+    "tags": [
+      "advantage",
+      "draw"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Exotic Orchard": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Fierce Guardianship": {
+    "mana_value": 3.0,
+    "types": [
+      "Instant"
+    ],
+    "curve": "mid",
+    "tags": [
+      "counter",
+      "interaction"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Flare of Fortitude": {
+    "mana_value": 4.0,
+    "types": [
+      "Instant"
+    ],
+    "curve": "mid",
+    "tags": [
+      "interaction",
+      "protection"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Flawless Maneuver": {
+    "mana_value": 3.0,
+    "types": [
+      "Instant"
+    ],
+    "curve": "mid",
+    "tags": [
+      "interaction",
+      "protection"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Flooded Strand": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Forest": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Forth Eorlingas!": {
+    "mana_value": 2.0,
+    "types": [
+      "Sorcery"
+    ],
+    "curve": "early",
+    "tags": [
+      "combat",
+      "finisher",
+      "tokens"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Fyndhorn Elves": {
+    "mana_value": 1.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "mana_creature",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": [
+      "one",
+      "one_colour",
+      "G",
+      false
+    ]
+  },
+  "Gaea's Cradle": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Galadriel, Light of Valinor": {
+    "mana_value": 5,
+    "types": [
+      "Creature"
+    ],
+    "curve": "late",
+    "tags": [
+      "advantage",
+      "draw",
+      "engine",
+      "mana_engine",
+      "ramp",
+      "trigger_engine"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Gemstone Caverns": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Grand Abolisher": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "interaction",
+      "protection",
+      "stax",
+      "stax_piece"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Green Sun's Zenith": {
+    "mana_value": 1.0,
+    "types": [
+      "Sorcery"
+    ],
+    "curve": "early",
+    "tags": [
+      "advantage",
+      "tutor"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Greymond, Avacyn's Stalwart": {
+    "mana_value": 4.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "combat",
+      "combat_payoff",
+      "finisher"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Hallowed Fountain": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Henneth Annûn": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Heronblade Elite": {
+    "mana_value": 3.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "combat",
+      "combat_payoff",
+      "mana_creature",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": [
+      "variable",
+      "one_colour",
+      "any one colour, counters",
+      true
+    ]
+  },
+  "Horn of Gondor": {
+    "mana_value": 3.0,
+    "types": [
+      "Artifact"
+    ],
+    "curve": "mid",
+    "tags": [
+      "combat",
+      "tokens"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Hushwood Verge": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Inga and Esika": {
+    "mana_value": 4.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "mana_creature",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": [
+      "one",
+      "any_colour",
+      "grants ability to creatures; creature spells only",
+      true
+    ]
+  },
+  "Intruder Alarm": {
+    "mana_value": 3.0,
+    "types": [
+      "Enchantment"
+    ],
+    "curve": "mid",
+    "tags": [
+      "engine",
+      "untap"
+    ],
+    "key": true,
+    "mana_output": null
+  },
+  "Island": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Jetmir, Nexus of Revels": {
+    "mana_value": 4.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "combat",
+      "combat_payoff",
+      "finisher"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Kinnan, Bonder Prodigy": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "engine",
+      "mana_engine",
+      "ramp",
+      "trigger_engine"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Kutzil, Malamet Exemplar": {
+    "mana_value": 3.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "advantage",
+      "draw",
+      "interaction",
+      "protection",
+      "stax",
+      "stax_piece"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Kyler, Sigardian Emissary": {
+    "mana_value": 5.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "late",
+    "tags": [
+      "combat",
+      "combat_payoff"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Lavinia, Azorius Renegade": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "stax",
+      "stax_piece"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Llanowar Elves": {
+    "mana_value": 1.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "mana_creature",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": [
+      "one",
+      "one_colour",
+      "G",
+      false
+    ]
+  },
+  "Mana Confluence": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Marsh Flats": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Mass Appeal": {
+    "mana_value": 3.0,
+    "types": [
+      "Sorcery"
+    ],
+    "curve": "mid",
+    "tags": [
+      "advantage",
+      "draw"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Mentor of the Meek": {
+    "mana_value": 3.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "advantage",
+      "draw"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Misty Rainforest": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Mother of Runes": {
+    "mana_value": 1.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "interaction",
+      "protection"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Mountain": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Noble Hierarch": {
+    "mana_value": 1.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "combat",
+      "combat_payoff",
+      "mana_creature",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": [
+      "one",
+      "multiple_colours",
+      "GWU",
+      false
+    ]
+  },
+  "Otawara, Soaring City": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Overwhelming Stampede": {
+    "mana_value": 5.0,
+    "types": [
+      "Sorcery"
+    ],
+    "curve": "late",
+    "tags": [
+      "combat",
+      "finisher"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Paladin Danse, Steel Maverick": {
+    "mana_value": 3,
+    "types": [
+      "Creature",
+      "Artifact"
+    ],
+    "curve": "mid",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Path to Exile": {
+    "mana_value": 1.0,
+    "types": [
+      "Instant"
+    ],
+    "curve": "early",
+    "tags": [
+      "interaction",
+      "removal"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Paths of the Dead": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Plains": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Plaza of Heroes": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Professional Face-Breaker": {
+    "mana_value": 3.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "advantage",
+      "draw",
+      "mana_engine",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Ranger-Captain of Eos": {
+    "mana_value": 3.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "advantage",
+      "tutor"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Recruiter of the Guard": {
+    "mana_value": 3.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "advantage",
+      "tutor"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Rejuvenating Springs": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Roaming Throne": {
+    "mana_value": 4.0,
+    "types": [
+      "Creature",
+      "Artifact"
+    ],
+    "curve": "mid",
+    "tags": [
+      "engine",
+      "trigger_engine"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Sacred Foundry": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Samut, Hazoret's Champion": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "combat",
+      "combat_payoff"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Scalding Tarn": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Sea of Clouds": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Selvala, Heart of the Wilds": {
+    "mana_value": 3,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "advantage",
+      "draw",
+      "mana_creature",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": [
+      "variable",
+      "multiple_colours",
+      "greatest power; costs G",
+      true
+    ]
+  },
+  "Sink into Stupor": {
+    "mana_value": 3.0,
+    "types": [
+      "Instant"
+    ],
+    "curve": "mid",
+    "tags": [
+      "interaction",
+      "stack_bounce"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Sol Ring": {
+    "mana_value": 1,
+    "types": [
+      "Artifact"
+    ],
+    "curve": "early",
+    "tags": [
+      "mana_artifact",
+      "ramp"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Spectator Seating": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Stomping Ground": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Swan Song": {
+    "mana_value": 1.0,
+    "types": [
+      "Instant"
+    ],
+    "curve": "early",
+    "tags": [
+      "counter",
+      "interaction"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Swords to Plowshares": {
+    "mana_value": 1.0,
+    "types": [
+      "Instant"
+    ],
+    "curve": "early",
+    "tags": [
+      "interaction",
+      "removal"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Temple Garden": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Thalia, Guardian of Thraben": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "stax",
+      "stax_piece"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "The One Ring": {
+    "mana_value": 4.0,
+    "types": [
+      "Artifact"
+    ],
+    "curve": "mid",
+    "tags": [
+      "advantage",
+      "draw",
+      "interaction",
+      "protection"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "The Queen of Dale": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "advantage",
+      "combat",
+      "draw",
+      "tokens"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Torens, Fist of the Angels": {
+    "mana_value": 3.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "combat",
+      "combat_payoff",
+      "engine",
+      "tokens",
+      "trigger_engine"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Voice of Victory": {
+    "mana_value": 2.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "early",
+    "tags": [
+      "combat",
+      "interaction",
+      "protection",
+      "stax",
+      "stax_piece",
+      "tokens"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Welcoming Vampire": {
+    "mana_value": 3.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "advantage",
+      "draw"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Windswept Heath": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Witch Enchanter": {
+    "mana_value": 4.0,
+    "types": [
+      "Creature"
+    ],
+    "curve": "mid",
+    "tags": [
+      "interaction",
+      "removal"
+    ],
+    "key": false,
+    "mana_output": null
+  },
+  "Wooded Foothills": {
+    "mana_value": 0.0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  },
+  "Yavimaya, Cradle of Growth": {
+    "mana_value": 0,
+    "types": [
+      "Land"
+    ],
+    "curve": "early",
+    "tags": [],
+    "key": false,
+    "mana_output": null
+  }
+}

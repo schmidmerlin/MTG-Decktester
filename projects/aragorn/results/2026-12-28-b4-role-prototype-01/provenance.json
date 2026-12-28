@@ -1,0 +1,10 @@
+{
+  "source_run": "2026-12-28-b4-package-discovery-01",
+  "source_sha256": {
+    "run.json": "a0ac2c82fc3be39e634cf5342391dec9741629cceb94523045dae495a3e9261c",
+    "games-000000-002000.jsonl.gz": "5ad096210b54d9b8aacd7e50569377e6a1e88099094d3de871d1be91fdb74f97",
+    "games-002000-005000.jsonl.gz": "1e2cc479f0cb33a04010c5a84f31fa5fdc359ed085d0838daaebf70dd7432f84"
+  },
+  "analysis": "tools/analyse_card_roles.py",
+  "new_games": 0
+}

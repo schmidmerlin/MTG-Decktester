@@ -1,0 +1,35 @@
+{
+  "outcomes": {
+    "loss": 3877,
+    "win": 1117,
+    "limit": 6
+  },
+  "first_casts": 53822,
+  "games_with_casts": 4990,
+  "model": {
+    "baseline": {
+      "features": 83,
+      "log_loss": 0.5295371562574722,
+      "brier": 0.17490469764101818
+    },
+    "roles": {
+      "features": 479,
+      "log_loss": 0.528823484190153,
+      "brier": 0.17485823174275528
+    },
+    "improvement_baseline_minus_roles": {
+      "log_loss": 0.0007136720673190048,
+      "cluster_bootstrap_95": [
+        -0.0030603560813019792,
+        0.004642365223230258
+      ]
+    },
+    "split": {
+      "train_casts": 21642,
+      "test_casts": 32180,
+      "train_games": 1997,
+      "test_games": 2993,
+      "split_game_id": 132000
+    }
+  }
+}

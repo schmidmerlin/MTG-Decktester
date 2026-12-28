@@ -1,0 +1,99 @@
+card,board,count,casts,wins,win_rate,mean_turn
+"Aragorn, the Uniter",ramp,0,554,109,0.196751,4.901
+"Aragorn, the Uniter",ramp,1,1682,388,0.230678,4.141
+"Aragorn, the Uniter",ramp,2+,2229,611,0.274114,4.403
+"Aragorn, the Uniter",mana_creature,0,1042,219,0.210173,4.81
+"Aragorn, the Uniter",mana_creature,1,1933,471,0.243663,4.14
+"Aragorn, the Uniter",mana_creature,2+,1490,418,0.280537,4.348
+"Aragorn, the Uniter",advantage,0,2985,648,0.217085,4.057
+"Aragorn, the Uniter",advantage,1,1157,328,0.283492,4.765
+"Aragorn, the Uniter",advantage,2+,323,132,0.408669,5.796
+"Aragorn, the Uniter",draw,0,3154,683,0.21655,4.121
+"Aragorn, the Uniter",draw,1,1073,327,0.304753,4.777
+"Aragorn, the Uniter",draw,2+,238,98,0.411765,5.752
+"Aragorn, the Uniter",tutor,0,4196,1031,0.24571,4.289
+"Aragorn, the Uniter",tutor,1,263,73,0.277567,5.563
+"Aragorn, the Uniter",tutor,2+,6,4,0.666667,6.0
+"Aragorn, the Uniter",interaction,0,2960,687,0.232095,4.075
+"Aragorn, the Uniter",interaction,1,1227,336,0.273839,4.737
+"Aragorn, the Uniter",interaction,2+,278,85,0.305755,5.827
+"Aragorn, the Uniter",counter,0,4465,1108,0.248152,4.366
+"Aragorn, the Uniter",stax,0,3147,724,0.23006,4.085
+"Aragorn, the Uniter",stax,1,1072,310,0.289179,4.792
+"Aragorn, the Uniter",stax,2+,246,74,0.300813,6.106
+"Aragorn, the Uniter",combat,0,2774,633,0.22819,4.154
+"Aragorn, the Uniter",combat,1,1374,353,0.256914,4.515
+"Aragorn, the Uniter",combat,2+,317,122,0.384858,5.577
+"Aragorn, the Uniter",finisher,0,4314,1045,0.242235,4.308
+"Aragorn, the Uniter",finisher,1,149,61,0.409396,6.027
+"Aragorn, the Uniter",finisher,2+,2,2,1.0,6.5
+"Aragorn, the Uniter",tokens,0,3861,920,0.23828,4.243
+"Aragorn, the Uniter",tokens,1,569,175,0.307557,5.076
+"Aragorn, the Uniter",tokens,2+,35,13,0.371429,6.4
+"Aragorn, the Uniter",engine,0,3567,827,0.231847,4.186
+"Aragorn, the Uniter",engine,1,794,247,0.311083,4.967
+"Aragorn, the Uniter",engine,2+,104,34,0.326923,5.952
+"Aragorn, the Uniter",early_mana_creature,0,1411,338,0.239546,4.945
+"Aragorn, the Uniter",early_mana_creature,1,2086,532,0.255034,4.067
+"Aragorn, the Uniter",early_mana_creature,2+,968,238,0.245868,4.166
+"Aragorn, the Uniter",variable_mana_creature,0,3564,816,0.228956,4.276
+"Aragorn, the Uniter",variable_mana_creature,1,830,264,0.318072,4.68
+"Aragorn, the Uniter",variable_mana_creature,2+,71,28,0.394366,5.211
+"Aragorn, the Uniter",flex_mana_creature,0,2042,450,0.220372,4.508
+"Aragorn, the Uniter",flex_mana_creature,1,1850,480,0.259459,4.193
+"Aragorn, the Uniter",flex_mana_creature,2+,573,178,0.310646,4.419
+"Aragorn, the Uniter",conditional_mana_creature,0,2780,617,0.221942,4.239
+"Aragorn, the Uniter",conditional_mana_creature,1,1426,397,0.278401,4.525
+"Aragorn, the Uniter",conditional_mana_creature,2+,259,94,0.362934,4.857
+"Aragorn, the Uniter",commander_present,0,4465,1108,0.248152,4.366
+"Aragorn, the Uniter",alarm_present,0,4256,1046,0.245771,4.32
+"Aragorn, the Uniter",alarm_present,1,209,62,0.296651,5.297
+Intruder Alarm,ramp,0,132,25,0.189394,5.015
+Intruder Alarm,ramp,1,296,82,0.277027,4.615
+Intruder Alarm,ramp,2+,391,194,0.496164,6.522
+Intruder Alarm,mana_creature,0,238,54,0.226891,5.395
+Intruder Alarm,mana_creature,1,305,94,0.308197,4.849
+Intruder Alarm,mana_creature,2+,276,153,0.554348,6.576
+Intruder Alarm,advantage,0,466,103,0.22103,4.556
+Intruder Alarm,advantage,1,188,69,0.367021,6.085
+Intruder Alarm,advantage,2+,165,129,0.781818,7.945
+Intruder Alarm,draw,0,483,110,0.227743,4.634
+Intruder Alarm,draw,1,190,71,0.373684,6.195
+Intruder Alarm,draw,2+,146,120,0.821918,7.966
+Intruder Alarm,tutor,0,730,236,0.323288,5.308
+Intruder Alarm,tutor,1,72,50,0.694444,7.903
+Intruder Alarm,tutor,2+,17,15,0.882353,7.882
+Intruder Alarm,interaction,0,474,125,0.263713,4.755
+Intruder Alarm,interaction,1,220,92,0.418182,6.114
+Intruder Alarm,interaction,2+,125,84,0.672,7.832
+Intruder Alarm,counter,0,819,301,0.367521,5.59
+Intruder Alarm,stax,0,527,144,0.273245,4.909
+Intruder Alarm,stax,1,190,81,0.426316,6.147
+Intruder Alarm,stax,2+,102,76,0.745098,8.069
+Intruder Alarm,combat,0,310,69,0.222581,4.032
+Intruder Alarm,combat,1,259,70,0.27027,5.792
+Intruder Alarm,combat,2+,250,162,0.648,7.312
+Intruder Alarm,finisher,0,740,234,0.316216,5.35
+Intruder Alarm,finisher,1,65,53,0.815385,7.815
+Intruder Alarm,finisher,2+,14,14,1.0,7.929
+Intruder Alarm,tokens,0,389,92,0.236504,4.162
+Intruder Alarm,tokens,1,306,125,0.408497,6.641
+Intruder Alarm,tokens,2+,124,84,0.677419,7.476
+Intruder Alarm,engine,0,373,82,0.219839,4.088
+Intruder Alarm,engine,1,262,87,0.332061,6.198
+Intruder Alarm,engine,2+,184,132,0.717391,7.766
+Intruder Alarm,early_mana_creature,0,301,80,0.265781,5.698
+Intruder Alarm,early_mana_creature,1,319,118,0.369906,4.865
+Intruder Alarm,early_mana_creature,2+,199,103,0.517588,6.588
+Intruder Alarm,variable_mana_creature,0,616,180,0.292208,5.245
+Intruder Alarm,variable_mana_creature,1,173,95,0.549133,6.41
+Intruder Alarm,variable_mana_creature,2+,30,26,0.866667,7.933
+Intruder Alarm,flex_mana_creature,0,388,103,0.265464,5.265
+Intruder Alarm,flex_mana_creature,1,292,106,0.363014,5.38
+Intruder Alarm,flex_mana_creature,2+,139,92,0.661871,6.935
+Intruder Alarm,conditional_mana_creature,0,503,131,0.260437,5.082
+Intruder Alarm,conditional_mana_creature,1,228,106,0.464912,6.075
+Intruder Alarm,conditional_mana_creature,2+,88,64,0.727273,7.239
+Intruder Alarm,commander_present,0,438,102,0.232877,4.336
+Intruder Alarm,commander_present,1,381,199,0.52231,7.031
+Intruder Alarm,alarm_present,0,819,301,0.367521,5.59
