@@ -1,0 +1,7 @@
+context,present_casts,present_games,present_wr,present_turn,absent_casts,absent_games,absent_wr,absent_turn,residual_difference,lower_95,upper_95
+Esper Sentinel / T7+ vs T1-3,356,356,0.536517,8.298,521,521,0.262956,1.624,-0.08371,-0.14071,-0.026711
+The Queen of Dale / T7+ vs T1-3,258,258,0.643411,8.508,353,353,0.263456,2.269,-0.0123,-0.07896,0.05436
+Beast Whisperer / T7+ vs T1-3,323,323,0.52322,8.322,64,64,0.265625,2.906,-0.017169,-0.134254,0.099915
+The One Ring / T7+ vs T1-3,312,312,0.615385,8.244,54,54,0.277778,2.759,-0.011237,-0.139666,0.117193
+Mentor of the Meek / T7+ vs T1-3,252,252,0.59127,8.516,212,212,0.231132,2.538,0.022371,-0.052067,0.09681
+"Chulane, Teller of Tales / T7+ vs T1-3",272,272,0.573529,8.199,12,12,0.583333,3.0,,,

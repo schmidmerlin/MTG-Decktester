@@ -1,0 +1,22 @@
+card,window,games,wins,wr,mean_residual,commander_present
+Esper Sentinel,T1-3,521,137,0.262956,0.039647,12
+Esper Sentinel,T4-6,417,134,0.321343,-0.017368,208
+Esper Sentinel,T7+,356,191,0.536517,-0.044063,248
+The Queen of Dale,T1-3,353,93,0.263456,0.0266,4
+The Queen of Dale,T4-6,341,92,0.269795,-0.035839,149
+The Queen of Dale,T7+,258,166,0.643411,0.014299,210
+Beast Whisperer,T1-3,64,17,0.265625,0.000685,5
+Beast Whisperer,T4-6,533,160,0.300188,0.014256,224
+Beast Whisperer,T7+,323,169,0.52322,-0.016485,242
+The One Ring,T1-3,54,15,0.277778,0.007936,4
+The One Ring,T4-6,426,138,0.323944,0.009815,186
+The One Ring,T7+,312,192,0.615385,-0.0033,247
+Mentor of the Meek,T1-3,212,49,0.231132,-0.031857,2
+Mentor of the Meek,T4-6,378,131,0.346561,0.031435,163
+Mentor of the Meek,T7+,252,149,0.59127,-0.009486,189
+"Chulane, Teller of Tales",T1-3,12,7,0.583333,0.287776,1
+"Chulane, Teller of Tales",T4-6,262,100,0.381679,0.031327,140
+"Chulane, Teller of Tales",T7+,272,156,0.573529,-0.026227,204
+"Aragorn, the Uniter",T1-3,1465,341,0.232765,-0.009929,0
+"Aragorn, the Uniter",T4-6,2607,641,0.245876,0.004749,0
+"Aragorn, the Uniter",T7+,393,126,0.320611,0.009216,0

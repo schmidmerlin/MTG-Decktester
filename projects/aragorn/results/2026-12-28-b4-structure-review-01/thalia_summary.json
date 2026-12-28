@@ -1,0 +1,93 @@
+{
+  "paired_seeds": 300,
+  "modes": [
+    {
+      "self_tax": false,
+      "enemy_tax": false,
+      "wins": 68,
+      "games": 300,
+      "win_rate": 0.22666666666666666,
+      "events": {
+        "own_noncreature_cast_with_thalia": 41,
+        "own_commander_free_spell_with_thalia": 3
+      },
+      "draws": 0
+    },
+    {
+      "self_tax": true,
+      "enemy_tax": false,
+      "wins": 68,
+      "games": 300,
+      "win_rate": 0.22666666666666666,
+      "events": {
+        "own_noncreature_cast_with_thalia": 46,
+        "own_commander_free_spell_with_thalia": 4
+      },
+      "draws": 0
+    },
+    {
+      "self_tax": false,
+      "enemy_tax": true,
+      "wins": 69,
+      "games": 300,
+      "win_rate": 0.23,
+      "events": {
+        "enemy_tax_paid_on_answer": 57,
+        "own_noncreature_cast_with_thalia": 47,
+        "enemy_combo_delayed_by_tax": 4,
+        "enemy_tax_paid_on_combo": 16,
+        "own_commander_free_spell_with_thalia": 3
+      },
+      "draws": 0
+    },
+    {
+      "self_tax": true,
+      "enemy_tax": true,
+      "wins": 68,
+      "games": 300,
+      "win_rate": 0.22666666666666666,
+      "events": {
+        "enemy_tax_paid_on_answer": 60,
+        "own_noncreature_cast_with_thalia": 53,
+        "enemy_combo_delayed_by_tax": 4,
+        "enemy_tax_paid_on_combo": 17,
+        "own_commander_free_spell_with_thalia": 3
+      },
+      "draws": 0
+    }
+  ],
+  "contrasts": {
+    "self_tax": {
+      "difference": -0.0016666666666666668,
+      "bootstrap_95": [
+        -0.0050000000000000044,
+        0.0
+      ],
+      "nonzero_paired_contrasts": 1
+    },
+    "enemy_tax": {
+      "difference": 0.0016666666666666668,
+      "bootstrap_95": [
+        -0.0050000000000000044,
+        0.010000000000000009
+      ],
+      "nonzero_paired_contrasts": 2
+    },
+    "interaction": {
+      "difference": -0.0033333333333333335,
+      "bootstrap_95": [
+        -0.010000000000000009,
+        0.0
+      ],
+      "nonzero_paired_contrasts": 1
+    },
+    "both_minus_neither": {
+      "difference": 0.0,
+      "bootstrap_95": [
+        -0.010000000000000009,
+        0.010000000000000009
+      ],
+      "nonzero_paired_contrasts": 2
+    }
+  }
+}

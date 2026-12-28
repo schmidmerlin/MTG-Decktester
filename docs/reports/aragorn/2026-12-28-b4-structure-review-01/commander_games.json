@@ -1,0 +1,22 @@
+{
+  "cast": {
+    "False": {
+      "games": 529,
+      "wins": 9
+    },
+    "True": {
+      "games": 4465,
+      "wins": 1108
+    }
+  },
+  "entered": {
+    "False": {
+      "games": 1575,
+      "wins": 24
+    },
+    "True": {
+      "games": 3419,
+      "wins": 1093
+    }
+  }
+}

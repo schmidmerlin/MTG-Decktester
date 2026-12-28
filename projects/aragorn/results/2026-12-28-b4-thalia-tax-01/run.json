@@ -1,0 +1,42 @@
+{
+  "bracket": "B4",
+  "seeds": 300,
+  "modes": [
+    [
+      false,
+      false
+    ],
+    [
+      true,
+      false
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      true,
+      true
+    ]
+  ],
+  "seed_schedule": "25100000 + 8*(index//4) + index%4",
+  "pod_schedule": "run_current weighted PLANS, 26000000 + index",
+  "body_retained": true,
+  "corrected_free_spells": [
+    "Fierce Guardianship",
+    "Flawless Maneuver"
+  ],
+  "correction": "Named opponent response spells pay Thalia tax in taxed arms",
+  "script_sha256": "5545bbee2895c4ba9ff21a70184f2dd66bb60e582d72ce26158850b8ae0cd4e4",
+  "status": "finished",
+  "counts": {
+    "(False, False, 'win')": 68,
+    "(True, False, 'win')": 68,
+    "(False, True, 'win')": 69,
+    "(True, True, 'win')": 68,
+    "(False, False, 'loss')": 232,
+    "(True, False, 'loss')": 232,
+    "(False, True, 'loss')": 231,
+    "(True, True, 'loss')": 232
+  }
+}
