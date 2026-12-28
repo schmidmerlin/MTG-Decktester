@@ -124,3 +124,7 @@ original provenance and cannot be resumed through the new runner. The
 adapter currently supports the Aragorn pilot and its registered expanded
 pool. Other decks need their own validated adapter. Existing historical
 runners remain available for inspecting old procedures.
+
+## Optional Board Context Review
+
+[Board Context Review](BOARD_CONTEXT_REVIEW.md) defines fixed-deck baseline planning and opt-in board observations. It does not start simulations automatically.
