@@ -1,0 +1,262 @@
+{
+  "tests": {
+    "R0": {
+      "description": "Original deck, Alarm and mana package retained; both Thalia taxes active",
+      "counts": {
+        "loss": 464,
+        "win": 135,
+        "limit": 1
+      },
+      "valid": 599,
+      "win_rate": 0.22537562604340566,
+      "vs_R0": null
+    },
+    "R1": {
+      "description": "Generic creatures replace the 10 inherent mana dorks; shared enablers and Alarm remain",
+      "counts": {
+        "loss": 490,
+        "win": 110
+      },
+      "valid": 600,
+      "win_rate": 0.18333333333333332,
+      "vs_R0": {
+        "n": 599,
+        "difference": -0.041736227045075125,
+        "low": -0.07209831738792741,
+        "high": -0.011374136702222842
+      }
+    },
+    "A1": {
+      "description": "Remove Intruder Alarm; 98-card library",
+      "counts": {
+        "loss": 462,
+        "win": 137,
+        "limit": 1
+      },
+      "valid": 599,
+      "win_rate": 0.2287145242070117,
+      "vs_R0": {
+        "n": 598,
+        "difference": 0.0033444816053511705,
+        "low": -0.038147982491624904,
+        "high": 0.04483694570232724
+      }
+    },
+    "A2": {
+      "description": "Intruder Alarm \u2192 Reconnaissance",
+      "counts": {
+        "loss": 471,
+        "win": 129
+      },
+      "valid": 600,
+      "win_rate": 0.215,
+      "vs_R0": {
+        "n": 599,
+        "difference": -0.011686143572621035,
+        "low": -0.02803360704460091,
+        "high": 0.00466131989935884
+      }
+    },
+    "B1": {
+      "description": "Keep seven cheap dorks; generic controls replace three scaling dorks and Inga/Enduring",
+      "counts": {
+        "loss": 501,
+        "win": 97,
+        "limit": 2
+      },
+      "valid": 598,
+      "win_rate": 0.16220735785953178,
+      "vs_R0": {
+        "n": 597,
+        "difference": -0.06197654941373534,
+        "low": -0.09075470129103494,
+        "high": -0.033198397536435754
+      }
+    },
+    "B2": {
+      "description": "Keep cheap and scaling dorks; generic controls replace Inga and Enduring",
+      "counts": {
+        "loss": 487,
+        "win": 112,
+        "limit": 1
+      },
+      "valid": 599,
+      "win_rate": 0.18697829716193656,
+      "vs_R0": {
+        "n": 598,
+        "difference": -0.03678929765886288,
+        "low": -0.05979627317062433,
+        "high": -0.013782322147101424
+      }
+    },
+    "B3": {
+      "description": "Generic controls replace all ten dorks and Inga/Enduring; remove Alarm",
+      "counts": {
+        "loss": 521,
+        "win": 78,
+        "limit": 1
+      },
+      "valid": 599,
+      "win_rate": 0.1302170283806344,
+      "vs_R0": {
+        "n": 598,
+        "difference": -0.09531772575250837,
+        "low": -0.13322894223457862,
+        "high": -0.057406509270438104
+      }
+    },
+    "C1": {
+      "description": "R1 without Alarm; 98-card library",
+      "counts": {
+        "loss": 487,
+        "win": 113
+      },
+      "valid": 600,
+      "win_rate": 0.18833333333333332,
+      "vs_R0": {
+        "n": 599,
+        "difference": -0.03672787979966611,
+        "low": -0.07699554554858878,
+        "high": 0.003539785949256573
+      }
+    },
+    "D1": {
+      "description": "Arcane Denial \u2192 Reconnaissance; Alarm retained",
+      "counts": {
+        "loss": 464,
+        "win": 136
+      },
+      "valid": 600,
+      "win_rate": 0.22666666666666666,
+      "vs_R0": {
+        "n": 599,
+        "difference": 0.001669449081803005,
+        "low": -0.014704278908607073,
+        "high": 0.018043177072213083
+      }
+    },
+    "E0": {
+      "description": "Thalia body retained; neither tax active",
+      "counts": {
+        "loss": 465,
+        "win": 134,
+        "limit": 1
+      },
+      "valid": 599,
+      "win_rate": 0.22370617696160267,
+      "vs_R0": {
+        "n": 599,
+        "difference": -0.001669449081803005,
+        "low": -0.01149310267088422,
+        "high": 0.008154204507278209
+      }
+    },
+    "Eself": {
+      "description": "Thalia body retained; only own tax active",
+      "counts": {
+        "loss": 469,
+        "win": 130,
+        "limit": 1
+      },
+      "valid": 599,
+      "win_rate": 0.21702838063439064,
+      "vs_R0": {
+        "n": 599,
+        "difference": -0.008347245409015025,
+        "low": -0.01814900375485059,
+        "high": 0.001454512936820541
+      }
+    },
+    "Eenemy": {
+      "description": "Thalia body retained; only opponent tax active",
+      "counts": {
+        "loss": 464,
+        "win": 135,
+        "limit": 1
+      },
+      "valid": 599,
+      "win_rate": 0.22537562604340566,
+      "vs_R0": {
+        "n": 599,
+        "difference": 0,
+        "low": -0.00654970988795821,
+        "high": 0.00654970988795821
+      }
+    }
+  },
+  "contrasts": {
+    "Alarm with original dorks": {
+      "n": 598,
+      "difference": -0.0033444816053511705,
+      "low": -0.04483694570232724,
+      "high": 0.038147982491624904
+    },
+    "Alarm with generic dorks": {
+      "n": 600,
+      "difference": -0.005,
+      "low": -0.04354348684808444,
+      "high": 0.03354348684808445
+    },
+    "Alarm \u00d7 inherent dorks": {
+      "n": 598,
+      "difference": 0.0033444816053511705,
+      "low": -0.03967588355346417,
+      "high": 0.04636484676416651
+    },
+    "Shared enablers with scaling": {
+      "n": 598,
+      "difference": 0.03678929765886288,
+      "low": 0.013782322147101424,
+      "high": 0.05979627317062433
+    },
+    "Shared enablers with generic dorks, no Alarm": {
+      "n": 599,
+      "difference": 0.05676126878130217,
+      "low": 0.031379533718654117,
+      "high": 0.08214300384395024
+    },
+    "Inherent dorks without Alarm": {
+      "n": 599,
+      "difference": 0.04006677796327212,
+      "low": 0.008820062693616348,
+      "high": 0.07131349323292789
+    },
+    "Scaling with shared enablers, relative to cheap-only": {
+      "n": 598,
+      "difference": 0.023411371237458192,
+      "low": 0.0017332794019429415,
+      "high": 0.04508946307297344
+    },
+    "Recon versus removal": {
+      "n": 599,
+      "difference": -0.01335559265442404,
+      "low": -0.05398137338682491,
+      "high": 0.027270188077976827
+    },
+    "Thalia own tax, enemy off": {
+      "n": 599,
+      "difference": -0.00667779632721202,
+      "low": -0.01701995665580407,
+      "high": 0.0036643640013800287
+    },
+    "Thalia enemy tax, own off": {
+      "n": 599,
+      "difference": 0.001669449081803005,
+      "low": -0.006993969413805956,
+      "high": 0.010332867577411966
+    },
+    "Thalia both vs neither": {
+      "n": 599,
+      "difference": 0.001669449081803005,
+      "low": -0.008154204507278209,
+      "high": 0.01149310267088422
+    },
+    "Thalia interaction": {
+      "n": 599,
+      "difference": 0.00667779632721202,
+      "low": -0.0036643640013800287,
+      "high": 0.01701995665580407
+    }
+  },
+  "method": "Paired seed-index contrasts, complete valid games only; normal 95% intervals, unadjusted for multiple comparisons."
+}

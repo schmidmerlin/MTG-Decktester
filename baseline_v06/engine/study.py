@@ -7,7 +7,7 @@ cheap.update(n for n in pool if iscre(n) and mv(n)<=2)
 instants.update(n for n in pool if 'Instant' in typ(n))
 class Game107(Pod):
  def __init__(g,s,d):
-  assert len(d) in (99,108) and 30<=sum(map(landopt,d))<=45
+  assert len(d) in (98,99,108) and 30<=sum(map(landopt,d))<=45
   super().__init__(s,deck=d)
  def restore(g):
   if not g.has(EV):

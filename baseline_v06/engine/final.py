@@ -6,7 +6,7 @@ arch='Archivist of Oghma'
 cheap={n for n in main+side42 if iscre(n) and mv(n)<=2}
 class Final(Weighted):
  def __init__(g,s,f,p,deck=main,policy='new'):
-  assert len(deck) in (99,108) and cmd not in deck
+  assert len(deck) in (98,99,108) and cmd not in deck
   g.testdeck=deck;g.policy=policy;g.kytrace=[];g.done=set();g.entries=set();g.usedcards=set()
   super().__init__(s,f,p)
  def hero(g,t,e):
