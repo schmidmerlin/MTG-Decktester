@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Aragorn B4 — Specific Package Review</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{max-width:1000px;margin:36px auto;padding:0 20px;font:16px/1.6 system-ui;color:#172333}table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px solid #ccd6df;text-align:left}th{background:#e6eef5}</style></head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Aragorn B4 — Specific Package Review</h1>
+</header>
+<h1 id="aragorn-b4-specific-package-review">Aragorn B4 — specific
+package review</h1>
+<h2 id="scope">Scope</h2>
+<p>The original discovery model was fitted on all 5,000 collected games
+(4,994 valid). The 2,000/3,000 split was a separate check of stability
+and prediction. The follow-up below reanalyses the existing logs. No
+games or deck changes were added.</p>
+<h2 id="specific-three-card-contexts">Specific three-card contexts</h2>
+<p>For a focal spell A, compare its first cast with neither, one or both
+of two permanents already present. A residual is the win outcome minus a
+prediction based on card, timing and general board counts. The contrast
+is residual(11) − residual(10) − residual(01) + residual(00). It
+measures a conditional association. It does not identify a causal
+three-card effect or the value of adding a card to a deck.</p>
+<p>The full-sample analysis uses five game-level folds for out-of-fold
+predictions. A separate check uses the first 2,000 games for discovery
+and the next 3,000 for validation. The search examines 8,433 supported
+directional contexts, requiring at least 25 games in each of the four
+cells in the full sample. The split check requires 15 in each cell of a
+batch. Thousands of comparisons remain a major source of false
+positives.</p>
+<h3 id="candidate-contexts">Candidate contexts</h3>
+<p>All win counts below refer to the outcome of the game containing the
+first cast. The two board cards are present immediately before that
+cast. The contrast is in percentage points after subtracting the model’s
+predictions. Cell order is neither, first only, second only, both.</p>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cast</th>
+<th>Board cards</th>
+<th style="text-align: right;">Neither</th>
+<th style="text-align: right;">First only</th>
+<th style="text-align: right;">Second only</th>
+<th style="text-align: right;">Both</th>
+<th style="text-align: right;">Contrast, first 2k / next 3k</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fyndhorn Elves</td>
+<td>Aragorn / Elvish Mystic</td>
+<td style="text-align: right;">136/625</td>
+<td style="text-align: right;">135/251</td>
+<td style="text-align: right;">3/45</td>
+<td style="text-align: right;">48/62</td>
+<td style="text-align: right;">+31.6 / +19.2</td>
+</tr>
+<tr class="even">
+<td>Ranger-Captain of Eos</td>
+<td>Intruder Alarm / Samut</td>
+<td style="text-align: right;">175/499</td>
+<td style="text-align: right;">36/86</td>
+<td style="text-align: right;">46/85</td>
+<td style="text-align: right;">30/31</td>
+<td style="text-align: right;">+38.1 / +10.6</td>
+</tr>
+<tr class="odd">
+<td>Jetmir</td>
+<td>Aragorn / Inga and Esika</td>
+<td style="text-align: right;">131/467</td>
+<td style="text-align: right;">376/438</td>
+<td style="text-align: right;">17/33</td>
+<td style="text-align: right;">141/168</td>
+<td style="text-align: right;">−40.1 / −14.1</td>
+</tr>
+<tr class="even">
+<td>Esper Sentinel</td>
+<td>Mother of Runes / Ranger-Captain</td>
+<td style="text-align: right;">272/880</td>
+<td style="text-align: right;">27/35</td>
+<td style="text-align: right;">143/333</td>
+<td style="text-align: right;">20/46</td>
+<td style="text-align: right;">−43.6 / −27.4</td>
+</tr>
+<tr class="odd">
+<td>Aragorn</td>
+<td>Delighted Halfling / Fyndhorn Elves</td>
+<td style="text-align: right;">865/3,481</td>
+<td style="text-align: right;">128/510</td>
+<td style="text-align: right;">110/422</td>
+<td style="text-align: right;">5/52</td>
+<td style="text-align: right;">−27.6 / −13.6</td>
+</tr>
+</tbody>
+</table>
+<p>Fyndhorn/Aragorn/Elvish Mystic is a candidate for a sequencing
+review. The two green spells can interact with Aragorn’s green cast
+trigger. The small second-only cell makes the contrast unstable. Check
+whether mana development and the timing of the commander explain the
+pattern.</p>
+<p>Ranger-Captain/Alarm/Samut is a high-win context with only 31
+both-present games. The positive contrast shrinks in the extension.
+Examine actual untaps and spell sequencing before treating it as a
+package.</p>
+<p>Jetmir with Aragorn and Inga has a high raw win rate in the
+both-present cell. Aragorn alone already has a high rate in this
+comparison. The negative contrast does not mean that Inga makes Jetmir
+worse. It shows why a strong board and an extra interaction are
+different questions.</p>
+<p>The Esper and commander/dork negative contrasts are hypotheses about
+context. They do not justify cutting protection or mana creatures.
+Protection cards may be held for difficult games and dorks may appear in
+earlier turns. The both-present cells are small.</p>
+<h3 id="how-stable-are-these-findings">How stable are these
+findings?</h3>
+<p>Of the 20 largest discovery contrasts, 17 met the extension support
+threshold and 11 retained their sign. This is exploratory evidence, not
+a confirmation rate. Selection among thousands of contexts and
+unmeasured board differences can produce large contrasts. The
+full-sample ranking also uses the extension and cannot be independently
+validated by that same extension.</p>
+<h2 id="turn-10">Turn 10</h2>
+<p>The stored games do not record the winner at turn 10 or a game-end
+turn. Filtering cast observations through turn 10 is possible. Stopping
+games at turn 10 would create unresolved outcomes and requires a defined
+censoring rule or a separately validated outcome measure.</p>
+<p>The filter retains 52,128 of 53,822 first-cast observations, removing
+3.1%. Only 339 of 4,994 valid games had any first cast after turn 10.
+Those games won 186 times, illustrating that late observations come from
+a selected set of games.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Analysis</th>
+<th style="text-align: right;">Supported contexts</th>
+<th style="text-align: right;">Discovery top 20 with extension
+support</th>
+<th style="text-align: right;">Same sign</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>All turns</td>
+<td style="text-align: right;">8,433</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr class="even">
+<td>Through turn 10</td>
+<td style="text-align: right;">6,274</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">12</td>
+</tr>
+</tbody>
+</table>
+<p>The candidate sets differ, and the latter result does not demonstrate
+better generalisation. Use all turns as the default and turn 10 as a
+sensitivity view. A hard game cutoff would change the question being
+asked.</p>
+<h2 id="make-the-feature-usable">Make the feature usable</h2>
+<ol type="1">
+<li>Show the focal spell, the two or more board cards and all four cell
+counts and win rates. Display the direction of casting separately.</li>
+<li>Show raw and adjusted contrasts, discovery/extension estimates,
+uncertainties, and the number of supported cells. Mark low-support and
+unstable results as unknown.</li>
+<li>Rank a small set of candidate groups using both support and
+stability. Let the user inspect the actual cast contexts and the
+underlying cards.</li>
+<li>Display high-performing combinations separately from positive
+interaction contrasts. A group can win often without an extra
+interaction beyond its members.</li>
+<li>Use the findings to choose a few concrete questions. Check
+sequencing and mechanics in the logs before selecting any swap. Test a
+specific replacement only if its decision value warrants the cost.</li>
+</ol>
+<p>The raw event log lacks ability attribution, mana availability and
+exact exit times. A future targeted collector could record untap and
+mana sources, commander triggers and token creation. These additions
+would help explain a candidate. They cannot establish the effect of a
+swap without an intervention.</p>
+<h2 id="reproduction">Reproduction</h2>
+<p>Run
+<code>python3 tools/package_group_diagnostics.py &lt;run&gt;</code> in a
+fresh copy of the analysis directory. The script reads the existing
+shards and writes <code>analysis/triple_diagnostics.json</code>. It does
+not simulate games. The output contains cell counts, contrasts, standard
+errors and ranked candidate contexts for all turns and through turn
+10.</p>
+</body>
+</html>
