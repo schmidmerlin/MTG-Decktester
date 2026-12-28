@@ -1,0 +1,58 @@
+[
+  {
+    "card": "Jetmir, Nexus of Revels",
+    "permanent": "Aragorn, the Uniter",
+    "overlap_weighted_difference": 0.2095213389900374,
+    "included_absent": 453,
+    "included_present": 600,
+    "strata": 7
+  },
+  {
+    "card": "Overwhelming Stampede",
+    "permanent": "Fyndhorn Elves",
+    "overlap_weighted_difference": -0.10610982015196213,
+    "included_absent": 396,
+    "included_present": 85,
+    "strata": 4
+  },
+  {
+    "card": "Intruder Alarm",
+    "permanent": "Selvala, Heart of the Wilds",
+    "overlap_weighted_difference": 0.10432127860631749,
+    "included_absent": 567,
+    "included_present": 78,
+    "strata": 5
+  },
+  {
+    "card": "Archivist of Oghma",
+    "permanent": "Kinnan, Bonder Prodigy",
+    "overlap_weighted_difference": 0.22743678097960618,
+    "included_absent": 578,
+    "included_present": 74,
+    "strata": 5
+  },
+  {
+    "card": "Aragorn, the Uniter",
+    "permanent": "Jetmir, Nexus of Revels",
+    "overlap_weighted_difference": 0.14054778039220825,
+    "included_absent": 4274,
+    "included_present": 111,
+    "strata": 7
+  },
+  {
+    "card": "Beast Whisperer",
+    "permanent": "Chulane, Teller of Tales",
+    "overlap_weighted_difference": 0.13673974908540282,
+    "included_absent": 226,
+    "included_present": 41,
+    "strata": 2
+  },
+  {
+    "card": "Bloom Tender",
+    "permanent": "Intruder Alarm",
+    "overlap_weighted_difference": 0.10189061057271996,
+    "included_absent": 351,
+    "included_present": 74,
+    "strata": 5
+  }
+]

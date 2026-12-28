@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Aragorn B4 Package Discovery — Detailed Review</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  
+<style>body{max-width:960px;margin:36px auto;padding:0 20px;font:16px/1.6 system-ui;color:#172333}table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px solid #ccd6df;text-align:left}th{background:#e6eef5}h2{margin-top:2em}code{overflow-wrap:anywhere}</style></head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Aragorn B4 Package Discovery — Detailed Review</h1>
+</header>
+<h1 id="aragorn-b4-package-discovery-detailed-review">Aragorn B4 Package
+Discovery — detailed review</h1>
+<h2 id="decision">Decision</h2>
+<p>Keep the current deck unchanged on the strength of this analysis. The
+sample supports a broad board-development signal and a few hypotheses
+worth checking. It does not establish a reliable ranking of specific
+packages or the effect of any sideboard replacement. Stop collection at
+5,000 games as requested.</p>
+<p>The most useful next change is to the analysis. Evaluate the general
+board model first and require independent evidence of improvement before
+using specific interaction scores to recommend swaps.</p>
+<h2 id="sample-and-scope">Sample and scope</h2>
+<p>The unchanged Aragorn list played 5,000 B4 games. There were 1,117
+wins, 3,877 losses and 6 technical limits. Valid WR was 22.37%. Four
+valid games had no recorded spell cast. The model used 53,822 first-cast
+observations from the remaining 4,990 games. The first 2,000 games and
+the additional 3,000 use distinct seeds and the same collection
+model.</p>
+<p>The collector records the pilot’s non-token permanent presence at
+cast boundaries after costs, alongside spell turn, spell number,
+creature count, creature power and land count. It stores changes between
+boundaries. Transitions between casts can be missed. Tokens contribute
+to creature counts and power, but their identities are not tracked.
+Opponent boards and individual ability contributions are unavailable.
+The data describe this heuristic pilot and opponent model.</p>
+<h2 id="what-the-data-support">What the data support</h2>
+<h3 id="general-board-development-is-informative">General board
+development is informative</h3>
+<p>The following are raw win rates in games where the card was first
+cast with the indicated number of creatures already present. They
+describe the conditions of casting, not the benefit caused by casting
+the card.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+<col style="width: 26%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Card</th>
+<th style="text-align: right;">0–2 creatures</th>
+<th style="text-align: right;">3–5 creatures</th>
+<th style="text-align: right;">6+ creatures</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Jetmir</td>
+<td style="text-align: right;">21.8% (66/303)</td>
+<td style="text-align: right;">36.2% (79/218)</td>
+<td style="text-align: right;">88.9% (520/585)</td>
+</tr>
+<tr class="even">
+<td>Overwhelming Stampede</td>
+<td style="text-align: right;">No observations</td>
+<td style="text-align: right;">32.1% (87/271)</td>
+<td style="text-align: right;">76.8% (202/263)</td>
+</tr>
+<tr class="odd">
+<td>Beast Whisperer</td>
+<td style="text-align: right;">20.7% (84/405)</td>
+<td style="text-align: right;">32.4% (79/244)</td>
+<td style="text-align: right;">67.5% (183/271)</td>
+</tr>
+<tr class="even">
+<td>Green Sun’s Zenith</td>
+<td style="text-align: right;">21.5% (112/521)</td>
+<td style="text-align: right;">32.8% (61/186)</td>
+<td style="text-align: right;">74.3% (156/210)</td>
+</tr>
+</tbody>
+</table>
+<p>The pilot tends to cast several spells on developed boards, and
+developed boards are associated with winning. Jetmir and Stampede are
+consistent with a combat-finisher package. The same trend for tutors
+shows why it cannot be attributed entirely to the finisher’s text. The
+model also includes creature power, so a creature-count coefficient
+holding power constant answers a narrower question than the raw
+table.</p>
+<p>A diagnostic trained on the first 2,000 games and evaluated on the
+extra 3,000 compared four models. Lower log loss and Brier score are
+better.</p>
+<table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 36%" />
+<col style="width: 36%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th style="text-align: right;">Held-out log loss</th>
+<th style="text-align: right;">Brier</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cast card and timing</td>
+<td style="text-align: right;">0.4594</td>
+<td style="text-align: right;">0.1442</td>
+</tr>
+<tr class="even">
+<td>Add general board counts and card-specific count terms</td>
+<td style="text-align: right;">0.4294</td>
+<td style="text-align: right;">0.1320</td>
+</tr>
+<tr class="odd">
+<td>Add permanent identities</td>
+<td style="text-align: right;">0.4383</td>
+<td style="text-align: right;">0.1358</td>
+</tr>
+<tr class="even">
+<td>Add card-by-permanent interactions</td>
+<td style="text-align: right;">0.4598</td>
+<td style="text-align: right;">0.1436</td>
+</tr>
+</tbody>
+</table>
+<p>Adding general board information improved game-average log loss by
+0.0300 with a conditional bootstrap interval of 0.0254–0.0344. Adding
+identities then worsened it by 0.0089. Adding specific interaction
+features worsened it by a further 0.0215. These are post-hoc checks on
+the existing extension. The intervals resample games and condition on
+the fitted models. They do not include model-selection uncertainty. A
+2,993-game evaluation set contained at least one cast. The model is not
+a forecast at game start.</p>
+<h3 id="specific-hypotheses">Specific hypotheses</h3>
+<p>These are descriptive first-cast comparisons. “Present” means the
+named permanent was already observed on the board at that cast. The
+reverse order is a different comparison.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 28%" />
+<col style="width: 28%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cast</th>
+<th>Permanent present</th>
+<th style="text-align: right;">Present WR</th>
+<th style="text-align: right;">Absent WR</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Jetmir</td>
+<td>Aragorn</td>
+<td style="text-align: right;">85.3% (517/606)</td>
+<td style="text-align: right;">29.6% (148/500)</td>
+</tr>
+<tr class="even">
+<td>Archivist of Oghma</td>
+<td>Kinnan</td>
+<td style="text-align: right;">65.4% (53/81)</td>
+<td style="text-align: right;">32.3% (219/678)</td>
+</tr>
+<tr class="odd">
+<td>Intruder Alarm</td>
+<td>Selvala</td>
+<td style="text-align: right;">60.0% (51/85)</td>
+<td style="text-align: right;">34.1% (250/734)</td>
+</tr>
+<tr class="even">
+<td>Bloom Tender</td>
+<td>Intruder Alarm</td>
+<td style="text-align: right;">66.7% (52/78)</td>
+<td style="text-align: right;">33.5% (318/949)</td>
+</tr>
+<tr class="odd">
+<td>Beast Whisperer</td>
+<td>Chulane</td>
+<td style="text-align: right;">79.5% (35/44)</td>
+<td style="text-align: right;">35.5% (311/876)</td>
+</tr>
+<tr class="even">
+<td>Overwhelming Stampede</td>
+<td>Fyndhorn Elves</td>
+<td style="text-align: right;">49.4% (43/87)</td>
+<td style="text-align: right;">55.0% (246/447)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Jetmir and Aragorn</strong> are the clearest candidate to
+investigate. Aragorn can create tokens from white spells, including
+casting Jetmir, and Jetmir rewards a wide board. In the reverse order,
+Aragorn cast with Jetmir present won 49/111 games (44.1%), versus
+1,059/4,354 (24.3%) without Jetmir. The reverse comparison has a much
+smaller present sample. The directed regularised coefficient for Jetmir
+with Aragorn was +0.78 in the first batch and +0.60 in the extension.
+These are log-odds model coefficients, not percentage-point gains.</p>
+<p>As a sensitivity check, compare within nine possible bands of
+creature count (0–2, 3–5, 6+) and turn (1–4, 5–7, 8+). Retaining bands
+with at least five observations per condition and weighting by overlap
+reduced Jetmir’s raw 55.7-point gap to 21.0 points. This is still a
+descriptive difference. The check does not adjust for power, mana,
+opponents or all other cards.</p>
+<p><strong>Archivist and Kinnan</strong> showed a positive coefficient
+in both batches (+0.35, +0.71). Kinnan’s mana ability and Archivist’s
+opponent-search trigger do not establish a direct interaction. Treat the
+association as a possible proxy for other game conditions until the
+engine can show the underlying events.</p>
+<p><strong>Intruder Alarm and Selvala</strong> had a high raw present WR
+but the fitted coefficient changed sign (+0.23 in one random half, −0.22
+in the other). The independent-batch coefficient was −0.17 then +0.23.
+Their mechanics justify curiosity about untapping, but the present data
+do not demonstrate a reliable advantage. The same caution applies to
+Bloom and Alarm.</p>
+<p><strong>Stampede and Fyndhorn Elves</strong> had negative directed
+coefficients in both batches (−0.77, −0.34). The elf can provide mana
+and a body. The result does not justify cutting it. Casting a finisher
+on a board containing a small mana creature can differ from casting it
+on a board with larger threats. The coarse stratified difference was
+−10.6 points and remains vulnerable to unmeasured board quality and
+selection.</p>
+<h2 id="what-cannot-be-concluded">What cannot be concluded</h2>
+<ul>
+<li>The 208 groups are overlapping, greedily generated positive cliques
+of three to five cards. They are candidates, not 208 validated packages.
+Only 137 appeared in at least 20 cast contexts. The highest-scoring
+Archivist/Kinnan/Llanowar group appeared in 38 games, winning 30. The
+split was 15/17 then 15/21, and selection used the full sample.</li>
+<li>Of 4,121 directed relationships eligible in both independent
+batches, 2,004 retained their sign. Among the 20 strongest initial
+relationships, only 9 retained their sign. A sign match alone is not
+significance. The 552 negative network edges do not establish 552
+harmful combinations.</li>
+<li>A high joint WR may reflect survival, developed boards, or pilot
+choices. An absent permanent at cast may never have been drawn, may have
+left, or may have been deliberately held. These cases cannot be
+separated completely from the current log.</li>
+<li>The model cannot tell how much damage, mana, life or cards a
+permanent contributed. It cannot distinguish a useful ability from a
+useful body. It cannot establish whether a different deck list would win
+more games.</li>
+<li>No testboard card was played. The sample cannot rank sideboard
+additions, infer the effect of cutting a card, or establish B3
+behaviour.</li>
+<li>Exit timing is observed at the next cast. Token identities, opponent
+permanents and brief transitions between casts are missing. The engine
+models opponents heuristically, so results need not generalise to real
+pods.</li>
+</ul>
+<h2 id="what-should-change">What should change</h2>
+<h3 id="change-analysis-before-changing-the-deck">1. Change analysis
+before changing the deck</h3>
+<p>Keep the general-board model as the reference. Evaluate additional
+identity and interaction terms against independent games with game-level
+splits. Tune regularisation using training games only. Report
+uncertainty and support for each direction, and mark unvalidated edges
+as unknown. Consider a simpler model with fewer card-specific terms
+before building large networks. Expected outcome is fewer
+attractive-looking but unstable groups. The existing diagnostic suggests
+better predictive performance, with no guarantee of improved causal
+identification.</p>
+<h3 id="improve-context-selectively">2. Improve context selectively</h3>
+<p>Record compact counts of tapped/available mana, creature power
+distribution, commander presence, and the source of tokens. For targeted
+investigations, add actual mana production, untaps, commander triggers
+and relevant removal events. Separate card access, decision to cast,
+resolution and ability use. Start with the current logs wherever
+possible. A richer log can explain mechanisms and separate cases better,
+but cannot itself prove that a swap improves deck WR. Any new simulation
+requires approval.</p>
+<h3 id="preserve-the-deck-while-forming-targeted-hypotheses">3. Preserve
+the deck while forming targeted hypotheses</h3>
+<p>Keep Jetmir, Aragorn and early mana creatures in the working list.
+The data favour maintaining board development and offer no sound basis
+for cutting mana elves. Check whether Jetmir is useful with a board
+already developed, including cases where Aragorn is absent. Investigate
+untap sequences before deciding whether Intruder Alarm and Selvala form
+a reliable package. Expected outcome is a narrower shortlist, not a
+measured deck WR increase.</p>
+<p>Possible sideboard experiments, based on card function rather than
+results for the unplayed cards</p>
+<ul>
+<li><strong>Finale of Devastation for Overwhelming Stampede</strong>
+would add a flexible creature search. At X ≥ 10 Finale can finish a
+game, at a much higher mana requirement. Expect more early utility and
+fewer inexpensive large-board finishing opportunities. The net WR
+direction is unknown.</li>
+<li><strong>Loran of the Third Path</strong> is an option if immediate
+artifact or enchantment removal becomes more important. The sample does
+not identify a cut for it. Replacing Aura Shards would lose repeatable
+removal, and the earlier Jeska’s Will decision should be checked before
+revisiting that slot. I would leave this candidate untested for
+now.</li>
+</ul>
+<p>These are hypotheses only. No swap has been tested or approved
+here.</p>
+<h2 id="cost-and-next-decision">Cost and next decision</h2>
+<p>The current testboard has 15 cards and the mainboard 99. A full
+1-for-1 matrix has 1,485 variants. At 300 games each it costs 445,500
+games before baseline. Land-neutral screening leaves at most 945
+variants or 283,500 games. A 3-by-3 shortlist costs at most 2,700 games
+at the same cap, plus a matched baseline. Some combinations may be
+ineligible.</p>
+<p>At a 22% WR, 300 independent games give a rough 95% margin of ±4.7
+points for one rate. Two independent rates give roughly ±6.6 points for
+their difference. Matched seeds can change that uncertainty. Small
+differences will often remain unresolved. Prioritise a few functional
+replacements, keep land count fixed, and test a combined swap only when
+the individual results and mechanics justify it. Do not interpret
+multiple simultaneous changes as isolated card effects.</p>
+<h2 id="reproduction">Reproduction</h2>
+<p>The collection manifest and two compressed shards are in this run
+folder. The analysis folder contains the complete directed scores, group
+support, cross-group links, independent replication and diagnostics. The
+diagnostics use the stored games only. Run
+<code>python3 tools/package_diagnostics.py &lt;run&gt;</code> and
+<code>python3 tools/package_stratification.py &lt;run&gt;</code> in a
+fresh copy of the analysis output if reproducing the calculations. The
+first command writes a new diagnostics file and refuses to overwrite
+it.</p>
+</body>
+</html>

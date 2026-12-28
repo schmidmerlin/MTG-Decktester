@@ -1,0 +1,612 @@
+{
+  "pairs": [
+    {
+      "key": [
+        "Archivist of Oghma",
+        "Kinnan, Bonder Prodigy",
+        0,
+        "absent"
+      ],
+      "n": 264,
+      "w": 91,
+      "wr": 0.3446969696969697
+    },
+    {
+      "key": [
+        "Aragorn, the Uniter",
+        "Jetmir, Nexus of Revels",
+        0,
+        "absent"
+      ],
+      "n": 1736,
+      "w": 431,
+      "wr": 0.24827188940092165
+    },
+    {
+      "key": [
+        "Overwhelming Stampede",
+        "Fyndhorn Elves",
+        0,
+        "absent"
+      ],
+      "n": 169,
+      "w": 95,
+      "wr": 0.5621301775147929
+    },
+    {
+      "key": [
+        "Bloom Tender",
+        "Intruder Alarm",
+        0,
+        "absent"
+      ],
+      "n": 396,
+      "w": 132,
+      "wr": 0.3333333333333333
+    },
+    {
+      "key": [
+        "Jetmir, Nexus of Revels",
+        "Aragorn, the Uniter",
+        0,
+        "present"
+      ],
+      "n": 257,
+      "w": 221,
+      "wr": 0.8599221789883269
+    },
+    {
+      "key": [
+        "Intruder Alarm",
+        "Selvala, Heart of the Wilds",
+        0,
+        "absent"
+      ],
+      "n": 290,
+      "w": 102,
+      "wr": 0.35172413793103446
+    },
+    {
+      "key": [
+        "Jetmir, Nexus of Revels",
+        "Aragorn, the Uniter",
+        0,
+        "absent"
+      ],
+      "n": 197,
+      "w": 57,
+      "wr": 0.2893401015228426
+    },
+    {
+      "key": [
+        "Beast Whisperer",
+        "Chulane, Teller of Tales",
+        0,
+        "absent"
+      ],
+      "n": 358,
+      "w": 127,
+      "wr": 0.3547486033519553
+    },
+    {
+      "key": [
+        "Archivist of Oghma",
+        "Kinnan, Bonder Prodigy",
+        0,
+        "present"
+      ],
+      "n": 35,
+      "w": 22,
+      "wr": 0.6285714285714286
+    },
+    {
+      "key": [
+        "Bloom Tender",
+        "Intruder Alarm",
+        0,
+        "present"
+      ],
+      "n": 31,
+      "w": 24,
+      "wr": 0.7741935483870968
+    },
+    {
+      "key": [
+        "Beast Whisperer",
+        "Chulane, Teller of Tales",
+        0,
+        "present"
+      ],
+      "n": 16,
+      "w": 14,
+      "wr": 0.875
+    },
+    {
+      "key": [
+        "Intruder Alarm",
+        "Selvala, Heart of the Wilds",
+        0,
+        "present"
+      ],
+      "n": 40,
+      "w": 24,
+      "wr": 0.6
+    },
+    {
+      "key": [
+        "Overwhelming Stampede",
+        "Fyndhorn Elves",
+        0,
+        "present"
+      ],
+      "n": 33,
+      "w": 14,
+      "wr": 0.42424242424242425
+    },
+    {
+      "key": [
+        "Aragorn, the Uniter",
+        "Jetmir, Nexus of Revels",
+        0,
+        "present"
+      ],
+      "n": 37,
+      "w": 15,
+      "wr": 0.40540540540540543
+    },
+    {
+      "key": [
+        "Beast Whisperer",
+        "Chulane, Teller of Tales",
+        1,
+        "absent"
+      ],
+      "n": 518,
+      "w": 184,
+      "wr": 0.3552123552123552
+    },
+    {
+      "key": [
+        "Aragorn, the Uniter",
+        "Jetmir, Nexus of Revels",
+        1,
+        "absent"
+      ],
+      "n": 2618,
+      "w": 628,
+      "wr": 0.239877769289534
+    },
+    {
+      "key": [
+        "Bloom Tender",
+        "Intruder Alarm",
+        1,
+        "absent"
+      ],
+      "n": 553,
+      "w": 186,
+      "wr": 0.33634719710669075
+    },
+    {
+      "key": [
+        "Overwhelming Stampede",
+        "Fyndhorn Elves",
+        1,
+        "absent"
+      ],
+      "n": 278,
+      "w": 151,
+      "wr": 0.5431654676258992
+    },
+    {
+      "key": [
+        "Intruder Alarm",
+        "Selvala, Heart of the Wilds",
+        1,
+        "absent"
+      ],
+      "n": 444,
+      "w": 148,
+      "wr": 0.3333333333333333
+    },
+    {
+      "key": [
+        "Jetmir, Nexus of Revels",
+        "Aragorn, the Uniter",
+        1,
+        "absent"
+      ],
+      "n": 303,
+      "w": 91,
+      "wr": 0.30033003300330036
+    },
+    {
+      "key": [
+        "Aragorn, the Uniter",
+        "Jetmir, Nexus of Revels",
+        1,
+        "present"
+      ],
+      "n": 74,
+      "w": 34,
+      "wr": 0.4594594594594595
+    },
+    {
+      "key": [
+        "Jetmir, Nexus of Revels",
+        "Aragorn, the Uniter",
+        1,
+        "present"
+      ],
+      "n": 349,
+      "w": 296,
+      "wr": 0.8481375358166189
+    },
+    {
+      "key": [
+        "Archivist of Oghma",
+        "Kinnan, Bonder Prodigy",
+        1,
+        "present"
+      ],
+      "n": 46,
+      "w": 31,
+      "wr": 0.6739130434782609
+    },
+    {
+      "key": [
+        "Archivist of Oghma",
+        "Kinnan, Bonder Prodigy",
+        1,
+        "absent"
+      ],
+      "n": 414,
+      "w": 128,
+      "wr": 0.30917874396135264
+    },
+    {
+      "key": [
+        "Beast Whisperer",
+        "Chulane, Teller of Tales",
+        1,
+        "present"
+      ],
+      "n": 28,
+      "w": 21,
+      "wr": 0.75
+    },
+    {
+      "key": [
+        "Overwhelming Stampede",
+        "Fyndhorn Elves",
+        1,
+        "present"
+      ],
+      "n": 54,
+      "w": 29,
+      "wr": 0.5370370370370371
+    },
+    {
+      "key": [
+        "Intruder Alarm",
+        "Selvala, Heart of the Wilds",
+        1,
+        "present"
+      ],
+      "n": 45,
+      "w": 27,
+      "wr": 0.6
+    },
+    {
+      "key": [
+        "Bloom Tender",
+        "Intruder Alarm",
+        1,
+        "present"
+      ],
+      "n": 47,
+      "w": 28,
+      "wr": 0.5957446808510638
+    }
+  ],
+  "groups": [
+    {
+      "key": [
+        [
+          "Archivist of Oghma",
+          "Kinnan, Bonder Prodigy",
+          "Llanowar Elves"
+        ],
+        0
+      ],
+      "n": 17,
+      "w": 15,
+      "wr": 0.8823529411764706
+    },
+    {
+      "key": [
+        [
+          "Archivist of Oghma",
+          "Inga and Esika",
+          "Kinnan, Bonder Prodigy"
+        ],
+        0
+      ],
+      "n": 21,
+      "w": 19,
+      "wr": 0.9047619047619048
+    },
+    {
+      "key": [
+        [
+          "Archivist of Oghma",
+          "Intruder Alarm",
+          "Kinnan, Bonder Prodigy"
+        ],
+        0
+      ],
+      "n": 18,
+      "w": 16,
+      "wr": 0.8888888888888888
+    },
+    {
+      "key": [
+        [
+          "Arcane Denial",
+          "Jetmir, Nexus of Revels",
+          "Noble Hierarch"
+        ],
+        0
+      ],
+      "n": 2,
+      "w": 2,
+      "wr": 1.0
+    },
+    {
+      "key": [
+        [
+          "Archivist of Oghma",
+          "Kinnan, Bonder Prodigy",
+          "Llanowar Elves"
+        ],
+        1
+      ],
+      "n": 21,
+      "w": 15,
+      "wr": 0.7142857142857143
+    },
+    {
+      "key": [
+        [
+          "Archivist of Oghma",
+          "Intruder Alarm",
+          "Kinnan, Bonder Prodigy"
+        ],
+        1
+      ],
+      "n": 19,
+      "w": 17,
+      "wr": 0.8947368421052632
+    },
+    {
+      "key": [
+        [
+          "Archivist of Oghma",
+          "Inga and Esika",
+          "Kinnan, Bonder Prodigy"
+        ],
+        1
+      ],
+      "n": 21,
+      "w": 19,
+      "wr": 0.9047619047619048
+    }
+  ],
+  "creature_bands": [
+    {
+      "key": [
+        "Overwhelming Stampede",
+        "3-5"
+      ],
+      "n": 271,
+      "w": 87,
+      "wr": 0.3210332103321033
+    },
+    {
+      "key": [
+        "Recruiter of the Guard",
+        "0-2"
+      ],
+      "n": 310,
+      "w": 56,
+      "wr": 0.18064516129032257
+    },
+    {
+      "key": [
+        "Jetmir, Nexus of Revels",
+        "6+"
+      ],
+      "n": 585,
+      "w": 520,
+      "wr": 0.8888888888888888
+    },
+    {
+      "key": [
+        "Green Sun's Zenith",
+        "0-2"
+      ],
+      "n": 521,
+      "w": 112,
+      "wr": 0.21497120921305182
+    },
+    {
+      "key": [
+        "Eladamri's Call",
+        "0-2"
+      ],
+      "n": 426,
+      "w": 84,
+      "wr": 0.19718309859154928
+    },
+    {
+      "key": [
+        "Recruiter of the Guard",
+        "3-5"
+      ],
+      "n": 186,
+      "w": 50,
+      "wr": 0.26881720430107525
+    },
+    {
+      "key": [
+        "Jetmir, Nexus of Revels",
+        "0-2"
+      ],
+      "n": 303,
+      "w": 66,
+      "wr": 0.21782178217821782
+    },
+    {
+      "key": [
+        "Beast Whisperer",
+        "0-2"
+      ],
+      "n": 405,
+      "w": 84,
+      "wr": 0.2074074074074074
+    },
+    {
+      "key": [
+        "Beast Whisperer",
+        "6+"
+      ],
+      "n": 271,
+      "w": 183,
+      "wr": 0.6752767527675276
+    },
+    {
+      "key": [
+        "Green Sun's Zenith",
+        "3-5"
+      ],
+      "n": 186,
+      "w": 61,
+      "wr": 0.3279569892473118
+    },
+    {
+      "key": [
+        "Eladamri's Call",
+        "6+"
+      ],
+      "n": 260,
+      "w": 218,
+      "wr": 0.8384615384615385
+    },
+    {
+      "key": [
+        "Beast Whisperer",
+        "3-5"
+      ],
+      "n": 244,
+      "w": 79,
+      "wr": 0.3237704918032787
+    },
+    {
+      "key": [
+        "Recruiter of the Guard",
+        "6+"
+      ],
+      "n": 279,
+      "w": 200,
+      "wr": 0.7168458781362007
+    },
+    {
+      "key": [
+        "Green Sun's Zenith",
+        "6+"
+      ],
+      "n": 210,
+      "w": 156,
+      "wr": 0.7428571428571429
+    },
+    {
+      "key": [
+        "Overwhelming Stampede",
+        "6+"
+      ],
+      "n": 263,
+      "w": 202,
+      "wr": 0.7680608365019012
+    },
+    {
+      "key": [
+        "Jetmir, Nexus of Revels",
+        "3-5"
+      ],
+      "n": 218,
+      "w": 79,
+      "wr": 0.3623853211009174
+    },
+    {
+      "key": [
+        "Eladamri's Call",
+        "3-5"
+      ],
+      "n": 193,
+      "w": 50,
+      "wr": 0.25906735751295334
+    }
+  ],
+  "predictive": {
+    "models": {
+      "cast_context": {
+        "log_loss": 0.45939458719267345,
+        "brier": 0.14418221526038116,
+        "games": 2993,
+        "features": 134
+      },
+      "general_board": {
+        "log_loss": 0.42942100405162204,
+        "brier": 0.13202434691862247,
+        "games": 2993,
+        "features": 269
+      },
+      "board_identities": {
+        "log_loss": 0.43828626082155736,
+        "brier": 0.135754241990694,
+        "games": 2993,
+        "features": 348
+      },
+      "specific_interactions": {
+        "log_loss": 0.4597679932365252,
+        "brier": 0.14359933205077635,
+        "games": 2993,
+        "features": 5505
+      }
+    },
+    "comparisons": {
+      "cast_context -> general_board": {
+        "improvement": 0.029973583141051485,
+        "bootstrap_95": [
+          0.025400016161422588,
+          0.03441471709842806
+        ]
+      },
+      "general_board -> board_identities": {
+        "improvement": -0.008865256769935374,
+        "bootstrap_95": [
+          -0.014302279990202027,
+          -0.0032548857390899853
+        ]
+      },
+      "board_identities -> specific_interactions": {
+        "improvement": -0.021481732414967793,
+        "bootstrap_95": [
+          -0.023748565592253884,
+          -0.01933990575055015
+        ]
+      }
+    },
+    "note": "Train on first 2000, evaluate on additional 3000. Game-average losses. Bootstrap conditional on fitted models; post-hoc diagnostic."
+  }
+}
