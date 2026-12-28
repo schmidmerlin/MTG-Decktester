@@ -1,0 +1,284 @@
+{
+  "games": {
+    "loss": 3877,
+    "win": 1117,
+    "limit": 6
+  },
+  "cast_rows": 53822,
+  "features": 5508,
+  "supported_directed": 4996,
+  "stable_edges": 1098,
+  "negative_edges": 552,
+  "groups": 208,
+  "top_groups": [
+    {
+      "score": 0.33187778828183107,
+      "cards": [
+        "Archivist of Oghma",
+        "Kinnan, Bonder Prodigy",
+        "Llanowar Elves"
+      ]
+    },
+    {
+      "score": 0.3163612976371124,
+      "cards": [
+        "Arcane Denial",
+        "Jetmir, Nexus of Revels",
+        "Noble Hierarch"
+      ]
+    },
+    {
+      "score": 0.29088117837057254,
+      "cards": [
+        "Beregond of the Guard",
+        "Drannith Magistrate",
+        "Welcoming Vampire"
+      ]
+    },
+    {
+      "score": 0.2907465861351852,
+      "cards": [
+        "Archivist of Oghma",
+        "Inga and Esika",
+        "Kinnan, Bonder Prodigy"
+      ]
+    },
+    {
+      "score": 0.27830216964540017,
+      "cards": [
+        "Green Sun's Zenith",
+        "Ranger-Captain of Eos",
+        "Roaming Throne"
+      ]
+    },
+    {
+      "score": 0.27436343080628073,
+      "cards": [
+        "Archivist of Oghma",
+        "Intruder Alarm",
+        "Kinnan, Bonder Prodigy"
+      ]
+    },
+    {
+      "score": 0.26578164230623397,
+      "cards": [
+        "Hushwood Verge",
+        "Ranger-Captain of Eos",
+        "Roaming Throne"
+      ]
+    },
+    {
+      "score": 0.2549810179569706,
+      "cards": [
+        "Fyndhorn Elves",
+        "Greymond, Avacyn's Stalwart",
+        "Paths of the Dead"
+      ]
+    },
+    {
+      "score": 0.24888832418043672,
+      "cards": [
+        "Containment Priest",
+        "Fyndhorn Elves",
+        "Greymond, Avacyn's Stalwart"
+      ]
+    },
+    {
+      "score": 0.24857702104084323,
+      "cards": [
+        "Dennick, Pious Apprentice",
+        "Henneth Ann\u00fbn",
+        "Torens, Fist of the Angels"
+      ]
+    },
+    {
+      "score": 0.2380527774104982,
+      "cards": [
+        "Henneth Ann\u00fbn",
+        "Ranger-Captain of Eos",
+        "Roaming Throne"
+      ]
+    },
+    {
+      "score": 0.2357498239187259,
+      "cards": [
+        "Archivist of Oghma",
+        "Llanowar Elves",
+        "Torens, Fist of the Angels"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "weight": -0.5115065530705252,
+      "cards": [
+        "Avacyn's Pilgrim",
+        "Overwhelming Stampede"
+      ]
+    },
+    {
+      "weight": -0.5098135174548092,
+      "cards": [
+        "Fyndhorn Elves",
+        "Overwhelming Stampede"
+      ]
+    },
+    {
+      "weight": -0.44774327772931166,
+      "cards": [
+        "Henneth Ann\u00fbn",
+        "Mass Appeal"
+      ]
+    },
+    {
+      "weight": -0.42898913797534605,
+      "cards": [
+        "Elvish Mystic",
+        "Sink into Stupor"
+      ]
+    },
+    {
+      "weight": -0.42839970763117685,
+      "cards": [
+        "City of Brass",
+        "Galadriel, Light of Valinor"
+      ]
+    },
+    {
+      "weight": -0.42773146174523163,
+      "cards": [
+        "Kinnan, Bonder Prodigy",
+        "Mountain"
+      ]
+    },
+    {
+      "weight": -0.41585107073389754,
+      "cards": [
+        "Fierce Guardianship",
+        "Llanowar Elves"
+      ]
+    },
+    {
+      "weight": -0.41333756879011957,
+      "cards": [
+        "Containment Priest",
+        "Yavimaya, Cradle of Growth"
+      ]
+    },
+    {
+      "weight": -0.40364247849728413,
+      "cards": [
+        "Containment Priest",
+        "Ranger-Captain of Eos"
+      ]
+    },
+    {
+      "weight": -0.3876796906302168,
+      "cards": [
+        "Hallowed Fountain",
+        "Inga and Esika"
+      ]
+    },
+    {
+      "weight": -0.38205681102140976,
+      "cards": [
+        "Recruiter of the Guard",
+        "Samut, Hazoret's Champion"
+      ]
+    },
+    {
+      "weight": -0.36799599715646136,
+      "cards": [
+        "Fierce Guardianship",
+        "Sink into Stupor"
+      ]
+    }
+  ],
+  "positive": [
+    {
+      "weight": 0.6348215619012789,
+      "cards": [
+        "Aragorn, the Uniter",
+        "Jetmir, Nexus of Revels"
+      ]
+    },
+    {
+      "weight": 0.5964873746553064,
+      "cards": [
+        "Archivist of Oghma",
+        "Kinnan, Bonder Prodigy"
+      ]
+    },
+    {
+      "weight": 0.5517181371848278,
+      "cards": [
+        "Arcane Denial",
+        "Noble Hierarch"
+      ]
+    },
+    {
+      "weight": 0.44481637624532894,
+      "cards": [
+        "Ranger-Captain of Eos",
+        "Roaming Throne"
+      ]
+    },
+    {
+      "weight": 0.4292840534516275,
+      "cards": [
+        "Fyndhorn Elves",
+        "Greymond, Avacyn's Stalwart"
+      ]
+    },
+    {
+      "weight": 0.4120233721645157,
+      "cards": [
+        "Bountiful Promenade",
+        "Llanowar Elves"
+      ]
+    },
+    {
+      "weight": 0.4033376759335713,
+      "cards": [
+        "Beregond of the Guard",
+        "Gemstone Caverns"
+      ]
+    },
+    {
+      "weight": 0.39978939046174705,
+      "cards": [
+        "Avacyn's Pilgrim",
+        "Dennick, Pious Apprentice"
+      ]
+    },
+    {
+      "weight": 0.3792037163678541,
+      "cards": [
+        "Dennick, Pious Apprentice",
+        "Henneth Ann\u00fbn"
+      ]
+    },
+    {
+      "weight": 0.37396838826496553,
+      "cards": [
+        "Fierce Guardianship",
+        "Hallowed Fountain"
+      ]
+    },
+    {
+      "weight": 0.3720611179951956,
+      "cards": [
+        "Beregond of the Guard",
+        "Drannith Magistrate"
+      ]
+    },
+    {
+      "weight": 0.37012736406456465,
+      "cards": [
+        "Command Tower",
+        "Galadriel, Light of Valinor"
+      ]
+    }
+  ],
+  "caveat": "Exploratory regularised associations. Split signs are stability checks, not causal effects or significance."
+}

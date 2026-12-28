@@ -1,0 +1,228 @@
+{
+  "eligible": 4121,
+  "same_sign": 2004,
+  "top20_same_sign": 9,
+  "top20": [
+    {
+      "card": "Jetmir, Nexus of Revels",
+      "permanent": "Aragorn, the Uniter",
+      "initial_n": 257,
+      "extension_n": 349,
+      "initial_absent": 197,
+      "extension_absent": 303,
+      "initial": 0.7828022025619424,
+      "extension": 0.6038756360707277,
+      "same_sign": true
+    },
+    {
+      "card": "Overwhelming Stampede",
+      "permanent": "Fyndhorn Elves",
+      "initial_n": 33,
+      "extension_n": 54,
+      "initial_absent": 169,
+      "extension_absent": 278,
+      "initial": -0.7671992275553213,
+      "extension": -0.33644392421349884,
+      "same_sign": true
+    },
+    {
+      "card": "Aragorn, the Uniter",
+      "permanent": "Heronblade Elite",
+      "initial_n": 126,
+      "extension_n": 202,
+      "initial_absent": 1647,
+      "extension_absent": 2490,
+      "initial": 0.7611740603187402,
+      "extension": -0.016920358130269313,
+      "same_sign": false
+    },
+    {
+      "card": "Drannith Magistrate",
+      "permanent": "Plains",
+      "initial_n": 30,
+      "extension_n": 48,
+      "initial_absent": 264,
+      "extension_absent": 464,
+      "initial": -0.7577745939382884,
+      "extension": 0.17494901045920627,
+      "same_sign": false
+    },
+    {
+      "card": "Drannith Magistrate",
+      "permanent": "Elvish Mystic",
+      "initial_n": 27,
+      "extension_n": 57,
+      "initial_absent": 267,
+      "extension_absent": 455,
+      "initial": 0.7501299286277303,
+      "extension": 0.2354021432413879,
+      "same_sign": true
+    },
+    {
+      "card": "Drannith Magistrate",
+      "permanent": "Intruder Alarm",
+      "initial_n": 33,
+      "extension_n": 50,
+      "initial_absent": 261,
+      "extension_absent": 462,
+      "initial": -0.7064029577227522,
+      "extension": -0.17408576031446732,
+      "same_sign": true
+    },
+    {
+      "card": "Greymond, Avacyn's Stalwart",
+      "permanent": "Heronblade Elite",
+      "initial_n": 32,
+      "extension_n": 63,
+      "initial_absent": 238,
+      "extension_absent": 342,
+      "initial": -0.7029894365583556,
+      "extension": 0.15015163313496666,
+      "same_sign": false
+    },
+    {
+      "card": "Archivist of Oghma",
+      "permanent": "Paths of the Dead",
+      "initial_n": 37,
+      "extension_n": 57,
+      "initial_absent": 262,
+      "extension_absent": 403,
+      "initial": 0.6964356758792708,
+      "extension": -0.20514112250915414,
+      "same_sign": false
+    },
+    {
+      "card": "Mother of Runes",
+      "permanent": "Aragorn, the Uniter",
+      "initial_n": 126,
+      "extension_n": 175,
+      "initial_absent": 220,
+      "extension_absent": 357,
+      "initial": -0.6960837925193255,
+      "extension": 0.540386911809097,
+      "same_sign": false
+    },
+    {
+      "card": "Thalia, Guardian of Thraben",
+      "permanent": "Elvish Mystic",
+      "initial_n": 41,
+      "extension_n": 57,
+      "initial_absent": 280,
+      "extension_absent": 408,
+      "initial": 0.6944621594363775,
+      "extension": -0.024145084248972565,
+      "same_sign": false
+    },
+    {
+      "card": "Roaming Throne",
+      "permanent": "Sol Ring",
+      "initial_n": 50,
+      "extension_n": 52,
+      "initial_absent": 135,
+      "extension_absent": 208,
+      "initial": 0.6910592198707896,
+      "extension": 0.05080812160816311,
+      "same_sign": true
+    },
+    {
+      "card": "Inga and Esika",
+      "permanent": "Drannith Magistrate",
+      "initial_n": 35,
+      "extension_n": 44,
+      "initial_absent": 335,
+      "extension_absent": 466,
+      "initial": 0.6895029597479956,
+      "extension": -0.1496011772096381,
+      "same_sign": false
+    },
+    {
+      "card": "Lavinia, Azorius Renegade",
+      "permanent": "Yavimaya, Cradle of Growth",
+      "initial_n": 34,
+      "extension_n": 54,
+      "initial_absent": 281,
+      "extension_absent": 381,
+      "initial": 0.6829556407762939,
+      "extension": -0.04101177660818786,
+      "same_sign": false
+    },
+    {
+      "card": "Swan Song",
+      "permanent": "Sea of Clouds",
+      "initial_n": 32,
+      "extension_n": 53,
+      "initial_absent": 189,
+      "extension_absent": 328,
+      "initial": -0.6695909975647161,
+      "extension": -0.07844835097803836,
+      "same_sign": true
+    },
+    {
+      "card": "Roaming Throne",
+      "permanent": "Bloom Tender",
+      "initial_n": 28,
+      "extension_n": 42,
+      "initial_absent": 157,
+      "extension_absent": 218,
+      "initial": -0.66943329818529,
+      "extension": 0.5275967654895711,
+      "same_sign": false
+    },
+    {
+      "card": "The One Ring",
+      "permanent": "Yavimaya, Cradle of Growth",
+      "initial_n": 54,
+      "extension_n": 61,
+      "initial_absent": 281,
+      "extension_absent": 396,
+      "initial": 0.660920466131272,
+      "extension": -0.1429964911891796,
+      "same_sign": false
+    },
+    {
+      "card": "Arcane Signet",
+      "permanent": "Mountain",
+      "initial_n": 45,
+      "extension_n": 57,
+      "initial_absent": 347,
+      "extension_absent": 513,
+      "initial": -0.6588971305289058,
+      "extension": -0.08874299805032691,
+      "same_sign": true
+    },
+    {
+      "card": "Erode",
+      "permanent": "Inga and Esika",
+      "initial_n": 21,
+      "extension_n": 23,
+      "initial_absent": 261,
+      "extension_absent": 364,
+      "initial": 0.6581931468327401,
+      "extension": 0.21792453384217497,
+      "same_sign": true
+    },
+    {
+      "card": "Mass Appeal",
+      "permanent": "Gemstone Caverns",
+      "initial_n": 25,
+      "extension_n": 43,
+      "initial_absent": 162,
+      "extension_absent": 270,
+      "initial": -0.6559773311934612,
+      "extension": -0.07839751652144807,
+      "same_sign": true
+    },
+    {
+      "card": "Recruiter of the Guard",
+      "permanent": "Mentor of the Meek",
+      "initial_n": 51,
+      "extension_n": 76,
+      "initial_absent": 266,
+      "extension_absent": 382,
+      "initial": -0.6548131340374225,
+      "extension": 0.09788406801277405,
+      "same_sign": false
+    }
+  ],
+  "note": "Independent extension; signs alone do not establish significance."
+}

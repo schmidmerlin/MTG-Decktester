@@ -51,9 +51,48 @@ This is a descriptive association. Cast timing, game length and board state
 can influence the groups. Check uncertainty and validate promising packages
 on held-out games. Individual ability contributions require additional hooks.
 
-## Implementation status
+## Implementation
 
-The existing schema-1 recorder and runner use full snapshots and battlefield
-age. They are historical implementations and do not yet meet this compact
-event-log requirement. Update and validate them before using them for new
-Package Discovery runs. No new simulation is implied by this specification.
+Schema 2 uses compact cast-boundary deltas for the full pilot deck. The
+collector observes non-token permanent presence after costs and before cast
+triggers. It records entry and exit differences at successive casts, plus
+creature count, creature power and land count. The recorded exit turn is
+an observation bound. Transitions between casts can be missed. Token
+identities and opponent permanents are outside the collection.
+
+The Aragorn runner plans by default and supports the two authorised targets
+of 2,000 and 5,000 games. An extension reuses the first shard and verifies
+the model and seed schedule. It never automatically requests more games.
+
+```sh
+python3 projects/aragorn/tests/run_package_discovery.py --out /tmp/pkg --target 2000
+python3 projects/aragorn/tests/run_package_discovery.py --out /tmp/pkg --target 2000 --execute
+python3 projects/aragorn/tests/run_package_discovery.py --out /tmp/pkg --target 5000 --execute
+python3 tools/discover_packages.py /tmp/pkg
+python3 tools/package_replication.py /tmp/pkg
+python3 tools/package_group_review.py /tmp/pkg
+python3 tools/render_package_report.py /tmp/pkg
+```
+
+The last three commands require the 2,000 + 3,000 split. Install the optional
+analysis dependencies from `requirements-package-analysis.txt`. Preserve the
+source hash and run manifest when analysing a cohort. Analysis outputs are
+written to new directories. Move the initial `analysis` directory aside before
+rerunning analysis on the expanded sample.
+
+## Statistical method
+
+A regularised logistic model uses each card's first cast per game, with
+card identity, timing, board counts and card-specific count terms. Directed
+card-by-permanent terms describe associations beyond these measured
+conditions. Repeated outcomes are downweighted and splits are by game.
+Signed edges combine available directions. Positive cliques of three to
+five cards form overlapping candidate groups. Group support and negative
+cross-group links are reported separately. This is exploratory screening,
+with heuristic thresholds and no claim of causal effects or statistical
+significance. The independent extension checks sign stability. Sparse
+groups and unstable edges remain uncertain.
+
+The old schema-1 snapshot runner remains available for historical runs.
+The schema-2 implementation is in `package_events.py` and
+`run_package_discovery.py`. No new simulations run on import.

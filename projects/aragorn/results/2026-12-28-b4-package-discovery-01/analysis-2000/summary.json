@@ -1,0 +1,284 @@
+{
+  "games": {
+    "loss": 1550,
+    "win": 449,
+    "limit": 1
+  },
+  "cast_rows": 21642,
+  "features": 5505,
+  "supported_directed": 4144,
+  "stable_edges": 857,
+  "negative_edges": 449,
+  "groups": 130,
+  "top_groups": [
+    {
+      "score": 0.32404807201302205,
+      "cards": [
+        "Arcane Signet",
+        "Avacyn's Pilgrim",
+        "Kinnan, Bonder Prodigy"
+      ]
+    },
+    {
+      "score": 0.25909050681553203,
+      "cards": [
+        "Esper Sentinel",
+        "Kutzil, Malamet Exemplar",
+        "Sacred Foundry"
+      ]
+    },
+    {
+      "score": 0.2571625946419674,
+      "cards": [
+        "Archivist of Oghma",
+        "Fyndhorn Elves",
+        "Paths of the Dead"
+      ]
+    },
+    {
+      "score": 0.2543991132512088,
+      "cards": [
+        "Aragorn, the Uniter",
+        "Heronblade Elite",
+        "Jetmir, Nexus of Revels"
+      ]
+    },
+    {
+      "score": 0.2535408551482948,
+      "cards": [
+        "Heronblade Elite",
+        "Selvala, Heart of the Wilds",
+        "Stomping Ground"
+      ]
+    },
+    {
+      "score": 0.25007912113302755,
+      "cards": [
+        "Chulane, Teller of Tales",
+        "Galadriel, Light of Valinor",
+        "Paths of the Dead"
+      ]
+    },
+    {
+      "score": 0.23547449434708398,
+      "cards": [
+        "Erode",
+        "Inga and Esika",
+        "Island"
+      ]
+    },
+    {
+      "score": 0.2270598734537679,
+      "cards": [
+        "Noble Hierarch",
+        "Roaming Throne",
+        "Sol Ring"
+      ]
+    },
+    {
+      "score": 0.2255579487743342,
+      "cards": [
+        "Birds of Paradise",
+        "Hallowed Fountain",
+        "Recruiter of the Guard"
+      ]
+    },
+    {
+      "score": 0.22104732840232225,
+      "cards": [
+        "Drannith Magistrate",
+        "Elvish Mystic",
+        "Mother of Runes"
+      ]
+    },
+    {
+      "score": 0.21958410454674684,
+      "cards": [
+        "Roaming Throne",
+        "Sol Ring",
+        "Voice of Victory"
+      ]
+    },
+    {
+      "score": 0.21601487666916622,
+      "cards": [
+        "Drannith Magistrate",
+        "Elvish Mystic",
+        "Gemstone Caverns"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "weight": -0.44289887808959016,
+      "cards": [
+        "Sea of Clouds",
+        "Swan Song"
+      ]
+    },
+    {
+      "weight": -0.38127715221083736,
+      "cards": [
+        "Arcane Denial",
+        "Rejuvenating Springs"
+      ]
+    },
+    {
+      "weight": -0.36720333162537383,
+      "cards": [
+        "City of Brass",
+        "Eladamri's Call"
+      ]
+    },
+    {
+      "weight": -0.350479237306639,
+      "cards": [
+        "Fyndhorn Elves",
+        "Mana Confluence"
+      ]
+    },
+    {
+      "weight": -0.3481697421688659,
+      "cards": [
+        "Island",
+        "Lavinia, Azorius Renegade"
+      ]
+    },
+    {
+      "weight": -0.337995512514351,
+      "cards": [
+        "Gemstone Caverns",
+        "Mass Appeal"
+      ]
+    },
+    {
+      "weight": -0.33025401165437074,
+      "cards": [
+        "Jetmir, Nexus of Revels",
+        "Mother of Runes"
+      ]
+    },
+    {
+      "weight": -0.328551338505834,
+      "cards": [
+        "Avacyn's Pilgrim",
+        "Ranger-Captain of Eos"
+      ]
+    },
+    {
+      "weight": -0.3205883202782212,
+      "cards": [
+        "Sink into Stupor",
+        "Torens, Fist of the Angels"
+      ]
+    },
+    {
+      "weight": -0.31610191844305624,
+      "cards": [
+        "Mother of Runes",
+        "The One Ring"
+      ]
+    },
+    {
+      "weight": -0.31465117562830436,
+      "cards": [
+        "City of Brass",
+        "Erode"
+      ]
+    },
+    {
+      "weight": -0.30009556518486097,
+      "cards": [
+        "Enduring Vitality",
+        "Stomping Ground"
+      ]
+    }
+  ],
+  "positive": [
+    {
+      "weight": 0.5500043630218765,
+      "cards": [
+        "Aragorn, the Uniter",
+        "Jetmir, Nexus of Revels"
+      ]
+    },
+    {
+      "weight": 0.41638051117899405,
+      "cards": [
+        "Archivist of Oghma",
+        "Paths of the Dead"
+      ]
+    },
+    {
+      "weight": 0.4010496671849189,
+      "cards": [
+        "Avacyn's Pilgrim",
+        "Kinnan, Bonder Prodigy"
+      ]
+    },
+    {
+      "weight": 0.4007834825092903,
+      "cards": [
+        "Arcane Signet",
+        "Avacyn's Pilgrim"
+      ]
+    },
+    {
+      "weight": 0.39843572002081007,
+      "cards": [
+        "Heronblade Elite",
+        "Selvala, Heart of the Wilds"
+      ]
+    },
+    {
+      "weight": 0.38327623679384015,
+      "cards": [
+        "Drannith Magistrate",
+        "Elvish Mystic"
+      ]
+    },
+    {
+      "weight": 0.37297412598003055,
+      "cards": [
+        "Bountiful Promenade",
+        "Kyler, Sigardian Emissary"
+      ]
+    },
+    {
+      "weight": 0.3678407781037453,
+      "cards": [
+        "Roaming Throne",
+        "Sol Ring"
+      ]
+    },
+    {
+      "weight": 0.3602245518373314,
+      "cards": [
+        "Rejuvenating Springs",
+        "Welcoming Vampire"
+      ]
+    },
+    {
+      "weight": 0.3556168034511889,
+      "cards": [
+        "Esper Sentinel",
+        "Sacred Foundry"
+      ]
+    },
+    {
+      "weight": 0.3542230189761021,
+      "cards": [
+        "Gemstone Caverns",
+        "The Queen of Dale"
+      ]
+    },
+    {
+      "weight": 0.3458820752737217,
+      "cards": [
+        "Erode",
+        "Inga and Esika"
+      ]
+    }
+  ],
+  "caveat": "Exploratory regularised associations. Split signs are stability checks, not causal effects or significance."
+}
