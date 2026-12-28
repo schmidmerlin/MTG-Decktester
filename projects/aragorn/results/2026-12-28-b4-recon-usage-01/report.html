@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Reconnaissance usage audit</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Reconnaissance usage audit</h1>
+</header>
+<h1 id="reconnaissance-usage-audit">Reconnaissance usage audit</h1>
+<p>Replay of the 600 seeds per arm from the corrected Reconnaissance
+review. All 3,000 outcomes matched the original run. No new seeds or
+pilot changes. Technical limits are excluded from the following
+counts.</p>
+<h2 id="casting-and-mana">Casting and mana</h2>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Configuration</th>
+<th style="text-align: right;">Casts</th>
+<th style="text-align: right;">Before combat</th>
+<th style="text-align: right;">After combat</th>
+<th style="text-align: right;">Floating mana left</th>
+<th style="text-align: right;">Unrestricted capacity left</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A2 new, Alarm replaced</td>
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">60</td>
+</tr>
+<tr class="even">
+<td>D1 new, Arcane Denial replaced</td>
+<td style="text-align: right;">117</td>
+<td style="text-align: right;">114</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">76</td>
+</tr>
+</tbody>
+</table>
+<p>Capacity is an upper bound on unused unrestricted mana sources plus
+floating mana after payment, before resolution. It does not mean the
+pilot had no better use for that mana. Both rows include 599 valid
+games.</p>
+<h2 id="combat">Combat</h2>
+<table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 36%" />
+<col style="width: 36%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Configuration</th>
+<th style="text-align: right;">Old attackers / combats with Recon</th>
+<th style="text-align: right;">New attackers / combats with Recon</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A2</td>
+<td style="text-align: right;">1010 / 429</td>
+<td style="text-align: right;">1148 / 433</td>
+</tr>
+<tr class="even">
+<td>D1</td>
+<td style="text-align: right;">1281 / 479</td>
+<td style="text-align: right;">1307 / 483</td>
+</tr>
+</tbody>
+</table>
+<p>Counts are declared attackers at the pilot’s attack hook. The number
+of combats differs because the policies can change subsequent play.
+These conditional averages are descriptive.</p>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+<col style="width: 17%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>New policy</th>
+<th style="text-align: right;">Withdrawals</th>
+<th style="text-align: right;">Games with withdrawal</th>
+<th style="text-align: right;">Postcombat untaps</th>
+<th style="text-align: right;">Mana activations after untap</th>
+<th style="text-align: right;">Games with such mana use</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A2</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">354</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>D1</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">386</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table>
+<p>Across both configurations there were 41 withdrawals in 23 game
+instances with 219 casts. These are separate test arms, so the game
+instances can share seeds. The pilot generated 5 and 9 mana respectively
+from sources marked as returned by Reconnaissance. Generation need not
+equal net spending.</p>
+<h2 id="why-the-win-rates-differ">Why the win rates differ</h2>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>New configuration</th>
+<th>Recon cast in swap</th>
+<th style="text-align: right;">Pairs</th>
+<th style="text-align: right;">Original wins</th>
+<th style="text-align: right;">Swap wins</th>
+<th style="text-align: right;">Original-only wins</th>
+<th style="text-align: right;">Swap-only wins</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A2</td>
+<td>Yes</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="even">
+<td>A2</td>
+<td>No</td>
+<td style="text-align: right;">497</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>D1</td>
+<td>Yes</td>
+<td style="text-align: right;">116</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="even">
+<td>D1</td>
+<td>No</td>
+<td style="text-align: right;">482</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>These are complete paired seeds and therefore exclude a further
+incomplete pair in each cast group. Every observed discordant win
+occurred in a seed where the swap cast Reconnaissance. This does not
+isolate its causal effect: the original list has a different card in
+that slot, and conditioning on casting is affected by game development.
+The earlier package experiment had negative casting priority and did not
+play Reconnaissance. Its A2/D1 results cannot measure its ability.</p>
+<p>Reproduce with audit_recon_usage.py using the original review
+directory as –source, then summarize_recon_usage.py with the audit and
+source directories.</p>
+<p><a href="summary.json">Summary data</a></p>
+</body>
+</html>

@@ -1,0 +1,154 @@
+{
+  "outcome_mismatches": [],
+  "arms": {
+    "R0": {
+      "valid": 598,
+      "usage": {
+        "combat_absent": 4408,
+        "attackers_absent": 5303,
+        "combat_with_attack_absent": 1237
+      },
+      "metrics": {},
+      "games_cast": 0,
+      "games_withdrawal": 0,
+      "games_mana_after_untap": 0
+    },
+    "A2_old": {
+      "valid": 599,
+      "usage": {
+        "combat_absent": 3968,
+        "attackers_absent": 4051,
+        "combat_with_attack_absent": 1051,
+        "casts": 102,
+        "casts_precombat": 95,
+        "casts_with_floating_mana": 6,
+        "casts_with_unrestricted_capacity_left": 60,
+        "unrestricted_capacity_left": 632,
+        "combat_present": 429,
+        "attackers_present": 1010,
+        "combat_with_attack_present": 180,
+        "casts_postcombat": 7
+      },
+      "metrics": {
+        "postcombat_untaps": 331,
+        "mana_activations_after_untap": 4,
+        "mana_generated_after_untap": 6
+      },
+      "games_cast": 102,
+      "games_withdrawal": 0,
+      "games_mana_after_untap": 3
+    },
+    "A2_new": {
+      "valid": 599,
+      "usage": {
+        "combat_absent": 3968,
+        "attackers_absent": 4051,
+        "combat_with_attack_absent": 1051,
+        "casts": 102,
+        "casts_precombat": 95,
+        "casts_with_floating_mana": 6,
+        "casts_with_unrestricted_capacity_left": 60,
+        "unrestricted_capacity_left": 632,
+        "combat_present": 433,
+        "attackers_present": 1148,
+        "combat_with_attack_present": 189,
+        "casts_postcombat": 7
+      },
+      "metrics": {
+        "postcombat_untaps": 354,
+        "withdrawals": 27,
+        "mana_activations_after_untap": 3,
+        "mana_generated_after_untap": 5
+      },
+      "games_cast": 102,
+      "games_withdrawal": 14,
+      "games_mana_after_untap": 2
+    },
+    "D1_old": {
+      "valid": 599,
+      "usage": {
+        "combat_absent": 3912,
+        "attackers_absent": 4031,
+        "combat_with_attack_absent": 1034,
+        "casts": 117,
+        "casts_precombat": 114,
+        "casts_with_floating_mana": 19,
+        "casts_with_unrestricted_capacity_left": 76,
+        "unrestricted_capacity_left": 459,
+        "combat_present": 479,
+        "attackers_present": 1281,
+        "combat_with_attack_present": 187,
+        "casts_postcombat": 3
+      },
+      "metrics": {
+        "postcombat_untaps": 366,
+        "mana_activations_after_untap": 5,
+        "mana_generated_after_untap": 5
+      },
+      "games_cast": 117,
+      "games_withdrawal": 0,
+      "games_mana_after_untap": 3
+    },
+    "D1_new": {
+      "valid": 599,
+      "usage": {
+        "combat_absent": 3912,
+        "attackers_absent": 4031,
+        "combat_with_attack_absent": 1034,
+        "casts": 117,
+        "casts_precombat": 114,
+        "casts_with_floating_mana": 19,
+        "casts_with_unrestricted_capacity_left": 76,
+        "unrestricted_capacity_left": 459,
+        "combat_present": 483,
+        "attackers_present": 1307,
+        "combat_with_attack_present": 200,
+        "casts_postcombat": 3
+      },
+      "metrics": {
+        "postcombat_untaps": 386,
+        "withdrawals": 14,
+        "mana_activations_after_untap": 8,
+        "mana_generated_after_untap": 9
+      },
+      "games_cast": 117,
+      "games_withdrawal": 9,
+      "games_mana_after_untap": 5
+    }
+  },
+  "paired_outcomes_by_cast": {
+    "A2_new": {
+      "cast": {
+        "pairs": 101,
+        "base_wins": 31,
+        "swap_wins": 21,
+        "base_only": 14,
+        "swap_only": 4
+      },
+      "not_cast": {
+        "pairs": 497,
+        "base_wins": 92,
+        "swap_wins": 92,
+        "base_only": 0,
+        "swap_only": 0
+      }
+    },
+    "D1_new": {
+      "cast": {
+        "pairs": 116,
+        "base_wins": 43,
+        "swap_wins": 34,
+        "base_only": 14,
+        "swap_only": 5
+      },
+      "not_cast": {
+        "pairs": 482,
+        "base_wins": 80,
+        "swap_wins": 80,
+        "base_only": 0,
+        "swap_only": 0
+      }
+    }
+  },
+  "notes": "Only completed games. Attackers counted at declaration. Capacity is an upper bound on unrestricted untapped sources and floating mana after payment. Cast-conditioned comparisons are descriptive."
+}
