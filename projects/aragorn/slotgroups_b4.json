@@ -6,7 +6,6 @@
       "testboard": [
         "Ragavan, Nimble Pilferer",
         "Elvish Spirit Guide",
-        "Katilda, Dawnhart Prime",
         "Nature's Will"
       ],
       "mainboard": [
@@ -27,11 +26,7 @@
     },
     {
       "name": "Card draw engines",
-      "testboard": [
-        "Ohran Frostfang",
-        "Mystic Remora",
-        "Skullclamp"
-      ],
+      "testboard": [],
       "mainboard": [
         "Archivist of Oghma",
         "Beast Whisperer",
@@ -61,19 +56,7 @@
     },
     {
       "name": "Noncreature protection and interaction",
-      "testboard": [
-        "Dovin's Veto",
-        "Flusterstorm",
-        "An Offer You Can't Refuse",
-        "Lightning Greaves",
-        "Heroic Intervention",
-        "Tamiyo's Safekeeping",
-        "Boros Charm",
-        "Generous Gift",
-        "Beast Within",
-        "Chaos Warp",
-        "Get Lost"
-      ],
+      "testboard": [],
       "mainboard": [
         "Arcane Denial",
         "Fierce Guardianship",
@@ -89,18 +72,11 @@
     {
       "name": "Creature support and threats",
       "testboard": [
-        "Dauntless Bodyguard",
-        "Saffi Eriksdotter",
         "Éowyn, Shieldmaiden",
-        "Myrel, Shield of Argive",
         "Faramir, Steward of Gondor",
         "Aragorn and Arwen, Wed",
         "Aurelia, the Warleader",
-        "Eternal Witness",
-        "King T'Challa",
-        "Delney, Streetwise Lookout",
-        "Loran of the Third Path",
-        "Éowyn, Fearless Knight"
+        "Loran of the Third Path"
       ],
       "mainboard": [
         "Mother of Runes",

@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-28",
+  "decision": "User requested removal below Aurelia Draw WR",
+  "reference": {
+    "name": "Aurelia, the Warleader",
+    "drawn_wins": 237,
+    "drawn_n": 625,
+    "drawn_wr": 37.92,
+    "source": "2026-12-27-b4-remaining-categories-01"
+  },
+  "method": "Most recent available Draw WR per card. Interaction cards use a separate cohort; absolute rates across cohorts may differ due to selection and seeds.",
+  "cards": [
+    {
+      "name": "Aragorn and Arwen, Wed",
+      "drawn_wins": 254,
+      "drawn_n": 624,
+      "drawn_wr": 40.705128205128204,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Lightning Greaves",
+      "drawn_wins": 163,
+      "drawn_n": 578,
+      "drawn_wr": 28.20069204152249,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Éowyn, Shieldmaiden",
+      "drawn_wins": 249,
+      "drawn_n": 624,
+      "drawn_wr": 39.90384615384615,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "King T'Challa",
+      "drawn_wins": 211,
+      "drawn_n": 644,
+      "drawn_wr": 32.7639751552795,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Generous Gift",
+      "drawn_wins": 152,
+      "drawn_n": 562,
+      "drawn_wr": 27.04626334519573,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Beast Within",
+      "drawn_wins": 174,
+      "drawn_n": 558,
+      "drawn_wr": 31.182795698924732,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Chaos Warp",
+      "drawn_wins": 182,
+      "drawn_n": 562,
+      "drawn_wr": 32.38434163701068,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Dovin's Veto",
+      "drawn_wins": 173,
+      "drawn_n": 574,
+      "drawn_wr": 30.139372822299652,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Flusterstorm",
+      "drawn_wins": 182,
+      "drawn_n": 578,
+      "drawn_wr": 31.4878892733564,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "drawn_wins": 197,
+      "drawn_n": 578,
+      "drawn_wr": 34.083044982698965,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Heroic Intervention",
+      "drawn_wins": 162,
+      "drawn_n": 578,
+      "drawn_wr": 28.027681660899653,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Get Lost",
+      "drawn_wins": 166,
+      "drawn_n": 582,
+      "drawn_wr": 28.522336769759452,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Imperial Recruiter",
+      "drawn_wins": 104,
+      "drawn_n": 238,
+      "drawn_wr": 43.69747899159664,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Spellseeker",
+      "drawn_wins": 107,
+      "drawn_n": 241,
+      "drawn_wr": 44.398340248962654,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Ragavan, Nimble Pilferer",
+      "drawn_wins": 263,
+      "drawn_n": 681,
+      "drawn_wr": 38.61967694566813,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Loran of the Third Path",
+      "drawn_wins": 258,
+      "drawn_n": 637,
+      "drawn_wr": 40.50235478806908,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Delney, Streetwise Lookout",
+      "drawn_wins": 225,
+      "drawn_n": 645,
+      "drawn_wr": 34.883720930232556,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Myrel, Shield of Argive",
+      "drawn_wins": 231,
+      "drawn_n": 632,
+      "drawn_wr": 36.550632911392405,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Faramir, Steward of Gondor",
+      "drawn_wins": 253,
+      "drawn_n": 645,
+      "drawn_wr": 39.224806201550386,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Saffi Eriksdotter",
+      "drawn_wins": 249,
+      "drawn_n": 679,
+      "drawn_wr": 36.671575846833576,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Aurelia, the Warleader",
+      "drawn_wins": 237,
+      "drawn_n": 625,
+      "drawn_wr": 37.92,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Éowyn, Fearless Knight",
+      "drawn_wins": 219,
+      "drawn_n": 633,
+      "drawn_wr": 34.59715639810427,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Thalia, Heretic Cathar",
+      "drawn_wins": 102,
+      "drawn_n": 252,
+      "drawn_wr": 40.476190476190474,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Dauntless Bodyguard",
+      "drawn_wins": 244,
+      "drawn_n": 677,
+      "drawn_wr": 36.04135893648449,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Eternal Witness",
+      "drawn_wins": 219,
+      "drawn_n": 644,
+      "drawn_wr": 34.006211180124225,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Ohran Frostfang",
+      "drawn_wins": 126,
+      "drawn_n": 342,
+      "drawn_wr": 36.8421052631579,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Elvish Spirit Guide",
+      "drawn_wins": 247,
+      "drawn_n": 644,
+      "drawn_wr": 38.35403726708075,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Mystic Remora",
+      "drawn_wins": 134,
+      "drawn_n": 362,
+      "drawn_wr": 37.01657458563536,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Finale of Devastation",
+      "drawn_wins": 110,
+      "drawn_n": 241,
+      "drawn_wr": 45.643153526970956,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Eldritch Evolution",
+      "drawn_wins": 97,
+      "drawn_n": 241,
+      "drawn_wr": 40.24896265560166,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Reconnaissance",
+      "drawn_wins": 112,
+      "drawn_n": 259,
+      "drawn_wr": 43.24324324324324,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Nature's Will",
+      "drawn_wins": 251,
+      "drawn_n": 635,
+      "drawn_wr": 39.52755905511811,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Chord of Calling",
+      "drawn_wins": 105,
+      "drawn_n": 241,
+      "drawn_wr": 43.56846473029046,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Skullclamp",
+      "drawn_wins": 108,
+      "drawn_n": 395,
+      "drawn_wr": 27.341772151898734,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Tamiyo's Safekeeping",
+      "drawn_wins": 180,
+      "drawn_n": 578,
+      "drawn_wr": 31.141868512110726,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Boros Charm",
+      "drawn_wins": 169,
+      "drawn_n": 572,
+      "drawn_wr": 29.545454545454547,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Katilda, Dawnhart Prime",
+      "drawn_wins": 180,
+      "drawn_n": 597,
+      "drawn_wr": 30.150753768844222,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Lightning Greaves",
+      "drawn_wins": 163,
+      "drawn_n": 578,
+      "drawn_wr": 28.20069204152249,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "King T'Challa",
+      "drawn_wins": 211,
+      "drawn_n": 644,
+      "drawn_wr": 32.7639751552795,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Generous Gift",
+      "drawn_wins": 152,
+      "drawn_n": 562,
+      "drawn_wr": 27.04626334519573,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Beast Within",
+      "drawn_wins": 174,
+      "drawn_n": 558,
+      "drawn_wr": 31.182795698924732,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Chaos Warp",
+      "drawn_wins": 182,
+      "drawn_n": 562,
+      "drawn_wr": 32.38434163701068,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Dovin's Veto",
+      "drawn_wins": 173,
+      "drawn_n": 574,
+      "drawn_wr": 30.139372822299652,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Flusterstorm",
+      "drawn_wins": 182,
+      "drawn_n": 578,
+      "drawn_wr": 31.4878892733564,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "An Offer You Can't Refuse",
+      "drawn_wins": 197,
+      "drawn_n": 578,
+      "drawn_wr": 34.083044982698965,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Heroic Intervention",
+      "drawn_wins": 162,
+      "drawn_n": 578,
+      "drawn_wr": 28.027681660899653,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Get Lost",
+      "drawn_wins": 166,
+      "drawn_n": 582,
+      "drawn_wr": 28.522336769759452,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Delney, Streetwise Lookout",
+      "drawn_wins": 225,
+      "drawn_n": 645,
+      "drawn_wr": 34.883720930232556,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Myrel, Shield of Argive",
+      "drawn_wins": 231,
+      "drawn_n": 632,
+      "drawn_wr": 36.550632911392405,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Saffi Eriksdotter",
+      "drawn_wins": 249,
+      "drawn_n": 679,
+      "drawn_wr": 36.671575846833576,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Éowyn, Fearless Knight",
+      "drawn_wins": 219,
+      "drawn_n": 633,
+      "drawn_wr": 34.59715639810427,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Dauntless Bodyguard",
+      "drawn_wins": 244,
+      "drawn_n": 677,
+      "drawn_wr": 36.04135893648449,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Eternal Witness",
+      "drawn_wins": 219,
+      "drawn_n": 644,
+      "drawn_wr": 34.006211180124225,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Ohran Frostfang",
+      "drawn_wins": 126,
+      "drawn_n": 342,
+      "drawn_wr": 36.8421052631579,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Mystic Remora",
+      "drawn_wins": 134,
+      "drawn_n": 362,
+      "drawn_wr": 37.01657458563536,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Skullclamp",
+      "drawn_wins": 108,
+      "drawn_n": 395,
+      "drawn_wr": 27.341772151898734,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    },
+    {
+      "name": "Tamiyo's Safekeeping",
+      "drawn_wins": 180,
+      "drawn_n": 578,
+      "drawn_wr": 31.141868512110726,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Boros Charm",
+      "drawn_wins": 169,
+      "drawn_n": 572,
+      "drawn_wr": 29.545454545454547,
+      "source": "2026-12-27-b4-interaction-slots-01"
+    },
+    {
+      "name": "Katilda, Dawnhart Prime",
+      "drawn_wins": 180,
+      "drawn_n": 597,
+      "drawn_wr": 30.150753768844222,
+      "source": "2026-12-27-b4-remaining-categories-01"
+    }
+  ],
+  "retained": [
+    "Aragorn and Arwen, Wed",
+    "Aurelia, the Warleader",
+    "Chord of Calling",
+    "Eldritch Evolution",
+    "Elvish Spirit Guide",
+    "Faramir, Steward of Gondor",
+    "Finale of Devastation",
+    "Imperial Recruiter",
+    "Loran of the Third Path",
+    "Nature's Will",
+    "Ragavan, Nimble Pilferer",
+    "Reconnaissance",
+    "Spellseeker",
+    "Thalia, Heretic Cathar",
+    "Éowyn, Shieldmaiden"
+  ],
+  "superseded_retention_overrides": {
+    "Boros Charm": {
+      "reason": "User explicitly retained this card despite its saved Weak rating.",
+      "source": "User cut instruction"
+    },
+    "Katilda, Dawnhart Prime": {
+      "reason": "User explicitly retained this card despite its saved Weak rating.",
+      "source": "User cut instruction"
+    },
+    "Tamiyo's Safekeeping": {
+      "reason": "User explicitly retained this card despite its saved Weak rating.",
+      "source": "User cut instruction"
+    },
+    "Skullclamp": {
+      "reason": "User explicitly retained this card despite its saved Weak rating.",
+      "source": "User cut instruction"
+    }
+  }
+}

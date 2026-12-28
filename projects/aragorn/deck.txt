@@ -105,54 +105,20 @@
 
 [Testboard]
 1 Aragorn and Arwen, Wed
-1 Lightning Greaves
 1 Éowyn, Shieldmaiden
-1 King T'Challa
-1 Generous Gift
-1 Beast Within
-1 Chaos Warp
-1 Dovin's Veto
-1 Flusterstorm
-1 An Offer You Can't Refuse
-1 Teferi's Protection
-1 Heroic Intervention
-1 Get Lost
-1 Enlightened Tutor
-1 Smothering Tithe
-1 Cyclonic Rift
-1 Displacer Kitten
-1 Force of Will
-1 Narset, Parter of Veils
-1 Gamble
-1 Jeska's Will
-1 Natural Order
-1 Seedborn Muse
-1 Chrome Mox
 1 Imperial Recruiter
 1 Spellseeker
 1 Ragavan, Nimble Pilferer
 1 Loran of the Third Path
-1 Delney, Streetwise Lookout
-1 Myrel, Shield of Argive
 1 Faramir, Steward of Gondor
-1 Saffi Eriksdotter
 1 Aurelia, the Warleader
-1 Éowyn, Fearless Knight
 1 Thalia, Heretic Cathar
-1 Dauntless Bodyguard
-1 Eternal Witness
-1 Ohran Frostfang
 1 Elvish Spirit Guide
-1 Mystic Remora
 1 Finale of Devastation
 1 Eldritch Evolution
 1 Reconnaissance
 1 Nature's Will
 1 Chord of Calling
-1 Skullclamp
-1 Tamiyo's Safekeeping
-1 Boros Charm
-1 Katilda, Dawnhart Prime
 
 [Excluded]
 # No performance exclusions have been established for this snapshot.
@@ -190,3 +156,38 @@
 # OUT | 1 Grim Monolith | reason=User requested further cuts for poor performance. Land-neutral paired deck WR delta -6.75 pp (N=400); isolated positive pairs exist. | evidence=projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json | date=2026-12-27
 # OUT | 1 Mana Drain | reason=User requested further cuts for poor performance. Land-neutral paired deck WR delta -5.25 pp (N=400); isolated positive pairs exist. | evidence=projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json | date=2026-12-27
 # OUT | 1 Rhystic Study | reason=User requested further cuts for poor performance. Land-neutral paired deck WR delta -5.25 pp (N=400); isolated positive pairs exist. | evidence=projects/aragorn/results/2026-12-27-b4-game-changers-01/report/gc_cards_by_land.json | date=2026-12-27
+
+# OUT | 1 Lightning Greaves | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 King T'Challa | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Generous Gift | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Beast Within | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Chaos Warp | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Dovin's Veto | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Flusterstorm | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 An Offer You Can't Refuse | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Teferi's Protection | reason=User removed Game Changer candidate | evidence=projects/aragorn/qualified_pool_b4.json | date=2026-12-27
+# OUT | 1 Heroic Intervention | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Get Lost | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Enlightened Tutor | reason=User removed Game Changer candidate | evidence=projects/aragorn/qualified_pool_b4.json | date=2026-12-27
+# OUT | 1 Smothering Tithe | reason=User removed Game Changer candidate | evidence=projects/aragorn/qualified_pool_b4.json | date=2026-12-27
+# OUT | 1 Cyclonic Rift | reason=User removed Game Changer candidate | evidence=projects/aragorn/qualified_pool_b4.json | date=2026-12-27
+# OUT | 1 Displacer Kitten | reason=User removed Game Changer candidate | evidence=projects/aragorn/qualified_pool_b4.json | date=2026-12-27
+# OUT | 1 Force of Will | reason=User removed Game Changer candidate | evidence=projects/aragorn/qualified_pool_b4.json | date=2026-12-27
+# OUT | 1 Narset, Parter of Veils | reason=User removed Game Changer candidate | evidence=projects/aragorn/qualified_pool_b4.json | date=2026-12-27
+# OUT | 1 Gamble | reason=User removed Game Changer candidate | evidence=projects/aragorn/qualified_pool_b4.json | date=2026-12-27
+# DEFERRED | 1 Jeska's Will | reason=Final Gemstone option with additional land | date=2026-12-28
+# OUT | 1 Natural Order | reason=User removed Game Changer candidate | evidence=projects/aragorn/qualified_pool_b4.json | date=2026-12-27
+# OUT | 1 Seedborn Muse | reason=User removed Game Changer candidate | evidence=projects/aragorn/qualified_pool_b4.json | date=2026-12-27
+# OUT | 1 Chrome Mox | reason=User removed Game Changer candidate | evidence=projects/aragorn/qualified_pool_b4.json | date=2026-12-27
+# OUT | 1 Delney, Streetwise Lookout | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Myrel, Shield of Argive | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Saffi Eriksdotter | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Éowyn, Fearless Knight | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Dauntless Bodyguard | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Eternal Witness | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Ohran Frostfang | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Mystic Remora | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Skullclamp | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Tamiyo's Safekeeping | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Boros Charm | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28
+# OUT | 1 Katilda, Dawnhart Prime | reason=User cutoff below Aurelia Draw WR | evidence=projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json | date=2026-12-28

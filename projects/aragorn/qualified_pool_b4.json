@@ -1,5 +1,5 @@
 {
-  "description": "Active B4 candidate pool. Game Changers removed from active testing by user decision; Jeska’s Will is deferred for the final phase.",
+  "description": "Active B4 candidate pool after the user’s Aurelia Draw WR cutoff.",
   "cards": [
     {
       "name": "Aragorn and Arwen, Wed",
@@ -8,70 +8,10 @@
       "qualification": "Uncertain"
     },
     {
-      "name": "Lightning Greaves",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Strong"
-    },
-    {
       "name": "Éowyn, Shieldmaiden",
       "source": "existing_testboard",
       "priority": "Existing",
       "qualification": "Strong"
-    },
-    {
-      "name": "King T'Challa",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Uncertain"
-    },
-    {
-      "name": "Generous Gift",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Strong"
-    },
-    {
-      "name": "Beast Within",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Strong"
-    },
-    {
-      "name": "Chaos Warp",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Strong"
-    },
-    {
-      "name": "Dovin's Veto",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Uncertain"
-    },
-    {
-      "name": "Flusterstorm",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Strong"
-    },
-    {
-      "name": "An Offer You Can't Refuse",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Strong"
-    },
-    {
-      "name": "Heroic Intervention",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Strong"
-    },
-    {
-      "name": "Get Lost",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Uncertain"
     },
     {
       "name": "Imperial Recruiter",
@@ -182,60 +122,6 @@
       "qualification": "Strong"
     },
     {
-      "name": "Delney, Streetwise Lookout",
-      "source": "research",
-      "priority": "A",
-      "metadata": {
-        "name": "Delney, Streetwise Lookout",
-        "mana_cost": "{2}{W}",
-        "cmc": 3,
-        "type_line": "Legendary Creature — Human Scout",
-        "oracle_text": "Creatures you control with power 2 or less can't be blocked by creatures with power 3 or greater.\nIf a triggered ability of a creature you control with power 2 or less triggers, that ability triggers an additional time.",
-        "power": "2",
-        "toughness": "2",
-        "color_identity": [
-          "W"
-        ],
-        "colors": [
-          "W"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/mkm/12/delney-streetwise-lookout?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.jpg?1783912925",
-          "normal": "https://cards.scryfall.io/normal/front/b/e/be219928-3d0e-4d00-b124-152ce8a8c13b.jpg?1783912925"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Uncertain"
-    },
-    {
-      "name": "Myrel, Shield of Argive",
-      "source": "research",
-      "priority": "A",
-      "metadata": {
-        "name": "Myrel, Shield of Argive",
-        "mana_cost": "{3}{W}",
-        "cmc": 4,
-        "type_line": "Legendary Creature — Human Soldier",
-        "oracle_text": "During your turn, your opponents can't cast spells or activate abilities of artifacts, creatures, or enchantments.\nWhenever Myrel attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control.",
-        "power": "3",
-        "toughness": "4",
-        "color_identity": [
-          "W"
-        ],
-        "colors": [
-          "W"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/bro/18/myrel-shield-of-argive?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/e/6/e632ed57-bb00-4493-adef-7b4805edd7ea.jpg?1783920129",
-          "normal": "https://cards.scryfall.io/normal/front/e/6/e632ed57-bb00-4493-adef-7b4805edd7ea.jpg?1783920129"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Strong"
-    },
-    {
       "name": "Faramir, Steward of Gondor",
       "source": "research",
       "priority": "A",
@@ -259,35 +145,6 @@
         "image_uris": {
           "small": "https://cards.scryfall.io/small/front/5/c/5c3e8a30-de2a-4d8f-a929-5abeaea2e65a.jpg?1783916020",
           "normal": "https://cards.scryfall.io/normal/front/5/c/5c3e8a30-de2a-4d8f-a929-5abeaea2e65a.jpg?1783916020"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Strong"
-    },
-    {
-      "name": "Saffi Eriksdotter",
-      "source": "research",
-      "priority": "A",
-      "metadata": {
-        "name": "Saffi Eriksdotter",
-        "mana_cost": "{G}{W}",
-        "cmc": 2,
-        "type_line": "Legendary Creature — Human Scout",
-        "oracle_text": "Sacrifice Saffi Eriksdotter: When target creature is put into your graveyard this turn, return that card to the battlefield.",
-        "power": "2",
-        "toughness": "2",
-        "color_identity": [
-          "G",
-          "W"
-        ],
-        "colors": [
-          "G",
-          "W"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/tsr/260/saffi-eriksdotter?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/4/1/4176dda4-ec5c-4734-bb48-0876304aa219.jpg?1783927758",
-          "normal": "https://cards.scryfall.io/normal/front/4/1/4176dda4-ec5c-4734-bb48-0876304aa219.jpg?1783927758"
         }
       },
       "pilot_ready": false,
@@ -323,35 +180,6 @@
       "qualification": "Strong"
     },
     {
-      "name": "Éowyn, Fearless Knight",
-      "source": "research",
-      "priority": "B",
-      "metadata": {
-        "name": "Éowyn, Fearless Knight",
-        "mana_cost": "{2}{R}{W}",
-        "cmc": 4,
-        "type_line": "Legendary Creature — Human Knight",
-        "oracle_text": "Haste\nWhen Éowyn enters, exile target creature an opponent controls with greater power. Legendary creatures you control gain protection from each of that creature's colors until end of turn.",
-        "power": "3",
-        "toughness": "4",
-        "color_identity": [
-          "R",
-          "W"
-        ],
-        "colors": [
-          "R",
-          "W"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/ltr/201/%C3%A9owyn-fearless-knight?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/a/d/adffb389-c9a3-41c4-b078-292a2bcf870d.jpg?1783916259",
-          "normal": "https://cards.scryfall.io/normal/front/a/d/adffb389-c9a3-41c4-b078-292a2bcf870d.jpg?1783916259"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Strong"
-    },
-    {
       "name": "Thalia, Heretic Cathar",
       "source": "research",
       "priority": "B",
@@ -379,87 +207,6 @@
       "qualification": "Strong"
     },
     {
-      "name": "Dauntless Bodyguard",
-      "source": "research",
-      "priority": "B",
-      "metadata": {
-        "name": "Dauntless Bodyguard",
-        "mana_cost": "{W}",
-        "cmc": 1,
-        "type_line": "Creature — Human Knight",
-        "oracle_text": "As this creature enters, choose another creature you control.\nSacrifice this creature: The chosen creature gains indestructible until end of turn.",
-        "power": "2",
-        "toughness": "1",
-        "color_identity": [
-          "W"
-        ],
-        "colors": [
-          "W"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/dom/14/dauntless-bodyguard?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/a/3/a3f82012-5c33-47bc-a3c8-56ae2eea1fb9.jpg?1783935048",
-          "normal": "https://cards.scryfall.io/normal/front/a/3/a3f82012-5c33-47bc-a3c8-56ae2eea1fb9.jpg?1783935048"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Strong"
-    },
-    {
-      "name": "Eternal Witness",
-      "source": "research",
-      "priority": "B",
-      "metadata": {
-        "name": "Eternal Witness",
-        "mana_cost": "{1}{G}{G}",
-        "cmc": 3,
-        "type_line": "Creature — Human Shaman",
-        "oracle_text": "When this creature enters, you may return target card from your graveyard to your hand.",
-        "power": "2",
-        "toughness": "1",
-        "color_identity": [
-          "G"
-        ],
-        "colors": [
-          "G"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/cmm/286/eternal-witness?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/3/9/39704000-65d3-4d39-849e-a3b617376bbc.jpg?1783915632",
-          "normal": "https://cards.scryfall.io/normal/front/3/9/39704000-65d3-4d39-849e-a3b617376bbc.jpg?1783915632"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Strong"
-    },
-    {
-      "name": "Ohran Frostfang",
-      "source": "research",
-      "priority": "B",
-      "metadata": {
-        "name": "Ohran Frostfang",
-        "mana_cost": "{3}{G}{G}",
-        "cmc": 5,
-        "type_line": "Snow Creature — Snake",
-        "oracle_text": "Attacking creatures you control have deathtouch.\nWhenever a creature you control deals combat damage to a player, draw a card.",
-        "power": "2",
-        "toughness": "6",
-        "color_identity": [
-          "G"
-        ],
-        "colors": [
-          "G"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/soc/279/ohran-frostfang?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/5/5/55fb93e6-d057-4b70-ad12-e98291fd4a2c.jpg?1783903764",
-          "normal": "https://cards.scryfall.io/normal/front/5/5/55fb93e6-d057-4b70-ad12-e98291fd4a2c.jpg?1783903764"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Uncertain"
-    },
-    {
       "name": "Elvish Spirit Guide",
       "source": "research",
       "priority": "B",
@@ -481,33 +228,6 @@
         "image_uris": {
           "small": "https://cards.scryfall.io/small/front/5/0/50aded92-f934-441f-8e48-d68d471e70d8.jpg?1783918445",
           "normal": "https://cards.scryfall.io/normal/front/5/0/50aded92-f934-441f-8e48-d68d471e70d8.jpg?1783918445"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Strong"
-    },
-    {
-      "name": "Mystic Remora",
-      "source": "research",
-      "priority": "Utility",
-      "metadata": {
-        "name": "Mystic Remora",
-        "mana_cost": "{U}",
-        "cmc": 1,
-        "type_line": "Enchantment",
-        "oracle_text": "Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nWhenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.",
-        "power": null,
-        "toughness": null,
-        "color_identity": [
-          "U"
-        ],
-        "colors": [
-          "U"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/dmr/59/mystic-remora?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491",
-          "normal": "https://cards.scryfall.io/normal/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491"
         }
       },
       "pilot_ready": false,
@@ -647,57 +367,6 @@
       },
       "pilot_ready": false,
       "qualification": "Uncertain"
-    },
-    {
-      "name": "Skullclamp",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Weak",
-      "retention_override": true
-    },
-    {
-      "name": "Tamiyo's Safekeeping",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Weak",
-      "retention_override": true
-    },
-    {
-      "name": "Boros Charm",
-      "source": "existing_testboard",
-      "priority": "Existing",
-      "qualification": "Weak",
-      "retention_override": true
-    },
-    {
-      "name": "Katilda, Dawnhart Prime",
-      "source": "research",
-      "priority": "A",
-      "metadata": {
-        "name": "Katilda, Dawnhart Prime",
-        "mana_cost": "{G}{W}",
-        "cmc": 2,
-        "type_line": "Legendary Creature — Human Warlock",
-        "oracle_text": "Protection from Werewolves\nHuman creatures you control have \"{T}: Add one mana of any of this creature's colors.\"\n{4}{G}{W}, {T}: Put a +1/+1 counter on each creature you control.",
-        "power": "1",
-        "toughness": "1",
-        "color_identity": [
-          "G",
-          "W"
-        ],
-        "colors": [
-          "G",
-          "W"
-        ],
-        "scryfall_uri": "https://scryfall.com/card/mid/230/katilda-dawnhart-prime?utm_source=api",
-        "image_uris": {
-          "small": "https://cards.scryfall.io/small/front/6/7/673cd775-d417-4652-a91d-825ad5c89e8a.jpg?1783925559",
-          "normal": "https://cards.scryfall.io/normal/front/6/7/673cd775-d417-4652-a91d-825ad5c89e8a.jpg?1783925559"
-        }
-      },
-      "pilot_ready": false,
-      "qualification": "Weak",
-      "retention_override": true
     }
   ],
   "excluded_gc": [
@@ -730,24 +399,7 @@
     "Chrome Mox"
   ],
   "qualification_source": "projects/aragorn/qualification_b4_top50_drawn.json",
-  "retention_overrides": {
-    "Boros Charm": {
-      "reason": "User explicitly retained this card despite its saved Weak rating.",
-      "source": "User cut instruction"
-    },
-    "Katilda, Dawnhart Prime": {
-      "reason": "User explicitly retained this card despite its saved Weak rating.",
-      "source": "User cut instruction"
-    },
-    "Tamiyo's Safekeeping": {
-      "reason": "User explicitly retained this card despite its saved Weak rating.",
-      "source": "User cut instruction"
-    },
-    "Skullclamp": {
-      "reason": "User explicitly retained this card despite its saved Weak rating.",
-      "source": "User cut instruction"
-    }
-  },
+  "retention_overrides": {},
   "selection_decision": {
     "source": "User cut instruction",
     "classification_source": "projects/aragorn/qualification_b4_top50_drawn.json",
@@ -859,5 +511,6 @@
       "Chrome Mox"
     ],
     "reason": "User removed other Game Changers from the candidate pool. Mainboard unchanged. Jeska’s Will for Gemstone remains an open final-phase option."
-  }
+  },
+  "aurelia_draw_cutoff": "projects/aragorn/reviews/b4_aurelia_draw_cutoff_2026-12-28.json"
 }
