@@ -20,6 +20,13 @@ class RolePrototypeTests(unittest.TestCase):
         self.assertIn("intruder", roles("Intruder Alarm", self.registry))
         self.assertIn("interaction", roles("Swan Song", self.registry))
 
+    def test_printed_colours_are_not_mana_output(self):
+        self.assertEqual(self.registry["Avacyn's Pilgrim"]["colors"], ["G"])
+        self.assertEqual(self.registry["Avacyn's Pilgrim"]["mana_output"][2], "W")
+        self.assertEqual(self.registry["Aragorn, the Uniter"]["colors"], list("WURG"))
+        self.assertEqual(self.registry["Roaming Throne"]["colors"], [])
+        self.assertEqual(self.registry["Noble Hierarch"]["colors"], ["G"])
+
     def test_cast_boundary_excludes_later_entries(self):
         events = [
             dict(kind="entered", id=1, card="Bloom Tender"),

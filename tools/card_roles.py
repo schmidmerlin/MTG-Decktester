@@ -49,7 +49,17 @@ def build_registry():
         type_line = common.typ(name)
         types = [t for t in ("Creature", "Land", "Artifact", "Enchantment", "Instant", "Sorcery", "Planeswalker", "Battle") if t in type_line.split(" — ")[0].split()]
         mv = common.mv(name)
-        result[name] = dict(mana_value=mv, types=types,
+        # Match spellcols in the pilot. Front-face colour differs from colour
+        # identity and from the colours of mana a permanent can produce.
+        raw_colours = set(common.front(name).get("colors", []))
+        if raw_colours - set("WUBRG"):
+            raise ValueError("Unknown colour: " + name)
+        colours = [c for c in "WUBRG" if c in raw_colours]
+        # Sol Ring's pilot metadata omits identity; it has no coloured symbols.
+        raw_identity = set(common.card(name).get("color_identity", [])) if name == "Sol Ring" else set(common.colors(name))
+        identity = [c for c in "WUBRG" if c in raw_identity]
+        result[name] = dict(mana_value=mv, types=types, colors=colours,
+                            color_identity=identity,
                             curve="early" if mv <= 2 else "mid" if mv <= 4 else "late",
                             tags=sorted(tags), key=name in KEY,
                             mana_output=MANA.get(name))

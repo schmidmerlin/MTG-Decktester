@@ -26,7 +26,7 @@ def main():
     metrics = json.loads((d/"metrics.json").read_text())
     pct = lambda x: f"{float(x)*100:.1f}%"
     pp = lambda x: f"{float(x)*100:+.1f}"
-    cards = [(n, v["mana_value"], ", ".join(v["types"]), v["curve"],
+    cards = [(n, v["mana_value"], ", ".join(v["types"]), v["curve"], "".join(v.get("colors", [])) or "C",
               ", ".join(v["tags"]), str(v["mana_output"] or ""), "Yes" if v["key"] else "")
              for n,v in sorted(registry.items())]
     sample = [r for r in residuals if (r["focal"],r["board"]) in {
@@ -58,7 +58,7 @@ def main():
     doc += """<h2>All descriptive contexts</h2><p>All valid games, first cast per card per game. Counts refer to casts and distinct games. A game may contribute several different cards. Tokens are not recorded as permanents. Token-producing cards are tagged as such.</p>"""
     doc += table(["Focal","Board role","Count","Casts","Games","WR","Mean turn"],all_contexts,"contexts")
     doc += """<h2>Card tags</h2><p>Multiple roles are allowed. Mana output describes potential production, with restrictions noted. Curve bands are early 0–2, mid 3–4 and late 5+. Commander and Intruder Alarm retain individual identifiers.</p>"""
-    doc += table(["Card","MV","Type","Curve","Tags","Mana output","Key"],cards,"cards")
+    doc += table(["Card","MV","Type","Curve","Colour","Tags","Mana output","Key"],cards,"cards")
     doc += """<h2>Limitations and next steps</h2><p>Board roles describe potential functions, not available or activated abilities. The source logs omit token identities and opponents’ permanents. Entries and exits are reconciled at cast boundaries. A card must be cast to enter this analysis. Board development, survival and sequencing can explain associations. The same game can appear in several rows. The held-out portion was previously examined in the package study and is not a fresh external validation sample.</p>
 <p>Use the role tables to generate hypotheses for review. Do not infer swap gains from these rates. For a later swap test, compare the actual deck variants on paired seeds and track playability, timing and outcomes.</p>
 <h2>Data</h2><p><a href="registry.json">Card registry</a> · <a href="role_contexts.csv">All contexts</a> · <a href="heldout_residuals.csv">Residual contrasts</a> · <a href="heldout_joint_roles.csv">Joint roles</a> · <a href="key_cards.csv">Key cards</a> · <a href="metrics.json">Metrics</a></p>

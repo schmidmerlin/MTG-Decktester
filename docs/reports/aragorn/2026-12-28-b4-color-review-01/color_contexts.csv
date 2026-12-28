@@ -1,0 +1,63 @@
+context,present_casts,present_games,present_wr,present_turn,absent_casts,absent_games,absent_wr,absent_turn,residual_difference,lower_95,upper_95
+all spells / W / commander present,12420,3068,0.586554,7.041,17550,4974,0.233504,4.494,0.012026,-0.003344,0.027396
+all spells / U / commander present,3432,1901,0.538753,6.818,8825,4785,0.242266,4.602,0.006468,-0.012295,0.02523
+all spells / B / commander present,0,0,,,0,0,,,,,
+all spells / R / commander present,1649,1226,0.704063,7.555,5814,4620,0.24699,4.471,0.051531,0.031003,0.07206
+all spells / G / commander present,8713,2621,0.633192,7.352,17959,4923,0.245671,3.989,0.015758,0.000578,0.030938
+all spells / C / commander present,1589,1133,0.599119,7.405,2107,1773,0.215947,3.697,-0.003734,-0.033024,0.025556
+creature spells / W / commander present,10166,2832,0.606236,7.16,14923,4957,0.241573,4.454,0.007017,-0.008906,0.022939
+creature spells / U / commander present,1821,1196,0.622186,7.278,7034,4674,0.250355,4.444,0.00806,-0.014207,0.030327
+creature spells / B / commander present,0,0,,,0,0,,,,,
+creature spells / R / commander present,1345,1059,0.717472,7.512,5728,4617,0.247381,4.438,0.058543,0.036209,0.080876
+creature spells / G / commander present,7335,2463,0.635583,7.395,16289,4911,0.247345,3.949,0.009068,-0.006797,0.024932
+creature spells / C / commander present,297,297,0.589226,7.451,148,148,0.25,5.885,-0.037397,-0.118497,0.043704
+"creature cast: Adeline, Resplendent Cathar / commander present",343,343,0.609329,7.364,198,198,0.247475,5.808,-0.008595,-0.079815,0.062624
+creature cast: Archivist of Oghma / commander present,303,303,0.531353,6.832,456,456,0.243421,4.16,-0.065864,-0.130304,-0.001424
+creature cast: Avacyn's Pilgrim / commander present,305,305,0.560656,7.269,708,708,0.233051,2.612,-0.047213,-0.103996,0.009569
+creature cast: Beast Whisperer / commander present,471,471,0.528662,6.917,449,449,0.216036,5.216,0.03281,-0.02288,0.088499
+creature cast: Beregond of the Guard / commander present,354,354,0.635593,7.395,225,225,0.266667,5.382,-0.00714,-0.079272,0.064993
+creature cast: Birds of Paradise / commander present,336,336,0.547619,7.351,773,773,0.221216,2.834,-0.049529,-0.103375,0.004317
+creature cast: Bloom Tender / commander present,246,246,0.678862,7.805,781,781,0.259923,3.484,-0.021415,-0.080211,0.03738
+"creature cast: Boromir, Warden of the Tower / commander present",383,383,0.603133,7.217,398,398,0.261307,4.862,-0.033679,-0.093227,0.025869
+creature cast: Captain Sisay / commander present,355,355,0.709859,7.386,148,148,0.290541,5.851,0.016529,-0.06681,0.099868
+"creature cast: Chulane, Teller of Tales / commander present",345,345,0.597101,7.029,201,201,0.283582,6.05,0.011006,-0.066804,0.088817
+creature cast: Containment Priest / commander present,383,383,0.527415,6.653,374,374,0.179144,5.219,0.041611,-0.016446,0.099667
+creature cast: Delighted Halfling / commander present,313,313,0.597444,7.55,700,700,0.231429,2.46,-0.003544,-0.057933,0.050845
+"creature cast: Dennick, Pious Apprentice / commander present",331,331,0.589124,6.979,407,407,0.19656,4.346,0.038093,-0.021824,0.09801
+creature cast: Drannith Magistrate / commander present,279,279,0.637993,7.244,527,527,0.271347,3.385,-0.025157,-0.0893,0.038987
+creature cast: Elvish Mystic / commander present,293,293,0.627986,7.631,700,700,0.218571,2.719,0.00873,-0.046494,0.063954
+creature cast: Enduring Vitality / commander present,264,264,0.609848,7.307,756,756,0.251323,4.505,-0.005149,-0.065057,0.05476
+creature cast: Esper Sentinel / commander present,468,468,0.544872,6.934,826,826,0.250605,3.326,-0.055057,-0.104443,-0.00567
+creature cast: Fyndhorn Elves / commander present,313,313,0.584665,7.304,670,670,0.207463,2.448,-0.012019,-0.06753,0.043492
+"creature cast: Galadriel, Light of Valinor / commander present",372,372,0.63172,7.25,194,194,0.278351,5.655,0.029431,-0.046993,0.105855
+creature cast: Grand Abolisher / commander present,353,353,0.541076,7.076,373,373,0.201072,4.601,-0.005081,-0.063625,0.053463
+"creature cast: Greymond, Avacyn's Stalwart / commander present",392,392,0.69898,7.263,283,283,0.282686,6.095,0.072787,0.009187,0.136387
+creature cast: Heronblade Elite / commander present,253,253,0.624506,7.51,960,960,0.236458,4.346,-0.029187,-0.08874,0.030366
+creature cast: Inga and Esika / commander present,212,212,0.679245,7.906,668,668,0.30988,4.793,-0.045982,-0.108268,0.016304
+"creature cast: Jetmir, Nexus of Revels / commander present",606,606,0.853135,7.698,500,500,0.296,5.362,0.179112,0.133775,0.224448
+"creature cast: Kinnan, Bonder Prodigy / commander present",231,231,0.714286,7.701,679,679,0.266568,3.956,0.023336,-0.036816,0.083488
+"creature cast: Kutzil, Malamet Exemplar / commander present",505,505,0.536634,7.061,298,298,0.255034,5.117,-0.006519,-0.067193,0.054155
+"creature cast: Kyler, Sigardian Emissary / commander present",638,638,0.680251,7.429,322,322,0.28882,6.36,0.096425,0.039893,0.152957
+"creature cast: Lavinia, Azorius Renegade / commander present",330,330,0.569697,7.173,420,420,0.17619,4.274,0.001404,-0.055345,0.058153
+creature cast: Llanowar Elves / commander present,312,312,0.657051,7.349,632,632,0.208861,2.559,0.037223,-0.017209,0.091656
+creature cast: Mentor of the Meek / commander present,354,354,0.587571,7.042,488,488,0.247951,4.236,0.021931,-0.037006,0.080867
+creature cast: Mother of Runes / commander present,301,301,0.541528,6.774,577,577,0.237435,3.069,-0.029769,-0.091037,0.031499
+creature cast: Noble Hierarch / commander present,321,321,0.598131,7.604,696,696,0.244253,2.721,-0.032107,-0.085187,0.020973
+"creature cast: Paladin Danse, Steel Maverick / commander present",298,298,0.583893,7.248,229,229,0.262009,5.275,-0.032086,-0.105495,0.041323
+creature cast: Professional Face-Breaker / commander present,340,340,0.552941,7.235,242,242,0.243802,5.099,-0.05073,-0.121531,0.02007
+creature cast: Ranger-Captain of Eos / commander present,367,367,0.577657,7.106,334,334,0.224551,4.952,-0.01965,-0.08212,0.042819
+creature cast: Recruiter of the Guard / commander present,378,378,0.597884,7.177,397,397,0.201511,4.579,0.04092,-0.017009,0.098849
+creature cast: Roaming Throne / commander present,297,297,0.589226,7.451,148,148,0.25,5.885,-0.037397,-0.118497,0.043704
+"creature cast: Samut, Hazoret's Champion / commander present",399,399,0.651629,7.464,521,521,0.195777,3.856,0.08853,0.036094,0.140966
+"creature cast: Selvala, Heart of the Wilds / commander present",263,263,0.676806,7.909,496,496,0.290323,3.784,-0.058486,-0.12128,0.004309
+"creature cast: Thalia, Guardian of Thraben / commander present",290,290,0.513793,6.814,496,496,0.167339,3.901,0.01169,-0.044585,0.067965
+creature cast: The Queen of Dale / commander present,363,363,0.561983,7.085,589,589,0.249576,3.593,-0.050947,-0.105441,0.003548
+"creature cast: Torens, Fist of the Angels / commander present",381,381,0.574803,7.026,493,493,0.221095,4.416,0.009797,-0.046444,0.066038
+creature cast: Voice of Victory / commander present,286,286,0.541958,7.021,440,440,0.261364,3.986,-0.062776,-0.127952,0.0024
+creature cast: Welcoming Vampire / commander present,259,259,0.509653,7.463,178,178,0.207865,5.376,-0.052171,-0.132243,0.027901
+creature cast: Witch Enchanter / commander present,149,149,0.651007,7.255,87,87,0.137931,4.632,0.064613,-0.029747,0.158972
+commander cast / W creature already on board,2522,2522,0.28073,4.796,1943,1943,0.205867,3.808,0.030695,0.005779,0.055612
+commander cast / U creature already on board,1107,1107,0.2972,4.997,3358,3358,0.231983,4.158,0.017235,-0.01294,0.047411
+commander cast / B creature already on board,0,0,,,4465,4465,0.248152,4.366,,,
+commander cast / R creature already on board,449,449,0.289532,4.962,4016,4016,0.243526,4.299,-0.011891,-0.054525,0.030743
+commander cast / G creature already on board,3745,3745,0.261682,4.314,720,720,0.177778,4.636,0.030368,-0.000596,0.061333

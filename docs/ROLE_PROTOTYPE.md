@@ -31,3 +31,27 @@ python -m unittest discover -s tools -p test_card_roles.py
 ```
 
 The output directory contains the registry, full descriptive contexts, held-out contrasts, key-card contexts, metrics and HTML. Keep the original game shards and run manifest unchanged.
+
+## Colour audit
+
+The registry records front-face spell colours and colour identity separately.
+The spell colour follows the pilot's `spellcols` function. Mana production is
+a separate annotation. Colourless is represented by an empty list.
+
+```sh
+OPENBLAS_NUM_THREADS=1 python tools/analyse_color_contexts.py \
+  projects/aragorn/results/2026-12-28-b4-package-discovery-01 \
+  /tmp/aragorn-colour-review
+cp projects/aragorn/results/2026-12-28-b4-role-prototype-01/heldout_{residuals,joint_roles}.csv /tmp/aragorn-colour-review/
+python tools/render_color_review.py /tmp/aragorn-colour-review
+```
+
+The colour audit uses five game-level out-of-fold baseline predictions across
+all valid games. It compares first casts with and without the commander
+already on the battlefield. It also compares commander casts with and without
+each creature colour already on the board. Multicoloured cards contribute to
+each applicable colour. The comparison does not record trigger resolution.
+
+The review of the previous role contrasts uses the original 2k/3k split and
+retains the original intervals. Joint-role columns 00/01/10/11 mean neither,
+B only, A only, both. These are observed contexts, with no deck changes.
