@@ -125,10 +125,15 @@ adapter currently supports the Aragorn pilot and its registered expanded
 pool. Other decks need their own validated adapter. Existing historical
 runners remain available for inspecting old procedures.
 
-## Optional Board Context Review
+## Optional group hypothesis review
 
-[Board Context Review](BOARD_CONTEXT_REVIEW.md) defines fixed-deck baseline planning and opt-in board observations. It does not start simulations automatically.
+[Group Hypothesis Review](GROUP_HYPOTHESIS_REVIEW.md) is the preferred
+method for investigating deck structure and group interactions. Define
+groups and hypotheses before evaluation. Reuse existing compatible data
+first. Collect strong theses, revisit contradicted assumptions and propose
+targeted tests only when they can change a decision. No games or deck
+changes start automatically.
 
-## Optional Package Discovery
-
-[Package Discovery](PACKAGE_CONTEXT.md) defines compact selected-permanent event logging and exploratory pair analysis. The existing snapshot recorder needs updating before the next run. It does not start games automatically.
+[Package Discovery](PACKAGE_CONTEXT.md), [Role Prototype](ROLE_PROTOTYPE.md)
+and [Board Context Review](BOARD_CONTEXT_REVIEW.md) document earlier
+collection and diagnostic methods. They are not additional mandatory stages.

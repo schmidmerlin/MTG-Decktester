@@ -1,5 +1,7 @@
 # Functional role prototype
 
+> Historical prototype. For new analyses follow [Group Hypothesis Review](GROUP_HYPOTHESIS_REVIEW.md). Role tags remain useful; the model improvement was inconclusive.
+
 The prototype reads an existing schema-2 package-context run. It does not run games or modify the deck or simulation engine. Aragorn annotations live in `projects/aragorn/role_tags.py`. Shared hierarchy and metadata are in `tools/card_roles.py`.
 
 ## Definitions

@@ -1,5 +1,7 @@
 # Package Discovery
 
+> Historical exploratory method. For new analyses follow [Group Hypothesis Review](GROUP_HYPOTHESIS_REVIEW.md). Keep pair and clique rankings as diagnostics only.
+
 ## Collection requirement
 
 Use a compact event log for a small, configurable set of candidate permanents.

@@ -1,5 +1,7 @@
 # Board Context Review
 
+> Optional historical instrumentation and planning notes. For analytical decisions follow [Group Hypothesis Review](GROUP_HYPOTHESIS_REVIEW.md).
+
 Command name `Board Context Review Request`.
 
 This optional step establishes a fixed-deck reference before interpreting swaps.
