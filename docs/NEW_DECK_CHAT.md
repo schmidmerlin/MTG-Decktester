@@ -66,3 +66,8 @@ within the assigned scope. Create missing focused tests, run them,
 diagnose failures and repeat after fixes. Follow
 [POOL_WORKFLOW.md](POOL_WORKFLOW.md) for registration and preflight.
 Routine verification requires no separate user approval.
+
+The development chat may approve implemented cards after their relevant
+game-path tests pass and are registered. No separate user approval is
+needed for this verification decision. Confirm pool readiness before
+running authorised simulations.
