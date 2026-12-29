@@ -259,6 +259,77 @@ class SideboardPathTests(unittest.TestCase):
         permanent(t, 'Carrion Feeder')
         self.assertTrue(t.cast_action('Gravecrawler#1'))
 
+    def test_gravecrawler_altar_loop_uses_real_casts_and_deaths(self):
+        for bracket in ('B3', 'B4'):
+            with self.subTest(bracket=bracket):
+                t = table('Gravecrawler', 'Carrion Feeder', 'Phyrexian Altar',
+                          'Blood Artist', bracket=bracket)
+                crawler = permanent(t, 'Gravecrawler')
+                permanent(t, 'Carrion Feeder')
+                permanent(t, 'Phyrexian Altar')
+                permanent(t, 'Blood Artist')
+                before = sum(p.life for p in t.players[1:])
+                t.play_gravecrawler_loop()
+                self.assertLess(sum(p.life for p in t.players[1:]), before)
+                self.assertFalse(t.exiled_playable)
+
+    def test_gravecrawler_loop_can_finish_but_not_during_combat(self):
+        t = table('Gravecrawler', 'Carrion Feeder', 'Phyrexian Altar', 'Blood Artist')
+        for name in ('Gravecrawler', 'Carrion Feeder', 'Phyrexian Altar', 'Blood Artist'):
+            permanent(t, name)
+        for p in t.players[1:]:
+            p.life = 2
+        t.phase = 'combat'
+        t.play_gravecrawler_loop()
+        self.assertIsNone(t.winner)
+        t.phase = 'main'
+        t.play_gravecrawler_loop()
+        self.assertEqual(t.winner, 0)
+
+    def test_gravecrawler_does_not_loop_without_another_zombie(self):
+        t = table('Gravecrawler', 'Phyrexian Altar', 'Blood Artist')
+        permanent(t, 'Gravecrawler')
+        permanent(t, 'Phyrexian Altar')
+        permanent(t, 'Blood Artist')
+        before = [p.life for p in t.players]
+        t.play_gravecrawler_loop()
+        self.assertEqual(before, [p.life for p in t.players])
+        self.assertTrue(any(t.name(u) == 'Gravecrawler' for u in t.units(0)))
+
+    def test_gravecrawler_plunderer_and_free_outlet(self):
+        t = table('Gravecrawler', 'Carrion Feeder', 'Pitiless Plunderer')
+        permanent(t, 'Gravecrawler')
+        permanent(t, 'Carrion Feeder')
+        permanent(t, 'Pitiless Plunderer')
+        before = len(t.players[0].board)
+        t.play_gravecrawler_loop()
+        self.assertGreater(len(t.players[0].board), before)
+        self.assertTrue(any(t.name(u) == 'Gravecrawler' for u in t.units(0)))
+
+    def test_gravecrawler_warren_needs_sustainable_life(self):
+        t = table('Gravecrawler', 'Warren Soultrader', 'Elas il-Kor, Sadistic Pilgrim')
+        permanent(t, 'Gravecrawler')
+        permanent(t, 'Warren Soultrader')
+        permanent(t, 'Elas il-Kor, Sadistic Pilgrim')
+        t.phase = 'post'
+        before = [p.life for p in t.players]
+        t.play_gravecrawler_loop()
+        self.assertLess(sum(p.life for p in t.players[1:]), sum(before[1:]))
+        # The last sacrifice can end the game before the next entry gains life.
+        self.assertGreaterEqual(t.players[0].life, before[0] - 1)
+
+    def test_gravecrawler_ashnod_does_not_supply_black(self):
+        t = table('Gravecrawler', 'Carrion Feeder', "Ashnod's Altar", 'Blood Artist')
+        permanent(t, 'Gravecrawler')
+        permanent(t, 'Carrion Feeder')
+        permanent(t, "Ashnod's Altar")
+        permanent(t, 'Blood Artist')
+        for source, _ in t.mana_sources():
+            source.tapped = True
+        before = [p.life for p in t.players]
+        t.play_gravecrawler_loop()
+        self.assertEqual(before, [p.life for p in t.players])
+
     def test_forsaken_miner_recovers_on_crime(self):
         t = table('Forsaken Miner', 'Vindicate')
         u = permanent(t, 'Forsaken Miner')
