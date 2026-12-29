@@ -6,6 +6,14 @@ sets the scope. Use the [project principles](PRINCIPLES.md) for architecture,
 for simulations and review. [Pool validation](POOL_WORKFLOW.md) defines the
 preflight contract. Do not start later assignments automatically.
 
+## Verification before statistical runs
+
+If a pool is blocked, follow the recovery procedure in
+[POOL_WORKFLOW.md](POOL_WORKFLOW.md). Run focused deterministic game-path
+tests directly while implementing and verifying cards. Pool approval is
+required for statistical runs, not for creating the evidence needed for
+approval. Register successful tests and repeat preflight.
+
 ## 0. Understand the project
 
 Read the current branch, assignment and relevant project files. Inspect the
