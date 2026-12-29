@@ -18,10 +18,9 @@ preflight to the selected pool before any authorised simulation.
 
 An inventory or metadata entry alone does not validate a card.
 
-## Scope of coverage
+## Scope for Zurgo
 
-Validate the selected deck and requested pool against the existing tester.
-Use targeted game situations for relevant timing, targets, zone changes
-and pilot choices. Extend shared rules or opponent abstractions when
-needed to avoid material bias. A universal rules engine is not required.
-Record unresolved material gaps and keep the affected evaluation blocked.
+Use existing engine interfaces and opponent profiles unchanged. Implement
+new cards in the deck project and test their actual use. Refine the own-deck
+pilot after observing play. Record limitations without expanding the engine
+or opponents.
