@@ -12,7 +12,6 @@ current assignment and its scope.
 - Follow [reporting](docs/REPORTING.md) and
   [publication](docs/GITHUB_PAGES.md) for authorised test results.
 
-- For new decks, apply the existing tester and determine the required deck
-  logic. Validate relevant interactions and pilot choices in the game path.
-  Extend abstractions only where they materially distort evaluation.
-  A general Magic rules engine is outside the default scope.
+- For the current Zurgo assignment, keep the shared engine and opponent
+  profiles unchanged. Implement new cards in the deck project, test them
+  in play, then refine the deck pilot based on observed issues.
