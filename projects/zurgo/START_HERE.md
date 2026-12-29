@@ -1,4 +1,8 @@
-# Zurgo · Fresh Work start
+# Zurgo · Einstieg
+
+Die ursprünglichen Aufträge 0 und 1 sind als historische Anleitung unten erhalten.
+Für den aktuellen Listenpfad zuerst [FULL_INTEGRATION.md](FULL_INTEGRATION.md) lesen.
+Die Diagnose ist begrenzt und gibt keine Kartenbewertung frei.
 
 Use the current main branch as the starting point for your understanding.
 Work on a new branch. The earlier Zurgo implementation is preserved on
@@ -43,3 +47,8 @@ performed on the review branch. Read [VALIDATION_REVIEW.md](VALIDATION_REVIEW.md
 and [review_cards.csv](review_cards.csv) for the integration boundary,
 test evidence and remaining work. The submitted deck remains blocked.
 Do not run N300 before complete card and pilot validation and authorisation.
+
+## Aktueller Listenpfad
+
+[Full integration](FULL_INTEGRATION.md) beschreibt die Übernahme, Nachweise und offenen Grenzen.
+Die [Kartenprüfung](full_card_review.csv) und [Diagnoseevidenz](full_diagnostic_evidence.json) gehören zu diesem Stand.
