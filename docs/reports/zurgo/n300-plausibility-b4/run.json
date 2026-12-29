@@ -1,0 +1,7 @@
+{
+  "games_per_bracket": 300,
+  "seeds": "12000–12299 paired",
+  "seat": "index modulo 4",
+  "limit": 30,
+  "purpose": "first exploratory sample; pilot and opponents fixed"
+}
