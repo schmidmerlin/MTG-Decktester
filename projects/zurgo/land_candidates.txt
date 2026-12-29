@@ -1,0 +1,13 @@
+[Land Candidates]
+1 Starting Town
+1 Ancient Tomb
+1 Bojuka Bog
+1 Dalkovan Encampment
+1 Elegant Parlor
+1 Nomad Outpost
+1 Raucous Theater
+1 Shattered Sanctum
+1 Sundown Pass
+1 Turbulent Moor
+1 Turbulent Steppe
+1 Vault of the Archangel
