@@ -164,9 +164,8 @@ changes the active deck automatically.
 
 ## Implementierung vor Tests
 
-Der globale Ablauf in [POOL_WORKFLOW.md](POOL_WORKFLOW.md) gilt für alle Decks. Die Implementierung und Prüfung neuer Karten gehören zum beauftragten Test und werden ohne erneute Freigabe durchgeführt.
+Für die ausführbare Kartenprüfung gilt [POOL_WORKFLOW.md](POOL_WORKFLOW.md).
 
-Alle Karten des gewählten Testpools müssen vor der ersten Partie im verwendeten Pilotmodell implementiert und anhand gezielter Spielsituationen geprüft sein. Dazu gehören Typen, Kosten, Bedingungen, Entscheidungen und relevante Folgeeffekte. Keine Platzhalter, stillen Ausschlüsse oder Auswertung nicht implementierter Karten. Fehlende Regeln mit Kartennamen melden und den Lauf vor der Simulation stoppen. Eine reine Metadatenregistrierung reicht nicht. Bereits implementierte Karten bei Änderungen an gemeinsamen Regeln erneut gezielt prüfen.
 
 ## Landgeschützte kombinierte Hochtests für Aragorn
 
