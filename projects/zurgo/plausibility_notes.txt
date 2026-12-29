@@ -1,9 +1,9 @@
-0|H|Commander rewards attacking-token exits with cards. Pilot can sacrifice tokens outside attacks or delay the attack; inspect cards actually drawn per attacking exit and commander uptime. Played is command-zone availability, not drawn WR.
-1|H|Vigilance and attack-wide Humans should scale with a wide board. The pilot gives valuable unlisted attackers only 35 willingness; check whether Adeline attacks and survives, and how many Humans enter.
+0|H|Commander casting has a fixed priority despite alternative outlets and mana engines. Compare immediate draw potential and delayed casting. Zurgo need not attack for the departure ability. Played N counts games with recorded casts.
+1|H|Adeline triggers when any creature attacks, even if she stays back. Declaring her is a separate vigilance decision. Compare profitable attacks without assuming opponents block 1/1s.
 2|M|Commander attacks already enable Goblins without risking Ainok. The self-sacrifice shield is only used for destroy protection; check when tokens need protection and whether all opponents receive tokens.
-3|M|Early Cat plus a possible planeswalker is useful. Transformation requires a red permanent and a qualifying death; the pilot may retain expendable creatures. Check transform frequency and loyalty choices.
+3|H|Cat entry, transformation and loyalty choices are complex. B4 access is above baseline, but the walker favours +2 with Cats present. Check the 0 and −4 alternatives and legal damage targets.
 4|L|Broad nonland exile is valuable against threats; B4 access is below baseline but removal is reactive and costs life. Check target availability before blaming the card.
-5|H|Non-Gnome attacks grow the counter and produce attackers. B4 played results lag its B3 impact; the pilot does not explicitly prioritize Anim as an attacker and may miss non-Gnome attack value.
+5|H|Any non-Gnome attack can grow Anim and create Gnomes, even if Anim stays back. B4 access 17.9% (56). Evaluate attack availability and counter growth before changing attack willingness.
 6|M|Wide low-power boards turn attacks into drain and life. Strong B3; B4 is respectable relative to baseline. Verify low-power count and attack access before treating the drop as a fault.
 7|L|Reliable two-mana fixing. Above-baseline access in both brackets supports its role; early ramp and fixing matter more than late casts.
 8|L|Red source can grant haste to a creature using exert. Dedicated Arena planning exists; good access results. Check exert only when the extra red and haste are worthwhile.
@@ -17,7 +17,7 @@
 16|I|Fetchable dual with a life payment for untapped entry. Played includes searched copies, not just natural access; check sequencing and life cost.
 17|I|Fetch land provides colour fixing. No played metric for the fetch itself; audit legal targets and early colour access.
 18|H|Flexible protection or double strike can swing combat. Response logic prioritizes indestructible and only above a threatened-value threshold; check missed combat double strike and non-destroy protection windows.
-19|H|Every attack can trade a creature for two modes. Pilot chooses token victims and a narrow damage-versus-draw heuristic; compare attack frequency, sacrificial cost, and all three legal modes.
+19|H|Caesar triggers on any attack, may sacrifice any other creature and then chooses two distinct modes. B4 access 10.0% (60). The current branch restricts sacrifices to tokens and forces Soldier creation. Check reflexive timing and damage versus life loss.
 20|I|Untapped fixing at a life cost. B4 access is low relative to baseline but lands are strongly confounded by game state; inspect pain and colour availability.
 21|L|Opponent enters untapped and can tap or give a lifelink token. Strong B3 and above-baseline B4 access. Opponent choice is modelled, so verify choice assumptions before interpreting upside.
 22|I|Flexible untapped fixing costs life. Check actual colour use and life paid; access alone cannot rank it against other lands.
@@ -32,11 +32,11 @@
 31|I|White source with a channel removal option. Channel requires the card in hand and combat; access and played data cannot show missed channel opportunities.
 32|L|Life on other creature entries and drain on deaths fits tokens and sacrifice. Strong B3, B4 above baseline on access. Check death triggers for board wipes and sacrifices.
 33|L|Doubles tokens and supplies loyalty abilities. Strong B4 access; pilot chooses among removal, counters and tokens by board thresholds. Review flying timing and token replacement if needed.
-34|M|Attack-wide Ninja creation scales with opponents and squad copies. Check whether paying squad and token doublers is worth delaying other spells; current scores do not explicitly value squad.
+34|M|Squad can create extra enchantment copies. The pilot considers at most two additional copies by default. Compare available mana, protection and attack-trigger value before paying.
 35|M|Cheap repeatable cards from opponents' first noncreature spells. Good B3, B4 access above baseline. Opponent payment is abstract; check actual trigger and draw rates.
 36|I|Fixing depends on opponents' land types. Their lands are approximated by archetype palettes, so colour reliability is model-dependent.
 37|M|Modal land or creature removal. B3 T4 25% and B4 9%; pilot prioritizes land before four lands and may hold removal for high-value targets. Check colour requirements and missed removal.
-38|H|Provides a firebending attacker and rewards attack-caused triggers with copies at four counters. Verify quest accumulation and copies; trigger source restrictions and attack selection can suppress the payoff.
+38|H|Firebender needs attack-caused abilities and four quest counters. A focused probe missed the Adeline trigger when another creature attacked. Check qualifying triggers and copy choices.
 39|H|Free board indestructibility with commander can preserve the whole token engine. Only fifteen plays in each bracket; protection threshold and destroy-only routing merit review. Low use can also be correct against exile.
 40|H|Goblin attacks create tokens and every other creature entry damages each opponent. B3 strong, B4 played 32%. Verify whether Goblins are declared and entry triggers resolve once per event.
 41|M|Free sacrifice outlet converts bodies into targeted damage and Zurgo exits. Check whether the pilot uses it outside mana payment and whether attacking tokens can be cashed in before sacrifice.
@@ -50,7 +50,7 @@
 49|I|Multiplayer untapped dual. Access near baseline in B4; assess colour coverage and timing, not WR alone.
 50|M|Modal land or one-mana death protection. Pilot reserves mana for it but protection routing should be checked for a dying non-token creature and return value. Small B4 played sample.
 51|I|Any-colour fixing at a life cost. Check colour shortage and life paid; B4 access near baseline.
-52|M|Haste and an exiled creature can multiply attack value. Pilot explicitly attacks with it; B4 played sample twenty and good relative results. Check entry links and copy opportunities before flagging more strongly.
+52|H|Mardu can exile another creature including a token. The pilot excludes tokens and prefers noncommanders. Compare Zurgo copies, legend rule and linked return with other legal targets. B4 played 50.0% (20) is encouraging.
 53|I|Fetch fixes mana and shuffles. Missing played WR is expected for fetches; check targets and land timing.
 54|H|Free sacrifice outlet prevents damage from a chosen source. No dedicated pilot outlet in the listed mana plans; B4 T4 10%. Check prevention timing and whether sacrifices draw from Zurgo.
 55|M|Any player's sacrifice creates targeted damage. B4 played WR 22% but depends on opponent sacrifices and available outlets. Verify all sacrifice sources and target selection.
@@ -67,7 +67,7 @@
 66|H|Combat damage to players makes Treasures; Treasures can impulse-draw. Pilot only exiles when hand is empty or mana high and spends once in its utility pass. Check precombat access, Treasure count and playable exiles.
 67|M|Each other creature entry damages all opponents; activated pump is used only near a finish. B4 access near baseline. Check token volume and whether devotion or pump decisions distort evaluation.
 68|H|Free untapping after damage can preserve attackers and blockers. B4 played WR 15%; inspect whether the pilot actually uses end-of-combat untaps and whether holding back is still necessary.
-69|H|Attack copies this turn's creature tokens, often with strong ETBs. The pilot must track token entry and actual attack; B4 played WR 26%. Check timing of token creation versus attack and repeated combats.
+69|H|Redoubled copies creature tokens controlled that entered this turn. Its value changes with Caesar's reflexive trigger and other token producers. Fixed board-order resolution can miss a better line. B4 played 25.6% (43).
 70|I|Colour availability depends on other lands. B4 played WR 15% is near baseline; check early colour access rather than ranking by WR.
 71|H|Haste enables immediate attacks and the legendary anthem helps combat. B3 access 42%, T4 29%; B4 access 19%. Check whether sequencing or attack heuristics fail to exploit haste; modest raw power is an alternative explanation.
 72|I|Fetchable red/white dual. Played includes searched copies, so its played WR is selection-biased. Check untapped entry and colour need.
@@ -89,7 +89,7 @@
 88|H|Artifact removal, single-target redirection or evasion for one or two blockers. B4 T4 8% despite good access. Check whether response and precombat evasion modes are actually selected.
 89|I|Multiplayer untapped white/black dual. Access near baseline. Check untapped entry and colour use.
 90|M|Free sacrifice and scry can improve draws and trigger death payoffs. Mana-outlet planning does not include Seer; check deliberate scry and attacking-token cash-ins.
-91|H|Mobilize 2 and opponents unable to cast on your turn should enable safe attacks. B4 T4 5% and played 17%; check whether the lock changes opponent responses and attack sequencing.
+91|H|Voice enables Mobilize 2 and blocks opponents from casting spells on your turn. The inherited answer hook already applies a restriction, but also suppresses legal abilities. B4 T4 4.8% (42).
 92|L|Anthem plus entry damage scales with tokens. Results are reasonable in both brackets; anthem can interfere with Skullclamp's one-toughness plan.
 93|H|Converts creatures and life into Treasures. B3 strong but B4 T4 8%; mana planning uses expendable tokens and a life floor. Check whether the outlet is used for value and death triggers beyond paying spells.
 94|H|Mardu doubles attack-caused triggers; Jeskai creates upkeep tokens. B3 access 38%, B4 20%, both below baseline. Default casting selects Mardu; check doubled triggers and whether Jeskai was preferable before judging the enchantment.

@@ -11,6 +11,10 @@ class PlausibilityReviewTests(unittest.TestCase):
         notes = [line.split('|', 2) for line in (HERE / 'plausibility_notes.txt').read_text().splitlines()]
         self.assertEqual([int(n[0]) for n in notes], list(range(96)))
         self.assertTrue(all(n[1] in 'HMLI' and n[2] for n in notes))
+        audit = [line.split('|', 2) for line in
+                 (HERE / 'plausibility_code_audit.txt').read_text().splitlines()]
+        self.assertEqual([int(n[0]) for n in audit], list(range(96)))
+        self.assertTrue(all(n[1] in ('D', 'P', 'V', 'U') and n[2] for n in audit))
 
     def test_metrics_preserved(self):
         with (HERE / 'results/n300-plausibility/combined.csv').open() as f:

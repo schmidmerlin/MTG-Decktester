@@ -1,6 +1,6 @@
 {
   "report_title": "Zurgo · B3 · Plausibility review",
-  "description": "293 abgeschlossene Spiele, 136 Siege. Drawn und T4 verwenden den gespeicherten Zugriff inklusive Tutorzugriff. Technische Fälle ausgeschlossen. Commander ohne Drawn-/T4-Rang. Mindest-N 20 für Ränge. Qualitative review of all 96 cards. High concern means a plausible pilot or implementation bottleneck worth checking, not proof of weak card performance. Watch means a narrower question. Insufficient direct evidence is used for lands. The same deck-role assessment is shown in both brackets.",
+  "description": "293 abgeschlossene Spiele, 136 Siege. Drawn und T4 verwenden den gespeicherten Zugriff inklusive Tutorzugriff. Technische Fälle ausgeschlossen. Commander ohne Drawn-/T4-Rang. Mindest-N 20 für Ränge. Qualitative review of all 96 cards. High concern means a plausible pilot or implementation bottleneck worth checking, not proof of weak card performance. Watch means a narrower question. Insufficient direct evidence is used for lands. The same deck-role assessment is shown in both brackets. Each reason includes a code review. Focused probes reproduced gaps for Caesar, Skullclamp and Firebender.",
   "technical_limits": 7,
   "outcomes": {
     "B3": {
