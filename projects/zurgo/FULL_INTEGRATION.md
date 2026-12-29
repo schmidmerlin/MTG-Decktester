@@ -50,6 +50,10 @@ Die [Diagnoseevidenz](full_diagnostic_evidence.json) enthält Seeds, Sitzpositio
 
 ## Historischer Prüfstand
 
+Der aktuelle Auftrag verwendet die bestehende Engine und unveränderte
+Gegnerprofile. Neue Karten und die eigene Pilotlogik werden im Zurgo-Projekt
+bearbeitet. Siehe [aktuellen Prüfstatus](RULES_RELEASE_STATUS.md).
+
 Die folgende Liste beschreibt die damaligen offenen Punkte. Für die
 aktuelle Entscheidung, welche Ergänzungen erforderlich sind, gilt
 [RULES_RELEASE_STATUS.md](RULES_RELEASE_STATUS.md). Allgemeine
