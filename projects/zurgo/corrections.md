@@ -7,8 +7,15 @@ readiness for simulation.
 
 ## Scope correction
 
-The current assignment applies the existing Python tester to Zurgo.
-Earlier requests for complete priority rounds and general zone management
-are superseded as blanket requirements. Implement and test the relevant
-interactions where abstraction changes Zurgo's behaviour or evaluation.
-Keep the detailed evidence and remaining limits in RULES_RELEASE_STATUS.md.
+Für den aktuellen Zurgo-Auftrag bleiben die gemeinsame Engine und die
+B3/B4-Gegnerprofile unverändert. Implementiere neue Karten im Deckprojekt
+mit den vorhandenen Schnittstellen und teste sie im Spielpfad. Lasse die
+Karten in Diagnosen spielen. Prüfe danach beobachtete Fehlentscheidungen,
+ungenutzte Fähigkeiten und mögliche Unterperformance anhand konkreter
+Spielsituationen. Verfeinere bei Bedarf die eigene Zurgo-Pilotlogik und
+wiederhole die betroffenen Tests. Dokumentiere Grenzen, die sich ohne
+Engine- oder Gegneränderung nicht beheben lassen.
+
+Earlier blanket requirements for general priority rounds, zone management
+and opponent expansion are superseded. Keep historical evidence linked
+to the version that produced it.
