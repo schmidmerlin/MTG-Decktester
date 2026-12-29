@@ -32,6 +32,22 @@ fingerprint and raw output. It does not replace the swap workflow or the
 complete HTML report. A new deck must implement and validate its own adapter.
 Kastral has historical results but no integrated pilot in this repository.
 
+## Card research and implementation are part of the assignment
+
+An authorised deck test includes checking every selected card against its
+current Oracle text and the actual pilot. Use the saved card data first and
+consult official rulings when timing or interactions are unclear. Review all
+faces, costs, targets, conditions, triggers and effects. Reuse existing rules
+only after checking that they cover this card's behaviour.
+
+Implement missing behaviour in the shared engine where reusable. Add
+deck-specific play priorities in the deck project, including when to cast,
+activate, hold or use a card. Connect each rule to the game path and test
+positive and negative situations there. Record the implementation and
+executable test references in the existing validation registry. Track
+unsupported cards explicitly and continue implementing them within scope.
+An inventory or a passing isolated helper does not complete a card.
+
 ## Order of work
 
 1. **Read the assignment and inspect the baseline.** Identify the requested
@@ -40,7 +56,7 @@ Kastral has historical results but no integrated pilot in this repository.
    files and branches. Ask only about consequential missing decisions.
 2. **Prepare the deck.** Record commander, main, testboard and exclusions in
    deck.txt and card_registry.csv. Check size, identity, duplicates, card
-   faces and current card text. Keep the submitted list unchanged unless
+   faces and current card text. Review each selected card as described above.\n   Keep the submitted list unchanged unless
    explicitly authorised.
 3. **Trace and connect a small game path.** Trace the Aragorn adapter to
    the existing game loop and identify the integration points. Immediately
