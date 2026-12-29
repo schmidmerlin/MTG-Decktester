@@ -136,7 +136,7 @@ access events and should not be treated as natural draws only.
 | Skullclamp | 15.1% (53) | 13.7% (51) | Restricted equip policy |
 | Windcrag Siege | 20.0% (45) | 20.0% (35) | Check mode and additional triggers |
 | Rising of the Day | 18.8% (48) | 19.0% (42) | Check extra attacks enabled by haste |
-| Mardu Siegebreaker | 30.6% (49) | 28.6% (20) | Stronger signal, but target choice matters |
+| Mardu Siegebreaker | 30.6% (49) | 50.0% (20) | Stronger signal, but target choice matters |
 
 ### Caesar
 
