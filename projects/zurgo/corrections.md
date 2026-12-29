@@ -56,3 +56,12 @@ The four mana rocks have casting and source tests; the Talisman damage
 test exercises coloured payment. Other entries remain pending.
 Command: python3 -m unittest discover -s projects/zurgo/tests
 Result: 28 tests passed. Full card interaction validation remains open.
+
+## Additional partial paths
+
+Engine pieces are cast through the scenario driver. Focused tests cover
+casting, Adeline power, Purphoros and token doubling, and Altar mana.
+Land pain and selected land abilities were added. Full interaction coverage
+remains incomplete, including combat and opponent windows.
+Command: python3 -m unittest discover -s projects/zurgo/tests
+Result: 34 tests passed.

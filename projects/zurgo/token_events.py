@@ -58,17 +58,14 @@ class ZurgoEvents:
             made.append(p)
         # All tokens enter together. The whole batch is visible to triggers.
         for p in made:
-            if p['cre']:
-                self.z_enter(p)
+            self.z_enter(p)
         return made
 
     def z_enter(self, entering):
-        if not entering['cre']:
-            return
         for source in list(self.board):
             name = source['n']
             copies = self.z_trigger_count(source)
-            if name == 'Purphoros, God of the Forge' and source is not entering:
+            if name == 'Purphoros, God of the Forge' and entering['cre'] and source is not entering:
                 for _ in range(copies):
                     # Damage to each opponent, as opposed to loss of life.
                     for i, life in enumerate(self.hp):
@@ -76,20 +73,31 @@ class ZurgoEvents:
                             self.hp[i] -= 2
                             if hasattr(self, 'table'):
                                 self.table.players[i + 1].life -= 2
-            elif name == 'General Kreat, the Boltbringer' and source is not entering:
+            elif name == 'General Kreat, the Boltbringer' and entering['cre'] and source is not entering:
                 for _ in range(copies):
                     for i, life in enumerate(self.hp):
                         if life > 0:
                             self.hp[i] -= 1
                             if hasattr(self, 'table'):
                                 self.table.players[i + 1].life -= 1
-            elif name == "Warleader's Call":
+            elif name == 'Belladonna Took' and entering.get('token'):
+                for _ in range(copies):
+                    count = getattr(self, 'belladonna_resolved', 0) + 1
+                    self.belladonna_resolved = count
+                    if count == 1:
+                        self.life += 1
+                    elif count == 2:
+                        self.draw(source=name)
+                    elif count == 3:
+                        for creature in self.creatures():
+                            creature['counters'] += 1
+            elif name == "Warleader's Call" and entering['cre']:
                 for i, life in enumerate(self.hp):
                     if life > 0:
                         self.hp[i] -= 1
                         if hasattr(self, 'table'):
                             self.table.players[i + 1].life -= 1
-            elif name == 'Elas il-Kor, Sadistic Pilgrim' and source is not entering:
+            elif name == 'Elas il-Kor, Sadistic Pilgrim' and entering['cre'] and source is not entering:
                 self.life += copies
 
     def z_leave(self, permanents, *, sacrifice=False, destination='graveyard'):

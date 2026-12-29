@@ -8,14 +8,20 @@
       "notes": "Narrow scenario only; full interaction validation pending"
     },
     "Adeline, Resplendent Cathar": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Ainok Strike Leader": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger": {
       "status": "pending",
@@ -28,14 +34,20 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Anim Pakal, Thousandth Moon": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Arabella, Abandoned Doll": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Arcane Signet": {
       "status": "partial",
@@ -56,9 +68,12 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Ashnod's Altar": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Aurelia, the Warleader": {
       "status": "pending",
@@ -136,9 +151,12 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Delney, Streetwise Lookout": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Despark": {
       "status": "pending",
@@ -151,9 +169,12 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Dolmen Gate": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Eiganjo, Seat of the Empire": {
       "status": "pending",
@@ -161,9 +182,12 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Elas il-Kor, Sadistic Pilgrim": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Elspeth, Storm Slayer": {
       "status": "pending",
@@ -201,14 +225,20 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "General Kreat, the Boltbringer": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Goblin Bombardment": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Godless Shrine": {
       "status": "pending",
@@ -216,9 +246,9 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Grand Crescendo": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation"
     },
     "Grim Hireling": {
       "status": "pending",
@@ -276,9 +306,12 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Mayhem Devil": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Minas Tirith": {
       "status": "pending",
@@ -286,9 +319,12 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Mondrak, Glory Dominus": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Mountain": {
       "status": "pending",
@@ -311,9 +347,12 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Phyrexian Altar": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Phyrexian Tower": {
       "status": "pending",
@@ -321,9 +360,12 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Pitiless Plunderer": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Plains": {
       "status": "pending",
@@ -336,14 +378,20 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Purphoros, God of the Forge": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Reconnaissance": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Redoubled Stormsinger": {
       "status": "pending",
@@ -356,9 +404,9 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Rising of the Day": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation"
     },
     "Sacred Foundry": {
       "status": "pending",
@@ -460,9 +508,12 @@
       "notes": "Full game-path audit and implementation pending"
     },
     "Viscera Seer": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Voice of Victory": {
       "status": "partial",
@@ -470,14 +521,17 @@
       "notes": "Narrow scenario only; full interaction validation pending"
     },
     "Warleader's Call": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation"
     },
     "Warren Soultrader": {
-      "status": "pending",
+      "status": "partial",
       "oracle_source": "projects/zurgo/cards.json",
-      "notes": "Full game-path audit and implementation pending"
+      "notes": "Casting path connected; abilities and interaction coverage require further validation",
+      "tests": [
+        "projects/zurgo/tests/test_engine_pieces.py::EnginePieces.test_each_piece_can_be_cast_and_enters"
+      ]
     },
     "Windcrag Siege": {
       "status": "pending",

@@ -15,6 +15,7 @@ def game_class():
         def __init__(self, *args, **kwargs):
             super().__init__(*args, **kwargs)
             self.drops = set()
+            self.belladonna_resolved = 0
         def cost_for(self, n, x=0):
             from common import cost
             symbols = re.findall(r'\{([^}]+)\}', cost(n))
@@ -38,11 +39,58 @@ def game_class():
 
         def pay(self, plan):
             sources, used = plan[:2]
-            pain = sum(bool(sources[i][0] and sources[i][0]['n'] in
-                       ('Talisman of Conviction', 'Talisman of Hierarchy')
-                       and any(c in out for c in 'WBR')) for i, out in used.items())
+            pain = 0
+            for i, out in used.items():
+                p = sources[i][0]
+                if not p:
+                    continue
+                name = p['n']
+                if name == 'City of Brass':
+                    pain += 1
+                elif name == 'Mana Confluence':
+                    pain += 1
+                elif name in ('Talisman of Conviction', 'Talisman of Hierarchy',
+                              'Battlefield Forge', 'Caves of Koilos'):
+                    pain += int(any(c in out for c in 'WBR'))
             super().pay(plan)
             self.life -= pain
+
+        def playland(self, n):
+            super().playland(n)
+            if n == 'Shadowy Backstreet' and self.lib:
+                # Surveil the visible top card when the land actually enters.
+                top = self.lib[-1]
+                if self.bottom_score(top) < 2:
+                    self.grave.append(self.lib.pop())
+
+        def activate_land(self, permanent, ability, target=None):
+            if permanent not in self.board:
+                raise ValueError('Land is not on battlefield')
+            n = permanent['n']
+            if n == 'Minas Tirith' and ability == 'draw':
+                if permanent['tap'] or not getattr(self, 'attacked_count', 0) >= 2:
+                    return False
+                plan = self.generic_payment(2, exclude=permanent)
+                if plan is None:
+                    return False
+                self.pay(plan)
+                permanent['tap'] = True
+                self.draw(source=n)
+                return True
+            if n == "Shizo, Death's Storehouse" and ability == 'fear':
+                if (permanent['tap'] or target not in self.board or not target['cre']
+                    or target['token'] or 'Legendary' not in self.card_type(target['n'])):
+                    return False
+                sources = [(p, o, r) for p, o, r in self.sources('Zurgo Stormrender')
+                           if p is not permanent and any('B' in opt for opt in o)]
+                if not sources:
+                    return False
+                p = sources[0][0]
+                p['tap'] = True
+                permanent['tap'] = True
+                target['fear'] = True
+                return True
+            return False
 
         def cast_triggers(self, n):
             if n not in SUPPORTED:
@@ -56,6 +104,8 @@ def game_class():
 
         def effective_power(self, p):
             power = super().effective_power(p)
+            if p['n'] == 'Adeline, Resplendent Cathar':
+                power += len(self.creatures()) - p['p']
             if p['cre'] and self.has("Warleader's Call"):
                 power += 1
             if (p['cre'] and not p['token'] and
@@ -100,14 +150,25 @@ def game_class():
             # The scenario has no blockers or opponent actions.
             attackers = [p for p in self.creatures()
                          if not p['tap'] and self.z_ready(p)]
+            self.attacked_count = len(attackers)
             self.z_declare([(p, 0) for p in attackers])
             for p in list(self.creatures()):
                 if p.get('attacking'):
                     self.damage(self.effective_power(p), p['n'] == 'Zurgo Stormrender')
+            # Sacrifice a doomed attacking token before combat ends when
+            # Bombardment provides damage and Zurgo can still draw.
+            if self.has('Goblin Bombardment'):
+                outlet = self.permanents('Goblin Bombardment')[0]
+                for p in list(self.creatures()):
+                    if p.get('attacking') and p['token'] and p.get('sacrifice_end'):
+                        self.z_sacrifice(outlet, p)
             for p in self.board:
                 p['attacking'] = False
 
         def mainphase(self):
+            if getattr(self, '_belladonna_turn', None) != self.turn:
+                self._belladonna_turn = self.turn
+                self.belladonna_resolved = 0
             if self.combat_done:
                 self.z_end_step()
                 for p in self.board:
