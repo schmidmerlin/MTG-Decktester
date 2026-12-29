@@ -16,10 +16,9 @@ explicitly included.
 2. Compare Drawn, Played and T4 WR with their own sample sizes and distributions
    in the same bracket and cohort. Consider the card's role and actual pilot
    coverage. A missing metric is not a zero.
-3. Retain Strong for convincingly high observed performance in any well-sampled
-   metric, even for situational cards. A high conditional WR is a screening
-   signal, not proof of significance or a causal effect. Do not automatically
-   reward a tiny Played sample or ignore contradictory evidence.
+3. Consider a well-sampled high metric as a signal for review, including
+   situational cards. Assess all metrics, role and alternatives together.
+   A conditional WR does not establish a causal effect.
 4. Move clearly mixed Strong cards to Uncertain when the available metrics
    disagree and role does not resolve the disagreement. Do not assign Weak
    automatically. Preserve exactly Strong, Uncertain and Weak.
@@ -50,39 +49,11 @@ distributions and inspect sample size, selection, and role before deciding.
 - Mainboard and swapboard are different decisions. A tag change does not
   authorise a deck replacement.
 
-## Complete post-test sequence
+## Relationship to Review Swaps
 
-1. Finish and validate the authorised run. Report only its compatible cohort,
-   with all cards, Drawn/Played/T4, N and rank sum. Keep previous runs separate.
-2. Requalify the full pool from deck roles and measurements, then inspect the
-   restricted run separately where available. Use only Strong, Uncertain and
-   Weak. Store reasons and user overrides separately from measured values.
-3. Apply a Drawn cutoff only when explicitly requested. Record the reference
-   card, exact WR, strict comparison and scope. Default to the swapboard.
-   Do not apply the Aragorn 31.0% cutoff to other decks or runs. Suggest
-   justified exceptions for confirmation. A mainboard tag does not authorise
-   removing a card from the deck.
-4. Run Swap Signal Review on the Strong swapboard cards. Keep well-sampled
-   high signals Strong, move clear mixed cases to Uncertain, and ask only about
-   strategically important borderline cards with at least one supportive metric.
-5. Apply confirmed overrides, retain other pending cards' existing tags, and
-   update the active manifest and register. Keep OUT cards and reasons visible.
-6. Publish the complete report using the shared HTML shell and GitHub Pages
-   workflow. Include cohort provenance, all metrics and N, reasons, changes and
-   pending confirmations. Verify the Pages deployment. Offer the next steps
-   from SWAP_TESTS.md. No new simulation or deck swap starts automatically.
-
-The B4 cutoff and individual decisions are recorded in the Aragorn project.
-The cutoff is optional and does not replace qualitative qualification.
-
-The user can override any tag. An explicit override takes precedence over
-the suggested qualification and must retain its source and previous tag.
-For the complete retest and swap history use [Review Swaps](REVIEW_SWAPS.md).
-
-For new reviews, use the unified [Review Swaps](REVIEW_SWAPS.md) sequence.
-Its user-selected Drawn reference and review mode precede the reassessment
-of Uncertain cards in both pools. Signal Review remains a check for
-strategically important mixed signals.
+For a complete post-test review use [Review Swaps](REVIEW_SWAPS.md).
+This document describes the signal check for mixed results. It does not
+require a separate pass, new simulation or automatic tag change.
 
 ## Top 50 Drawn WR review signal
 
