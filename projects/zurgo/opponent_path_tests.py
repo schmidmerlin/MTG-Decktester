@@ -204,3 +204,50 @@ class OpponentPathTests(unittest.TestCase):
         t.bind_opponent_permanent(c, u)
         self.assertFalse(cast(t, 'Red Elemental Blast', target=c))
         self.assertEqual(t.owner(u), 1)
+
+    def test_pilot_dashes_ragavan_into_open_board(self):
+        t = table('Ragavan, Nimble Pilferer')
+        mana(t)
+        t.hand.append('Ragavan, Nimble Pilferer#1')
+        t.play_main(allow_land=False)
+        u = t.permanents_named('Ragavan, Nimble Pilferer')[0]
+        self.assertTrue(getattr(u, 'dash_return', False))
+        self.assertTrue(t.ready(u))
+        t.finish()
+        self.assertIn('Ragavan, Nimble Pilferer#1', t.hand)
+
+    def test_pilot_keeps_ragavan_when_all_defenders_block(self):
+        t = table('Ragavan, Nimble Pilferer')
+        mana(t)
+        for seat in (1, 2, 3):
+            t.add(seat, 'unit', 2, 2)
+        t.hand.append('Ragavan, Nimble Pilferer#1')
+        t.play_main(allow_land=False)
+        u = t.permanents_named('Ragavan, Nimble Pilferer')[0]
+        self.assertFalse(getattr(u, 'dash_return', False))
+        self.assertFalse(t.ready(u))
+
+    def test_voidwalker_shadow_combat_restrictions(self):
+        t = table('Dauthi Voidwalker')
+        u = permanent(t, 'Dauthi Voidwalker')
+        ordinary = t.add(1, 'unit', 2, 2)
+        shadow = t.add(1, 'unit', 2, 2, ('shadow',))
+        self.assertIn('shadow', u.traits)
+        self.assertFalse(t.can_block(u, ordinary))
+        self.assertFalse(t.can_block(ordinary, u))
+        self.assertTrue(t.can_block(u, shadow))
+
+    def test_archivist_pilot_holds_flash_until_end_step(self):
+        t = table('Archivist of Oghma')
+        mana(t)
+        t.hand.append('Archivist of Oghma#1')
+        t.play_main(allow_land=False)
+        self.assertIn('Archivist of Oghma#1', t.hand)
+        t.finish()
+        self.assertTrue(t.permanents_named('Archivist of Oghma'))
+
+    def test_archivist_pilot_cannot_flash_without_mana(self):
+        t = table('Archivist of Oghma')
+        t.hand.append('Archivist of Oghma#1')
+        t.finish()
+        self.assertIn('Archivist of Oghma#1', t.hand)

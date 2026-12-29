@@ -35,7 +35,7 @@ python -m projects.zurgo.sideboard_preflight --check
 python -m projects.zurgo.run_sideboard --out /tmp/zurgo-sideboard-diagnostic
 ```
 
-76 focused tests passed. Full preflight suites passed 96, 7 and 52 tests.
+81 focused tests passed. Full preflight suites passed 96, 7 and 52 tests.
 The selected-pool preflight passed. During development the tests caught
 an invalid hexproof target, missing timing initialization in the fixture
 and a second `play_main` definition hiding the exile-play hook. These were
@@ -65,8 +65,22 @@ twice in B4. Ragavan resolved once in each bracket.
 No identified opponent search, card-zone event or coloured-spell response
 occurred in the ordinary games. The targeted tests supply that missing
 interaction evidence. In particular the two blasts were not cast, and
-Archivist was accessed but not cast. Review `cards.csv` for exact counts.
+Archivist was accessed but not cast. Review `diagnostic_cards.csv` for exact counts.
 
 Raw event logs were inspected locally and are not included in the public
 report. Reproduce them with the command above and a fresh output directory.
 No N300 was run.
+
+## Review correction
+
+A second review found that the pilot did not choose Ragavan's dash and
+Dauthi Voidwalker lacked shadow in the actual combat traits. Archivist
+also had no end-step flash policy. The Zurgo adapter now handles these
+decisions and traits, with five additional pilot and combat tests.
+The new run is in `results/2026-12-29-sideboard-review-v2/`. The earlier
+run remains a historical result for the previous code version.
+
+The second 128-game diagnostic returned B3 27 wins and 37 losses,
+B4 9 wins, 54 losses and 1 limit. The opponent-object limitation above
+remains. The explicit fixtures validate the implemented interactions;
+ordinary games still cannot establish search or coloured-spell frequency.

@@ -35,6 +35,8 @@ class SideboardRules(OpponentObjects):
         self.board_used = set()
 
     def allow_main_cast(self, name):
+        if name == 'Archivist of Oghma':
+            return False  # Keep flash available until an end step.
         if name in ('Pyroblast', 'Red Elemental Blast'):
             return any(c.zone == 'battlefield' and 'U' in c.colors
                        for c in self.spell_candidates(name))
@@ -269,6 +271,15 @@ class SideboardRules(OpponentObjects):
 
     def cast_action(self, key, **kwargs):
         name = self.cards[key]['name']
+        if (name == 'Ragavan, Nimble Pilferer' and 'mode' not in kwargs
+                and not self.foreign_payment and self.active == 0
+                and getattr(self, 'phase', None) == 'main'
+                and self.mana_plan('{1}{R}') is not None):
+            # Dash only when the pilot can attack an undefended opponent now.
+            defenders = [i for i in self.live() if i != 0]
+            if any(not any(not u.tapped for u in self.units(i)) for i in defenders):
+                if self.preserves_response('{1}{R}'):
+                    kwargs['mode'] = 'dash'
         if name in ('Zurgo Stormrender', 'Aggravated Assault', 'Bolas\x27s Citadel',
                     'Anointed Procession', 'Purphoros, God of the Forge') and self.active == 0 and (
                 key == self.cmd or key in self.hand or key in self.exiled_playable) and (
@@ -580,6 +591,9 @@ class SideboardRules(OpponentObjects):
             self.entered(x)
             return x
         x = super().create_card(key)
+        if name == 'Dauthi Voidwalker':
+            x.base_traits += ('shadow',)
+            self.refresh_board()
         if name == 'Chrome Mox':
             choices = [k for k in self.hand if not
                        {'Artifact', 'Land'} & set(self.carddata[self.cards[k]['name']]['type_line'].split(' — ')[0].split())
@@ -795,6 +809,18 @@ class SideboardRules(OpponentObjects):
         return super().answer(i, kind, why)
 
     def finish(self):
+        if self.winner is None and self.players[0].alive:
+            for key in list(self.hand):
+                if self.cards[key]['name'] != 'Archivist of Oghma':
+                    continue
+                cost = self.card_cost('Archivist of Oghma')
+                if self.mana_plan(cost) is not None and self.preserves_response(cost):
+                    previous = getattr(self, 'phase', None)
+                    self.phase = 'end'
+                    try:
+                        self.cast_action(key)
+                    finally:
+                        self.phase = previous
         for unit in list(self.units(0)):
             if getattr(unit, 'dash_return', False):
                 key = self.ids.get(unit.uid)
