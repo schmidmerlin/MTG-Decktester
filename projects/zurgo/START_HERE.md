@@ -1,4 +1,8 @@
-# Zurgo · Fresh Work start
+# Zurgo · Einstieg
+
+Die ursprünglichen Aufträge 0 und 1 sind als historische Anleitung unten erhalten.
+Für den aktuellen Listenpfad zuerst [FULL_INTEGRATION.md](FULL_INTEGRATION.md) lesen.
+Die Diagnose ist begrenzt und gibt keine Kartenbewertung frei.
 
 Use the current main branch as the starting point for your understanding.
 Work on a new branch. The earlier Zurgo implementation is preserved on
@@ -36,12 +40,19 @@ Stop at the verified boundary of Auftrag 1. Do not run N300 or change the
 submitted list. Report any genuine blocker with the error and attempted
 recovery. Do not switch to Forge.
 
-## Later assignment · Review previous Zurgo work
+## Review of previous Zurgo work
 
-After Auftrag 1 has been reviewed and the next assignment authorised, inspect
-`codex/zurgo-validation-20261229` and its tests. Compare each useful component
-with the new game path and current card text. Reuse validated behaviour where
-appropriate, adapt it to the shared engine and test it in context. Avoid a
-blind merge or duplicate rule implementations. The later card assignment
-covers the full submitted list and pilot decisions before diagnostics and
-authorised main tests.
+The authorised review of codex/zurgo-validation-20261229 has been
+performed on the review branch. Read [VALIDATION_REVIEW.md](VALIDATION_REVIEW.md)
+and [review_cards.csv](review_cards.csv) for the integration boundary,
+test evidence and remaining work. The submitted deck remains blocked.
+Do not run N300 before complete card and pilot validation and authorisation.
+
+## Aktueller Listenpfad
+
+[Full integration](FULL_INTEGRATION.md) beschreibt die Übernahme, Nachweise und offenen Grenzen.
+Die [Kartenprüfung](full_card_review.csv) und [Diagnoseevidenz](full_diagnostic_evidence.json) gehören zu diesem Stand.
+
+## Regelfreigabe
+
+Den aktuellen offenen Freigabestand beschreibt [RULES_RELEASE_STATUS.md](RULES_RELEASE_STATUS.md).

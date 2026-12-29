@@ -199,9 +199,13 @@ class Table:
   self.note('loss',id=x.uid,owner=i,actor=actor,kind=x.kind,mode=mode,cause=cause,token=x.token)
   self.refresh_modifiers()
   return True
+ def remove_many(self,events):
+  # Default behaviour remains sequential for pilots without batch triggers.
+  return [self.remove(x,mode,cause,actor) for x,mode,cause,actor in events]
  def legal(self,x,mode,actor):
   owner=self.owner(x)
   return (owner is not None and not x.phased and
+    not (x.shield=='shroud' or 'shroud' in x.traits) and
     not (owner!=actor and 'protection_colors' in x.traits) and
     not (owner!=actor and (x.shield=='hexproof' or 'hexproof' in x.traits)) and
     not (mode=='destroy' and ('indestructible' in x.traits or x.shield=='indestructible')))
@@ -259,9 +263,8 @@ class Table:
     best=max(opts,key=self.value)
     if self.value(best)>=6 and self.answer(j,'protect','wipe'):
      best.shield='indestructible';self.stats['protection']+=1
-  for x in list(targets):
-   owner=self.owner(x)
-   self.remove(x,mode,'own_wipe' if owner==i else 'enemy_wipe',i)
+  self.remove_many([(x,mode,'own_wipe' if self.owner(x)==i else 'enemy_wipe',i)
+                    for x in targets])
   self.note('wipe',player=i,mode=mode,others_only=others_only);return True
  def targeted(self,i,x,mode='exile'):
   if not self.legal(x,mode,i):return False
@@ -284,6 +287,11 @@ class Table:
  def attack_tax(self,defender):
   return 2*sum('attack_tax' in z.traits for z in self.pieces(defender))
  def attack_bonus(self,i,a,j,damage,assigned,blocks):return 0
+ def combat_damage_amount(self,source,target,amount):
+  if isinstance(target,Piece) and (self.protection_from(target,source) or
+      (hasattr(self,'prevent_unit_damage') and self.prevent_unit_damage(target,source))):
+   return 0
+  return self.prevent_damage(source,target,amount) if hasattr(self,'prevent_damage') else amount
  def combat(self,i):return self._combat(i)
  def commander_price(self,i,base,generic_discount=0,coloured=0):
   return max(coloured,base+2*self.players[i].cmd_casts-generic_discount)
@@ -375,6 +383,9 @@ class Table:
      if self.value(a)<self.value(q)*.7 and sum(v.power for v in group_blocks)+q.power>=a.tough:break
      group_blocks.append(q);available.remove(q)
     blocks[a.uid]=group_blocks
+   for a in group:
+    if 'menace' in a.traits and len(blocks.get(a.uid,[]))<2:
+     blocks.pop(a.uid,None)
    memo[key]=blocks
    return blocks
   attackers,focus=self.policy_attackers(i,attackers,foes,blocks_for)
@@ -437,6 +448,8 @@ class Table:
      if self.players[j].remove_specs:self.players[j].remove_specs.pop(0)
      self.targeted(j,a,mode)
   attacks=[(a,j) for a,j in attacks if self.owner(a) is not None and self.players[j].alive]
+  if hasattr(self,'before_blockers'):self.before_blockers(i,attacks)
+  attacks=[(a,j) for a,j in attacks if self.owner(a) is not None and self.players[j].alive]
   memo.clear()
   blocks={}
   for j in foes:
@@ -459,21 +472,24 @@ class Table:
       for idx,b in enumerate(ordered):
        lethal=1 if 'deathtouch' in a.traits else max(0,b.tough-b.damage)
        d=min(remaining,lethal) if 'trample' in a.traits or idx<len(ordered)-1 else remaining
-       damage[b.uid]+=0 if self.protection_from(b,a) else d;remaining-=d
-       if d and not self.protection_from(b,a) and 'deathtouch' in a.traits:dead_touch.add(b.uid)
-       if 'lifelink' in a.traits and not self.protection_from(b,a):life[i]+=d
+       dealt=self.combat_damage_amount(a,b,d)
+       damage[b.uid]+=dealt;remaining-=d
+       if dealt and 'deathtouch' in a.traits:dead_touch.add(b.uid)
+       if 'lifelink' in a.traits:life[i]+=dealt
       if remaining and 'trample' in a.traits:hits.append((a,j,remaining))
      for b in present:
       if strikes(b):
-       damage[a.uid]+=0 if self.protection_from(a,b) else b.power
-       if b.power and not self.protection_from(a,b) and 'deathtouch' in b.traits:dead_touch.add(a.uid)
-       if 'lifelink' in b.traits and not self.protection_from(a,b):life[j]+=b.power
+       dealt=self.combat_damage_amount(b,a,b.power)
+       damage[a.uid]+=dealt
+       if dealt and 'deathtouch' in b.traits:dead_touch.add(a.uid)
+       if 'lifelink' in b.traits:life[j]+=dealt
     elif strikes(a) and (not assigned or 'trample' in a.traits):hits.append((a,j,a.power))
    for x in self.units():
     x.damage+=damage[x.uid]
     if x.uid in dead_touch:x.damage=max(x.damage,x.tough)
    for a,j,d in hits:
     if self.damage_prevented(j):continue
+    d=self.combat_damage_amount(a,self.players[j],d)
     self.players[j].life-=d
     if a.commander:self.players[j].cmd_damage[a.uid]+=d
     if 'lifelink' in a.traits:life[i]+=d
@@ -482,9 +498,9 @@ class Table:
    for j,n in life.items():
     if j==0 and hasattr(self,'gain_life'):self.gain_life(n,'lifelink')
     else:self.players[j].life+=n
-   for x in list(self.units()):
-    if x.damage>=x.tough and 'indestructible' not in x.traits and x.shield!='indestructible':
-     self.remove(x,'destroy','combat',i)
+   self.remove_many([(x,'destroy','combat',i) for x in self.units()
+                     if x.damage>=x.tough and 'indestructible' not in x.traits
+                     and x.shield!='indestructible'])
    self.check()
    if self.winner is not None:return
    if hasattr(self,'after_damage_step'):self.after_damage_step(i,hits,step,snapshot)

@@ -1,5 +1,5 @@
 # Zurgo follow-up
 
-The current assignment is in [START_HERE.md](START_HERE.md). Earlier
-follow-up instructions are preserved in Git history. Use the working branch's
-corrections and tests to establish current progress.
+The current review, evidence and prioritised remaining work are in
+[VALIDATION_REVIEW.md](VALIDATION_REVIEW.md). The submitted list remains
+unchanged and is not yet ready for evaluation.

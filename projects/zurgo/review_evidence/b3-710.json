@@ -1,0 +1,84 @@
+{
+  "seed": 710,
+  "profiles": [
+    "pilot",
+    "voltron",
+    "aggro",
+    "aggro"
+  ],
+  "winner": 0,
+  "reason": "combat",
+  "round": 8,
+  "first_elimination": 6,
+  "stats": {
+    "mana_spent": 91,
+    "combat_damage": 83,
+    "loss_mobilize_end_step": 1,
+    "loss_Goblin Bombardment": 5,
+    "loss_combat": 14,
+    "loss_removal": 2
+  },
+  "bracket": "B3",
+  "seat": 0,
+  "outcome": "win",
+  "fixture": "explicit-review-diagnostic",
+  "card_evaluation_ready": false,
+  "event_counts": {
+    "access": 24,
+    "attack": 18,
+    "blocks": 18,
+    "board_buff_access": 1,
+    "cast": 13,
+    "damage": 37,
+    "develop": 54,
+    "eliminated": 3,
+    "land": 8,
+    "loss": 22,
+    "mana": 36,
+    "named_commander": 4,
+    "opponent_basic": 1,
+    "resolution": 13,
+    "resource": 36,
+    "start": 18,
+    "win": 1,
+    "zurgo_effect": 10,
+    "zurgo_ping": 5,
+    "zurgo_trigger": 9
+  },
+  "first_examples": {
+    "cast": {
+      "round": 1,
+      "active": 0,
+      "event": "cast",
+      "card": "Stadium Headliner#2",
+      "cost": "{R}",
+      "tax": 0,
+      "step": "main"
+    },
+    "zurgo_trigger": {
+      "round": 3,
+      "active": 0,
+      "event": "zurgo_trigger",
+      "mode": "draw",
+      "token": 11,
+      "step": "combat"
+    },
+    "zurgo_effect": {
+      "round": 5,
+      "active": 0,
+      "event": "zurgo_effect",
+      "amount": 2,
+      "damage": true,
+      "source": "Purphoros, God of the Forge",
+      "step": "combat"
+    },
+    "win": {
+      "round": 8,
+      "active": 0,
+      "event": "win",
+      "player": 0,
+      "route": "combat",
+      "step": "combat"
+    }
+  }
+}
