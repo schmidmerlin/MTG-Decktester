@@ -1,0 +1,1127 @@
+{
+  "Abrade": {
+    "name": "Abrade",
+    "oracle_id": "f9db72dc-9a5b-48a4-a86e-7464d9a2166a",
+    "mana_cost": "{1}{R}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "oracle_text": "Choose one —\n• Abrade deals 3 damage to target creature.\n• Destroy target artifact.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/soc/234/abrade?utm_source=api",
+    "layout": "normal"
+  },
+  "Aggravated Assault": {
+    "name": "Aggravated Assault",
+    "oracle_id": "20129459-a386-41eb-899d-1aede3427300",
+    "mana_cost": "{2}{R}",
+    "cmc": 3.0,
+    "type_line": "Enchantment",
+    "oracle_text": "{3}{R}{R}: Untap all creatures you control. After this main phase, there is an additional combat phase followed by an additional main phase. Activate only as a sorcery.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/ons/185/aggravated-assault?utm_source=api",
+    "layout": "normal"
+  },
+  "Anointed Procession": {
+    "name": "Anointed Procession",
+    "oracle_id": "7246d45b-2185-4cdd-981b-5419b7d52bce",
+    "mana_cost": "{3}{W}",
+    "cmc": 4.0,
+    "type_line": "Enchantment",
+    "oracle_text": "If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/akh/2/anointed-procession?utm_source=api",
+    "layout": "normal"
+  },
+  "Archivist of Oghma": {
+    "name": "Archivist of Oghma",
+    "oracle_id": "08b13e1f-27ca-40a8-b5ed-88ac933d24bf",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Halfling Cleric",
+    "oracle_text": "Flash\nWhenever an opponent searches their library, you gain 1 life and draw a card.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "keywords": [
+      "Flash"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/clb/4/archivist-of-oghma?utm_source=api",
+    "layout": "normal"
+  },
+  "Bartolomé del Presidio": {
+    "name": "Bartolomé del Presidio",
+    "oracle_id": "f47e4c56-0a0b-422d-bf3d-7a20ee289f15",
+    "mana_cost": "{W}{B}",
+    "cmc": 2.0,
+    "type_line": "Legendary Creature — Vampire Knight",
+    "oracle_text": "Sacrifice another creature or artifact: Put a +1/+1 counter on Bartolomé del Presidio.",
+    "colors": [
+      "B",
+      "W"
+    ],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "power": "2",
+    "toughness": "1",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/lci/224/bartolom%C3%A9-del-presidio?utm_source=api",
+    "layout": "normal"
+  },
+  "Battle Angels of Tyr": {
+    "name": "Battle Angels of Tyr",
+    "oracle_id": "c2bd0c24-3973-48bc-a591-3779e3640c5d",
+    "mana_cost": "{2}{W}{W}",
+    "cmc": 4.0,
+    "type_line": "Creature — Angel Knight",
+    "oracle_text": "Flying, myriad\nWhenever this creature deals combat damage to a player, draw a card if that player has more cards in hand than each other player. Then you create a Treasure token if that player controls more lands than each other player. Then you gain 3 life if that player has more life than each other player.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "4",
+    "toughness": "4",
+    "keywords": [
+      "Myriad",
+      "Flying",
+      "Treasure"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/clb/9/battle-angels-of-tyr?utm_source=api",
+    "layout": "normal"
+  },
+  "Blade Historian": {
+    "name": "Blade Historian",
+    "oracle_id": "314f0a96-5e91-42a3-9d75-3f641f22a9ee",
+    "mana_cost": "{R/W}{R/W}{R/W}{R/W}",
+    "cmc": 4.0,
+    "type_line": "Creature — Human Cleric",
+    "oracle_text": "Attacking creatures you control have double strike.",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "power": "2",
+    "toughness": "3",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/stx/165/blade-historian?utm_source=api",
+    "layout": "normal"
+  },
+  "Blood Artist": {
+    "name": "Blood Artist",
+    "oracle_id": "310f141c-7f37-4729-aed6-dd9c09db448d",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Vampire",
+    "oracle_text": "Whenever this creature or another creature dies, target player loses 1 life and you gain 1 life.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "0",
+    "toughness": "1",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/soc/209/blood-artist?utm_source=api",
+    "layout": "normal"
+  },
+  "Bloodghast": {
+    "name": "Bloodghast",
+    "oracle_id": "e97f9c2b-b41e-4f36-9245-77c0ac125647",
+    "mana_cost": "{B}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Vampire Spirit",
+    "oracle_text": "This creature can't block.\nThis creature has haste as long as an opponent has 10 or less life.\nLandfall — Whenever a land you control enters, you may return this card from your graveyard to the battlefield.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "2",
+    "toughness": "1",
+    "keywords": [
+      "Landfall"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/soc/210/bloodghast?utm_source=api",
+    "layout": "normal"
+  },
+  "Bolas's Citadel": {
+    "name": "Bolas's Citadel",
+    "oracle_id": "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+    "mana_cost": "{3}{B}{B}{B}",
+    "cmc": 6.0,
+    "type_line": "Legendary Artifact",
+    "oracle_text": "You may look at the top card of your library any time.\nYou may play lands and cast spells from the top of your library. If you cast a spell this way, pay life equal to its mana value rather than pay its mana cost.\n{T}, Sacrifice ten nonland permanents: Each opponent loses 10 life.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/war/79/bolass-citadel?utm_source=api",
+    "layout": "normal"
+  },
+  "Braids, Cabal Minion": {
+    "name": "Braids, Cabal Minion",
+    "oracle_id": "d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9",
+    "mana_cost": "{2}{B}{B}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Human Minion",
+    "oracle_text": "At the beginning of each player's upkeep, that player sacrifices an artifact, creature, or land of their choice.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh2/273/braids-cabal-minion?utm_source=api",
+    "layout": "normal"
+  },
+  "Carrion Feeder": {
+    "name": "Carrion Feeder",
+    "oracle_id": "a1cc5e37-b09a-4b7f-afd5-77c1c35aa425",
+    "mana_cost": "{B}",
+    "cmc": 1.0,
+    "type_line": "Creature — Zombie",
+    "oracle_text": "This creature can't block.\nSacrifice a creature: Put a +1/+1 counter on this creature.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "1",
+    "toughness": "1",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh1/81/carrion-feeder?utm_source=api",
+    "layout": "normal"
+  },
+  "Chrome Mox": {
+    "name": "Chrome Mox",
+    "oracle_id": "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+    "mana_cost": "{0}",
+    "cmc": 0.0,
+    "type_line": "Artifact",
+    "oracle_text": "Imprint — When this artifact enters, you may exile a nonartifact, nonland card from your hand.\n{T}: Add one mana of any of the exiled card's colors.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [
+      "Imprint"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/2xm/240/chrome-mox?utm_source=api",
+    "layout": "normal"
+  },
+  "Dark Ritual": {
+    "name": "Dark Ritual",
+    "oracle_id": "53f7c868-b03e-4fc2-8dcf-a75bbfa3272b",
+    "mana_cost": "{B}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "oracle_text": "Add {B}{B}{B}.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/msc/793/dark-ritual?utm_source=api",
+    "layout": "normal"
+  },
+  "Dauthi Voidwalker": {
+    "name": "Dauthi Voidwalker",
+    "oracle_id": "f1c2dbe2-fbe0-4058-bdf1-91d1b1832786",
+    "mana_cost": "{B}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Dauthi Rogue",
+    "oracle_text": "Shadow (This creature can block or be blocked by only creatures with shadow.)\nIf a card would be put into an opponent's graveyard from anywhere, instead exile it with a void counter on it.\n{T}, Sacrifice this creature: Choose an exiled card an opponent owns with a void counter on it. You may play it this turn without paying its mana cost.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "3",
+    "toughness": "2",
+    "keywords": [
+      "Shadow"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/tdc/176/dauthi-voidwalker?utm_source=api",
+    "layout": "normal"
+  },
+  "Dawn's Truce": {
+    "name": "Dawn's Truce",
+    "oracle_id": "37c06f89-db36-4937-9404-2b07cd22e1a6",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "oracle_text": "Gift a card (You may promise an opponent a gift as you cast this spell. If you do, they draw a card before its other effects.)\nYou and permanents you control gain hexproof until end of turn. If the gift was promised, permanents you control also gain indestructible until end of turn.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [
+      "Gift"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/blb/9/dawns-truce?utm_source=api",
+    "layout": "normal"
+  },
+  "Demonic Tutor": {
+    "name": "Demonic Tutor",
+    "oracle_id": "82004860-e589-4e38-8d61-8c0210e4ea39",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Sorcery",
+    "oracle_text": "Search your library for a card, put that card into your hand, then shuffle.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/cmm/150/demonic-tutor?utm_source=api",
+    "layout": "normal"
+  },
+  "Enlightened Tutor": {
+    "name": "Enlightened Tutor",
+    "oracle_id": "c5229c17-b7be-4b05-b683-f2277edc4849",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "oracle_text": "Search your library for an artifact or enchantment card, reveal it, then shuffle and put that card on top.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/dmr/6/enlightened-tutor?utm_source=api",
+    "layout": "normal"
+  },
+  "Flare of Fortitude": {
+    "name": "Flare of Fortitude",
+    "oracle_id": "4ff07b7c-e97a-4b57-bcf1-2f22c37a8bd6",
+    "mana_cost": "{2}{W}{W}",
+    "cmc": 4.0,
+    "type_line": "Instant",
+    "oracle_text": "You may sacrifice a nontoken white creature rather than pay this spell's mana cost.\nUntil end of turn, your life total can't change, and permanents you control gain hexproof and indestructible.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh3/26/flare-of-fortitude?utm_source=api",
+    "layout": "normal"
+  },
+  "Forsaken Miner": {
+    "name": "Forsaken Miner",
+    "oracle_id": "d37e0127-6f68-438e-8b9e-a71bb3c34733",
+    "mana_cost": "{B}",
+    "cmc": 1.0,
+    "type_line": "Creature — Skeleton Rogue",
+    "oracle_text": "This creature can't block.\nWhenever you commit a crime, you may pay {B}. If you do, return this card from your graveyard to the battlefield. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/otj/88/forsaken-miner?utm_source=api",
+    "layout": "normal"
+  },
+  "Gamble": {
+    "name": "Gamble",
+    "oracle_id": "a54f0869-94c8-42af-9080-166efb9486a4",
+    "mana_cost": "{R}",
+    "cmc": 1.0,
+    "type_line": "Sorcery",
+    "oracle_text": "Search your library for a card, put that card into your hand, discard a card at random, then shuffle.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/dmr/121/gamble?utm_source=api",
+    "layout": "normal"
+  },
+  "Gravecrawler": {
+    "name": "Gravecrawler",
+    "oracle_id": "09ff28b1-b6c9-48e6-b12e-2f0e644f709f",
+    "mana_cost": "{B}",
+    "cmc": 1.0,
+    "type_line": "Creature — Zombie",
+    "oracle_text": "This creature can't block.\nYou may cast this card from your graveyard as long as you control a Zombie.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "2",
+    "toughness": "1",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tdc/93/gravecrawler?utm_source=api",
+    "layout": "normal"
+  },
+  "Helping Hand": {
+    "name": "Helping Hand",
+    "oracle_id": "170a5dbc-6a43-4715-9501-178b1eb7b08c",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Sorcery",
+    "oracle_text": "Return target creature card with mana value 3 or less from your graveyard to the battlefield tapped.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/lci/17/helping-hand?utm_source=api",
+    "layout": "normal"
+  },
+  "Impact Tremors": {
+    "name": "Impact Tremors",
+    "oracle_id": "9242cd3e-1a71-4700-8182-9c1005616033",
+    "mana_cost": "{1}{R}",
+    "cmc": 2.0,
+    "type_line": "Enchantment",
+    "oracle_text": "Whenever a creature you control enters, this enchantment deals 1 damage to each opponent.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/fdn/717/impact-tremors?utm_source=api",
+    "layout": "normal"
+  },
+  "Iroas, God of Victory": {
+    "name": "Iroas, God of Victory",
+    "oracle_id": "36041cf2-159f-4809-9377-930ac4db545f",
+    "mana_cost": "{2}{R}{W}",
+    "cmc": 4.0,
+    "type_line": "Legendary Enchantment Creature — God",
+    "oracle_text": "Indestructible\nAs long as your devotion to red and white is less than seven, Iroas isn't a creature.\nCreatures you control have menace.\nPrevent all damage that would be dealt to attacking creatures you control.",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "power": "7",
+    "toughness": "4",
+    "keywords": [
+      "Indestructible"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/c16/205/iroas-god-of-victory?utm_source=api",
+    "layout": "normal"
+  },
+  "Jeska's Will": {
+    "name": "Jeska's Will",
+    "oracle_id": "0fd114c4-092b-4e28-b0dc-ef529f3bc73e",
+    "mana_cost": "{2}{R}",
+    "cmc": 3.0,
+    "type_line": "Sorcery",
+    "oracle_text": "Choose one. If you control a commander as you cast this spell, you may choose both instead.\n• Add {R} for each card in target opponent's hand.\n• Exile the top three cards of your library. You may play them this turn.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mkc/156/jeskas-will?utm_source=api",
+    "layout": "normal"
+  },
+  "Karlach, Fury of Avernus": {
+    "name": "Karlach, Fury of Avernus",
+    "oracle_id": "037355be-71e7-4866-80a6-80352c304970",
+    "mana_cost": "{4}{R}",
+    "cmc": 5.0,
+    "type_line": "Legendary Creature — Tiefling Barbarian",
+    "oracle_text": "Whenever you attack, if it's the first combat phase of the turn, untap all attacking creatures. They gain first strike until end of turn. After this phase, there is an additional combat phase.\nChoose a Background (You can have a Background as a second commander.)",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "power": "5",
+    "toughness": "4",
+    "keywords": [
+      "Choose a background"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/clb/186/karlach-fury-of-avernus?utm_source=api",
+    "layout": "normal"
+  },
+  "Marionette Apprentice": {
+    "name": "Marionette Apprentice",
+    "oracle_id": "726d9d2c-736a-4852-9938-a0f50d8fd89f",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Human Artificer",
+    "oracle_text": "Fabricate 1 (When this creature enters, put a +1/+1 counter on it or create a 1/1 colorless Servo artifact creature token.)\nWhenever another creature or artifact you control is put into a graveyard from the battlefield, each opponent loses 1 life.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "1",
+    "toughness": "2",
+    "keywords": [
+      "Fabricate"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/mh3/100/marionette-apprentice?utm_source=api",
+    "layout": "normal"
+  },
+  "Mayor Tong of Chin Village": {
+    "name": "Drannith Magistrate",
+    "oracle_id": "aadd10d0-6dd0-4bdc-8d93-ff08e29a5863",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Human Wizard",
+    "oracle_text": "Your opponents can't cast spells from anywhere other than their hands.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "1",
+    "toughness": "3",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tle/2/drannith-magistrate?utm_source=api",
+    "layout": "normal"
+  },
+  "Mox Amber": {
+    "name": "Mox Amber",
+    "oracle_id": "7a43bd27-fdd8-41f0-9bc4-92568f3408f1",
+    "mana_cost": "{0}",
+    "cmc": 0.0,
+    "type_line": "Legendary Artifact",
+    "oracle_text": "{T}: Add one mana of any color among legendary creatures and planeswalkers you control.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/dom/224/mox-amber?utm_source=api",
+    "layout": "normal"
+  },
+  "Mox Diamond": {
+    "name": "Mox Diamond",
+    "oracle_id": "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+    "mana_cost": "{0}",
+    "cmc": 0.0,
+    "type_line": "Artifact",
+    "oracle_text": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tpr/228/mox-diamond?utm_source=api",
+    "layout": "normal"
+  },
+  "Mox Opal": {
+    "name": "Mox Opal",
+    "oracle_id": "de2440de-e948-4811-903c-0bbe376ff64d",
+    "mana_cost": "{0}",
+    "cmc": 0.0,
+    "type_line": "Legendary Artifact",
+    "oracle_text": "Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [
+      "Metalcraft"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/2xm/275/mox-opal?utm_source=api",
+    "layout": "normal"
+  },
+  "Ojer Axonil, Deepest Might": {
+    "name": "Ojer Axonil, Deepest Might // Temple of Power",
+    "oracle_id": "d3b7b541-6f05-46c1-8031-c848c4bd4635",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — God // Land",
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [
+      "Transform",
+      "Trample"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/lci/158/ojer-axonil-deepest-might-temple-of-power?utm_source=api",
+    "layout": "transform",
+    "card_faces": [
+      {
+        "name": "Ojer Axonil, Deepest Might",
+        "mana_cost": "{2}{R}{R}",
+        "type_line": "Legendary Creature — God",
+        "oracle_text": "Trample\nIf a red source you control would deal an amount of noncombat damage less than Ojer Axonil's power to an opponent, that source deals damage equal to Ojer Axonil's power instead.\nWhen Ojer Axonil dies, return it to the battlefield tapped and transformed under its owner's control.",
+        "colors": [
+          "R"
+        ],
+        "power": "4",
+        "toughness": "4"
+      },
+      {
+        "name": "Temple of Power",
+        "mana_cost": "",
+        "type_line": "Land",
+        "oracle_text": "(Transforms from Ojer Axonil, Deepest Might.)\n{T}: Add {R}.\n{2}{R}, {T}: Transform this land. Activate only if red sources you controlled dealt 4 or more noncombat damage this turn and only as a sorcery.",
+        "colors": []
+      }
+    ]
+  },
+  "Ophiomancer": {
+    "name": "Ophiomancer",
+    "oracle_id": "55eca80c-dcd8-4c2f-aa0f-fb0aec7b80f7",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Creature — Human Shaman",
+    "oracle_text": "At the beginning of each upkeep, if you control no Snakes, create a 1/1 black Snake creature token with deathtouch.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/soc/118/ophiomancer?utm_source=api",
+    "layout": "normal"
+  },
+  "Opposition Agent": {
+    "name": "Opposition Agent",
+    "oracle_id": "1f438b8f-fe23-4f3b-ab2e-f6c33676c462",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Creature — Human Rogue",
+    "oracle_text": "Flash\nYou control your opponents while they're searching their libraries.\nWhile an opponent is searching their library, they exile each card they find. You may play those cards for as long as they remain exiled, and you may spend mana as though it were mana of any color to cast them.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "3",
+    "toughness": "2",
+    "keywords": [
+      "Flash"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/cmr/141/opposition-agent?utm_source=api",
+    "layout": "normal"
+  },
+  "Orcish Bowmasters": {
+    "name": "Orcish Bowmasters",
+    "oracle_id": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3",
+    "mana_cost": "{1}{B}",
+    "cmc": 2.0,
+    "type_line": "Creature — Orc Archer",
+    "oracle_text": "Flash\nWhen this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "1",
+    "toughness": "1",
+    "keywords": [
+      "Amass",
+      "Flash"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/ltr/103/orcish-bowmasters?utm_source=api",
+    "layout": "normal"
+  },
+  "Pyroblast": {
+    "name": "Pyroblast",
+    "oracle_id": "ecc435e2-deb1-420a-a79f-01dd08747314",
+    "mana_cost": "{R}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "oracle_text": "Choose one —\n• Counter target spell if it's blue.\n• Destroy target permanent if it's blue.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/ema/142/pyroblast?utm_source=api",
+    "layout": "normal"
+  },
+  "Ragavan, Nimble Pilferer": {
+    "name": "Ragavan, Nimble Pilferer",
+    "oracle_id": "37108cd4-bbab-4ce3-9ed6-f60e8422e703",
+    "mana_cost": "{R}",
+    "cmc": 1.0,
+    "type_line": "Legendary Creature — Monkey Pirate",
+    "oracle_text": "Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.\nDash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "power": "2",
+    "toughness": "1",
+    "keywords": [
+      "Treasure",
+      "Dash"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/mh2/138/ragavan-nimble-pilferer?utm_source=api",
+    "layout": "normal"
+  },
+  "Ranger-Captain of Eos": {
+    "name": "Ranger-Captain of Eos",
+    "oracle_id": "cada3481-cc2b-4412-b9b5-0436af53aad2",
+    "mana_cost": "{1}{W}{W}",
+    "cmc": 3.0,
+    "type_line": "Creature — Human Soldier Ranger",
+    "oracle_text": "When this creature enters, you may search your library for a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle.\nSacrifice this creature: Your opponents can't cast noncreature spells this turn.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "3",
+    "toughness": "3",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh1/21/ranger-captain-of-eos?utm_source=api",
+    "layout": "normal"
+  },
+  "Red Elemental Blast": {
+    "name": "Red Elemental Blast",
+    "oracle_id": "bb329a5c-b9f9-4973-a53f-090024146325",
+    "mana_cost": "{R}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "oracle_text": "Choose one —\n• Counter target blue spell.\n• Destroy target blue permanent.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/a25/147/red-elemental-blast?utm_source=api",
+    "layout": "normal"
+  },
+  "Redirect Lightning": {
+    "name": "Redirect Lightning",
+    "oracle_id": "c62b5c22-e058-436f-9575-a01cb2112829",
+    "mana_cost": "{R}",
+    "cmc": 1.0,
+    "type_line": "Instant — Lesson",
+    "oracle_text": "As an additional cost to cast this spell, pay 5 life or pay {2}.\nChange the target of target spell or ability with a single target.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tla/151/redirect-lightning?utm_source=api",
+    "layout": "normal"
+  },
+  "Simian Spirit Guide": {
+    "name": "Simian Spirit Guide",
+    "oracle_id": "44e0ffa3-8915-4c1f-8f1a-4aeea1365f07",
+    "mana_cost": "{2}{R}",
+    "cmc": 3.0,
+    "type_line": "Creature — Ape Spirit",
+    "oracle_text": "Exile this card from your hand: Add {R}.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tsr/190/simian-spirit-guide?utm_source=api",
+    "layout": "normal"
+  },
+  "Solphim, Mayhem Dominus": {
+    "name": "Solphim, Mayhem Dominus",
+    "oracle_id": "895f23a2-55b7-4cc0-8939-2efaaf097e6f",
+    "mana_cost": "{2}{R}{R}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Phyrexian Horror",
+    "oracle_text": "If a source you control would deal noncombat damage to an opponent or a permanent an opponent controls, it deals double that damage to that player or permanent instead.\n{1}{R/P}{R/P}, Discard two cards: Put an indestructible counter on Solphim. ({R/P} can be paid with either {R} or 2 life.)",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "power": "5",
+    "toughness": "4",
+    "keywords": [
+      "Double"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/one/150/solphim-mayhem-dominus?utm_source=api",
+    "layout": "normal"
+  },
+  "Stridehangar Automaton": {
+    "name": "Stridehangar Automaton",
+    "oracle_id": "9070c98b-fd01-4eeb-a4ec-fc464946c7c0",
+    "mana_cost": "{3}",
+    "cmc": 3.0,
+    "type_line": "Artifact Creature — Construct",
+    "oracle_text": "Thopters you control get +1/+1.\nIf one or more artifact tokens would be created under your control, those tokens plus an additional 1/1 colorless Thopter artifact creature token with flying are created instead.",
+    "colors": [],
+    "color_identity": [],
+    "power": "1",
+    "toughness": "4",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/drc/19/stridehangar-automaton?utm_source=api",
+    "layout": "normal"
+  },
+  "Swiftfoot Boots": {
+    "name": "Swiftfoot Boots",
+    "oracle_id": "c8b143ad-43ec-4e0d-a440-e348daa31391",
+    "mana_cost": "{2}",
+    "cmc": 2.0,
+    "type_line": "Artifact — Equipment",
+    "oracle_text": "Equipped creature has hexproof and haste. (It can't be the target of spells or abilities your opponents control. It can attack and {T} no matter when it came under your control.)\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [
+      "Equip"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/msc/216/swiftfoot-boots?utm_source=api",
+    "layout": "normal"
+  },
+  "The One Ring": {
+    "name": "The One Ring",
+    "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "mana_cost": "{4}",
+    "cmc": 4.0,
+    "type_line": "Legendary Artifact",
+    "oracle_text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [
+      "Indestructible"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/ltr/246/the-one-ring?utm_source=api",
+    "layout": "normal"
+  },
+  "Vampiric Tutor": {
+    "name": "Vampiric Tutor",
+    "oracle_id": "ededbdae-d9dc-4206-9335-d7158f2d7700",
+    "mana_cost": "{B}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "oracle_text": "Search your library for a card, then shuffle and put that card on top. You lose 2 life.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/dmr/108/vampiric-tutor?utm_source=api",
+    "layout": "normal"
+  },
+  "Vandalblast": {
+    "name": "Vandalblast",
+    "oracle_id": "3567c3c8-b3c7-45b7-935b-b1fdbc973720",
+    "mana_cost": "{R}",
+    "cmc": 1.0,
+    "type_line": "Sorcery",
+    "oracle_text": "Destroy target artifact you don't control.\nOverload {4}{R} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [
+      "Overload"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/msc/168/vandalblast?utm_source=api",
+    "layout": "normal"
+  },
+  "Venerated Stormsinger": {
+    "name": "Venerated Stormsinger",
+    "oracle_id": "4aff2f31-619f-406e-b2c9-a2c733c04bc4",
+    "mana_cost": "{3}{B}",
+    "cmc": 4.0,
+    "type_line": "Creature — Orc Cleric",
+    "oracle_text": "Mobilize 1 (Whenever this creature attacks, create a tapped and attacking 1/1 red Warrior creature token. Sacrifice it at the beginning of the next end step.)\nWhenever this creature or another creature you control dies, each opponent loses 1 life and you gain 1 life.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "3",
+    "toughness": "3",
+    "keywords": [
+      "Mobilize"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/tdm/97/venerated-stormsinger?utm_source=api",
+    "layout": "normal"
+  },
+  "Vindicate": {
+    "name": "Vindicate",
+    "oracle_id": "63c1ac21-e3d8-40c2-8c09-3f31c52992ef",
+    "mana_cost": "{1}{W}{B}",
+    "cmc": 3.0,
+    "type_line": "Sorcery",
+    "oracle_text": "Destroy target permanent.",
+    "colors": [
+      "B",
+      "W"
+    ],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh2/294/vindicate?utm_source=api",
+    "layout": "normal"
+  },
+  "Starting Town": {
+    "name": "Starting Town",
+    "oracle_id": "d04e0975-f401-41b8-a9db-9bcf9cbbce66",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land — Town",
+    "oracle_text": "This land enters tapped unless it's your first, second, or third turn of the game.\n{T}: Add {C}.\n{T}, Pay 1 life: Add one mana of any color.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/fin/289/starting-town?utm_source=api",
+    "layout": "normal"
+  },
+  "Ancient Tomb": {
+    "name": "Ancient Tomb",
+    "oracle_id": "23467047-6dba-4498-b783-1ebc4f74b8c2",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}: Add {C}{C}. This land deals 2 damage to you.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/uma/236/ancient-tomb?utm_source=api",
+    "layout": "normal"
+  },
+  "Bojuka Bog": {
+    "name": "Bojuka Bog",
+    "oracle_id": "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "This land enters tapped.\nWhen this land enters, exile target player's graveyard.\n{T}: Add {B}.",
+    "colors": [],
+    "color_identity": [
+      "B"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/soc/363/bojuka-bog?utm_source=api",
+    "layout": "normal"
+  },
+  "Dalkovan Encampment": {
+    "name": "Dalkovan Encampment",
+    "oracle_id": "33a90122-7280-4481-9b97-5879194cae40",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "This land enters tapped unless you control a Swamp or a Mountain.\n{T}: Add {W}.\n{2}{W}, {T}: Whenever you attack this turn, create two 1/1 red Warrior creature tokens that are tapped and attacking. Sacrifice them at the beginning of the next end step.",
+    "colors": [],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tdm/253/dalkovan-encampment?utm_source=api",
+    "layout": "normal"
+  },
+  "Elegant Parlor": {
+    "name": "Elegant Parlor",
+    "oracle_id": "9ea747cf-5d04-4aa7-bdc3-8145860cd1ba",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land — Mountain Plains",
+    "oracle_text": "({T}: Add {R} or {W}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+    "colors": [],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [
+      "Surveil"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/mkm/260/elegant-parlor?utm_source=api",
+    "layout": "normal"
+  },
+  "Nomad Outpost": {
+    "name": "Nomad Outpost",
+    "oracle_id": "4619de7e-3d6e-4c6b-8e6e-e24db324839d",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "This land enters tapped.\n{T}: Add {R}, {W}, or {B}.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "R",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tdm/263/nomad-outpost?utm_source=api",
+    "layout": "normal"
+  },
+  "Raucous Theater": {
+    "name": "Raucous Theater",
+    "oracle_id": "04e5e84f-8fd4-43ab-8f9d-5b24646f7ae5",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land — Swamp Mountain",
+    "oracle_text": "({T}: Add {B} or {R}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "R"
+    ],
+    "keywords": [
+      "Surveil"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/mkm/266/raucous-theater?utm_source=api",
+    "layout": "normal"
+  },
+  "Shattered Sanctum": {
+    "name": "Shattered Sanctum",
+    "oracle_id": "c854ecb0-cc60-4c48-a9aa-7f2348a7a8c6",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "This land enters tapped unless you control two or more other lands.\n{T}: Add {W} or {B}.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/sos/260/shattered-sanctum?utm_source=api",
+    "layout": "normal"
+  },
+  "Sundown Pass": {
+    "name": "Sundown Pass",
+    "oracle_id": "5ad0b405-cca4-475e-985c-4d7e3599d87e",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "This land enters tapped unless you control two or more other lands.\n{T}: Add {R} or {W}.",
+    "colors": [],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/sos/264/sundown-pass?utm_source=api",
+    "layout": "normal"
+  },
+  "Turbulent Moor": {
+    "name": "Turbulent Moor",
+    "oracle_id": "2eb4da30-2600-4a7f-8e6c-6a090faa9a8d",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land — Plains Swamp",
+    "oracle_text": "({T}: Add {W} or {B}.)\nThis land enters tapped unless your opponents control eight or more lands.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/soc/56/turbulent-moor?utm_source=api",
+    "layout": "normal"
+  },
+  "Turbulent Steppe": {
+    "name": "Turbulent Steppe",
+    "oracle_id": "db444f9d-4dde-4308-b0f2-7acfe6de871a",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land — Mountain Plains",
+    "oracle_text": "({T}: Add {R} or {W}.)\nThis land enters tapped unless your opponents control eight or more lands.",
+    "colors": [],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/soc/58/turbulent-steppe?utm_source=api",
+    "layout": "normal"
+  },
+  "Vault of the Archangel": {
+    "name": "Vault of the Archangel",
+    "oracle_id": "eeaac65a-3480-475a-bb28-e6375d53f487",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}: Add {C}.\n{2}{W}{B}, {T}: Creatures you control gain deathtouch and lifelink until end of turn.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tdc/410/vault-of-the-archangel?utm_source=api",
+    "layout": "normal"
+  }
+}

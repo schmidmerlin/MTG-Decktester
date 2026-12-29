@@ -20,7 +20,10 @@ def load_deck():
         else:
             quantity, name = line.split(' ', 1)
             name = aliases.get(name, name)
-            if name not in cards: raise ValueError('Unknown card: ' + name)
+            # The exploratory board has its own Oracle snapshot. It is
+            # validated by sideboard_preflight, independently of the list.
+            if zone in ('Commander', 'Maindeck') and name not in cards:
+                raise ValueError('Unknown card: ' + name)
             zones[zone].extend([name] * int(quantity))
     return cards, zones
 
