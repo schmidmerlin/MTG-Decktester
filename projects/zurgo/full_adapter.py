@@ -48,6 +48,9 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
 
     def add(self, i, kind, power=0, tough=0, traits=(), commander=False, token=False):
         x = super().add(i, kind, power, tough, traits, commander, token)
+        if not hasattr(self, '_piece_owners'):
+            self._piece_owners = {}
+        self._piece_owners[id(x)] = i
         # Lab opponents have abstract permanents. Preserve an explicit mana
         # value for effects such as Despark, independent of current buffs.
         if i != 0:
@@ -55,6 +58,13 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
                             {'mana_rock': 2, 'engine': 4, 'part': 3, 'stax': 3,
                              'gear': 2, 'land': 0}.get(kind, 3))
         return x
+
+    def owner(self, piece):
+        if not hasattr(self, '_piece_owners'):
+            return super().owner(piece)
+        if id(piece) in self._piece_owners:
+            return self._piece_owners[id(piece)]
+        return super().owner(piece)
 
     def refresh_board(self):
         super().refresh_board()

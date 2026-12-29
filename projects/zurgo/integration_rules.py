@@ -175,6 +175,8 @@ class EventRules:
                 results.append(ok)
                 if not ok:
                     continue
+                if hasattr(self, '_piece_owners'):
+                    self._piece_owners.pop(id(x), None)
                 key = self.ids.get(x.uid)
                 if key:
                     destination = ('command' if x.commander else 'exile' if mode == 'exile'

@@ -1,0 +1,5852 @@
+{
+  "configuration": {
+    "games_per_bracket": 300,
+    "seeds": "12000–12299 paired",
+    "seat": "index modulo 4",
+    "limit": 30,
+    "purpose": "first exploratory sample; pilot and opponents fixed"
+  },
+  "brackets": {
+    "B3": {
+      "games": [
+        {
+          "seed": 12000,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12001,
+          "seat": 1,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12002,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12003,
+          "seat": 3,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12004,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12005,
+          "seat": 1,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12006,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12007,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 15,
+          "reason": "combat"
+        },
+        {
+          "seed": 12008,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12009,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12010,
+          "seat": 2,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12011,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12012,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12013,
+          "seat": 1,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12014,
+          "seat": 2,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12015,
+          "seat": 3,
+          "outcome": "win",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12016,
+          "seat": 0,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12017,
+          "seat": 1,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12018,
+          "seat": 2,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12019,
+          "seat": 3,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12020,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12021,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12022,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12023,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12024,
+          "seat": 0,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12025,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12026,
+          "seat": 2,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12027,
+          "seat": 3,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12028,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12029,
+          "seat": 1,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12030,
+          "seat": 2,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12031,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 18,
+          "reason": "combat"
+        },
+        {
+          "seed": 12032,
+          "seat": 0,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12033,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12034,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12035,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 15,
+          "reason": "combo"
+        },
+        {
+          "seed": 12036,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12037,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 15,
+          "reason": "combat"
+        },
+        {
+          "seed": 12038,
+          "seat": 2,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12039,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 26,
+          "reason": "combat"
+        },
+        {
+          "seed": 12040,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12041,
+          "seat": 1,
+          "outcome": "win",
+          "round": 6,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12042,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 27,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12043,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12044,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12045,
+          "seat": 1,
+          "outcome": "limit",
+          "round": 30,
+          "reason": "technical_limit"
+        },
+        {
+          "seed": 12046,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12047,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12048,
+          "seat": 0,
+          "outcome": "limit",
+          "round": 30,
+          "reason": "technical_limit"
+        },
+        {
+          "seed": 12049,
+          "seat": 1,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12050,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12051,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12052,
+          "seat": 0,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12053,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12054,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "combo"
+        },
+        {
+          "seed": 12055,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12056,
+          "seat": 0,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12057,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12058,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12059,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combo"
+        },
+        {
+          "seed": 12060,
+          "seat": 0,
+          "outcome": "win",
+          "round": 17,
+          "reason": "combat"
+        },
+        {
+          "seed": 12061,
+          "seat": 1,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12062,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12063,
+          "seat": 3,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12064,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12065,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12066,
+          "seat": 2,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12067,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12068,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12069,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12070,
+          "seat": 2,
+          "outcome": "timeout",
+          "round": null,
+          "reason": "8s watchdog"
+        },
+        {
+          "seed": 12071,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12072,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12073,
+          "seat": 1,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12074,
+          "seat": 2,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12075,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12076,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12077,
+          "seat": 1,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12078,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12079,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12080,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12081,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 15,
+          "reason": "combat"
+        },
+        {
+          "seed": 12082,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12083,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12084,
+          "seat": 0,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12085,
+          "seat": 1,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12086,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "combo"
+        },
+        {
+          "seed": 12087,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12088,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12089,
+          "seat": 1,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12090,
+          "seat": 2,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12091,
+          "seat": 3,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12092,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12093,
+          "seat": 1,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12094,
+          "seat": 2,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12095,
+          "seat": 3,
+          "outcome": "limit",
+          "round": 30,
+          "reason": "technical_limit"
+        },
+        {
+          "seed": 12096,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12097,
+          "seat": 1,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12098,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12099,
+          "seat": 3,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12100,
+          "seat": 0,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12101,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12102,
+          "seat": 2,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12103,
+          "seat": 3,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12104,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12105,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 15,
+          "reason": "combat"
+        },
+        {
+          "seed": 12106,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combo"
+        },
+        {
+          "seed": 12107,
+          "seat": 3,
+          "outcome": "limit",
+          "round": 30,
+          "reason": "technical_limit"
+        },
+        {
+          "seed": 12108,
+          "seat": 0,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12109,
+          "seat": 1,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12110,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12111,
+          "seat": 3,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12112,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 17,
+          "reason": "combo"
+        },
+        {
+          "seed": 12113,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 20,
+          "reason": "combat"
+        },
+        {
+          "seed": 12114,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12115,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12116,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12117,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "combo"
+        },
+        {
+          "seed": 12118,
+          "seat": 2,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12119,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12120,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12121,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12122,
+          "seat": 2,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12123,
+          "seat": 3,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12124,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12125,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12126,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12127,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12128,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12129,
+          "seat": 1,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12130,
+          "seat": 2,
+          "outcome": "win",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12131,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12132,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12133,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12134,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12135,
+          "seat": 3,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12136,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12137,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 16,
+          "reason": "combat"
+        },
+        {
+          "seed": 12138,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12139,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combo"
+        },
+        {
+          "seed": 12140,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12141,
+          "seat": 1,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12142,
+          "seat": 2,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12143,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combo"
+        },
+        {
+          "seed": 12144,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12145,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12146,
+          "seat": 2,
+          "outcome": "win",
+          "round": 15,
+          "reason": "combat"
+        },
+        {
+          "seed": 12147,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12148,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12149,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12150,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12151,
+          "seat": 3,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12152,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12153,
+          "seat": 1,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12154,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12155,
+          "seat": 3,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12156,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12157,
+          "seat": 1,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12158,
+          "seat": 2,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12159,
+          "seat": 3,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12160,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12161,
+          "seat": 1,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12162,
+          "seat": 2,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12163,
+          "seat": 3,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12164,
+          "seat": 0,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12165,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12166,
+          "seat": 2,
+          "outcome": "win",
+          "round": 16,
+          "reason": "combat"
+        },
+        {
+          "seed": 12167,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12168,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12169,
+          "seat": 1,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12170,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12171,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12172,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12173,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combo"
+        },
+        {
+          "seed": 12174,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12175,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12176,
+          "seat": 0,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12177,
+          "seat": 1,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12178,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combo"
+        },
+        {
+          "seed": 12179,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12180,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12181,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 18,
+          "reason": "combat"
+        },
+        {
+          "seed": 12182,
+          "seat": 2,
+          "outcome": "win",
+          "round": 16,
+          "reason": "combat"
+        },
+        {
+          "seed": 12183,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12184,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12185,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12186,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 20,
+          "reason": "combat"
+        },
+        {
+          "seed": 12187,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12188,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12189,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12190,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12191,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12192,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12193,
+          "seat": 1,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12194,
+          "seat": 2,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12195,
+          "seat": 3,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12196,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12197,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12198,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 15,
+          "reason": "combat"
+        },
+        {
+          "seed": 12199,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12200,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12201,
+          "seat": 1,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12202,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combo"
+        },
+        {
+          "seed": 12203,
+          "seat": 3,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12204,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12205,
+          "seat": 1,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12206,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12207,
+          "seat": 3,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12208,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12209,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12210,
+          "seat": 2,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12211,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12212,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12213,
+          "seat": 1,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12214,
+          "seat": 2,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12215,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12216,
+          "seat": 0,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12217,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12218,
+          "seat": 2,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12219,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12220,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12221,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12222,
+          "seat": 2,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12223,
+          "seat": 3,
+          "outcome": "win",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12224,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12225,
+          "seat": 1,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12226,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 15,
+          "reason": "combat"
+        },
+        {
+          "seed": 12227,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combo"
+        },
+        {
+          "seed": 12228,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12229,
+          "seat": 1,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12230,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12231,
+          "seat": 3,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12232,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12233,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12234,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combo"
+        },
+        {
+          "seed": 12235,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12236,
+          "seat": 0,
+          "outcome": "limit",
+          "round": 30,
+          "reason": "technical_limit"
+        },
+        {
+          "seed": 12237,
+          "seat": 1,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12238,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12239,
+          "seat": 3,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12240,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12241,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12242,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12243,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12244,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12245,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12246,
+          "seat": 2,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12247,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12248,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12249,
+          "seat": 1,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12250,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12251,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12252,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12253,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 18,
+          "reason": "combat"
+        },
+        {
+          "seed": 12254,
+          "seat": 2,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12255,
+          "seat": 3,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12256,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12257,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12258,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12259,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12260,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12261,
+          "seat": 1,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12262,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12263,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combo"
+        },
+        {
+          "seed": 12264,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12265,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12266,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 17,
+          "reason": "combat"
+        },
+        {
+          "seed": 12267,
+          "seat": 3,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12268,
+          "seat": 0,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12269,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combo"
+        },
+        {
+          "seed": 12270,
+          "seat": 2,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12271,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combo"
+        },
+        {
+          "seed": 12272,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12273,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12274,
+          "seat": 2,
+          "outcome": "win",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12275,
+          "seat": 3,
+          "outcome": "limit",
+          "round": 30,
+          "reason": "technical_limit"
+        },
+        {
+          "seed": 12276,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12277,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12278,
+          "seat": 2,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12279,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12280,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12281,
+          "seat": 1,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12282,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 16,
+          "reason": "combo"
+        },
+        {
+          "seed": 12283,
+          "seat": 3,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12284,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12285,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12286,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12287,
+          "seat": 3,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12288,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12289,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 20,
+          "reason": "combat"
+        },
+        {
+          "seed": 12290,
+          "seat": 2,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12291,
+          "seat": 3,
+          "outcome": "win",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12292,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12293,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12294,
+          "seat": 2,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12295,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combo"
+        },
+        {
+          "seed": 12296,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12297,
+          "seat": 1,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12298,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 16,
+          "reason": "combat"
+        },
+        {
+          "seed": 12299,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combo"
+        }
+      ],
+      "cards": {
+        "Zurgo Stormrender": {
+          "drawn": 0,
+          "drawn_wins": 0,
+          "played": 281,
+          "played_wins": 136,
+          "t4_access": 0,
+          "t4_wins": 0
+        },
+        "Adeline, Resplendent Cathar": {
+          "drawn": 66,
+          "drawn_wins": 36,
+          "played": 29,
+          "played_wins": 23,
+          "t4_access": 37,
+          "t4_wins": 15
+        },
+        "Ainok Strike Leader": {
+          "drawn": 51,
+          "drawn_wins": 26,
+          "played": 35,
+          "played_wins": 21,
+          "t4_access": 34,
+          "t4_wins": 16
+        },
+        "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger": {
+          "drawn": 59,
+          "drawn_wins": 34,
+          "played": 43,
+          "played_wins": 30,
+          "t4_access": 31,
+          "t4_wins": 15
+        },
+        "Anguished Unmaking": {
+          "drawn": 59,
+          "drawn_wins": 36,
+          "played": 47,
+          "played_wins": 29,
+          "t4_access": 33,
+          "t4_wins": 18
+        },
+        "Anim Pakal, Thousandth Moon": {
+          "drawn": 61,
+          "drawn_wins": 37,
+          "played": 29,
+          "played_wins": 23,
+          "t4_access": 38,
+          "t4_wins": 20
+        },
+        "Arabella, Abandoned Doll": {
+          "drawn": 51,
+          "drawn_wins": 33,
+          "played": 33,
+          "played_wins": 23,
+          "t4_access": 25,
+          "t4_wins": 13
+        },
+        "Arcane Signet": {
+          "drawn": 62,
+          "drawn_wins": 31,
+          "played": 50,
+          "played_wins": 26,
+          "t4_access": 37,
+          "t4_wins": 16
+        },
+        "Arena of Glory": {
+          "drawn": 70,
+          "drawn_wins": 40,
+          "played": 59,
+          "played_wins": 31,
+          "t4_access": 43,
+          "t4_wins": 19
+        },
+        "Arid Mesa": {
+          "drawn": 47,
+          "drawn_wins": 25,
+          "played": 0,
+          "played_wins": 0,
+          "t4_access": 33,
+          "t4_wins": 18
+        },
+        "Ashnod's Altar": {
+          "drawn": 53,
+          "drawn_wins": 27,
+          "played": 38,
+          "played_wins": 22,
+          "t4_access": 31,
+          "t4_wins": 9
+        },
+        "Aurelia, the Warleader": {
+          "drawn": 65,
+          "drawn_wins": 42,
+          "played": 25,
+          "played_wins": 23,
+          "t4_access": 38,
+          "t4_wins": 21
+        },
+        "Battlefield Forge": {
+          "drawn": 65,
+          "drawn_wins": 32,
+          "played": 61,
+          "played_wins": 29,
+          "t4_access": 45,
+          "t4_wins": 17
+        },
+        "Belladonna Took": {
+          "drawn": 53,
+          "drawn_wins": 30,
+          "played": 41,
+          "played_wins": 25,
+          "t4_access": 31,
+          "t4_wins": 13
+        },
+        "Blazemire Verge": {
+          "drawn": 65,
+          "drawn_wins": 34,
+          "played": 53,
+          "played_wins": 26,
+          "t4_access": 34,
+          "t4_wins": 15
+        },
+        "Bleachbone Verge": {
+          "drawn": 73,
+          "drawn_wins": 47,
+          "played": 58,
+          "played_wins": 37,
+          "t4_access": 39,
+          "t4_wins": 23
+        },
+        "Blood Crypt": {
+          "drawn": 42,
+          "drawn_wins": 24,
+          "played": 105,
+          "played_wins": 50,
+          "t4_access": 28,
+          "t4_wins": 12
+        },
+        "Bloodstained Mire": {
+          "drawn": 54,
+          "drawn_wins": 29,
+          "played": 0,
+          "played_wins": 0,
+          "t4_access": 37,
+          "t4_wins": 15
+        },
+        "Boros Charm": {
+          "drawn": 57,
+          "drawn_wins": 31,
+          "played": 19,
+          "played_wins": 15,
+          "t4_access": 36,
+          "t4_wins": 16
+        },
+        "Caesar, Legion's Emperor": {
+          "drawn": 65,
+          "drawn_wins": 35,
+          "played": 19,
+          "played_wins": 17,
+          "t4_access": 44,
+          "t4_wins": 22
+        },
+        "Caves of Koilos": {
+          "drawn": 65,
+          "drawn_wins": 39,
+          "played": 59,
+          "played_wins": 35,
+          "t4_access": 42,
+          "t4_wins": 21
+        },
+        "Charismatic Conqueror": {
+          "drawn": 61,
+          "drawn_wins": 42,
+          "played": 47,
+          "played_wins": 38,
+          "t4_access": 33,
+          "t4_wins": 19
+        },
+        "City of Brass": {
+          "drawn": 57,
+          "drawn_wins": 30,
+          "played": 52,
+          "played_wins": 26,
+          "t4_access": 29,
+          "t4_wins": 12
+        },
+        "Clever Concealment": {
+          "drawn": 65,
+          "drawn_wins": 36,
+          "played": 6,
+          "played_wins": 6,
+          "t4_access": 34,
+          "t4_wins": 14
+        },
+        "Command Tower": {
+          "drawn": 53,
+          "drawn_wins": 30,
+          "played": 48,
+          "played_wins": 25,
+          "t4_access": 34,
+          "t4_wins": 16
+        },
+        "Deflecting Swat": {
+          "drawn": 66,
+          "drawn_wins": 30,
+          "played": 9,
+          "played_wins": 7,
+          "t4_access": 40,
+          "t4_wins": 16
+        },
+        "Delney, Streetwise Lookout": {
+          "drawn": 56,
+          "drawn_wins": 30,
+          "played": 23,
+          "played_wins": 19,
+          "t4_access": 37,
+          "t4_wins": 16
+        },
+        "Despark": {
+          "drawn": 58,
+          "drawn_wins": 37,
+          "played": 38,
+          "played_wins": 20,
+          "t4_access": 24,
+          "t4_wins": 12
+        },
+        "Dire Tactics": {
+          "drawn": 57,
+          "drawn_wins": 30,
+          "played": 51,
+          "played_wins": 27,
+          "t4_access": 27,
+          "t4_wins": 11
+        },
+        "Dollmaker's Shop // Porcelain Gallery": {
+          "drawn": 58,
+          "drawn_wins": 34,
+          "played": 45,
+          "played_wins": 28,
+          "t4_access": 36,
+          "t4_wins": 17
+        },
+        "Dolmen Gate": {
+          "drawn": 45,
+          "drawn_wins": 21,
+          "played": 42,
+          "played_wins": 21,
+          "t4_access": 25,
+          "t4_wins": 9
+        },
+        "Eiganjo, Seat of the Empire": {
+          "drawn": 63,
+          "drawn_wins": 34,
+          "played": 51,
+          "played_wins": 25,
+          "t4_access": 33,
+          "t4_wins": 13
+        },
+        "Elas il-Kor, Sadistic Pilgrim": {
+          "drawn": 62,
+          "drawn_wins": 43,
+          "played": 49,
+          "played_wins": 38,
+          "t4_access": 37,
+          "t4_wins": 23
+        },
+        "Elspeth, Storm Slayer": {
+          "drawn": 60,
+          "drawn_wins": 33,
+          "played": 39,
+          "played_wins": 28,
+          "t4_access": 32,
+          "t4_wins": 12
+        },
+        "Endless Foot Assault": {
+          "drawn": 57,
+          "drawn_wins": 36,
+          "played": 45,
+          "played_wins": 33,
+          "t4_access": 29,
+          "t4_wins": 13
+        },
+        "Esper Sentinel": {
+          "drawn": 58,
+          "drawn_wins": 36,
+          "played": 54,
+          "played_wins": 34,
+          "t4_access": 26,
+          "t4_wins": 13
+        },
+        "Exotic Orchard": {
+          "drawn": 52,
+          "drawn_wins": 29,
+          "played": 37,
+          "played_wins": 23,
+          "t4_access": 33,
+          "t4_wins": 14
+        },
+        "Fell the Profane // Fell Mire": {
+          "drawn": 58,
+          "drawn_wins": 26,
+          "played": 46,
+          "played_wins": 21,
+          "t4_access": 32,
+          "t4_wins": 8
+        },
+        "Firebender Ascension": {
+          "drawn": 53,
+          "drawn_wins": 25,
+          "played": 49,
+          "played_wins": 24,
+          "t4_access": 37,
+          "t4_wins": 16
+        },
+        "Flawless Maneuver": {
+          "drawn": 59,
+          "drawn_wins": 37,
+          "played": 15,
+          "played_wins": 10,
+          "t4_access": 25,
+          "t4_wins": 12
+        },
+        "General Kreat, the Boltbringer": {
+          "drawn": 78,
+          "drawn_wins": 53,
+          "played": 47,
+          "played_wins": 41,
+          "t4_access": 48,
+          "t4_wins": 26
+        },
+        "Goblin Bombardment": {
+          "drawn": 58,
+          "drawn_wins": 30,
+          "played": 52,
+          "played_wins": 26,
+          "t4_access": 31,
+          "t4_wins": 12
+        },
+        "Godless Shrine": {
+          "drawn": 59,
+          "drawn_wins": 41,
+          "played": 73,
+          "played_wins": 46,
+          "t4_access": 36,
+          "t4_wins": 25
+        },
+        "Grand Crescendo": {
+          "drawn": 68,
+          "drawn_wins": 37,
+          "played": 32,
+          "played_wins": 25,
+          "t4_access": 31,
+          "t4_wins": 10
+        },
+        "Grim Hireling": {
+          "drawn": 51,
+          "drawn_wins": 27,
+          "played": 22,
+          "played_wins": 14,
+          "t4_access": 25,
+          "t4_wins": 9
+        },
+        "Hammers of Moradin": {
+          "drawn": 51,
+          "drawn_wins": 37,
+          "played": 39,
+          "played_wins": 32,
+          "t4_access": 24,
+          "t4_wins": 13
+        },
+        "Hero of Bladehold": {
+          "drawn": 61,
+          "drawn_wins": 33,
+          "played": 26,
+          "played_wins": 18,
+          "t4_access": 32,
+          "t4_wins": 13
+        },
+        "Isshin, Two Heavens as One": {
+          "drawn": 51,
+          "drawn_wins": 36,
+          "played": 45,
+          "played_wins": 33,
+          "t4_access": 27,
+          "t4_wins": 17
+        },
+        "Lightning Greaves": {
+          "drawn": 54,
+          "drawn_wins": 38,
+          "played": 49,
+          "played_wins": 34,
+          "t4_access": 28,
+          "t4_wins": 15
+        },
+        "Luxury Suite": {
+          "drawn": 59,
+          "drawn_wins": 37,
+          "played": 50,
+          "played_wins": 28,
+          "t4_access": 37,
+          "t4_wins": 18
+        },
+        "Malakir Rebirth // Malakir Mire": {
+          "drawn": 63,
+          "drawn_wins": 38,
+          "played": 36,
+          "played_wins": 21,
+          "t4_access": 35,
+          "t4_wins": 18
+        },
+        "Mana Confluence": {
+          "drawn": 68,
+          "drawn_wins": 38,
+          "played": 63,
+          "played_wins": 34,
+          "t4_access": 44,
+          "t4_wins": 21
+        },
+        "Mardu Siegebreaker": {
+          "drawn": 50,
+          "drawn_wins": 31,
+          "played": 23,
+          "played_wins": 18,
+          "t4_access": 30,
+          "t4_wins": 18
+        },
+        "Marsh Flats": {
+          "drawn": 52,
+          "drawn_wins": 26,
+          "played": 0,
+          "played_wins": 0,
+          "t4_access": 38,
+          "t4_wins": 17
+        },
+        "Martyr's Cause": {
+          "drawn": 60,
+          "drawn_wins": 33,
+          "played": 51,
+          "played_wins": 29,
+          "t4_access": 30,
+          "t4_wins": 11
+        },
+        "Mayhem Devil": {
+          "drawn": 52,
+          "drawn_wins": 27,
+          "played": 28,
+          "played_wins": 19,
+          "t4_access": 33,
+          "t4_wins": 13
+        },
+        "Minas Tirith": {
+          "drawn": 68,
+          "drawn_wins": 40,
+          "played": 57,
+          "played_wins": 30,
+          "t4_access": 41,
+          "t4_wins": 18
+        },
+        "Mondrak, Glory Dominus": {
+          "drawn": 44,
+          "drawn_wins": 23,
+          "played": 32,
+          "played_wins": 21,
+          "t4_access": 25,
+          "t4_wins": 10
+        },
+        "Mountain": {
+          "drawn": 112,
+          "drawn_wins": 65,
+          "played": 99,
+          "played_wins": 57,
+          "t4_access": 67,
+          "t4_wins": 32
+        },
+        "Myrel, Shield of Argive": {
+          "drawn": 47,
+          "drawn_wins": 28,
+          "played": 31,
+          "played_wins": 25,
+          "t4_access": 26,
+          "t4_wins": 14
+        },
+        "Ocelot Pride": {
+          "drawn": 60,
+          "drawn_wins": 42,
+          "played": 53,
+          "played_wins": 40,
+          "t4_access": 39,
+          "t4_wins": 24
+        },
+        "Path to Exile": {
+          "drawn": 58,
+          "drawn_wins": 30,
+          "played": 48,
+          "played_wins": 24,
+          "t4_access": 36,
+          "t4_wins": 15
+        },
+        "Phyrexian Altar": {
+          "drawn": 63,
+          "drawn_wins": 31,
+          "played": 51,
+          "played_wins": 22,
+          "t4_access": 35,
+          "t4_wins": 11
+        },
+        "Phyrexian Tower": {
+          "drawn": 56,
+          "drawn_wins": 29,
+          "played": 45,
+          "played_wins": 22,
+          "t4_access": 42,
+          "t4_wins": 19
+        },
+        "Pitiless Plunderer": {
+          "drawn": 62,
+          "drawn_wins": 37,
+          "played": 40,
+          "played_wins": 27,
+          "t4_access": 36,
+          "t4_wins": 18
+        },
+        "Plains": {
+          "drawn": 97,
+          "drawn_wins": 59,
+          "played": 87,
+          "played_wins": 51,
+          "t4_access": 58,
+          "t4_wins": 30
+        },
+        "Professional Face-Breaker": {
+          "drawn": 64,
+          "drawn_wins": 33,
+          "played": 42,
+          "played_wins": 28,
+          "t4_access": 35,
+          "t4_wins": 19
+        },
+        "Purphoros, God of the Forge": {
+          "drawn": 54,
+          "drawn_wins": 28,
+          "played": 37,
+          "played_wins": 22,
+          "t4_access": 32,
+          "t4_wins": 15
+        },
+        "Reconnaissance": {
+          "drawn": 50,
+          "drawn_wins": 29,
+          "played": 49,
+          "played_wins": 28,
+          "t4_access": 30,
+          "t4_wins": 15
+        },
+        "Redoubled Stormsinger": {
+          "drawn": 58,
+          "drawn_wins": 33,
+          "played": 45,
+          "played_wins": 31,
+          "t4_access": 36,
+          "t4_wins": 15
+        },
+        "Reflecting Pool": {
+          "drawn": 75,
+          "drawn_wins": 44,
+          "played": 59,
+          "played_wins": 33,
+          "t4_access": 48,
+          "t4_wins": 22
+        },
+        "Rising of the Day": {
+          "drawn": 64,
+          "drawn_wins": 27,
+          "played": 55,
+          "played_wins": 26,
+          "t4_access": 35,
+          "t4_wins": 10
+        },
+        "Sacred Foundry": {
+          "drawn": 58,
+          "drawn_wins": 35,
+          "played": 67,
+          "played_wins": 39,
+          "t4_access": 31,
+          "t4_wins": 16
+        },
+        "Savai Triome": {
+          "drawn": 56,
+          "drawn_wins": 30,
+          "played": 81,
+          "played_wins": 42,
+          "t4_access": 38,
+          "t4_wins": 18
+        },
+        "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+          "drawn": 60,
+          "drawn_wins": 40,
+          "played": 47,
+          "played_wins": 39,
+          "t4_access": 28,
+          "t4_wins": 14
+        },
+        "Shadowy Backstreet": {
+          "drawn": 54,
+          "drawn_wins": 30,
+          "played": 50,
+          "played_wins": 28,
+          "t4_access": 31,
+          "t4_wins": 15
+        },
+        "Shizo, Death's Storehouse": {
+          "drawn": 57,
+          "drawn_wins": 37,
+          "played": 42,
+          "played_wins": 26,
+          "t4_access": 25,
+          "t4_wins": 13
+        },
+        "Skullclamp": {
+          "drawn": 61,
+          "drawn_wins": 32,
+          "played": 58,
+          "played_wins": 30,
+          "t4_access": 41,
+          "t4_wins": 17
+        },
+        "Sokenzan, Crucible of Defiance": {
+          "drawn": 58,
+          "drawn_wins": 32,
+          "played": 49,
+          "played_wins": 26,
+          "t4_access": 38,
+          "t4_wins": 19
+        },
+        "Sol Ring": {
+          "drawn": 77,
+          "drawn_wins": 53,
+          "played": 70,
+          "played_wins": 47,
+          "t4_access": 40,
+          "t4_wins": 23
+        },
+        "Spectator Seating": {
+          "drawn": 70,
+          "drawn_wins": 44,
+          "played": 64,
+          "played_wins": 39,
+          "t4_access": 37,
+          "t4_wins": 19
+        },
+        "Stadium Headliner": {
+          "drawn": 50,
+          "drawn_wins": 36,
+          "played": 48,
+          "played_wins": 35,
+          "t4_access": 24,
+          "t4_wins": 15
+        },
+        "Sunbillow Verge": {
+          "drawn": 66,
+          "drawn_wins": 35,
+          "played": 54,
+          "played_wins": 26,
+          "t4_access": 41,
+          "t4_wins": 16
+        },
+        "Swamp": {
+          "drawn": 123,
+          "drawn_wins": 66,
+          "played": 112,
+          "played_wins": 60,
+          "t4_access": 89,
+          "t4_wins": 47
+        },
+        "Swords to Plowshares": {
+          "drawn": 57,
+          "drawn_wins": 30,
+          "played": 49,
+          "played_wins": 26,
+          "t4_access": 36,
+          "t4_wins": 16
+        },
+        "Talisman of Conviction": {
+          "drawn": 41,
+          "drawn_wins": 21,
+          "played": 36,
+          "played_wins": 18,
+          "t4_access": 24,
+          "t4_wins": 11
+        },
+        "Talisman of Hierarchy": {
+          "drawn": 62,
+          "drawn_wins": 35,
+          "played": 55,
+          "played_wins": 32,
+          "t4_access": 36,
+          "t4_wins": 18
+        },
+        "Teferi's Protection": {
+          "drawn": 57,
+          "drawn_wins": 26,
+          "played": 7,
+          "played_wins": 6,
+          "t4_access": 34,
+          "t4_wins": 12
+        },
+        "Untimely Malfunction": {
+          "drawn": 65,
+          "drawn_wins": 41,
+          "played": 41,
+          "played_wins": 30,
+          "t4_access": 35,
+          "t4_wins": 18
+        },
+        "Vault of Champions": {
+          "drawn": 71,
+          "drawn_wins": 42,
+          "played": 63,
+          "played_wins": 37,
+          "t4_access": 38,
+          "t4_wins": 20
+        },
+        "Viscera Seer": {
+          "drawn": 69,
+          "drawn_wins": 37,
+          "played": 64,
+          "played_wins": 36,
+          "t4_access": 39,
+          "t4_wins": 18
+        },
+        "Voice of Victory": {
+          "drawn": 64,
+          "drawn_wins": 37,
+          "played": 58,
+          "played_wins": 34,
+          "t4_access": 38,
+          "t4_wins": 19
+        },
+        "Warleader's Call": {
+          "drawn": 69,
+          "drawn_wins": 38,
+          "played": 58,
+          "played_wins": 33,
+          "t4_access": 45,
+          "t4_wins": 20
+        },
+        "Warren Soultrader": {
+          "drawn": 55,
+          "drawn_wins": 36,
+          "played": 44,
+          "played_wins": 32,
+          "t4_access": 36,
+          "t4_wins": 21
+        },
+        "Windcrag Siege": {
+          "drawn": 53,
+          "drawn_wins": 20,
+          "played": 38,
+          "played_wins": 14,
+          "t4_access": 30,
+          "t4_wins": 9
+        },
+        "Yawgmoth, Thran Physician": {
+          "drawn": 57,
+          "drawn_wins": 30,
+          "played": 36,
+          "played_wins": 24,
+          "t4_access": 26,
+          "t4_wins": 10
+        }
+      },
+      "stats": {
+        "mana_spent": 35856,
+        "combat_damage": 35945,
+        "loss_end_step": 688,
+        "loss_Ashnod's Altar": 42,
+        "used_remove": 582,
+        "loss_removal": 741,
+        "loss_combat": 3243,
+        "used_wipe": 216,
+        "loss_enemy_wipe": 805,
+        "loss_Warren Soultrader": 101,
+        "loss_Ainok Strike Leader": 5,
+        "loss_wipe": 605,
+        "loss_Sephiroth": 37,
+        "loss_Martyr's Cause": 69,
+        "loss_Viscera Seer": 80,
+        "used_protect": 66,
+        "used_counter": 41,
+        "combo_attempt": 25,
+        "combo_stopped": 5,
+        "loss_Mardu Siegebreaker": 22,
+        "loss_state_based_action": 59,
+        "loss_Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": 106,
+        "loss_minus_toughness": 22,
+        "loss_Stadium Headliner": 48,
+        "loss_Phyrexian Altar": 169,
+        "loss_Ajani transform": 23,
+        "loss_Ajani": 62,
+        "loss_Elspeth": 34,
+        "loss_Goblin Bombardment": 105,
+        "loss_fight": 258,
+        "loss_legend_rule": 23,
+        "loss_Eiganjo channel": 4,
+        "loss_Yawgmoth": 50,
+        "combo_success": 20,
+        "loss_own_wipe": 35,
+        "loss_Phyrexian Tower": 5,
+        "loss_myriad_end_combat": 47,
+        "loss_Caesar, Legion's Emperor": 35,
+        "loss_Mondrak": 4,
+        "protection": 4
+      },
+      "outcomes": {
+        "loss": 157,
+        "win": 136,
+        "limit": 6,
+        "timeout": 1
+      }
+    },
+    "B4": {
+      "games": [
+        {
+          "seed": 12000,
+          "seat": 0,
+          "outcome": "win",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12001,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12002,
+          "seat": 2,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12003,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12004,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12005,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12006,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combo"
+        },
+        {
+          "seed": 12007,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12008,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12009,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12010,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12011,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12012,
+          "seat": 0,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12013,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12014,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combo"
+        },
+        {
+          "seed": 12015,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12016,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12017,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12018,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12019,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12020,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12021,
+          "seat": 1,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12022,
+          "seat": 2,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12023,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12024,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12025,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12026,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12027,
+          "seat": 3,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12028,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combo"
+        },
+        {
+          "seed": 12029,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12030,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12031,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12032,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12033,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12034,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12035,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12036,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12037,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12038,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12039,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12040,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12041,
+          "seat": 1,
+          "outcome": "win",
+          "round": 6,
+          "reason": "combat"
+        },
+        {
+          "seed": 12042,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12043,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12044,
+          "seat": 0,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12045,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combo"
+        },
+        {
+          "seed": 12046,
+          "seat": 2,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12047,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12048,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12049,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12050,
+          "seat": 2,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12051,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12052,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12053,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12054,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12055,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12056,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12057,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12058,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12059,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12060,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12061,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12062,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12063,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12064,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12065,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12066,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 17,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12067,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12068,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12069,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12070,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 21,
+          "reason": "combat"
+        },
+        {
+          "seed": 12071,
+          "seat": 3,
+          "outcome": "timeout",
+          "round": null,
+          "reason": "8s watchdog"
+        },
+        {
+          "seed": 12072,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12073,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12074,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12075,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12076,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12077,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12078,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12079,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 25,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12080,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12081,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 28,
+          "reason": "combat"
+        },
+        {
+          "seed": 12082,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12083,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combo"
+        },
+        {
+          "seed": 12084,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12085,
+          "seat": 1,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12086,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12087,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12088,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12089,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12090,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12091,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12092,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12093,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12094,
+          "seat": 2,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12095,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12096,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12097,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12098,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12099,
+          "seat": 3,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12100,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12101,
+          "seat": 1,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12102,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12103,
+          "seat": 3,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12104,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12105,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12106,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12107,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12108,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12109,
+          "seat": 1,
+          "outcome": "win",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12110,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12111,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12112,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12113,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12114,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12115,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12116,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12117,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12118,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12119,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12120,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12121,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12122,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12123,
+          "seat": 3,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12124,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12125,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12126,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12127,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12128,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12129,
+          "seat": 1,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12130,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12131,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12132,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12133,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12134,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12135,
+          "seat": 3,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12136,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12137,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12138,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12139,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12140,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12141,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12142,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12143,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12144,
+          "seat": 0,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12145,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12146,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12147,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12148,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12149,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12150,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 11,
+          "reason": "combo"
+        },
+        {
+          "seed": 12151,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12152,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12153,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12154,
+          "seat": 2,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12155,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12156,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12157,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12158,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combo"
+        },
+        {
+          "seed": 12159,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combo"
+        },
+        {
+          "seed": 12160,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12161,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12162,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12163,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12164,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combo"
+        },
+        {
+          "seed": 12165,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12166,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12167,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12168,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12169,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combo"
+        },
+        {
+          "seed": 12170,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combo"
+        },
+        {
+          "seed": 12171,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12172,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12173,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12174,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12175,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12176,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12177,
+          "seat": 1,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12178,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12179,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12180,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12181,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12182,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12183,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12184,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12185,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12186,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12187,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12188,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12189,
+          "seat": 1,
+          "outcome": "win",
+          "round": 9,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12190,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12191,
+          "seat": 3,
+          "outcome": "limit",
+          "round": 30,
+          "reason": "technical_limit"
+        },
+        {
+          "seed": 12192,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12193,
+          "seat": 1,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12194,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12195,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12196,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combo"
+        },
+        {
+          "seed": 12197,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12198,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combo"
+        },
+        {
+          "seed": 12199,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12200,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12201,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12202,
+          "seat": 2,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12203,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12204,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12205,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12206,
+          "seat": 2,
+          "outcome": "limit",
+          "round": 30,
+          "reason": "technical_limit"
+        },
+        {
+          "seed": 12207,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12208,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12209,
+          "seat": 1,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12210,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12211,
+          "seat": 3,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12212,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12213,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12214,
+          "seat": 2,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12215,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12216,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 21,
+          "reason": "combat"
+        },
+        {
+          "seed": 12217,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12218,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12219,
+          "seat": 3,
+          "outcome": "win",
+          "round": 12,
+          "reason": "combat"
+        },
+        {
+          "seed": 12220,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12221,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12222,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combat"
+        },
+        {
+          "seed": 12223,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12224,
+          "seat": 0,
+          "outcome": "win",
+          "round": 7,
+          "reason": "combat"
+        },
+        {
+          "seed": 12225,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12226,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 12,
+          "reason": "combo"
+        },
+        {
+          "seed": 12227,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12228,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12229,
+          "seat": 1,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12230,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12231,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12232,
+          "seat": 0,
+          "outcome": "win",
+          "round": 11,
+          "reason": "commander_damage"
+        },
+        {
+          "seed": 12233,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12234,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12235,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12236,
+          "seat": 0,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12237,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12238,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12239,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12240,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12241,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12242,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12243,
+          "seat": 3,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12244,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12245,
+          "seat": 1,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12246,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12247,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12248,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12249,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12250,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12251,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12252,
+          "seat": 0,
+          "outcome": "win",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12253,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12254,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combo"
+        },
+        {
+          "seed": 12255,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12256,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12257,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12258,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12259,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12260,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 25,
+          "reason": "combat"
+        },
+        {
+          "seed": 12261,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12262,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12263,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12264,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12265,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12266,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 14,
+          "reason": "combat"
+        },
+        {
+          "seed": 12267,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12268,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12269,
+          "seat": 1,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12270,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12271,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 13,
+          "reason": "combo"
+        },
+        {
+          "seed": 12272,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12273,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12274,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12275,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12276,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12277,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12278,
+          "seat": 2,
+          "outcome": "win",
+          "round": 9,
+          "reason": "combat"
+        },
+        {
+          "seed": 12279,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12280,
+          "seat": 0,
+          "outcome": "win",
+          "round": 10,
+          "reason": "combat"
+        },
+        {
+          "seed": 12281,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12282,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12283,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combat"
+        },
+        {
+          "seed": 12284,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12285,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12286,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12287,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 9,
+          "reason": "combo"
+        },
+        {
+          "seed": 12288,
+          "seat": 0,
+          "outcome": "win",
+          "round": 11,
+          "reason": "combat"
+        },
+        {
+          "seed": 12289,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12290,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12291,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12292,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12293,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12294,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12295,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12296,
+          "seat": 0,
+          "outcome": "loss",
+          "round": 6,
+          "reason": "combo"
+        },
+        {
+          "seed": 12297,
+          "seat": 1,
+          "outcome": "loss",
+          "round": 7,
+          "reason": "combo"
+        },
+        {
+          "seed": 12298,
+          "seat": 2,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        },
+        {
+          "seed": 12299,
+          "seat": 3,
+          "outcome": "loss",
+          "round": 8,
+          "reason": "combo"
+        }
+      ],
+      "cards": {
+        "Zurgo Stormrender": {
+          "drawn": 0,
+          "drawn_wins": 0,
+          "played": 280,
+          "played_wins": 47,
+          "t4_access": 0,
+          "t4_wins": 0
+        },
+        "Adeline, Resplendent Cathar": {
+          "drawn": 54,
+          "drawn_wins": 17,
+          "played": 14,
+          "played_wins": 5,
+          "t4_access": 32,
+          "t4_wins": 7
+        },
+        "Ainok Strike Leader": {
+          "drawn": 58,
+          "drawn_wins": 14,
+          "played": 36,
+          "played_wins": 14,
+          "t4_access": 37,
+          "t4_wins": 7
+        },
+        "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger": {
+          "drawn": 50,
+          "drawn_wins": 11,
+          "played": 35,
+          "played_wins": 10,
+          "t4_access": 33,
+          "t4_wins": 6
+        },
+        "Anguished Unmaking": {
+          "drawn": 50,
+          "drawn_wins": 7,
+          "played": 22,
+          "played_wins": 5,
+          "t4_access": 29,
+          "t4_wins": 2
+        },
+        "Anim Pakal, Thousandth Moon": {
+          "drawn": 56,
+          "drawn_wins": 10,
+          "played": 16,
+          "played_wins": 6,
+          "t4_access": 37,
+          "t4_wins": 7
+        },
+        "Arabella, Abandoned Doll": {
+          "drawn": 53,
+          "drawn_wins": 17,
+          "played": 26,
+          "played_wins": 13,
+          "t4_access": 28,
+          "t4_wins": 7
+        },
+        "Arcane Signet": {
+          "drawn": 61,
+          "drawn_wins": 15,
+          "played": 53,
+          "played_wins": 14,
+          "t4_access": 40,
+          "t4_wins": 5
+        },
+        "Arena of Glory": {
+          "drawn": 61,
+          "drawn_wins": 16,
+          "played": 52,
+          "played_wins": 13,
+          "t4_access": 42,
+          "t4_wins": 9
+        },
+        "Arid Mesa": {
+          "drawn": 45,
+          "drawn_wins": 7,
+          "played": 0,
+          "played_wins": 0,
+          "t4_access": 34,
+          "t4_wins": 5
+        },
+        "Ashnod's Altar": {
+          "drawn": 47,
+          "drawn_wins": 10,
+          "played": 35,
+          "played_wins": 8,
+          "t4_access": 37,
+          "t4_wins": 6
+        },
+        "Aurelia, the Warleader": {
+          "drawn": 49,
+          "drawn_wins": 12,
+          "played": 7,
+          "played_wins": 6,
+          "t4_access": 39,
+          "t4_wins": 9
+        },
+        "Battlefield Forge": {
+          "drawn": 59,
+          "drawn_wins": 10,
+          "played": 56,
+          "played_wins": 10,
+          "t4_access": 45,
+          "t4_wins": 7
+        },
+        "Belladonna Took": {
+          "drawn": 41,
+          "drawn_wins": 10,
+          "played": 27,
+          "played_wins": 9,
+          "t4_access": 30,
+          "t4_wins": 10
+        },
+        "Blazemire Verge": {
+          "drawn": 61,
+          "drawn_wins": 13,
+          "played": 51,
+          "played_wins": 12,
+          "t4_access": 36,
+          "t4_wins": 4
+        },
+        "Bleachbone Verge": {
+          "drawn": 55,
+          "drawn_wins": 12,
+          "played": 53,
+          "played_wins": 12,
+          "t4_access": 33,
+          "t4_wins": 7
+        },
+        "Blood Crypt": {
+          "drawn": 43,
+          "drawn_wins": 7,
+          "played": 108,
+          "played_wins": 24,
+          "t4_access": 28,
+          "t4_wins": 3
+        },
+        "Bloodstained Mire": {
+          "drawn": 46,
+          "drawn_wins": 13,
+          "played": 0,
+          "played_wins": 0,
+          "t4_access": 35,
+          "t4_wins": 8
+        },
+        "Boros Charm": {
+          "drawn": 53,
+          "drawn_wins": 11,
+          "played": 15,
+          "played_wins": 6,
+          "t4_access": 36,
+          "t4_wins": 5
+        },
+        "Caesar, Legion's Emperor": {
+          "drawn": 60,
+          "drawn_wins": 6,
+          "played": 14,
+          "played_wins": 4,
+          "t4_access": 47,
+          "t4_wins": 4
+        },
+        "Caves of Koilos": {
+          "drawn": 58,
+          "drawn_wins": 8,
+          "played": 53,
+          "played_wins": 7,
+          "t4_access": 42,
+          "t4_wins": 5
+        },
+        "Charismatic Conqueror": {
+          "drawn": 53,
+          "drawn_wins": 11,
+          "played": 35,
+          "played_wins": 10,
+          "t4_access": 35,
+          "t4_wins": 8
+        },
+        "City of Brass": {
+          "drawn": 47,
+          "drawn_wins": 11,
+          "played": 45,
+          "played_wins": 11,
+          "t4_access": 32,
+          "t4_wins": 5
+        },
+        "Clever Concealment": {
+          "drawn": 55,
+          "drawn_wins": 15,
+          "played": 14,
+          "played_wins": 6,
+          "t4_access": 32,
+          "t4_wins": 5
+        },
+        "Command Tower": {
+          "drawn": 51,
+          "drawn_wins": 11,
+          "played": 44,
+          "played_wins": 10,
+          "t4_access": 34,
+          "t4_wins": 5
+        },
+        "Deflecting Swat": {
+          "drawn": 63,
+          "drawn_wins": 11,
+          "played": 24,
+          "played_wins": 5,
+          "t4_access": 40,
+          "t4_wins": 7
+        },
+        "Delney, Streetwise Lookout": {
+          "drawn": 43,
+          "drawn_wins": 8,
+          "played": 21,
+          "played_wins": 7,
+          "t4_access": 35,
+          "t4_wins": 4
+        },
+        "Despark": {
+          "drawn": 44,
+          "drawn_wins": 11,
+          "played": 0,
+          "played_wins": 0,
+          "t4_access": 24,
+          "t4_wins": 3
+        },
+        "Dire Tactics": {
+          "drawn": 42,
+          "drawn_wins": 10,
+          "played": 24,
+          "played_wins": 9,
+          "t4_access": 26,
+          "t4_wins": 7
+        },
+        "Dollmaker's Shop // Porcelain Gallery": {
+          "drawn": 47,
+          "drawn_wins": 15,
+          "played": 39,
+          "played_wins": 15,
+          "t4_access": 34,
+          "t4_wins": 9
+        },
+        "Dolmen Gate": {
+          "drawn": 44,
+          "drawn_wins": 11,
+          "played": 43,
+          "played_wins": 10,
+          "t4_access": 27,
+          "t4_wins": 2
+        },
+        "Eiganjo, Seat of the Empire": {
+          "drawn": 49,
+          "drawn_wins": 5,
+          "played": 40,
+          "played_wins": 5,
+          "t4_access": 35,
+          "t4_wins": 2
+        },
+        "Elas il-Kor, Sadistic Pilgrim": {
+          "drawn": 57,
+          "drawn_wins": 14,
+          "played": 38,
+          "played_wins": 13,
+          "t4_access": 39,
+          "t4_wins": 5
+        },
+        "Elspeth, Storm Slayer": {
+          "drawn": 49,
+          "drawn_wins": 17,
+          "played": 29,
+          "played_wins": 13,
+          "t4_access": 30,
+          "t4_wins": 7
+        },
+        "Endless Foot Assault": {
+          "drawn": 53,
+          "drawn_wins": 11,
+          "played": 36,
+          "played_wins": 11,
+          "t4_access": 32,
+          "t4_wins": 4
+        },
+        "Esper Sentinel": {
+          "drawn": 46,
+          "drawn_wins": 9,
+          "played": 39,
+          "played_wins": 9,
+          "t4_access": 27,
+          "t4_wins": 6
+        },
+        "Exotic Orchard": {
+          "drawn": 42,
+          "drawn_wins": 8,
+          "played": 37,
+          "played_wins": 8,
+          "t4_access": 31,
+          "t4_wins": 7
+        },
+        "Fell the Profane // Fell Mire": {
+          "drawn": 46,
+          "drawn_wins": 7,
+          "played": 40,
+          "played_wins": 7,
+          "t4_access": 33,
+          "t4_wins": 3
+        },
+        "Firebender Ascension": {
+          "drawn": 51,
+          "drawn_wins": 11,
+          "played": 46,
+          "played_wins": 11,
+          "t4_access": 35,
+          "t4_wins": 6
+        },
+        "Flawless Maneuver": {
+          "drawn": 43,
+          "drawn_wins": 10,
+          "played": 15,
+          "played_wins": 6,
+          "t4_access": 23,
+          "t4_wins": 5
+        },
+        "General Kreat, the Boltbringer": {
+          "drawn": 66,
+          "drawn_wins": 14,
+          "played": 31,
+          "played_wins": 10,
+          "t4_access": 44,
+          "t4_wins": 8
+        },
+        "Goblin Bombardment": {
+          "drawn": 55,
+          "drawn_wins": 17,
+          "played": 53,
+          "played_wins": 16,
+          "t4_access": 34,
+          "t4_wins": 5
+        },
+        "Godless Shrine": {
+          "drawn": 58,
+          "drawn_wins": 10,
+          "played": 69,
+          "played_wins": 13,
+          "t4_access": 36,
+          "t4_wins": 5
+        },
+        "Grand Crescendo": {
+          "drawn": 49,
+          "drawn_wins": 7,
+          "played": 18,
+          "played_wins": 6,
+          "t4_access": 28,
+          "t4_wins": 2
+        },
+        "Grim Hireling": {
+          "drawn": 46,
+          "drawn_wins": 12,
+          "played": 23,
+          "played_wins": 9,
+          "t4_access": 21,
+          "t4_wins": 2
+        },
+        "Hammers of Moradin": {
+          "drawn": 45,
+          "drawn_wins": 15,
+          "played": 29,
+          "played_wins": 14,
+          "t4_access": 27,
+          "t4_wins": 5
+        },
+        "Hero of Bladehold": {
+          "drawn": 45,
+          "drawn_wins": 9,
+          "played": 12,
+          "played_wins": 6,
+          "t4_access": 32,
+          "t4_wins": 4
+        },
+        "Isshin, Two Heavens as One": {
+          "drawn": 48,
+          "drawn_wins": 11,
+          "played": 39,
+          "played_wins": 10,
+          "t4_access": 25,
+          "t4_wins": 4
+        },
+        "Lightning Greaves": {
+          "drawn": 46,
+          "drawn_wins": 13,
+          "played": 43,
+          "played_wins": 12,
+          "t4_access": 28,
+          "t4_wins": 6
+        },
+        "Luxury Suite": {
+          "drawn": 53,
+          "drawn_wins": 10,
+          "played": 49,
+          "played_wins": 9,
+          "t4_access": 40,
+          "t4_wins": 4
+        },
+        "Malakir Rebirth // Malakir Mire": {
+          "drawn": 50,
+          "drawn_wins": 9,
+          "played": 28,
+          "played_wins": 5,
+          "t4_access": 34,
+          "t4_wins": 6
+        },
+        "Mana Confluence": {
+          "drawn": 62,
+          "drawn_wins": 10,
+          "played": 56,
+          "played_wins": 9,
+          "t4_access": 48,
+          "t4_wins": 5
+        },
+        "Mardu Siegebreaker": {
+          "drawn": 49,
+          "drawn_wins": 15,
+          "played": 20,
+          "played_wins": 10,
+          "t4_access": 33,
+          "t4_wins": 6
+        },
+        "Marsh Flats": {
+          "drawn": 48,
+          "drawn_wins": 8,
+          "played": 0,
+          "played_wins": 0,
+          "t4_access": 36,
+          "t4_wins": 7
+        },
+        "Martyr's Cause": {
+          "drawn": 52,
+          "drawn_wins": 10,
+          "played": 43,
+          "played_wins": 9,
+          "t4_access": 29,
+          "t4_wins": 3
+        },
+        "Mayhem Devil": {
+          "drawn": 45,
+          "drawn_wins": 7,
+          "played": 23,
+          "played_wins": 5,
+          "t4_access": 32,
+          "t4_wins": 3
+        },
+        "Minas Tirith": {
+          "drawn": 64,
+          "drawn_wins": 16,
+          "played": 57,
+          "played_wins": 13,
+          "t4_access": 42,
+          "t4_wins": 7
+        },
+        "Mondrak, Glory Dominus": {
+          "drawn": 41,
+          "drawn_wins": 10,
+          "played": 29,
+          "played_wins": 8,
+          "t4_access": 25,
+          "t4_wins": 4
+        },
+        "Mountain": {
+          "drawn": 105,
+          "drawn_wins": 22,
+          "played": 94,
+          "played_wins": 17,
+          "t4_access": 73,
+          "t4_wins": 12
+        },
+        "Myrel, Shield of Argive": {
+          "drawn": 42,
+          "drawn_wins": 8,
+          "played": 16,
+          "played_wins": 3,
+          "t4_access": 28,
+          "t4_wins": 3
+        },
+        "Ocelot Pride": {
+          "drawn": 55,
+          "drawn_wins": 16,
+          "played": 50,
+          "played_wins": 16,
+          "t4_access": 35,
+          "t4_wins": 6
+        },
+        "Path to Exile": {
+          "drawn": 57,
+          "drawn_wins": 13,
+          "played": 43,
+          "played_wins": 13,
+          "t4_access": 33,
+          "t4_wins": 4
+        },
+        "Phyrexian Altar": {
+          "drawn": 50,
+          "drawn_wins": 11,
+          "played": 43,
+          "played_wins": 11,
+          "t4_access": 33,
+          "t4_wins": 5
+        },
+        "Phyrexian Tower": {
+          "drawn": 52,
+          "drawn_wins": 10,
+          "played": 41,
+          "played_wins": 9,
+          "t4_access": 40,
+          "t4_wins": 6
+        },
+        "Pitiless Plunderer": {
+          "drawn": 60,
+          "drawn_wins": 19,
+          "played": 33,
+          "played_wins": 13,
+          "t4_access": 37,
+          "t4_wins": 7
+        },
+        "Plains": {
+          "drawn": 85,
+          "drawn_wins": 17,
+          "played": 78,
+          "played_wins": 15,
+          "t4_access": 60,
+          "t4_wins": 8
+        },
+        "Professional Face-Breaker": {
+          "drawn": 51,
+          "drawn_wins": 10,
+          "played": 31,
+          "played_wins": 8,
+          "t4_access": 32,
+          "t4_wins": 3
+        },
+        "Purphoros, God of the Forge": {
+          "drawn": 45,
+          "drawn_wins": 8,
+          "played": 22,
+          "played_wins": 6,
+          "t4_access": 35,
+          "t4_wins": 7
+        },
+        "Reconnaissance": {
+          "drawn": 46,
+          "drawn_wins": 7,
+          "played": 46,
+          "played_wins": 7,
+          "t4_access": 34,
+          "t4_wins": 4
+        },
+        "Redoubled Stormsinger": {
+          "drawn": 60,
+          "drawn_wins": 13,
+          "played": 43,
+          "played_wins": 11,
+          "t4_access": 38,
+          "t4_wins": 5
+        },
+        "Reflecting Pool": {
+          "drawn": 71,
+          "drawn_wins": 13,
+          "played": 54,
+          "played_wins": 8,
+          "t4_access": 46,
+          "t4_wins": 4
+        },
+        "Rising of the Day": {
+          "drawn": 48,
+          "drawn_wins": 9,
+          "played": 42,
+          "played_wins": 8,
+          "t4_access": 36,
+          "t4_wins": 6
+        },
+        "Sacred Foundry": {
+          "drawn": 49,
+          "drawn_wins": 13,
+          "played": 58,
+          "played_wins": 11,
+          "t4_access": 29,
+          "t4_wins": 4
+        },
+        "Savai Triome": {
+          "drawn": 52,
+          "drawn_wins": 11,
+          "played": 81,
+          "played_wins": 12,
+          "t4_access": 39,
+          "t4_wins": 5
+        },
+        "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+          "drawn": 48,
+          "drawn_wins": 12,
+          "played": 31,
+          "played_wins": 11,
+          "t4_access": 26,
+          "t4_wins": 5
+        },
+        "Shadowy Backstreet": {
+          "drawn": 49,
+          "drawn_wins": 16,
+          "played": 48,
+          "played_wins": 16,
+          "t4_access": 32,
+          "t4_wins": 9
+        },
+        "Shizo, Death's Storehouse": {
+          "drawn": 41,
+          "drawn_wins": 5,
+          "played": 31,
+          "played_wins": 4,
+          "t4_access": 24,
+          "t4_wins": 4
+        },
+        "Skullclamp": {
+          "drawn": 53,
+          "drawn_wins": 8,
+          "played": 51,
+          "played_wins": 7,
+          "t4_access": 37,
+          "t4_wins": 5
+        },
+        "Sokenzan, Crucible of Defiance": {
+          "drawn": 57,
+          "drawn_wins": 16,
+          "played": 48,
+          "played_wins": 12,
+          "t4_access": 42,
+          "t4_wins": 8
+        },
+        "Sol Ring": {
+          "drawn": 55,
+          "drawn_wins": 13,
+          "played": 53,
+          "played_wins": 13,
+          "t4_access": 39,
+          "t4_wins": 7
+        },
+        "Spectator Seating": {
+          "drawn": 58,
+          "drawn_wins": 15,
+          "played": 54,
+          "played_wins": 15,
+          "t4_access": 39,
+          "t4_wins": 8
+        },
+        "Stadium Headliner": {
+          "drawn": 44,
+          "drawn_wins": 10,
+          "played": 40,
+          "played_wins": 9,
+          "t4_access": 28,
+          "t4_wins": 4
+        },
+        "Sunbillow Verge": {
+          "drawn": 55,
+          "drawn_wins": 14,
+          "played": 52,
+          "played_wins": 14,
+          "t4_access": 40,
+          "t4_wins": 8
+        },
+        "Swamp": {
+          "drawn": 126,
+          "drawn_wins": 22,
+          "played": 111,
+          "played_wins": 18,
+          "t4_access": 89,
+          "t4_wins": 12
+        },
+        "Swords to Plowshares": {
+          "drawn": 45,
+          "drawn_wins": 11,
+          "played": 34,
+          "played_wins": 11,
+          "t4_access": 34,
+          "t4_wins": 6
+        },
+        "Talisman of Conviction": {
+          "drawn": 38,
+          "drawn_wins": 8,
+          "played": 33,
+          "played_wins": 8,
+          "t4_access": 28,
+          "t4_wins": 6
+        },
+        "Talisman of Hierarchy": {
+          "drawn": 55,
+          "drawn_wins": 10,
+          "played": 51,
+          "played_wins": 10,
+          "t4_access": 40,
+          "t4_wins": 6
+        },
+        "Teferi's Protection": {
+          "drawn": 54,
+          "drawn_wins": 10,
+          "played": 6,
+          "played_wins": 3,
+          "t4_access": 37,
+          "t4_wins": 5
+        },
+        "Untimely Malfunction": {
+          "drawn": 62,
+          "drawn_wins": 15,
+          "played": 23,
+          "played_wins": 9,
+          "t4_access": 36,
+          "t4_wins": 3
+        },
+        "Vault of Champions": {
+          "drawn": 53,
+          "drawn_wins": 13,
+          "played": 49,
+          "played_wins": 13,
+          "t4_access": 38,
+          "t4_wins": 7
+        },
+        "Viscera Seer": {
+          "drawn": 55,
+          "drawn_wins": 11,
+          "played": 52,
+          "played_wins": 11,
+          "t4_access": 38,
+          "t4_wins": 7
+        },
+        "Voice of Victory": {
+          "drawn": 56,
+          "drawn_wins": 8,
+          "played": 48,
+          "played_wins": 8,
+          "t4_access": 42,
+          "t4_wins": 2
+        },
+        "Warleader's Call": {
+          "drawn": 59,
+          "drawn_wins": 15,
+          "played": 52,
+          "played_wins": 15,
+          "t4_access": 42,
+          "t4_wins": 9
+        },
+        "Warren Soultrader": {
+          "drawn": 51,
+          "drawn_wins": 9,
+          "played": 36,
+          "played_wins": 7,
+          "t4_access": 36,
+          "t4_wins": 3
+        },
+        "Windcrag Siege": {
+          "drawn": 45,
+          "drawn_wins": 9,
+          "played": 35,
+          "played_wins": 7,
+          "t4_access": 28,
+          "t4_wins": 3
+        },
+        "Yawgmoth, Thran Physician": {
+          "drawn": 43,
+          "drawn_wins": 13,
+          "played": 23,
+          "played_wins": 10,
+          "t4_access": 22,
+          "t4_wins": 5
+        }
+      },
+      "stats": {
+        "mana_spent": 25218,
+        "combat_damage": 16957,
+        "used_wipe": 109,
+        "loss_wipe": 342,
+        "loss_Ashnod's Altar": 63,
+        "loss_Ajani transform": 13,
+        "loss_Ajani": 44,
+        "used_remove": 686,
+        "loss_removal": 651,
+        "loss_combat": 971,
+        "loss_state_based_action": 17,
+        "used_protect": 42,
+        "loss_Mondrak": 2,
+        "loss_Ainok Strike Leader": 5,
+        "loss_enemy_wipe": 348,
+        "loss_own_wipe": 40,
+        "loss_end_step": 386,
+        "loss_fight": 189,
+        "loss_Yawgmoth": 21,
+        "loss_Mardu Siegebreaker": 18,
+        "loss_Martyr's Cause": 61,
+        "loss_Warren Soultrader": 37,
+        "used_counter": 193,
+        "loss_Sephiroth": 23,
+        "loss_minus_toughness": 17,
+        "loss_legend_rule": 37,
+        "loss_Phyrexian Altar": 91,
+        "loss_Elspeth": 12,
+        "loss_Phyrexian Tower": 9,
+        "loss_Eiganjo channel": 4,
+        "loss_Viscera Seer": 37,
+        "loss_Goblin Bombardment": 58,
+        "loss_Stadium Headliner": 40,
+        "loss_Caesar, Legion's Emperor": 10,
+        "protection": 1,
+        "loss_myriad_end_combat": 58,
+        "loss_Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": 5
+      },
+      "outcomes": {
+        "win": 47,
+        "loss": 250,
+        "timeout": 1,
+        "limit": 2
+      }
+    }
+  }
+}
