@@ -36,7 +36,7 @@ Der Deckwechsel folgt [DECK_SWITCH.md](DECK_SWITCH.md). Ausschliesslich in diese
 
 ## Arbeiten und Prüfen
 
-Für jeden Entwicklungsschritt zuerst Nutzen, einfachste ausreichende Umsetzung und Nebenwirkungen auf andere Karten/Decktypen prüfen. Konkreten Änderungsplan präsentieren; nach Okay umsetzen und gezielt prüfen. Keine unnötigen Genehmigungs- oder Dokumentationsprozesse innerhalb eines genehmigten Schritts.
+Nutzen, einfachste ausreichende Umsetzung und Nebenwirkungen auf andere Decks prüfen. Wesentliche Änderungen ausserhalb des beauftragten Umfangs vorlegen. Innerhalb eines genehmigten Auftrags ohne zusätzliche Freigaben implementieren und prüfen.
 
 Prüffragen vor Gegneränderungen:
 1. Welche Fähigkeiten und Entscheidungen betrifft die Abstraktion?
@@ -49,13 +49,15 @@ Zuerst wenige nachvollziehbare Situationen, dann Partien. Grüne Tests und plaus
 
 Vergleiche halten Engine, Gegnerprofile, Tischzusammensetzungen, Sitzverteilung und Seeds konstant, ausser der ausdrücklich untersuchten Veränderung. Zufallsprozesse möglichst so trennen, dass zusätzliche Aktionen nicht unnötig fremde Zufallsfolgen verschieben. Keine Modelländerung innerhalb eines Laufs.
 
-## Messung und aktueller Auftrag
+## Messung
 
 Maximal 300 Partien pro Variante. Tatsächliche Siege zählen; Remis, Rundenlimits/unvollständige Partien und technische Abbrüche getrennt ausweisen. Keine Verlustgewichtung. Under-pressure ausschliesslich anhand der im Entscheidungszeitpunkt verfügbaren Informationen.
 
 Berichte gemäss [REPORTING.md](REPORTING.md): vollständige gemeinsame Kartenliste zuerst, Stichproben und Drawn-/Played-/T4-Winrates samt Rangsumme, Tutorzugriff separat, fehlende Werte leer. Bedingte Winrates sind keine kausalen Karteneffekte. Inkompatible Versionen nicht zusammenrechnen. Kartenhistorie und begründete OUT-Einträge bewahren.
 
-Im aktuellen Auftrag keine Deckoptimierung oder Kartenwechsel. Ausschliesslich projects/aragorn/deck.txt verwenden; Commander, Maindeck und Testboard getrennt halten. Adeline und Flare vor Decktests prüfen. Aragorn-Tests enden bei dessen Ausscheiden als Niederlage; Gegnerkalibrierungen spielen den gesamten Pod bis zu einem Ergebnis oder einem separat ausgewiesenen Limit zu Ende. Etablierte Aragorn-Gegnergewichte zunächst beibehalten.
+Deck, Bracket, Budget und Optimierung werden im jeweiligen Auftrag festgelegt.
+Das Ausscheiden des Testdecks zählt als Niederlage, sofern dessen Testdesign
+so endet. Gegnerkalibrierungen spielen den ganzen Pod zu Ende.
 
 ## Swap-Tests und Kontingent
 
