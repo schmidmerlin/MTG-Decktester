@@ -58,3 +58,11 @@ For each assigned milestone record the exercised game path, command, result,
 remaining gaps and next action. Continue within the authorised scope until
 its completion criteria are met. Report a genuine blocker with the error and
 attempted recovery. Respect requests to withhold intermediate updates.
+
+## Test ownership
+
+The development chat owns test design, implementation and execution
+within the assigned scope. Create missing focused tests, run them,
+diagnose failures and repeat after fixes. Follow
+[POOL_WORKFLOW.md](POOL_WORKFLOW.md) for registration and preflight.
+Routine verification requires no separate user approval.
