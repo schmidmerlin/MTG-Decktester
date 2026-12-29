@@ -20,3 +20,7 @@ current assignment and its scope.
 - Develop and run the necessary focused tests autonomously within the
   assigned scope. Fix failures and rerun before registering evidence.
   No separate approval is needed for routine verification.
+
+- After implementing a card and passing its relevant game-path tests,
+  register and approve it autonomously within the assigned scope.
+  Confirm the pool preflight before authorised simulations.
