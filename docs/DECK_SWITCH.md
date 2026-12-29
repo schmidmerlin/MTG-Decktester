@@ -13,7 +13,6 @@ The Aragorn runner is not a universal adapter. Use the explicit adapter
 contract in [the shell](../templates/deck_project/README.md). Do not inherit
 Aragorn priorities silently. Variant selection follows [SWAP_TESTS.md](SWAP_TESTS.md).
 
-Beim Deckwechsel die relevanten Karten und Spielsituationen bestimmen.
-Erweitere gemeinsame Regeln gezielt, wenn die bestehende Abstraktion deren
-Wirkung verzerrt. Vollständige Gegnerdecks oder eine allgemeine
-Magic-Regelengine sind keine Standardvoraussetzung.
+For the current Zurgo assignment, leave the shared engine and opponent
+profiles unchanged. Implement new cards in the deck project and test them
+in play. Refine the Zurgo pilot after observing missed opportunities.
