@@ -1,0 +1,14 @@
+{
+  "commander": {"name":"Zurgo Stormrender","kind":"unit","cost":3,"mana":"RWB","power":3,"tough":3},
+  "cards": [
+    {"name":"Plains","kind":"land","cost":0,"color":"W","count":12},
+    {"name":"Mountain","kind":"land","cost":0,"color":"R","count":12},
+    {"name":"Swamp","kind":"land","cost":0,"color":"B","count":12},
+    {"name":"Savannah Lions","kind":"unit","cost":1,"mana":"W","power":2,"tough":1,"count":11},
+    {"name":"Raging Goblin","kind":"unit","cost":1,"mana":"R","power":1,"tough":1,"traits":["haste"],"count":10},
+    {"name":"Walking Corpse","kind":"unit","cost":2,"mana":"1B","power":2,"tough":2,"count":11},
+    {"name":"Scathe Zombies","kind":"unit","cost":3,"mana":"2B","power":2,"tough":2,"count":10},
+    {"name":"Hill Giant","kind":"unit","cost":4,"mana":"3R","power":3,"tough":3,"count":11},
+    {"name":"Serra Angel","kind":"unit","cost":5,"mana":"3WW","power":4,"tough":4,"traits":["flying","vigilance"],"count":10}
+  ]
+}

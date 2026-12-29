@@ -1,0 +1,3408 @@
+{
+  "seed": 717,
+  "profiles": [
+    "pilot",
+    "board",
+    "control",
+    "board"
+  ],
+  "winner": 0,
+  "reason": "combat",
+  "round": 12,
+  "first_elimination": 7,
+  "stats": {
+    "mana_spent": 82,
+    "combat_damage": 126,
+    "used_remove": 2,
+    "loss_removal": 2,
+    "loss_combat": 22,
+    "loss_mobilize_end_step": 2
+  },
+  "bracket": "B4",
+  "seat": 0,
+  "outcome": "win",
+  "fixture": "playable_fixture.json",
+  "events": [
+    {
+      "round": 0,
+      "active": 0,
+      "event": "pressure",
+      "profile": "build",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Swamp#12",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Serra Angel#8",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Raging Goblin#3",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Swamp#10",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Hill Giant#2",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Serra Angel#7",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Walking Corpse#1",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 1,
+      "active": 0,
+      "event": "access",
+      "card": "Raging Goblin#4",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 1,
+      "active": 0,
+      "event": "land",
+      "card": "Swamp#12",
+      "step": "main"
+    },
+    {
+      "round": 1,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 1,
+      "step": "main"
+    },
+    {
+      "round": 1,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 1,
+      "step": "main"
+    },
+    {
+      "round": 1,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 1,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "access",
+      "card": "Plains#10",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "land",
+      "card": "Swamp#10",
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 2,
+      "colors": [
+        "B",
+        "B"
+      ],
+      "reason": "cast:Walking Corpse#1",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "cast",
+      "card": "Walking Corpse#1",
+      "cost": 2,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "resolution",
+      "card": "Walking Corpse#1",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 1,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "black"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "permanent",
+      "card": "Walking Corpse#1",
+      "id": 1,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 2,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 2,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "flying"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 2,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 2,
+      "reason": "ramp",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 2,
+      "event": "develop",
+      "player": 2,
+      "id": 3,
+      "kind": "mana_rock",
+      "power": 0,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 2,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "access",
+      "card": "Serra Angel#4",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "land",
+      "card": "Plains#10",
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          1,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "damage",
+      "source": 1,
+      "player": 1,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 3,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 4,
+      "kind": "unit",
+      "power": 2,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          2,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "damage",
+      "source": 2,
+      "player": 2,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 4,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 1,
+      "reason": "remove",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "answer",
+      "player": 2,
+      "kind": "remove",
+      "reason": "develop",
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "opponent_spell",
+      "player": 2,
+      "name": "Pongify",
+      "kind": "remove",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "loss",
+      "id": 2,
+      "owner": 1,
+      "actor": 2,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "removal",
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "develop",
+      "player": 1,
+      "id": 5,
+      "kind": "unit",
+      "power": 3,
+      "traits": [],
+      "commander": false,
+      "token": true,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 1,
+      "reason": "routine",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 3,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "access",
+      "card": "Mountain#1",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "land",
+      "card": "Mountain#1",
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 3,
+      "colors": [
+        "R",
+        "W",
+        "B"
+      ],
+      "reason": "cast:Zurgo Stormrender#1",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "cast",
+      "card": "Zurgo Stormrender#1",
+      "cost": 3,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "resolution",
+      "card": "Zurgo Stormrender#1",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 6,
+      "kind": "unit",
+      "power": 3,
+      "traits": [
+        "black",
+        "red",
+        "white"
+      ],
+      "commander": true,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "permanent",
+      "card": "Zurgo Stormrender#1",
+      "id": 6,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          1,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "damage",
+      "source": 1,
+      "player": 2,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 4,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 7,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "flying"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          5,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "damage",
+      "source": 5,
+      "player": 0,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "damage",
+      "source": 4,
+      "player": 2,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 5,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 4,
+      "reason": "commander",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "develop",
+      "player": 2,
+      "id": 8,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "vigilance",
+        "white",
+        "blue",
+        "black"
+      ],
+      "commander": true,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 1,
+      "reason": "routine",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 4,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "access",
+      "card": "Savannah Lions#6",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 4,
+      "colors": [
+        "R",
+        "B",
+        "B",
+        "W"
+      ],
+      "reason": "cast:Hill Giant#2",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "cast",
+      "card": "Hill Giant#2",
+      "cost": 4,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "resolution",
+      "card": "Hill Giant#2",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 9,
+      "kind": "unit",
+      "power": 3,
+      "traits": [
+        "red"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "permanent",
+      "card": "Hill Giant#2",
+      "id": 9,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 10,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "red"
+      ],
+      "commander": false,
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "mobilize",
+      "token": 10,
+      "defender": 1,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [
+        [
+          10,
+          7
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "damage",
+      "source": 6,
+      "player": 1,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "damage",
+      "source": 1,
+      "player": 1,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "loss",
+      "id": 10,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "zurgo_trigger",
+      "mode": "draw",
+      "token": 10,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "access",
+      "card": "Plains#9",
+      "source": "Zurgo Stormrender",
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 5,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "damage",
+      "source": 7,
+      "player": 0,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "damage",
+      "source": 5,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "damage",
+      "source": 4,
+      "player": 3,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 6,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 2,
+      "reason": "unit",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "develop",
+      "player": 2,
+      "id": 11,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "flying"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 1,
+      "reason": "routine",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "attack",
+      "player": 2,
+      "assignments": [
+        [
+          8,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "blocks",
+      "player": 2,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "damage",
+      "source": 8,
+      "player": 1,
+      "amount": 2,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 5,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "access",
+      "card": "Plains#1",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "land",
+      "card": "Plains#9",
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 5,
+      "colors": [
+        "W",
+        "W",
+        "B",
+        "B",
+        "R"
+      ],
+      "reason": "cast:Serra Angel#8",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "cast",
+      "card": "Serra Angel#8",
+      "cost": 5,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "resolution",
+      "card": "Serra Angel#8",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 12,
+      "kind": "unit",
+      "power": 4,
+      "traits": [
+        "flying",
+        "vigilance",
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "permanent",
+      "card": "Serra Angel#8",
+      "id": 12,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          6,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 13,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "red"
+      ],
+      "commander": false,
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "mobilize",
+      "token": 13,
+      "defender": 1,
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "damage",
+      "source": 6,
+      "player": 1,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "damage",
+      "source": 9,
+      "player": 1,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "damage",
+      "source": 1,
+      "player": 1,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "damage",
+      "source": 13,
+      "player": 1,
+      "amount": 1,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "loss",
+      "id": 13,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "sacrifice",
+      "cause": "mobilize_end_step",
+      "token": true,
+      "step": "end"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "zurgo_trigger",
+      "mode": "drain",
+      "token": 13,
+      "step": "end"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 6,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 6,
+      "reason": "Aurelia",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 14,
+      "kind": "unit",
+      "power": 3,
+      "traits": [
+        "flying",
+        "haste",
+        "vigilance",
+        "red",
+        "white"
+      ],
+      "commander": true,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          14,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "aurelia_trigger",
+      "player": 1,
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 14,
+      "player": 2,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 7,
+      "player": 3,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 5,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 4,
+      "player": 3,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          14,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 14,
+      "player": 2,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 7,
+      "player": 3,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 5,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 4,
+      "player": 3,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 7,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "combo_readiness",
+      "player": 2,
+      "chance": 0.1,
+      "ready": false,
+      "age": 0,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 2,
+      "reason": "unit",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "develop",
+      "player": 2,
+      "id": 15,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "flying"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 3,
+      "reason": "engine",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "develop",
+      "player": 2,
+      "id": 16,
+      "kind": "engine",
+      "power": 0,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "attack",
+      "player": 2,
+      "assignments": [
+        [
+          8,
+          3
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "blocks",
+      "player": 2,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "damage",
+      "source": 8,
+      "player": 3,
+      "amount": 2,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "damage",
+      "source": 11,
+      "player": 3,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 6,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 2,
+      "reason": "unit",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 3,
+      "event": "develop",
+      "player": 3,
+      "id": 17,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "flying"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "access",
+      "card": "Swamp#1",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "land",
+      "card": "Plains#1",
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 5,
+      "colors": [
+        "W",
+        "W",
+        "B",
+        "B",
+        "R"
+      ],
+      "reason": "cast:Serra Angel#7",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "cast",
+      "card": "Serra Angel#7",
+      "cost": 5,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "resolution",
+      "card": "Serra Angel#7",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 18,
+      "kind": "unit",
+      "power": 4,
+      "traits": [
+        "flying",
+        "vigilance",
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "permanent",
+      "card": "Serra Angel#7",
+      "id": 18,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "W"
+      ],
+      "reason": "cast:Savannah Lions#6",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "cast",
+      "card": "Savannah Lions#6",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "resolution",
+      "card": "Savannah Lions#6",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 19,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "permanent",
+      "card": "Savannah Lions#6",
+      "id": 19,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          12,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 20,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "red"
+      ],
+      "commander": false,
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "mobilize",
+      "token": 20,
+      "defender": 3,
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [
+        [
+          20,
+          17
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "damage",
+      "source": 12,
+      "player": 2,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "damage",
+      "source": 6,
+      "player": 3,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "damage",
+      "source": 9,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "damage",
+      "source": 1,
+      "player": 3,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "loss",
+      "id": 20,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "zurgo_trigger",
+      "mode": "draw",
+      "token": 20,
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "access",
+      "card": "Savannah Lions#5",
+      "source": "Zurgo Stormrender",
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 7,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 21,
+      "kind": "unit",
+      "power": 2,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          14,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "aurelia_trigger",
+      "player": 1,
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "damage",
+      "source": 14,
+      "player": 2,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "damage",
+      "source": 5,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "damage",
+      "source": 4,
+      "player": 3,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          14,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [
+        [
+          14,
+          17
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "damage",
+      "source": 5,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "loss",
+      "id": 17,
+      "owner": 3,
+      "actor": 1,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "eliminated",
+      "player": 3,
+      "cause": "life",
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 8,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 2,
+      "event": "combo_readiness",
+      "player": 2,
+      "chance": 0.2,
+      "ready": false,
+      "age": 1,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 1,
+      "reason": "routine",
+      "left": 7,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "access",
+      "card": "Savannah Lions#2",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "land",
+      "card": "Swamp#1",
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 5,
+      "colors": [
+        "W",
+        "W",
+        "B",
+        "B",
+        "R"
+      ],
+      "reason": "cast:Serra Angel#4",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "cast",
+      "card": "Serra Angel#4",
+      "cost": 5,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "resolution",
+      "card": "Serra Angel#4",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 22,
+      "kind": "unit",
+      "power": 4,
+      "traits": [
+        "flying",
+        "vigilance",
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "permanent",
+      "card": "Serra Angel#4",
+      "id": 22,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "W"
+      ],
+      "reason": "cast:Savannah Lions#5",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "cast",
+      "card": "Savannah Lions#5",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "resolution",
+      "card": "Savannah Lions#5",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 23,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "permanent",
+      "card": "Savannah Lions#5",
+      "id": 23,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          12,
+          2
+        ],
+        [
+          18,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "damage",
+      "source": 12,
+      "player": 2,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "damage",
+      "source": 18,
+      "player": 2,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 8,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 8,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 24,
+      "kind": "unit",
+      "power": 2,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          14,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 8,
+      "active": 1,
+      "event": "aurelia_trigger",
+      "player": 1,
+      "step": "combat"
+    },
+    {
+      "round": 8,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 8,
+      "active": 1,
+      "event": "damage",
+      "source": 14,
+      "player": 2,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 8,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          14,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 8,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 8,
+      "active": 1,
+      "event": "damage",
+      "source": 14,
+      "player": 2,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 8,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 9,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 2,
+      "event": "combo_readiness",
+      "player": 2,
+      "chance": 0.30000000000000004,
+      "ready": false,
+      "age": 2,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 1,
+      "reason": "routine",
+      "left": 8,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "access",
+      "card": "Savannah Lions#7",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "W"
+      ],
+      "reason": "cast:Savannah Lions#7",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "cast",
+      "card": "Savannah Lions#7",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "resolution",
+      "card": "Savannah Lions#7",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 25,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "permanent",
+      "card": "Savannah Lions#7",
+      "id": 25,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "W"
+      ],
+      "reason": "cast:Savannah Lions#2",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "cast",
+      "card": "Savannah Lions#2",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "resolution",
+      "card": "Savannah Lions#2",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 26,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "permanent",
+      "card": "Savannah Lions#2",
+      "id": 26,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "R"
+      ],
+      "reason": "cast:Raging Goblin#4",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "cast",
+      "card": "Raging Goblin#4",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "resolution",
+      "card": "Raging Goblin#4",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 27,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "haste",
+        "red"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "permanent",
+      "card": "Raging Goblin#4",
+      "id": 27,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          12,
+          2
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          22,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [
+        [
+          12,
+          11
+        ],
+        [
+          12,
+          15
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "damage",
+      "source": 18,
+      "player": 2,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "damage",
+      "source": 22,
+      "player": 2,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "loss",
+      "id": 12,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "loss",
+      "id": 11,
+      "owner": 2,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "loss",
+      "id": 15,
+      "owner": 2,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "eliminated",
+      "player": 2,
+      "cause": "life",
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 8,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 28,
+      "kind": "unit",
+      "power": 2,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "access",
+      "card": "Savannah Lions#10",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "W"
+      ],
+      "reason": "cast:Savannah Lions#10",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "cast",
+      "card": "Savannah Lions#10",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "resolution",
+      "card": "Savannah Lions#10",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 29,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "permanent",
+      "card": "Savannah Lions#10",
+      "id": 29,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "R"
+      ],
+      "reason": "cast:Raging Goblin#3",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "cast",
+      "card": "Raging Goblin#3",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "resolution",
+      "card": "Raging Goblin#3",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 30,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "haste",
+        "red"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "permanent",
+      "card": "Raging Goblin#3",
+      "id": 30,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          18,
+          1
+        ],
+        [
+          22,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "damage",
+      "source": 18,
+      "player": 1,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "damage",
+      "source": 22,
+      "player": 1,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 10,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 8,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "remove",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 1,
+      "event": "answer",
+      "player": 1,
+      "kind": "remove",
+      "reason": "develop",
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 1,
+      "event": "opponent_spell",
+      "player": 1,
+      "name": "Fateful Absence",
+      "kind": "remove",
+      "cost": 2,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 1,
+      "event": "response_window",
+      "reason": "removal",
+      "targets": [
+        6
+      ],
+      "affordable": {
+        "protect": 0,
+        "counter": 0
+      },
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 1,
+      "event": "loss",
+      "id": 6,
+      "owner": 0,
+      "actor": 1,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "removal",
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 31,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "flying"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 11,
+      "active": 0,
+      "event": "access",
+      "card": "Raging Goblin#2",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 11,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 5,
+      "colors": [
+        "R",
+        "W",
+        "B",
+        "B",
+        "W"
+      ],
+      "reason": "cast:Zurgo Stormrender#1",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 11,
+      "active": 0,
+      "event": "cast",
+      "card": "Zurgo Stormrender#1",
+      "cost": 5,
+      "step": "main"
+    },
+    {
+      "round": 11,
+      "active": 0,
+      "event": "resolution",
+      "card": "Zurgo Stormrender#1",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 11,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 6,
+      "kind": "unit",
+      "power": 3,
+      "traits": [
+        "black",
+        "red",
+        "white"
+      ],
+      "commander": true,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 11,
+      "active": 0,
+      "event": "permanent",
+      "card": "Zurgo Stormrender#1",
+      "id": 6,
+      "step": "main"
+    },
+    {
+      "round": 11,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          18,
+          1
+        ],
+        [
+          22,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 11,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 11,
+      "active": 0,
+      "event": "damage",
+      "source": 18,
+      "player": 1,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 11,
+      "active": 0,
+      "event": "damage",
+      "source": 22,
+      "player": 1,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 11,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 8,
+      "step": "main"
+    },
+    {
+      "round": 11,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 11,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 33,
+      "kind": "unit",
+      "power": 2,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "access",
+      "card": "Swamp#2",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "land",
+      "card": "Swamp#2",
+      "step": "main"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "R"
+      ],
+      "reason": "cast:Raging Goblin#2",
+      "left": 7,
+      "step": "main"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "cast",
+      "card": "Raging Goblin#2",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "resolution",
+      "card": "Raging Goblin#2",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 34,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "haste",
+        "red"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "permanent",
+      "card": "Raging Goblin#2",
+      "id": 34,
+      "step": "main"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          6,
+          1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          22,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          29,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 35,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "red"
+      ],
+      "commander": false,
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "mobilize",
+      "token": 35,
+      "defender": 1,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [
+        [
+          6,
+          14
+        ],
+        [
+          18,
+          7
+        ],
+        [
+          18,
+          31
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          28
+        ],
+        [
+          26,
+          33
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "damage",
+      "source": 22,
+      "player": 1,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "damage",
+      "source": 29,
+      "player": 1,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "damage",
+      "source": 35,
+      "player": 1,
+      "amount": 1,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 1,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 9,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 18,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 19,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 23,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 25,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 26,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 6,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 4,
+      "owner": 1,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 5,
+      "owner": 1,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 7,
+      "owner": 1,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 21,
+      "owner": 1,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 24,
+      "owner": 1,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 28,
+      "owner": 1,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 31,
+      "owner": 1,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 33,
+      "owner": 1,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "eliminated",
+      "player": 1,
+      "cause": "life",
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "win",
+      "player": 0,
+      "route": "combat",
+      "step": "combat"
+    },
+    {
+      "round": 12,
+      "active": 0,
+      "event": "loss",
+      "id": 35,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "sacrifice",
+      "cause": "mobilize_end_step",
+      "token": true,
+      "step": "end"
+    }
+  ],
+  "card_evaluation_ready": false
+}

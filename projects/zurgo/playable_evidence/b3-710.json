@@ -1,0 +1,6736 @@
+{
+  "seed": 710,
+  "profiles": [
+    "pilot",
+    "voltron",
+    "aggro",
+    "aggro"
+  ],
+  "winner": 0,
+  "reason": "combat",
+  "round": 10,
+  "first_elimination": 7,
+  "stats": {
+    "mana_spent": 111,
+    "combat_damage": 130,
+    "loss_combat": 19,
+    "used_remove": 2,
+    "loss_removal": 2,
+    "loss_mobilize_end_step": 1
+  },
+  "bracket": "B3",
+  "seat": 0,
+  "outcome": "win",
+  "fixture": "playable_fixture.json",
+  "events": [
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Scathe Zombies#9",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Savannah Lions#7",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Mountain#2",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Swamp#3",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Serra Angel#8",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Walking Corpse#6",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 0,
+      "active": 0,
+      "event": "access",
+      "card": "Walking Corpse#10",
+      "source": "opening",
+      "step": "setup"
+    },
+    {
+      "round": 1,
+      "active": 0,
+      "event": "access",
+      "card": "Plains#4",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 1,
+      "active": 0,
+      "event": "land",
+      "card": "Mountain#2",
+      "step": "main"
+    },
+    {
+      "round": 1,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 0,
+      "stock": 8,
+      "life": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "board": [],
+      "step": "main"
+    },
+    {
+      "round": 1,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "land",
+      "left": 7,
+      "step": "main"
+    },
+    {
+      "round": 1,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 0,
+      "stock": 8,
+      "life": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "board": [],
+      "step": "main"
+    },
+    {
+      "round": 1,
+      "active": 2,
+      "event": "resource",
+      "player": 2,
+      "spent": 1,
+      "reason": "land",
+      "left": 7,
+      "step": "main"
+    },
+    {
+      "round": 1,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 0,
+      "stock": 8,
+      "life": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "board": [],
+      "step": "main"
+    },
+    {
+      "round": 1,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "land",
+      "left": 7,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "access",
+      "card": "Plains#1",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "land",
+      "card": "Swamp#3",
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 2,
+      "colors": [
+        "B",
+        "R"
+      ],
+      "reason": "cast:Walking Corpse#6",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "cast",
+      "card": "Walking Corpse#6",
+      "cost": 2,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "resolution",
+      "card": "Walking Corpse#6",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 1,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "black"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 0,
+      "event": "permanent",
+      "card": "Walking Corpse#6",
+      "id": 1,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 1,
+      "stock": 8,
+      "life": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "land",
+      "left": 7,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "unit",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 2,
+      "kind": "unit",
+      "power": 3,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 1,
+      "stock": 8,
+      "life": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 2,
+      "event": "resource",
+      "player": 2,
+      "spent": 1,
+      "reason": "land",
+      "left": 7,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 2,
+      "reason": "unit",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 2,
+      "event": "resource",
+      "player": 2,
+      "spent": 1,
+      "reason": "unit",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 2,
+      "event": "develop",
+      "player": 2,
+      "id": 3,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "haste"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 2,
+      "event": "attack",
+      "player": 2,
+      "assignments": [
+        [
+          3,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 2,
+      "active": 2,
+      "event": "blocks",
+      "player": 2,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 2,
+      "active": 2,
+      "event": "damage",
+      "source": 3,
+      "player": 3,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 2,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 1,
+      "stock": 8,
+      "life": [
+        40,
+        40,
+        40,
+        38
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 3,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "land",
+      "left": 7,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 2,
+      "reason": "unit",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "unit",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 3,
+      "event": "develop",
+      "player": 3,
+      "id": 4,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "haste"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 2,
+      "active": 3,
+      "event": "attack",
+      "player": 3,
+      "assignments": [
+        [
+          4,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 2,
+      "active": 3,
+      "event": "blocks",
+      "player": 3,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 2,
+      "active": 3,
+      "event": "damage",
+      "source": 4,
+      "player": 2,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "access",
+      "card": "Savannah Lions#8",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "land",
+      "card": "Plains#4",
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 3,
+      "colors": [
+        "R",
+        "W",
+        "B"
+      ],
+      "reason": "cast:Zurgo Stormrender#1",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "cast",
+      "card": "Zurgo Stormrender#1",
+      "cost": 3,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "resolution",
+      "card": "Zurgo Stormrender#1",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 5,
+      "kind": "unit",
+      "power": 3,
+      "traits": [
+        "black",
+        "red",
+        "white"
+      ],
+      "commander": true,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "permanent",
+      "card": "Zurgo Stormrender#1",
+      "id": 5,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          1,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 3,
+      "active": 0,
+      "event": "damage",
+      "source": 1,
+      "player": 2,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 2,
+      "stock": 7,
+      "life": [
+        40,
+        40,
+        36,
+        38
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 3,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 4,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "land",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "unit",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 6,
+      "kind": "unit",
+      "power": 3,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          2,
+          0
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 3,
+      "active": 1,
+      "event": "damage",
+      "source": 2,
+      "player": 0,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 2,
+      "stock": 7,
+      "life": [
+        37,
+        40,
+        36,
+        38
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 3,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 4,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "resource",
+      "player": 2,
+      "spent": 1,
+      "reason": "land",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 2,
+      "reason": "unit",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "resource",
+      "player": 2,
+      "spent": 1,
+      "reason": "unit",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "develop",
+      "player": 2,
+      "id": 7,
+      "kind": "unit",
+      "power": 2,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "attack",
+      "player": 2,
+      "assignments": [
+        [
+          3,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "blocks",
+      "player": 2,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 3,
+      "active": 2,
+      "event": "damage",
+      "source": 3,
+      "player": 3,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 3,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 2,
+      "stock": 7,
+      "life": [
+        37,
+        40,
+        36,
+        36
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 3,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 7,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 4,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "land",
+      "left": 6,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 2,
+      "reason": "unit",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "unit",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 3,
+      "event": "develop",
+      "player": 3,
+      "id": 8,
+      "kind": "unit",
+      "power": 2,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 1,
+      "reason": "tokens",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "tokens",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 3,
+      "active": 3,
+      "event": "develop",
+      "player": 3,
+      "id": 9,
+      "kind": "unit",
+      "power": 1,
+      "traits": [],
+      "commander": false,
+      "token": true,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "access",
+      "card": "Hill Giant#11",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "land",
+      "card": "Plains#1",
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 4,
+      "colors": [
+        "R",
+        "B",
+        "W",
+        "W"
+      ],
+      "reason": "cast:Hill Giant#11",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "cast",
+      "card": "Hill Giant#11",
+      "cost": 4,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "resolution",
+      "card": "Hill Giant#11",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 10,
+      "kind": "unit",
+      "power": 3,
+      "traits": [
+        "red"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "permanent",
+      "card": "Hill Giant#11",
+      "id": 10,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          5,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 11,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "red"
+      ],
+      "commander": false,
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "mobilize",
+      "token": 11,
+      "defender": 2,
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [
+        [
+          11,
+          7
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "damage",
+      "source": 5,
+      "player": 2,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "loss",
+      "id": 11,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "zurgo_trigger",
+      "mode": "draw",
+      "token": 11,
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 0,
+      "event": "access",
+      "card": "Mountain#9",
+      "source": "Zurgo Stormrender",
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 3,
+      "stock": 6,
+      "life": [
+        37,
+        40,
+        33,
+        36
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": true,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 3,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 7,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 4,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 8,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 9,
+          "owner": 3,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "land",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 4,
+      "reason": "commander",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 12,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "trample"
+      ],
+      "commander": true,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "damage",
+      "source": 2,
+      "player": 2,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 4,
+      "active": 1,
+      "event": "damage",
+      "source": 6,
+      "player": 2,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 3,
+      "stock": 6,
+      "life": [
+        37,
+        40,
+        27,
+        36
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": true,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 12,
+          "owner": 1,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "trample",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 3,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 7,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 4,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 8,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 9,
+          "owner": 3,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "resource",
+      "player": 2,
+      "spent": 1,
+      "reason": "land",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 4,
+      "reason": "commander",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "develop",
+      "player": 2,
+      "id": 13,
+      "kind": "unit",
+      "power": 5,
+      "traits": [
+        "jetmir"
+      ],
+      "commander": true,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "named_commander",
+      "player": 2,
+      "name": "Jetmir, Nexus of Revels",
+      "cost": 4,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "attack",
+      "player": 2,
+      "assignments": [
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "blocks",
+      "player": 2,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "damage",
+      "source": 3,
+      "player": 1,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 4,
+      "active": 2,
+      "event": "damage",
+      "source": 7,
+      "player": 1,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 4,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 3,
+      "stock": 5,
+      "life": [
+        37,
+        34,
+        27,
+        36
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": true,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 12,
+          "owner": 1,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "trample",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 3,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 7,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 13,
+          "owner": 2,
+          "kind": "unit",
+          "power": 5,
+          "tough": 4,
+          "traits": [
+            "jetmir",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 4,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 8,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 9,
+          "owner": 3,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "land",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 4,
+      "reason": "commander",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 3,
+      "event": "develop",
+      "player": 3,
+      "id": 14,
+      "kind": "unit",
+      "power": 5,
+      "traits": [
+        "jetmir"
+      ],
+      "commander": true,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 3,
+      "event": "named_commander",
+      "player": 3,
+      "name": "Jetmir, Nexus of Revels",
+      "cost": 4,
+      "step": "main"
+    },
+    {
+      "round": 4,
+      "active": 3,
+      "event": "attack",
+      "player": 3,
+      "assignments": [
+        [
+          4,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 3,
+      "event": "blocks",
+      "player": 3,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 4,
+      "active": 3,
+      "event": "damage",
+      "source": 4,
+      "player": 1,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 4,
+      "active": 3,
+      "event": "damage",
+      "source": 8,
+      "player": 1,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 4,
+      "active": 3,
+      "event": "damage",
+      "source": 9,
+      "player": 1,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "access",
+      "card": "Raging Goblin#2",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "land",
+      "card": "Mountain#9",
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 5,
+      "colors": [
+        "W",
+        "W",
+        "R",
+        "B",
+        "R"
+      ],
+      "reason": "cast:Serra Angel#8",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "cast",
+      "card": "Serra Angel#8",
+      "cost": 5,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "resolution",
+      "card": "Serra Angel#8",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 15,
+      "kind": "unit",
+      "power": 4,
+      "traits": [
+        "flying",
+        "vigilance",
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "permanent",
+      "card": "Serra Angel#8",
+      "id": 15,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          5,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 16,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "red"
+      ],
+      "commander": false,
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "mobilize",
+      "token": 16,
+      "defender": 1,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [
+        [
+          16,
+          12
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "damage",
+      "source": 5,
+      "player": 1,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "damage",
+      "source": 10,
+      "player": 1,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "damage",
+      "source": 1,
+      "player": 1,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "loss",
+      "id": 16,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "zurgo_trigger",
+      "mode": "draw",
+      "token": 16,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 0,
+      "event": "access",
+      "card": "Serra Angel#4",
+      "source": "Zurgo Stormrender",
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 4,
+      "stock": 6,
+      "life": [
+        37,
+        18,
+        27,
+        36
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": true,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 15,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 12,
+          "owner": 1,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "trample",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 3,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 7,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 13,
+          "owner": 2,
+          "kind": "unit",
+          "power": 5,
+          "tough": 4,
+          "traits": [
+            "jetmir",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 4,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 8,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 9,
+          "owner": 3,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 14,
+          "owner": 3,
+          "kind": "unit",
+          "power": 5,
+          "tough": 4,
+          "traits": [
+            "jetmir",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "land",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "unit",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 17,
+      "kind": "unit",
+      "power": 3,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "unit",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 18,
+      "kind": "unit",
+      "power": 3,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 4,
+      "stock": 6,
+      "life": [
+        37,
+        18,
+        27,
+        36
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": true,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 15,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 12,
+          "owner": 1,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "trample",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 17,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 18,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 3,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 7,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 13,
+          "owner": 2,
+          "kind": "unit",
+          "power": 5,
+          "tough": 4,
+          "traits": [
+            "jetmir",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 4,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 8,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 9,
+          "owner": 3,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 14,
+          "owner": 3,
+          "kind": "unit",
+          "power": 5,
+          "tough": 4,
+          "traits": [
+            "jetmir",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "resource",
+      "player": 2,
+      "spent": 1,
+      "reason": "land",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 2,
+      "reason": "unit",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "resource",
+      "player": 2,
+      "spent": 1,
+      "reason": "unit",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "develop",
+      "player": 2,
+      "id": 19,
+      "kind": "unit",
+      "power": 2,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 2,
+      "reason": "unit",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "resource",
+      "player": 2,
+      "spent": 1,
+      "reason": "unit",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 2,
+      "event": "develop",
+      "player": 2,
+      "id": 20,
+      "kind": "unit",
+      "power": 2,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 4,
+      "stock": 5,
+      "life": [
+        37,
+        18,
+        27,
+        36
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": true,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 15,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 12,
+          "owner": 1,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "trample",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 17,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 18,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 3,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 7,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 13,
+          "owner": 2,
+          "kind": "unit",
+          "power": 5,
+          "tough": 4,
+          "traits": [
+            "jetmir",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 19,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 20,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 4,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "haste",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 8,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 9,
+          "owner": 3,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 14,
+          "owner": 3,
+          "kind": "unit",
+          "power": 5,
+          "tough": 4,
+          "traits": [
+            "jetmir",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "land",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 2,
+      "reason": "unit",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "unit",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "develop",
+      "player": 3,
+      "id": 21,
+      "kind": "unit",
+      "power": 2,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 2,
+      "reason": "unit",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "unit",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "develop",
+      "player": 3,
+      "id": 22,
+      "kind": "unit",
+      "power": 2,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "attack",
+      "player": 3,
+      "assignments": [
+        [
+          14,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "blocks",
+      "player": 3,
+      "blocks": [
+        [
+          14,
+          13
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          19
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "damage",
+      "source": 14,
+      "player": 2,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "damage",
+      "source": 4,
+      "player": 2,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "damage",
+      "source": 8,
+      "player": 2,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "damage",
+      "source": 9,
+      "player": 2,
+      "amount": 1,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "loss",
+      "id": 3,
+      "owner": 2,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "loss",
+      "id": 7,
+      "owner": 2,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "loss",
+      "id": 13,
+      "owner": 2,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "loss",
+      "id": 19,
+      "owner": 2,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "loss",
+      "id": 4,
+      "owner": 3,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "loss",
+      "id": 8,
+      "owner": 3,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "loss",
+      "id": 9,
+      "owner": 3,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 5,
+      "active": 3,
+      "event": "loss",
+      "id": 14,
+      "owner": 3,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "access",
+      "card": "Serra Angel#10",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 5,
+      "colors": [
+        "W",
+        "W",
+        "R",
+        "B",
+        "R"
+      ],
+      "reason": "cast:Serra Angel#4",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "cast",
+      "card": "Serra Angel#4",
+      "cost": 5,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "resolution",
+      "card": "Serra Angel#4",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 23,
+      "kind": "unit",
+      "power": 4,
+      "traits": [
+        "flying",
+        "vigilance",
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "permanent",
+      "card": "Serra Angel#4",
+      "id": 23,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          15,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 24,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "red"
+      ],
+      "commander": false,
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "mobilize",
+      "token": 24,
+      "defender": 2,
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [
+        [
+          24,
+          20
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "damage",
+      "source": 15,
+      "player": 1,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "damage",
+      "source": 5,
+      "player": 2,
+      "amount": 3,
+      "commander": true,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "damage",
+      "source": 10,
+      "player": 2,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "loss",
+      "id": 24,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "zurgo_trigger",
+      "mode": "draw",
+      "token": 24,
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 0,
+      "event": "access",
+      "card": "Savannah Lions#11",
+      "source": "Zurgo Stormrender",
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 5,
+      "stock": 4,
+      "life": [
+        37,
+        14,
+        13,
+        36
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": true,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 15,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 23,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 12,
+          "owner": 1,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "trample",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 17,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 18,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 20,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 21,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 22,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "land",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "unit",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 25,
+      "kind": "unit",
+      "power": 3,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "unit",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 26,
+      "kind": "unit",
+      "power": 3,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "unit",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "unit",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "develop",
+      "player": 1,
+      "id": 27,
+      "kind": "unit",
+      "power": 3,
+      "traits": [],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          18,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 2,
+      "player": 2,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 6,
+      "player": 2,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 17,
+      "player": 2,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 1,
+      "event": "damage",
+      "source": 18,
+      "player": 2,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "start",
+      "player": 2,
+      "mana": 5,
+      "stock": 4,
+      "life": [
+        37,
+        14,
+        1,
+        36
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": true,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 15,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 23,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 12,
+          "owner": 1,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "trample",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 17,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 18,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 25,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 26,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 27,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 20,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 21,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 22,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "resource",
+      "player": 2,
+      "spent": 1,
+      "reason": "land",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "mana",
+      "player": 2,
+      "cost": 6,
+      "reason": "commander",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "develop",
+      "player": 2,
+      "id": 13,
+      "kind": "unit",
+      "power": 5,
+      "traits": [
+        "jetmir"
+      ],
+      "commander": true,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 2,
+      "event": "named_commander",
+      "player": 2,
+      "name": "Jetmir, Nexus of Revels",
+      "cost": 6,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 5,
+      "stock": 3,
+      "life": [
+        37,
+        14,
+        1,
+        36
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": true,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 15,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 23,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 12,
+          "owner": 1,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "trample",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 17,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 18,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 25,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 26,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 27,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 20,
+          "owner": 2,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 13,
+          "owner": 2,
+          "kind": "unit",
+          "power": 5,
+          "tough": 4,
+          "traits": [
+            "jetmir",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 21,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 22,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "land",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 6,
+      "reason": "commander",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 3,
+      "event": "develop",
+      "player": 3,
+      "id": 14,
+      "kind": "unit",
+      "power": 5,
+      "traits": [
+        "jetmir"
+      ],
+      "commander": true,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 6,
+      "active": 3,
+      "event": "named_commander",
+      "player": 3,
+      "name": "Jetmir, Nexus of Revels",
+      "cost": 6,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "access",
+      "card": "Raging Goblin#3",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 5,
+      "colors": [
+        "W",
+        "W",
+        "R",
+        "B",
+        "R"
+      ],
+      "reason": "cast:Serra Angel#10",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "cast",
+      "card": "Serra Angel#10",
+      "cost": 5,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "resolution",
+      "card": "Serra Angel#10",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 30,
+      "kind": "unit",
+      "power": 4,
+      "traits": [
+        "flying",
+        "vigilance",
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "permanent",
+      "card": "Serra Angel#10",
+      "id": 30,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          15,
+          2
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "damage",
+      "source": 15,
+      "player": 2,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 0,
+      "event": "eliminated",
+      "player": 2,
+      "cause": "life",
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "start",
+      "player": 1,
+      "mana": 6,
+      "stock": 1,
+      "life": [
+        37,
+        14,
+        -3,
+        36
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 15,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 23,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 30,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 12,
+          "owner": 1,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "trample",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 17,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 18,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 25,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 26,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 27,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 21,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 22,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 14,
+          "owner": 3,
+          "kind": "unit",
+          "power": 5,
+          "tough": 4,
+          "traits": [
+            "jetmir",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "resource",
+      "player": 1,
+      "spent": 1,
+      "reason": "land",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "mana",
+      "player": 1,
+      "cost": 2,
+      "reason": "remove",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "answer",
+      "player": 1,
+      "kind": "remove",
+      "reason": "develop",
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "opponent_spell",
+      "player": 1,
+      "name": "Fateful Absence",
+      "kind": "remove",
+      "cost": 2,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "loss",
+      "id": 14,
+      "owner": 3,
+      "actor": 1,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "removal",
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "attack",
+      "player": 1,
+      "assignments": [
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          18,
+          3
+        ],
+        [
+          25,
+          3
+        ],
+        [
+          26,
+          3
+        ],
+        [
+          27,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "blocks",
+      "player": 1,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "damage",
+      "source": 2,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "damage",
+      "source": 6,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "damage",
+      "source": 17,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "damage",
+      "source": 18,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "damage",
+      "source": 25,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "damage",
+      "source": 26,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 1,
+      "event": "damage",
+      "source": 27,
+      "player": 3,
+      "amount": 3,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 6,
+      "stock": 3,
+      "life": [
+        37,
+        14,
+        -3,
+        15
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 15,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 23,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 30,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 2,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 6,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 12,
+          "owner": 1,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "trample",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 17,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 18,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 25,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 26,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 27,
+          "owner": 1,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "white"
+          ],
+          "tapped": true,
+          "commander": false
+        },
+        {
+          "id": 21,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 22,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "land",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 2,
+      "reason": "unit",
+      "left": 5,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "unit",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "develop",
+      "player": 3,
+      "id": 31,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "flying"
+      ],
+      "commander": false,
+      "token": true,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 1,
+      "reason": "tokens",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "tokens",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "develop",
+      "player": 3,
+      "id": 32,
+      "kind": "unit",
+      "power": 1,
+      "traits": [],
+      "commander": false,
+      "token": true,
+      "step": "main"
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "attack",
+      "player": 3,
+      "assignments": [
+        [
+          21,
+          1
+        ],
+        [
+          22,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "blocks",
+      "player": 3,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "damage",
+      "source": 21,
+      "player": 1,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 7,
+      "active": 3,
+      "event": "damage",
+      "source": 22,
+      "player": 1,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "access",
+      "card": "Walking Corpse#4",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 3,
+      "colors": [
+        "B",
+        "R",
+        "W"
+      ],
+      "reason": "cast:Scathe Zombies#9",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "cast",
+      "card": "Scathe Zombies#9",
+      "cost": 3,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "resolution",
+      "card": "Scathe Zombies#9",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 33,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "black"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "permanent",
+      "card": "Scathe Zombies#9",
+      "id": 33,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "W"
+      ],
+      "reason": "cast:Savannah Lions#8",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "cast",
+      "card": "Savannah Lions#8",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "resolution",
+      "card": "Savannah Lions#8",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 34,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "permanent",
+      "card": "Savannah Lions#8",
+      "id": 34,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "R"
+      ],
+      "reason": "cast:Raging Goblin#3",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "cast",
+      "card": "Raging Goblin#3",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "resolution",
+      "card": "Raging Goblin#3",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 35,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "haste",
+        "red"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "permanent",
+      "card": "Raging Goblin#3",
+      "id": 35,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          15,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          30,
+          1
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "damage",
+      "source": 15,
+      "player": 1,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "damage",
+      "source": 23,
+      "player": 1,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "damage",
+      "source": 30,
+      "player": 1,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 8,
+      "active": 0,
+      "event": "eliminated",
+      "player": 1,
+      "cause": "life",
+      "step": "combat"
+    },
+    {
+      "round": 8,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 7,
+      "stock": 1,
+      "life": [
+        37,
+        -2,
+        -3,
+        15
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 15,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 23,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 30,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 33,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 34,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 35,
+          "owner": 0,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "haste",
+            "red"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 21,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 22,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 31,
+          "owner": 3,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "flying",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 32,
+          "owner": 3,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "land",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 3,
+      "event": "board_buff_access",
+      "player": 3,
+      "turn": 8,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 8,
+      "reason": "commander",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 3,
+      "event": "develop",
+      "player": 3,
+      "id": 14,
+      "kind": "unit",
+      "power": 5,
+      "traits": [
+        "jetmir"
+      ],
+      "commander": true,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 8,
+      "active": 3,
+      "event": "named_commander",
+      "player": 3,
+      "name": "Jetmir, Nexus of Revels",
+      "cost": 8,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "access",
+      "card": "Savannah Lions#1",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 2,
+      "colors": [
+        "B",
+        "R"
+      ],
+      "reason": "cast:Walking Corpse#4",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "cast",
+      "card": "Walking Corpse#4",
+      "cost": 2,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "resolution",
+      "card": "Walking Corpse#4",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 37,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "black"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "permanent",
+      "card": "Walking Corpse#4",
+      "id": 37,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "W"
+      ],
+      "reason": "cast:Savannah Lions#7",
+      "left": 2,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "cast",
+      "card": "Savannah Lions#7",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "resolution",
+      "card": "Savannah Lions#7",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 38,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "permanent",
+      "card": "Savannah Lions#7",
+      "id": 38,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "W"
+      ],
+      "reason": "cast:Savannah Lions#11",
+      "left": 1,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "cast",
+      "card": "Savannah Lions#11",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "resolution",
+      "card": "Savannah Lions#11",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 39,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "permanent",
+      "card": "Savannah Lions#11",
+      "id": 39,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "R"
+      ],
+      "reason": "cast:Raging Goblin#2",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "cast",
+      "card": "Raging Goblin#2",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "resolution",
+      "card": "Raging Goblin#2",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 40,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "haste",
+        "red"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "permanent",
+      "card": "Raging Goblin#2",
+      "id": 40,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          15,
+          3
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          30,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [],
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "damage",
+      "source": 15,
+      "player": 3,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "damage",
+      "source": 23,
+      "player": 3,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 9,
+      "active": 0,
+      "event": "damage",
+      "source": 30,
+      "player": 3,
+      "amount": 4,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "start",
+      "player": 3,
+      "mana": 8,
+      "stock": 1,
+      "life": [
+        37,
+        -2,
+        -3,
+        3
+      ],
+      "board": [
+        {
+          "id": 1,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 5,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "black",
+            "red",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        },
+        {
+          "id": 10,
+          "owner": 0,
+          "kind": "unit",
+          "power": 3,
+          "tough": 3,
+          "traits": [
+            "red"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 15,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 23,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 30,
+          "owner": 0,
+          "kind": "unit",
+          "power": 4,
+          "tough": 4,
+          "traits": [
+            "flying",
+            "vigilance",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 33,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 34,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 35,
+          "owner": 0,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "haste",
+            "red"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 37,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "black"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 38,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 39,
+          "owner": 0,
+          "kind": "unit",
+          "power": 2,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 40,
+          "owner": 0,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "haste",
+            "red"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 21,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 22,
+          "owner": 3,
+          "kind": "unit",
+          "power": 2,
+          "tough": 2,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 31,
+          "owner": 3,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "flying",
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 32,
+          "owner": 3,
+          "kind": "unit",
+          "power": 1,
+          "tough": 1,
+          "traits": [
+            "white"
+          ],
+          "tapped": false,
+          "commander": false
+        },
+        {
+          "id": 14,
+          "owner": 3,
+          "kind": "unit",
+          "power": 5,
+          "tough": 4,
+          "traits": [
+            "jetmir",
+            "white"
+          ],
+          "tapped": false,
+          "commander": true
+        }
+      ],
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "mana",
+      "player": 3,
+      "cost": 5,
+      "reason": "board_buff",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "resource",
+      "player": 3,
+      "spent": 1,
+      "reason": "board_buff",
+      "left": 0,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "board_buff_cast",
+      "player": 3,
+      "turn": 9,
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "board_buff_resolved",
+      "player": 3,
+      "targets": [
+        21,
+        22,
+        31,
+        32,
+        14
+      ],
+      "step": "main"
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "attack",
+      "player": 3,
+      "assignments": [
+        [
+          21,
+          0
+        ],
+        [
+          22,
+          0
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "blocks",
+      "player": 3,
+      "blocks": [
+        [
+          21,
+          15
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "damage",
+      "source": 21,
+      "player": 0,
+      "amount": 1,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "damage",
+      "source": 22,
+      "player": 0,
+      "amount": 1,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "loss",
+      "id": 15,
+      "owner": 0,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "loss",
+      "id": 23,
+      "owner": 0,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "loss",
+      "id": 21,
+      "owner": 3,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 9,
+      "active": 3,
+      "event": "loss",
+      "id": 22,
+      "owner": 3,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "access",
+      "card": "Swamp#4",
+      "source": "turn",
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "land",
+      "card": "Swamp#4",
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 2,
+      "colors": [
+        "B",
+        "R"
+      ],
+      "reason": "cast:Walking Corpse#10",
+      "left": 4,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "cast",
+      "card": "Walking Corpse#10",
+      "cost": 2,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "resolution",
+      "card": "Walking Corpse#10",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 41,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "black"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "permanent",
+      "card": "Walking Corpse#10",
+      "id": 41,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "mana",
+      "player": 0,
+      "cost": 1,
+      "colors": [
+        "W"
+      ],
+      "reason": "cast:Savannah Lions#1",
+      "left": 3,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "cast",
+      "card": "Savannah Lions#1",
+      "cost": 1,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "resolution",
+      "card": "Savannah Lions#1",
+      "success": true,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 42,
+      "kind": "unit",
+      "power": 2,
+      "traits": [
+        "white"
+      ],
+      "commander": false,
+      "token": false,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "permanent",
+      "card": "Savannah Lions#1",
+      "id": 42,
+      "step": "main"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "attack",
+      "player": 0,
+      "assignments": [
+        [
+          5,
+          3
+        ],
+        [
+          30,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          33,
+          3
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "develop",
+      "player": 0,
+      "id": 43,
+      "kind": "unit",
+      "power": 1,
+      "traits": [
+        "red"
+      ],
+      "commander": false,
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "mobilize",
+      "token": 43,
+      "defender": 3,
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "mana",
+      "player": 3,
+      "cost": 1,
+      "reason": "remove",
+      "left": 2,
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "answer",
+      "player": 3,
+      "kind": "remove",
+      "reason": "combat",
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "opponent_spell",
+      "player": 3,
+      "name": "Path to Exile",
+      "kind": "remove",
+      "cost": 1,
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "response_window",
+      "reason": "removal",
+      "targets": [
+        5
+      ],
+      "affordable": {
+        "protect": 0,
+        "counter": 0
+      },
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "loss",
+      "id": 5,
+      "owner": 0,
+      "actor": 3,
+      "kind": "unit",
+      "mode": "exile",
+      "cause": "removal",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "blocks",
+      "player": 0,
+      "blocks": [
+        [
+          30,
+          31
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          1,
+          32
+        ]
+      ],
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "damage",
+      "source": 33,
+      "player": 3,
+      "amount": 2,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "damage",
+      "source": 43,
+      "player": 3,
+      "amount": 1,
+      "commander": false,
+      "step": 1
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "loss",
+      "id": 1,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "loss",
+      "id": 10,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": false,
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "loss",
+      "id": 31,
+      "owner": 3,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "loss",
+      "id": 32,
+      "owner": 3,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "destroy",
+      "cause": "combat",
+      "token": true,
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "eliminated",
+      "player": 3,
+      "cause": "life",
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "win",
+      "player": 0,
+      "route": "combat",
+      "step": "combat"
+    },
+    {
+      "round": 10,
+      "active": 0,
+      "event": "loss",
+      "id": 43,
+      "owner": 0,
+      "actor": 0,
+      "kind": "unit",
+      "mode": "sacrifice",
+      "cause": "mobilize_end_step",
+      "token": true,
+      "step": "end"
+    }
+  ],
+  "card_evaluation_ready": false
+}
