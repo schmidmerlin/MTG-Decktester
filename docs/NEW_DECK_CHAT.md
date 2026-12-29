@@ -42,24 +42,22 @@ Kastral has historical results but no integrated pilot in this repository.
    deck.txt and card_registry.csv. Check size, identity, duplicates, card
    faces and current card text. Keep the submitted list unchanged unless
    explicitly authorised.
-3. **Map the integration.** Trace the existing game loop and adapter
-   interfaces. Identify reusable rules and concrete gaps for this deck.
-   Implement a playable adapter using the existing engine. A new standalone
-   tactical component is useful only when the game loop calls it and resolves
-   its actions. Do not switch to Forge or another engine without an explicit
-   user instruction.
-4. **Implement rules and pilot decisions.** Reuse shared card rules first.
-   Add missing costs, timing, legal targets, triggers, effects and state
-   changes. Put deck-specific mulligans, sequencing, tutors, combat and
-   resource priorities in the deck policy. Replan after relevant state
-   changes. Document corrections in the deck folder and add positive and
-   negative tests. Register executable checks only after implementation.
-5. **Validate integration.** Run focused rule tests and adapter tests that
-   exercise the actual game path. Verify all selected cards are supported,
-   including interactions important to the deck. Adapt preflight and runner
-   for the selected deck without silently falling back to Aragorn. Fix
-   failures and repeat. Metadata and isolated unit tests alone do not establish
-   playable integration.
+3. **Trace and connect a small game path.** Trace the Aragorn adapter to
+   the existing game loop and identify the integration points. Immediately
+   connect a narrow, deterministic scenario for the new deck through its
+   adapter. Exercise real state changes such as mana payment and casting.
+   Test the path before building further standalone components. Do not
+   switch to Forge or another engine without an explicit user instruction.
+4. **Extend the same path incrementally.** Add missing shared mechanics and
+   deck-specific priorities as each scenario requires them. Connect each new
+   component to the game loop and test its effects there. Keep reusable rules
+   in the engine and deck decisions in projects/<deck>. Replan after relevant
+   state changes. Record corrections and positive and negative tests.
+5. **Complete and verify the integration.** Check the actual adapter against
+   the entire selected deck and both requested profiles. Register executable
+   card checks and verify preflight rejects unsupported behaviour. Run
+   focused integration and shared regression tests. Do not silently fall back
+   to Aragorn or skip cards. A passing isolated test is insufficient.
 6. **Run diagnostics, then the authorised validation.** Use small games to
    inspect decisions and outcomes, then a longer validation when requested.
    If the assignment specifies ten games, a longer check and N300 per bracket,
@@ -80,7 +78,12 @@ passing isolated test or a promise is not completion. When reporting progress,
 state what now works, the command and result, what remains, and the next action.
 Mark an intermediate step as intermediate. If a genuine blocker prevents
 progress, report the specific error, attempted recovery and remaining work.
-Do not claim completion while integration, coverage or reporting is missing.
+For each implementation step, record the game path exercised, command and
+result, and the next action. Continue to that action within the authorised
+scope. Avoid accumulating helpers that the driver never calls. Report a
+blocker only when it prevents further work after a reasonable recovery
+attempt. Do not claim completion while integration, coverage or reporting
+is missing.
 Respect any instruction to withhold intermediate updates.
 
 Report changes to shared behaviour and their effects on existing decks to the
