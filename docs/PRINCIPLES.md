@@ -24,6 +24,12 @@ B3 und B4 unterscheiden sich durch Ressourcen, Zugriff, Geschwindigkeit, Strateg
 
 Die Testdeckperspektive ist keine Anweisung zur gegnerischen Angriffszielwahl. Die bisherige Vorgabe bleibt bestehen: Gegner dürfen nicht pauschal ausschliesslich Aragorn angreifen. Vollständige realistische Tischpolitik ist ebenso wenig ein Selbstzweck. Änderungen der Zielpolitik separat begründen und besprechen.
 
+Für neue Decks gilt dieselbe Grenze. Bestimme die notwendige Logik aus
+den Fähigkeiten und Entscheidungen des Testdecks. Eine allgemeine
+Regelengine ist keine Freigabevoraussetzung. Prüfe abstrakte Gegner und
+vereinfachte Zeit- oder Zonenmodelle anhand konkreter Verzerrungen.
+Wesentliche ungeklärte Wirkungen verhindern die Bewertung.
+
 ## Karten, Decks und Struktur
 
 Wiederverwendbare Kartenbedingungen und Effekte möglichst im allgemeinen Teil implementieren. Beim Deckwechsel sollen eher Spielprioritäten angepasst werden, nicht dieselben Kartenregeln erneut entstehen. Deckprofile dürfen Regeln nicht überschreiben.
