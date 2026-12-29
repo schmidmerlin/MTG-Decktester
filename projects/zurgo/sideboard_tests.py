@@ -30,14 +30,14 @@ class SideboardTests(unittest.TestCase):
 
     def test_unverified_cards_cannot_run(self):
         with self.assertRaisesRegex(ValueError, 'Unverified'):
-            require_ready(['Abrade'])
+            require_ready(['Pyroblast'])
         with self.assertRaisesRegex(ValueError, 'Unverified'):
             make_variant(123)
 
     def test_audit_does_not_claim_game_path_validation(self):
         rows = audit()
         self.assertEqual(len(rows), 62)
-        self.assertTrue(all(r['status'] == 'needs_game_path_validation' for r in rows))
+        self.assertTrue(any(r['status'] == 'needs_game_path_validation' for r in rows))
 
 
 if __name__ == '__main__':

@@ -1,0 +1,934 @@
+"""Zurgo sideboard extensions to the existing Python Lab pilot.
+
+Only the sideboard adapter imports this module. Statistical use requires the
+separate pool gate and executable evidence for every selected card.
+"""
+from itertools import product
+from contextlib import contextmanager
+import re
+
+from .full_adapter import FullPilot, FullB3, FullB4, b3, b4, run_table
+from .integration_spells import SPELLS, REMOVAL, RESPONSES
+from .sideboard_preflight import load_pool, require_ready
+
+BOARD_SPELLS = {
+    'Abrade', 'Dark Ritual', 'Demonic Tutor', 'Enlightened Tutor',
+    'Gamble', 'Vampiric Tutor', 'Helping Hand', 'Vindicate', 'Vandalblast',
+    "Jeska's Will", "Dawn's Truce", 'Flare of Fortitude', 'Redirect Lightning',
+}
+TARGETED = {'Abrade', 'Vindicate', 'Vandalblast'}
+# Extend the same spell dispatch used by the base pilot.
+SPELLS.update(BOARD_SPELLS)
+REMOVAL.update(TARGETED)
+RESPONSES.update({"Dawn's Truce", 'Flare of Fortitude', 'Redirect Lightning'})
+
+
+class SideboardRules:
+    def prepare_sideboard(self, data, names):
+        super().prepare_full(data, names)
+        for k, record in self.cards.items():
+            if record['name'] in BOARD_SPELLS:
+                record['kind'] = 'spell'
+        self.board_mana = {}
+        self.board_used = set()
+
+    def allow_main_cast(self, name):
+        if name == 'Enlightened Tutor' or name == 'Vampiric Tutor':
+            return bool(self.tutor_candidates(name)) and (
+                not self.hand or self.players[0].mana >= 3)
+        if name == 'Dark Ritual':
+            return any(self.cards[k]['name'] not in BOARD_SPELLS and
+                       self.mana_plan(self.card_cost(self.cards[k]['name'])) is None
+                       for k in self.hand if self.cards[k]['kind'] != 'land')
+        if name == 'Helping Hand':
+            return bool(self.reanimation_candidates())
+        return super().allow_main_cast(name)
+
+    def legal(self, x, mode, actor):
+        if actor != 0 and self.owner(x) == 0 and getattr(self, 'board_hexproof', False):
+            return False
+        return super().legal(x, mode, actor)
+
+    def life_locked(self):
+        return getattr(self, 'board_life_lock', False) or super().life_locked()
+
+    def damage_prevented(self, seat):
+        protected = getattr(self, 'ring_protected_until', None)
+        return (seat == 0 and protected is not None and
+                self.players[0].turns < protected) or super().damage_prevented(seat)
+
+    def try_protection(self, targets, mode):
+        valuable = [x for x in targets if self.owner(x) == 0 and self.value(x) >= 3]
+        if mode == 'destroy':
+            for source in self.permanents_named('Solphim, Mayhem Dominus'):
+                if source in targets and 'indestructible' not in source.traits:
+                    self.protect_solphim(source)
+        if valuable and mode in ('destroy', 'exile'):
+            for k in list(self.hand):
+                n = self.cards[k]['name']
+                if n == 'Flare of Fortitude':
+                    white = [u for u in self.units(0) if not u.token and 'white' in u.traits]
+                    choice = 'free' if white and min(map(self.value, white)) <= 5 else None
+                    if self.cast_action(k, mode=choice):
+                        return True
+                if n == "Dawn's Truce":
+                    if self.cast_action(k, mode='gift' if mode == 'destroy' else None):
+                        return True
+        return super().try_protection(targets, mode)
+
+    def noncombat_amount(self, source, seat, amount):
+        if source is None or amount <= 0 or seat == 0:
+            return amount
+        colors = set(getattr(source, 'traits', ())) | set(
+            self.carddata.get(self.name(source), {}).get('colors', ()))
+        red = bool(colors & {'red', 'R'})
+        if red:
+            power = max((u.power for u in self.permanents_named('Ojer Axonil, Deepest Might')),
+                        default=0)
+            amount = max(amount, power)
+        return amount * (2 ** len(self.permanents_named('Solphim, Mayhem Dominus')))
+
+    def hit_all(self, amount, *, damage=False, source=None):
+        if not damage or source is None:
+            return super().hit_all(amount, damage=damage, source=source)
+        for i in self.live():
+            if i != 0 and not self.damage_prevented(i):
+                dealt = self.noncombat_amount(source, i, amount)
+                self.record_red_damage(source, dealt)
+                self.change_life(i, -dealt)
+        self.note('zurgo_effect', amount=amount, damage=True, source=self.name(source))
+
+    def ping(self, source):
+        opponents = [i for i in self.live() if i != 0]
+        if opponents:
+            i = min(opponents, key=lambda j: self.players[j].life)
+            dealt = self.noncombat_amount(source, i, 1)
+            self.record_red_damage(source, dealt)
+            self.change_life(i, -dealt)
+            self.note('zurgo_ping', source=self.name(source), target=i)
+
+    def record_red_damage(self, source, amount):
+        colors = set(getattr(source, 'traits', ())) | set(
+            self.carddata.get(self.name(source), {}).get('colors', ()))
+        if colors & {'red', 'R'}:
+            self.red_noncombat = getattr(self, 'red_noncombat', 0) + amount
+
+    def prevent_unit_damage(self, target, source):
+        return (self.owner(target) == 0 and target.uid in self.attacking
+                and self.has_card('Iroas, God of Victory')) or super().prevent_unit_damage(target, source)
+
+    def own_turn(self):
+        self.board_combat_index = 0
+        return super().own_turn()
+
+    def play_post_main(self):
+        super().play_post_main()
+        self.activate_citadel()
+        for _ in range(20):
+            if self.winner is not None or not self.has_card('Aggravated Assault'):
+                return
+            if not self.units(0) or self.mana_plan('{3}{R}{R}') is None:
+                return
+            if not self.pay_mana('{3}{R}{R}', why='Aggravated Assault'):
+                return
+            for u in self.units(0):
+                u.tapped = False
+            self.note('additional_combat', source='Aggravated Assault')
+            self.phase = 'combat'
+            self.combat(0)
+            self.phase = 'post'
+            if self.winner is None:
+                self.play_main(allow_land=False)
+        raise RuntimeError('Aggravated Assault loop exceeded diagnostic limit')
+
+    def can_block(self, attacker, blocker):
+        if ('shadow' in attacker.traits) != ('shadow' in blocker.traits):
+            return False
+        return super().can_block(attacker, blocker)
+
+    def token(self, *args, **kwargs):
+        artifact = 'Artifact' in kwargs.get('types', ())
+        made = self.create_board_tokens(artifact, *args, **kwargs)
+        return made
+
+    def create_board_tokens(self, artifact, *args, **kwargs):
+        multiplier = 2 ** len(self.permanents_named('Anointed Procession'))
+        create = super().token
+        with self.event_batch():
+            made = [x for _ in range(multiplier) for x in create(*args, **kwargs)]
+            if artifact:
+                for x in made:
+                    x.card_types.add('artifact')
+                if self.has_card('Stridehangar Automaton'):
+                    for _ in range(multiplier):
+                        made.extend(create('Thopter', 1, 1, traits=('flying',),
+                                           types=('Thopter', 'Artifact')))
+                    for x in made:
+                        if 'Thopter' in getattr(x, 'subtypes', ()):
+                            x.card_types.add('artifact')
+            return made
+
+    def mana_plan(self, cost, tax=0):
+        symbols = re.findall(r'\{([^}]+)\}', cost)
+        hybrid = [s for s in symbols if '/' in s]
+        if not hybrid:
+            return super().mana_plan(cost, tax)
+        if any(set(s.split('/')) - set('WBR') for s in hybrid):
+            raise ValueError('Unsupported hybrid cost: ' + cost)
+        for colors in product(*(s.split('/') for s in hybrid)):
+            candidate = cost
+            for symbol, color in zip(hybrid, colors):
+                candidate = candidate.replace('{' + symbol + '}', '{' + color + '}', 1)
+            plan = super().mana_plan(candidate, tax)
+            if plan is not None:
+                return plan
+        return None
+
+    def mana_sources(self):
+        result = super().mana_sources()
+        for x in self.players[0].board:
+            if x.tapped or x.phased:
+                continue
+            name = self.name(x)
+            colors = ()
+            if name == 'Chrome Mox':
+                colors = tuple(getattr(x, 'imprint_colors', ()))
+            elif name == 'Mox Diamond':
+                colors = tuple('WBR')
+            elif name == 'Mox Opal':
+                if sum('artifact' in p.card_types for p in self.pieces(0)) >= 3:
+                    colors = tuple('WBR')
+            elif name == 'Mox Amber':
+                colors = tuple(sorted({c for p in self.pieces(0)
+                    if 'Legendary' in self.carddata.get(self.name(p), {}).get('type_line', '')
+                    and ({'creature', 'planeswalker'} & p.card_types)
+                    for c in self.carddata[self.name(p)].get('colors', ()) if c in 'WBR'}))
+            if colors and not any(p is x for p, _ in result):
+                result.append((x, colors))
+        return result
+
+    def tutor_candidates(self, name):
+        if name == 'Enlightened Tutor':
+            return [k for k in self.library if {'Artifact', 'Enchantment'} &
+                    set(self.carddata[self.cards[k]['name']]['type_line'].split(' — ')[0].split())]
+        return list(self.library)
+
+    def tutor_choice(self, name):
+        candidates = self.tutor_candidates(name)
+        if not candidates:
+            return None
+        priorities = ['Skullclamp', 'Phyrexian Altar', 'Goblin Bombardment',
+                      'Purphoros, God of the Forge', 'Pitiless Plunderer', 'Isshin, Two Heavens as One']
+        present = {self.name(x) for x in self.pieces(0)}
+        return max(candidates, key=lambda k: (
+            self.cards[k]['name'] not in present,
+            -priorities.index(self.cards[k]['name']) if self.cards[k]['name'] in priorities else -20,
+            -self.cards[k]['cost']))
+
+    def reanimation_candidates(self):
+        return [k for k, zone in self.zones.locations.items()
+                if zone == 'graveyard' and k in self.cards
+                and self.cards[k]['cost'] <= 3
+                and 'Creature' in self.carddata[self.cards[k]['name']]['type_line'].split(' // ')[0]]
+
+    def spell_candidates(self, name):
+        if name in TARGETED:
+            choices = []
+            for x in self.pieces():
+                if self.owner(x) == 0:
+                    continue
+                if name == 'Abrade':
+                    if x.kind != 'unit' and 'artifact' not in x.card_types:
+                        continue
+                    if self.legal(x, 'exile', 0):
+                        choices.append(x)
+                elif name == 'Vandalblast':
+                    if 'artifact' in x.card_types and self.legal(x, 'exile', 0):
+                        choices.append(x)
+                elif self.legal(x, 'exile', 0):
+                    choices.append(x)
+            return choices
+        return super().spell_candidates(name)
+
+    def choose_spell_target(self, name):
+        if name in BOARD_SPELLS - TARGETED:
+            if name in ('Demonic Tutor', 'Enlightened Tutor', 'Gamble', 'Vampiric Tutor'):
+                return self.tutor_choice(name)
+            if name == 'Helping Hand':
+                return max(self.reanimation_candidates(), key=lambda k: self.cards[k]['cost'], default=None)
+            return True
+        return super().choose_spell_target(name)
+
+    def cast_action(self, key, **kwargs):
+        name = self.cards[key]['name']
+        if name in ('Zurgo Stormrender', 'Aggravated Assault', 'Bolas\x27s Citadel',
+                    'Anointed Procession', 'Purphoros, God of the Forge') and self.active == 0 and (
+                key == self.cmd or key in self.hand or key in self.exiled_playable) and (
+                self.mana_plan(self.card_cost(name), 2 * self.players[0].cmd_casts
+                               if key == self.cmd else 0) is not None):
+            rangers = self.permanents_named('Ranger-Captain of Eos')
+            if rangers and any(self.players[i].mana >= 1 for i in self.live() if i != 0):
+                self.remove(rangers[0], 'sacrifice', 'Ranger-Captain of Eos', 0)
+                self.ranger_lock = True
+        if name == 'Redirect Lightning' and not getattr(self, 'redirect_window', False):
+            return False
+        if name == 'Gravecrawler' and self.zones.locations.get(key) == 'graveyard' and not any(
+                'Zombie' in getattr(u, 'subtypes', ()) for u in self.units(0)):
+            return False
+        if name == 'Vandalblast' and 'mode' not in kwargs:
+            artifacts = [x for x in self.pieces() if self.owner(x) != 0
+                         and 'artifact' in x.card_types]
+            if len(artifacts) >= 2 and self.mana_plan('{4}{R}') is not None:
+                kwargs['mode'] = 'overload'
+        if name == 'Flare of Fortitude' and kwargs.get('mode') == 'free':
+            victims = [u for u in self.units(0) if not u.token and 'white' in u.traits]
+            if not victims:
+                return False
+        if name == 'Jeska\x27s Will':
+            kwargs.setdefault('mode', 'both' if any(u.commander for u in self.units(0)) else 'cards')
+        if name == 'Helping Hand':
+            kwargs['target'] = kwargs.get('target') or self.choose_spell_target(name)
+            if kwargs['target'] not in self.reanimation_candidates():
+                return False
+        if name == 'Abrade':
+            target = kwargs.get('target') or self.choose_spell_target(name)
+            if target is None:
+                return False
+            kwargs['target'] = target
+            kwargs['mode'] = kwargs.get('mode') or (
+                'destroy' if 'artifact' in target.card_types else 'damage')
+        previous = getattr(self, 'board_cast_mode', None)
+        previous_key = getattr(self, 'board_cast_key', None)
+        self.board_cast_mode = kwargs.get('mode')
+        self.board_cast_key = key
+        try:
+            return super().cast_action(key, **kwargs)
+        finally:
+            self.board_cast_mode = previous
+            self.board_cast_key = previous_key
+
+    @contextmanager
+    def stack_frame(self, label, controller, target=None):
+        with super().stack_frame(label, controller, target) as frame:
+            if controller == 0 and label != 'targeted effect' and target is not None and self.owner(target) not in (None, 0):
+                self.commit_crime()
+            yield frame
+
+    def commit_crime(self):
+        for key, zone in list(self.zones.locations.items()):
+            if zone != 'graveyard' or key not in self.cards or self.cards[key]['name'] != 'Forsaken Miner':
+                continue
+            def recover(k=key):
+                if self.zones.locations.get(k) == 'graveyard' and self.pay_mana('{B}', why='Forsaken Miner'):
+                    self.return_card(k)
+            with self.event_batch():
+                self.push('Forsaken Miner', recover)
+
+    def targeted(self, i, x, mode='exile'):
+        if i != 0 and self.owner(x) == 0 and self.value(x) >= 5:
+            key = next((k for k in self.hand if self.cards[k]['name'] == 'Redirect Lightning'), None)
+            scope = self.removal_spec(i)[0]
+            choices = [u for u in self.pieces() if self.owner(u) not in (None, 0)
+                       and (scope in ('any', 'unavailable') or scope in u.card_types)
+                       and self.legal(u, mode, i)]
+            if key and choices:
+                self.redirect_window = True
+                try:
+                    if self.cast_action(key, mode='redirect'):
+                        target = self.choose_target(0, choices)
+                        self.note('redirect', old=x.uid, new=target.uid, source='Redirect Lightning')
+                        super().targeted(i, target, mode)
+                        return False
+                finally:
+                    self.redirect_window = False
+        return super().targeted(i, x, mode)
+
+    def pay_spell(self, name, cost, why, x=0):
+        mode = getattr(self, 'board_cast_mode', None)
+        if getattr(self, 'citadel_casting', False):
+            mv = self.carddata[name]['cmc']
+            if self.life_locked() or self.players[0].life <= mv + 3:
+                return False
+            self.change_life(0, -int(mv))
+            return True
+        if name == 'Redirect Lightning':
+            if self.mana_plan('{3}{R}') is not None:
+                cost = '{3}{R}'
+            elif self.players[0].life > 5 and not self.life_locked() and self.pay_mana('{R}', why=why):
+                self.change_life(0, -5)
+                return True
+            else:
+                return False
+        if name == 'Vandalblast' and mode == 'overload':
+            cost = '{4}{R}'
+        if name == 'Flare of Fortitude' and mode == 'free':
+            victims = [u for u in self.units(0) if not u.token and 'white' in u.traits]
+            if not victims:
+                return False
+            victim = min(victims, key=self.value)
+            return self.sacrifice_for_cost(victim, name)
+        return super().pay_spell(name, cost, why, x)
+
+    def resolve_spell(self, name, target=None, *, mode=None, x=0, targets=()):
+        if name not in BOARD_SPELLS:
+            return super().resolve_spell(name, target, mode=mode, x=x, targets=targets)
+        if name == 'Vandalblast' and mode == 'overload':
+            self.remove_many([(u, 'destroy', name, 0) for u in self.pieces()
+                              if self.owner(u) != 0 and 'artifact' in u.card_types])
+        elif name in TARGETED:
+            if target not in self.spell_candidates(name):
+                return
+            if name == 'Abrade' and mode == 'damage':
+                if self.intercept(0, 'removal', [target]):
+                    return
+                target.damage += 3
+                if target.damage >= target.tough:
+                    self.remove(target, 'destroy', name, 0)
+            else:
+                self.targeted(0, target, 'destroy')
+        elif name == "Jeska's Will":
+            if mode in ('mana', 'both'):
+                opponents = [i for i in self.live() if i != 0]
+                if opponents:
+                    count = max(self.players[i].stock for i in opponents)
+                    self.floating.extend('R' * count)
+                    self.sync_mana()
+            if mode in ('cards', 'both'):
+                for _ in range(min(3, len(self.library))):
+                    k = self.library.pop()
+                    self.zones.move(k, 'exile')
+                    self.exiled_playable.append(k)
+                    self.note('exile_playable', source=name, card=k)
+        elif name == 'Redirect Lightning':
+            return  # The enclosing targeted window applies the new target.
+        elif name in ("Dawn's Truce", 'Flare of Fortitude'):
+            self.board_hexproof = True
+            if name == 'Flare of Fortitude':
+                self.board_life_lock = True
+            if name == 'Flare of Fortitude' or mode == 'gift':
+                for u in self.pieces(0):
+                    u.shield = 'indestructible'
+            if name == "Dawn's Truce" and mode == 'gift':
+                opponents = [i for i in self.live() if i != 0]
+                if opponents:
+                    self.players[max(opponents, key=lambda i: self.players[i].life)].stock += 1
+        elif name == 'Dark Ritual':
+            self.floating.extend('BBB')
+            self.sync_mana()
+        elif name == 'Helping Hand':
+            if target in self.reanimation_candidates():
+                self.return_card(target, tapped=True)
+        else:
+            chosen = self.tutor_choice(name)
+            if chosen:
+                self.library.remove(chosen)
+                self.r.shuffle(self.library)
+                if name in ('Enlightened Tutor', 'Vampiric Tutor'):
+                    self.library.append(chosen)
+                else:
+                    self.receive(chosen, name)
+                self.note('search', source=name, card=chosen)
+            if name == 'Gamble' and self.hand:
+                self.discard_from_hand(self.r.choice(self.hand), name)
+            if name == 'Vampiric Tutor':
+                self.change_life(0, -2)
+
+    def treasure(self):
+        multiplier = 2 ** len(self.permanents_named('Anointed Procession'))
+        create = super().treasure
+        with self.event_batch():
+            made = [x for _ in range(multiplier) for x in create()]
+            if self.has_card('Stridehangar Automaton'):
+                thopters = self.token('Thopter', 1, 1, traits=('flying',), types=('Thopter',))
+                for x in thopters:
+                    x.card_types.add('artifact')
+            return made
+
+    def entered(self, entering):
+        with self.event_batch():
+            super().entered(entering)
+            name = self.name(entering)
+            for source in list(self.pieces(0)):
+                n = self.name(source)
+                if entering.kind == 'unit' and n == 'Impact Tremors':
+                    for _ in range(self.trigger_count(source)):
+                        self.push(n, lambda s=source: self.hit_all(1, damage=True, source=s))
+            if name == 'Marionette Apprentice':
+                def fabricate():
+                    if self.owner(entering) != 0:
+                        return
+                    if len(self.units(0)) >= 3:
+                        entering.plus_counters = getattr(entering, 'plus_counters', 0) + 1
+                        self.refresh_board()
+                    else:
+                        self.token('Servo', 1, 1, types=('Servo', 'Artifact'))
+                self.queue_ability(entering, 'Fabricate', fabricate)
+            elif name == 'Ranger-Captain of Eos':
+                def search():
+                    choices = [k for k in self.library if self.cards[k]['cost'] <= 1 and
+                               'Creature' in self.carddata[self.cards[k]['name']]['type_line'].split(' // ')[0]]
+                    if choices:
+                        k = min(choices, key=lambda q: self.cards[q]['name'] not in
+                                ('Ocelot Pride', 'Viscera Seer', 'Esper Sentinel'))
+                        self.library.remove(k)
+                        self.receive(k, name)
+                    self.r.shuffle(self.library)
+                self.queue_ability(entering, name, search)
+            elif name == 'Orcish Bowmasters':
+                self.queue_ability(entering, name, lambda: self.bowmasters_ping(entering))
+            elif name == 'The One Ring' and self.ids.get(entering.uid) == getattr(self, 'board_cast_key', None):
+                self.sideboard_cast_ring_entry(entering)
+
+    def bowmasters_ping(self, source):
+        targets = [x for x in self.units() if self.owner(x) != 0 and self.legal(x, 'exile', 0)]
+        if targets:
+            x = self.choose_target(0, targets)
+            if not self.intercept(0, 'removal', [x]):
+                x.damage += 1
+                if x.damage >= x.tough:
+                    self.remove(x, 'destroy', 'Orcish Bowmasters', 0)
+        with self.event_batch():
+            armies = [x for x in self.units(0) if 'Army' in getattr(x, 'subtypes', ())]
+            if not armies:
+                armies = self.token('Orc Army', 1, 1, ('black',), types=('Orc', 'Army'))
+                for army in armies:
+                    army.base_power = army.base_tough = 0
+            if armies:
+                armies[0].plus_counters = getattr(armies[0], 'plus_counters', 0) + 1
+                self.refresh_board()
+
+    def remove_many(self, events):
+        events = list(events)
+        sources = [(x, self.name(x), self.trigger_count(x)) for x in self.pieces(0)]
+        before = [(self.owner(x), x.kind == 'unit', 'artifact' in x.card_types) for x, *_ in events]
+        with self.event_batch():
+            results = super().remove_many(events)
+            for (x, mode, cause, actor), (owner, unit, artifact), ok in zip(events, before, results):
+                if not ok or mode not in ('destroy', 'sacrifice', 'die', 'legend'):
+                    continue
+                for source, name, count in sources:
+                    for _ in range(count):
+                        if name == 'Blood Artist' and unit:
+                            self.push(name, self.drain_one)
+                        elif name == 'Venerated Stormsinger' and unit:
+                            self.push(name, lambda: (self.hit_all(1), self.gain_life(1)))
+                        elif name == 'Marionette Apprentice' and owner == 0 and source is not x and (unit or artifact):
+                            self.push(name, lambda: self.hit_all(1))
+                key = self.ids.get(x.uid)
+                if owner == 0 and unit and key and self.zones.locations.get(key) == 'graveyard':
+                    if self.cards[key]['name'] == 'Ojer Axonil, Deepest Might':
+                        self.push('Ojer Axonil', lambda k=key: self.ojer_land(k))
+        return results
+
+    def ojer_land(self, key):
+        if self.zones.locations.get(key) != 'graveyard':
+            return
+        x = self.add(0, 'land')
+        self.ids[x.uid] = key
+        x.card_types = {'land'}
+        x.ojer_back = True
+        x.tapped = True
+        self.zones.move(key, 'battlefield')
+        self.players[0].lands += 1
+        self.sync_mana()
+
+    def create_card(self, key):
+        name = self.cards[key]['name']
+        if name == 'Ojer Axonil, Deepest Might':
+            face = self.face_data(name)
+            x = self.add(0, 'unit', int(face['power']), int(face['toughness']),
+                         self.face_traits(face))
+            self.ids[x.uid] = key
+            x.card_types = {'creature'}
+            x.subtypes = {'God'}
+            self.zones.move(key, 'battlefield')
+            self.refresh_board()
+            self.entered(x)
+            return x
+        x = super().create_card(key)
+        if name == 'Chrome Mox':
+            choices = [k for k in self.hand if not
+                       {'Artifact', 'Land'} & set(self.carddata[self.cards[k]['name']]['type_line'].split(' — ')[0].split())
+                       and self.carddata[self.cards[k]['name']].get('colors')]
+            if choices:
+                k = min(choices, key=lambda q: self.cards[q]['cost'])
+                x.imprint_colors = self.carddata[self.cards[k]['name']]['colors']
+                self.hand.remove(k)
+                self.zones.move(k, 'exile')
+        if name == 'Swiftfoot Boots':
+            x.kind = 'gear'
+            x.card_types = {'artifact'}
+        if name == 'Mox Diamond':
+            lands = [k for k in self.hand if self.cards[k]['kind'] == 'land']
+            if lands:
+                self.discard_from_hand(lands[0], name)
+            else:
+                self.remove(x, 'die', 'Mox Diamond replacement', 0)
+        return x
+
+    def land_mana(self, piece):
+        if getattr(piece, 'ojer_back', False):
+            return ('R',)
+        return super().land_mana(piece)
+
+    def refresh_board(self):
+        super().refresh_board()
+        for x in self.units(0):
+            extra = []
+            if self.name(x) == 'Bloodghast' and any(
+                    self.players[i].life <= 10 for i in self.live() if i != 0):
+                extra.append('haste')
+            if any(g.attached_to == x.uid for g in self.permanents_named('Swiftfoot Boots')):
+                extra.extend(('haste', 'hexproof'))
+            if x.uid in self.attacking:
+                if self.has_card('Blade Historian'):
+                    extra.append('double')
+                if self.has_card('Iroas, God of Victory'):
+                    extra.append('menace')
+            elif self.has_card('Iroas, God of Victory'):
+                extra.append('menace')
+            x.traits = tuple(dict.fromkeys(x.traits + tuple(extra)))
+        for x in self.permanents_named('Iroas, God of Victory'):
+            devotion = sum((self.carddata.get(self.name(p), {}).get('mana_cost') or '').count('{R}') +
+                           (self.carddata.get(self.name(p), {}).get('mana_cost') or '').count('{W}') +
+                           (self.carddata.get(self.name(p), {}).get('mana_cost') or '').count('{R/W}')
+                           for p in self.pieces(0))
+            x.kind = 'unit' if devotion >= 7 else 'engine'
+
+    def start(self, i):
+        result = super().start(i)
+        self.sideboard_upkeep()
+        return result
+
+    def sideboard_upkeep(self):
+        with self.event_batch():
+            for source in self.permanents_named('Braids, Cabal Minion'):
+                seat = self.active
+                self.queue_ability(source, 'Braids, Cabal Minion', lambda i=seat: self.sideboard_braids(i))
+            for source in self.permanents_named('Ophiomancer'):
+                def snake():
+                    if not any('Snake' in getattr(x, 'subtypes', ()) for x in self.units(0)):
+                        self.token('Snake', 1, 1, ('black',), traits=('deathtouch',), types=('Snake',))
+                if not any('Snake' in getattr(x, 'subtypes', ()) for x in self.units(0)):
+                    self.queue_ability(source, 'Ophiomancer', snake)
+            for source in self.permanents_named('The One Ring') if self.active == 0 else ():
+                def burden(s=source):
+                    s.burden = getattr(s, 'burden', 0) + 1
+                    self.change_life(0, -s.burden)
+                self.queue_ability(source, 'The One Ring upkeep', burden)
+
+    def untap_own(self):
+        result = super().untap_own()
+        self.sideboard_upkeep()
+        return result
+
+    def sacrifice(self, outlet, victim, color='B'):
+        name = self.name(outlet)
+        if name not in ('Carrion Feeder', 'Bartolomé del Presidio'):
+            return super().sacrifice(outlet, victim, color)
+        if self.owner(outlet) != 0 or self.owner(victim) != 0 or (
+                victim.kind != 'unit' and not
+                (name == 'Bartolomé del Presidio' and 'artifact' in victim.card_types)):
+            return False
+        if name == 'Bartolomé del Presidio' and victim is outlet:
+            return False
+        with self.event_batch():
+            if not self.remove(victim, 'sacrifice', name, 0):
+                return False
+            if self.owner(outlet) == 0:
+                outlet.plus_counters = getattr(outlet, 'plus_counters', 0) + 1
+                self.refresh_board()
+        return True
+
+    def activate_sideboard_artifacts(self):
+        super().activate_utility()
+        for ring in self.permanents_named('The One Ring'):
+            if not ring.tapped and (len(self.hand) < 6 or getattr(ring, 'burden', 0) < 3):
+                ring.tapped = True
+                ring.burden = getattr(ring, 'burden', 0) + 1
+                for _ in range(ring.burden):
+                    self.draw('The One Ring')
+        for outlet in self.permanents_named('Carrion Feeder') + self.permanents_named('Bartolomé del Presidio'):
+            victims = [u for u in self.units(0) if u is not outlet and u.token and
+                       u.uid not in self.attacking and u.tough <= 1]
+            if victims and self.has_card('Venerated Stormsinger'):
+                self.sacrifice(outlet, min(victims, key=self.value))
+
+    def land_play(self, key, **kwargs):
+        result = super().land_play(key, **kwargs)
+        from .review_mana import FETCH
+        if result and (key.rsplit('#', 1)[0] not in FETCH or kwargs.get('fetched')):
+            for card, zone in list(self.zones.locations.items()):
+                if zone == 'graveyard' and card in self.cards and self.cards[card]['name'] == 'Bloodghast':
+                    with self.event_batch():
+                        self.push('Bloodghast landfall', lambda k=card: self.return_card(k)
+                                  if self.zones.locations.get(k) == 'graveyard' else None)
+        return result
+
+    def after_attackers(self, i, attacks):
+        with self.event_batch():
+            declared = list(attacks)
+            super().after_attackers(i, attacks)
+            if i == 0 and declared:
+                self.refresh_board()
+                for source in self.permanents_named('Battle Angels of Tyr'):
+                    defender = next((j for u, j in declared if u is source), None)
+                    if defender is not None:
+                        for _ in range(self.trigger_count(source, attacking=True)):
+                            def myriad(s=source, d=defender):
+                                for seat in self.live():
+                                    if seat in (0, d):
+                                        continue
+                                    for copy in self.copy_token(s, attacking=seat):
+                                        self.delayed_exile.add(copy.uid)
+                                        attacks.append((copy, seat))
+                            self.push('Battle Angels of Tyr myriad', myriad)
+                for source in self.permanents_named('Venerated Stormsinger'):
+                    target = next((j for u, j in declared if u is source), None)
+                    if target is not None:
+                        for _ in range(self.trigger_count(source, attacking=True)):
+                            self.push('Venerated Stormsinger mobilize',
+                                lambda j=target: self.add_attack_tokens(
+                                    attacks, 'Warrior', 1, 1, ('red',), j,
+                                    delayed=True, types=('Warrior',)))
+                for source in self.permanents_named('Karlach, Fury of Avernus'):
+                    if getattr(self, 'board_combat_index', 0) == 0:
+                        for _ in range(self.trigger_count(source, attacking=True)):
+                            def extra():
+                                for u in self.units(0):
+                                    if u.uid in self.attacking:
+                                        u.tapped = False
+                                        self.grant_trait(u, 'first')
+                                self.refresh_board()
+                                self.extra_combats += 1
+                            self.push('Karlach', extra)
+                self.board_combat_index = getattr(self, 'board_combat_index', 0) + 1
+
+    def after_damage_step(self, i, hits, step, snapshot):
+        super().after_damage_step(i, hits, step, snapshot)
+        if i != 0:
+            return
+        with self.event_batch():
+            for source, seat, amount in hits:
+                if amount <= 0 or self.name(source) != 'Battle Angels of Tyr':
+                    continue
+                for _ in range(self.trigger_count(source)):
+                    def reward(j=seat):
+                        others = [p for p in self.live() if p != j]
+                        hand = lambda p: len(self.hand) if p == 0 else self.players[p].stock
+                        lands = lambda p: len(self.lands()) if p == 0 else self.players[p].lands
+                        if all(hand(j) > hand(p) for p in others):
+                            self.draw('Battle Angels of Tyr')
+                        if all(lands(j) > lands(p) for p in others):
+                            self.treasure()
+                        if all(self.players[j].life > self.players[p].life for p in others):
+                            self.gain_life(3)
+                    self.push('Battle Angels of Tyr damage', reward)
+
+    def resolve_cast(self, key, name, face, mode, x, targets, squad, target):
+        # A Diamond without a land never enters the battlefield.
+        if name == 'Mox Diamond' and not any(self.cards[k]['kind'] == 'land' for k in self.hand):
+            countered = self.counter_development(0, 'ramp')
+            self.note('resolution', card=key, success=not countered)
+            self.zones.move(key, 'graveyard')
+            return not countered
+        return super().resolve_cast(key, name, face, mode, x, targets, squad, target)
+
+    def sideboard_cast_ring_entry(self, source):
+        self.push('The One Ring protection',
+                  lambda: setattr(self, 'ring_protected_until', self.players[0].turns + 1))
+
+    def answer(self, i, kind, why):
+        if i and getattr(self, 'ranger_lock', False) and kind in ('counter', 'remove', 'wipe'):
+            return False
+        return super().answer(i, kind, why)
+
+    def finish(self):
+        result = super().finish()
+        self.board_hexproof = False
+        self.board_life_lock = False
+        self.ranger_lock = False
+        self.red_noncombat = 0
+        return result
+
+    def activate_utility(self):
+        self.activate_sideboard_artifacts()
+        for boots in self.permanents_named('Swiftfoot Boots'):
+            options = [u for u in self.units(0) if u.uid != boots.attached_to and 'shroud' not in u.traits]
+            if not options:
+                continue
+            target = max(options, key=lambda u: (u.commander, self.value(u)))
+            current = next((u for u in self.units(0) if u.uid == boots.attached_to), None)
+            if current and (current.commander, self.value(current)) >= (target.commander, self.value(target)):
+                continue
+            if self.pay_mana('{1}', why='Swiftfoot Boots equip'):
+                boots.attached_to = target.uid
+                self.refresh_board()
+                self.note('equip', gear=boots.uid, target=target.uid)
+        for land in self.lands():
+            if getattr(land, 'ojer_back', False) and getattr(self, 'red_noncombat', 0) >= 4:
+                if self.mana_plan('{2}{R}') is not None and not land.tapped:
+                    land.tapped = True
+                    if self.pay_mana('{2}{R}', why='Temple of Power'):
+                        face = self.face_data('Ojer Axonil, Deepest Might')
+                        land.kind = 'unit'
+                        land.card_types = {'creature'}
+                        land.base_power, land.base_tough = int(face['power']), int(face['toughness'])
+                        land.base_traits = self.face_traits(face)
+                        land.subtypes = {'God'}
+                        land.ojer_back = False
+                        self.players[0].lands -= 1
+                        self.refresh_board()
+                    else:
+                        land.tapped = False
+
+    def protect_solphim(self, source):
+        if len(self.hand) < 2 or 'indestructible' in source.traits:
+            return False
+        payment = next(((cost, life) for cost, life in (
+            ('{1}{R}{R}', 0), ('{1}{R}', 2), ('{1}', 4))
+            if self.mana_plan(cost) is not None and
+            (not life or self.players[0].life > life + 3 and not self.life_locked())), None)
+        if payment is None:
+            return False
+        cost, life = payment
+        if not self.pay_mana(cost, why='Solphim'):
+            return False
+        self.change_life(0, -life)
+        for _ in range(2):
+            self.discard_from_hand(max(self.hand, key=lambda k: self.cards[k]['cost']), 'Solphim')
+        source.base_traits += ('indestructible',)
+        self.refresh_board()
+        return True
+
+    def play_main(self, allow_land=True):
+        # Exile Simian Spirit Guide only when the additional red mana unlocks
+        # a spell in hand. Gravecrawler is offered only while a Zombie is present.
+        if any('Zombie' in getattr(u, 'subtypes', ()) for u in self.units(0)):
+            for k, zone in list(self.zones.locations.items()):
+                if zone == 'graveyard' and k in self.cards and self.cards[k]['name'] == 'Gravecrawler':
+                    if k not in self.exiled_playable:
+                        self.exiled_playable.append(k)
+        for k in list(self.hand):
+            if self.cards[k]['name'] != 'Simian Spirit Guide':
+                continue
+            for spell in self.hand + ([self.cmd] if not any(u.commander for u in self.units(0)) else []):
+                if spell == k or self.cards[spell]['kind'] == 'land':
+                    continue
+                cost = self.card_cost(self.cards[spell]['name'])
+                if self.mana_plan(cost) is not None:
+                    continue
+                self.floating.append('R')
+                try:
+                    possible = self.mana_plan(cost) is not None
+                finally:
+                    self.floating.pop()
+                if possible:
+                    self.hand.remove(k)
+                    self.zones.move(k, 'exile')
+                    self.floating.append('R')
+                    self.sync_mana()
+                    self.note('mana_ability', source='Simian Spirit Guide')
+                    break
+        result = super().play_main(allow_land)
+        self.play_citadel_top()
+        self.exiled_playable[:] = [k for k in self.exiled_playable
+            if self.zones.locations.get(k) != 'graveyard']
+        return result
+
+
+    def commander_wanted(self, i, cost):
+        if i and self.has_card('Mayor Tong of Chin Village'):
+            return False
+        return super().commander_wanted(i, cost)
+
+    def sideboard_braids(self, seat):
+        if seat not in self.live():
+            return
+        candidates = [u for u in self.pieces(seat)
+                      if {'artifact', 'creature', 'land'} & u.card_types
+                      or u.kind == 'unit']
+        if seat == 0:
+            if not candidates:
+                return
+            victim = min(candidates, key=lambda u: (
+                not u.token, self.value(u), self.name(u) == 'Braids, Cabal Minion'))
+            if victim.kind == 'land':
+                self.players[0].lands = max(0, self.players[0].lands - 1)
+            self.remove(victim, 'sacrifice', 'Braids, Cabal Minion', seat)
+            self.sync_mana()
+        elif candidates:
+            victim = min(candidates, key=self.value)
+            self.remove(victim, 'sacrifice', 'Braids, Cabal Minion', seat)
+        elif self.players[seat].lands:
+            self.players[seat].lands -= 1
+            self.players[seat].mana = min(self.players[seat].mana,
+                self.players[seat].lands + self.players[seat].rocks)
+            self.note('sacrifice_land', player=seat, source='Braids, Cabal Minion')
+
+    def activate_citadel(self):
+        for source in self.permanents_named("Bolas's Citadel"):
+            options = [u for u in self.pieces(0) if u.kind != 'land' and 'land' not in u.card_types]
+            if source.tapped or len(options) < 10:
+                continue
+            if not any(self.players[i].life <= 10 for i in self.live() if i != 0):
+                continue
+            victims = sorted(options, key=lambda u: (u is source, not u.token, self.value(u)))[:10]
+            source.tapped = True
+            with self.event_batch():
+                self.remove_many([(u, 'sacrifice', "Bolas's Citadel", 0) for u in victims])
+                self.push("Bolas's Citadel", lambda: self.hit_all(10))
+
+    def note(self, event, **kw):
+        result = super().note(event, **kw)
+        # Lab records explicit draw actions as resource draws. Ordinary
+        # per-turn income is excluded from Bowmasters' trigger.
+        if event == 'draw_resources' and kw.get('player') != 0 and hasattr(self, 'ids'):
+            with self.event_batch():
+                for source in self.permanents_named('Orcish Bowmasters'):
+                    for _ in range(kw.get('amount', 1) * self.trigger_count(source)):
+                        self.push('Orcish Bowmasters', lambda s=source: self.bowmasters_ping(s))
+        return result
+
+    def play_citadel_top(self):
+        for _ in range(20):
+            if not self.has_card("Bolas's Citadel") or not self.library or self.winner is not None:
+                return
+            k = self.library[-1]
+            name = self.cards[k]['name']
+            if self.cards[k]['kind'] == 'land':
+                used = any(e['event'] == 'land' and e.get('active') == 0 and
+                           e.get('round') == self.round for e in self.log)
+                if used or not self.land_play(k):
+                    return
+                self.library.pop()
+                self.zones.move(k, 'battlefield')
+                continue
+            if name in RESPONSES or not self.allow_main_cast(name):
+                return
+            if name in SPELLS and not self.choose_spell_target(name):
+                return
+            if self.life_locked() or self.players[0].life <= self.cards[k]['cost'] + 3:
+                return
+            self.library.pop()
+            self.exiled_playable.append(k)
+            self.citadel_casting = True
+            try:
+                success = self.cast_action(k)
+            finally:
+                self.citadel_casting = False
+            if not success and self.zones.locations.get(k) == 'library':
+                self.exiled_playable.remove(k)
+                self.library.append(k)
+                return
+            self.exiled_playable[:] = [q for q in self.exiled_playable if q != k]
+        raise RuntimeError('Citadel sequence exceeded diagnostic limit')
+
+
+
+class SideboardB3(SideboardRules, FullB3):
+    pass
+
+
+class SideboardB4(SideboardRules, FullB4):
+    pass

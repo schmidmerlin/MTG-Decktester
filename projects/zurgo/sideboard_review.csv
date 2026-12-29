@@ -1,54 +1,54 @@
 card,oracle_name,section,type,oracle_id,status,evidence
-Abrade,Abrade,testboard,Instant,f9db72dc-9a5b-48a4-a86e-7464d9a2166a,needs_game_path_validation,
-Aggravated Assault,Aggravated Assault,testboard,Enchantment,20129459-a386-41eb-899d-1aede3427300,needs_game_path_validation,
-Anointed Procession,Anointed Procession,testboard,Enchantment,7246d45b-2185-4cdd-981b-5419b7d52bce,needs_game_path_validation,
+Abrade,Abrade,testboard,Instant,f9db72dc-9a5b-48a4-a86e-7464d9a2166a,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_abrade_artifact_and_creature_modes
+Aggravated Assault,Aggravated Assault,testboard,Enchantment,20129459-a386-41eb-899d-1aede3427300,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_aggravated_assault_pays_for_extra_combat
+Anointed Procession,Anointed Procession,testboard,Enchantment,7246d45b-2185-4cdd-981b-5419b7d52bce,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_anointed_procession_multiplies_creatures_and_treasure
 Archivist of Oghma,Archivist of Oghma,testboard,Creature — Halfling Cleric,08b13e1f-27ca-40a8-b5ed-88ac933d24bf,needs_game_path_validation,
-Bartolomé del Presidio,Bartolomé del Presidio,testboard,Legendary Creature — Vampire Knight,f47e4c56-0a0b-422d-bf3d-7a20ee289f15,needs_game_path_validation,
-Battle Angels of Tyr,Battle Angels of Tyr,testboard,Creature — Angel Knight,c2bd0c24-3973-48bc-a591-3779e3640c5d,needs_game_path_validation,
-Blade Historian,Blade Historian,testboard,Creature — Human Cleric,314f0a96-5e91-42a3-9d75-3f641f22a9ee,needs_game_path_validation,
-Blood Artist,Blood Artist,testboard,Creature — Vampire,310f141c-7f37-4729-aed6-dd9c09db448d,needs_game_path_validation,
-Bloodghast,Bloodghast,testboard,Creature — Vampire Spirit,e97f9c2b-b41e-4f36-9245-77c0ac125647,needs_game_path_validation,
-Bolas's Citadel,Bolas's Citadel,testboard,Legendary Artifact,2bd111bb-ce02-414c-b5b7-e0e037d8d96b,needs_game_path_validation,
-"Braids, Cabal Minion","Braids, Cabal Minion",testboard,Legendary Creature — Human Minion,d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9,needs_game_path_validation,
-Carrion Feeder,Carrion Feeder,testboard,Creature — Zombie,a1cc5e37-b09a-4b7f-afd5-77c1c35aa425,needs_game_path_validation,
-Chrome Mox,Chrome Mox,testboard,Artifact,ec3d4466-547c-4e02-b1b5-a156ec4637e9,needs_game_path_validation,
-Dark Ritual,Dark Ritual,testboard,Instant,53f7c868-b03e-4fc2-8dcf-a75bbfa3272b,needs_game_path_validation,
+Bartolomé del Presidio,Bartolomé del Presidio,testboard,Legendary Creature — Vampire Knight,f47e4c56-0a0b-422d-bf3d-7a20ee289f15,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_bartolome_sacrifices_artifact_but_not_itself
+Battle Angels of Tyr,Battle Angels of Tyr,testboard,Creature — Angel Knight,c2bd0c24-3973-48bc-a591-3779e3640c5d,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_battle_angels_myriad_and_damage_rewards
+Blade Historian,Blade Historian,testboard,Creature — Human Cleric,314f0a96-5e91-42a3-9d75-3f641f22a9ee,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_blade_historian_grants_double_strike_in_combat
+Blood Artist,Blood Artist,testboard,Creature — Vampire,310f141c-7f37-4729-aed6-dd9c09db448d,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_blood_artist_and_venerated_distinguish_deaths
+Bloodghast,Bloodghast,testboard,Creature — Vampire Spirit,e97f9c2b-b41e-4f36-9245-77c0ac125647,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_bloodghast_landfall_returns
+Bolas's Citadel,Bolas's Citadel,testboard,Legendary Artifact,2bd111bb-ce02-414c-b5b7-e0e037d8d96b,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_bolas_citadel_uses_life_for_top_spell; projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_citadel_sacrifices_ten_nonlands
+"Braids, Cabal Minion","Braids, Cabal Minion",testboard,Legendary Creature — Human Minion,d85aa59b-c6aa-4b2f-885c-59d6e5e6e8b9,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_braids_sacrifices_each_upkeep
+Carrion Feeder,Carrion Feeder,testboard,Creature — Zombie,a1cc5e37-b09a-4b7f-afd5-77c1c35aa425,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_carrion_feeder_sacrifices_without_mana
+Chrome Mox,Chrome Mox,testboard,Artifact,ec3d4466-547c-4e02-b1b5-a156ec4637e9,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_chrome_mox_imprints_colored_nonartifact
+Dark Ritual,Dark Ritual,testboard,Instant,53f7c868-b03e-4fc2-8dcf-a75bbfa3272b,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_dark_ritual_mana_and_zone
 Dauthi Voidwalker,Dauthi Voidwalker,testboard,Creature — Dauthi Rogue,f1c2dbe2-fbe0-4058-bdf1-91d1b1832786,needs_game_path_validation,
-Dawn's Truce,Dawn's Truce,testboard,Instant,37c06f89-db36-4937-9404-2b07cd22e1a6,needs_game_path_validation,
-Demonic Tutor,Demonic Tutor,testboard,Sorcery,82004860-e589-4e38-8d61-8c0210e4ea39,needs_game_path_validation,
-Enlightened Tutor,Enlightened Tutor,testboard,Instant,c5229c17-b7be-4b05-b683-f2277edc4849,needs_game_path_validation,
-Flare of Fortitude,Flare of Fortitude,testboard,Instant,4ff07b7c-e97a-4b57-bcf1-2f22c37a8bd6,needs_game_path_validation,
-Forsaken Miner,Forsaken Miner,testboard,Creature — Skeleton Rogue,d37e0127-6f68-438e-8b9e-a71bb3c34733,needs_game_path_validation,
-Gamble,Gamble,testboard,Sorcery,a54f0869-94c8-42af-9080-166efb9486a4,needs_game_path_validation,
-Gravecrawler,Gravecrawler,testboard,Creature — Zombie,09ff28b1-b6c9-48e6-b12e-2f0e644f709f,needs_game_path_validation,
-Helping Hand,Helping Hand,testboard,Sorcery,170a5dbc-6a43-4715-9501-178b1eb7b08c,needs_game_path_validation,
-Impact Tremors,Impact Tremors,testboard,Enchantment,9242cd3e-1a71-4700-8182-9c1005616033,needs_game_path_validation,
-"Iroas, God of Victory","Iroas, God of Victory",testboard,Legendary Enchantment Creature — God,36041cf2-159f-4809-9377-930ac4db545f,needs_game_path_validation,
-Jeska's Will,Jeska's Will,testboard,Sorcery,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,needs_game_path_validation,
-"Karlach, Fury of Avernus","Karlach, Fury of Avernus",testboard,Legendary Creature — Tiefling Barbarian,037355be-71e7-4866-80a6-80352c304970,needs_game_path_validation,
-Marionette Apprentice,Marionette Apprentice,testboard,Creature — Human Artificer,726d9d2c-736a-4852-9938-a0f50d8fd89f,needs_game_path_validation,
-Mayor Tong of Chin Village,Drannith Magistrate,testboard,Creature — Human Wizard,aadd10d0-6dd0-4bdc-8d93-ff08e29a5863,needs_game_path_validation,
-Mox Amber,Mox Amber,testboard,Legendary Artifact,7a43bd27-fdd8-41f0-9bc4-92568f3408f1,needs_game_path_validation,
-Mox Diamond,Mox Diamond,testboard,Artifact,f3c5978a-70fa-431f-933b-b954bd0db0ea,needs_game_path_validation,
-Mox Opal,Mox Opal,testboard,Legendary Artifact,de2440de-e948-4811-903c-0bbe376ff64d,needs_game_path_validation,
-"Ojer Axonil, Deepest Might","Ojer Axonil, Deepest Might // Temple of Power",testboard,Legendary Creature — God // Land,d3b7b541-6f05-46c1-8031-c848c4bd4635,needs_game_path_validation,
-Ophiomancer,Ophiomancer,testboard,Creature — Human Shaman,55eca80c-dcd8-4c2f-aa0f-fb0aec7b80f7,needs_game_path_validation,
+Dawn's Truce,Dawn's Truce,testboard,Instant,37c06f89-db36-4937-9404-2b07cd22e1a6,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_dawn_gift_and_expiration
+Demonic Tutor,Demonic Tutor,testboard,Sorcery,82004860-e589-4e38-8d61-8c0210e4ea39,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_demonic_tutor_to_hand
+Enlightened Tutor,Enlightened Tutor,testboard,Instant,c5229c17-b7be-4b05-b683-f2277edc4849,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_enlightened_tutor_top_artifact_or_enchantment
+Flare of Fortitude,Flare of Fortitude,testboard,Instant,4ff07b7c-e97a-4b57-bcf1-2f22c37a8bd6,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_flare_requires_nontoken_white_for_free
+Forsaken Miner,Forsaken Miner,testboard,Creature — Skeleton Rogue,d37e0127-6f68-438e-8b9e-a71bb3c34733,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_forsaken_miner_recovers_on_crime
+Gamble,Gamble,testboard,Sorcery,a54f0869-94c8-42af-9080-166efb9486a4,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_gamble_search_then_random_discard
+Gravecrawler,Gravecrawler,testboard,Creature — Zombie,09ff28b1-b6c9-48e6-b12e-2f0e644f709f,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_gravecrawler_requires_zombie
+Helping Hand,Helping Hand,testboard,Sorcery,170a5dbc-6a43-4715-9501-178b1eb7b08c,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_helping_hand_returns_eligible_tapped; projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_helping_hand_rejects_large_creature
+Impact Tremors,Impact Tremors,testboard,Enchantment,9242cd3e-1a71-4700-8182-9c1005616033,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_impact_tremors_triggers_for_each_token
+"Iroas, God of Victory","Iroas, God of Victory",testboard,Legendary Enchantment Creature — God,36041cf2-159f-4809-9377-930ac4db545f,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_iroas_prevents_attacking_creature_damage
+Jeska's Will,Jeska's Will,testboard,Sorcery,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_jeskas_will_both_with_commander
+"Karlach, Fury of Avernus","Karlach, Fury of Avernus",testboard,Legendary Creature — Tiefling Barbarian,037355be-71e7-4866-80a6-80352c304970,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_karlach_adds_combat_without_attacking
+Marionette Apprentice,Marionette Apprentice,testboard,Creature — Human Artificer,726d9d2c-736a-4852-9938-a0f50d8fd89f,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_marionette_artifact_death
+Mayor Tong of Chin Village,Drannith Magistrate,testboard,Creature — Human Wizard,aadd10d0-6dd0-4bdc-8d93-ff08e29a5863,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_mayor_blocks_opponent_commander_choice
+Mox Amber,Mox Amber,testboard,Legendary Artifact,7a43bd27-fdd8-41f0-9bc4-92568f3408f1,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_mox_amber_requires_legend
+Mox Diamond,Mox Diamond,testboard,Artifact,f3c5978a-70fa-431f-933b-b954bd0db0ea,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_mox_diamond_discards_land; projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_mox_diamond_without_land_does_not_enter
+Mox Opal,Mox Opal,testboard,Legendary Artifact,de2440de-e948-4811-903c-0bbe376ff64d,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_mox_opal_requires_three_artifacts
+"Ojer Axonil, Deepest Might","Ojer Axonil, Deepest Might // Temple of Power",testboard,Legendary Creature — God // Land,d3b7b541-6f05-46c1-8031-c848c4bd4635,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_ojer_and_solphim_amplify_damage_not_loss; projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_ojer_land_transforms_after_red_damage
+Ophiomancer,Ophiomancer,testboard,Creature — Human Shaman,55eca80c-dcd8-4c2f-aa0f-fb0aec7b80f7,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_ophiomancer_upkeep_condition
 Opposition Agent,Opposition Agent,testboard,Creature — Human Rogue,1f438b8f-fe23-4f3b-ab2e-f6c33676c462,needs_game_path_validation,
-Orcish Bowmasters,Orcish Bowmasters,testboard,Creature — Orc Archer,ea5103f5-27e0-4eb1-902c-7f34652d6bf3,needs_game_path_validation,
+Orcish Bowmasters,Orcish Bowmasters,testboard,Creature — Orc Archer,ea5103f5-27e0-4eb1-902c-7f34652d6bf3,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_bowmasters_enter_and_extra_draw_amass
 Pyroblast,Pyroblast,testboard,Instant,ecc435e2-deb1-420a-a79f-01dd08747314,needs_game_path_validation,
 "Ragavan, Nimble Pilferer","Ragavan, Nimble Pilferer",testboard,Legendary Creature — Monkey Pirate,37108cd4-bbab-4ce3-9ed6-f60e8422e703,needs_game_path_validation,
-Ranger-Captain of Eos,Ranger-Captain of Eos,testboard,Creature — Human Soldier Ranger,cada3481-cc2b-4412-b9b5-0436af53aad2,needs_game_path_validation,
+Ranger-Captain of Eos,Ranger-Captain of Eos,testboard,Creature — Human Soldier Ranger,cada3481-cc2b-4412-b9b5-0436af53aad2,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_ranger_tutors_and_protects_payoff
 Red Elemental Blast,Red Elemental Blast,testboard,Instant,bb329a5c-b9f9-4973-a53f-090024146325,needs_game_path_validation,
-Redirect Lightning,Redirect Lightning,testboard,Instant — Lesson,c62b5c22-e058-436f-9575-a01cb2112829,needs_game_path_validation,
-Simian Spirit Guide,Simian Spirit Guide,testboard,Creature — Ape Spirit,44e0ffa3-8915-4c1f-8f1a-4aeea1365f07,needs_game_path_validation,
-"Solphim, Mayhem Dominus","Solphim, Mayhem Dominus",testboard,Legendary Creature — Phyrexian Horror,895f23a2-55b7-4cc0-8939-2efaaf097e6f,needs_game_path_validation,
-Stridehangar Automaton,Stridehangar Automaton,testboard,Artifact Creature — Construct,9070c98b-fd01-4eeb-a4ec-fc464946c7c0,needs_game_path_validation,
-Swiftfoot Boots,Swiftfoot Boots,testboard,Artifact — Equipment,c8b143ad-43ec-4e0d-a440-e348daa31391,needs_game_path_validation,
-The One Ring,The One Ring,testboard,Legendary Artifact,3aa83ed2-f48b-4ce6-a614-2c54ddf50538,needs_game_path_validation,
-Vampiric Tutor,Vampiric Tutor,testboard,Instant,ededbdae-d9dc-4206-9335-d7158f2d7700,needs_game_path_validation,
-Vandalblast,Vandalblast,testboard,Sorcery,3567c3c8-b3c7-45b7-935b-b1fdbc973720,needs_game_path_validation,
-Venerated Stormsinger,Venerated Stormsinger,testboard,Creature — Orc Cleric,4aff2f31-619f-406e-b2c9-a2c733c04bc4,needs_game_path_validation,
-Vindicate,Vindicate,testboard,Sorcery,63c1ac21-e3d8-40c2-8c09-3f31c52992ef,needs_game_path_validation,
+Redirect Lightning,Redirect Lightning,testboard,Instant — Lesson,c62b5c22-e058-436f-9575-a01cb2112829,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_redirect_life_cost_and_no_legal_target
+Simian Spirit Guide,Simian Spirit Guide,testboard,Creature — Ape Spirit,44e0ffa3-8915-4c1f-8f1a-4aeea1365f07,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_simian_exiles_for_red_when_it_unlocks_cast
+"Solphim, Mayhem Dominus","Solphim, Mayhem Dominus",testboard,Legendary Creature — Phyrexian Horror,895f23a2-55b7-4cc0-8939-2efaaf097e6f,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_solplhim_indestructible_cost
+Stridehangar Automaton,Stridehangar Automaton,testboard,Artifact Creature — Construct,9070c98b-fd01-4eeb-a4ec-fc464946c7c0,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_stridehangar_adds_thopter_to_treasure
+Swiftfoot Boots,Swiftfoot Boots,testboard,Artifact — Equipment,c8b143ad-43ec-4e0d-a440-e348daa31391,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_swiftfoot_equips_with_one_mana
+The One Ring,The One Ring,testboard,Legendary Artifact,3aa83ed2-f48b-4ce6-a614-2c54ddf50538,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_ring_cast_protection_and_burden
+Vampiric Tutor,Vampiric Tutor,testboard,Instant,ededbdae-d9dc-4206-9335-d7158f2d7700,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_vampiric_tutor_life_and_top
+Vandalblast,Vandalblast,testboard,Sorcery,3567c3c8-b3c7-45b7-935b-b1fdbc973720,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_vandalblast_overload_is_one_sided; projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_vandalblast_single_target_respects_indestructible
+Venerated Stormsinger,Venerated Stormsinger,testboard,Creature — Orc Cleric,4aff2f31-619f-406e-b2c9-a2c733c04bc4,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_venerated_mobilize_in_combat
+Vindicate,Vindicate,testboard,Sorcery,63c1ac21-e3d8-40c2-8c09-3f31c52992ef,verified,projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_vindicate_land
 Starting Town,Starting Town,land_candidates,Land — Town,d04e0975-f401-41b8-a9db-9bcf9cbbce66,needs_game_path_validation,
 Ancient Tomb,Ancient Tomb,land_candidates,Land,23467047-6dba-4498-b783-1ebc4f74b8c2,needs_game_path_validation,
 Bojuka Bog,Bojuka Bog,land_candidates,Land,04b7362d-0490-4cb0-b5d7-2a7732f659ce,needs_game_path_validation,

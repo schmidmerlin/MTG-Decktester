@@ -9,7 +9,7 @@ HERE = Path(__file__).parent
 
 # Add a card only after its rules, pilot use and game-path tests pass.
 # Values identify the focused test(s) providing that evidence.
-VERIFIED = {}
+VERIFIED = json.loads((HERE / 'pilot_validation.json').read_text(encoding='utf8'))['cards']
 
 
 def read_section(path, start, end=None):
@@ -66,7 +66,7 @@ def audit():
             'section': 'testboard' if name in board else 'land_candidates',
             'type': card['type_line'], 'oracle_id': card['oracle_id'],
             'status': 'verified' if evidence else 'needs_game_path_validation',
-            'evidence': evidence,
+            'evidence': '; '.join(evidence.get('tests', [])) if evidence else '',
         })
     return rows
 
@@ -77,7 +77,23 @@ def require_ready(names):
         raise ValueError('Unverified sideboard game paths: ' + ', '.join(missing))
 
 
+def check_selected_pool():
+    from tools.pool_readiness import check_pool
+    _, board, _, _ = load_pool()
+    # A shared-rule test for a different deck cannot replace Zurgo integration.
+    # Every selected card must have a passing deck-specific test.
+    return check_pool(HERE.parents[1], board, ['projects/zurgo/pilot_validation.json'])
+
+
 def main():
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--check', action='store_true', help='Run full deck-specific pool preflight')
+    args = parser.parse_args()
+    if args.check:
+        result = check_selected_pool()
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        raise SystemExit(0 if result['ready'] else 1)
     rows = audit()
     with (HERE / 'sideboard_review.csv').open('w', encoding='utf8', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0]))

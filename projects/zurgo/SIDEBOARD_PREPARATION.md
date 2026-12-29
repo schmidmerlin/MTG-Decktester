@@ -24,16 +24,6 @@ counts. Record those counts in the eventual run. The commander is never sampled.
 The builder refuses unverified cards by default. Its dry-run override is for
 sampling tests only.
 
-Oracle snapshots and valid variants do not establish playable support. No
-sideboard card has yet been certified through the Zurgo game path. Before
-running a variant, implement or reuse each relevant ability and its legal
-pilot decisions, exercise focused game-path tests, and register their evidence
-in `VERIFIED`. Include alternate faces, mana and costs, targets, triggers,
-responses, and opponent interaction where relevant. The existing submitted-list
-simulation does not yet accept sideboard variants.
-
-After support is verified, add a variant runner using the existing Python
-Lab, with separate B3/B4 cohorts, paired game seeds and seats, independent
-sampling seeds, deck hashes, and outcome and card-access tracking. Follow
-`docs/SWAP_TESTS.md` for coverage and reporting. No simulations were run
-during this preparation.
+For current implementation progress, test evidence, remaining gaps and the
+diagnostic gate, see [SIDEBOARD_VERIFICATION.md](SIDEBOARD_VERIFICATION.md).
+The runner refuses to start until the selected pool passes preflight.

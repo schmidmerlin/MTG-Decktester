@@ -13,6 +13,7 @@ from pathlib import Path
 
 
 def run_tests(root, cases):
+    sys.path.insert(0, str(root))
     suite = unittest.TestSuite()
     for case in sorted(set(cases)):
         path, method = case.split("::", 1)

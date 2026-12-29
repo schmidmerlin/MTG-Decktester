@@ -1,1 +1,362 @@
-{"description":"Deck-specific executable validation","cards":{}}
+{
+  "description": "Zurgo game-path checks for sideboard candidates. See SIDEBOARD_VERIFICATION.md for limits.",
+  "cards": {
+    "Abrade": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_abrade_artifact_and_creature_modes"
+      ]
+    },
+    "Aggravated Assault": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_aggravated_assault_pays_for_extra_combat"
+      ]
+    },
+    "Anointed Procession": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_anointed_procession_multiplies_creatures_and_treasure"
+      ]
+    },
+    "Bartolomé del Presidio": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_bartolome_sacrifices_artifact_but_not_itself"
+      ]
+    },
+    "Battle Angels of Tyr": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_battle_angels_myriad_and_damage_rewards"
+      ]
+    },
+    "Blade Historian": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_blade_historian_grants_double_strike_in_combat"
+      ]
+    },
+    "Blood Artist": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_blood_artist_and_venerated_distinguish_deaths"
+      ]
+    },
+    "Bloodghast": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_bloodghast_landfall_returns"
+      ]
+    },
+    "Bolas's Citadel": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_bolas_citadel_uses_life_for_top_spell",
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_citadel_sacrifices_ten_nonlands"
+      ]
+    },
+    "Braids, Cabal Minion": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_braids_sacrifices_each_upkeep"
+      ]
+    },
+    "Carrion Feeder": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_carrion_feeder_sacrifices_without_mana"
+      ]
+    },
+    "Chrome Mox": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_chrome_mox_imprints_colored_nonartifact"
+      ]
+    },
+    "Dark Ritual": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_dark_ritual_mana_and_zone"
+      ]
+    },
+    "Dawn's Truce": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_dawn_gift_and_expiration"
+      ]
+    },
+    "Demonic Tutor": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_demonic_tutor_to_hand"
+      ]
+    },
+    "Enlightened Tutor": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_enlightened_tutor_top_artifact_or_enchantment"
+      ]
+    },
+    "Flare of Fortitude": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_flare_requires_nontoken_white_for_free"
+      ]
+    },
+    "Forsaken Miner": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_forsaken_miner_recovers_on_crime"
+      ]
+    },
+    "Gamble": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_gamble_search_then_random_discard"
+      ]
+    },
+    "Gravecrawler": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_gravecrawler_requires_zombie"
+      ]
+    },
+    "Helping Hand": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_helping_hand_returns_eligible_tapped",
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_helping_hand_rejects_large_creature"
+      ]
+    },
+    "Impact Tremors": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_impact_tremors_triggers_for_each_token"
+      ]
+    },
+    "Iroas, God of Victory": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_iroas_prevents_attacking_creature_damage"
+      ]
+    },
+    "Jeska's Will": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_jeskas_will_both_with_commander"
+      ]
+    },
+    "Karlach, Fury of Avernus": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_karlach_adds_combat_without_attacking"
+      ]
+    },
+    "Marionette Apprentice": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_marionette_artifact_death"
+      ]
+    },
+    "Mayor Tong of Chin Village": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_mayor_blocks_opponent_commander_choice"
+      ]
+    },
+    "Mox Amber": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_mox_amber_requires_legend"
+      ]
+    },
+    "Mox Diamond": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_mox_diamond_discards_land",
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_mox_diamond_without_land_does_not_enter"
+      ]
+    },
+    "Mox Opal": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_mox_opal_requires_three_artifacts"
+      ]
+    },
+    "Ojer Axonil, Deepest Might": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_ojer_and_solphim_amplify_damage_not_loss",
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_ojer_land_transforms_after_red_damage"
+      ]
+    },
+    "Ophiomancer": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_ophiomancer_upkeep_condition"
+      ]
+    },
+    "Orcish Bowmasters": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_bowmasters_enter_and_extra_draw_amass"
+      ]
+    },
+    "Ranger-Captain of Eos": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_ranger_tutors_and_protects_payoff"
+      ]
+    },
+    "Redirect Lightning": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_redirect_life_cost_and_no_legal_target"
+      ]
+    },
+    "Simian Spirit Guide": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_simian_exiles_for_red_when_it_unlocks_cast"
+      ]
+    },
+    "Solphim, Mayhem Dominus": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_solplhim_indestructible_cost"
+      ]
+    },
+    "Stridehangar Automaton": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_stridehangar_adds_thopter_to_treasure"
+      ]
+    },
+    "Swiftfoot Boots": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_swiftfoot_equips_with_one_mana"
+      ]
+    },
+    "The One Ring": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_ring_cast_protection_and_burden"
+      ]
+    },
+    "Vampiric Tutor": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_vampiric_tutor_life_and_top"
+      ]
+    },
+    "Vandalblast": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_vandalblast_overload_is_one_sided",
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_vandalblast_single_target_respects_indestructible"
+      ]
+    },
+    "Venerated Stormsinger": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_venerated_mobilize_in_combat"
+      ]
+    },
+    "Vindicate": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_vindicate_land"
+      ]
+    }
+  }
+}

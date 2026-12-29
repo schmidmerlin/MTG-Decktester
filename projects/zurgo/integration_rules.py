@@ -129,11 +129,11 @@ class EventRules:
                 n = self.name(source)
                 if source is not entering and entering.kind == 'unit':
                     if n == 'Purphoros, God of the Forge':
-                        self.queue_ability(source, n, lambda: self.hit_all(2, damage=True))
+                        self.queue_ability(source, n, lambda s=source: self.hit_all(2, damage=True, source=s))
                     elif n == 'General Kreat, the Boltbringer':
-                        self.queue_ability(source, n, lambda: self.hit_all(1, damage=True))
+                        self.queue_ability(source, n, lambda s=source: self.hit_all(1, damage=True, source=s))
                     elif n == "Warleader's Call":
-                        self.queue_ability(source, n, lambda: self.hit_all(1, damage=True))
+                        self.queue_ability(source, n, lambda s=source: self.hit_all(1, damage=True, source=s))
                     elif n == 'Elas il-Kor, Sadistic Pilgrim':
                         self.queue_ability(source, n, lambda: self.gain_life(1))
                 if n == 'Belladonna Took' and entering.token:

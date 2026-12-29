@@ -234,6 +234,9 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
             for source, _ in sources:
                 source.tapped = False
 
+    def allow_main_cast(self, name):
+        return True
+
     def play_main(self, allow_land=True):
         land_played = False
         for _ in range(100):
@@ -266,6 +269,8 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
             commander = not any(x.commander for x in self.units(0))
             for k in self.hand + self.exiled_playable + ([self.cmd] if commander else []):
                 name = self.cards[k]['name']
+                if not self.allow_main_cast(name):
+                    continue
                 if self.cards[k]['kind'] == 'land' and name not in (FELL, MALAKIR):
                     continue
                 if name in RESPONSES:

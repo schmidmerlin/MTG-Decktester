@@ -93,7 +93,7 @@ class CombatRules:
                 self.token('Soldier', 1, 1, types=('Soldier', 'Artifact'))
         elif name == 'Arabella, Abandoned Doll':
             amount = sum(x.power <= 2 for x in self.units(0))
-            self.hit_all(amount, damage=True)
+            self.hit_all(amount, damage=True, source=source)
             self.gain_life(amount)
         elif name == 'Aurelia, the Warleader':
             for x in self.units(0):
