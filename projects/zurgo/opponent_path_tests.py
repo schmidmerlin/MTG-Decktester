@@ -3,7 +3,77 @@ import unittest
 from projects.zurgo.sideboard_path_tests import table, permanent, mana, cast
 
 
+def counter_pool(t, seat):
+    from profile_answers import COUNTERS
+    for p in t.players[1:]:
+        p.response_pool = []
+        t.refresh_answers(p.seat)
+    p = t.players[seat]
+    p.response_pool = [dict(kind='counter', spell=COUNTERS[0], pos=1, used=False)]
+    p.mana = 5
+    t.refresh_answers(seat)
+
+
 class OpponentPathTests(unittest.TestCase):
+    def test_abstract_counters_are_blue_in_both_brackets(self):
+        for bracket in ('B3', 'B4'):
+            for blast in ('Pyroblast', 'Red Elemental Blast'):
+                with self.subTest(bracket=bracket, blast=blast):
+                    t = table(blast, bracket=bracket)
+                    mana(t)
+                    t.hand.append(blast + '#1')
+                    counter_pool(t, 1)
+                    self.assertFalse(t.counter_development(0, 'commander'))
+                    self.assertNotIn(blast + '#1', t.hand)
+                    self.assertEqual(t.players[1].answers['counter'], 0)
+                    self.assertTrue(any(c.zone == 'graveyard' and c.colors == {'U'}
+                                        for c in t.opponent_cards))
+
+    def test_abstract_counter_without_red_mana_still_resolves(self):
+        t = table('Pyroblast')
+        t.hand.append('Pyroblast#1')
+        counter_pool(t, 1)
+        self.assertTrue(t.counter_development(0, 'commander'))
+        self.assertIn('Pyroblast#1', t.hand)
+
+    def test_blast_saves_real_commander_cast(self):
+        for bracket in ('B3', 'B4'):
+            t = table('Pyroblast', bracket=bracket)
+            mana(t)
+            t.hand.append('Pyroblast#1')
+            counter_pool(t, 1)
+            self.assertTrue(t.cast_action(t.cmd))
+            self.assertTrue(any(u.commander for u in t.units(0)))
+            self.assertNotIn('Pyroblast#1', t.hand)
+
+    def test_blast_can_save_a_countered_wipe(self):
+        t = table('Red Elemental Blast')
+        mana(t)
+        t.hand.append('Red Elemental Blast#1')
+        counter_pool(t, 1)
+        target = t.add(1, 'unit', 10, 10)
+        self.assertFalse(t.intercept(0, 'wipe', [target]))
+        self.assertNotIn('Red Elemental Blast#1', t.hand)
+
+    def test_noncreature_counter_cannot_counter_commander(self):
+        from profile_answers import COUNTERS
+        t = table('Pyroblast')
+        mana(t)
+        t.hand.append('Pyroblast#1')
+        counter_pool(t, 1)
+        t.players[1].response_pool[0]['spell'] = next(s for s in COUNTERS if s.name == 'Negate')
+        self.assertFalse(t.counter_development(0, 'commander'))
+        self.assertIn('Pyroblast#1', t.hand)
+        self.assertFalse(t.players[1].response_pool[0]['used'])
+
+    def test_abstract_counter_on_opponent_is_not_blasted(self):
+        t = table('Pyroblast')
+        mana(t)
+        t.hand.append('Pyroblast#1')
+        counter_pool(t, 2)
+        self.assertTrue(t.counter_development(1, 'commander'))
+        self.assertIn('Pyroblast#1', t.hand)
+
     def test_archivist_search_draws_after_search(self):
         t = table('Archivist of Oghma')
         permanent(t, 'Archivist of Oghma')
