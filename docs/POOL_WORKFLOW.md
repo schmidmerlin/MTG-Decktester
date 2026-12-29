@@ -60,3 +60,13 @@ Run positive and relevant negative cases, inspect failures, correct the
 implementation or test as appropriate and rerun. Register only passing
 executable tests. Continue through the requested pool and rerun preflight.
 If a real blocker remains, report the exact failure and attempted fixes.
+
+## Autonomous card approval
+
+The development chat may approve a card for the selected pool without
+separate user approval once its implementation is connected to the actual
+game path, relevant deterministic tests pass and the test identifiers are
+registered. Run the pool preflight to confirm the complete selected pool.
+If it fails, diagnose, fix and rerun within the authorised scope.
+Approval is based on executable evidence, never on metadata alone.
+Statistical simulations still require the user's task authorisation.
