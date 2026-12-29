@@ -21,6 +21,17 @@ a gap. Keep deck priorities and integration tests in projects/<deck>. Aragorn
 is a reference for integration, not a source of universal pilot priorities.
 Historical results remain tied to their original model and inputs.
 
+## Copyable shell and reference
+
+Copy templates/deck_project/ to projects/<deck-id> and fill it from the
+submitted deck. The shell is deliberately empty and refuses execution.
+projects/aragorn/reference_adapter.py demonstrates the contract using the
+existing Aragorn pilot. Read its limitations before reusing the pattern.
+tools/deck_project.py provides a small unchanged-deck diagnostic with a
+fingerprint and raw output. It does not replace the swap workflow or the
+complete HTML report. A new deck must implement and validate its own adapter.
+Kastral has historical results but no integrated pilot in this repository.
+
 ## Order of work
 
 1. **Read the assignment and inspect the baseline.** Identify the requested
