@@ -1,29 +1,39 @@
-# Regelfreigabe – offen
+# Zurgo – Prüfstatus und Freigabekriterien
 
-`card_evaluation_ready` bleibt false. Die bisherige Implementierung enthält keine vollständige Regelengine. Dieser Stand erfüllt die Freigabekriterien noch nicht.
+## Geltender Umfang
 
-## Änderungen
+Ziel ist die Anwendung des bestehenden Python-Testers auf Zurgo.
+Die Freigabe betrifft die für die Liste und den beauftragten Pool
+relevante Logik. Eine allgemeine Magic-Regelengine ist kein Ziel.
+B3/B4 bleiben abstrahierte Gegnerprofile. Ergänze ihre Fähigkeiten nur,
+wenn eine konkrete relevante Interaktion sonst systematisch verzerrt wird.
 
-- `resolution.py` enthält Passreihenfolge mit zurückgesetzten Pässen bei Aktionen, APNAP-Sortierung und Zonenreferenzen mit Objektgenerationen.
-- Die Triggerauflösung verwendet die Passreihenfolge und APNAP-Sortierung. Derzeit passen die Prioritätsinhaber im aufrufenden Pfad stets. Legale Antworten aus allen Händen und Fähigkeiten sind noch nicht in dieser Runde auswählbar.
-- Der Listenpfad erfasst Zonenwechsel beim Ziehen, Ausspielen, Landspiel und beim Verlassen des Spielfelds. Die Zonenreferenzen sind noch nicht für sämtliche Ziele und Fähigkeiten verbindlich.
-- Vier zusätzliche Tests prüfen die Bausteine und einen realen Commander-Zonenwechsel.
+## Bisherige Nachweise
 
-## Prüfung
+Der Zweig des Regelaudits enthält 151 bestandene Tests und je zehn
+abgeschlossene B3/B4-Diagnosepartien. Mehrfachziele wurden zusätzlich
+geprüft. Die Diagnosen belegen einen ausführbaren Pfad, keine belastbare
+Deckstärke. Die vorhandenen Nachweise bleiben ihrem Versionsstand zugeordnet.
 
-`python3 -m projects.zurgo.full_preflight` bestand mit 90 Tests im kombinierten Zurgo-Paket, 7 Fixture-Tests und 52 Lab-Tests. `python3 -m projects.zurgo.full_diagnostics --out /tmp/neue-diagnose.json` wiederholte je zehn Partien. B3 endete 5/5, B4 2/8. Die Evidenz liegt in [full_diagnostic_evidence.json](full_diagnostic_evidence.json). N300 wurde nicht ausgeführt.
+`card_evaluation_ready` bleibt vorerst false. Diese Dokumentänderung
+erteilt keine technische Freigabe.
 
-## Offene Freigabekriterien
+## Nächste Prüfung
 
-1. Prioritätsrunden mit tatsächlichen legalen Aktionen, Gegenzaubern, mehreren Zielen, Zieländerungen und Ersatzeffekten verbinden. Die bestehenden synchronen Antwortpfade umgehen diese Auswahl weiterhin.
-2. Kampfziele und gegnerische Fähigkeiten erweitern. Insbesondere Planeswalker und alternative Kampfziele sind im Lab-Kampf weiterhin nicht vollständig repräsentiert.
-3. Zonenreferenzen für alle Karten, Kopien, Kosten, Abwürfe, Exil- und Rückkehrketten verbindlich machen. Der Ledger allein ersetzt die bisherigen Zustände noch nicht.
-4. Pilotwahl gegen legale Alternativen systematisch testen und alle relevanten Fähigkeiten aller 96 Karten in gezielten Spielabläufen nachweisen. Das bisherige Register und die Diagnosen reichen dafür nicht aus.
+1. Für jede relevante Fähigkeit Kosten, Bedingungen, Ziele, Zeitpunkt und
+   Folgen im tatsächlichen Spielpfad prüfen. Positive und negative Fälle
+   sowie gegebenenfalls Mehrfachziele und Zonenwechsel abdecken.
+2. Reaktionsfenster, Schutz, Trigger und Kampfziele dort ergänzen, wo sie
+   Zurgo oder die beauftragten Karten beeinflussen. Konkrete Szenarien
+   gegen vorhandene B3/B4-Profile prüfen. Allgemeine Prioritätsrunden,
+   Zonenverwaltung oder gegnerische Fähigkeiten nur bei nachgewiesenem
+   Bedarf erweitern.
+3. Pilotwahl bei Manareserven, Opfern, zusätzlichen Kämpfen, Zielen und
+   Kartenwahl gegen legale Alternativen prüfen. Verbleibende Annahmen
+   und ihren möglichen Einfluss auf die Bewertung dokumentieren.
+4. Preflight, betroffene Tests und Regressionen ausführen. Nach Änderungen
+   die B3/B4-Diagnose wiederholen. Freigabe erst nach Nachweis der
+   relevanten Fähigkeiten und ohne ungelöste wesentliche Verzerrung.
 
-Es gab keinen technischen Abbruch der Diagnose. Die oben genannten funktionalen Lücken verhindern die Regelfreigabe. Die bisherigen Branches und die eingereichte Deckliste bleiben unverändert.
-
-## Weiterer Prüfstand
-
-Mehrfachziele werden vor der Bezahlung auf Eindeutigkeit und Legalität geprüft. Bei Clever Concealment und Untimely Malfunction werden einzelne Ziele bei Auflösung erneut geprüft. Zwei zusätzliche Tests decken doppelte und zwischenzeitlich entfernte Ziele ab.
-
-Die erneute Vorprüfung bestand mit 92 Zurgo-/Review-/Resolution-Tests, 7 Fixture-Tests und 52 Lab-Tests. Die erneuten Diagnosen endeten mit B3 5/5 und B4 2/8. Vollständige Prioritätsantworten, alternative Kampfziele, verbindliche Zonenreferenzen und der vollständige Fähigkeitsnachweis bleiben offen. Die Freigabe bleibt gesperrt.
+N300 bleibt einem gesonderten Auftrag vorbehalten. Eine Testzahl,
+Oracle-Abgleich oder ein gefülltes Register allein genügt nicht.
