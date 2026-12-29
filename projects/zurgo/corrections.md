@@ -12,6 +12,16 @@ when loading. The list contains 99 library cards and one commander.
 - mardu_land_rules.py handles land mana options, typed fetch targets and
   conditional entry. Unit tests cover representative conditions.
 
+## Tactical policy prototype
+
+combat_policy.py searches a bounded set of post-damage sacrifice and
+Reconnaissance choices, including opponent damage, token departures,
+mana expiring between phases and diminishing value of cards. Its numerical
+weights are provisional. Seven focused tests exercise synthetic positions.
+The policy needs a game adapter to supply legal actions and to resolve and
+replan after each action. The search does not yet model full trigger stacks,
+opponent responses, colored mana payments or all sacrifice synergies.
+
 ## Open integration
 
 No Zurgo game adapter is installed. The primitives are not connected to
