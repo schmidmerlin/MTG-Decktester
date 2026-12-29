@@ -17,3 +17,11 @@ preflight to the selected pool before any authorised simulation.
    configuration and results under [WORKFLOW.md](WORKFLOW.md).
 
 An inventory or metadata entry alone does not validate a card.
+
+## Scope of coverage
+
+Validate the selected deck and requested pool against the existing tester.
+Use targeted game situations for relevant timing, targets, zone changes
+and pilot choices. Extend shared rules or opponent abstractions when
+needed to avoid material bias. A universal rules engine is not required.
+Record unresolved material gaps and keep the affected evaluation blocked.
