@@ -17,3 +17,35 @@ preflight to the selected pool before any authorised simulation.
    configuration and results under [WORKFLOW.md](WORKFLOW.md).
 
 An inventory or metadata entry alone does not validate a card.
+
+## Resolve blocked verification
+
+A failed pool preflight is a work list, not a reason to stop development.
+The statistical simulation gate does not apply to implementing cards or
+running focused deterministic tests through the actual deck game path.
+
+For each missing card
+
+1. Inspect the Oracle text and existing implementations. Identify the
+   missing ability, pilot choice or executable test.
+2. Implement the required behaviour within the authorised scope. For Zurgo,
+   keep the shared engine and B3/B4 opponents unchanged and use the deck
+   project and existing interfaces.
+3. Construct a deterministic game state and invoke the same casting,
+   activation, combat or trigger path used in play. Assert costs, legal
+   targets, state changes and resulting events. Cover relevant negative
+   cases and pilot choices. A metadata entry, generic cast test or
+   isolated helper alone is insufficient.
+4. Run these tests directly with unittest, without first requiring
+   check_pool to pass. Fix failures and repeat. Small targeted diagnostic
+   scenarios are permitted for verification within the assignment.
+5. Register the passing test identifiers and actual implementation paths.
+   Run check_pool again for the requested pool. Continue with the next
+   missing card until the pool passes or a concrete technical limitation
+   is documented with attempted fixes.
+
+When preflight fails, distinguish missing registration, missing
+implementation and failing tests. Never mark a card ready by adding
+placeholder tests or skipping failures. Statistical swap runs remain
+blocked for unverified cards. Once preflight passes, continue the
+authorised test workflow without asking for a routine approval.
