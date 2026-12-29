@@ -49,3 +49,14 @@ implementation and failing tests. Never mark a card ready by adding
 placeholder tests or skipping failures. Statistical swap runs remain
 blocked for unverified cards. Once preflight passes, continue the
 authorised test workflow without asking for a routine approval.
+
+## Autonomous test development
+
+The assigned development chat must design, write and run the focused
+tests needed to verify each card. Existing tests may be reused when
+they actually exercise the relevant behaviour. Do not ask the user to
+write tests, specify test cases or approve routine test execution.
+Run positive and relevant negative cases, inspect failures, correct the
+implementation or test as appropriate and rerun. Register only passing
+executable tests. Continue through the requested pool and rerun preflight.
+If a real blocker remains, report the exact failure and attempted fixes.
