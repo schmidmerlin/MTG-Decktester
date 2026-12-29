@@ -1,0 +1,18 @@
+{
+  "report_title": "Zurgo · B3 · N300 retest",
+  "description": "296 abgeschlossene Spiele, 127 Siege. Drawn und T4 verwenden den gespeicherten Zugriff inklusive Tutorzugriff. Technische Fälle ausgeschlossen. Commander ohne Drawn-/T4-Rang. Mindest-N 20 für Ränge. Windcrag Siege: recorded cast attempts in completed games, Mardu 44. Previous N300 remains separate. Pilot and opponents unchanged.",
+  "technical_limits": 4,
+  "outcomes": {
+    "B3": {
+      "loss": 169,
+      "limit": 4,
+      "win": 127
+    }
+  },
+  "completed": 296,
+  "wins": 127,
+  "overall_wr": 42.9054054054054,
+  "windcrag_cast_modes": {
+    "Mardu": 44
+  }
+}
