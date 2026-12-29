@@ -16,3 +16,7 @@ current assignment and its scope.
   procedure in [POOL_WORKFLOW.md](docs/POOL_WORKFLOW.md). Run focused
   game-path tests directly before registering them. Do not bypass the
   statistical simulation gate.
+
+- Develop and run the necessary focused tests autonomously within the
+  assigned scope. Fix failures and rerun before registering evidence.
+  No separate approval is needed for routine verification.
