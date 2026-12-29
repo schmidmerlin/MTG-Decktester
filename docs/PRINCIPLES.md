@@ -24,11 +24,11 @@ B3 und B4 unterscheiden sich durch Ressourcen, Zugriff, Geschwindigkeit, Strateg
 
 Die Testdeckperspektive ist keine Anweisung zur gegnerischen Angriffszielwahl. Die bisherige Vorgabe bleibt bestehen: Gegner dürfen nicht pauschal ausschliesslich Aragorn angreifen. Vollständige realistische Tischpolitik ist ebenso wenig ein Selbstzweck. Änderungen der Zielpolitik separat begründen und besprechen.
 
-Für neue Decks gilt dieselbe Grenze. Bestimme die notwendige Logik aus
-den Fähigkeiten und Entscheidungen des Testdecks. Eine allgemeine
-Regelengine ist keine Freigabevoraussetzung. Prüfe abstrakte Gegner und
-vereinfachte Zeit- oder Zonenmodelle anhand konkreter Verzerrungen.
-Wesentliche ungeklärte Wirkungen verhindern die Bewertung.
+Für den aktuellen Zurgo-Auftrag bleiben die gemeinsame Engine und die
+B3/B4-Gegnerprofile unverändert. Neue Karten werden im Deckprojekt an die
+bestehenden Schnittstellen angebunden und getestet. Danach beobachtet man
+ihre Nutzung im Spiel und verbessert bei Bedarf die eigene Pilotlogik.
+Nicht abbildbare Wirkungen werden dokumentiert.
 
 ## Karten, Decks und Struktur
 
