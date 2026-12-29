@@ -18,6 +18,10 @@ BOARD_SPELLS = {
     "Jeska's Will", "Dawn's Truce", 'Flare of Fortitude', 'Redirect Lightning', 'Pyroblast', 'Red Elemental Blast',
 }
 TARGETED = {'Abrade', 'Vindicate', 'Vandalblast'}
+# Names in the Lab's counter pool whose spells are blue. Unknown names are
+# deliberately not inferred from their ability to counter a spell.
+BLUE_COUNTERS = {'Counterspell', 'Arcane Denial', 'Negate', 'Mana Drain',
+                 'An Offer You Can’t Refuse', 'Dovin’s Veto'}
 # Extend the same spell dispatch used by the base pilot.
 SPELLS.update(BOARD_SPELLS)
 REMOVAL.update(TARGETED)
@@ -896,7 +900,57 @@ class SideboardRules(OpponentObjects):
     def answer(self, i, kind, why):
         if i and getattr(self, 'ranger_lock', False) and kind in ('counter', 'remove', 'wipe'):
             return False
-        return super().answer(i, kind, why)
+        selected = None
+        if i and kind == 'counter' and hasattr(self.players[i], 'response_pool'):
+            previous = getattr(self, 'counter_window', '')
+            self.counter_window = why
+            try:
+                selected = self.select_answer(i, kind)
+            finally:
+                self.counter_window = previous
+        result = super().answer(i, kind, why)
+        if result and i and kind == 'counter':
+            self.last_counter_seat = i
+            self.last_counter_name = selected['spell'].name if selected else None
+        return result
+
+    def respond_to_abstract_counter(self, caster):
+        """Offer a blast against the named counter selected by the Lab."""
+        if caster != 0 or getattr(self, 'blast_response', False):
+            return True
+        seat = getattr(self, 'last_counter_seat', None)
+        name = getattr(self, 'last_counter_name', None)
+        if seat is None or name not in BLUE_COUNTERS:
+            return True
+        if not any(self.cards[k]['name'] in ('Pyroblast', 'Red Elemental Blast')
+                   and self.mana_plan(self.card_cost(self.cards[k]['name'])) is not None
+                   for k in self.hand):
+            return True
+        card = self.opponent_card(name, seat, colors=('U',),
+                                  types=('Instant',), zone='hand')
+        self.blast_response = True
+        try:
+            # True means the counter resolved. The explicit spell path handles
+            # the blast's cost, targets, possible counter and zone changes.
+            return self.cast_opponent_spell(card, lambda: None)
+        finally:
+            self.blast_response = False
+
+    def counter_development(self, i, kind):
+        countered = super().counter_development(i, kind)
+        if countered and i == 0 and not getattr(self, 'blast_response', False):
+            if not self.respond_to_abstract_counter(i):
+                self.note('counter_overcome', player=i, kind=kind)
+                return False
+        return countered
+
+    def intercept(self, i, why, targets):
+        countered = super().intercept(i, why, targets)
+        if countered and i == 0 and not getattr(self, 'blast_response', False):
+            if not self.respond_to_abstract_counter(i):
+                self.note('counter_overcome', player=i, kind=why)
+                return False
+        return countered
 
     def finish(self):
         if self.winner is None and self.players[0].alive:
