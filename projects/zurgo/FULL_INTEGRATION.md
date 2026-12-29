@@ -48,13 +48,20 @@ Der Ausgabepfad der Diagnose muss neu sein. Der Registergenerator verwendet die 
 
 Die [Diagnoseevidenz](full_diagnostic_evidence.json) enthält Seeds, Sitzpositionen, Ergebnisse sowie Ereignis-, Karten- und Triggerzahlen je Partie. Diese kleinen Stichproben dienen der Fehlersuche. Siegquoten sind daraus nicht belastbar ableitbar.
 
-## Verbleibende Unterstützung nach Priorität
+## Historischer Prüfstand
+
+Die folgende Liste beschreibt die damaligen offenen Punkte. Für die
+aktuelle Entscheidung, welche Ergänzungen erforderlich sind, gilt
+[RULES_RELEASE_STATUS.md](RULES_RELEASE_STATUS.md). Allgemeine
+Regelimplementierungen sind nur bei relevanter Wirkung auf das Testdeck nötig.
+
+## Verbleibende Unterstützung nach damaliger Priorität
 
 1. **Regelgenauigkeit der Reaktionen.** Der lokale Stapel und die Triggerwarteschlange bilden die verwendeten Antwortpfade ab. Es fehlen vollständige Prioritätsrunden, frei wählbare Triggerreihenfolgen und alle gegnerischen Fähigkeiten und Zieländerungen. Besonders Mehrfachziele und sich überlagernde Ersatzeffekte brauchen weitere Zustandsfälle.
 2. **Gegnerische Permanents und Kampfziele.** Die Profile besitzen keine vollständigen Decklisten. Manawerte, Farben und Ressourcen werden teilweise angenähert. Gegnerische Angriffe auf eigene Planeswalker und sämtliche alternativen Kampfziele sind im Lab-Modell unvollständig.
 3. **Zonen und Sonderfälle.** Bibliothek, Abwurf und einzelne Exil- beziehungsweise Rückkehrpfade werden gezielt geführt. Eine allgemeine Friedhofs- und Exilverwaltung mit allen Wechselwirkungen fehlt. Länger verkettete Kopier-, Transformations- und Opferfolgen benötigen weitere gezielte Prüfungen.
 4. **Pilotentscheidungen.** Ziele, Schutzfenster, Opfer und Manareserven folgen nachvollziehbaren Heuristiken. Es fehlen systematische Vergleiche aller legalen Alternativen und eine vollständige Prüfung jedes Modus in jeder Spielsituation.
-5. **Kartennutzung im realen Ablauf.** Einige Karten wurden in den begrenzten Diagnosen nicht gezogen oder nicht eingesetzt. Die CSV weist diese Fälle aus. Die vorhandenen Tests decken Teile davon gezielt ab. Für eine vollständige Freigabe sind verbleibende Fähigkeiten im tatsächlichen Spielpfad einzeln nachzuweisen.
+5. **Kartennutzung im realen Ablauf.** Einige Karten wurden in den begrenzten Diagnosen nicht gezogen oder nicht eingesetzt. Die CSV weist diese Fälle aus. Die vorhandenen Tests decken Teile davon gezielt ab. Für die Freigabe sind relevante Fähigkeiten im tatsächlichen Spielpfad nachzuweisen. Fehlende Beobachtungen in Zufallspartien lassen sich durch gezielte Spielsituationen prüfen.
 
 ## Grenzen der Abnahme
 
