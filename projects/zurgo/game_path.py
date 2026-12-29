@@ -51,6 +51,34 @@ def game_class():
             if any(self.z_count(x) for x in ('Esper Sentinel',)):
                 raise NotImplementedError('Cast trigger not yet connected')
 
+        def haste(self):
+            return self.has('Rising of the Day') or super().haste()
+
+        def effective_power(self, p):
+            power = super().effective_power(p)
+            if p['cre'] and self.has("Warleader's Call"):
+                power += 1
+            if (p['cre'] and not p['token'] and
+                'Legendary' in self.card_type(p['n']) and self.has('Rising of the Day')):
+                power += 1
+            return power
+
+        def effective_toughness(self, p):
+            return super().effective_toughness(p) + int(
+                p['cre'] and self.has("Warleader's Call"))
+
+        def resolve(self, n):
+            if n == 'Grand Crescendo':
+                from attack_events import SPECS
+                self.z_create(SPECS['Citizen'], self.current_x)
+                for p in self.creatures():
+                    p['indestructible'] = True
+                self.grave.append(n)
+            elif n in ('Rising of the Day', "Warleader's Call"):
+                self.addperm(n)
+            else:
+                super().resolve(n)
+
         def enter_cre(self, p):
             self.z_enter(p)
 
@@ -82,13 +110,21 @@ def game_class():
         def mainphase(self):
             if self.combat_done:
                 self.z_end_step()
+                for p in self.board:
+                    p.pop("indestructible", None)
                 return
             # Re-evaluate available mana after each resolved spell.
             for _ in range(12):
                 chosen = None
                 for n in candidates(self.hand, self.has('Zurgo Stormrender')):
-                    plan = self.payment(n)
+                    x = 0
+                    if n == 'Grand Crescendo':
+                        x = next((v for v in range(8, 0, -1) if self.payment(n, v)), 0)
+                        if not x:
+                            continue
+                    plan = self.payment(n, x)
                     if plan is not None:
+                        self.planned_x = {n: x}
                         chosen = (n, plan)
                         break
                 if chosen is None:

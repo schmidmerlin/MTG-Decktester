@@ -6,6 +6,7 @@ legal attackers and their defending players, then handles blockers and damage.
 from token_events import TokenSpec
 
 SPECS = {
+    'Citizen': TokenSpec('Citizen', 1, 1, frozenset({'Creature', 'Citizen'}), frozenset('GW')),
     'Warrior': TokenSpec('Warrior', 1, 1, frozenset({'Creature', 'Warrior'}),
                          frozenset('R'), True, True, True),
     'Human': TokenSpec('Human', 1, 1, frozenset({'Creature', 'Human'}),

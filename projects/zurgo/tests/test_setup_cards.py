@@ -49,3 +49,29 @@ class SetupCards(unittest.TestCase):
         self.assertIsNotNone(plan)
         g.pay(plan)
         self.assertEqual(g.life, before - 1)
+
+    def test_rising_haste_and_legendary_bonus(self):
+        g = game_class()(['Plains', 'Mountain', 'Swamp'] * 12, 7)
+        g.board.clear()
+        g.hand = ['Rising of the Day']
+        g.turn = 3
+        for land in ['Plains', 'Mountain', 'Swamp'] * 5:
+            g.playland(land)
+        g.mainphase()
+        z = g.permanents('Zurgo Stormrender')[0]
+        self.assertTrue(g.z_ready(z))
+        self.assertEqual(g.effective_power(z), 4)
+
+    def test_warleader_buff_and_crescendo(self):
+        g = game_class()(['Plains', 'Mountain', 'Swamp'] * 12, 7)
+        g.board.clear()
+        g.hand = ["Warleader's Call", 'Grand Crescendo']
+        g.turn = 3
+        for land in ['Plains', 'Mountain', 'Swamp'] * 5:
+            g.playland(land)
+        g.mainphase()
+        z = g.permanents('Zurgo Stormrender')[0]
+        self.assertEqual(g.effective_power(z), 4)
+        self.assertEqual(g.effective_toughness(z), 4)
+        self.assertIn([3, 'Grand Crescendo'], g.cast_log)
+        self.assertTrue(z.get('indestructible'))
