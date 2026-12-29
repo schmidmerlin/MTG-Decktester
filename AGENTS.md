@@ -11,3 +11,8 @@ current assignment and its scope.
   cards or switch engines without an explicit instruction.
 - Follow [reporting](docs/REPORTING.md) and
   [publication](docs/GITHUB_PAGES.md) for authorised test results.
+
+- A blocked pool preflight is a development task. Follow the recovery
+  procedure in [POOL_WORKFLOW.md](docs/POOL_WORKFLOW.md). Run focused
+  game-path tests directly before registering them. Do not bypass the
+  statistical simulation gate.
