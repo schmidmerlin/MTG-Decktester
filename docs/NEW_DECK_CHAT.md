@@ -6,6 +6,15 @@ sets the scope. Use the [project principles](PRINCIPLES.md) for architecture,
 for simulations and review. [Pool validation](POOL_WORKFLOW.md) defines the
 preflight contract. Do not start later assignments automatically.
 
+## Scope of deck integration
+
+Apply the existing tester to the selected deck and determine the logic
+needed for its cards and pilot. Reuse shared rules and abstract B3/B4
+profiles. Expand the model where a concrete interaction would otherwise
+materially distort evaluation. A complete Magic rules engine and complete
+opponent decks are outside the default scope. Record limitations and
+validate relevant positive and negative situations in the actual game path.
+
 ## 0. Understand the project
 
 Read the current branch, assignment and relevant project files. Inspect the
