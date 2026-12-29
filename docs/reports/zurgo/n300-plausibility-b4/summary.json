@@ -1,0 +1,16 @@
+{
+  "report_title": "Zurgo · B4 · Plausibility review",
+  "description": "297 abgeschlossene Spiele, 47 Siege. Drawn und T4 verwenden den gespeicherten Zugriff inklusive Tutorzugriff. Technische Fälle ausgeschlossen. Commander ohne Drawn-/T4-Rang. Mindest-N 20 für Ränge. Qualitative review of all 96 cards. High concern means a plausible pilot or implementation bottleneck worth checking, not proof of weak card performance. Watch means a narrower question. Insufficient direct evidence is used for lands. The same deck-role assessment is shown in both brackets.",
+  "technical_limits": 3,
+  "outcomes": {
+    "B4": {
+      "win": 47,
+      "loss": 250,
+      "timeout": 1,
+      "limit": 2
+    }
+  },
+  "completed": 297,
+  "wins": 47,
+  "overall_wr": 15.824915824915825
+}
