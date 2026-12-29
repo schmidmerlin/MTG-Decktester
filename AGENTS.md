@@ -1,6 +1,7 @@
 # MTG Decktester
 
 Use [the central workflow](docs/WORKFLOW.md) for test and review decisions.
+For a new deck, first read [the new-chat work order](docs/NEW_DECK_CHAT.md).
 
 - Gemeinsamen Regelkern und Pilotentscheidungen von deckbezogenen Prioritäten trennen. Deckspezifische Anpassungen im jeweiligen Projekt ablegen.
 - Vor Simulationen müssen alle Karten des gewählten Pools im verwendeten Pilot implementiert und mit gezielten Regeltests geprüft sein. Fehlende Karten benennen und den Lauf stoppen. Keine stillen Ausschlüsse oder Platzhalter.
