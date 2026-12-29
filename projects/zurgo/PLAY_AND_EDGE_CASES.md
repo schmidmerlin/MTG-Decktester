@@ -271,3 +271,70 @@ Nutze gezielte Spielzustände sowie kurze feste B3/B4-Seeds. Nach
 Korrekturen die betroffenen Tests und Regressionen wiederholen. Die
 gemeinsame Engine und Gegner bleiben unverändert. Kein neuer N300-Lauf
 ohne Auftrag.
+
+## 9. Vorprüfung anhand von N300 und Code
+
+Keine neuen Spiele ausgeführt. Die folgenden Codebefunde beziehen sich auf
+`codex/zurgo-n300-20261229`. Die Auswirkung auf die Winrate ist ungeprüft.
+
+### Konkrete Abweichungen und Verdachtsfälle
+
+1. **Caesar – konkrete Modusabweichung.** In
+   `integration_combat.py::resolve_attack` opfert der Pilot ausschliesslich
+   Token und erzeugt danach stets Soldaten plus Schaden oder Draw. Oracle
+   erlaubt andere Kreaturen und zwei beliebige verschiedene Modi. Schaden
+   wird im sichtbaren Zweig als direkter Lebensverlust gebucht. Gegen
+   Verhinderung und Schadensauslöser prüfen. B4 Zugriff 6/60 Siege,
+   gespielt 4/14. B3 Zugriff 53,8 % bei N=65. Erst Moduswahl und
+   Opferalternativen gezielt prüfen.
+2. **Voice of Victory – fehlende Sperre im geprüften Zurgo-Code.**
+   Mobilize 2 und Angriffswert sind vorhanden. In den geprüften
+   Antwortmethoden ist keine ausdrückliche Voice-Sperre erkennbar.
+   B4 Zugriff 8/56, gespielt 8/48, bis Runde 4 Zugriff 2/42. Prüfen,
+   ob gegnerische Zauber im eigenen Zug tatsächlich unterbunden werden.
+   Aktivierte Fähigkeiten müssen weiterhin möglich sein. Die Sperre endet
+   mit dem eigenen Zug. Die geerbten Antwortpfade ebenfalls prüfen.
+3. **Früher Zurgo – feste Priorität.** `full_adapter.py::play_main`
+   bewertet den Commander mit 12, mehrere Engines mit 8 oder 10.
+   Das bildet die gewünschte situationsabhängige Reihenfolge nur begrenzt
+   ab. Testfälle mit Opferauslass, Tokenquelle, Mana-Engine und
+   verschiedenen Händen vergleichen. Zurgo nicht zwangsläufig in Runde 3
+   spielen. Gegnerisches Nichtblocken kleiner Token als Gegenfall prüfen.
+4. **Ajani – konkrete Einschränkungen im Walker-Piloten.**
+   `integration_cards.py::activate_walkers` wählt unter anderem +2 bei
+   vorhandenen Katzen und nutzt 0 im gezeigten Zweig nur ohne Katzen.
+   Prüfen, ob die neue Katze und der bedingte Schaden häufig besser wären.
+   Die rote Permanente und Zielwahl bei der 0-Fähigkeit prüfen, auch
+   gegnerische Schutzfähigkeiten und Nichtkreaturen. B4 Zugriff 11/50,
+   gespielt 10/35. Das ist über dem Deck-WR von 15,8 % und damit kein
+   Beleg für Unterperformance. Trotzdem ist der Spielentscheid prüfenswert.
+5. **Opfer und Reconnaissance – feste Reihenfolge.** Im geerbten
+   `review_adapter.py::end_combat` werden verzögert zu opfernde
+   angreifende Token vor Reconnaissance pauschal für Opferauslässe
+   angeboten. Prüfen, ob Kosten, verfügbare Auslässe, Nutzen der Mana-
+   oder Kartengewinne und Erhalt wichtiger Kreaturen berücksichtigt
+   werden. Auch nicht verzögert geopferte Kreaturentoken prüfen.
+6. **Skullclamp – eingeschränkte Zielauswahl.** Der Adapter wählt
+   ausschliesslich Token mit Widerstandskraft 1. Die Ausrüstung kann
+   auch andere eigene Kreaturen nutzen. B4 gespielt 7/51 Siege.
+   Veränderte Widerstandskraft, Sterben durch Zustandsaktionen, Kosten,
+   Schutz vor Zielen und den Wert überlebender Kreaturen vergleichen.
+7. **Mardu Siegebreaker – Auswahlverzerrung.** `link_creature` bevorzugt
+   mit `not x.commander` Nichtcommander vor Zurgo, sofern vorhanden.
+   Prüfen, wann Zurgo-Kopien trotz Legendenregel wertvoll sind und wann
+   eine andere Vorlage besser ist. Gleichzeitige Kopien und letzte
+   bekannte Informationen gezielt testen.
+
+### Grenzen der Daten
+
+Die N300-Datei enthält pro Karte aggregierte Zähler, keine vollständigen
+Entscheidungsprotokolle. Sie erlaubt keine sichere Aussage darüber,
+welche einzelne Aktion die Niederlage verursacht hat. Die Schutz- und
+Entfernungszähler sind Ereignisse, keine eindeutigen Spiele. Ausspiel-WR
+ist durch Ausspielbarkeit und Spielzustand selektiert.
+
+Für die Priorisierung zunächst deterministische Tests und kurze
+reproduzierbare Seeds mit Ereignisprotokoll nutzen. Pro Fall tatsächliche
+und legale alternative Aktionen, Manakosten, Trigger, Lebenspunkte und
+verfügbare Ressourcen erfassen. Danach nur bei Bedarf neue Vergleichsläufe
+beauftragen. Gemeinsame Engine und Gegnerprofile unverändert lassen.
