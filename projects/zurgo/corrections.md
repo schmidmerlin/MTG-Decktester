@@ -42,7 +42,9 @@ uses a fixed three-land opening and no opposing responses. It is a focused
 integration test, not a pod simulation.
 
 Command: python3 -m unittest discover -s projects/zurgo/tests
-Result: 22 tests passed. The test exposed a missing black mana pip in the
+Result: 23 tests passed. Early setup now also exercises Sol Ring, Arcane
+Signet and both Talismans through the casting path. A test covers the
+Sol Ring / Arcane Signet sequence and earlier commander deployment. The test exposed a missing black mana pip in the
 legacy cost parser and the uninitialized land-drop tracker. Both are handled
 in the Zurgo driver. Remaining work includes the complete card policy,
 stack, blockers, opponent synchronization, protection and B3/B4 execution.
