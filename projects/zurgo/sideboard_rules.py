@@ -981,6 +981,56 @@ class SideboardRules(OpponentObjects):
         self.refresh_board()
         return True
 
+    def play_gravecrawler_loop(self):
+        """Use real casts and sacrifices for profitable, legal main-phase loops."""
+        if self.active != 0 or self.phase not in ('main', 'post') or self.spell_stack:
+            return
+        payoffs = ('Blood Artist', 'Elas il-Kor, Sadistic Pilgrim', 'Mayhem Devil',
+                   'Purphoros, God of the Forge', "Warleader's Call",
+                   'General Kreat, the Boltbringer', 'Marionette Apprentice', 'Impact Tremors',
+                   'Pitiless Plunderer')
+        if not any(self.has_card(n) for n in payoffs):
+            return
+        # Treasure-only loops need a finite mana budget for the rest of the turn.
+        combat_payoff = any(self.has_card(n) for n in payoffs if n != 'Pitiless Plunderer')
+        budget = 128 if combat_payoff else 8
+        for _ in range(budget):
+            if self.winner is not None or not self.players[0].alive:
+                return
+            crawler = next((u for u in self.units(0) if self.name(u) == 'Gravecrawler'
+                            and not u.token), None)
+            if crawler is None or not any(
+                    u is not crawler and 'Zombie' in getattr(u, 'subtypes', ())
+                    for u in self.units(0)):
+                return
+            altar = next(iter(self.permanents_named('Phyrexian Altar')), None)
+            plunder = self.has_card('Pitiless Plunderer')
+            outlet = altar
+            if outlet is None and plunder:
+                outlet = next((u for n in ('Carrion Feeder', 'Viscera Seer',
+                    'Goblin Bombardment', 'Bartolomé del Presidio')
+                    for u in self.permanents_named(n) if u is not crawler), None)
+            if outlet is None and not self.life_locked() and self.players[0].life > 1 and (
+                    self.has_card('Blood Artist') or
+                    self.has_card('Elas il-Kor, Sadistic Pilgrim')):
+                outlet = next(iter(self.permanents_named('Warren Soultrader')), None)
+            if outlet is None:
+                return
+            key = self.ids.get(crawler.uid)
+            if not key or not self.sacrifice(outlet, crawler, color='B'):
+                return
+            if self.winner is not None or self.zones.locations.get(key) != 'graveyard':
+                return
+            if self.mana_plan('{B}') is None:
+                return
+            self.exiled_playable.append(key)
+            try:
+                if not self.cast_action(key):
+                    return
+            finally:
+                self.exiled_playable[:] = [k for k in self.exiled_playable if k != key]
+        self.note('gravecrawler_loop_budget', limit=budget)
+
     def play_main(self, allow_land=True):
         # Exile Simian Spirit Guide only when the additional red mana unlocks
         # a spell in hand. Gravecrawler is offered only while a Zombie is present.
@@ -1011,6 +1061,7 @@ class SideboardRules(OpponentObjects):
                     self.note('mana_ability', source='Simian Spirit Guide')
                     break
         result = super().play_main(allow_land)
+        self.play_gravecrawler_loop()
         self.play_citadel_top()
         for card in list(self.opponent_cast_permissions):
             if card.zone == 'exile':
