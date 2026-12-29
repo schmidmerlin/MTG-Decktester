@@ -66,6 +66,14 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
             return self._piece_owners[id(piece)]
         return super().owner(piece)
 
+    def target_score(self, i, x, threats=None):
+        owner = self.owner(x)
+        if owner is None or owner == i or owner not in self.live():
+            return float('-inf')
+        if threats is not None and owner not in threats:
+            return float('-inf')
+        return super().target_score(i, x, threats)
+
     def refresh_board(self):
         super().refresh_board()
         gallery = any('gallery' in getattr(x, 'doors', ()) for x in self.permanents_named(ROOM))

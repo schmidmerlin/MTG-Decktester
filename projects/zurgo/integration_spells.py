@@ -371,7 +371,7 @@ class SpellRules:
                         scope = self.removal_spec(i)[0]
                         if scope == 'unavailable':
                             scope = 'creature' if x.kind == 'unit' else 'any'
-                        alternatives = [u for u in self.pieces() if self.owner(u) != 0
+                        alternatives = [u for u in self.pieces() if self.owner(u) in self.live() and self.owner(u) != 0
                                         and (scope == 'any' or scope in u.card_types)
                                         and self.legal(u, mode, i)]
                         if alternatives and self.cast_action(redirect, mode='redirect'):

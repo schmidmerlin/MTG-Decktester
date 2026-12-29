@@ -1,0 +1,32 @@
+{
+  "bracket": "B3",
+  "outcomes": {
+    "win": 2382,
+    "loss": 3464,
+    "limit": 58,
+    "technical_limit": 15,
+    "draw": 1
+  },
+  "technical_limits": {
+    "limit": 58,
+    "technical_limit": 15
+  },
+  "valid_games": 5847,
+  "wins": 2382,
+  "deck_wr": 40.73884043099025,
+  "variants": 148,
+  "eligible": 113,
+  "cards": 146,
+  "target_per_state": 500,
+  "minimum_in": 586,
+  "minimum_out": 506,
+  "target_reached": true,
+  "selection": "Adaptive weighted random, six nonland swaps",
+  "uncertainty": "Approximate 95% variant-cluster sandwich intervals for delta; Wilson for conditional WR",
+  "limitations": [
+    "Abstract opponents lack identified searches and coloured spells.",
+    "Multi-swap associations are not isolated card effects.",
+    "Technical and turn limits excluded; possible selection bias.",
+    "Adaptive selection and shared game outcomes limit interval interpretation."
+  ]
+}

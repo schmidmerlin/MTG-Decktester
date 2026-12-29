@@ -111,9 +111,11 @@ class CardRules:
         self.note('transform', card=n, id=x.uid)
 
     def ajani_transform(self, source):
-        if self.owner(source) != 0:
+        # A queued trigger cannot exile and return a source that already left.
+        # A token copy also cannot return from exile.
+        key = self.ids.get(source.uid)
+        if self.owner(source) != 0 or key is None or source.token:
             return
-        key = self.ids[source.uid]
         if not self.remove(source, 'exile', 'Ajani transform', 0):
             return
         x = self.add(0, 'walker')

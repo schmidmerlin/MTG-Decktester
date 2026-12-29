@@ -52,6 +52,17 @@ class InteractionTests(unittest.TestCase):
         self.assertEqual(sum(e['event'] == 'trigger_queued' and
                              e['ability'] == 'Ajani transforms' for e in t.log), 1)
 
+    def test_ajani_trigger_cannot_return_token_or_departed_source(self):
+        t = table()
+        token = t.token('Cat', 1, 1, types=('Cat',))[0]
+        t.copy_names[token.uid] = AJANI
+        t.ajani_transform(token)
+        self.assertEqual(t.owner(token), 0)
+        a = permanent(t, AJANI)
+        t.remove(a, 'exile', 'test', 1)
+        t.ajani_transform(a)
+        self.assertIsNone(t.owner(a))
+
     def test_mondrak_doubles_tokens_and_protects(self):
         t = table()
         m = permanent(t, 'Mondrak, Glory Dominus')

@@ -9,7 +9,11 @@ from .sideboard_preflight import check_selected_pool, load_pool
 from .sideboard_swaps import make_variant
 
 
-def game(bracket, seed, seat, variant):
+class BoardComplexityLimit(Exception):
+    """A diagnostic run exceeded its declared board size budget."""
+
+
+def game(bracket, seed, seat, variant, board_limit=None):
     # Import after preflight in the public runner.
     from .sideboard_rules import SideboardB3, SideboardB4
     from .playable_adapter import b3, b4, run_table
@@ -28,6 +32,13 @@ def game(bracket, seed, seat, variant):
     else:
         raise ValueError(bracket)
     cfg.limit = 30
+    if board_limit is not None:
+        class BoundedTable(cls):
+            def add(self, *args, **kwargs):
+                if sum(len(p.board) for p in self.players) >= board_limit:
+                    raise BoardComplexityLimit(f'board reached {board_limit} permanents')
+                return super().add(*args, **kwargs)
+        cls = BoundedTable
     table = cls(['pilot', *pod], seed, cfg)
     if bracket == 'B4':
         table.setup()

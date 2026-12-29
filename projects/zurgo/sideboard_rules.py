@@ -177,6 +177,9 @@ class SideboardRules(OpponentObjects):
             return made
 
     def mana_plan(self, cost, tax=0):
+        # Feasibility probes use the minimum legal X. Actual X payments
+        # must pass the chosen numeric cost.
+        cost = cost.replace('{X}', '{0}')
         symbols = re.findall(r'\{([^}]+)\}', cost)
         hybrid = [s for s in symbols if '/' in s]
         if not hybrid:
@@ -439,7 +442,7 @@ class SideboardRules(OpponentObjects):
         if i != 0 and self.owner(x) == 0 and self.value(x) >= 5:
             key = next((k for k in self.hand if self.cards[k]['name'] == 'Redirect Lightning'), None)
             scope = self.removal_spec(i)[0]
-            choices = [u for u in self.pieces() if self.owner(u) not in (None, 0)
+            choices = [u for u in self.pieces() if self.owner(u) in self.live() and self.owner(u) != 0
                        and (scope in ('any', 'unavailable') or scope in u.card_types)
                        and self.legal(u, mode, i)]
             if key and choices:

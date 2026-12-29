@@ -52,6 +52,18 @@ def cast(t, name, **kw):
 
 
 class SideboardPathTests(unittest.TestCase):
+    def test_target_scoring_ignores_eliminated_players(self):
+        t = table()
+        dead = t.add(3, 'unit', 3, 3)
+        t.players[3].alive = False
+        self.assertEqual(t.target_score(0, dead, {1: 2, 2: 3}), float('-inf'))
+
+    def test_variable_cost_feasibility_uses_zero_x(self):
+        t = table()
+        mana(t)
+        self.assertEqual(t.mana_plan('{X}{W}{W}'), t.mana_plan('{0}{W}{W}'))
+        self.assertIsNotNone(t.mana_plan('{3}{W}{W}'))
+
     def test_abrade_artifact_and_creature_modes(self):
         for artifact in (True, False):
             t = table('Abrade')
