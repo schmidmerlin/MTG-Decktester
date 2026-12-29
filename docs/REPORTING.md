@@ -3,11 +3,38 @@
 Alle Karten zuerst in einer gemeinsamen sortierbaren Tabelle, Kategorien danach optional. Alle geeigneten Spiele der angegebenen, kompatiblen Testkohorte verwenden; keine baseline-exklusiven Kartenwerte. Unterschiedliche Engine-/Gegnerkonfigurationen getrennt halten. Registrierung und Befunde nicht löschen. CSV enthält dieselben Daten wie HTML, einschliesslich Karten ohne ausreichende Beobachtungen.
 
 ## Drei Indizes und Ranking
-Ein Spiel zählt pro Karte und Bedingung höchstens einmal. WR = Siege / gültige Spiele der jeweiligen Bedingung. Zusätzlich N, Siege und 95%-Wilson-Intervall zeigen.
+Für jede Karte c und jeden der drei Indizes m gilt
 
-1. **Drawn WR**: Karte in der behaltenen Starthand oder natürlich gezogen. Direkter Tutorzugriff zählt separat, nicht als natürlicher Draw.
-2. **Played WR**: Karte gewirkt (auch wenn gecountert) oder als Land gespielt. Dies beschreibt Spielentscheidungen und ist kein isolierter kausaler Karteneffekt.
-3. **T4 WR**: Karte in der behaltenen Starthand oder bis einschliesslich eigenem Zug 4 natürlich gezogen. Keine Bedingung, dass sie bis T4 ausgespielt wurde.
+```text
+WR_m(c) = Siege in gültigen Spielen mit Bedingung m für c
+          / Anzahl gültiger Spiele mit Bedingung m für c
+```
+
+Jede Partie zählt pro Karte und Bedingung höchstens einmal. N ist der
+jeweilige Nenner. Bei N = 0 bleiben WR und Intervall leer. Siege, N und
+95%-Wilson-Intervall je Index ausweisen. Alle geeigneten Partien derselben
+kompatiblen Kohorte mit der Karte in der jeweiligen Startdeckliste
+verwenden, auch aus unterschiedlichen Swap-Varianten. Keine ausschliessliche
+Auswertung der Baseline.
+
+1. **WR Drawn**: Karte in der behaltenen Starthand oder natürlich gezogen.
+   Zurückgemischte Mulligan-Karten und direkter Tutorzugriff zählen nicht
+   als natürliche Draws.
+2. **WR Played**: Karte tatsächlich gewirkt oder als Land gespielt. Auch
+   gecounterte Spells zählen. Eine über Tutorzugriff gespielte Karte zählt
+   hier ebenfalls. Wiederholtes Spielen erhöht N nicht. Die Kennzahl
+   beschreibt beobachtete Spielentscheidungen und keinen isolierten
+   kausalen Karteneffekt.
+3. **WR Drawn until end of T4**: Karte in der behaltenen Starthand oder
+   natürlich gezogen bis einschliesslich Ende des eigenen vierten Zuges.
+   Der eigene Zug ist massgeblich, nicht die globale Runde. Ausspielen ist
+   keine Voraussetzung. Endet die Partie früher, zählen nur tatsächlich
+   beobachtete natürliche Zugriffe. Keine hypothetischen Draws ergänzen.
+
+Für alle drei Indizes gelten Remis als gültige Spiele ohne Sieg.
+Technische Abbrüche sowie Zeit- und Rundenlimits getrennt ausweisen und aus
+den WR-Nennern ausschliessen. Commander aus Drawn und T4 ausschliessen.
+Tutorzugriffe separat erfassen, sofern verfügbar.
 
 Je Index absteigend nach WR reihen. Gleichstände erhalten denselben Wettbewerbsrang: 1, 1, 3. Rank sum = Drawn rank + Played rank + T4 rank; kleiner ist besser. Gleichstände der Summe bleiben Gleichstände; alphabetische Reihenfolge nur zur Anzeige. Ränge nur innerhalb derselben angegebenen Kohorte. Mindest-N des übernommenen v06-Verfahrens: 20 je Index (nur explorativ, kein Zuverlässigkeitsnachweis). Fehlt ein Einzelrang, bleibt die Rangsumme leer. Commander hat keinen Drawn-/T4-Rang. Kein Ersatz fehlender Werte durch Null.
 
