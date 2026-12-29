@@ -21,3 +21,9 @@
 4. Pilotwahl gegen legale Alternativen systematisch testen und alle relevanten Fähigkeiten aller 96 Karten in gezielten Spielabläufen nachweisen. Das bisherige Register und die Diagnosen reichen dafür nicht aus.
 
 Es gab keinen technischen Abbruch der Diagnose. Die oben genannten funktionalen Lücken verhindern die Regelfreigabe. Die bisherigen Branches und die eingereichte Deckliste bleiben unverändert.
+
+## Weiterer Prüfstand
+
+Mehrfachziele werden vor der Bezahlung auf Eindeutigkeit und Legalität geprüft. Bei Clever Concealment und Untimely Malfunction werden einzelne Ziele bei Auflösung erneut geprüft. Zwei zusätzliche Tests decken doppelte und zwischenzeitlich entfernte Ziele ab.
+
+Die erneute Vorprüfung bestand mit 92 Zurgo-/Review-/Resolution-Tests, 7 Fixture-Tests und 52 Lab-Tests. Die erneuten Diagnosen endeten mit B3 5/5 und B4 2/8. Vollständige Prioritätsantworten, alternative Kampfziele, verbindliche Zonenreferenzen und der vollständige Fähigkeitsnachweis bleiben offen. Die Freigabe bleibt gesperrt.

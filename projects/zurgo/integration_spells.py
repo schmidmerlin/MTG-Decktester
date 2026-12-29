@@ -147,15 +147,30 @@ class SpellRules:
                 self.targeted(0, target, 'destroy')
         elif name == 'Untimely Malfunction' and mode == 'unblock':
             for u in targets[:2]:
-                if self.owner(u) is not None and u.kind == 'unit':
+                if u.kind == 'unit' and self.legal(u, 'exile', 0):
                     u.cant_block = True
         elif name in ('Deflecting Swat', 'Untimely Malfunction'):
             pass  # The incoming targeted effect is redirected by intercept.
         else:
             raise ValueError('Unimplemented spell mode: ' + name + '/' + str(mode))
 
+    def legal_target_list(self, name, mode, targets):
+        """Validate choices before paying costs. Recheck each on resolution."""
+        if len({u.uid for u in targets}) != len(targets):
+            return False
+        if name == 'Clever Concealment':
+            return all(self.owner(u) == 0 and u.kind != 'land' and
+                       self.legal(u, 'exile', 0) for u in targets)
+        if name == 'Untimely Malfunction' and mode == 'unblock':
+            return 1 <= len(targets) <= 2 and all(
+                u.kind == 'unit' and self.legal(u, 'exile', 0) for u in targets)
+        return True
+
     def cast_action(self, key, *, target=None, mode=None, x=0, targets=(), face=0, squad=None):
         name = self.cards[key]['name']
+        targets = tuple(targets)
+        if not self.legal_target_list(name, mode, targets):
+            return False
         if key != self.cmd and key not in self.hand and key not in self.exiled_playable:
             return False
         if key == self.cmd and any(u.commander for u in self.units(0)):

@@ -38,3 +38,23 @@ class ResolutionTests(unittest.TestCase):
         t.remove(z, 'destroy', 'test', 1)
         self.assertFalse(t.zones.valid(ref))
         self.assertEqual(t.zones.locations[t.cmd], 'command')
+
+    def test_multiple_targets_validate_before_payment(self):
+        t = table()
+        mana(t)
+        a = t.token('Soldier', 1, 1)[0]
+        b = t.token('Soldier', 1, 1)[0]
+        t.hand = ['Clever Concealment#1']
+        self.assertFalse(t.cast_action(t.hand[0], targets=(a, a)))
+        self.assertFalse(a.phased)
+        self.assertTrue(t.cast_action(t.hand[0], targets=(a, b)))
+        self.assertTrue(a.phased and b.phased)
+
+    def test_partial_target_loss(self):
+        t = table()
+        mana(t)
+        a = t.token('Soldier', 1, 1)[0]
+        b = t.token('Soldier', 1, 1)[0]
+        t.remove(a, 'exile', 'test', 1)
+        t.resolve_spell('Clever Concealment', targets=(a, b))
+        self.assertTrue(b.phased)
