@@ -1,0 +1,294 @@
+{
+  "source_sha256": {
+    "projects/zurgo/sideboard_rules.py": "2d6fa67a2c9cce7510809e33927ff3f99e132c0f94bae247ad584290ae3d2f3d",
+    "projects/zurgo/opponent_objects.py": "7c1b46cc80397e8037f70a2ffd85e7c05cfd1f5165b4c855aa741146dc356bc6",
+    "projects/zurgo/run_sideboard.py": "92f4ddb005b112734f1af69b468501d72eec1be575b9df595070a0630fce544e",
+    "projects/zurgo/sideboard_swaps.py": "156b2d98ed15cca2e647ab412255f7e8045b70c4c31c4b34bbe56f0a29491f4e",
+    "projects/zurgo/full_adapter.py": "d13dea740a0e986c4adf9b1593333a6b0f39999e0deacee37cf95c19ff894d73",
+    "projects/zurgo/integration_rules.py": "66bff9dacea2ee8a58cf62b07ce00e1ace3326a5b4d81f9357a92668fbf874d1",
+    "projects/zurgo/integration_combat.py": "852a420feadd98cc6b130ed527f8f398c0c3327083ea654d9ab7aa979330c2b2",
+    "projects/zurgo/pilot_validation.json": "9b30dc846193180fe099bf3ecf968a712c539b9fb3d3a18279d4f4fb873b1bf5",
+    "projects/zurgo/deck.txt": "983ef021933ffcafb6e46e3712eefe453de6b526c994a6545239a4f3b147b3cf",
+    "projects/zurgo/sideboard_cards.json": "679d0d6a75b8ec86816c6adb1ddb3ba7040505507176203d4e041bc5bf34a544",
+    "baseline_v06/Lab/core.py": "a869b944b7588a70fe8255d75983f3d13519e6bc5c8501c408efb465a3505387",
+    "baseline_v06/Lab/b3.py": "85acafd29903c308080ddbd77f4bf0017fa7fa209bd768d6ad101794deed089d",
+    "baseline_v06/Lab/b4.py": "03e9a8b915afdfc194353f6f377df95e90d79f8399d748227245311cdd418fbe"
+  },
+  "starting_land_counts": {
+    "3baa5104ccfe379cb54c16a05e6c5bc2f8efbfa739d2565eff4413fd5b0b5dcc": 32,
+    "50a7a381fa7c2108d3632420525d70aa349877ffc130f1a89f11c5c7b7eaa4ae": 33,
+    "e2336871b2eb08d20df78d5ff063f4b0e68646aa8b2ab9f74035dc98b6c4938b": 32,
+    "70a725833fdf39fd113da4fec865ccf62f2d52d1ad6c79ba69767b9b33ff8b48": 31,
+    "1b4af0815c3edd6498184c476d5131f651c67fcf3f066b6b5024263293b62322": 31,
+    "f4dadcbdec6fbe551fce099d76d11e1f72d70af4b2ac9c9c74f1bf1f329519db": 33,
+    "042529ca2a2ea3c38b2642c8e34787a119f69723c644f37605f424c9151a74a1": 31,
+    "8b68900d5ca09f3980d2e3eaf4c21f1121bfd23c2c5e4460160cb70b54b06671": 32
+  },
+  "purpose": "bounded diagnostic only",
+  "swaps": 6,
+  "variants": 8,
+  "games_per_variant_per_bracket": 8,
+  "seed_start": 23000,
+  "seat": "game index modulo 4",
+  "limit": 30,
+  "pilot": "SideboardB3/SideboardB4",
+  "opponents": "existing Python Lab B3/B4",
+  "preflight": {
+    "ready": true,
+    "missing": [],
+    "test_error": null
+  },
+  "brackets": {
+    "B3": {
+      "outcomes": {
+        "loss": 37,
+        "win": 27
+      },
+      "candidate_event_counts": {
+        "Bloodghast": {
+          "access": 3,
+          "cast": 1
+        },
+        "Simian Spirit Guide": {
+          "access": 2
+        },
+        "Vandalblast": {
+          "access": 3,
+          "cast": 3
+        },
+        "Ojer Axonil, Deepest Might": {
+          "access": 4,
+          "cast": 1
+        },
+        "Carrion Feeder": {
+          "access": 3,
+          "cast": 3
+        },
+        "Anointed Procession": {
+          "access": 4,
+          "cast": 1
+        },
+        "Karlach, Fury of Avernus": {
+          "access": 4,
+          "cast": 1
+        },
+        "Ragavan, Nimble Pilferer": {
+          "access": 1,
+          "cast": 1
+        },
+        "Braids, Cabal Minion": {
+          "access": 2
+        },
+        "Forsaken Miner": {
+          "access": 3,
+          "cast": 3,
+          "trigger": 2
+        },
+        "Bartolomé del Presidio": {},
+        "Aggravated Assault": {
+          "access": 3,
+          "cast": 3
+        },
+        "Stridehangar Automaton": {
+          "access": 3,
+          "cast": 1
+        },
+        "Red Elemental Blast": {
+          "access": 2
+        },
+        "Demonic Tutor": {},
+        "Pyroblast": {
+          "access": 2
+        },
+        "Opposition Agent": {
+          "access": 1,
+          "cast": 1
+        },
+        "Enlightened Tutor": {
+          "access": 2,
+          "cast": 1
+        },
+        "Blade Historian": {
+          "access": 5
+        },
+        "Ophiomancer": {
+          "access": 2
+        },
+        "Redirect Lightning": {
+          "access": 2
+        },
+        "Impact Tremors": {
+          "access": 1,
+          "cast": 1,
+          "trigger": 18
+        },
+        "Jeska's Will": {
+          "access": 3,
+          "cast": 3
+        },
+        "Bolas's Citadel": {},
+        "Blood Artist": {
+          "access": 3,
+          "cast": 1,
+          "trigger": 12
+        },
+        "Abrade": {
+          "access": 1,
+          "cast": 1
+        },
+        "Venerated Stormsinger": {
+          "access": 3,
+          "cast": 1,
+          "trigger": 2
+        },
+        "The One Ring": {
+          "access": 1
+        },
+        "Dawn's Truce": {
+          "access": 1
+        },
+        "Swiftfoot Boots": {
+          "access": 3,
+          "cast": 3
+        },
+        "Archivist of Oghma": {
+          "access": 2
+        },
+        "Mox Amber": {
+          "access": 2,
+          "cast": 2
+        }
+      }
+    },
+    "B4": {
+      "outcomes": {
+        "loss": 54,
+        "win": 9,
+        "limit": 1
+      },
+      "candidate_event_counts": {
+        "Bloodghast": {
+          "access": 4,
+          "cast": 3
+        },
+        "Simian Spirit Guide": {
+          "access": 2
+        },
+        "Vandalblast": {
+          "access": 7,
+          "cast": 3
+        },
+        "Ojer Axonil, Deepest Might": {
+          "access": 3,
+          "cast": 2
+        },
+        "Carrion Feeder": {
+          "access": 4,
+          "cast": 2
+        },
+        "Anointed Procession": {
+          "access": 3,
+          "cast": 2
+        },
+        "Karlach, Fury of Avernus": {
+          "access": 1
+        },
+        "Ragavan, Nimble Pilferer": {
+          "access": 1,
+          "cast": 1
+        },
+        "Braids, Cabal Minion": {
+          "access": 4,
+          "cast": 2,
+          "trigger": 28
+        },
+        "Forsaken Miner": {
+          "access": 5,
+          "cast": 4
+        },
+        "Bartolomé del Presidio": {
+          "access": 1
+        },
+        "Aggravated Assault": {
+          "access": 3,
+          "cast": 3
+        },
+        "Stridehangar Automaton": {
+          "access": 3,
+          "cast": 3
+        },
+        "Red Elemental Blast": {
+          "access": 3
+        },
+        "Demonic Tutor": {
+          "access": 1,
+          "cast": 1
+        },
+        "Pyroblast": {
+          "access": 1
+        },
+        "Opposition Agent": {
+          "access": 2,
+          "cast": 2
+        },
+        "Enlightened Tutor": {
+          "access": 2,
+          "cast": 2
+        },
+        "Blade Historian": {
+          "access": 5,
+          "cast": 1
+        },
+        "Ophiomancer": {
+          "access": 2,
+          "cast": 1,
+          "trigger": 2
+        },
+        "Redirect Lightning": {
+          "access": 1
+        },
+        "Impact Tremors": {
+          "access": 1,
+          "cast": 1,
+          "trigger": 10
+        },
+        "Jeska's Will": {
+          "access": 3
+        },
+        "Bolas's Citadel": {},
+        "Blood Artist": {
+          "access": 2,
+          "cast": 2
+        },
+        "Abrade": {
+          "access": 1,
+          "cast": 1
+        },
+        "Venerated Stormsinger": {
+          "access": 2,
+          "cast": 2,
+          "trigger": 8
+        },
+        "The One Ring": {
+          "access": 1
+        },
+        "Dawn's Truce": {
+          "access": 1,
+          "cast": 1
+        },
+        "Swiftfoot Boots": {
+          "access": 3,
+          "cast": 3
+        },
+        "Archivist of Oghma": {
+          "access": 1
+        },
+        "Mox Amber": {
+          "access": 1,
+          "cast": 1
+        }
+      }
+    }
+  },
+  "selection_sha256": "8b6bd6e0290710ab0af4d0bd42f07624ba6ebdb53902e49ec51036d3bcf96cbd"
+}

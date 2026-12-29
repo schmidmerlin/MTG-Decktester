@@ -10,11 +10,12 @@ import re
 from .full_adapter import FullPilot, FullB3, FullB4, b3, b4, run_table
 from .integration_spells import SPELLS, REMOVAL, RESPONSES
 from .sideboard_preflight import load_pool, require_ready
+from .opponent_objects import OpponentObjects
 
 BOARD_SPELLS = {
     'Abrade', 'Dark Ritual', 'Demonic Tutor', 'Enlightened Tutor',
     'Gamble', 'Vampiric Tutor', 'Helping Hand', 'Vindicate', 'Vandalblast',
-    "Jeska's Will", "Dawn's Truce", 'Flare of Fortitude', 'Redirect Lightning',
+    "Jeska's Will", "Dawn's Truce", 'Flare of Fortitude', 'Redirect Lightning', 'Pyroblast', 'Red Elemental Blast',
 }
 TARGETED = {'Abrade', 'Vindicate', 'Vandalblast'}
 # Extend the same spell dispatch used by the base pilot.
@@ -23,16 +24,20 @@ REMOVAL.update(TARGETED)
 RESPONSES.update({"Dawn's Truce", 'Flare of Fortitude', 'Redirect Lightning'})
 
 
-class SideboardRules:
+class SideboardRules(OpponentObjects):
     def prepare_sideboard(self, data, names):
         super().prepare_full(data, names)
         for k, record in self.cards.items():
             if record['name'] in BOARD_SPELLS:
                 record['kind'] = 'spell'
+        self.init_opponent_objects()
         self.board_mana = {}
         self.board_used = set()
 
     def allow_main_cast(self, name):
+        if name in ('Pyroblast', 'Red Elemental Blast'):
+            return any(c.zone == 'battlefield' and 'U' in c.colors
+                       for c in self.spell_candidates(name))
         if name == 'Enlightened Tutor' or name == 'Vampiric Tutor':
             return bool(self.tutor_candidates(name)) and (
                 not self.hand or self.players[0].mana >= 3)
@@ -118,6 +123,7 @@ class SideboardRules:
                 and self.has_card('Iroas, God of Victory')) or super().prevent_unit_damage(target, source)
 
     def own_turn(self):
+        self.foreign_land_played = False
         self.board_combat_index = 0
         return super().own_turn()
 
@@ -232,6 +238,8 @@ class SideboardRules:
                 and 'Creature' in self.carddata[self.cards[k]['name']]['type_line'].split(' // ')[0]]
 
     def spell_candidates(self, name):
+        if name in ('Pyroblast', 'Red Elemental Blast'):
+            return [c for c in self.opponent_cards if self.opponent_response_target(c, name)]
         if name in TARGETED:
             choices = []
             for x in self.pieces():
@@ -270,6 +278,11 @@ class SideboardRules:
             if rangers and any(self.players[i].mana >= 1 for i in self.live() if i != 0):
                 self.remove(rangers[0], 'sacrifice', 'Ranger-Captain of Eos', 0)
                 self.ranger_lock = True
+        if name in ('Pyroblast', 'Red Elemental Blast'):
+            target = kwargs.get('target') or next(iter(self.spell_candidates(name)), None)
+            if target not in self.spell_candidates(name):
+                return False
+            kwargs['target'] = target
         if name == 'Redirect Lightning' and not getattr(self, 'redirect_window', False):
             return False
         if name == 'Gravecrawler' and self.zones.locations.get(key) == 'graveyard' and not any(
@@ -344,6 +357,19 @@ class SideboardRules:
         return super().targeted(i, x, mode)
 
     def pay_spell(self, name, cost, why, x=0):
+        permission = getattr(self, 'foreign_payment', None)
+        if name == 'Ragavan, Nimble Pilferer' and getattr(self, 'board_cast_mode', None) == 'dash':
+            return self.pay_mana('{1}{R}', why=why)
+        if permission:
+            if permission == 'free_turn':
+                cost = cost.replace('{X}', '{0}')
+                return self.pay_mana('', why=why)
+            if permission == 'persistent':
+                # Mana may be spent as though it were mana of any colour.
+                import re
+                symbols = re.findall(r'\{([^}]+)\}', cost)
+                total = sum(int(s) if s.isdigit() else 1 for s in symbols if s != 'X')
+                return self.pay_mana('{%d}' % total, why=why)
         mode = getattr(self, 'board_cast_mode', None)
         if getattr(self, 'citadel_casting', False):
             mv = self.carddata[name]['cmc']
@@ -372,7 +398,10 @@ class SideboardRules:
     def resolve_spell(self, name, target=None, *, mode=None, x=0, targets=()):
         if name not in BOARD_SPELLS:
             return super().resolve_spell(name, target, mode=mode, x=x, targets=targets)
-        if name == 'Vandalblast' and mode == 'overload':
+        if name in ('Pyroblast', 'Red Elemental Blast'):
+            if target in self.spell_candidates(name):
+                self.resolve_opponent_blast(target)
+        elif name == 'Vandalblast' and mode == 'overload':
             self.remove_many([(u, 'destroy', name, 0) for u in self.pieces()
                               if self.owner(u) != 0 and 'artifact' in u.card_types])
         elif name in TARGETED:
@@ -504,6 +533,11 @@ class SideboardRules:
         with self.event_batch():
             results = super().remove_many(events)
             for (x, mode, cause, actor), (owner, unit, artifact), ok in zip(events, before, results):
+                if ok:
+                    external = self.foreign_keys.get(self.ids.get(x.uid)) if owner == 0 else getattr(x, 'opponent_card', None)
+                    if external is not None:
+                        destination = ('exile' if mode == 'exile' else 'hand' if mode == 'bounce' else 'graveyard')
+                        self.opponent_move(external, destination)
                 if not ok or mode not in ('destroy', 'sacrifice', 'die', 'legend'):
                     continue
                 for source, name, count in sources:
@@ -656,6 +690,10 @@ class SideboardRules:
 
     def land_play(self, key, **kwargs):
         result = super().land_play(key, **kwargs)
+        if result and not kwargs.get('fetched'):
+            self.foreign_land_played = True
+            if key in self.foreign_keys:
+                self.zones.move(key, 'battlefield')
         from .review_mana import FETCH
         if result and (key.rsplit('#', 1)[0] not in FETCH or kwargs.get('fetched')):
             for card, zone in list(self.zones.locations.items()):
@@ -710,6 +748,10 @@ class SideboardRules:
             return
         with self.event_batch():
             for source, seat, amount in hits:
+                if amount > 0 and self.name(source) == 'Ragavan, Nimble Pilferer':
+                    top = next((c for c in self.opponent_cards
+                                if c.owner == seat and c.zone == 'library'), None)
+                    self.opponent_hit_exile(source, seat, top)
                 if amount <= 0 or self.name(source) != 'Battle Angels of Tyr':
                     continue
                 for _ in range(self.trigger_count(source)):
@@ -726,6 +768,15 @@ class SideboardRules:
                     self.push('Battle Angels of Tyr damage', reward)
 
     def resolve_cast(self, key, name, face, mode, x, targets, squad, target):
+        if name == 'Ragavan, Nimble Pilferer' and mode == 'dash':
+            result = super().resolve_cast(key, name, face, mode, x, targets, squad, target)
+            if result:
+                unit = next((u for u in self.units(0) if self.ids.get(u.uid) == key), None)
+                if unit:
+                    self.grant_trait(unit, 'haste')
+                    unit.dash_return = True
+                    self.refresh_board()
+            return result
         # A Diamond without a land never enters the battlefield.
         if name == 'Mox Diamond' and not any(self.cards[k]['kind'] == 'land' for k in self.hand):
             countered = self.counter_development(0, 'ramp')
@@ -744,15 +795,28 @@ class SideboardRules:
         return super().answer(i, kind, why)
 
     def finish(self):
+        for unit in list(self.units(0)):
+            if getattr(unit, 'dash_return', False):
+                key = self.ids.get(unit.uid)
+                if key and self.remove(unit, 'bounce', 'dash', 0):
+                    if key not in self.hand:
+                        self.hand.append(key)
         result = super().finish()
         self.board_hexproof = False
         self.board_life_lock = False
         self.ranger_lock = False
         self.red_noncombat = 0
+        self.expire_opponent_permissions()
         return result
 
     def activate_utility(self):
         self.activate_sideboard_artifacts()
+        for source in self.permanents_named('Dauthi Voidwalker'):
+            choices = [c for c in self.opponent_cards if c.zone == 'exile' and c.void
+                       and c.name in self.carddata]
+            if choices and self.ready(source) and self.active == 0 and self.phase == 'main':
+                choice = max(choices, key=lambda c: self.carddata[c.name].get('cmc', 0))
+                self.activate_voidwalker(source, choice)
         for boots in self.permanents_named('Swiftfoot Boots'):
             options = [u for u in self.units(0) if u.uid != boots.attached_to and 'shroud' not in u.traits]
             if not options:
@@ -832,6 +896,9 @@ class SideboardRules:
                     break
         result = super().play_main(allow_land)
         self.play_citadel_top()
+        for card in list(self.opponent_cast_permissions):
+            if card.zone == 'exile':
+                self.play_opponent_exile(card)
         self.exiled_playable[:] = [k for k in self.exiled_playable
             if self.zones.locations.get(k) != 'graveyard']
         return result

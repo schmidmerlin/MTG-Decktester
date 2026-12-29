@@ -68,13 +68,18 @@ def stage(src, dest, files):
         # Every newly staged report must contain a standard card table.
         tables = list(site.rglob("cards.csv"))
         paired_reports = list(site.rglob("swap_validation.json"))
-        if not tables and not paired_reports:
+        diagnostics = list(site.rglob("diagnostic_validation.json"))
+        if not tables and not paired_reports and not diagnostics:
             raise ValueError("No standard card or paired-swap report to validate")
         sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
         from report_validation import validate_report
         from paired_swap_validation import validate_paired_report
         for marker in paired_reports:
             validate_paired_report(marker.parent)
+        if diagnostics:
+            from sideboard_diagnostic_validation import validate_diagnostic
+            for marker in diagnostics:
+                validate_diagnostic(marker.parent)
         for table in tables:
             with table.open(encoding="utf8", newline="") as f:
                 rows = list(csv.DictReader(f))

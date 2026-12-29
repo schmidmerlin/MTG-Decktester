@@ -45,7 +45,9 @@ def run(destination):
     (destination / 'selection.json').write_text(json.dumps(variants, ensure_ascii=False, indent=2) + '\n')
     root = Path(__file__).resolve().parents[2]
     sources = [
-        'projects/zurgo/sideboard_rules.py', 'projects/zurgo/full_adapter.py',
+        'projects/zurgo/sideboard_rules.py', 'projects/zurgo/opponent_objects.py',
+        'projects/zurgo/run_sideboard.py', 'projects/zurgo/sideboard_swaps.py',
+        'projects/zurgo/full_adapter.py',
         'projects/zurgo/integration_rules.py', 'projects/zurgo/integration_combat.py',
         'projects/zurgo/pilot_validation.json', 'projects/zurgo/deck.txt',
         'projects/zurgo/sideboard_cards.json', 'baseline_v06/Lab/core.py',

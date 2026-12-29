@@ -357,6 +357,85 @@
       "tests": [
         "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_vindicate_land"
       ]
+    },
+    "Archivist of Oghma": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/opponent_objects.py"
+      ],
+      "tests": [
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_archivist_search_draws_after_search",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_b4_explicit_opponent_windows"
+      ],
+      "scope_note": "Explicit opponent fixtures exercised; abstract Lab opponents do not supply all required live card objects/searches."
+    },
+    "Dauthi Voidwalker": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/opponent_objects.py"
+      ],
+      "tests": [
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_voidwalker_replaces_and_sacrifices",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_voidwalker_does_not_replace_own_graveyard",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_voidwalker_free_cast_and_timing",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_b4_explicit_opponent_windows",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_voidwalker_summoning_sickness_blocks_activation"
+      ],
+      "scope_note": "Explicit opponent fixtures exercised; abstract Lab opponents do not supply all required live card objects/searches."
+    },
+    "Opposition Agent": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/opponent_objects.py"
+      ],
+      "tests": [
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_agent_controls_search_and_exiles",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_agent_exile_cast_uses_any_colour",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_b4_explicit_opponent_windows",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_pilot_plays_agent_card_in_main"
+      ],
+      "scope_note": "Explicit opponent fixtures exercised; abstract Lab opponents do not supply all required live card objects/searches."
+    },
+    "Pyroblast": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/opponent_objects.py"
+      ],
+      "tests": [
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_blasts_counter_blue_spell",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_blasts_differ_on_nonblue_target",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_blasts_destroy_only_legal_blue_permanents",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_blast_does_not_destroy_indestructible",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_b4_explicit_opponent_windows"
+      ],
+      "scope_note": "Explicit opponent fixtures exercised; abstract Lab opponents do not supply all required live card objects/searches."
+    },
+    "Red Elemental Blast": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/opponent_objects.py"
+      ],
+      "tests": [
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_blasts_counter_blue_spell",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_blasts_differ_on_nonblue_target",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_blasts_destroy_only_legal_blue_permanents",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_b4_explicit_opponent_windows",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_blast_cannot_target_hexproof_permanent"
+      ],
+      "scope_note": "Explicit opponent fixtures exercised; abstract Lab opponents do not supply all required live card objects/searches."
+    },
+    "Ragavan, Nimble Pilferer": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/opponent_objects.py"
+      ],
+      "tests": [
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_ragavan_combat_exiles_top_card",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_ragavan_dash_haste_and_end_step",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_ragavan_exile_expires_and_cannot_play_land",
+        "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_b4_explicit_opponent_windows"
+      ],
+      "scope_note": "Explicit opponent fixtures exercised; abstract Lab opponents do not supply all required live card objects/searches."
     }
   }
 }

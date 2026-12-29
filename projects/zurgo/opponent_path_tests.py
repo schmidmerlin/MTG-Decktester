@@ -1,0 +1,206 @@
+"""Deterministic explicit-opponent fixtures on the Zurgo pilot."""
+import unittest
+from projects.zurgo.sideboard_path_tests import table, permanent, mana, cast
+
+
+class OpponentPathTests(unittest.TestCase):
+    def test_archivist_search_draws_after_search(self):
+        t = table('Archivist of Oghma')
+        permanent(t, 'Archivist of Oghma')
+        c = t.opponent_card('Plains', 1, types=('Land',))
+        hand, life = len(t.hand), t.players[0].life
+        self.assertIs(t.opponent_search(1, [c]), c)
+        self.assertEqual(c.zone, 'hand')
+        self.assertEqual((len(t.hand), t.players[0].life), (hand + 1, life + 1))
+        t.opponent_search(0, [])
+        self.assertEqual(len(t.hand), hand + 1)
+
+    def test_agent_controls_search_and_exiles(self):
+        t = table('Opposition Agent')
+        permanent(t, 'Opposition Agent')
+        a = t.opponent_card('Plains', 2, types=('Land',))
+        b = t.opponent_card('Mountain', 2, types=('Land',))
+        seen = []
+        def choose(controller, choices):
+            seen.append(controller)
+            return choices[-1]
+        self.assertIs(t.opponent_search(2, [a, b], choose), b)
+        self.assertEqual(seen, [0])
+        self.assertEqual(b.zone, 'exile')
+        self.assertEqual(t.opponent_cast_permissions[b], 'persistent')
+        self.assertEqual(a.zone, 'library')
+        t.expire_opponent_permissions()
+        self.assertIn(b, t.opponent_cast_permissions)
+
+    def test_voidwalker_replaces_and_sacrifices(self):
+        t = table('Dauthi Voidwalker')
+        u = permanent(t, 'Dauthi Voidwalker')
+        u.entered = 0
+        c = t.opponent_card('Mountain', 1, types=('Land',), zone='hand')
+        self.assertEqual(t.opponent_move(c, 'graveyard'), 'exile')
+        self.assertTrue(c.void)
+        self.assertTrue(t.activate_voidwalker(u, c))
+        self.assertIsNone(t.owner(u))
+        self.assertEqual(t.opponent_cast_permissions[c], 'free_turn')
+        t.expire_opponent_permissions()
+        self.assertNotIn(c, t.opponent_cast_permissions)
+
+    def test_voidwalker_does_not_replace_own_graveyard(self):
+        t = table('Dauthi Voidwalker')
+        permanent(t, 'Dauthi Voidwalker')
+        own = permanent(t, 'Zurgo Stormrender')
+        key = t.ids[own.uid]
+        t.remove(own, 'destroy', 'test', 1)
+        self.assertIn(t.zones.locations[key], ('graveyard', 'command'))
+        c = t.opponent_card('Plains', 1, types=('Land',), zone='graveyard')
+        self.assertEqual(t.opponent_move(c, 'hand'), 'hand')
+        self.assertFalse(c.void)
+
+    def test_ragavan_combat_exiles_top_card(self):
+        t = table('Ragavan, Nimble Pilferer')
+        u = permanent(t, 'Ragavan, Nimble Pilferer')
+        c = t.opponent_card('Plains', 1, types=('Land',))
+        t.damage_sources = []
+        t.after_damage_step(0, [(u, 1, 2)], 'normal', [])
+        self.assertEqual(c.zone, 'exile')
+        self.assertEqual(t.opponent_cast_permissions[c], 'turn')
+        t.expire_opponent_permissions()
+        self.assertNotIn(c, t.opponent_cast_permissions)
+
+    def test_blasts_counter_blue_spell(self):
+        for name in ('Pyroblast', 'Red Elemental Blast'):
+            t = table(name)
+            mana(t)
+            c = t.opponent_card('Counterspell', 1, colors=('U',), types=('Instant',), zone='hand')
+            t.hand.append(name + '#1')
+            effects = []
+            self.assertFalse(t.cast_opponent_spell(c, lambda: effects.append(True)))
+            self.assertEqual(c.zone, 'graveyard')
+            self.assertFalse(effects)
+
+    def test_blasts_differ_on_nonblue_target(self):
+        for name, legal in (('Pyroblast', True), ('Red Elemental Blast', False)):
+            t = table(name)
+            mana(t)
+            c = t.opponent_card('Dark Ritual', 1, colors=('B',), types=('Instant',), zone='hand')
+            t.hand.append(name + '#1')
+            effects = []
+            self.assertTrue(t.cast_opponent_spell(c, lambda: effects.append(True)))
+            self.assertEqual(effects, [True])
+            self.assertEqual(name + '#1' not in t.hand, legal)
+
+    def test_agent_exile_cast_uses_any_colour(self):
+        t = table('Opposition Agent')
+        permanent(t, 'Opposition Agent')
+        c = t.opponent_card('Dark Ritual', 1, colors=('B',), types=('Instant',))
+        t.opponent_search(1, [c])
+        for _ in range(1):
+            t.land_play('Mountain#1')
+        before = t.players[0].mana
+        self.assertTrue(t.play_opponent_exile(c))
+        self.assertEqual(c.zone, 'graveyard')
+        self.assertNotIn(c, t.opponent_cast_permissions)
+        self.assertGreater(t.players[0].mana, before)
+
+    def test_voidwalker_free_cast_and_timing(self):
+        t = table('Dauthi Voidwalker')
+        u = permanent(t, 'Dauthi Voidwalker')
+        u.entered = 0
+        c = t.opponent_card('Dark Ritual', 1, colors=('B',), types=('Instant',), zone='hand')
+        t.opponent_move(c, 'graveyard')
+        self.assertTrue(t.activate_voidwalker(u, c))
+        self.assertTrue(t.play_opponent_exile(c))
+        self.assertEqual(c.zone, 'graveyard')
+
+    def test_ragavan_dash_haste_and_end_step(self):
+        t = table('Ragavan, Nimble Pilferer')
+        mana(t)
+        self.assertTrue(cast(t, 'Ragavan, Nimble Pilferer', mode='dash'))
+        u = t.permanents_named('Ragavan, Nimble Pilferer')[0]
+        self.assertTrue(t.ready(u))
+        t.finish()
+        self.assertFalse(t.permanents_named('Ragavan, Nimble Pilferer'))
+        self.assertIn('Ragavan, Nimble Pilferer#1', t.hand)
+
+    def test_ragavan_exile_expires_and_cannot_play_land(self):
+        t = table('Ragavan, Nimble Pilferer')
+        u = permanent(t, 'Ragavan, Nimble Pilferer')
+        c = t.opponent_card('Mountain', 1, types=('Land',))
+        t.opponent_hit_exile(u, 1, c)
+        self.assertFalse(t.play_opponent_exile(c))
+        t.expire_opponent_permissions()
+        self.assertFalse(t.play_opponent_exile(c))
+
+    def test_blasts_destroy_only_legal_blue_permanents(self):
+        for name in ('Pyroblast', 'Red Elemental Blast'):
+            t = table(name)
+            mana(t)
+            c = t.opponent_card('Blue creature', 1, colors=('U',), types=('Creature',), zone='battlefield')
+            u = t.add(1, 'unit', 2, 2, ('blue',))
+            t.bind_opponent_permanent(c, u)
+            self.assertTrue(cast(t, name, target=c))
+            self.assertIsNone(t.owner(u))
+            self.assertEqual(c.zone, 'graveyard')
+
+    def test_blast_does_not_destroy_indestructible(self):
+        t = table('Pyroblast')
+        mana(t)
+        c = t.opponent_card('Blue creature', 1, colors=('U',), types=('Creature',), zone='battlefield')
+        u = t.add(1, 'unit', 2, 2, ('blue', 'indestructible'))
+        t.bind_opponent_permanent(c, u)
+        self.assertTrue(cast(t, 'Pyroblast', target=c))
+        self.assertEqual(c.zone, 'battlefield')
+        self.assertEqual(t.owner(u), 1)
+
+    def test_b4_explicit_opponent_windows(self):
+        t = table('Archivist of Oghma', 'Opposition Agent', 'Dauthi Voidwalker',
+                  'Ragavan, Nimble Pilferer', 'Pyroblast', 'Red Elemental Blast', bracket='B4')
+        for name in ('Archivist of Oghma', 'Opposition Agent', 'Dauthi Voidwalker',
+                     'Ragavan, Nimble Pilferer'):
+            permanent(t, name)
+        c = t.opponent_card('Dark Ritual', 1, colors=('B',), types=('Instant',))
+        life = t.players[0].life
+        t.opponent_search(1, [c])
+        self.assertEqual(c.zone, 'exile')
+        self.assertEqual(t.players[0].life, life + 1)
+        self.assertTrue(t.play_opponent_exile(c))
+        u = t.permanents_named('Dauthi Voidwalker')[0]
+        u.entered = 0
+        d = t.opponent_card('Dark Ritual', 2, colors=('B',), types=('Instant',), zone='hand')
+        t.opponent_move(d, 'graveyard')
+        self.assertTrue(t.activate_voidwalker(u, d))
+        self.assertTrue(t.play_opponent_exile(d))
+        for name in ('Pyroblast', 'Red Elemental Blast'):
+            mana(t)
+            t.hand.append(name + '#1')
+            spell = t.opponent_card('Counterspell', 3, colors=('U',), types=('Instant',), zone='hand')
+            self.assertFalse(t.cast_opponent_spell(spell, lambda: self.fail('Countered spell resolved')))
+
+    def test_pilot_plays_agent_card_in_main(self):
+        t = table('Opposition Agent')
+        permanent(t, 'Opposition Agent')
+        c = t.opponent_card('Dark Ritual', 1, colors=('B',), types=('Instant',))
+        t.opponent_search(1, [c])
+        t.hand.clear()
+        mana(t)
+        t.play_main(allow_land=False)
+        self.assertEqual(c.zone, 'graveyard')
+
+    def test_voidwalker_summoning_sickness_blocks_activation(self):
+        t = table('Dauthi Voidwalker')
+        u = permanent(t, 'Dauthi Voidwalker')
+        u.entered = t.players[0].turns
+        c = t.opponent_card('Dark Ritual', 1, zone='hand')
+        t.opponent_move(c, 'graveyard')
+        self.assertFalse(t.activate_voidwalker(u, c))
+        self.assertEqual(t.owner(u), 0)
+        self.assertTrue(c.void)
+
+    def test_blast_cannot_target_hexproof_permanent(self):
+        t = table('Red Elemental Blast')
+        mana(t)
+        c = t.opponent_card('Blue creature', 1, colors=('U',), types=('Creature',), zone='battlefield')
+        u = t.add(1, 'unit', 2, 2, ('blue', 'hexproof'))
+        t.bind_opponent_permanent(c, u)
+        self.assertFalse(cast(t, 'Red Elemental Blast', target=c))
+        self.assertEqual(t.owner(u), 1)

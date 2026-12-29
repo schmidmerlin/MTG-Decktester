@@ -9,7 +9,9 @@ HERE = Path(__file__).parent
 
 # Add a card only after its rules, pilot use and game-path tests pass.
 # Values identify the focused test(s) providing that evidence.
-VERIFIED = json.loads((HERE / 'pilot_validation.json').read_text(encoding='utf8'))['cards']
+REGISTRY = json.loads((HERE / 'pilot_validation.json').read_text(encoding='utf8'))
+VERIFIED = REGISTRY['cards']
+PARTIAL = REGISTRY.get('partial_cards', {})
 
 
 def read_section(path, start, end=None):
@@ -65,8 +67,8 @@ def audit():
             'card': name, 'oracle_name': card['name'],
             'section': 'testboard' if name in board else 'land_candidates',
             'type': card['type_line'], 'oracle_id': card['oracle_id'],
-            'status': 'verified' if evidence else 'needs_game_path_validation',
-            'evidence': '; '.join(evidence.get('tests', [])) if evidence else '',
+            'status': 'verified' if evidence else ('partial_game_path' if name in PARTIAL else 'needs_game_path_validation'),
+            'evidence': '; '.join((evidence or PARTIAL.get(name, {})).get('tests', [])),
         })
     return rows
 

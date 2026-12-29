@@ -30,9 +30,9 @@ class SideboardTests(unittest.TestCase):
 
     def test_unverified_cards_cannot_run(self):
         with self.assertRaisesRegex(ValueError, 'Unverified'):
-            require_ready(['Pyroblast'])
+            require_ready(['Ancient Tomb'])
         with self.assertRaisesRegex(ValueError, 'Unverified'):
-            make_variant(123)
+            require_ready(['Unknown card'])
 
     def test_audit_does_not_claim_game_path_validation(self):
         rows = audit()

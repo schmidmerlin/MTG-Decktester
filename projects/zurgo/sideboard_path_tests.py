@@ -24,6 +24,7 @@ def table(*cards, bracket='B3'):
     t.prepare_sideboard(data, zones['Commander'] + main)
     t.hand = []
     t.active = 0
+    t.phase = "main"
     t.players[0].turns = 4
     for p in t.players[1:]:
         p.answers.clear()
