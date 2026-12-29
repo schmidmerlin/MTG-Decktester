@@ -1,0 +1,1162 @@
+{
+  "outcomes": {
+    "loss": 2724,
+    "win": 448,
+    "limit": 23,
+    "technical_limit": 5
+  },
+  "stats": {
+    "Abrade": {
+      "in": {
+        "n": 437,
+        "wins": 62
+      },
+      "out": {
+        "n": 2735,
+        "wins": 386
+      },
+      "drawn": {
+        "n": 69,
+        "wins": 14
+      },
+      "played": {
+        "n": 63,
+        "wins": 12
+      },
+      "t4": {
+        "n": 44,
+        "wins": 6
+      },
+      "tutored": {}
+    },
+    "Aggravated Assault": {
+      "in": {
+        "n": 472,
+        "wins": 78
+      },
+      "out": {
+        "n": 2700,
+        "wins": 370
+      },
+      "drawn": {
+        "n": 83,
+        "wins": 17
+      },
+      "played": {
+        "n": 57,
+        "wins": 15
+      },
+      "t4": {
+        "n": 53,
+        "wins": 7
+      },
+      "tutored": {}
+    },
+    "Anointed Procession": {
+      "in": {
+        "n": 355,
+        "wins": 56
+      },
+      "out": {
+        "n": 2817,
+        "wins": 392
+      },
+      "drawn": {
+        "n": 66,
+        "wins": 10
+      },
+      "played": {
+        "n": 41,
+        "wins": 8
+      },
+      "t4": {
+        "n": 46,
+        "wins": 3
+      },
+      "tutored": {}
+    },
+    "Archivist of Oghma": {
+      "in": {
+        "n": 358,
+        "wins": 50
+      },
+      "out": {
+        "n": 2814,
+        "wins": 398
+      },
+      "drawn": {
+        "n": 64,
+        "wins": 9
+      },
+      "played": {
+        "n": 34,
+        "wins": 4
+      },
+      "t4": {
+        "n": 42,
+        "wins": 4
+      },
+      "tutored": {}
+    },
+    "Bartolomé del Presidio": {
+      "in": {
+        "n": 359,
+        "wins": 47
+      },
+      "out": {
+        "n": 2813,
+        "wins": 401
+      },
+      "drawn": {
+        "n": 60,
+        "wins": 13
+      },
+      "played": {
+        "n": 43,
+        "wins": 12
+      },
+      "t4": {
+        "n": 42,
+        "wins": 7
+      },
+      "tutored": {}
+    },
+    "Battle Angels of Tyr": {
+      "in": {
+        "n": 397,
+        "wins": 54
+      },
+      "out": {
+        "n": 2775,
+        "wins": 394
+      },
+      "drawn": {
+        "n": 78,
+        "wins": 19
+      },
+      "played": {
+        "n": 24,
+        "wins": 9
+      },
+      "t4": {
+        "n": 49,
+        "wins": 7
+      },
+      "tutored": {}
+    },
+    "Blade Historian": {
+      "in": {
+        "n": 396,
+        "wins": 53
+      },
+      "out": {
+        "n": 2776,
+        "wins": 395
+      },
+      "drawn": {
+        "n": 77,
+        "wins": 19
+      },
+      "played": {
+        "n": 19,
+        "wins": 9
+      },
+      "t4": {
+        "n": 43,
+        "wins": 5
+      },
+      "tutored": {}
+    },
+    "Blood Artist": {
+      "in": {
+        "n": 556,
+        "wins": 85
+      },
+      "out": {
+        "n": 2616,
+        "wins": 363
+      },
+      "drawn": {
+        "n": 85,
+        "wins": 17
+      },
+      "played": {
+        "n": 61,
+        "wins": 14
+      },
+      "t4": {
+        "n": 57,
+        "wins": 8
+      },
+      "tutored": {}
+    },
+    "Bloodghast": {
+      "in": {
+        "n": 357,
+        "wins": 40
+      },
+      "out": {
+        "n": 2815,
+        "wins": 408
+      },
+      "drawn": {
+        "n": 64,
+        "wins": 10
+      },
+      "played": {
+        "n": 37,
+        "wins": 7
+      },
+      "t4": {
+        "n": 41,
+        "wins": 5
+      },
+      "tutored": {}
+    },
+    "Bolas's Citadel": {
+      "in": {
+        "n": 355,
+        "wins": 50
+      },
+      "out": {
+        "n": 2817,
+        "wins": 398
+      },
+      "drawn": {
+        "n": 59,
+        "wins": 15
+      },
+      "played": {
+        "n": 26,
+        "wins": 8
+      },
+      "t4": {
+        "n": 31,
+        "wins": 3
+      },
+      "tutored": {}
+    },
+    "Braids, Cabal Minion": {
+      "in": {
+        "n": 359,
+        "wins": 53
+      },
+      "out": {
+        "n": 2813,
+        "wins": 395
+      },
+      "drawn": {
+        "n": 62,
+        "wins": 11
+      },
+      "played": {
+        "n": 16,
+        "wins": 6
+      },
+      "t4": {
+        "n": 38,
+        "wins": 3
+      },
+      "tutored": {}
+    },
+    "Carrion Feeder": {
+      "in": {
+        "n": 358,
+        "wins": 56
+      },
+      "out": {
+        "n": 2814,
+        "wins": 392
+      },
+      "drawn": {
+        "n": 51,
+        "wins": 13
+      },
+      "played": {
+        "n": 42,
+        "wins": 11
+      },
+      "t4": {
+        "n": 32,
+        "wins": 5
+      },
+      "tutored": {}
+    },
+    "Chrome Mox": {
+      "in": {
+        "n": 395,
+        "wins": 53
+      },
+      "out": {
+        "n": 2777,
+        "wins": 395
+      },
+      "drawn": {
+        "n": 66,
+        "wins": 16
+      },
+      "played": {
+        "n": 64,
+        "wins": 15
+      },
+      "t4": {
+        "n": 41,
+        "wins": 8
+      },
+      "tutored": {}
+    },
+    "Dark Ritual": {
+      "in": {
+        "n": 316,
+        "wins": 43
+      },
+      "out": {
+        "n": 2856,
+        "wins": 405
+      },
+      "drawn": {
+        "n": 72,
+        "wins": 19
+      },
+      "played": {
+        "n": 57,
+        "wins": 16
+      },
+      "t4": {
+        "n": 47,
+        "wins": 13
+      },
+      "tutored": {}
+    },
+    "Dauthi Voidwalker": {
+      "in": {
+        "n": 356,
+        "wins": 45
+      },
+      "out": {
+        "n": 2816,
+        "wins": 403
+      },
+      "drawn": {
+        "n": 61,
+        "wins": 8
+      },
+      "played": {
+        "n": 41,
+        "wins": 7
+      },
+      "t4": {
+        "n": 42,
+        "wins": 5
+      },
+      "tutored": {}
+    },
+    "Dawn's Truce": {
+      "in": {
+        "n": 391,
+        "wins": 58
+      },
+      "out": {
+        "n": 2781,
+        "wins": 390
+      },
+      "drawn": {
+        "n": 65,
+        "wins": 14
+      },
+      "played": {
+        "n": 23,
+        "wins": 7
+      },
+      "t4": {
+        "n": 41,
+        "wins": 8
+      },
+      "tutored": {}
+    },
+    "Demonic Tutor": {
+      "in": {
+        "n": 397,
+        "wins": 56
+      },
+      "out": {
+        "n": 2775,
+        "wins": 392
+      },
+      "drawn": {
+        "n": 76,
+        "wins": 12
+      },
+      "played": {
+        "n": 63,
+        "wins": 11
+      },
+      "t4": {
+        "n": 49,
+        "wins": 4
+      },
+      "tutored": {}
+    },
+    "Enlightened Tutor": {
+      "in": {
+        "n": 320,
+        "wins": 48
+      },
+      "out": {
+        "n": 2852,
+        "wins": 400
+      },
+      "drawn": {
+        "n": 47,
+        "wins": 6
+      },
+      "played": {
+        "n": 39,
+        "wins": 6
+      },
+      "t4": {
+        "n": 34,
+        "wins": 4
+      },
+      "tutored": {}
+    },
+    "Flare of Fortitude": {
+      "in": {
+        "n": 356,
+        "wins": 46
+      },
+      "out": {
+        "n": 2816,
+        "wins": 402
+      },
+      "drawn": {
+        "n": 70,
+        "wins": 15
+      },
+      "played": {
+        "n": 23,
+        "wins": 7
+      },
+      "t4": {
+        "n": 47,
+        "wins": 9
+      },
+      "tutored": {}
+    },
+    "Forsaken Miner": {
+      "in": {
+        "n": 478,
+        "wins": 79
+      },
+      "out": {
+        "n": 2694,
+        "wins": 369
+      },
+      "drawn": {
+        "n": 71,
+        "wins": 11
+      },
+      "played": {
+        "n": 67,
+        "wins": 12
+      },
+      "t4": {
+        "n": 42,
+        "wins": 3
+      },
+      "tutored": {}
+    },
+    "Gamble": {
+      "in": {
+        "n": 359,
+        "wins": 50
+      },
+      "out": {
+        "n": 2813,
+        "wins": 398
+      },
+      "drawn": {
+        "n": 65,
+        "wins": 19
+      },
+      "played": {
+        "n": 57,
+        "wins": 19
+      },
+      "t4": {
+        "n": 40,
+        "wins": 6
+      },
+      "tutored": {}
+    },
+    "Gravecrawler": {
+      "in": {
+        "n": 319,
+        "wins": 46
+      },
+      "out": {
+        "n": 2853,
+        "wins": 402
+      },
+      "drawn": {
+        "n": 54,
+        "wins": 16
+      },
+      "played": {
+        "n": 48,
+        "wins": 14
+      },
+      "t4": {
+        "n": 31,
+        "wins": 4
+      },
+      "tutored": {}
+    },
+    "Helping Hand": {
+      "in": {
+        "n": 357,
+        "wins": 61
+      },
+      "out": {
+        "n": 2815,
+        "wins": 387
+      },
+      "drawn": {
+        "n": 60,
+        "wins": 16
+      },
+      "played": {
+        "n": 20,
+        "wins": 6
+      },
+      "t4": {
+        "n": 35,
+        "wins": 6
+      },
+      "tutored": {}
+    },
+    "Impact Tremors": {
+      "in": {
+        "n": 319,
+        "wins": 40
+      },
+      "out": {
+        "n": 2853,
+        "wins": 408
+      },
+      "drawn": {
+        "n": 52,
+        "wins": 9
+      },
+      "played": {
+        "n": 43,
+        "wins": 9
+      },
+      "t4": {
+        "n": 29,
+        "wins": 4
+      },
+      "tutored": {}
+    },
+    "Iroas, God of Victory": {
+      "in": {
+        "n": 434,
+        "wins": 64
+      },
+      "out": {
+        "n": 2738,
+        "wins": 384
+      },
+      "drawn": {
+        "n": 78,
+        "wins": 19
+      },
+      "played": {
+        "n": 29,
+        "wins": 16
+      },
+      "t4": {
+        "n": 51,
+        "wins": 5
+      },
+      "tutored": {}
+    },
+    "Jeska's Will": {
+      "in": {
+        "n": 477,
+        "wins": 65
+      },
+      "out": {
+        "n": 2695,
+        "wins": 383
+      },
+      "drawn": {
+        "n": 66,
+        "wins": 15
+      },
+      "played": {
+        "n": 44,
+        "wins": 13
+      },
+      "t4": {
+        "n": 41,
+        "wins": 10
+      },
+      "tutored": {}
+    },
+    "Karlach, Fury of Avernus": {
+      "in": {
+        "n": 315,
+        "wins": 44
+      },
+      "out": {
+        "n": 2857,
+        "wins": 404
+      },
+      "drawn": {
+        "n": 59,
+        "wins": 15
+      },
+      "played": {
+        "n": 16,
+        "wins": 10
+      },
+      "t4": {
+        "n": 33,
+        "wins": 1
+      },
+      "tutored": {}
+    },
+    "Marionette Apprentice": {
+      "in": {
+        "n": 477,
+        "wins": 62
+      },
+      "out": {
+        "n": 2695,
+        "wins": 386
+      },
+      "drawn": {
+        "n": 83,
+        "wins": 17
+      },
+      "played": {
+        "n": 66,
+        "wins": 15
+      },
+      "t4": {
+        "n": 46,
+        "wins": 8
+      },
+      "tutored": {}
+    },
+    "Mayor Tong of Chin Village": {
+      "in": {
+        "n": 359,
+        "wins": 52
+      },
+      "out": {
+        "n": 2813,
+        "wins": 396
+      },
+      "drawn": {
+        "n": 56,
+        "wins": 10
+      },
+      "played": {
+        "n": 42,
+        "wins": 9
+      },
+      "t4": {
+        "n": 42,
+        "wins": 5
+      },
+      "tutored": {}
+    },
+    "Mox Amber": {
+      "in": {
+        "n": 439,
+        "wins": 62
+      },
+      "out": {
+        "n": 2733,
+        "wins": 386
+      },
+      "drawn": {
+        "n": 72,
+        "wins": 11
+      },
+      "played": {
+        "n": 68,
+        "wins": 10
+      },
+      "t4": {
+        "n": 46,
+        "wins": 4
+      },
+      "tutored": {}
+    },
+    "Mox Diamond": {
+      "in": {
+        "n": 358,
+        "wins": 43
+      },
+      "out": {
+        "n": 2814,
+        "wins": 405
+      },
+      "drawn": {
+        "n": 67,
+        "wins": 15
+      },
+      "played": {
+        "n": 66,
+        "wins": 14
+      },
+      "t4": {
+        "n": 37,
+        "wins": 5
+      },
+      "tutored": {}
+    },
+    "Mox Opal": {
+      "in": {
+        "n": 314,
+        "wins": 42
+      },
+      "out": {
+        "n": 2858,
+        "wins": 406
+      },
+      "drawn": {
+        "n": 67,
+        "wins": 8
+      },
+      "played": {
+        "n": 66,
+        "wins": 8
+      },
+      "t4": {
+        "n": 41,
+        "wins": 3
+      },
+      "tutored": {}
+    },
+    "Ojer Axonil, Deepest Might": {
+      "in": {
+        "n": 359,
+        "wins": 47
+      },
+      "out": {
+        "n": 2813,
+        "wins": 401
+      },
+      "drawn": {
+        "n": 55,
+        "wins": 10
+      },
+      "played": {
+        "n": 22,
+        "wins": 6
+      },
+      "t4": {
+        "n": 43,
+        "wins": 3
+      },
+      "tutored": {}
+    },
+    "Ophiomancer": {
+      "in": {
+        "n": 352,
+        "wins": 52
+      },
+      "out": {
+        "n": 2820,
+        "wins": 396
+      },
+      "drawn": {
+        "n": 54,
+        "wins": 10
+      },
+      "played": {
+        "n": 29,
+        "wins": 7
+      },
+      "t4": {
+        "n": 33,
+        "wins": 3
+      },
+      "tutored": {}
+    },
+    "Opposition Agent": {
+      "in": {
+        "n": 399,
+        "wins": 45
+      },
+      "out": {
+        "n": 2773,
+        "wins": 403
+      },
+      "drawn": {
+        "n": 78,
+        "wins": 13
+      },
+      "played": {
+        "n": 52,
+        "wins": 10
+      },
+      "t4": {
+        "n": 52,
+        "wins": 6
+      },
+      "tutored": {}
+    },
+    "Orcish Bowmasters": {
+      "in": {
+        "n": 436,
+        "wins": 58
+      },
+      "out": {
+        "n": 2736,
+        "wins": 390
+      },
+      "drawn": {
+        "n": 84,
+        "wins": 21
+      },
+      "played": {
+        "n": 73,
+        "wins": 20
+      },
+      "t4": {
+        "n": 52,
+        "wins": 10
+      },
+      "tutored": {}
+    },
+    "Pyroblast": {
+      "in": {
+        "n": 397,
+        "wins": 61
+      },
+      "out": {
+        "n": 2775,
+        "wins": 387
+      },
+      "drawn": {
+        "n": 60,
+        "wins": 20
+      },
+      "played": {
+        "n": 4,
+        "wins": 3
+      },
+      "t4": {
+        "n": 38,
+        "wins": 9
+      },
+      "tutored": {}
+    },
+    "Ragavan, Nimble Pilferer": {
+      "in": {
+        "n": 396,
+        "wins": 59
+      },
+      "out": {
+        "n": 2776,
+        "wins": 389
+      },
+      "drawn": {
+        "n": 69,
+        "wins": 14
+      },
+      "played": {
+        "n": 63,
+        "wins": 12
+      },
+      "t4": {
+        "n": 41,
+        "wins": 6
+      },
+      "tutored": {}
+    },
+    "Ranger-Captain of Eos": {
+      "in": {
+        "n": 478,
+        "wins": 59
+      },
+      "out": {
+        "n": 2694,
+        "wins": 389
+      },
+      "drawn": {
+        "n": 84,
+        "wins": 15
+      },
+      "played": {
+        "n": 49,
+        "wins": 12
+      },
+      "t4": {
+        "n": 56,
+        "wins": 11
+      },
+      "tutored": {}
+    },
+    "Red Elemental Blast": {
+      "in": {
+        "n": 318,
+        "wins": 38
+      },
+      "out": {
+        "n": 2854,
+        "wins": 410
+      },
+      "drawn": {
+        "n": 53,
+        "wins": 9
+      },
+      "played": {
+        "n": 3,
+        "wins": 0
+      },
+      "t4": {
+        "n": 36,
+        "wins": 4
+      },
+      "tutored": {}
+    },
+    "Redirect Lightning": {
+      "in": {
+        "n": 354,
+        "wins": 58
+      },
+      "out": {
+        "n": 2818,
+        "wins": 390
+      },
+      "drawn": {
+        "n": 56,
+        "wins": 12
+      },
+      "played": {
+        "n": 3,
+        "wins": 1
+      },
+      "t4": {
+        "n": 35,
+        "wins": 9
+      },
+      "tutored": {}
+    },
+    "Simian Spirit Guide": {
+      "in": {
+        "n": 358,
+        "wins": 51
+      },
+      "out": {
+        "n": 2814,
+        "wins": 397
+      },
+      "drawn": {
+        "n": 56,
+        "wins": 11
+      },
+      "played": {
+        "n": 7,
+        "wins": 1
+      },
+      "t4": {
+        "n": 38,
+        "wins": 8
+      },
+      "tutored": {}
+    },
+    "Solphim, Mayhem Dominus": {
+      "in": {
+        "n": 316,
+        "wins": 44
+      },
+      "out": {
+        "n": 2856,
+        "wins": 404
+      },
+      "drawn": {
+        "n": 74,
+        "wins": 13
+      },
+      "played": {
+        "n": 34,
+        "wins": 9
+      },
+      "t4": {
+        "n": 43,
+        "wins": 4
+      },
+      "tutored": {}
+    },
+    "Stridehangar Automaton": {
+      "in": {
+        "n": 317,
+        "wins": 49
+      },
+      "out": {
+        "n": 2855,
+        "wins": 399
+      },
+      "drawn": {
+        "n": 50,
+        "wins": 10
+      },
+      "played": {
+        "n": 29,
+        "wins": 8
+      },
+      "t4": {
+        "n": 28,
+        "wins": 2
+      },
+      "tutored": {}
+    },
+    "Swiftfoot Boots": {
+      "in": {
+        "n": 316,
+        "wins": 45
+      },
+      "out": {
+        "n": 2856,
+        "wins": 403
+      },
+      "drawn": {
+        "n": 44,
+        "wins": 9
+      },
+      "played": {
+        "n": 43,
+        "wins": 8
+      },
+      "t4": {
+        "n": 25,
+        "wins": 4
+      },
+      "tutored": {}
+    },
+    "The One Ring": {
+      "in": {
+        "n": 316,
+        "wins": 42
+      },
+      "out": {
+        "n": 2856,
+        "wins": 406
+      },
+      "drawn": {
+        "n": 59,
+        "wins": 10
+      },
+      "played": {
+        "n": 42,
+        "wins": 7
+      },
+      "t4": {
+        "n": 40,
+        "wins": 4
+      },
+      "tutored": {}
+    },
+    "Vampiric Tutor": {
+      "in": {
+        "n": 355,
+        "wins": 43
+      },
+      "out": {
+        "n": 2817,
+        "wins": 405
+      },
+      "drawn": {
+        "n": 54,
+        "wins": 14
+      },
+      "played": {
+        "n": 42,
+        "wins": 13
+      },
+      "t4": {
+        "n": 35,
+        "wins": 8
+      },
+      "tutored": {}
+    },
+    "Vandalblast": {
+      "in": {
+        "n": 398,
+        "wins": 60
+      },
+      "out": {
+        "n": 2774,
+        "wins": 388
+      },
+      "drawn": {
+        "n": 80,
+        "wins": 13
+      },
+      "played": {
+        "n": 62,
+        "wins": 9
+      },
+      "t4": {
+        "n": 46,
+        "wins": 4
+      },
+      "tutored": {}
+    },
+    "Venerated Stormsinger": {
+      "in": {
+        "n": 436,
+        "wins": 67
+      },
+      "out": {
+        "n": 2736,
+        "wins": 381
+      },
+      "drawn": {
+        "n": 68,
+        "wins": 13
+      },
+      "played": {
+        "n": 41,
+        "wins": 12
+      },
+      "t4": {
+        "n": 50,
+        "wins": 10
+      },
+      "tutored": {}
+    },
+    "Vindicate": {
+      "in": {
+        "n": 436,
+        "wins": 67
+      },
+      "out": {
+        "n": 2736,
+        "wins": 381
+      },
+      "drawn": {
+        "n": 76,
+        "wins": 13
+      },
+      "played": {
+        "n": 55,
+        "wins": 12
+      },
+      "t4": {
+        "n": 52,
+        "wins": 5
+      },
+      "tutored": {}
+    }
+  },
+  "variants": 80,
+  "target_reached": true
+}

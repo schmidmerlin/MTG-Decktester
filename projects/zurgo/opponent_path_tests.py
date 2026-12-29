@@ -404,3 +404,4 @@ class OpponentPathTests(unittest.TestCase):
         mana(t)
         t.hand.extend(['Ragavan, Nimble Pilferer#1', 'Grand Crescendo#1'])
         self.assertIn(t.ragavan_cast_mode(), ('normal', 'dash'))
+

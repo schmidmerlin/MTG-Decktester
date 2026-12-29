@@ -1220,3 +1220,4 @@ class SideboardB3(SideboardRules, FullB3):
 
 class SideboardB4(SideboardRules, FullB4):
     pass
+
