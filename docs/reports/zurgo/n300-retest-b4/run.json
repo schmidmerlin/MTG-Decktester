@@ -1,0 +1,7 @@
+{
+  "games_per_bracket": 300,
+  "seeds": "13000–13299 paired",
+  "seat": "index modulo 4",
+  "limit": 30,
+  "purpose": "independent retest; pilot and opponents fixed"
+}
