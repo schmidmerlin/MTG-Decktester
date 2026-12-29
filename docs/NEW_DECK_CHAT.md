@@ -6,14 +6,12 @@ sets the scope. Use the [project principles](PRINCIPLES.md) for architecture,
 for simulations and review. [Pool validation](POOL_WORKFLOW.md) defines the
 preflight contract. Do not start later assignments automatically.
 
-## Scope of deck integration
+## Scope of the Zurgo assignment
 
-Apply the existing tester to the selected deck and determine the logic
-needed for its cards and pilot. Reuse shared rules and abstract B3/B4
-profiles. Expand the model where a concrete interaction would otherwise
-materially distort evaluation. A complete Magic rules engine and complete
-opponent decks are outside the default scope. Record limitations and
-validate relevant positive and negative situations in the actual game path.
+Keep the shared engine and opponent profiles unchanged. Implement new
+cards in the deck project through existing interfaces and test them in
+the game path. Let them play before refining deck-specific pilot choices
+based on observed underperformance or missed abilities. Document limits.
 
 ## 0. Understand the project
 
@@ -39,7 +37,7 @@ switch to Forge. A fixture does not establish full-deck readiness.
 When assigned card implementation, inspect every selected card's Oracle text
 and official rulings where needed. Check existing shared rules first. Implement
 missing costs, conditions, targets, triggers, effects and relevant interactions.
-Keep reusable rules shared and deck priorities in the deck project. Connect
+For Zurgo, keep additions and pilot priorities in the deck project. Do not modify the shared engine or opponent profiles. Connect
 each card to the game path and test positive and negative situations, including
 pilot use. Record executable test references in the validation registry.
 Metadata and isolated helpers do not establish readiness.
