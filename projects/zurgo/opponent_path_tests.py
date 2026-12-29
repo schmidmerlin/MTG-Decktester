@@ -205,16 +205,61 @@ class OpponentPathTests(unittest.TestCase):
         self.assertFalse(cast(t, 'Red Elemental Blast', target=c))
         self.assertEqual(t.owner(u), 1)
 
-    def test_pilot_dashes_ragavan_into_open_board(self):
+    def test_pilot_prefers_normal_ragavan_on_open_board(self):
         t = table('Ragavan, Nimble Pilferer')
         mana(t)
         t.hand.append('Ragavan, Nimble Pilferer#1')
         t.play_main(allow_land=False)
         u = t.permanents_named('Ragavan, Nimble Pilferer')[0]
-        self.assertTrue(getattr(u, 'dash_return', False))
-        self.assertTrue(t.ready(u))
+        self.assertFalse(getattr(u, 'dash_return', False))
+        self.assertFalse(t.ready(u))
         t.finish()
-        self.assertIn('Ragavan, Nimble Pilferer#1', t.hand)
+        self.assertEqual(t.owner(u), 0)
+
+    def test_pilot_dashes_for_unique_combat_damage_trigger(self):
+        for payoff in ('Grim Hireling', 'Professional Face-Breaker'):
+            with self.subTest(payoff=payoff):
+                t = table('Ragavan, Nimble Pilferer', payoff)
+                p = permanent(t, payoff)
+                p.tapped = True
+                mana(t)
+                t.hand.append('Ragavan, Nimble Pilferer#1')
+                t.play_main(allow_land=False)
+                u = t.permanents_named('Ragavan, Nimble Pilferer')[0]
+                self.assertTrue(getattr(u, 'dash_return', False))
+                self.assertTrue(t.ready(u))
+                t.finish()
+                self.assertIn('Ragavan, Nimble Pilferer#1', t.hand)
+
+    def test_pilot_prefers_normal_when_another_attacker_connects(self):
+        t = table('Ragavan, Nimble Pilferer', 'Grim Hireling')
+        permanent(t, 'Grim Hireling')
+        t.players[0].turns += 1
+        mana(t)
+        t.hand.append('Ragavan, Nimble Pilferer#1')
+        t.play_main(allow_land=False)
+        self.assertFalse(getattr(t.permanents_named('Ragavan, Nimble Pilferer')[0], 'dash_return', False))
+
+    def test_pilot_keeps_mana_for_another_spell(self):
+        t = table('Ragavan, Nimble Pilferer', 'Grim Hireling', 'Dark Ritual')
+        p = permanent(t, 'Grim Hireling')
+        p.tapped = True
+        t.land_play('Mountain#1')
+        t.land_play('Swamp#1')
+        for land in t.lands():
+            land.tapped = True
+        next(x for x in t.lands() if t.name(x) == 'Mountain').tapped = False
+        next(x for x in t.lands() if t.name(x) == 'Swamp').tapped = False
+        t.hand.extend(['Ragavan, Nimble Pilferer#1', 'Dark Ritual#1'])
+        self.assertEqual(t.ragavan_cast_mode(), 'normal')
+
+    def test_pilot_dashes_for_lethal(self):
+        t = table('Ragavan, Nimble Pilferer')
+        mana(t)
+        t.players[1].life = 2
+        t.hand.append('Ragavan, Nimble Pilferer#1')
+        t.play_main(allow_land=False)
+        self.assertTrue(getattr(t.permanents_named('Ragavan, Nimble Pilferer')[0], 'dash_return', False))
 
     def test_pilot_keeps_ragavan_when_all_defenders_block(self):
         t = table('Ragavan, Nimble Pilferer')
@@ -251,3 +296,41 @@ class OpponentPathTests(unittest.TestCase):
         t.hand.append('Archivist of Oghma#1')
         t.finish()
         self.assertIn('Archivist of Oghma#1', t.hand)
+
+    def test_ragavan_dash_reserves_dawns_truce(self):
+        t = table('Ragavan, Nimble Pilferer', 'Grim Hireling', "Dawn's Truce")
+        p = permanent(t, 'Grim Hireling')
+        p.tapped = True
+        for land in t.lands():
+            land.tapped = True
+        for name in ('Mountain', 'Plains', 'Swamp'):
+            next(x for x in t.lands() if t.name(x) == name).tapped = False
+        t.hand.extend(['Ragavan, Nimble Pilferer#1', "Dawn's Truce#1"])
+        self.assertTrue(t.preserves_response('{R}'))
+        self.assertFalse(t.preserves_response('{1}{R}'))
+        self.assertEqual(t.ragavan_cast_mode(), 'normal')
+
+    def test_ragavan_dash_empty_hand_late_for_access(self):
+        t = table('Ragavan, Nimble Pilferer')
+        mana(t)
+        t.players[0].turns = 5
+        t.hand.append('Ragavan, Nimble Pilferer#1')
+        t.play_main(allow_land=False)
+        self.assertTrue(getattr(t.permanents_named('Ragavan, Nimble Pilferer')[0], 'dash_return', False))
+
+    def test_ragavan_normal_when_damage_prevented(self):
+        t = table('Ragavan, Nimble Pilferer', 'Grim Hireling')
+        p = permanent(t, 'Grim Hireling')
+        p.tapped = True
+        mana(t)
+        t.damage_prevented = lambda seat: seat != 0
+        t.hand.append('Ragavan, Nimble Pilferer#1')
+        self.assertEqual(t.ragavan_cast_mode(), 'normal')
+
+    def test_ragavan_competing_x_spell_does_not_break_planning(self):
+        t = table('Ragavan, Nimble Pilferer', 'Grim Hireling', 'Grand Crescendo')
+        p = permanent(t, 'Grim Hireling')
+        p.tapped = True
+        mana(t)
+        t.hand.extend(['Ragavan, Nimble Pilferer#1', 'Grand Crescendo#1'])
+        self.assertIn(t.ragavan_cast_mode(), ('normal', 'dash'))

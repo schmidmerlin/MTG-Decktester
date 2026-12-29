@@ -269,17 +269,104 @@ class SideboardRules(OpponentObjects):
             return True
         return super().choose_spell_target(name)
 
+    def mana_available_after(self, cost, other):
+        plan = self.mana_plan(cost)
+        if plan is None:
+            return False
+        sources, rest = plan
+        old_floating = self.floating
+        tapped = [(source, source.tapped) for source, _ in sources]
+        try:
+            for source, _ in sources:
+                source.tapped = True
+            self.floating = list(rest)
+            return self.mana_plan(other) is not None
+        finally:
+            for source, was_tapped in tapped:
+                source.tapped = was_tapped
+            self.floating = old_floating
+
+    def preserves_response(self, cost, tax=0):
+        if not super().preserves_response(cost, tax):
+            return False
+        key_payoffs = ('Grim Hireling', 'Professional Face-Breaker', 'Zurgo Stormrender',
+                       'Purphoros, God of the Forge', 'Isshin, Two Heavens as One')
+        if self.players[0].turns < 3 or not any(
+                u.commander or self.name(u) in key_payoffs or self.value(u) >= 5
+                for u in self.units(0)):
+            return True
+        full_cost = cost + ('{%d}' % tax if tax else '')
+        for key in self.hand:
+            name = self.cards[key]['name']
+            if name not in ("Dawn's Truce", 'Flare of Fortitude'):
+                continue
+            if name == 'Flare of Fortitude' and any(
+                    not u.token and 'white' in u.traits for u in self.units(0)):
+                continue
+            response = self.card_cost(name)
+            if self.mana_plan(response) is not None and not self.mana_available_after(full_cost, response):
+                return False
+        return True
+
+    def ragavan_cast_mode(self):
+        """Prefer the permanent R cast unless an immediate hit earns the dash."""
+        from types import SimpleNamespace
+        dash_cost = '{1}{R}'
+        if self.mana_plan(dash_cost) is None or not self.preserves_response(dash_cost):
+            return 'normal'
+        monkey = SimpleNamespace(traits=('red',), power=2, tough=1,
+                                 card_types={'creature'}, subtypes={'Monkey', 'Pirate'})
+        ready = [u for u in self.units(0) if self.ready(u) and u.power > 0]
+
+        def connects(unit, seat):
+            return (not self.damage_prevented(seat)
+                    and self.attack_affordable(0, self.attack_tax(seat))
+                    and not any(not b.tapped and self.can_block(unit, b)
+                                for b in self.units(seat)))
+
+        extra_trigger = False
+        for seat in self.live():
+            if seat == 0 or not connects(monkey, seat):
+                continue
+            if self.players[seat].life <= monkey.power:
+                extra_trigger = True
+                break
+            unique_hit = not any(connects(u, seat) for u in ready)
+            if unique_hit and (self.has_card('Grim Hireling')
+                               or self.has_card('Professional Face-Breaker')):
+                extra_trigger = True
+                break
+            # In a late-game empty hand, an immediate exile/treasure can
+            # provide access when no other attacker can connect.
+            if (unique_hit and self.players[0].turns >= 5
+                    and not any(self.cards[k]['name'] != 'Ragavan, Nimble Pilferer'
+                                for k in self.hand)
+                    and not any(self.has_card(n) for n in
+                                ('Skullclamp', 'Esper Sentinel', 'Professional Face-Breaker'))):
+                extra_trigger = True
+                break
+        if not extra_trigger:
+            return 'normal'
+
+        # A competing spell may be cast with R but stranded by dash.
+        for key in self.hand + ([self.cmd] if not any(u.commander for u in self.units(0)) else []):
+            name = self.cards[key]['name']
+            if name == 'Ragavan, Nimble Pilferer' or self.cards[key]['kind'] == 'land':
+                continue
+            cost = self.card_cost(name).replace('{X}', '{0}')
+            if key == self.cmd:
+                cost += '{%d}' % (2 * self.players[0].cmd_casts)
+            if self.mana_available_after('{R}', cost) and not self.mana_available_after(dash_cost, cost):
+                return 'normal'
+        return 'dash'
+
     def cast_action(self, key, **kwargs):
         name = self.cards[key]['name']
         if (name == 'Ragavan, Nimble Pilferer' and 'mode' not in kwargs
                 and not self.foreign_payment and self.active == 0
-                and getattr(self, 'phase', None) == 'main'
-                and self.mana_plan('{1}{R}') is not None):
-            # Dash only when the pilot can attack an undefended opponent now.
-            defenders = [i for i in self.live() if i != 0]
-            if any(not any(not u.tapped for u in self.units(i)) for i in defenders):
-                if self.preserves_response('{1}{R}'):
-                    kwargs['mode'] = 'dash'
+                and getattr(self, 'phase', None) == 'main'):
+            if self.ragavan_cast_mode() == 'dash':
+                kwargs['mode'] = 'dash'
         if name in ('Zurgo Stormrender', 'Aggravated Assault', 'Bolas\x27s Citadel',
                     'Anointed Procession', 'Purphoros, God of the Forge') and self.active == 0 and (
                 key == self.cmd or key in self.hand or key in self.exiled_playable) and (

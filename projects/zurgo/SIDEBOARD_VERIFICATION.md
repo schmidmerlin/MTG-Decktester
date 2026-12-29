@@ -84,3 +84,18 @@ The second 128-game diagnostic returned B3 27 wins and 37 losses,
 B4 9 wins, 54 losses and 1 limit. The opponent-object limitation above
 remains. The explicit fixtures validate the implemented interactions;
 ordinary games still cannot establish search or coloured-spell frequency.
+
+## Ragavan pilot decision
+
+The pilot now defaults to the permanent R cast. Dash is considered when
+an unblocked hit adds a Grim Hireling or Professional Face-Breaker trigger,
+when it can be lethal, or when a late-game empty hand makes immediate
+access valuable and no other attacker can connect. The pilot checks
+attack taxes, legal blockers, damage prevention, protection mana and
+other spells made uncastable by the extra mana. These are estimates from
+the current board. The combat assignment may still differ.
+
+The new decision is covered by focused normal/dash, competing-spell,
+protection, lethal, empty-hand and prevention tests. Earlier diagnostic
+results precede this change and must remain separate. Run a new small
+diagnostic before starting exploratory evaluation.
