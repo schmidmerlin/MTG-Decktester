@@ -8,8 +8,11 @@ Decklistenänderung oder neue N300-Serie ohne Auftrag.
 
 ## 1. Spielplan und Entscheidungen
 
-Früh Mana und günstige Angriffsauslöser aufbauen. Zurgo möglichst etwa
-Runde 3 spielen, sofern Manafarben, Schutz und Folgezug es erlauben.
+Früh günstige Angriffsauslöser und Opfer- oder Mana-Engines aufbauen.
+Zurgo hat keinen festen Zielzug. Ohne andere Tokenquelle kann er selbst
+als Mobilize-Träger die frühe Kartenengine starten. Mit bestehenden
+Tokenquellen wird er besonders wertvoll, sobald ein Opferauslass
+verfügbar ist. Runde 4 oder 5 kann besser sein als Runde 3.
 Angreifen ist eine Entscheidung über Karten, Druck und Überleben.
 Zurgo muss für seinen Abgangstrigger selbst weder angreifen noch im
 Kampf sein. Er muss beim Auslösen auf dem Feld sein. Mobilize benötigt
@@ -29,6 +32,32 @@ Für jede Angriffsentscheidung mindestens diese Alternativen vergleichen
   Eine bereits geblockte Kreatur bleibt geblockt. Trampelschaden und
   fehlende Blocker gesondert behandeln. Schutz und gegnerische Antworten
   nur anhand verfügbarer Informationen einschätzen.
+
+### Frühe Sequenzierung
+
+Ein Idealzustand ist Runde 1 eine kleine Opferkreatur wie Viscera Seer,
+Runde 2 eine günstige Kreatur mit Token beim Angriff wie Stadium
+Headliner oder Ainok Strike Leader und Runde 3 Zurgo. So können bereits
+im Kampf erzeugte Token geopfert und Karten gezogen werden. Die
+Manafarben und tatsächlichen Kosten müssen passen. Ohne geeigneten
+Opferauslass ist ein früher Zurgo weniger zuverlässig als Draw-Engine.
+Kleine 1/1-Angreifer werden häufig absichtlich nicht geblockt, um den
+Ziehtrigger zu vermeiden. Der Pilot darf gegnerisches Blocken deshalb
+nicht als garantierte Kartenquelle voraussetzen.
+
+Vergleiche Zurgo jetzt mit Opfer-Engine, Mana-Engine oder beiden.
+Ashnod's Altar, Phyrexian Altar, Phyrexian Tower und Warren Soultrader
+liefern unterschiedliche Ressourcen und haben unterschiedliche Kosten.
+Mit erzeugtem Mana weitere Kreaturen oder verfügbare Aktionen spielen,
+soweit Timing und Farben dies erlauben. Solange gute andere Plays
+verfügbar sind, kann Zurgo warten. Prüfe Schutzbedarf, Zugreihenfolge,
+Gegnerdruck und die Möglichkeit, nach Zurgo sofort zu opfern. Verlange
+keine starre Runde-3-Priorität.
+
+Protokolliere in Vergleichsfällen die verfügbaren Plays, Manafarben,
+Tokenquellen, Opferauslässe, Kosten, erwarteten sofortigen Nutzen und
+gewählte Reihenfolge. Teste auch die Gegenfälle ohne Auslass, ohne
+ausreichendes Mana und mit gefährlichem gegnerischem Board.
 
 ## 2. Zurgo, Opfer und Reconnaissance
 
@@ -189,3 +218,56 @@ Der nächste Chat soll zuerst die P0-Fälle reproduzieren und konkrete
 Abweichungen beheben. Danach kurze feste Seeds gegen B3/B4 vergleichen.
 Je Fall erwartetes Verhalten, beobachtetes Verhalten, Änderung und Test
 festhalten. Bei unverändertem Verhalten keine neue Logik auf Vorrat bauen.
+
+## 8. Starke Karten mit auffälligen Ergebnissen
+
+Die folgenden Werte stammen aus dem ersten N300-Lauf. Zugriff ist hier
+der protokollierte Zugriff. Die Werte sind bedingt und keine kausalen
+Effekte. Besonders B4 rechtfertigt eine aggressive Plausibilitätsprüfung.
+
+| Karte | B3 Zugriff | B4 Zugriff | B4 gespielt | Prüfgrund |
+| --- | ---: | ---: | ---: | --- |
+| Voice of Victory | 57,8 % (64) | 14,3 % (56) | 16,7 % (48) | Mobilize 2 und Schutz vor gegnerischen Zaubern im eigenen Zug |
+| Caesar, Legion's Emperor | 53,8 % (65) | 10,0 % (60) | 28,6 % (14) | Opfer und zwei verschiedene Modi; wenig ausgespielt |
+| Ajani, Nacatl Pariah | 57,6 % (59) | 22,0 % (50) | 28,6 % (35) | Transformation, Katzen, Loyalität und bedingter Schaden |
+| Windcrag Siege | 37,7 % (53) | 20,0 % (45) | 20,0 % (35) | Moduswahl und Auslösevervielfachung |
+| Rising of the Day | 42,2 % (64) | 18,8 % (48) | 19,0 % (42) | Eile und zusätzliche tatsächlich mögliche Angriffe |
+
+### P0 – zuerst implementierungsbedingte Fehler ausschliessen
+
+- **Voice of Victory** – Mobilize 2 bei eigenem deklariertem Angriff,
+  zusätzliche Trigger und verzögertes Opfern prüfen. Gegner dürfen im
+  eigenen Zug keine Zauber wirken, können aber weiterhin legale
+  Fähigkeiten aktivieren. Schutzwirkung beim Ausspielen wichtiger
+  Engines, beim Angriff und bei Opferketten prüfen. Sicherstellen,
+  dass gegnerische Counter, Removal und Wipes nicht fälschlich während
+  dieses Zuges gewirkt werden. Im gegnerischen Zug gilt die Sperre
+  nicht. Prüfen, ob der Pilot diese sichere Phase tatsächlich nutzt.
+- **Caesar** – Angriff löst auch aus, wenn Caesar selbst nicht
+  angreift. Andere Kreatur optional opfern, danach genau zwei
+  verschiedene Modi wählen. Ziele, reflexiven Trigger, Tokenzahl bei
+  Verrechnung, Lebensverlust durch Ziehmodus und vervielfachte
+  Angriffstrigger prüfen. Im sichtbaren Code wird bei einem Opfer
+  ein Tokenmodus plus Schaden oder Ziehen ausgeführt. Diesen Zwang mit
+  den legalen Kombinationen vergleichen. Keine Opfermöglichkeit
+  bedeutet keinen reflexiven Modus-Trigger.
+- **Ajani** – Eintritt erzeugt eine Katze. Tod mindestens einer anderen
+  eigenen Katze kann transformieren. Exil und Rückkehr als Planeswalker
+  prüfen. Bei der 0-Fähigkeit erst Katze erzeugen und dann die
+  reflexive Fähigkeit mit Bedingung einer anderen roten bleibenden
+  Karte und aktueller Kreaturenzahl prüfen. Loyalitätskosten, einmalige
+  Aktivierung pro Zug, legale Ziele und −4-Auswahl berücksichtigen.
+  Eigene Katzen opfern, Transformation ablehnen und fehlende rote
+  Permanente als Gegenfälle testen.
+
+Danach Windcrag, Isshin, Delney und Firebender Ascension auf tatsächliche
+zusätzliche Trigger prüfen. Für jede auffällige Karte zuerst ein
+reproduzierbares Ereignisprotokoll mit erwarteter Wirkung erstellen.
+Anschliessend die Pilotwahl mit legalen Alternativen vergleichen.
+Eine schwache WR allein beweist keinen Fehler. Bei Caesar sind nur
+14 B4-Partien mit Ausspielen vorhanden.
+
+Nutze gezielte Spielzustände sowie kurze feste B3/B4-Seeds. Nach
+Korrekturen die betroffenen Tests und Regressionen wiederholen. Die
+gemeinsame Engine und Gegner bleiben unverändert. Kein neuer N300-Lauf
+ohne Auftrag.
