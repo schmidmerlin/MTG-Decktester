@@ -92,6 +92,21 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
             return False
         return super().can_block(a, b)
 
+    def attack_willingness(self, i, x):
+        if i != 0:
+            return super().attack_willingness(i, x)
+        # The shared default attacks with every creature. Zurgo needs to
+        # preserve engine pieces and blockers when an attack has no payoff.
+        payoffs = ('Zurgo Stormrender', 'Aurelia, the Warleader',
+                   'Hero of Bladehold', 'Hammers of Moradin', 'Mardu Siegebreaker',
+                   'Stadium Headliner', 'Voice of Victory', 'Myrel, Shield of Argive',
+                   'Arabella, Abandoned Doll', 'General Kreat, the Boltbringer')
+        if self.name(x) in payoffs or 'firebending' in getattr(x, 'subtypes', ()):
+            return 100
+        if 'vigilance' in x.traits or x.token:
+            return 85
+        return 35 if self.value(x) >= 6 else 65
+
     def state_actions(self):
         if self.resolving_state:
             return
@@ -176,9 +191,20 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
         """Check a real mana payment before committing a main-phase spell."""
         if self.players[0].turns < 3 or not self.units(0):
             return True
+        # Reserve mana only for protection that can protect a useful permanent.
+        # Redirects need an incoming targeted effect and are not blanket shields.
+        valuable = any(self.value(u) >= 5 for u in self.units(0))
+        if not valuable:
+            return True
         responses = [self.cards[k]['name'] for k in self.hand
-                     if self.cards[k]['name'] in RESPONSES]
+                     if self.cards[k]['name'] in (
+                         'Boros Charm', 'Flawless Maneuver', 'Clever Concealment',
+                         "Teferi's Protection", 'Grand Crescendo',
+                         'Malakir Rebirth // Malakir Mire')]
         if not responses:
+            return True
+        # A free protection spell needs no reserved mana.
+        if 'Flawless Maneuver' in responses and any(x.commander for x in self.units(0)):
             return True
         plan = self.mana_plan(cost, tax)
         if plan is None:
@@ -189,9 +215,10 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
             for source, _ in sources:
                 source.tapped = True
             self.floating = rest
-            return any(n in ('Flawless Maneuver', 'Deflecting Swat') and
-                       any(x.commander for x in self.units(0)) or
-                       self.mana_plan(self.card_cost(n)) is not None for n in responses)
+            return any(
+                self.can_convoke(self.card_cost(n)) is not None if n == 'Clever Concealment'
+                else self.mana_plan(self.card_cost(n).replace('{X}', '{0}')) is not None
+                for n in responses)
         finally:
             self.floating = saved
             for source, _ in sources:
