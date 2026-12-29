@@ -56,7 +56,8 @@ An inventory or a passing isolated helper does not complete a card.
    files and branches. Ask only about consequential missing decisions.
 2. **Prepare the deck.** Record commander, main, testboard and exclusions in
    deck.txt and card_registry.csv. Check size, identity, duplicates, card
-   faces and current card text. Review each selected card as described above.\n   Keep the submitted list unchanged unless
+   faces and current card text. Review each selected card as described above.
+   Keep the submitted list unchanged unless
    explicitly authorised.
 3. **Trace and connect a small game path.** Trace the Aragorn adapter to
    the existing game loop and identify the integration points. Immediately
