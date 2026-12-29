@@ -98,7 +98,7 @@ Nicht nur gegnerische Lebenspunkte durch Kampf reduzieren. Bei
 verstopftem Board oder wiederholtem Removal die verfügbaren Pfade
 vergleichen
 
-- Purphoros, Warleader's Call und Impact durch eigene Kreatureneintritte
+- Purphoros und Warleader's Call durch eigene Kreatureneintritte
   können über mehrere Gegner skalieren. Tatsächliche Trigger und
   Verhinderung beachten.
 - Opfer von Kreaturentokens mit Zurgo ausserhalb des Kampfes erzeugt
@@ -135,7 +135,7 @@ Codebefund benannt.
 | P0 | Caesar | Wahl, eine andere Kreatur zu opfern, danach genau zwei verschiedene Modi. Im aktuellen `resolve_attack` erscheinen bei gewähltem Opfer Token und je nach Lage zusätzlich Schaden oder Ziehen. Gegen Oracle und mit legalen Moduskombinationen prüfen. |
 | P0 | Isshin, Windcrag Siege, Delney, Firebender Ascension | Auslöserursache und Quelle unterscheiden. Nur passende Fähigkeiten zusätzlich auslösen oder kopieren. Delney prüft Stärke der Kreatur. Firebender benötigt Questcounter und kann bei vier oder mehr kopieren. |
 | P1 | Skullclamp, Yawgmoth, Martyr's Cause | Geeignete Ziele, Kosten, Widerstandskraft, Timing, Schutz. Skullclamp zieht beim Tod, nicht bei jedem Abgang. Martyr's Cause verhindert Schaden einer Quelle, vernichtet sie nicht. |
-| P1 | Ocelot Pride, Mondrak, Belladonna Took | Stadtsegen, Lebensgewinn und Endsegment, zusätzliche Token und Kopien mit Ersatzeffekten. Für Ocelot den relevanten Zustand bei Verrechnung prüfen. Keine rekursive Erzeugung durch den eigenen Kopiereffekt. |
+| P1 | Ocelot Pride, Mondrak, Belladonna Took | Stadtsegen, Lebensgewinn und Endsegment, zusätzliche Token und Kopien mit Ersatzeffekten. Für Ocelot den relevanten Zustand bei Verrechnung prüfen. Die Kopierfähigkeit berücksichtigt auch geeignete Nichtkreaturen-Token wie Schätze. Keine rekursive Erzeugung durch den eigenen Kopiereffekt. |
 | P1 | Sephiroth, Ajani | Transformation und verknüpfte Fähigkeiten, Zählung je Zug, andere Kreaturen bzw. Katzen, Emblem, Loyalität und legal gewählte Ziele. |
 | P1 | Dollmaker's Shop / Porcelain Gallery | Türen, sorcery timing, Toy-Bedingung und dynamische Grundwerte. |
 | P1 | Grim Hireling, Face-Breaker, Pitiless Plunderer | Treffer je Spieler und Todesereignisse korrekt zählen. Schätze sind Artefakttokens, nicht automatisch Kreaturen. Face-Breaker erlaubt nur zeitlich begrenztes Spielen. |
@@ -166,3 +166,26 @@ beobachtete Fehlentscheidungen in der eigenen Pilotlogik korrigieren.
 Keine Erweiterung der gemeinsamen Engine oder Gegnerprofile. Nicht
 abbildbare Fälle konkret dokumentieren. Betroffene Tests und
 Regressionen wiederholen. Erst danach gezielte Vergleichsläufe vorschlagen.
+
+## 7. Konkrete Codeprüfungen
+
+- `integration_combat.py::resolve_attack` bei Caesar: Die sichtbare
+  Implementierung erzeugt nach einem Opfer Soldaten und zusätzlich entweder
+  Schaden oder einen Draw. Oracle verlangt zwei verschiedene Modi aus drei.
+  Moduswahl, Ziel, reflexiver Trigger und Opferentscheidung testen.
+- `full_adapter.py::activate_equipment` beschränkt Skullclamp auf
+  Token mit Widerstandskraft 1. Prüfen, ob wertvolle legale Nichttoken,
+  veränderte Widerstandskraft und die Ausrüstungskosten angemessen
+  berücksichtigt werden. Enttappen ist kein kostenloses Umrüsten.
+- `integration_combat.py` bei Hammers, Redoubled und Mardu prüfen:
+  Kopien, verzögertes Exil oder Opfern, neu eintretende Token und
+  mehrere Angriffsphasen. Erwartete Ergebnisse pro Ereignis vergleichen.
+- `integration_abilities.py::activate_extra` bei Yawgmoth und Face-Breaker:
+  Entscheidungen auf legalen Zeitpunkt, tatsächlich nutzbare Ressourcen
+  und alternative Opfer prüfen. Gegenfälle mit fehlendem Mana und
+  wertvoller Kreatur testen.
+
+Der nächste Chat soll zuerst die P0-Fälle reproduzieren und konkrete
+Abweichungen beheben. Danach kurze feste Seeds gegen B3/B4 vergleichen.
+Je Fall erwartetes Verhalten, beobachtetes Verhalten, Änderung und Test
+festhalten. Bei unverändertem Verhalten keine neue Logik auf Vorrat bauen.
