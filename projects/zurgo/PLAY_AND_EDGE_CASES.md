@@ -99,6 +99,43 @@ exiled card separately.
 when available. Compare the Zurgo line with other legal exile targets
 instead of always using that preference.
 
+## Trigger ordering is a core late-game decision
+
+When several abilities you control trigger together, choose their order
+on the stack. The last ability placed resolves first. Include the
+order in the pilot's decisions and record the actual resolution order.
+Do not reorder abilities that have already resolved or treat a reflexive
+trigger as if it were on the stack at attack declaration.
+
+**Redoubled Stormsinger and Caesar**
+
+- Resolve Caesar first when sacrificing another creature and choosing
+  the Soldier mode can create new creature tokens for Redoubled to copy.
+  Caesar's reflexive ability and its selected modes must resolve before
+  Redoubled for those tokens to be included.
+- Resolve Redoubled first when its copies are more valuable as immediate
+  sacrifice fodder for Caesar, or when the available token count and
+  chosen modes favour that line. Copies enter attacking, so they can
+  be sacrificed while attacking for a Zurgo draw.
+- Compare both legal orders with available sacrifice outlets, token
+  entries this turn, Caesar's optional sacrifice and two selected modes,
+  Zurgo's presence, lethal damage and protection. Redoubled copies
+  creature tokens that entered this turn, including nonattacking ones.
+  It checks the relevant tokens when its ability resolves.
+- Test with no eligible tokens, with existing tokens, with Caesar's
+  Soldier mode, and with token multipliers. Avoid recursively including
+  copies created by the same resolving ability.
+- Also compare orders with attack-trigger multipliers and other token
+  producers. Triggered abilities from the same player may be ordered
+  together, but triggers generated during resolution go onto the stack
+  at the appropriate later point.
+
+The pilot should choose based on the visible board and legal choices.
+Record both candidate orders and the resulting token, draw, damage and
+sacrifice outcomes in targeted tests. Do not assume one order is always
+best. Inspect whether the current `resolve_attack` and trigger queue
+actually expose ordering choices or always use a fixed sequence.
+
 ## 4. Winning in the late game
 
 Compare the available paths when combat is stalled or the board has been
@@ -212,7 +249,8 @@ from a chosen source, which can matter across multiple damage events.
 
 ## 7. Verification order
 
-1. Reproduce Caesar and Voice in deterministic game states.
+1. Reproduce Caesar and Voice in deterministic game states. Test both
+   Redoubled/Caesar resolution orders and other consequential trigger orders.
 2. Compare Zurgo sequencing and sacrifice timing with Reconnaissance.
 3. Check Skullclamp and Mardu Siegebreaker choices.
 4. Test Ajani's modes and transformation, followed by the remaining
