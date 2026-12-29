@@ -1,0 +1,1790 @@
+{
+  "Zurgo Stormrender": {
+    "name": "Zurgo Stormrender",
+    "oracle_id": "0f93d88c-9d2e-416d-a10b-99483360b1fb",
+    "mana_cost": "{R}{W}{B}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Orc Warrior",
+    "oracle_text": "Mobilize 1 (Whenever this creature attacks, create a tapped and attacking 1/1 red Warrior creature token. Sacrifice it at the beginning of the next end step.)\nWhenever a creature token you control leaves the battlefield, draw a card if it was attacking. Otherwise, each opponent loses 1 life.",
+    "colors": [
+      "B",
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "B",
+      "R",
+      "W"
+    ],
+    "power": "3",
+    "toughness": "3",
+    "keywords": [
+      "Mobilize"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/tdc/10/zurgo-stormrender?utm_source=api",
+    "layout": "normal"
+  },
+  "Adeline, Resplendent Cathar": {
+    "name": "Adeline, Resplendent Cathar",
+    "oracle_id": "38515f89-348b-4cf3-b7bd-1f6fe4ce2fba",
+    "mana_cost": "{1}{W}{W}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Human Knight",
+    "oracle_text": "Vigilance\nAdeline's power is equal to the number of creatures you control.\nWhenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "*",
+    "toughness": "4",
+    "keywords": [
+      "Vigilance"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/tdc/108/adeline-resplendent-cathar?utm_source=api",
+    "layout": "normal"
+  },
+  "Ainok Strike Leader": {
+    "name": "Ainok Strike Leader",
+    "oracle_id": "8c1fda45-09f1-4b58-a487-e11c868e1357",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Dog Warrior",
+    "oracle_text": "Whenever you attack with this creature and/or your commander, for each opponent, create a 1/1 red Goblin creature token that's tapped and attacking that player.\nSacrifice this creature: Creature tokens you control gain indestructible until end of turn.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tdc/11/ainok-strike-leader?utm_source=api",
+    "layout": "normal"
+  },
+  "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger": {
+    "name": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+    "oracle_id": "2588f348-d7a3-46c8-9ace-dca53ed5ef99",
+    "cmc": 2.0,
+    "type_line": "Legendary Creature — Cat Warrior // Legendary Planeswalker — Ajani",
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [
+      "Transform"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/mh3/237/ajani-nacatl-pariah-ajani-nacatl-avenger?utm_source=api",
+    "card_faces": [
+      {
+        "name": "Ajani, Nacatl Pariah",
+        "mana_cost": "{1}{W}",
+        "type_line": "Legendary Creature — Cat Warrior",
+        "oracle_text": "When Ajani enters, create a 2/1 white Cat Warrior creature token.\nWhenever one or more other Cats you control die, you may exile Ajani, then return him to the battlefield transformed under his owner's control.",
+        "colors": [
+          "W"
+        ],
+        "power": "1",
+        "toughness": "2"
+      },
+      {
+        "name": "Ajani, Nacatl Avenger",
+        "mana_cost": "",
+        "type_line": "Legendary Planeswalker — Ajani",
+        "oracle_text": "+2: Put a +1/+1 counter on each Cat you control.\n0: Create a 2/1 white Cat Warrior creature token. When you do, if you control a red permanent other than Ajani, he deals damage equal to the number of creatures you control to any target.\n−4: Each opponent chooses an artifact, a creature, an enchantment, and a planeswalker from among the nonland permanents they control, then sacrifices the rest.",
+        "colors": [
+          "R",
+          "W"
+        ],
+        "loyalty": "3"
+      }
+    ],
+    "layout": "transform"
+  },
+  "Anguished Unmaking": {
+    "name": "Anguished Unmaking",
+    "oracle_id": "ad09b3c3-c8e7-481c-8c45-e7f234935117",
+    "mana_cost": "{1}{W}{B}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "oracle_text": "Exile target nonland permanent. You lose 3 life.",
+    "colors": [
+      "B",
+      "W"
+    ],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/soc/293/anguished-unmaking?utm_source=api",
+    "layout": "normal"
+  },
+  "Anim Pakal, Thousandth Moon": {
+    "name": "Anim Pakal, Thousandth Moon",
+    "oracle_id": "05551d91-50c6-46d1-86a4-cd3d177d0923",
+    "mana_cost": "{1}{R}{W}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Human Soldier",
+    "oracle_text": "Whenever you attack with one or more non-Gnome creatures, put a +1/+1 counter on Anim Pakal, then create X 1/1 colorless Gnome artifact creature tokens that are tapped and attacking, where X is the number of +1/+1 counters on Anim Pakal.",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "power": "1",
+    "toughness": "2",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/lci/223/anim-pakal-thousandth-moon?utm_source=api",
+    "layout": "normal"
+  },
+  "Arabella, Abandoned Doll": {
+    "name": "Arabella, Abandoned Doll",
+    "oracle_id": "7c4bbb1b-29c4-4e06-aed0-b361293a585b",
+    "mana_cost": "{R}{W}",
+    "cmc": 2.0,
+    "type_line": "Legendary Artifact Creature — Toy",
+    "oracle_text": "Whenever Arabella attacks, it deals X damage to each opponent and you gain X life, where X is the number of creatures you control with power 2 or less.",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "power": "1",
+    "toughness": "3",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/dsk/208/arabella-abandoned-doll?utm_source=api",
+    "layout": "normal"
+  },
+  "Arcane Signet": {
+    "name": "Arcane Signet",
+    "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+    "mana_cost": "{2}",
+    "cmc": 2.0,
+    "type_line": "Artifact",
+    "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/20/arcane-signet?utm_source=api",
+    "layout": "normal"
+  },
+  "Arena of Glory": {
+    "name": "Arena of Glory",
+    "oracle_id": "63dfe794-5f56-41ec-9883-5523b41cc3e0",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "This land enters tapped unless you control a Mountain.\n{T}: Add {R}.\n{R}, {T}, Exert this land: Add {R}{R}. If any of that mana is spent on a creature spell, it gains haste until end of turn. (An exerted permanent won't untap during your next untap step.)",
+    "colors": [],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [
+      "Exert"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/mh3/215/arena-of-glory?utm_source=api",
+    "layout": "normal"
+  },
+  "Arid Mesa": {
+    "name": "Arid Mesa",
+    "oracle_id": "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Plains card, put it onto the battlefield, then shuffle.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh2/244/arid-mesa?utm_source=api",
+    "layout": "normal"
+  },
+  "Ashnod's Altar": {
+    "name": "Ashnod's Altar",
+    "oracle_id": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+    "mana_cost": "{3}",
+    "cmc": 3.0,
+    "type_line": "Artifact",
+    "oracle_text": "Sacrifice a creature: Add {C}{C}.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/cmm/368/ashnods-altar?utm_source=api",
+    "layout": "normal"
+  },
+  "Aurelia, the Warleader": {
+    "name": "Aurelia, the Warleader",
+    "oracle_id": "0f5a3a09-2f07-4774-9e0f-e99d9a444166",
+    "mana_cost": "{2}{R}{R}{W}{W}",
+    "cmc": 6.0,
+    "type_line": "Legendary Creature — Angel",
+    "oracle_text": "Flying, vigilance, haste\nWhenever Aurelia attacks for the first time each turn, untap all creatures you control. After this phase, there is an additional combat phase.",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "power": "3",
+    "toughness": "4",
+    "keywords": [
+      "Flying",
+      "Vigilance",
+      "Haste"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/fdn/651/aurelia-the-warleader?utm_source=api",
+    "layout": "normal"
+  },
+  "Battlefield Forge": {
+    "name": "Battlefield Forge",
+    "oracle_id": "6b75b94e-83b7-457e-ac41-7ca90b5a59aa",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add {R} or {W}. This land deals 1 damage to you.",
+    "colors": [],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/65/battlefield-forge?utm_source=api",
+    "layout": "normal"
+  },
+  "Belladonna Took": {
+    "name": "Belladonna Took",
+    "oracle_id": "011da9c5-aa8a-4fa0-b1f2-62b9f3760476",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Legendary Creature — Halfling Citizen",
+    "oracle_text": "Whenever a token you control enters, you gain 1 life if this is the first time this ability has resolved this turn. If it's the second time, draw a card. If it's the third time, put a +1/+1 counter on each creature you control.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/hob/4/belladonna-took?utm_source=api",
+    "layout": "normal"
+  },
+  "Blazemire Verge": {
+    "name": "Blazemire Verge",
+    "oracle_id": "977c2f33-b622-4172-9efb-7f523becd32b",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}: Add {B}.\n{T}: Add {R}. Activate only if you control a Swamp or a Mountain.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/dsk/256/blazemire-verge?utm_source=api",
+    "layout": "normal"
+  },
+  "Bleachbone Verge": {
+    "name": "Bleachbone Verge",
+    "oracle_id": "2b8144a0-08d2-4c28-9fd7-5d90f90105e4",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}: Add {B}.\n{T}: Add {W}. Activate only if you control a Plains or a Swamp.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/dft/250/bleachbone-verge?utm_source=api",
+    "layout": "normal"
+  },
+  "Blood Crypt": {
+    "name": "Blood Crypt",
+    "oracle_id": "43985bbc-a0f6-4812-984e-392bc8562633",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land — Swamp Mountain",
+    "oracle_text": "({T}: Add {B} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/trk/278/blood-crypt?utm_source=api",
+    "layout": "normal"
+  },
+  "Bloodstained Mire": {
+    "name": "Bloodstained Mire",
+    "oracle_id": "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Mountain card, put it onto the battlefield, then shuffle.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh3/216/bloodstained-mire?utm_source=api",
+    "layout": "normal"
+  },
+  "Boros Charm": {
+    "name": "Boros Charm",
+    "oracle_id": "2679d0dd-ba30-4a1c-b6a0-b3ac6c790496",
+    "mana_cost": "{R}{W}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "oracle_text": "Choose one —\n• Boros Charm deals 4 damage to target player or planeswalker.\n• Permanents you control gain indestructible until end of turn.\n• Target creature gains double strike until end of turn.",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/fdn/721/boros-charm?utm_source=api",
+    "layout": "normal"
+  },
+  "Caesar, Legion's Emperor": {
+    "name": "Caesar, Legion's Emperor",
+    "oracle_id": "8e62d05a-6efd-4764-bca8-97895e0cb613",
+    "mana_cost": "{1}{R}{W}{B}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Human Soldier",
+    "oracle_text": "Whenever you attack, you may sacrifice another creature. When you do, choose two —\n• Create two 1/1 red and white Soldier creature tokens with haste that are tapped and attacking.\n• You draw a card and you lose 1 life.\n• Caesar deals damage equal to the number of creature tokens you control to target opponent.",
+    "colors": [
+      "B",
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "B",
+      "R",
+      "W"
+    ],
+    "power": "4",
+    "toughness": "4",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/pip/1/caesar-legions-emperor?utm_source=api",
+    "layout": "normal"
+  },
+  "Caves of Koilos": {
+    "name": "Caves of Koilos",
+    "oracle_id": "33de01e9-ce5a-42d4-afcb-343cd54a6d80",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add {W} or {B}. This land deals 1 damage to you.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/66/caves-of-koilos?utm_source=api",
+    "layout": "normal"
+  },
+  "Charismatic Conqueror": {
+    "name": "Charismatic Conqueror",
+    "oracle_id": "3dcc35f3-74dc-46a8-8aa9-3411189f0547",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Vampire Soldier",
+    "oracle_text": "Vigilance\nWhenever an artifact or creature an opponent controls enters untapped, they may tap that permanent. If they don't, you create a 1/1 white Vampire creature token with lifelink.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "keywords": [
+      "Vigilance"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/lcc/70/charismatic-conqueror?utm_source=api",
+    "layout": "normal"
+  },
+  "City of Brass": {
+    "name": "City of Brass",
+    "oracle_id": "f25351e3-539b-4bbc-b92d-6480acf4d722",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "Whenever this land becomes tapped, it deals 1 damage to you.\n{T}: Add one mana of any color.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api",
+    "layout": "normal"
+  },
+  "Clever Concealment": {
+    "name": "Clever Concealment",
+    "oracle_id": "42bb7ea9-f6e4-4551-8d93-3b1eae84b865",
+    "mana_cost": "{2}{W}{W}",
+    "cmc": 4.0,
+    "type_line": "Instant",
+    "oracle_text": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nAny number of target nonland permanents you control phase out. (Treat them and anything attached to them as though they don't exist until your next turn.)",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [
+      "Convoke"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/msc/125/clever-concealment?utm_source=api",
+    "layout": "normal"
+  },
+  "Command Tower": {
+    "name": "Command Tower",
+    "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/22/command-tower?utm_source=api",
+    "layout": "normal"
+  },
+  "Deflecting Swat": {
+    "name": "Deflecting Swat",
+    "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+    "mana_cost": "{2}{R}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nYou may choose new targets for target spell or ability.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/cmm/214/deflecting-swat?utm_source=api",
+    "layout": "normal"
+  },
+  "Delney, Streetwise Lookout": {
+    "name": "Delney, Streetwise Lookout",
+    "oracle_id": "245d0ccf-87b6-460a-8b99-9e2079f2d375",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Human Scout",
+    "oracle_text": "Creatures you control with power 2 or less can't be blocked by creatures with power 3 or greater.\nIf a triggered ability of a creature you control with power 2 or less triggers, that ability triggers an additional time.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mkm/12/delney-streetwise-lookout?utm_source=api",
+    "layout": "normal"
+  },
+  "Despark": {
+    "name": "Despark",
+    "oracle_id": "bd16434d-55ea-4c5a-a9ef-752971a4af16",
+    "mana_cost": "{W}{B}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "oracle_text": "Exile target permanent with mana value 4 or greater.",
+    "colors": [
+      "B",
+      "W"
+    ],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/50/despark?utm_source=api",
+    "layout": "normal"
+  },
+  "Dire Tactics": {
+    "name": "Dire Tactics",
+    "oracle_id": "0c8cb2ec-5b58-497c-a6e7-2d25512d5a44",
+    "mana_cost": "{W}{B}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "oracle_text": "Exile target creature. If you don't control a Human, you lose life equal to that creature's toughness.",
+    "colors": [
+      "B",
+      "W"
+    ],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/iko/183/dire-tactics?utm_source=api",
+    "layout": "normal"
+  },
+  "Dolmen Gate": {
+    "name": "Dolmen Gate",
+    "oracle_id": "d53d000f-c92f-4d70-ae60-8be3791da8a2",
+    "mana_cost": "{2}",
+    "cmc": 2.0,
+    "type_line": "Artifact",
+    "oracle_text": "Prevent all combat damage that would be dealt to attacking creatures you control.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/lrw/256/dolmen-gate?utm_source=api",
+    "layout": "normal"
+  },
+  "Eiganjo, Seat of the Empire": {
+    "name": "Eiganjo, Seat of the Empire",
+    "oracle_id": "7edb3d15-4f70-4ebe-8c5e-caf6a225076d",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Legendary Land",
+    "oracle_text": "{T}: Add {W}.\nChannel — {2}{W}, Discard this card: It deals 4 damage to target attacking or blocking creature. This ability costs {1} less to activate for each legendary creature you control.",
+    "colors": [],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [
+      "Channel"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/neo/268/eiganjo-seat-of-the-empire?utm_source=api",
+    "layout": "normal"
+  },
+  "Elas il-Kor, Sadistic Pilgrim": {
+    "name": "Elas il-Kor, Sadistic Pilgrim",
+    "oracle_id": "a4d33e21-d3fe-4d5b-903c-b75e859d6f7f",
+    "mana_cost": "{W}{B}",
+    "cmc": 2.0,
+    "type_line": "Legendary Creature — Phyrexian Kor Cleric",
+    "oracle_text": "Deathtouch\nWhenever another creature you control enters, you gain 1 life.\nWhenever another creature you control dies, each opponent loses 1 life.",
+    "colors": [
+      "B",
+      "W"
+    ],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "keywords": [
+      "Deathtouch"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/dmu/198/elas-il-kor-sadistic-pilgrim?utm_source=api",
+    "layout": "normal"
+  },
+  "Elspeth, Storm Slayer": {
+    "name": "Elspeth, Storm Slayer",
+    "oracle_id": "f78af825-023a-42e9-8374-5c52303a1417",
+    "mana_cost": "{3}{W}{W}",
+    "cmc": 5.0,
+    "type_line": "Legendary Planeswalker — Elspeth",
+    "oracle_text": "If one or more tokens would be created under your control, twice that many of those tokens are created instead.\n+1: Create a 1/1 white Soldier creature token.\n0: Put a +1/+1 counter on each creature you control. Those creatures gain flying until your next turn.\n−3: Destroy target creature an opponent controls with mana value 3 or greater.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "loyalty": "5",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tdm/11/elspeth-storm-slayer?utm_source=api",
+    "layout": "normal"
+  },
+  "Endless Foot Assault": {
+    "name": "Endless Foot Assault",
+    "oracle_id": "77ccafd9-6d76-4658-81ab-bde0454fcc15",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Enchantment",
+    "oracle_text": "Squad {1}{W} (As an additional cost to cast this spell, you may pay {1}{W} any number of times. When this enchantment enters, create that many tokens that are copies of it.)\nWhenever you attack, for each opponent, create a 1/1 black Ninja creature token that's tapped and attacking that player.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [
+      "Squad"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/tmc/8/endless-foot-assault?utm_source=api",
+    "layout": "normal"
+  },
+  "Esper Sentinel": {
+    "name": "Esper Sentinel",
+    "oracle_id": "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Artifact Creature — Human Soldier",
+    "oracle_text": "Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is this creature's power.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "1",
+    "toughness": "1",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh2/12/esper-sentinel?utm_source=api",
+    "layout": "normal"
+  },
+  "Exotic Orchard": {
+    "name": "Exotic Orchard",
+    "oracle_id": "27b047e3-0d41-45e2-98e9-9391d7923a1e",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/70/exotic-orchard?utm_source=api",
+    "layout": "normal"
+  },
+  "Fell the Profane // Fell Mire": {
+    "name": "Fell the Profane // Fell Mire",
+    "oracle_id": "053a69d8-2b5e-4f14-8b02-ca405891dc4a",
+    "cmc": 4.0,
+    "type_line": "Instant // Land",
+    "color_identity": [
+      "B"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh3/244/fell-the-profane-fell-mire?utm_source=api",
+    "card_faces": [
+      {
+        "name": "Fell the Profane",
+        "mana_cost": "{2}{B}{B}",
+        "type_line": "Instant",
+        "oracle_text": "Destroy target creature or planeswalker.",
+        "colors": [
+          "B"
+        ]
+      },
+      {
+        "name": "Fell Mire",
+        "mana_cost": "",
+        "type_line": "Land",
+        "oracle_text": "As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {B}.",
+        "colors": []
+      }
+    ],
+    "layout": "modal_dfc"
+  },
+  "Firebender Ascension": {
+    "name": "Firebender Ascension",
+    "oracle_id": "96cc63af-69d1-4493-b241-0cb244a9e48a",
+    "mana_cost": "{1}{R}",
+    "cmc": 2.0,
+    "type_line": "Enchantment",
+    "oracle_text": "When this enchantment enters, create a 2/2 red Soldier creature token with firebending 1.\nWhenever a creature you control attacking causes a triggered ability of that creature to trigger, put a quest counter on this enchantment. Then if it has four or more quest counters on it, you may copy that ability. You may choose new targets for the copy.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/tla/137/firebender-ascension?utm_source=api",
+    "layout": "normal"
+  },
+  "Flawless Maneuver": {
+    "name": "Flawless Maneuver",
+    "oracle_id": "4e183439-17d2-47ff-9d99-5e22821d91e3",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nCreatures you control gain indestructible until end of turn.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/25/flawless-maneuver?utm_source=api",
+    "layout": "normal"
+  },
+  "General Kreat, the Boltbringer": {
+    "name": "General Kreat, the Boltbringer",
+    "oracle_id": "da1c1c70-c2fa-4ba7-89fe-d9af3fb353b9",
+    "mana_cost": "{2}{R}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Goblin Soldier",
+    "oracle_text": "Whenever one or more Goblins you control attack, create a 1/1 red Goblin creature token that's tapped and attacking.\nWhenever another creature you control enters, General Kreat deals 1 damage to each opponent.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "power": "2",
+    "toughness": "2",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/j25/48/general-kreat-the-boltbringer?utm_source=api",
+    "layout": "normal"
+  },
+  "Goblin Bombardment": {
+    "name": "Goblin Bombardment",
+    "oracle_id": "edad60c6-80de-4033-af1b-a703ac332983",
+    "mana_cost": "{1}{R}",
+    "cmc": 2.0,
+    "type_line": "Enchantment",
+    "oracle_text": "Sacrifice a creature: This enchantment deals 1 damage to any target.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh2/279/goblin-bombardment?utm_source=api",
+    "layout": "normal"
+  },
+  "Godless Shrine": {
+    "name": "Godless Shrine",
+    "oracle_id": "73864fcc-1bde-4bc0-831e-2b93e546e417",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land — Plains Swamp",
+    "oracle_text": "({T}: Add {W} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/trk/285/godless-shrine?utm_source=api",
+    "layout": "normal"
+  },
+  "Grand Crescendo": {
+    "name": "Grand Crescendo",
+    "oracle_id": "dc600c06-8239-409e-b53d-20f813a3f5e7",
+    "mana_cost": "{X}{W}{W}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "oracle_text": "Create X 1/1 green and white Citizen creature tokens. Creatures you control gain indestructible until end of turn.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/26/grand-crescendo?utm_source=api",
+    "layout": "normal"
+  },
+  "Grim Hireling": {
+    "name": "Grim Hireling",
+    "oracle_id": "89738595-dafb-400a-bfba-91a53a37e717",
+    "mana_cost": "{3}{B}",
+    "cmc": 4.0,
+    "type_line": "Creature — Tiefling Rogue",
+    "oracle_text": "Whenever one or more creatures you control deal combat damage to a player, create two Treasure tokens.\n{B}, Sacrifice X Treasures: Target creature gets -X/-X until end of turn. Activate only as a sorcery.",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "3",
+    "toughness": "2",
+    "keywords": [
+      "Treasure"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/clb/755/grim-hireling?utm_source=api",
+    "layout": "normal"
+  },
+  "Hammers of Moradin": {
+    "name": "Hammers of Moradin",
+    "oracle_id": "97e260c9-3e78-402b-8d97-af4b515b278b",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Creature — Dwarf Cleric",
+    "oracle_text": "Myriad (Whenever this creature attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)\nWhenever this creature attacks, for each opponent, tap up to one target creature that player controls.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "3",
+    "toughness": "3",
+    "keywords": [
+      "Myriad"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/clb/25/hammers-of-moradin?utm_source=api",
+    "layout": "normal"
+  },
+  "Hero of Bladehold": {
+    "name": "Hero of Bladehold",
+    "oracle_id": "454a8902-8120-4373-96ee-bbf352b04e8d",
+    "mana_cost": "{2}{W}{W}",
+    "cmc": 4.0,
+    "type_line": "Creature — Human Knight",
+    "oracle_text": "Battle cry (Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.)\nWhenever this creature attacks, create two 1/1 white Soldier creature tokens that are tapped and attacking.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "3",
+    "toughness": "4",
+    "keywords": [
+      "Battle Cry"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/tdc/119/hero-of-bladehold?utm_source=api",
+    "layout": "normal"
+  },
+  "Isshin, Two Heavens as One": {
+    "name": "Isshin, Two Heavens as One",
+    "oracle_id": "65114758-9a75-43a7-96e8-0aa68faa6b24",
+    "mana_cost": "{R}{W}{B}",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Human Samurai",
+    "oracle_text": "If a creature attacking causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",
+    "colors": [
+      "B",
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "B",
+      "R",
+      "W"
+    ],
+    "power": "3",
+    "toughness": "4",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/neo/224/isshin-two-heavens-as-one?utm_source=api",
+    "layout": "normal"
+  },
+  "Lightning Greaves": {
+    "name": "Lightning Greaves",
+    "oracle_id": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+    "mana_cost": "{2}",
+    "cmc": 2.0,
+    "type_line": "Artifact — Equipment",
+    "oracle_text": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [
+      "Equip"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/soc/350/lightning-greaves?utm_source=api",
+    "layout": "normal"
+  },
+  "Luxury Suite": {
+    "name": "Luxury Suite",
+    "oracle_id": "819e1765-8325-4e6f-89c1-63ea86de369f",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {B} or {R}.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/msc/252/luxury-suite?utm_source=api",
+    "layout": "normal"
+  },
+  "Malakir Rebirth // Malakir Mire": {
+    "name": "Malakir Rebirth // Malakir Mire",
+    "oracle_id": "a731e87b-8d99-4b64-8ee3-8e540d652366",
+    "cmc": 1.0,
+    "type_line": "Instant // Land",
+    "color_identity": [
+      "B"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/znr/111/malakir-rebirth-malakir-mire?utm_source=api",
+    "card_faces": [
+      {
+        "name": "Malakir Rebirth",
+        "mana_cost": "{B}",
+        "type_line": "Instant",
+        "oracle_text": "Choose target creature. You lose 2 life. Until end of turn, that creature gains \"When this creature dies, return it to the battlefield tapped under its owner's control.\"",
+        "colors": [
+          "B"
+        ]
+      },
+      {
+        "name": "Malakir Mire",
+        "mana_cost": "",
+        "type_line": "Land",
+        "oracle_text": "This land enters tapped.\n{T}: Add {B}.",
+        "colors": []
+      }
+    ],
+    "layout": "modal_dfc"
+  },
+  "Mana Confluence": {
+    "name": "Mana Confluence",
+    "oracle_id": "d0ee5bdc-2b69-4b73-9a20-ffcc18783b29",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}, Pay 1 life: Add one mana of any color.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/jou/163/mana-confluence?utm_source=api",
+    "layout": "normal"
+  },
+  "Mardu Siegebreaker": {
+    "name": "Mardu Siegebreaker",
+    "oracle_id": "1f82e4b9-e67f-4f34-ac4c-57b0b300ee42",
+    "mana_cost": "{1}{R}{W}{B}",
+    "cmc": 4.0,
+    "type_line": "Creature — Human Warrior",
+    "oracle_text": "Deathtouch, haste\nWhen this creature enters, exile up to one other target creature you control until this creature leaves the battlefield.\nWhenever this creature attacks, for each opponent, create a tapped token that's a copy of the exiled card attacking that opponent. At the beginning of your next end step, sacrifice those tokens.",
+    "colors": [
+      "B",
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "B",
+      "R",
+      "W"
+    ],
+    "power": "4",
+    "toughness": "4",
+    "keywords": [
+      "Haste",
+      "Deathtouch"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/tdm/206/mardu-siegebreaker?utm_source=api",
+    "layout": "normal"
+  },
+  "Marsh Flats": {
+    "name": "Marsh Flats",
+    "oracle_id": "dab520d0-20b4-4273-ba6b-eb07f85ea433",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh2/248/marsh-flats?utm_source=api",
+    "layout": "normal"
+  },
+  "Martyr's Cause": {
+    "name": "Martyr's Cause",
+    "oracle_id": "72d1c789-e79f-4f15-80d0-981d4120b085",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Enchantment",
+    "oracle_text": "Sacrifice a creature: The next time a source of your choice would deal damage to any target this turn, prevent that damage.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/ulg/13/martyrs-cause?utm_source=api",
+    "layout": "normal"
+  },
+  "Mayhem Devil": {
+    "name": "Mayhem Devil",
+    "oracle_id": "4709f11c-aef8-45ac-b2bf-e640c568dfac",
+    "mana_cost": "{1}{B}{R}",
+    "cmc": 3.0,
+    "type_line": "Creature — Devil",
+    "oracle_text": "Whenever a player sacrifices a permanent, this creature deals 1 damage to any target.",
+    "colors": [
+      "B",
+      "R"
+    ],
+    "color_identity": [
+      "B",
+      "R"
+    ],
+    "power": "3",
+    "toughness": "3",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/eoc/121/mayhem-devil?utm_source=api",
+    "layout": "normal"
+  },
+  "Minas Tirith": {
+    "name": "Minas Tirith",
+    "oracle_id": "7b0d7e62-0287-454a-8702-b0bfa7b41245",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Legendary Land",
+    "oracle_text": "Minas Tirith enters tapped unless you control a legendary creature.\n{T}: Add {W}.\n{1}{W}, {T}: Draw a card. Activate only if you attacked with two or more creatures this turn.",
+    "colors": [],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/ltr/256/minas-tirith?utm_source=api",
+    "layout": "normal"
+  },
+  "Mondrak, Glory Dominus": {
+    "name": "Mondrak, Glory Dominus",
+    "oracle_id": "fe83087d-c6c1-40be-9295-baaa1c6b2db1",
+    "mana_cost": "{2}{W}{W}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Phyrexian Horror",
+    "oracle_text": "If one or more tokens would be created under your control, twice that many of those tokens are created instead.\n{1}{W/P}{W/P}, Sacrifice two other artifacts and/or creatures: Put an indestructible counter on Mondrak. ({W/P} can be paid with either {W} or 2 life.)",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "4",
+    "toughness": "4",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/one/23/mondrak-glory-dominus?utm_source=api",
+    "layout": "normal"
+  },
+  "Mountain": {
+    "name": "Mountain",
+    "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Basic Land — Mountain",
+    "oracle_text": "({T}: Add {R}.)",
+    "colors": [],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mdd/298/mountain?utm_source=api",
+    "layout": "normal"
+  },
+  "Myrel, Shield of Argive": {
+    "name": "Myrel, Shield of Argive",
+    "oracle_id": "503094aa-6f8f-42c1-ad5a-9305934e5f0c",
+    "mana_cost": "{3}{W}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Human Soldier",
+    "oracle_text": "During your turn, your opponents can't cast spells or activate abilities of artifacts, creatures, or enchantments.\nWhenever Myrel attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "3",
+    "toughness": "4",
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/bro/18/myrel-shield-of-argive?utm_source=api",
+    "layout": "normal"
+  },
+  "Ocelot Pride": {
+    "name": "Ocelot Pride",
+    "oracle_id": "b4ce2c8f-a19c-461e-8a2e-0ec2bd3ebca3",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Creature — Cat",
+    "oracle_text": "First strike, lifelink\nAscend (If you control ten or more permanents, you get the city's blessing for the rest of the game.)\nAt the beginning of your end step, if you gained life this turn, create a 1/1 white Cat creature token. Then if you have the city's blessing, for each token you control that entered this turn, create a token that's a copy of it.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "1",
+    "toughness": "1",
+    "keywords": [
+      "Lifelink",
+      "Ascend",
+      "First strike"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/mh3/38/ocelot-pride?utm_source=api",
+    "layout": "normal"
+  },
+  "Path to Exile": {
+    "name": "Path to Exile",
+    "oracle_id": "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "oracle_text": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/30/path-to-exile?utm_source=api",
+    "layout": "normal"
+  },
+  "Phyrexian Altar": {
+    "name": "Phyrexian Altar",
+    "oracle_id": "8d02b297-97c4-4379-9862-0a462400f66f",
+    "mana_cost": "{3}",
+    "cmc": 3.0,
+    "type_line": "Artifact",
+    "oracle_text": "Sacrifice a creature: Add one mana of any color.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/2x2/311/phyrexian-altar?utm_source=api",
+    "layout": "normal"
+  },
+  "Phyrexian Tower": {
+    "name": "Phyrexian Tower",
+    "oracle_id": "1861e642-21d5-4232-89f3-b5557f2946c1",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Legendary Land",
+    "oracle_text": "{T}: Add {C}.\n{T}, Sacrifice a creature: Add {B}{B}.",
+    "colors": [],
+    "color_identity": [
+      "B"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mh3/303/phyrexian-tower?utm_source=api",
+    "layout": "normal"
+  },
+  "Pitiless Plunderer": {
+    "name": "Pitiless Plunderer",
+    "oracle_id": "a784481f-eccb-4112-bb38-04a659319660",
+    "mana_cost": "{3}{B}",
+    "cmc": 4.0,
+    "type_line": "Creature — Human Pirate",
+    "oracle_text": "Whenever another creature you control dies, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "1",
+    "toughness": "4",
+    "keywords": [
+      "Treasure"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/j25/476/pitiless-plunderer?utm_source=api",
+    "layout": "normal"
+  },
+  "Plains": {
+    "name": "Plains",
+    "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Basic Land — Plains",
+    "oracle_text": "({T}: Add {W}.)",
+    "colors": [],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mdd/292/plains?utm_source=api",
+    "layout": "normal"
+  },
+  "Professional Face-Breaker": {
+    "name": "Professional Face-Breaker",
+    "oracle_id": "04152e7a-969c-4858-841b-0a569a9fc1bf",
+    "mana_cost": "{2}{R}",
+    "cmc": 3.0,
+    "type_line": "Creature — Human Warrior",
+    "oracle_text": "Menace\nWhenever one or more creatures you control deal combat damage to a player, create a Treasure token.\nSacrifice a Treasure: Exile the top card of your library. You may play that card this turn.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "power": "2",
+    "toughness": "3",
+    "keywords": [
+      "Treasure",
+      "Menace"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/snc/116/professional-face-breaker?utm_source=api",
+    "layout": "normal"
+  },
+  "Purphoros, God of the Forge": {
+    "name": "Purphoros, God of the Forge",
+    "oracle_id": "4fdbbec2-e921-4b63-958d-f9ba1e417197",
+    "mana_cost": "{3}{R}",
+    "cmc": 4.0,
+    "type_line": "Legendary Enchantment Creature — God",
+    "oracle_text": "Indestructible\nAs long as your devotion to red is less than five, Purphoros isn't a creature.\nWhenever another creature you control enters, Purphoros deals 2 damage to each opponent.\n{2}{R}: Creatures you control get +1/+0 until end of turn.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "power": "6",
+    "toughness": "5",
+    "keywords": [
+      "Indestructible"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/cmm/246/purphoros-god-of-the-forge?utm_source=api",
+    "layout": "normal"
+  },
+  "Reconnaissance": {
+    "name": "Reconnaissance",
+    "oracle_id": "32599d7c-243b-447b-9d5d-e8e29830ac61",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Enchantment",
+    "oracle_text": "{0}: Remove target attacking creature you control from combat and untap it. (If you activate during end of combat, the creature will untap after it deals combat damage.)",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/exo/17/reconnaissance?utm_source=api",
+    "layout": "normal"
+  },
+  "Redoubled Stormsinger": {
+    "name": "Redoubled Stormsinger",
+    "oracle_id": "792c4d38-41e6-49eb-bd4e-de0a5ac8330f",
+    "mana_cost": "{2}{R}",
+    "cmc": 3.0,
+    "type_line": "Creature — Orc Wizard",
+    "oracle_text": "First strike\nWhenever this creature attacks, for each creature token you control that entered this turn, create a tapped and attacking token that's a copy of that token. At the beginning of the next end step, sacrifice those tokens.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "power": "3",
+    "toughness": "3",
+    "keywords": [
+      "First strike"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/soc/251/redoubled-stormsinger?utm_source=api",
+    "layout": "normal"
+  },
+  "Reflecting Pool": {
+    "name": "Reflecting Pool",
+    "oracle_id": "67f43ac6-2a58-4b53-b5d7-0330e2a252e2",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}: Add one mana of any type that a land you control could produce.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/23/reflecting-pool?utm_source=api",
+    "layout": "normal"
+  },
+  "Rising of the Day": {
+    "name": "Rising of the Day",
+    "oracle_id": "434a20f8-3f87-4004-9155-0f196fc2257e",
+    "mana_cost": "{2}{R}",
+    "cmc": 3.0,
+    "type_line": "Enchantment",
+    "oracle_text": "Creatures you control have haste.\nLegendary creatures you control get +1/+0.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/ltr/145/rising-of-the-day?utm_source=api",
+    "layout": "normal"
+  },
+  "Sacred Foundry": {
+    "name": "Sacred Foundry",
+    "oracle_id": "45181cb8-2090-4471-ba90-e5a8f04d525f",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land — Mountain Plains",
+    "oracle_text": "({T}: Add {R} or {W}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+    "colors": [],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/trk/295/sacred-foundry?utm_source=api",
+    "layout": "normal"
+  },
+  "Savai Triome": {
+    "name": "Savai Triome",
+    "oracle_id": "00625242-9348-4ef4-b975-f2ac82fee21d",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land — Mountain Plains Swamp",
+    "oracle_text": "({T}: Add {R}, {W}, or {B}.)\nThis land enters tapped.\nCycling {3} ({3}, Discard this card: Draw a card.)",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "R",
+      "W"
+    ],
+    "keywords": [
+      "Cycling"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/iko/253/savai-triome?utm_source=api",
+    "layout": "normal"
+  },
+  "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+    "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+    "oracle_id": "70113003-be5e-406a-9aec-cb480468c36d",
+    "cmc": 3.0,
+    "type_line": "Legendary Creature — Human Avatar Soldier // Legendary Creature — Angel Nightmare Avatar",
+    "color_identity": [
+      "B"
+    ],
+    "keywords": [
+      "Flying",
+      "Transform",
+      "Super Nova"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/fin/115/sephiroth-fabled-soldier-sephiroth-one-winged-angel?utm_source=api",
+    "card_faces": [
+      {
+        "name": "Sephiroth, Fabled SOLDIER",
+        "mana_cost": "{2}{B}",
+        "type_line": "Legendary Creature — Human Avatar Soldier",
+        "oracle_text": "Whenever Sephiroth enters or attacks, you may sacrifice another creature. If you do, draw a card.\nWhenever another creature dies, target opponent loses 1 life and you gain 1 life. If this is the fourth time this ability has resolved this turn, transform Sephiroth.",
+        "colors": [
+          "B"
+        ],
+        "power": "3",
+        "toughness": "3"
+      },
+      {
+        "name": "Sephiroth, One-Winged Angel",
+        "mana_cost": "",
+        "type_line": "Legendary Creature — Angel Nightmare Avatar",
+        "oracle_text": "Flying\nSuper Nova — As this creature transforms into Sephiroth, One-Winged Angel, you get an emblem with \"Whenever a creature dies, target opponent loses 1 life and you gain 1 life.\"\nWhenever Sephiroth attacks, you may sacrifice any number of other creatures. If you do, draw that many cards.",
+        "colors": [
+          "B"
+        ],
+        "power": "5",
+        "toughness": "5"
+      }
+    ],
+    "layout": "transform"
+  },
+  "Shadowy Backstreet": {
+    "name": "Shadowy Backstreet",
+    "oracle_id": "216a2a92-9ca3-4ca3-8af7-686c13b04290",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land — Plains Swamp",
+    "oracle_text": "({T}: Add {W} or {B}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [
+      "Surveil"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/mkm/268/shadowy-backstreet?utm_source=api",
+    "layout": "normal"
+  },
+  "Shizo, Death's Storehouse": {
+    "name": "Shizo, Death's Storehouse",
+    "oracle_id": "008f2698-1721-45a3-8353-10f2f400dc8f",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Legendary Land",
+    "oracle_text": "{T}: Add {B}.\n{B}, {T}: Target legendary creature gains fear until end of turn. (It can't be blocked except by artifact creatures and/or black creatures.)",
+    "colors": [],
+    "color_identity": [
+      "B"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/dmc/233/shizo-deaths-storehouse?utm_source=api",
+    "layout": "normal"
+  },
+  "Skullclamp": {
+    "name": "Skullclamp",
+    "oracle_id": "65986c1b-8e51-4604-b685-d82fa7d1263a",
+    "mana_cost": "{1}",
+    "cmc": 1.0,
+    "type_line": "Artifact — Equipment",
+    "oracle_text": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [
+      "Equip"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/msc/210/skullclamp?utm_source=api",
+    "layout": "normal"
+  },
+  "Sokenzan, Crucible of Defiance": {
+    "name": "Sokenzan, Crucible of Defiance",
+    "oracle_id": "c5ee72d5-3a9e-4fe5-8802-3286ee612055",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Legendary Land",
+    "oracle_text": "{T}: Add {R}.\nChannel — {3}{R}, Discard this card: Create two 1/1 colorless Spirit creature tokens. They gain haste until end of turn. This ability costs {1} less to activate for each legendary creature you control.",
+    "colors": [],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [
+      "Channel"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/neo/276/sokenzan-crucible-of-defiance?utm_source=api",
+    "layout": "normal"
+  },
+  "Sol Ring": {
+    "name": "Sol Ring",
+    "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "mana_cost": "{1}",
+    "cmc": 1.0,
+    "type_line": "Artifact",
+    "oracle_text": "{T}: Add {C}{C}.",
+    "colors": [],
+    "color_identity": [],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/21/sol-ring?utm_source=api",
+    "layout": "normal"
+  },
+  "Spectator Seating": {
+    "name": "Spectator Seating",
+    "oracle_id": "cf6d10ed-85c3-48f2-8ba0-2960e03b408b",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {R} or {W}.",
+    "colors": [],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/msc/268/spectator-seating?utm_source=api",
+    "layout": "normal"
+  },
+  "Stadium Headliner": {
+    "name": "Stadium Headliner",
+    "oracle_id": "d8cfa20a-343e-4661-9f5a-a8265f6917a8",
+    "mana_cost": "{R}",
+    "cmc": 1.0,
+    "type_line": "Creature — Goblin Warrior",
+    "oracle_text": "Mobilize 1 (Whenever this creature attacks, create a tapped and attacking 1/1 red Warrior creature token. Sacrifice it at the beginning of the next end step.)\n{1}{R}, Sacrifice this creature: It deals damage equal to the number of creatures you control to target creature.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "power": "1",
+    "toughness": "1",
+    "keywords": [
+      "Mobilize"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/tdm/122/stadium-headliner?utm_source=api",
+    "layout": "normal"
+  },
+  "Sunbillow Verge": {
+    "name": "Sunbillow Verge",
+    "oracle_id": "a202276b-1f1b-4277-95ee-26877a204f5e",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "{T}: Add {W}.\n{T}: Add {R}. Activate only if you control a Mountain or a Plains.",
+    "colors": [],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/dft/264/sunbillow-verge?utm_source=api",
+    "layout": "normal"
+  },
+  "Swamp": {
+    "name": "Swamp",
+    "oracle_id": "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Basic Land — Swamp",
+    "oracle_text": "({T}: Add {B}.)",
+    "colors": [],
+    "color_identity": [
+      "B"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mdd/296/swamp?utm_source=api",
+    "layout": "normal"
+  },
+  "Swords to Plowshares": {
+    "name": "Swords to Plowshares",
+    "oracle_id": "b1544f21-7e98-461b-aed5-e748b0168c52",
+    "mana_cost": "{W}",
+    "cmc": 1.0,
+    "type_line": "Instant",
+    "oracle_text": "Exile target creature. Its controller gains life equal to its power.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/37/swords-to-plowshares?utm_source=api",
+    "layout": "normal"
+  },
+  "Talisman of Conviction": {
+    "name": "Talisman of Conviction",
+    "oracle_id": "6c326439-5620-4ec6-a56a-fe9c3d5d2a46",
+    "mana_cost": "{2}",
+    "cmc": 2.0,
+    "type_line": "Artifact",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add {R} or {W}. This artifact deals 1 damage to you.",
+    "colors": [],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/msc/217/talisman-of-conviction?utm_source=api",
+    "layout": "normal"
+  },
+  "Talisman of Hierarchy": {
+    "name": "Talisman of Hierarchy",
+    "oracle_id": "b693c3de-2eaf-4850-b405-e79d00adefda",
+    "mana_cost": "{2}",
+    "cmc": 2.0,
+    "type_line": "Artifact",
+    "oracle_text": "{T}: Add {C}.\n{T}: Add {W} or {B}. This artifact deals 1 damage to you.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/soc/358/talisman-of-hierarchy?utm_source=api",
+    "layout": "normal"
+  },
+  "Teferi's Protection": {
+    "name": "Teferi's Protection",
+    "oracle_id": "0d4ecdb1-ec90-497f-a7a4-1c68092b8757",
+    "mana_cost": "{2}{W}",
+    "cmc": 3.0,
+    "type_line": "Instant",
+    "oracle_text": "Until your next turn, your life total can't change and you gain protection from everything. All permanents you control phase out. (While they're phased out, they're treated as though they don't exist. They phase in before you untap during your untap step.)\nExile Teferi's Protection.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/2x2/32/teferis-protection?utm_source=api",
+    "layout": "normal"
+  },
+  "Untimely Malfunction": {
+    "name": "Untimely Malfunction",
+    "oracle_id": "2c49d24a-98a4-43c2-bb59-1ef13d4214c2",
+    "mana_cost": "{1}{R}",
+    "cmc": 2.0,
+    "type_line": "Instant",
+    "oracle_text": "Choose one —\n• Destroy target artifact.\n• Change the target of target spell or ability with a single target.\n• One or two target creatures can't block this turn.",
+    "colors": [
+      "R"
+    ],
+    "color_identity": [
+      "R"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/dsk/161/untimely-malfunction?utm_source=api",
+    "layout": "normal"
+  },
+  "Vault of Champions": {
+    "name": "Vault of Champions",
+    "oracle_id": "ebc5ac83-08d4-4d6b-b840-0c4ba71a38ab",
+    "mana_cost": "",
+    "cmc": 0.0,
+    "type_line": "Land",
+    "oracle_text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {W} or {B}.",
+    "colors": [],
+    "color_identity": [
+      "B",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/cmm/436/vault-of-champions?utm_source=api",
+    "layout": "normal"
+  },
+  "Viscera Seer": {
+    "name": "Viscera Seer",
+    "oracle_id": "f82a4e85-526d-4456-b700-7760043a31be",
+    "mana_cost": "{B}",
+    "cmc": 1.0,
+    "type_line": "Creature — Vampire Wizard",
+    "oracle_text": "Sacrifice a creature: Scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "1",
+    "toughness": "1",
+    "keywords": [
+      "Scry"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/soc/229/viscera-seer?utm_source=api",
+    "layout": "normal"
+  },
+  "Voice of Victory": {
+    "name": "Voice of Victory",
+    "oracle_id": "b12cbda1-ac09-49eb-96b3-a4df27bc37ea",
+    "mana_cost": "{1}{W}",
+    "cmc": 2.0,
+    "type_line": "Creature — Human Bard",
+    "oracle_text": "Mobilize 2 (Whenever this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.)\nYour opponents can't cast spells during your turn.",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "power": "1",
+    "toughness": "3",
+    "keywords": [
+      "Mobilize"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/tdm/33/voice-of-victory?utm_source=api",
+    "layout": "normal"
+  },
+  "Warleader's Call": {
+    "name": "Warleader's Call",
+    "oracle_id": "a751c07b-fc21-4854-96e7-f71abf4e86c9",
+    "mana_cost": "{1}{R}{W}",
+    "cmc": 3.0,
+    "type_line": "Enchantment",
+    "oracle_text": "Creatures you control get +1/+1.\nWhenever a creature you control enters, this enchantment deals 1 damage to each opponent.",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/mkm/242/warleaders-call?utm_source=api",
+    "layout": "normal"
+  },
+  "Warren Soultrader": {
+    "name": "Warren Soultrader",
+    "oracle_id": "ace86e56-efde-4eb7-8815-71456a4c3abe",
+    "mana_cost": "{2}{B}",
+    "cmc": 3.0,
+    "type_line": "Creature — Zombie Goblin Wizard",
+    "oracle_text": "Pay 1 life, Sacrifice another creature: Create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "3",
+    "toughness": "3",
+    "keywords": [
+      "Treasure"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/mh3/110/warren-soultrader?utm_source=api",
+    "layout": "normal"
+  },
+  "Windcrag Siege": {
+    "name": "Windcrag Siege",
+    "oracle_id": "64df560a-905f-45d1-bc70-14d99e3112d3",
+    "mana_cost": "{1}{R}{W}",
+    "cmc": 3.0,
+    "type_line": "Enchantment",
+    "oracle_text": "As this enchantment enters, choose Mardu or Jeskai.\n• Mardu — If a creature attacking causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.\n• Jeskai — At the beginning of your upkeep, create a 1/1 red Goblin creature token. It gains lifelink and haste until end of turn.",
+    "colors": [
+      "R",
+      "W"
+    ],
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/frc/52/windcrag-siege?utm_source=api",
+    "layout": "normal"
+  },
+  "Yawgmoth, Thran Physician": {
+    "name": "Yawgmoth, Thran Physician",
+    "oracle_id": "a1e232c0-dc38-47be-a5a0-f68bc1d86a29",
+    "mana_cost": "{2}{B}{B}",
+    "cmc": 4.0,
+    "type_line": "Legendary Creature — Human Cleric",
+    "oracle_text": "Protection from Humans\nPay 1 life, Sacrifice another creature: Put a -1/-1 counter on up to one target creature and draw a card.\n{B}{B}, Discard a card: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+    "colors": [
+      "B"
+    ],
+    "color_identity": [
+      "B"
+    ],
+    "power": "2",
+    "toughness": "4",
+    "keywords": [
+      "Protection",
+      "Proliferate"
+    ],
+    "scryfall_uri": "https://scryfall.com/card/dmr/110/yawgmoth-thran-physician?utm_source=api",
+    "layout": "normal"
+  },
+  "Dollmaker's Shop // Porcelain Gallery": {
+    "name": "Dollmaker's Shop // Porcelain Gallery",
+    "oracle_id": "e633412b-e36b-4ec5-b0d0-7cb24c7503f4",
+    "mana_cost": "{1}{W} // {4}{W}{W}",
+    "cmc": 8.0,
+    "type_line": "Enchantment — Room // Enchantment — Room",
+    "colors": [
+      "W"
+    ],
+    "color_identity": [
+      "W"
+    ],
+    "keywords": [],
+    "scryfall_uri": "https://scryfall.com/card/dsk/4/dollmakers-shop-porcelain-gallery?utm_source=api",
+    "card_faces": [
+      {
+        "name": "Dollmaker's Shop",
+        "mana_cost": "{1}{W}",
+        "type_line": "Enchantment — Room",
+        "oracle_text": "Whenever one or more non-Toy creatures you control attack a player, create a 1/1 white Toy artifact creature token.\n(You may cast either half. That door unlocks on the battlefield. As a sorcery, you may pay the mana cost of a locked door to unlock it.)"
+      },
+      {
+        "name": "Porcelain Gallery",
+        "mana_cost": "{4}{W}{W}",
+        "type_line": "Enchantment — Room",
+        "oracle_text": "Creatures you control have base power and toughness each equal to the number of creatures you control.\n(You may cast either half. That door unlocks on the battlefield. As a sorcery, you may pay the mana cost of a locked door to unlock it.)"
+      }
+    ],
+    "layout": "split"
+  }
+}
