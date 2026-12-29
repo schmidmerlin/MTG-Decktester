@@ -205,6 +205,13 @@ def game(bracket, seed=710, pod=None, seat=0, limit=30):
         table.setup()
     cards = load_fixture()
     table.prepare(cards)
+    return run_table(table, bracket, seat, limit, fixture=FIXTURE.name)
+
+
+def run_table(table, bracket, seat=0, limit=30, *, fixture):
+    """Run the shared Python table after the caller has prepared its pilot."""
+    if bracket not in ("B3", "B4") or not 0 <= seat < 4 or limit < 15:
+        raise ValueError("Invalid game settings")
     for rnd in range(1, limit + 1):
         table.round = rnd
         if bracket == "B4":
@@ -234,7 +241,7 @@ def game(bracket, seed=710, pod=None, seat=0, limit=30):
         table.reason = "technical_limit"
     outcome = {None: "limit", -1: "draw", 0: "win"}.get(table.winner, "loss")
     return dict(table.summary(), bracket=bracket, seat=seat, outcome=outcome,
-                fixture=FIXTURE.name, events=table.log,
+                fixture=fixture, events=table.log,
                 card_evaluation_ready=False)
 
 

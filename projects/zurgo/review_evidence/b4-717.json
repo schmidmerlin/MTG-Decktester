@@ -1,0 +1,139 @@
+{
+  "seed": 717,
+  "profiles": [
+    "pilot",
+    "board",
+    "control",
+    "board"
+  ],
+  "winner": 1,
+  "reason": "combat",
+  "round": 9,
+  "first_elimination": 7,
+  "stats": {
+    "mana_spent": 74,
+    "loss_removal": 2,
+    "used_remove": 1,
+    "combat_damage": 92,
+    "loss_combat": 9
+  },
+  "bracket": "B4",
+  "seat": 0,
+  "outcome": "loss",
+  "fixture": "explicit-review-diagnostic",
+  "card_evaluation_ready": false,
+  "event_counts": {
+    "access": 18,
+    "answer": 1,
+    "attack": 16,
+    "aurelia_trigger": 5,
+    "blocks": 16,
+    "cast": 11,
+    "combat_engine": 1,
+    "combo_readiness": 1,
+    "damage": 36,
+    "develop": 39,
+    "eliminated": 3,
+    "equip": 1,
+    "fetch": 1,
+    "land": 6,
+    "loss": 11,
+    "mana": 31,
+    "opponent_basic": 1,
+    "opponent_spell": 1,
+    "pressure": 1,
+    "resolution": 11,
+    "response_window": 1,
+    "start": 23,
+    "win": 1,
+    "zurgo_effect": 12,
+    "zurgo_trigger": 4
+  },
+  "first_examples": {
+    "fetch": {
+      "round": 5,
+      "active": 0,
+      "event": "fetch",
+      "card": "Marsh Flats",
+      "target": "Blood Crypt#1",
+      "life": 1,
+      "step": "main"
+    },
+    "cast": {
+      "round": 2,
+      "active": 0,
+      "event": "cast",
+      "card": "Talisman of Conviction#2",
+      "cost": "{2}",
+      "tax": 0,
+      "step": "main"
+    },
+    "zurgo_trigger": {
+      "round": 5,
+      "active": 0,
+      "event": "zurgo_trigger",
+      "mode": "draw",
+      "token": 17,
+      "step": "combat"
+    },
+    "zurgo_effect": {
+      "round": 6,
+      "active": 0,
+      "event": "zurgo_effect",
+      "amount": 1,
+      "damage": true,
+      "source": "Warleader's Call",
+      "step": "main"
+    },
+    "answer": {
+      "round": 3,
+      "active": 2,
+      "event": "answer",
+      "player": 2,
+      "kind": "remove",
+      "reason": "develop",
+      "step": "main"
+    },
+    "opponent_spell": {
+      "round": 3,
+      "active": 2,
+      "event": "opponent_spell",
+      "player": 2,
+      "name": "Pongify",
+      "kind": "remove",
+      "cost": 1,
+      "step": "main"
+    },
+    "response_window": {
+      "round": 3,
+      "active": 2,
+      "event": "response_window",
+      "reason": "removal",
+      "targets": [
+        7
+      ],
+      "affordable": {
+        "protect": 0,
+        "counter": 0
+      },
+      "step": "main"
+    },
+    "equip": {
+      "round": 5,
+      "active": 0,
+      "event": "equip",
+      "player": 0,
+      "gear": 16,
+      "target": 7,
+      "step": "main"
+    },
+    "win": {
+      "round": 9,
+      "active": 1,
+      "event": "win",
+      "player": 1,
+      "route": "combat",
+      "step": "combat"
+    }
+  }
+}

@@ -202,6 +202,7 @@ class Table:
  def legal(self,x,mode,actor):
   owner=self.owner(x)
   return (owner is not None and not x.phased and
+    not (x.shield=='shroud' or 'shroud' in x.traits) and
     not (owner!=actor and 'protection_colors' in x.traits) and
     not (owner!=actor and (x.shield=='hexproof' or 'hexproof' in x.traits)) and
     not (mode=='destroy' and ('indestructible' in x.traits or x.shield=='indestructible')))
@@ -465,9 +466,9 @@ class Table:
       if remaining and 'trample' in a.traits:hits.append((a,j,remaining))
      for b in present:
       if strikes(b):
-       damage[a.uid]+=0 if self.protection_from(a,b) else b.power
-       if b.power and not self.protection_from(a,b) and 'deathtouch' in b.traits:dead_touch.add(a.uid)
-       if 'lifelink' in b.traits and not self.protection_from(a,b):life[j]+=b.power
+       damage[a.uid]+=0 if (self.protection_from(a,b) or (hasattr(self,'prevent_unit_damage') and self.prevent_unit_damage(a,b))) else b.power
+       if b.power and not self.protection_from(a,b) and not (hasattr(self,'prevent_unit_damage') and self.prevent_unit_damage(a,b)) and 'deathtouch' in b.traits:dead_touch.add(a.uid)
+       if 'lifelink' in b.traits and not self.protection_from(a,b) and not (hasattr(self,'prevent_unit_damage') and self.prevent_unit_damage(a,b)):life[j]+=b.power
     elif strikes(a) and (not assigned or 'trample' in a.traits):hits.append((a,j,a.power))
    for x in self.units():
     x.damage+=damage[x.uid]
