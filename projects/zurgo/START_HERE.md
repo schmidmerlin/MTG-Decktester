@@ -52,3 +52,7 @@ Do not run N300 before complete card and pilot validation and authorisation.
 
 [Full integration](FULL_INTEGRATION.md) beschreibt die Übernahme, Nachweise und offenen Grenzen.
 Die [Kartenprüfung](full_card_review.csv) und [Diagnoseevidenz](full_diagnostic_evidence.json) gehören zu diesem Stand.
+
+## Regelfreigabe
+
+Den aktuellen offenen Freigabestand beschreibt [RULES_RELEASE_STATUS.md](RULES_RELEASE_STATUS.md).

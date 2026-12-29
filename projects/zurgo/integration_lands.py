@@ -21,6 +21,8 @@ class LandAbilities:
     def land_play(self, key, **kwargs):
         result = super().land_play(key, **kwargs)
         name = key.rsplit('#', 1)[0]
+        if result:
+            self.zones.move(key, 'battlefield')
         if result and name == 'Shadowy Backstreet' and self.library:
             with self.event_batch():
                 top = self.library[-1]

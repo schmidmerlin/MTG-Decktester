@@ -185,6 +185,7 @@ class SpellRules:
         face_data = self.face_data(name, face)
         if 'Creature' not in face_data['type_line']:
             self.cast_noncreature.add(0)
+        self.zones.move(key, 'stack')
         self.note('cast', card=key, cost=cost, tax=tax, mode=mode, x=x)
         with self.stack_frame(name, 0, target):
             return self.resolve_cast(key, name, face, mode, x, targets, squad, target)
@@ -198,6 +199,7 @@ class SpellRules:
         countered = self.counter_development(0, kind)
         self.note('resolution', card=key, success=not countered)
         if countered:
+            self.zones.move(key, 'command' if key == self.cmd else 'graveyard')
             return False
         with self.event_batch():
             if name in SPELLS:
@@ -216,6 +218,8 @@ class SpellRules:
                     permanent.doors = {'gallery' if face else 'shop'}
                 self.cast_face = 0
                 self.legend_rule()
+        if name in SPELLS:
+            self.zones.move(key, 'graveyard')
         self.check()
         return True
 

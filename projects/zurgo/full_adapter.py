@@ -32,7 +32,13 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
         for record in cards.values():
             if record['name'] in (FELL, MALAKIR):
                 record['kind'] = 'land'
+        for key in cards:
+            self.zones.move(key, 'command' if key == next(iter(cards)) else 'library')
         self.prepare(cards)
+
+    def receive(self, key, source):
+        self.zones.move(key, 'hand')
+        return super().receive(key, source)
 
     @staticmethod
     def land_face(name):

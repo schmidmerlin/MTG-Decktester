@@ -54,6 +54,7 @@ class CardRules:
                 x.doors = {'shop'}
             self.refresh_board()
             self.entered(x)
+        self.zones.move(key, 'battlefield')
         if name == 'Skullclamp':
             x.kind = 'gear'
             x.card_types = {'artifact'}

@@ -25,7 +25,7 @@ def run():
         ['-m', 'projects.zurgo.audit_review'],
         ['projects/zurgo/validate_deck.py'],
         ['-m', 'unittest', 'projects.zurgo.full_tests', 'projects.zurgo.integration_tests',
-         'projects.zurgo.review_tests', '-q'],
+         'projects.zurgo.review_tests', 'projects.zurgo.resolution_tests', '-q'],
         ['-m', 'unittest', 'discover', '-s', 'projects/zurgo/playable_tests', '-q'],
         ['-m', 'unittest', 'discover', '-s', 'baseline_v06/Lab', '-p', 'test_*.py', '-q'],
     ]

@@ -6,12 +6,14 @@ The opponent profiles remain abstract. No other simulator is invoked.
 from contextlib import contextmanager
 from dataclasses import dataclass
 from typing import Callable
+from .resolution import PriorityWindow, ZoneLedger, apnap_order
 
 
 @dataclass
 class Trigger:
     label: str
     resolve: Callable[[], None]
+    controller: int = 0
 
 
 class EventRules:
@@ -29,6 +31,7 @@ class EventRules:
         self.delayed_exile = set()
         self.life_lock_until = None
         self.spell_stack = []
+        self.zones = ZoneLedger()
 
     @contextmanager
     def stack_frame(self, label, controller, target=None):
@@ -67,6 +70,9 @@ class EventRules:
                 steps += 1
                 if steps > 1000:
                     raise RuntimeError('Trigger loop exceeded diagnostic limit')
+                PriorityWindow(self.live(), self.active).run(
+                    lambda seat: None, self.pending)
+                self.pending[:] = apnap_order(self.pending, self.active, lambda t: t.controller)
                 trigger = self.pending.pop()
                 self.note('trigger_resolved', ability=trigger.label)
                 trigger.resolve()
@@ -169,6 +175,11 @@ class EventRules:
                 results.append(ok)
                 if not ok:
                     continue
+                key = self.ids.get(x.uid)
+                if key:
+                    destination = ('command' if x.commander else 'exile' if mode == 'exile'
+                                   else 'hand' if mode == 'bounce' else 'graveyard')
+                    self.zones.move(key, destination)
                 self.attacking.pop(x.uid, None)
                 died = was_creature and mode in ('destroy', 'sacrifice', 'die', 'legend')
                 if mode == 'sacrifice':
