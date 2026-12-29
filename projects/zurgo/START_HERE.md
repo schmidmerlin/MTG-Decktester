@@ -1,39 +1,27 @@
 # Zurgo · Einstieg
 
-## Ziel und verbindlicher Umfang
+## Auftrag
 
 Wende den bestehenden Python-Decktester auf das eingereichte Zurgo-Deck an.
-Bestimme die dafür erforderliche Karten-, Interaktions- und Pilotlogik.
-Nutze die vorhandenen B3/B4-Profile und die gemeinsame Spielschleife.
-Erweitere die Engine nur, soweit dies die korrekte Bewertung dieses Decks
-und des ausgewählten Kandidatenpools erfordert.
+Für den aktuellen Zurgo-Auftrag bleiben die gemeinsame Engine und die
+B3/B4-Gegnerprofile unverändert. Implementiere neue Karten im Deckprojekt
+mit den vorhandenen Schnittstellen und teste sie im Spielpfad. Lasse die
+Karten in Diagnosen spielen. Prüfe danach beobachtete Fehlentscheidungen,
+ungenutzte Fähigkeiten und mögliche Unterperformance anhand konkreter
+Spielsituationen. Verfeinere bei Bedarf die eigene Zurgo-Pilotlogik und
+wiederhole die betroffenen Tests. Dokumentiere Grenzen, die sich ohne
+Engine- oder Gegneränderung nicht beheben lassen.
 
-Eine vollständige Magic-Regelengine und vollständige gegnerische Decks
-sind keine Voraussetzung. Abstraktionen müssen die für Zurgo relevanten
-Wirkungen erhalten. Dokumentiere verbleibende Grenzen und mögliche
-Verzerrungen. Bei wesentlichen ungeklärten Wirkungen bleibt die
-Kartenbewertung gesperrt.
+Lies [Listenintegration](FULL_INTEGRATION.md) und
+[Prüfstatus](RULES_RELEASE_STATUS.md). Frühere Prüfberichte und Register
+bleiben als historische Nachweise erhalten.
 
-## Aktueller Stand
+Implementiere neue Karten mit ihren relevanten Kosten, Bedingungen,
+Zielen, Auslösern und Folgen. Prüfe positive und negative Fälle und ihre
+Nutzung im tatsächlichen Spielpfad. Nutze gezielte Spielsituationen und
+anschliessend B3/B4-Diagnosen, um das Verhalten des eigenen Piloten zu
+beobachten. Analysiere erst danach, welche Karten durch seine Entscheidungen
+zu wenig Nutzen erzielen. Passe die deckeigene Spielpolitik bei Bedarf an.
 
-Lies [Projektgrundsätze](../../docs/PRINCIPLES.md),
-[Entwicklung](../../docs/NEW_DECK_CHAT.md),
-[Listenintegration](FULL_INTEGRATION.md) und
-[Prüfstatus](RULES_RELEASE_STATUS.md). Die früheren Prüfberichte
-[VALIDATION_REVIEW.md](VALIDATION_REVIEW.md) und die Kartenregister
-bleiben als Nachweise ihres jeweiligen Stands erhalten.
-
-Prüfe für die eingereichte Liste und gegebenenfalls den beauftragten Pool
-Oracle-Bedingungen, Kosten, Ziele, Timing, Auslöser und Folgen im echten
-Spielpfad. Teste relevante positive und negative Situationen sowie die
-Pilotwahl gegen legale Alternativen. Prüfe insbesondere Mobilize,
-Opfer und Abgangstrigger, zusätzliche Kämpfe, Kopien und Schutzfenster.
-
-## Abschluss
-
-Behebe nachgewiesene Verzerrungen gezielt und führe betroffene Tests sowie
-Regressionen aus. Verwende B3/B4-Diagnosen zur Fehlersuche. Gib
-Kartenbewertungen erst frei, wenn die für das Deck relevanten Fähigkeiten
-und Entscheidungen nachgewiesen sind und der Preflight besteht. Dokumentiere
-Grenzen und Nachweise. N300 nur auf gesonderten Auftrag. Deckliste und
-historische Branches bleiben unverändert. Kein Wechsel zu Forge.
+Erhalte Deckliste, Gegner, gemeinsame Engine und frühere Branches.
+Kein Wechsel zu Forge. N300 nur auf gesonderten Auftrag.
