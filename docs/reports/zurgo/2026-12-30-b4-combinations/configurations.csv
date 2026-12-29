@@ -1,0 +1,33 @@
+mask,swaps,configuration,wins,n,wr,delta_pp,lo_pp,hi_pp,attempted,valid
+31,5,"Venerated Stormsinger for Rising of the Day; Gravecrawler for Martyr's Cause; Marionette Apprentice for Ashnod's Altar; Karlach, Fury of Avernus for Talisman of Conviction; Ragavan, Nimble Pilferer for Grand Crescendo",101,500,20.2,3.8,1.0735632215263036,6.526436778473696,520,517
+15,4,"Venerated Stormsinger for Rising of the Day; Gravecrawler for Martyr's Cause; Marionette Apprentice for Ashnod's Altar; Karlach, Fury of Avernus for Talisman of Conviction",99,500,19.8,3.4000000000000004,0.9677356171550532,5.832264382844947,520,516
+14,3,"Gravecrawler for Martyr's Cause; Marionette Apprentice for Ashnod's Altar; Karlach, Fury of Avernus for Talisman of Conviction",97,500,19.4,3.0,0.8311655467114272,5.168834453288572,520,516
+30,4,"Gravecrawler for Martyr's Cause; Marionette Apprentice for Ashnod's Altar; Karlach, Fury of Avernus for Talisman of Conviction; Ragavan, Nimble Pilferer for Grand Crescendo",96,500,19.2,2.8000000000000003,0.33048167581064236,5.269518324189358,520,517
+13,3,"Venerated Stormsinger for Rising of the Day; Marionette Apprentice for Ashnod's Altar; Karlach, Fury of Avernus for Talisman of Conviction",95,500,19.0,2.6,0.4992515962849279,4.700748403715071,520,515
+23,4,"Venerated Stormsinger for Rising of the Day; Gravecrawler for Martyr's Cause; Marionette Apprentice for Ashnod's Altar; Ragavan, Nimble Pilferer for Grand Crescendo",95,500,19.0,2.6,0.16015096889394032,5.03984903110606,520,517
+29,4,"Venerated Stormsinger for Rising of the Day; Marionette Apprentice for Ashnod's Altar; Karlach, Fury of Avernus for Talisman of Conviction; Ragavan, Nimble Pilferer for Grand Crescendo",95,500,19.0,2.6,0.16015096889394032,5.03984903110606,520,516
+12,2,"Marionette Apprentice for Ashnod's Altar; Karlach, Fury of Avernus for Talisman of Conviction",93,500,18.6,2.1999999999999997,0.500527810334369,3.8994721896656306,520,515
+22,3,"Gravecrawler for Martyr's Cause; Marionette Apprentice for Ashnod's Altar; Ragavan, Nimble Pilferer for Grand Crescendo",93,500,18.6,2.1999999999999997,0.023794805148144582,4.376205194851855,520,517
+6,2,Gravecrawler for Martyr's Cause; Marionette Apprentice for Ashnod's Altar,92,500,18.4,2.0,0.1679005548951482,3.8320994451048516,520,516
+7,3,Venerated Stormsinger for Rising of the Day; Gravecrawler for Martyr's Cause; Marionette Apprentice for Ashnod's Altar,92,500,18.4,2.0,-0.14204666799201882,4.14204666799202,520,516
+4,1,Marionette Apprentice for Ashnod's Altar,91,500,18.2,1.7999999999999998,0.6334649426270289,2.9665350573729707,520,515
+5,2,Venerated Stormsinger for Rising of the Day; Marionette Apprentice for Ashnod's Altar,91,500,18.2,1.7999999999999998,0.09690767162848259,3.5030923283715167,520,515
+21,3,"Venerated Stormsinger for Rising of the Day; Marionette Apprentice for Ashnod's Altar; Ragavan, Nimble Pilferer for Grand Crescendo",91,500,18.2,1.7999999999999998,-0.30718839163366496,3.9071883916336647,520,516
+28,3,"Marionette Apprentice for Ashnod's Altar; Karlach, Fury of Avernus for Talisman of Conviction; Ragavan, Nimble Pilferer for Grand Crescendo",91,500,18.2,1.7999999999999998,-0.30718839163366496,3.9071883916336647,520,516
+20,2,"Marionette Apprentice for Ashnod's Altar; Ragavan, Nimble Pilferer for Grand Crescendo",90,500,18.0,1.6,-0.1492085264307042,3.349208526430704,520,516
+27,4,"Venerated Stormsinger for Rising of the Day; Gravecrawler for Martyr's Cause; Karlach, Fury of Avernus for Talisman of Conviction; Ragavan, Nimble Pilferer for Grand Crescendo",90,500,18.0,1.6,-0.8147930468091535,4.014793046809154,520,516
+11,3,"Venerated Stormsinger for Rising of the Day; Gravecrawler for Martyr's Cause; Karlach, Fury of Avernus for Talisman of Conviction",89,500,17.8,1.4000000000000001,-0.70952533102698,3.50952533102698,520,515
+10,2,"Gravecrawler for Martyr's Cause; Karlach, Fury of Avernus for Talisman of Conviction",88,500,17.6,1.2,-0.6374702135194307,3.037470213519431,520,515
+9,2,"Venerated Stormsinger for Rising of the Day; Karlach, Fury of Avernus for Talisman of Conviction",87,500,17.4,1.0,-0.7960267883438984,2.7960267883438985,520,514
+25,3,"Venerated Stormsinger for Rising of the Day; Karlach, Fury of Avernus for Talisman of Conviction; Ragavan, Nimble Pilferer for Grand Crescendo",86,500,17.2,0.8,-1.3480761658816613,2.948076165881661,520,515
+26,3,"Gravecrawler for Martyr's Cause; Karlach, Fury of Avernus for Talisman of Conviction; Ragavan, Nimble Pilferer for Grand Crescendo",86,500,17.2,0.8,-1.3480761658816613,2.948076165881661,520,516
+8,1,"Karlach, Fury of Avernus for Talisman of Conviction",85,500,17.0,0.6,-0.7003537548588658,1.9003537548588658,520,514
+19,3,"Venerated Stormsinger for Rising of the Day; Gravecrawler for Martyr's Cause; Ragavan, Nimble Pilferer for Grand Crescendo",83,500,16.6,0.2,-1.8388561845020273,2.238856184502027,520,516
+0,0,Reference,82,500,16.4,0.0,0.0,0.0,520,514
+1,1,Venerated Stormsinger for Rising of the Day,82,500,16.4,0.0,-1.24085431815252,1.24085431815252,520,514
+2,1,Gravecrawler for Martyr's Cause,82,500,16.4,0.0,-1.3592878012596548,1.3592878012596548,520,515
+18,2,"Gravecrawler for Martyr's Cause; Ragavan, Nimble Pilferer for Grand Crescendo",82,500,16.4,0.0,-1.7548330056605135,1.7548330056605135,520,516
+24,2,"Karlach, Fury of Avernus for Talisman of Conviction; Ragavan, Nimble Pilferer for Grand Crescendo",82,500,16.4,0.0,-1.7548330056605135,1.7548330056605135,520,515
+3,2,Venerated Stormsinger for Rising of the Day; Gravecrawler for Martyr's Cause,81,500,16.2,-0.2,-1.9103096181627346,1.5103096181627347,520,515
+17,2,"Venerated Stormsinger for Rising of the Day; Ragavan, Nimble Pilferer for Grand Crescendo",81,500,16.2,-0.2,-1.9103096181627346,1.5103096181627347,520,515
+16,1,"Ragavan, Nimble Pilferer for Grand Crescendo",80,500,16.0,-0.4,-1.6403578771171865,0.8403578771171865,520,515
