@@ -32,3 +32,21 @@ def prepare(root, zones):
 
 def task(job):
     raise RuntimeError('Zurgo simulation is disabled until the full pilot passes preflight')
+
+
+def diagnostic_scenario(seed=10):
+    """Run the narrow unopposed development path with the submitted deck."""
+    sys.path.insert(0, str(HERE))
+    from validate_deck import validate
+    from game_path import game_class
+    zones = validate()
+    deck = list(zones['Maindeck'])
+    game = game_class()(deck, seed)
+    # Deterministic scenario opening, preserving the complete deck inventory.
+    game.board.clear()
+    game.hand = ['Plains', 'Mountain', 'Swamp']
+    game.lib = list(deck)
+    for name in game.hand:
+        game.lib.remove(name)
+    game.r.shuffle(game.lib)
+    return game.run_scenario()

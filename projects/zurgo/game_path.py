@@ -1,0 +1,104 @@
+"""Incremental driver for deterministic, unopposed integration scenarios.
+
+The full table driver remains disabled until response windows and the complete
+card pool are supported.
+"""
+import re
+from engine_support import land_game_class
+from token_events import ZurgoEvents
+from attack_events import ZurgoAttacks
+from policy import SUPPORTED, candidates
+
+
+def game_class():
+    class ZurgoGame(ZurgoAttacks, ZurgoEvents, land_game_class()):
+        def __init__(self, *args, **kwargs):
+            super().__init__(*args, **kwargs)
+            self.drops = set()
+        def cost_for(self, n, x=0):
+            from common import cost
+            symbols = re.findall(r'\{([^}]+)\}', cost(n))
+            generic = sum(int(s) for s in symbols if s.isdigit()) + symbols.count('X') * x
+            cols = [s for s in symbols if s in set('WUBRGC')]
+            hybrid = [s for s in symbols if '/' in s]
+            if n == 'Zurgo Stormrender':
+                generic += 2 * self.cmdcasts
+            return generic, cols, hybrid
+
+        def sources(self, casting):
+            rocks = {'Sol Ring': ('CC',), 'Arcane Signet': tuple('WBR'),
+                     'Talisman of Conviction': tuple('CRW'),
+                     'Talisman of Hierarchy': tuple('CWB')}
+            sources = [s for s in super().sources(casting)
+                       if s[0] is None or s[0]['n'] not in rocks]
+            for p in self.board:
+                if p['n'] in rocks and not p['tap']:
+                    sources.append((p, rocks[p['n']], ''))
+            return sources
+
+        def pay(self, plan):
+            sources, used = plan[:2]
+            pain = sum(bool(sources[i][0] and sources[i][0]['n'] in
+                       ('Talisman of Conviction', 'Talisman of Hierarchy')
+                       and any(c in out for c in 'WBR')) for i, out in used.items())
+            super().pay(plan)
+            self.life -= pain
+
+        def cast_triggers(self, n):
+            if n not in SUPPORTED:
+                raise NotImplementedError('Unsupported spell: ' + n)
+            # No cast triggers are present in the narrow scenario.
+            if any(self.z_count(x) for x in ('Esper Sentinel',)):
+                raise NotImplementedError('Cast trigger not yet connected')
+
+        def enter_cre(self, p):
+            self.z_enter(p)
+
+        def cast(self, n, plan):
+            if n != 'Zurgo Stormrender':
+                return super().cast(n, plan)
+            if self.has(n):
+                raise ValueError('Commander already on battlefield')
+            self.pay(plan)
+            self.cmdcasts += 1
+            self.casts += 1
+            self.cast_log.append((self.turn, n))
+            p = self.addperm(n)
+            self.enter_cre(p)
+            if self.commander_turn is None:
+                self.commander_turn = self.turn
+
+        def combat(self):
+            # The scenario has no blockers or opponent actions.
+            attackers = [p for p in self.creatures()
+                         if not p['tap'] and self.z_ready(p)]
+            self.z_declare([(p, 0) for p in attackers])
+            for p in list(self.creatures()):
+                if p.get('attacking'):
+                    self.damage(self.effective_power(p), p['n'] == 'Zurgo Stormrender')
+            for p in self.board:
+                p['attacking'] = False
+
+        def mainphase(self):
+            if self.combat_done:
+                self.z_end_step()
+                return
+            # Re-evaluate available mana after each resolved spell.
+            for _ in range(12):
+                chosen = None
+                for n in candidates(self.hand, self.has('Zurgo Stormrender')):
+                    plan = self.payment(n)
+                    if plan is not None:
+                        chosen = (n, plan)
+                        break
+                if chosen is None:
+                    break
+                self.cast(*chosen)
+
+
+        def run_scenario(self):
+            # Game.run owns turn progression, untapping, draws and land play.
+            # The scenario has no postcombat actions before its end step.
+            return self.run(turns=4)
+
+    return ZurgoGame

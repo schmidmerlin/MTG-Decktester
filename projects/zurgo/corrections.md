@@ -31,3 +31,19 @@ to the existing Game state. No deck cards were changed.
   execution deliberately.
 - Run and inspect 10 diagnostic games, then longer validation. N300 for each
   bracket requires a validated model. No win rates or final reports exist.
+
+## Follow-up milestone
+
+The adapter's diagnostic_scenario now loads the submitted deck and calls
+Game.run through game_path.py. The inherited turn loop performs land play,
+draws and untapping. The scenario casts Zurgo with paid Mardu mana and
+exercises declared attack, mobilize and end-step departure. The scenario
+uses a fixed three-land opening and no opposing responses. It is a focused
+integration test, not a pod simulation.
+
+Command: python3 -m unittest discover -s projects/zurgo/tests
+Result: 22 tests passed. The test exposed a missing black mana pip in the
+legacy cost parser and the uninitialized land-drop tracker. Both are handled
+in the Zurgo driver. Remaining work includes the complete card policy,
+stack, blockers, opponent synchronization, protection and B3/B4 execution.
+The production adapter remains fail-closed.
