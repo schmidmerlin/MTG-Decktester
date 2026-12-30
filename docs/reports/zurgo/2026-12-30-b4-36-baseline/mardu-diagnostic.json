@@ -1,0 +1,144 @@
+{
+  "attempts": 500,
+  "outcomes": {
+    "win": 123,
+    "loss": 374,
+    "limit": 1,
+    "technical_limit": 2
+  },
+  "events": {
+    "access": 92,
+    "etb": 41,
+    "target: Elas il-Kor, Sadistic Pilgrim": 2,
+    "linked": 38,
+    "attack_evaluations": 70,
+    "attack_triggers": 80,
+    "linked_attack_triggers": 69,
+    "cast": 41,
+    "target: Venerated Stormsinger": 3,
+    "target: Zurgo Stormrender": 6,
+    "target: Ragavan, Nimble Pilferer": 2,
+    "no_target": 3,
+    "target: Mayhem Devil": 3,
+    "target: Pitiless Plunderer": 1,
+    "target: Ainok Strike Leader": 1,
+    "target: Adeline, Resplendent Cathar": 1,
+    "target: Marionette Apprentice": 1,
+    "target: Warren Soultrader": 1,
+    "target: Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": 2,
+    "target: General Kreat, the Boltbringer": 1,
+    "target: Gravecrawler": 1,
+    "target: Yawgmoth, Thran Physician": 1,
+    "target: Mondrak, Glory Dominus": 1,
+    "target: Caesar, Legion's Emperor": 2,
+    "target: Charismatic Conqueror": 2,
+    "target: Redoubled Stormsinger": 2,
+    "target: Isshin, Two Heavens as One": 2,
+    "target: Hero of Bladehold": 1,
+    "target: Myrel, Shield of Argive": 1,
+    "target: Viscera Seer": 1
+  },
+  "games_with_event": {
+    "access": {
+      "loss": 66,
+      "win": 26
+    },
+    "etb": {
+      "win": 16,
+      "loss": 25
+    },
+    "target: Elas il-Kor, Sadistic Pilgrim": {
+      "win": 1,
+      "loss": 1
+    },
+    "linked": {
+      "win": 16,
+      "loss": 22
+    },
+    "attack_evaluations": {
+      "win": 10,
+      "loss": 23
+    },
+    "attack_triggers": {
+      "win": 13,
+      "loss": 18
+    },
+    "linked_attack_triggers": {
+      "win": 13,
+      "loss": 15
+    },
+    "cast": {
+      "win": 16,
+      "loss": 25
+    },
+    "target: Venerated Stormsinger": {
+      "win": 3
+    },
+    "target: Zurgo Stormrender": {
+      "loss": 5,
+      "win": 1
+    },
+    "target: Ragavan, Nimble Pilferer": {
+      "loss": 2
+    },
+    "no_target": {
+      "loss": 3
+    },
+    "target: Mayhem Devil": {
+      "win": 3
+    },
+    "target: Pitiless Plunderer": {
+      "loss": 1
+    },
+    "target: Ainok Strike Leader": {
+      "loss": 1
+    },
+    "target: Adeline, Resplendent Cathar": {
+      "loss": 1
+    },
+    "target: Marionette Apprentice": {
+      "win": 1
+    },
+    "target: Warren Soultrader": {
+      "win": 1
+    },
+    "target: Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+      "win": 2
+    },
+    "target: General Kreat, the Boltbringer": {
+      "loss": 1
+    },
+    "target: Gravecrawler": {
+      "loss": 1
+    },
+    "target: Yawgmoth, Thran Physician": {
+      "loss": 1
+    },
+    "target: Mondrak, Glory Dominus": {
+      "loss": 1
+    },
+    "target: Caesar, Legion's Emperor": {
+      "loss": 1,
+      "win": 1
+    },
+    "target: Charismatic Conqueror": {
+      "loss": 1,
+      "win": 1
+    },
+    "target: Redoubled Stormsinger": {
+      "loss": 2
+    },
+    "target: Isshin, Two Heavens as One": {
+      "loss": 2
+    },
+    "target: Hero of Bladehold": {
+      "win": 1
+    },
+    "target: Myrel, Shield of Argive": {
+      "loss": 1
+    },
+    "target: Viscera Seer": {
+      "win": 1
+    }
+  }
+}

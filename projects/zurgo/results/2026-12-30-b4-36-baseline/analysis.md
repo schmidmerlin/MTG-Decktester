@@ -37,3 +37,16 @@ Alle zehn tatsächlich entfernten Karten wurden zurückgeführt. Abgelehnte
 Cuts bleiben in der Liste. Länder-Kandidaten stehen separat. Die eingereichte
 Deckliste bleibt unverändert. Pool-Mitgliedschaft allein ist kein neuer
 Regel- oder Pilotnachweis.
+
+## Mardu Siegebreaker · Spielverhalten
+
+497 gültige Partien aus 500 Versuchen. 92 natürliche Zugriffe, 41 Partien
+mit gewirktem Mardu, 38 erfolgreiche Verknüpfungen, 80 Angriffstrigger in
+31 Partien. 69 Angriffstrigger hatten eine verknüpfte Karte.
+Sechsmal wurde Zurgo als Exilziel gewählt. Der gezielte Test zeigte dabei
+einen Fehler: Zurgo wechselte in die Kommandozone, Mardu behielt dennoch
+eine Exil-Verknüpfung. Kopien aus dieser Verknüpfung sind regelwidrig,
+wenn die Karte in die Kommandozone gelegt wurde. Der Pilot sollte die
+legale Entscheidung zum Verbleib im Exil explizit treffen oder keine
+Verknüpfung anlegen. Die Engine wurde für diese Diagnose nicht geändert.
+Die beobachtete WR ist daher mit Vorsicht zu interpretieren.
