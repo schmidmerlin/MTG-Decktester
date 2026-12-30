@@ -308,6 +308,9 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
                           'Rising of the Day', "Warleader's Call", ELSPETH) else
                          7 if name in SPELLS else 8 if self.cards[k]['kind'] == 'engine' else 5)
                 options.append((score, k, face, x))
+            observer = getattr(self, 'observe_main_choice', None)
+            if observer is not None:
+                observer(options, max(options) if options else None)
             if not options:
                 break
             _, k, face, x = max(options)
