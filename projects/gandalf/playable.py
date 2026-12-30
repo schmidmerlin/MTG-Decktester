@@ -41,6 +41,8 @@ class GandalfPilot(ActivatedAbilities, GandalfEffects, DiagnosticTable):
                       if front in self.hand and value <= limit}
         chosen = self.choose_free_spell(legal + list(adventures), limit)
         self.note("gandalf_resolve", limit=limit, chosen=chosen)
+        if hasattr(self, "record_gandalf_choice"):
+            self.record_gandalf_choice(legal + list(adventures), chosen, limit)
         if chosen in adventures:
             self.cast_adventure(adventures[chosen], free=True)
         elif chosen is not None:
@@ -327,17 +329,20 @@ class GandalfPilot(ActivatedAbilities, GandalfEffects, DiagnosticTable):
                         continue
                     self.hand.remove(k)
                     self.graveyard.append(k)
-            if "Gandalf, Goblins' Bane" in self.hand and self.wizard_count() and self.can_pay("{1}{R}"):
+            defer = getattr(self, "defer_adventure", lambda k: False)
+            if "Gandalf, Goblins' Bane" in self.hand and not defer("Gandalf, Goblins' Bane") and self.wizard_count() and self.can_pay("{1}{R}"):
                 if self.cast_adventure("Gandalf, Goblins' Bane"):
                     self.resolve_gandalf_triggers()
                     continue
-            if "Glamdring, Foe-hammer" in self.hand and len(self.hand) < 4 and self.can_pay("{3}{U}"):
+            if "Glamdring, Foe-hammer" in self.hand and not defer("Glamdring, Foe-hammer") and len(self.hand) < 4 and self.can_pay("{3}{U}"):
                 if self.cast_adventure("Glamdring, Foe-hammer"):
                     self.resolve_gandalf_triggers()
                     continue
             choices = []
             extra = self.adventure_exile + (self.flameshape_exile if self.wizard_count() else [])
             for k in self.hand + self.playable_exile + extra + ([GANDALF] if self.command else []):
+                if k in ADVENTURES and defer(k):
+                    continue
                 typ = spell_type(self.data[k])
                 if "Land" in typ.split():
                     continue
@@ -360,6 +365,8 @@ class GandalfPilot(ActivatedAbilities, GandalfEffects, DiagnosticTable):
                     continue
                 break
             _, k = max(choices)
+            if hasattr(self, "record_main_choice"):
+                self.record_main_choice(choices, k)
             typ = spell_type(self.data[k])
             ok = self.cast_from_hand(k) if {"Instant", "Sorcery"} & set(typ.split()) else self.cast_permanent(k, command=k == GANDALF)
             if not ok:
@@ -464,6 +471,7 @@ class GandalfPilot(ActivatedAbilities, GandalfEffects, DiagnosticTable):
                     self.hand.append(key)
                     self.cast_from_hand(key, free=True, origin="grave")
         self.resolve_gandalf_triggers()
+        self.window = "precombat"
         self.play_main()
         self.mana_pool.clear()
         self.sync_mana_count()
@@ -480,6 +488,7 @@ class GandalfPilot(ActivatedAbilities, GandalfEffects, DiagnosticTable):
         self.sync_mana_count()
         self.phase = "main"
         if self.winner is None:
+            self.window = "postcombat"
             self.play_main(land=False)
         self.phase = "end"
         self.end_copy_effects()

@@ -9,7 +9,7 @@ from .audit import HERE, ROOT
 from .run_b3 import deck
 
 
-def write(raw, diagnostic, dest):
+def write(raw, diagnostic, dest, pilot="baseline"):
     sys.path.insert(0, str(ROOT))
     from tools.simulation_fingerprint import model_fingerprint
     dest.mkdir(parents=True, exist_ok=True)
@@ -41,12 +41,12 @@ def write(raw, diagnostic, dest):
             out.write(json.dumps(dict(seed=g["seed"], seat=g["seat"], outcome=g["outcome"], events=events),
                                  separators=(",", ":"))+"\n")
     fp = model_fingerprint(ROOT, "gandalf", "projects/gandalf/spell_policy.py", "B3",
-                           dict(games=300, seed=920000, seats="i % 4", profiles="balanced"))
-    run = dict(games=300, seed_start=920000, seed_end=920299, seats="i % 4",
+                           dict(games=300, seed=920000, seats="i % 4", profiles="balanced", pilot=pilot))
+    run = dict(games=300, pilot=pilot, seed_start=920000, seed_end=920299, seats="i % 4",
                profiles="balanced", model_sha256=fp["model_sha256"],
                raw_sha256=hashlib.sha256(raw.read_bytes()).hexdigest(),
                card_index=names, metric_notes="Indices reference card_index. Each card counts once per game. Limits excluded from WR denominators.",
-               command="python3 -m projects.gandalf.run_b3 --games 300 --seed 920000 --out /tmp/gandalf_b3.jsonl")
+               command=f"python3 -m projects.gandalf.run_b3 --pilot {pilot} --games 300 --seed 920000 --out /tmp/gandalf_b3.jsonl")
     (dest / "run.json").write_text(json.dumps(run, indent=2, ensure_ascii=False)+"\n")
     (dest / "model_sources.json").write_text(json.dumps(fp["sources"], indent=2)+"\n")
 
@@ -56,5 +56,6 @@ if __name__ == "__main__":
     p.add_argument("raw", type=Path)
     p.add_argument("diagnostic", type=Path)
     p.add_argument("dest", type=Path)
+    p.add_argument("--pilot", choices=("baseline", "strategic"), default="baseline")
     a = p.parse_args()
-    write(a.raw, a.diagnostic, a.dest)
+    write(a.raw, a.diagnostic, a.dest, a.pilot)

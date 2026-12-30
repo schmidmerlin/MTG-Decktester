@@ -17,10 +17,10 @@ def deck():
     return read_deck(HERE / "deck.txt")
 
 
-def game(seed, seat=0):
+def game(seed, seat=0, pilot_class=GandalfPilot):
     cfg = b3.calibrated()
     profiles = schedule.pod_for_game(seed, 0, "balanced")[1:]
-    t = GandalfPilot(["pilot", *profiles], seed=seed, config=cfg)
+    t = pilot_class(["pilot", *profiles], seed=seed, config=cfg)
     t.load_deck(deck()["Maindeck"])
     order = [(j-seat) % 4 for j in range(4)]
     for rnd in range(1, cfg.limit+1):
@@ -50,8 +50,11 @@ def game(seed, seat=0):
         if t.winner is not None:
             break
     outcome = {None: "limit", -1: "draw", 0: "win"}.get(t.winner, "loss")
-    return dict(seed=seed, seat=seat, outcome=outcome, round=t.round,
-                winner=t.winner, reason=t.reason, events=t.log)
+    result = dict(seed=seed, seat=seat, outcome=outcome, round=t.round,
+                  winner=t.winner, reason=t.reason, events=t.log)
+    if hasattr(t, "decisions"):
+        result["decisions"] = t.decisions
+    return result
 
 
 def main():
@@ -59,6 +62,7 @@ def main():
     parser.add_argument("--games", type=int, default=12)
     parser.add_argument("--seed", type=int, default=910000)
     parser.add_argument("--diagnostic", action="store_true")
+    parser.add_argument("--pilot", choices=("baseline", "strategic"), default="strategic")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     if args.diagnostic:
@@ -72,11 +76,13 @@ def main():
         if not 1 <= args.games <= 300:
             parser.error("Use 1–300 games")
     args.out.parent.mkdir(parents=True, exist_ok=True)
+    from .strategy import StrategicPilot
+    pilot_class = StrategicPilot if args.pilot == "strategic" else GandalfPilot
     counts = Counter()
     with args.out.open("x") as f:
         for i in range(args.games):
             try:
-                result = game(args.seed+i, i % 4)
+                result = game(args.seed+i, i % 4, pilot_class)
             except Exception as e:
                 result = dict(seed=args.seed+i, seat=i % 4, outcome="error", error=repr(e))
                 f.write(json.dumps(result) + "\n")

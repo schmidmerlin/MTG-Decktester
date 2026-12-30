@@ -1,6 +1,12 @@
 # Gandalf, Party Guest
 
-Jeskai Wizards, B3. Die Hauptliste enthält 99 Karten plus Commander. Das Testboard enthält 44 Kandidaten. Die vier vorläufig gestrichenen Karten stehen separat in `deck.txt`. Die ursprüngliche Eingabe ist in `submitted.txt` erhalten.
+Jeskai Wizards, B3. Die Hauptliste enthält 99 Karten plus Commander. Das Testboard enthält 44 Kandidaten. Vier gestrichene Karten bleiben separat in `deck.txt` dokumentiert. `submitted.txt` bewahrt die ursprüngliche Eingabe.
+
+## Aktueller Stand
+
+Die Deckliste bleibt unverändert. Der strategische Pilot ist die Standardwahl der Kommandozeile. `--pilot baseline` reproduziert die frühere Spielweise. [Spielweisenprüfung](PILOT_REVIEW.md) beschreibt Entscheidungen, Grenzen und nächste Schritte.
+
+Der strategische B3-Lauf erreichte 67 Siege, 229 Niederlagen und 4 Zuglimits. Die WR beträgt 22,64 % unter 296 entschiedenen Partien. Der frühere Lauf bleibt separat erhalten.
 
 ## Ausführen
 
@@ -9,26 +15,23 @@ Vom Repository-Stamm aus
 ```sh
 PYTHONDONTWRITEBYTECODE=1 python3 -m projects.gandalf.preflight
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s projects/gandalf/tests -q
-PYTHONDONTWRITEBYTECODE=1 python3 -m projects.gandalf.run_b3 --diagnostic --games 12 --out /tmp/gandalf_diag.jsonl
-PYTHONDONTWRITEBYTECODE=1 python3 -m projects.gandalf.run_b3 --games 300 --seed 920000 --out /tmp/gandalf_b3.jsonl
-PYTHONDONTWRITEBYTECODE=1 python3 -m projects.gandalf.report /tmp/gandalf_b3.jsonl /tmp/gandalf_report
+PYTHONDONTWRITEBYTECODE=1 python3 -m projects.gandalf.compare_pilots --out /tmp/gandalf_pilot_review
+PYTHONDONTWRITEBYTECODE=1 python3 -m projects.gandalf.run_b3 --pilot strategic --games 300 --seed 920000 --out /tmp/gandalf_b3_new.jsonl
+PYTHONDONTWRITEBYTECODE=1 python3 -m projects.gandalf.report /tmp/gandalf_b3_new.jsonl /tmp/gandalf_report --label "Gandalf B3 Strategic"
 ```
 
-Ausgabedateien für Partien dürfen noch nicht existieren. Der reguläre Lauf führt den Preflight aus. Die Spielpfade liegen im Deckprojekt, Lab-Core und Gegnerprofile bleiben unverändert.
+Ausgabedateien für Partien dürfen noch nicht existieren. Die Spielpfade liegen im Deckprojekt, Lab-Core und Gegnerprofile bleiben unverändert.
 
 ## Nachweise
 
-- `oracle.json` enthält den Oracle-Snapshot vom 30.12.2026. `card_registry.csv` dokumentiert die eingereichten Karten und die Namenskorrektur Cadric, Soul Kindler.
-- `pilot_validation.json` verknüpft 144 ausgewählte Karten mit ausführbaren Tests. Die Tests decken Kartenpfade und ausgewählte Interaktionen ab. Ein bestandener Cast-Test belegt keine vollständige Regelabdeckung.
-- `results/b3_n300/` enthält den sortierbaren Bericht, alle Karten als CSV, die einzelnen kompakten Partieergebnisse, Diagnoseereignisse, Seeds und Quellenhashes.
-- `cohort.jsonl` speichert pro Partie die Kartenindizes für Drawn, Played und T4. Die Zuordnung steht in `run.json`.
+- `oracle.json` und `card_registry.csv` dokumentieren den Oracle-Snapshot und die Namenskorrektur Cadric, Soul Kindler.
+- `pilot_validation.json` verknüpft 144 Karten mit ausführbaren Tests. Cast-Tests belegen keine vollständige Regelabdeckung.
+- `results/b3_n300/` enthält die historische Referenz.
+- `results/b3_strategy_n300/` enthält den neuen Bericht, alle Karten als CSV, kompakte Partieergebnisse, Seeds und Quellenhashes sowie den gepaarten Vergleich.
+- `results/pilot_review/` enthält die kleinen gepaarten Diagnosen und vollständige Ereignis- und Entscheidungslogs für vier Seeds je Pilot.
 
-## Auswertung
+## Kennzahlen und Grenzen
 
-Der Lauf umfasst 300 angesetzte Partien. 52 Siege, 242 Niederlagen und 6 Partien am Zuglimit ergeben 17,69 % WR unter 294 entschiedenen Partien. Limits werden separat ausgewiesen und aus den WR-Nennern ausgeschlossen.
+Drawn zählt tatsächliches Ziehen inklusive Starthand. Tutor- und Auswahlzugriffe zählen nicht als Ziehen. Played zählt das Spielen eines Landes oder Wirken eines Zaubers, auch wenn er später neutralisiert wird. T4 zählt gezogene Karten bis Ende des vierten eigenen Zuges. Jede Karte zählt höchstens einmal pro Partie und Kennzahl. Limits werden separat ausgewiesen und aus WR-Nennern ausgeschlossen. Bedingte WR erlauben keine kausale Bewertung einzelner Karten.
 
-Drawn zählt tatsächliches Ziehen inklusive Starthand. Tutor- und Auswahlzugriffe zählen nicht als Ziehen. Played zählt das Spielen eines Landes oder Wirken eines Zaubers, auch wenn er später neutralisiert wird. T4 zählt gezogene Karten bis Ende des vierten eigenen Zuges. Jede Karte zählt höchstens einmal pro Partie und Kennzahl. Commander und Testboard haben keine Drawn-Beobachtungen. Bedingte WR erlauben keine kausale Bewertung einzelner Karten.
-
-## Grenzen
-
-Das Modell verwendet abstrahierte Gegneraktionen, Prioritätsfenster und eine heuristische Pilotentscheidung. Es ist keine vollständige Magic-Regelengine. Insbesondere komplexe Stapelinteraktionen, alternative Kosten und seltene Sonderfälle des Testboards sind nur teilweise durch deterministische Pfade abgesichert. Die Testboard-Karten wurden nicht in der N300-Kohorte gespielt. Die berichteten Werte gelten für diese Modellversion und die unveränderte B3-Referenz. Für einen Kartenvergleich sind gezielte gepaarte Tests erforderlich.
+Das Modell verwendet abstrahierte Gegneraktionen und Prioritätsfenster. Komplexe Stapelinteraktionen und seltene Testboard-Sonderfälle sind nur teilweise abgesichert. Die Testboard-Karten wurden im N300-Lauf nicht gespielt.

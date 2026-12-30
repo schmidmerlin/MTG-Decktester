@@ -41,7 +41,7 @@ def aggregate(path):
     return zones, stats, outcomes
 
 
-def write(path, dest):
+def write(path, dest, label="Gandalf B3"):
     zones, stats, outcomes = aggregate(path)
     dest.mkdir(parents=True, exist_ok=True)
     with (HERE / "roles.csv").open(newline="") as f:
@@ -127,12 +127,13 @@ def write(path, dest):
 <p>WR je Partie, in der die Karte mindestens einmal gezogen, gespielt oder bis Ende des vierten eigenen Zuges gezogen wurde. Auswahl und Tutoren zählen nicht als Ziehen. Testboard und Commander bleiben ohne Ereignisse leer. Bedingte WR sind keine kausalen Effekte. Spaltenüberschriften sortieren.</p>
 <table><thead><tr><th>Karte</th><th>Zone</th><th>Rolle</th><th>WR Drawn</th><th>WR Played</th><th>WR Drawn until end of T4</th></tr></thead><tbody>""" + body + """</tbody></table>
 <script>document.querySelectorAll('th').forEach((h,i)=>h.onclick=()=>{let b=document.querySelector('tbody'),d=h.dataset.dir==='1'?-1:1;h.dataset.dir=d;let val=r=>r.cells[i].textContent;[...b.rows].sort((a,c)=>d*(i<3?val(a).localeCompare(val(c)):((parseFloat(val(a))||0)-(parseFloat(val(c))||0)))).forEach(r=>b.appendChild(r))})</script>"""
-    (dest / "report.html").write_text(html)
+    (dest / "report.html").write_text(html.replace("Gandalf B3", escape(label)))
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("games", type=Path)
     p.add_argument("destination", type=Path)
+    p.add_argument("--label", default="Gandalf B3")
     a = p.parse_args()
-    write(a.games, a.destination)
+    write(a.games, a.destination, a.label)
