@@ -274,7 +274,8 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
             self.activate_walkers()
             self.activate_room()
             options = []
-            commander = not any(x.commander for x in self.units(0))
+            commander = (self.zones.locations.get(self.cmd) == 'command'
+                         and not any(x.commander for x in self.units(0)))
             for k in self.hand + self.exiled_playable + ([self.cmd] if commander else []):
                 name = self.cards[k]['name']
                 if not self.allow_main_cast(name):

@@ -179,7 +179,8 @@ class EventRules:
                     self._piece_owners.pop(id(x), None)
                 key = self.ids.get(x.uid)
                 if key:
-                    destination = ('command' if x.commander else 'exile' if mode == 'exile'
+                    keep_exiled = x.commander and mode == 'exile' and cause == 'Mardu Siegebreaker' and owner == 0
+                    destination = ('exile' if keep_exiled else 'command' if x.commander else 'exile' if mode == 'exile'
                                    else 'hand' if mode == 'bounce' else 'graveyard')
                     self.zones.move(key, destination)
                 self.attacking.pop(x.uid, None)

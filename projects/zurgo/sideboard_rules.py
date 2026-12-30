@@ -1096,7 +1096,8 @@ class SideboardRules(OpponentObjects):
         for k in list(self.hand):
             if self.cards[k]['name'] != 'Simian Spirit Guide':
                 continue
-            for spell in self.hand + ([self.cmd] if not any(u.commander for u in self.units(0)) else []):
+            for spell in self.hand + ([self.cmd] if self.zones.locations.get(self.cmd) == 'command'
+                                      and not any(u.commander for u in self.units(0)) else []):
                 if spell == k or self.cards[spell]['kind'] == 'land':
                     continue
                 cost = self.card_cost(self.cards[spell]['name'])
