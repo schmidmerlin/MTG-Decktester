@@ -108,18 +108,12 @@
   "testpool": [
     "Blade Historian",
     "Ophiomancer",
-    "Anointed Procession",
     "Pyroblast",
     "Red Elemental Blast",
     "Dawn's Truce",
-    "Rising of the Day",
-    "Martyr's Cause",
     "Ashnod's Altar",
     "Talisman of Conviction",
-    "Grand Crescendo",
-    "Reconnaissance",
     "Arcane Signet",
-    "Goblin Bombardment",
     "Boros Charm",
     "Clever Concealment"
   ],
@@ -184,20 +178,14 @@
     "new_candidates": [
       "Blade Historian",
       "Ophiomancer",
-      "Anointed Procession",
       "Pyroblast",
       "Red Elemental Blast",
       "Dawn's Truce"
     ],
     "previously_removed": [
-      "Rising of the Day",
-      "Martyr's Cause",
       "Ashnod's Altar",
       "Talisman of Conviction",
-      "Grand Crescendo",
-      "Reconnaissance",
       "Arcane Signet",
-      "Goblin Bombardment",
       "Boros Charm",
       "Clever Concealment"
     ]

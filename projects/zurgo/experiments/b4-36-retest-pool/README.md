@@ -1,3 +1,3 @@
-# Zurgo B4 · 36 lands — new test pool
+# Zurgo B4 · 36 lands — retest pool
 
-16 candidates: six selected cards and ten previously removed cards. The experimental maindeck is unchanged. Historical pools remain preserved. No simulations run.
+10 candidates remain. The experimental maindeck is unchanged. Historical pools and results are preserved. No simulations run for this update.
