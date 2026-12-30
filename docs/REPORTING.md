@@ -184,7 +184,7 @@ completed games. A validation pass does not certify the accuracy of the pilot.
 ## GitHub Pages deployment check
 
 After publishing a report to `main`, perform the empty-push refresh described
-in [GitHub Pages](GITHUB_PAGES.md) when needed to resolve a 404. An empty commit
+in [GitHub Pages](GITHUB_PAGES.md) to avoid the observed 404. An empty commit
 may not trigger the path-filtered workflow. If no run starts, dispatch the
 Pages workflow on `main` manually. Verify the rendered report URL before
 sharing it and report any remaining deployment failure.
