@@ -1,0 +1,1926 @@
+{
+  "outcomes": {
+    "Reference": {
+      "loss": 236,
+      "win": 63,
+      "technical_limit": 1
+    },
+    "Pyroblast": {
+      "loss": 237,
+      "win": 61,
+      "limit": 1,
+      "technical_limit": 1
+    },
+    "Red Elemental Blast": {
+      "loss": 237,
+      "win": 61,
+      "limit": 1,
+      "technical_limit": 1
+    },
+    "Blade Historian": {
+      "loss": 236,
+      "win": 62,
+      "limit": 1,
+      "technical_limit": 1
+    },
+    "Ophiomancer": {
+      "loss": 235,
+      "win": 64,
+      "technical_limit": 1
+    },
+    "Dawn's Truce": {
+      "loss": 238,
+      "win": 61,
+      "technical_limit": 1
+    },
+    "Redirect Lightning": {
+      "loss": 238,
+      "win": 60,
+      "limit": 1,
+      "technical_limit": 1
+    }
+  },
+  "comparisons": {
+    "Pyroblast": {
+      "n": 298,
+      "reference_wins": 63,
+      "wins": 61,
+      "delta_pp": -0.6711409395973155,
+      "ci95_pp": [
+        -2.2831185584372857,
+        0.9408366792426546
+      ],
+      "gains": 2,
+      "losses": 4
+    },
+    "Red Elemental Blast": {
+      "n": 298,
+      "reference_wins": 63,
+      "wins": 61,
+      "delta_pp": -0.6711409395973155,
+      "ci95_pp": [
+        -2.2831185584372857,
+        0.9408366792426546
+      ],
+      "gains": 2,
+      "losses": 4
+    },
+    "Blade Historian": {
+      "n": 298,
+      "reference_wins": 63,
+      "wins": 62,
+      "delta_pp": -0.33557046979865773,
+      "ci95_pp": [
+        -1.8082523099229044,
+        1.137111370325589
+      ],
+      "gains": 2,
+      "losses": 3
+    },
+    "Ophiomancer": {
+      "n": 299,
+      "reference_wins": 63,
+      "wins": 64,
+      "delta_pp": 0.33444816053511706,
+      "ci95_pp": [
+        -1.4023829555535086,
+        2.0712792766237427
+      ],
+      "gains": 4,
+      "losses": 3
+    },
+    "Dawn's Truce": {
+      "n": 299,
+      "reference_wins": 63,
+      "wins": 61,
+      "delta_pp": -0.6688963210702341,
+      "ci95_pp": [
+        -2.2754796884232866,
+        0.9376870462828188
+      ],
+      "gains": 2,
+      "losses": 4
+    },
+    "Redirect Lightning": {
+      "n": 298,
+      "reference_wins": 63,
+      "wins": 60,
+      "delta_pp": -1.006711409395973,
+      "ci95_pp": [
+        -2.475431757905424,
+        0.462008939113478
+      ],
+      "gains": 1,
+      "losses": 4
+    }
+  },
+  "errors": 0,
+  "metrics": {
+    "Flare of Fortitude": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 384,
+        "wins": 50
+      },
+      "played": {
+        "n": 143,
+        "wins": 26
+      },
+      "t4": {
+        "n": 245,
+        "wins": 23
+      }
+    },
+    "Savai Triome": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 469,
+        "wins": 109
+      },
+      "played": {
+        "n": 665,
+        "wins": 170
+      },
+      "t4": {
+        "n": 266,
+        "wins": 36
+      }
+    },
+    "Marsh Flats": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 343,
+        "wins": 113
+      },
+      "played": {},
+      "t4": {
+        "n": 238,
+        "wins": 63
+      }
+    },
+    "Sokenzan, Crucible of Defiance": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 477,
+        "wins": 103
+      },
+      "played": {
+        "n": 390,
+        "wins": 84
+      },
+      "t4": {
+        "n": 322,
+        "wins": 63
+      }
+    },
+    "Flawless Maneuver": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 398,
+        "wins": 139
+      },
+      "played": {
+        "n": 127,
+        "wins": 56
+      },
+      "t4": {
+        "n": 238,
+        "wins": 75
+      }
+    },
+    "Arabella, Abandoned Doll": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 400,
+        "wins": 94
+      },
+      "played": {
+        "n": 209,
+        "wins": 73
+      },
+      "t4": {
+        "n": 287,
+        "wins": 45
+      }
+    },
+    "Carrion Feeder": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 360,
+        "wins": 139
+      },
+      "played": {
+        "n": 338,
+        "wins": 126
+      },
+      "t4": {
+        "n": 234,
+        "wins": 48
+      }
+    },
+    "Gravecrawler": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 338,
+        "wins": 107
+      },
+      "played": {
+        "n": 295,
+        "wins": 96
+      },
+      "t4": {
+        "n": 133,
+        "wins": 23
+      }
+    },
+    "Warren Soultrader": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 492,
+        "wins": 154
+      },
+      "played": {
+        "n": 370,
+        "wins": 140
+      },
+      "t4": {
+        "n": 297,
+        "wins": 49
+      }
+    },
+    "Belladonna Took": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 389,
+        "wins": 75
+      },
+      "played": {
+        "n": 230,
+        "wins": 64
+      },
+      "t4": {
+        "n": 231,
+        "wins": 25
+      }
+    },
+    "Dark Ritual": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 311,
+        "wins": 130
+      },
+      "played": {
+        "n": 236,
+        "wins": 85
+      },
+      "t4": {
+        "n": 163,
+        "wins": 51
+      }
+    },
+    "Anguished Unmaking": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 410,
+        "wins": 93
+      },
+      "played": {
+        "n": 109,
+        "wins": 35
+      },
+      "t4": {
+        "n": 259,
+        "wins": 22
+      }
+    },
+    "General Kreat, the Boltbringer": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 385,
+        "wins": 136
+      },
+      "played": {
+        "n": 196,
+        "wins": 107
+      },
+      "t4": {
+        "n": 245,
+        "wins": 65
+      }
+    },
+    "City of Brass": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 396,
+        "wins": 138
+      },
+      "played": {
+        "n": 357,
+        "wins": 121
+      },
+      "t4": {
+        "n": 266,
+        "wins": 58
+      }
+    },
+    "Luxury Suite": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 418,
+        "wins": 118
+      },
+      "played": {
+        "n": 342,
+        "wins": 82
+      },
+      "t4": {
+        "n": 287,
+        "wins": 62
+      }
+    },
+    "Pitiless Plunderer": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 387,
+        "wins": 97
+      },
+      "played": {
+        "n": 165,
+        "wins": 53
+      },
+      "t4": {
+        "n": 238,
+        "wins": 27
+      }
+    },
+    "Minas Tirith": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 430,
+        "wins": 178
+      },
+      "played": {
+        "n": 344,
+        "wins": 150
+      },
+      "t4": {
+        "n": 266,
+        "wins": 101
+      }
+    },
+    "Deflecting Swat": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 385,
+        "wins": 111
+      },
+      "played": {
+        "n": 140,
+        "wins": 33
+      },
+      "t4": {
+        "n": 209,
+        "wins": 44
+      }
+    },
+    "Shadowy Backstreet": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 410,
+        "wins": 125
+      },
+      "played": {
+        "n": 382,
+        "wins": 110
+      },
+      "t4": {
+        "n": 278,
+        "wins": 60
+      }
+    },
+    "Vault of Champions": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 329,
+        "wins": 75
+      },
+      "played": {
+        "n": 273,
+        "wins": 60
+      },
+      "t4": {
+        "n": 203,
+        "wins": 32
+      }
+    },
+    "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 286,
+        "wins": 76
+      },
+      "played": {
+        "n": 181,
+        "wins": 57
+      },
+      "t4": {
+        "n": 182,
+        "wins": 28
+      }
+    },
+    "Arena of Glory": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 455,
+        "wins": 148
+      },
+      "played": {
+        "n": 333,
+        "wins": 105
+      },
+      "t4": {
+        "n": 252,
+        "wins": 69
+      }
+    },
+    "Blood Artist": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 355,
+        "wins": 121
+      },
+      "played": {
+        "n": 244,
+        "wins": 88
+      },
+      "t4": {
+        "n": 196,
+        "wins": 43
+      }
+    },
+    "Endless Foot Assault": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 364,
+        "wins": 141
+      },
+      "played": {
+        "n": 321,
+        "wins": 133
+      },
+      "t4": {
+        "n": 259,
+        "wins": 89
+      }
+    },
+    "Professional Face-Breaker": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 332,
+        "wins": 130
+      },
+      "played": {
+        "n": 211,
+        "wins": 115
+      },
+      "t4": {
+        "n": 211,
+        "wins": 77
+      }
+    },
+    "Teferi's Protection": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 364,
+        "wins": 143
+      },
+      "played": {
+        "n": 60,
+        "wins": 31
+      },
+      "t4": {
+        "n": 224,
+        "wins": 81
+      }
+    },
+    "Purphoros, God of the Forge": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 355,
+        "wins": 126
+      },
+      "played": {
+        "n": 220,
+        "wins": 104
+      },
+      "t4": {
+        "n": 224,
+        "wins": 53
+      }
+    },
+    "Elspeth, Storm Slayer": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 337,
+        "wins": 113
+      },
+      "played": {
+        "n": 199,
+        "wins": 97
+      },
+      "t4": {
+        "n": 168,
+        "wins": 48
+      }
+    },
+    "Mondrak, Glory Dominus": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 418,
+        "wins": 90
+      },
+      "played": {
+        "n": 284,
+        "wins": 81
+      },
+      "t4": {
+        "n": 252,
+        "wins": 29
+      }
+    },
+    "Voice of Victory": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 454,
+        "wins": 143
+      },
+      "played": {
+        "n": 393,
+        "wins": 132
+      },
+      "t4": {
+        "n": 246,
+        "wins": 58
+      }
+    },
+    "Dire Tactics": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 296,
+        "wins": 78
+      },
+      "played": {
+        "n": 96,
+        "wins": 22
+      },
+      "t4": {
+        "n": 203,
+        "wins": 35
+      }
+    },
+    "Path to Exile": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 379,
+        "wins": 106
+      },
+      "played": {
+        "n": 252,
+        "wins": 91
+      },
+      "t4": {
+        "n": 273,
+        "wins": 77
+      }
+    },
+    "Phyrexian Altar": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 266,
+        "wins": 76
+      },
+      "played": {
+        "n": 231,
+        "wins": 69
+      },
+      "t4": {
+        "n": 161,
+        "wins": 38
+      }
+    },
+    "Delney, Streetwise Lookout": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 352,
+        "wins": 96
+      },
+      "played": {
+        "n": 203,
+        "wins": 59
+      },
+      "t4": {
+        "n": 203,
+        "wins": 43
+      }
+    },
+    "Swords to Plowshares": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 347,
+        "wins": 97
+      },
+      "played": {
+        "n": 256,
+        "wins": 77
+      },
+      "t4": {
+        "n": 252,
+        "wins": 44
+      }
+    },
+    "Hammers of Moradin": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 348,
+        "wins": 113
+      },
+      "played": {
+        "n": 210,
+        "wins": 86
+      },
+      "t4": {
+        "n": 253,
+        "wins": 65
+      }
+    },
+    "Karlach, Fury of Avernus": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 343,
+        "wins": 90
+      },
+      "played": {
+        "n": 93,
+        "wins": 37
+      },
+      "t4": {
+        "n": 217,
+        "wins": 14
+      }
+    },
+    "Swamp": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 1026,
+        "wins": 274
+      },
+      "played": {
+        "n": 901,
+        "wins": 227
+      },
+      "t4": {
+        "n": 732,
+        "wins": 128
+      }
+    },
+    "Hero of Bladehold": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 408,
+        "wins": 127
+      },
+      "played": {
+        "n": 152,
+        "wins": 64
+      },
+      "t4": {
+        "n": 258,
+        "wins": 54
+      }
+    },
+    "Windcrag Siege": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 318,
+        "wins": 87
+      },
+      "played": {
+        "n": 243,
+        "wins": 71
+      },
+      "t4": {
+        "n": 196,
+        "wins": 47
+      }
+    },
+    "Charismatic Conqueror": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 357,
+        "wins": 101
+      },
+      "played": {
+        "n": 239,
+        "wins": 84
+      },
+      "t4": {
+        "n": 231,
+        "wins": 56
+      }
+    },
+    "Dollmaker's Shop // Porcelain Gallery": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 434,
+        "wins": 134
+      },
+      "played": {
+        "n": 357,
+        "wins": 105
+      },
+      "t4": {
+        "n": 308,
+        "wins": 77
+      }
+    },
+    "Reflecting Pool": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 395,
+        "wins": 115
+      },
+      "played": {
+        "n": 264,
+        "wins": 67
+      },
+      "t4": {
+        "n": 217,
+        "wins": 47
+      }
+    },
+    "Blazemire Verge": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 499,
+        "wins": 134
+      },
+      "played": {
+        "n": 398,
+        "wins": 97
+      },
+      "t4": {
+        "n": 273,
+        "wins": 77
+      }
+    },
+    "Despark": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 424,
+        "wins": 126
+      },
+      "played": {},
+      "t4": {
+        "n": 273,
+        "wins": 71
+      }
+    },
+    "Blood Crypt": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 368,
+        "wins": 93
+      },
+      "played": {
+        "n": 806,
+        "wins": 223
+      },
+      "t4": {
+        "n": 286,
+        "wins": 54
+      }
+    },
+    "Ocelot Pride": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 381,
+        "wins": 75
+      },
+      "played": {
+        "n": 337,
+        "wins": 73
+      },
+      "t4": {
+        "n": 238,
+        "wins": 15
+      }
+    },
+    "Untimely Malfunction": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 387,
+        "wins": 123
+      },
+      "played": {
+        "n": 138,
+        "wins": 80
+      },
+      "t4": {
+        "n": 245,
+        "wins": 50
+      }
+    },
+    "Malakir Rebirth // Malakir Mire": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 391,
+        "wins": 111
+      },
+      "played": {
+        "n": 257,
+        "wins": 48
+      },
+      "t4": {
+        "n": 279,
+        "wins": 50
+      }
+    },
+    "Sol Ring": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 424,
+        "wins": 168
+      },
+      "played": {
+        "n": 403,
+        "wins": 163
+      },
+      "t4": {
+        "n": 227,
+        "wins": 84
+      }
+    },
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 353,
+        "wins": 113
+      },
+      "played": {
+        "n": 218,
+        "wins": 91
+      },
+      "t4": {
+        "n": 224,
+        "wins": 53
+      }
+    },
+    "Mountain": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 696,
+        "wins": 212
+      },
+      "played": {
+        "n": 519,
+        "wins": 144
+      },
+      "t4": {
+        "n": 434,
+        "wins": 89
+      }
+    },
+    "Bleachbone Verge": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 435,
+        "wins": 148
+      },
+      "played": {
+        "n": 362,
+        "wins": 111
+      },
+      "t4": {
+        "n": 315,
+        "wins": 84
+      }
+    },
+    "Firebender Ascension": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 430,
+        "wins": 135
+      },
+      "played": {
+        "n": 388,
+        "wins": 119
+      },
+      "t4": {
+        "n": 238,
+        "wins": 31
+      }
+    },
+    "Mana Confluence": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 306,
+        "wins": 95
+      },
+      "played": {
+        "n": 270,
+        "wins": 73
+      },
+      "t4": {
+        "n": 213,
+        "wins": 49
+      }
+    },
+    "Viscera Seer": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 336,
+        "wins": 99
+      },
+      "played": {
+        "n": 310,
+        "wins": 99
+      },
+      "t4": {
+        "n": 182,
+        "wins": 28
+      }
+    },
+    "Battle Angels of Tyr": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 349,
+        "wins": 47
+      },
+      "played": {
+        "n": 51,
+        "wins": 30
+      },
+      "t4": {
+        "n": 245,
+        "wins": 15
+      }
+    },
+    "Aurelia, the Warleader": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 399,
+        "wins": 162
+      },
+      "played": {
+        "n": 69,
+        "wins": 46
+      },
+      "t4": {
+        "n": 231,
+        "wins": 77
+      }
+    },
+    "Eiganjo, Seat of the Empire": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 482,
+        "wins": 178
+      },
+      "played": {
+        "n": 380,
+        "wins": 134
+      },
+      "t4": {
+        "n": 322,
+        "wins": 105
+      }
+    },
+    "Godless Shrine": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 274,
+        "wins": 91
+      },
+      "played": {
+        "n": 418,
+        "wins": 119
+      },
+      "t4": {
+        "n": 195,
+        "wins": 35
+      }
+    },
+    "Ainok Strike Leader": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 342,
+        "wins": 86
+      },
+      "played": {
+        "n": 225,
+        "wins": 63
+      },
+      "t4": {
+        "n": 236,
+        "wins": 22
+      }
+    },
+    "Mardu Siegebreaker": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 393,
+        "wins": 100
+      },
+      "played": {
+        "n": 142,
+        "wins": 76
+      },
+      "t4": {
+        "n": 224,
+        "wins": 17
+      }
+    },
+    "Elas il-Kor, Sadistic Pilgrim": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 343,
+        "wins": 102
+      },
+      "played": {
+        "n": 211,
+        "wins": 72
+      },
+      "t4": {
+        "n": 238,
+        "wins": 63
+      }
+    },
+    "Battlefield Forge": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 426,
+        "wins": 97
+      },
+      "played": {
+        "n": 368,
+        "wins": 80
+      },
+      "t4": {
+        "n": 329,
+        "wins": 54
+      }
+    },
+    "Esper Sentinel": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 325,
+        "wins": 128
+      },
+      "played": {
+        "n": 276,
+        "wins": 108
+      },
+      "t4": {
+        "n": 205,
+        "wins": 53
+      }
+    },
+    "Mayhem Devil": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 439,
+        "wins": 156
+      },
+      "played": {
+        "n": 300,
+        "wins": 103
+      },
+      "t4": {
+        "n": 231,
+        "wins": 69
+      }
+    },
+    "Yawgmoth, Thran Physician": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 414,
+        "wins": 126
+      },
+      "played": {
+        "n": 266,
+        "wins": 90
+      },
+      "t4": {
+        "n": 241,
+        "wins": 53
+      }
+    },
+    "Ragavan, Nimble Pilferer": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 405,
+        "wins": 112
+      },
+      "played": {
+        "n": 348,
+        "wins": 111
+      },
+      "t4": {
+        "n": 279,
+        "wins": 56
+      }
+    },
+    "Lightning Greaves": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 409,
+        "wins": 112
+      },
+      "played": {
+        "n": 385,
+        "wins": 110
+      },
+      "t4": {
+        "n": 259,
+        "wins": 48
+      }
+    },
+    "Spectator Seating": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 466,
+        "wins": 134
+      },
+      "played": {
+        "n": 423,
+        "wins": 119
+      },
+      "t4": {
+        "n": 309,
+        "wins": 77
+      }
+    },
+    "Plains": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 685,
+        "wins": 193
+      },
+      "played": {
+        "n": 618,
+        "wins": 159
+      },
+      "t4": {
+        "n": 516,
+        "wins": 108
+      }
+    },
+    "Talisman of Hierarchy": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 315,
+        "wins": 56
+      },
+      "played": {
+        "n": 295,
+        "wins": 44
+      },
+      "t4": {
+        "n": 168,
+        "wins": 14
+      }
+    },
+    "Venerated Stormsinger": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 331,
+        "wins": 84
+      },
+      "played": {
+        "n": 189,
+        "wins": 48
+      },
+      "t4": {
+        "n": 224,
+        "wins": 29
+      }
+    },
+    "Anim Pakal, Thousandth Moon": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 398,
+        "wins": 102
+      },
+      "played": {
+        "n": 142,
+        "wins": 69
+      },
+      "t4": {
+        "n": 308,
+        "wins": 70
+      }
+    },
+    "Fell the Profane // Fell Mire": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 257,
+        "wins": 53
+      },
+      "played": {
+        "n": 217,
+        "wins": 46
+      },
+      "t4": {
+        "n": 161,
+        "wins": 11
+      }
+    },
+    "Caves of Koilos": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 408,
+        "wins": 115
+      },
+      "played": {
+        "n": 360,
+        "wins": 81
+      },
+      "t4": {
+        "n": 269,
+        "wins": 60
+      }
+    },
+    "Bloodstained Mire": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 367,
+        "wins": 89
+      },
+      "played": {},
+      "t4": {
+        "n": 238,
+        "wins": 44
+      }
+    },
+    "Sacred Foundry": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 379,
+        "wins": 82
+      },
+      "played": {
+        "n": 376,
+        "wins": 49
+      },
+      "t4": {
+        "n": 224,
+        "wins": 28
+      }
+    },
+    "Grim Hireling": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 454,
+        "wins": 117
+      },
+      "played": {
+        "n": 184,
+        "wins": 86
+      },
+      "t4": {
+        "n": 262,
+        "wins": 45
+      }
+    },
+    "Adeline, Resplendent Cathar": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 374,
+        "wins": 110
+      },
+      "played": {
+        "n": 109,
+        "wins": 70
+      },
+      "t4": {
+        "n": 241,
+        "wins": 35
+      }
+    },
+    "Isshin, Two Heavens as One": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 365,
+        "wins": 139
+      },
+      "played": {
+        "n": 324,
+        "wins": 135
+      },
+      "t4": {
+        "n": 294,
+        "wins": 84
+      }
+    },
+    "Arid Mesa": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 415,
+        "wins": 164
+      },
+      "played": {},
+      "t4": {
+        "n": 251,
+        "wins": 82
+      }
+    },
+    "Warleader's Call": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 392,
+        "wins": 89
+      },
+      "played": {
+        "n": 363,
+        "wins": 88
+      },
+      "t4": {
+        "n": 252,
+        "wins": 31
+      }
+    },
+    "Shizo, Death's Storehouse": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 501,
+        "wins": 160
+      },
+      "played": {
+        "n": 434,
+        "wins": 151
+      },
+      "t4": {
+        "n": 306,
+        "wins": 93
+      }
+    },
+    "Caesar, Legion's Emperor": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 413,
+        "wins": 108
+      },
+      "played": {
+        "n": 110,
+        "wins": 57
+      },
+      "t4": {
+        "n": 269,
+        "wins": 67
+      }
+    },
+    "Sunbillow Verge": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 431,
+        "wins": 139
+      },
+      "played": {
+        "n": 384,
+        "wins": 118
+      },
+      "t4": {
+        "n": 314,
+        "wins": 84
+      }
+    },
+    "Myrel, Shield of Argive": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 370,
+        "wins": 135
+      },
+      "played": {
+        "n": 194,
+        "wins": 100
+      },
+      "t4": {
+        "n": 210,
+        "wins": 49
+      }
+    },
+    "Command Tower": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 371,
+        "wins": 117
+      },
+      "played": {
+        "n": 329,
+        "wins": 89
+      },
+      "t4": {
+        "n": 217,
+        "wins": 66
+      }
+    },
+    "Stadium Headliner": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 368,
+        "wins": 95
+      },
+      "played": {
+        "n": 305,
+        "wins": 70
+      },
+      "t4": {
+        "n": 196,
+        "wins": 18
+      }
+    },
+    "Phyrexian Tower": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 347,
+        "wins": 88
+      },
+      "played": {
+        "n": 238,
+        "wins": 73
+      },
+      "t4": {
+        "n": 230,
+        "wins": 49
+      }
+    },
+    "Skullclamp": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 398,
+        "wins": 110
+      },
+      "played": {
+        "n": 379,
+        "wins": 91
+      },
+      "t4": {
+        "n": 259,
+        "wins": 40
+      }
+    },
+    "Exotic Orchard": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 389,
+        "wins": 112
+      },
+      "played": {
+        "n": 247,
+        "wins": 59
+      },
+      "t4": {
+        "n": 233,
+        "wins": 45
+      }
+    },
+    "Redoubled Stormsinger": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 431,
+        "wins": 104
+      },
+      "played": {
+        "n": 308,
+        "wins": 90
+      },
+      "t4": {
+        "n": 269,
+        "wins": 63
+      }
+    },
+    "Marionette Apprentice": {
+      "overall": {
+        "n": 2089,
+        "wins": 432
+      },
+      "drawn": {
+        "n": 376,
+        "wins": 137
+      },
+      "played": {
+        "n": 319,
+        "wins": 123
+      },
+      "t4": {
+        "n": 206,
+        "wins": 51
+      }
+    },
+    "Dolmen Gate": {
+      "overall": {
+        "n": 299,
+        "wins": 63
+      },
+      "drawn": {
+        "n": 52,
+        "wins": 17
+      },
+      "played": {
+        "n": 44,
+        "wins": 13
+      },
+      "t4": {
+        "n": 30,
+        "wins": 7
+      }
+    },
+    "Pyroblast": {
+      "overall": {
+        "n": 298,
+        "wins": 61
+      },
+      "drawn": {
+        "n": 51,
+        "wins": 15
+      },
+      "played": {
+        "n": 1,
+        "wins": 0
+      },
+      "t4": {
+        "n": 30,
+        "wins": 6
+      }
+    },
+    "Red Elemental Blast": {
+      "overall": {
+        "n": 298,
+        "wins": 61
+      },
+      "drawn": {
+        "n": 51,
+        "wins": 15
+      },
+      "played": {
+        "n": 1,
+        "wins": 0
+      },
+      "t4": {
+        "n": 30,
+        "wins": 6
+      }
+    },
+    "Blade Historian": {
+      "overall": {
+        "n": 298,
+        "wins": 62
+      },
+      "drawn": {
+        "n": 50,
+        "wins": 16
+      },
+      "played": {
+        "n": 13,
+        "wins": 5
+      },
+      "t4": {
+        "n": 29,
+        "wins": 7
+      }
+    },
+    "Ophiomancer": {
+      "overall": {
+        "n": 299,
+        "wins": 64
+      },
+      "drawn": {
+        "n": 52,
+        "wins": 18
+      },
+      "played": {
+        "n": 30,
+        "wins": 12
+      },
+      "t4": {
+        "n": 30,
+        "wins": 8
+      }
+    },
+    "Dawn's Truce": {
+      "overall": {
+        "n": 299,
+        "wins": 61
+      },
+      "drawn": {
+        "n": 52,
+        "wins": 15
+      },
+      "played": {
+        "n": 15,
+        "wins": 4
+      },
+      "t4": {
+        "n": 30,
+        "wins": 5
+      }
+    },
+    "Redirect Lightning": {
+      "overall": {
+        "n": 298,
+        "wins": 60
+      },
+      "drawn": {
+        "n": 51,
+        "wins": 14
+      },
+      "played": {
+        "n": 6,
+        "wins": 1
+      },
+      "t4": {
+        "n": 30,
+        "wins": 5
+      }
+    }
+  }
+}
