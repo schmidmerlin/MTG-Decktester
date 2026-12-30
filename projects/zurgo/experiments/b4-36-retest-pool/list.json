@@ -34,7 +34,7 @@
     "Despark",
     "Dire Tactics",
     "Dollmaker's Shop // Porcelain Gallery",
-    "Dolmen Gate",
+    "Arcane Signet",
     "Eiganjo, Seat of the Empire",
     "Elas il-Kor, Sadistic Pilgrim",
     "Elspeth, Storm Slayer",
@@ -113,9 +113,9 @@
     "Dawn's Truce",
     "Ashnod's Altar",
     "Talisman of Conviction",
-    "Arcane Signet",
     "Boros Charm",
-    "Clever Concealment"
+    "Clever Concealment",
+    "Dolmen Gate"
   ],
   "land_candidates": [
     "Starting Town",
@@ -171,9 +171,13 @@
     [
       "Flare of Fortitude",
       "Clever Concealment"
+    ],
+    [
+      "Arcane Signet",
+      "Dolmen Gate"
     ]
   ],
-  "deck_sha256": "24f045726cadca3dcf5e2bb1a00f3841af68d7f5ea4300aa4c9fd892aca1a733",
+  "deck_sha256": "c8ccfb47798fa35782db85a2795e9b24e444b13dcd8c07466fedb65910b3084a",
   "testpool_sources": {
     "new_candidates": [
       "Blade Historian",
@@ -187,7 +191,8 @@
       "Talisman of Conviction",
       "Arcane Signet",
       "Boros Charm",
-      "Clever Concealment"
+      "Clever Concealment",
+      "Dolmen Gate"
     ]
   }
 }
