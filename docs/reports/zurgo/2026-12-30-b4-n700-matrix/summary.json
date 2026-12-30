@@ -1,0 +1,13 @@
+{
+  "report_title": "Zurgo · B4 · N700 Einzel-Swaps",
+  "description": "Neun unabhängige 1:1-Swaps mit jeweils 700 gültigen Paaren. Kartenwerte aus allen ausgewählten Varianten und einmalig gezählter Referenz.",
+  "technical_limits": 22,
+  "outcomes": {
+    "B4 loss": 5457,
+    "B4 win": 1771,
+    "B4 technical_limit": 9,
+    "B4 limit": 13
+  },
+  "completed": 7001,
+  "wins": 1726
+}
