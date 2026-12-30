@@ -173,7 +173,8 @@ class SpellRules:
             return False
         if key != self.cmd and key not in self.hand and key not in self.exiled_playable:
             return False
-        if key == self.cmd and any(u.commander for u in self.units(0)):
+        if key == self.cmd and (self.zones.locations.get(key) != 'command'
+                                or any(u.commander for u in self.units(0))):
             return False
         if name in REMOVAL or name == MALAKIR:
             target = target or self.choose_spell_target(name)
@@ -298,10 +299,22 @@ class SpellRules:
         if i != 0:
             return
         key = next((k for k in self.hand if self.cards[k]['name'] == 'Untimely Malfunction'), None)
-        blockers = [x for x in self.units() if self.owner(x) != 0 and not x.tapped]
-        if key and blockers and attacks:
-            targets = sorted(blockers, key=self.value, reverse=True)[:2]
-            self.cast_action(key, mode='unblock', targets=targets)
+        if not key or not attacks:
+            return
+        # Only creatures controlled by the attacked players can block.
+        attackers = [(a, j) for a, j in attacks if self.owner(a) == 0]
+        options = []
+        for b in self.units():
+            if b.tapped or not self.legal(b, 'exile', 0):
+                continue
+            matched = [a for a, j in attackers if self.owner(b) == j and self.can_block(a, b)]
+            if matched:
+                score = max(a.power + (5 if a.commander else 0) for a in matched)
+                options.append((score, b))
+        options.sort(key=lambda pair: (pair[0], self.value(pair[1])), reverse=True)
+        if options:
+            self.cast_action(key, mode='unblock', targets=[b for _, b in options[:2]])
+
 
     def after_blocks(self, i, attacks, blocks):
         parent = getattr(super(), 'after_blocks', None)
@@ -367,15 +380,16 @@ class SpellRules:
                 if i != 0 and self.owner(x) == 0:
                     redirect = next((k for k in self.hand if self.cards[k]['name'] in
                                      ('Deflecting Swat', 'Untimely Malfunction')), None)
-                    if redirect and self.value(x) >= 5:
+                    if redirect and (self.value(x) >= 5 or x.commander):
                         scope = self.removal_spec(i)[0]
                         if scope == 'unavailable':
                             scope = 'creature' if x.kind == 'unit' else 'any'
                         alternatives = [u for u in self.pieces() if self.owner(u) in self.live() and self.owner(u) != 0
                                         and (scope == 'any' or scope in u.card_types)
                                         and self.legal(u, mode, i)]
-                        if alternatives and self.cast_action(redirect, mode='redirect'):
+                        if alternatives:
                             new = self.choose_target(0, alternatives)
+                        if alternatives and self.cast_action(redirect, mode='redirect'):
                             frame['target'] = new
                             self.note('redirect', old=x.uid, new=new.uid)
                             super().targeted(i, new, mode)
