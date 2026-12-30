@@ -1,0 +1,12 @@
+{
+  "report_title": "Zurgo · B4 · Kombination N1000",
+  "description": "Blade Historian für Mayhem Devil und Talisman of Conviction für Yawgmoth. Kartenwerte aus beiden gepaarten Decks, jeweils nur bei Anwesenheit im Startdeck.",
+  "technical_limits": 11,
+  "outcomes": {
+    "B4 loss": 1513,
+    "B4 win": 526,
+    "B4 technical_limit": 5,
+    "B4 limit": 6
+  },
+  "completed": 2000
+}

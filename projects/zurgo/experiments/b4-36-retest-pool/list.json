@@ -59,7 +59,7 @@
     "Mardu Siegebreaker",
     "Marsh Flats",
     "Gravecrawler",
-    "Mayhem Devil",
+    "Blade Historian",
     "Minas Tirith",
     "Mondrak, Glory Dominus",
     "Mountain",
@@ -103,19 +103,19 @@
     "Warleader's Call",
     "Warren Soultrader",
     "Windcrag Siege",
-    "Yawgmoth, Thran Physician"
+    "Talisman of Conviction"
   ],
   "testpool": [
-    "Blade Historian",
     "Ophiomancer",
     "Pyroblast",
     "Red Elemental Blast",
     "Dawn's Truce",
     "Ashnod's Altar",
-    "Talisman of Conviction",
     "Boros Charm",
     "Clever Concealment",
-    "Dolmen Gate"
+    "Dolmen Gate",
+    "Mayhem Devil",
+    "Yawgmoth, Thran Physician"
   ],
   "land_candidates": [
     "Starting Town",
@@ -175,9 +175,17 @@
     [
       "Arcane Signet",
       "Dolmen Gate"
+    ],
+    [
+      "Blade Historian",
+      "Mayhem Devil"
+    ],
+    [
+      "Talisman of Conviction",
+      "Yawgmoth, Thran Physician"
     ]
   ],
-  "deck_sha256": "c8ccfb47798fa35782db85a2795e9b24e444b13dcd8c07466fedb65910b3084a",
+  "deck_sha256": "d1bcdb4fe833bce6959e8e029d1b6f657eff952619f76dff11d5cbfaf2e7e2ed",
   "testpool_sources": {
     "new_candidates": [
       "Blade Historian",
@@ -188,11 +196,12 @@
     ],
     "previously_removed": [
       "Ashnod's Altar",
-      "Talisman of Conviction",
       "Arcane Signet",
       "Boros Charm",
       "Clever Concealment",
-      "Dolmen Gate"
+      "Dolmen Gate",
+      "Mayhem Devil",
+      "Yawgmoth, Thran Physician"
     ]
   }
 }

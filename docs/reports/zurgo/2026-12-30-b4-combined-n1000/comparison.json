@@ -1,0 +1,13 @@
+{
+  "n": 1000,
+  "reference_wins": 255,
+  "combined_wins": 261,
+  "reference_wr": 25.5,
+  "combined_wr": 26.1,
+  "delta_pp": 0.6,
+  "lo_pp": -0.47342874624880116,
+  "hi_pp": 1.6734287462488013,
+  "p": 0.361594608053565,
+  "combined_only": 18,
+  "reference_only": 12
+}
