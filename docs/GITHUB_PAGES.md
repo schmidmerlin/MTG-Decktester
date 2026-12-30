@@ -38,8 +38,8 @@ and deployment permissions. Its deployment is restricted to `main`.
    workflow. A feature-branch commit alone does not publish a Pages site.
    After merging to `main`, or if needed, use **Actions → Publish reports to
    GitHub Pages → Run workflow** with `main` selected.
-4. After pushing the report to `main`, make a small empty push to retrigger
-   publication if the Pages site would otherwise return 404. From a clean
+4. After pushing the report to `main`, make a small empty push as the
+   project’s Pages refresh step to avoid the observed 404. From a clean
    working tree on `main`, run `git commit --allow-empty -m "Refresh GitHub Pages"`
    followed by `git push origin main`. The workflow has path filters, so an
    empty commit alone may not start it. If no new run appears, manually run
