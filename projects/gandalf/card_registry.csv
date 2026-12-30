@@ -1,0 +1,149 @@
+zone,submitted,canonical,oracle_name,oracle_id,type_line,mana_value,identity,commander_legal,within_identity,shared_registry_entry,gandalf_game_path
+Maindeck,"Adeliz, the Cinder Wind","Adeliz, the Cinder Wind","Adeliz, the Cinder Wind",850eb3c3-029b-49b0-91a9-6daeb1b3a9e8,Legendary Creature — Human Wizard,3.0,RU,True,True,False,unverified
+Maindeck,"Alania, Divergent Storm","Alania, Divergent Storm","Alania, Divergent Storm",63d50d5e-56de-44c4-b906-b2a21a56e3f3,Legendary Creature — Otter Wizard,5.0,RU,True,True,False,unverified
+Maindeck,Aminatou's Augury,Aminatou's Augury,Aminatou's Augury,c9160997-0305-47f5-9a2f-77588d167da0,Sorcery,8.0,U,True,True,False,unverified
+Maindeck,An Offer You Can't Refuse,An Offer You Can't Refuse,An Offer You Can't Refuse,234a734b-ba28-4f1b-9d01-3c3e7d516590,Instant,1.0,U,True,True,True,unverified
+Maindeck,Arcane Denial,Arcane Denial,Arcane Denial,ab1cc360-b9de-48d9-9983-4dfe4a7d2a37,Instant,2.0,U,True,True,False,unverified
+Maindeck,Arcane Signet,Arcane Signet,Arcane Signet,0bc7f093-bef0-4f1a-852c-4b75ebf54838,Artifact,2.0,,True,True,True,unverified
+Maindeck,Archmage Emeritus,Archmage Emeritus,Archmage Emeritus,8305d576-21d8-4ce7-8eda-a7cd9793aca5,Creature — Human Wizard,4.0,U,True,True,False,unverified
+Maindeck,Archmage of Runes,Archmage of Runes,Archmage of Runes,28045b32-4c1a-40e5-a15d-524d0f8fe6ec,Creature — Giant Wizard,5.0,U,True,True,False,unverified
+Maindeck,Arid Mesa,Arid Mesa,Arid Mesa,c5acf2a5-40f4-433d-a74d-1cb56c521464,Land,0.0,,True,True,False,unverified
+Maindeck,"Ashling, Rekindled","Ashling, Rekindled","Ashling, Rekindled // Ashling, Rimebound",31fc5d8b-94bc-4688-8a84-f15800e717a8,Legendary Creature — Elemental Sorcerer // Legendary Creature — Elemental Wizard,2.0,RU,True,True,False,unverified
+Maindeck,"Azami, Lady of Scrolls","Azami, Lady of Scrolls","Azami, Lady of Scrolls",0f8b97fe-3e5e-47c2-9a9d-7f77482aa159,Legendary Creature — Human Wizard,5.0,U,True,True,False,unverified
+Maindeck,"Balmor, Battlemage Captain","Balmor, Battlemage Captain","Balmor, Battlemage Captain",7da19fc5-cb85-4ec7-beea-95210378bbfe,Legendary Creature — Bird Wizard,2.0,RU,True,True,False,unverified
+Maindeck,Big Score,Big Score,Big Score,a5cbd257-c836-493e-bb1a-76242619dea2,Instant,4.0,R,True,True,False,unverified
+Maindeck,Blasphemous Act,Blasphemous Act,Blasphemous Act,7a2484a9-04fd-41a0-8224-610c1c07ed10,Sorcery,9.0,R,True,True,False,unverified
+Maindeck,Call Forth the Tempest,Call Forth the Tempest,Call Forth the Tempest,0623c51a-e829-413f-a3a0-817c0902821e,Sorcery,8.0,R,True,True,False,unverified
+Maindeck,Cavern of Souls,Cavern of Souls,Cavern of Souls,89ca686a-7c72-4d8f-9290-e89635624a83,Land,0.0,,True,True,False,unverified
+Maindeck,City of Brass,City of Brass,City of Brass,f25351e3-539b-4bbc-b92d-6480acf4d722,Land,0.0,,True,True,False,unverified
+Maindeck,Command Tower,Command Tower,Command Tower,0895c9b7-ae7d-4bb3-af17-3b75deb50a25,Land,0.0,,True,True,False,unverified
+Maindeck,Deflecting Swat,Deflecting Swat,Deflecting Swat,ae120613-97d6-4393-b39d-c3e6c076f5d6,Instant,3.0,R,True,True,False,unverified
+Maindeck,Deserted Beach,Deserted Beach,Deserted Beach,f0ec8681-da50-466b-8cdd-1dc710deccd9,Land,0.0,UW,True,True,False,unverified
+Maindeck,Distant Melody,Distant Melody,Distant Melody,ac6c5852-71c7-4f19-8c87-ccb345052862,Sorcery,4.0,U,True,True,False,unverified
+Maindeck,Double Vision,Double Vision,Double Vision,6629a48b-be9a-4636-8add-69d096a1ca7e,Enchantment,5.0,R,True,True,False,unverified
+Maindeck,"Eiganjo, Seat of the Empire","Eiganjo, Seat of the Empire","Eiganjo, Seat of the Empire",7edb3d15-4f70-4ebe-8c5e-caf6a225076d,Legendary Land,0.0,W,True,True,False,unverified
+Maindeck,Exotic Orchard,Exotic Orchard,Exotic Orchard,27b047e3-0d41-45e2-98e9-9391d7923a1e,Land,0.0,,True,True,False,unverified
+Maindeck,Expropriate,Expropriate,Expropriate,a69265b2-0e37-4d86-866e-e4a923233b4d,Sorcery,9.0,U,True,True,False,unverified
+Maindeck,Fellwar Stone,Fellwar Stone,Fellwar Stone,95560508-7ac9-4be9-8a3f-3c7d5b52807b,Artifact,2.0,,True,True,False,unverified
+Maindeck,Flame of Anor,Flame of Anor,Flame of Anor,ecd49d85-9c8c-4cc9-9a83-072ecd433677,Instant,3.0,RU,True,True,False,unverified
+Maindeck,Flooded Strand,Flooded Strand,Flooded Strand,f3c7af78-a77d-4134-82a2-a5ce84285a84,Land,0.0,,True,True,False,unverified
+Maindeck,Frantic Search,Frantic Search,Frantic Search,16e015b2-f8a3-4b1a-80be-58a8f5fb5e8c,Instant,3.0,U,True,True,False,unverified
+Maindeck,"Gale, Waterdeep Prodigy","Gale, Waterdeep Prodigy","Gale, Waterdeep Prodigy",cca15007-2faf-4696-a4c5-2d7b6c1ec5b5,Legendary Creature — Human Wizard,3.0,U,True,True,False,unverified
+Maindeck,"Gandalf, Goblins' Bane","Gandalf, Goblins' Bane","Gandalf, Goblins' Bane // Flameshape",f48f2a9b-4ba5-4984-8180-3950889bba65,Legendary Creature — Avatar Wizard // Sorcery — Adventure,3.0,R,True,True,False,unverified
+Maindeck,"Glamdring, Foe-hammer","Glamdring, Foe-hammer","Glamdring, Foe-hammer // Gleam of Death",2802069f-201e-43a7-b5d3-43a95951a2ec,Legendary Artifact — Equipment // Sorcery — Adventure,2.0,U,True,True,False,unverified
+Maindeck,"Gogo, Master of Mimicry","Gogo, Master of Mimicry","Gogo, Master of Mimicry",61586052-7d69-489c-84c4-0359228d131b,Legendary Creature — Wizard,3.0,U,True,True,False,unverified
+Maindeck,Hall of Echoes,Hall of Echoes,Hall of Echoes,dc0a51d4-5b7e-4987-b1fe-349fd118a625,Land,0.0,,True,True,False,unverified
+Maindeck,Hallowed Fountain,Hallowed Fountain,Hallowed Fountain,f1750962-a87c-49f6-b731-02ae971ac6ea,Land — Plains Island,0.0,UW,True,True,False,unverified
+Maindeck,Harmonic Prodigy,Harmonic Prodigy,Harmonic Prodigy,2e2ace5b-4018-43af-8e72-ebafec1a7739,Creature — Human Wizard,2.0,R,True,True,False,unverified
+Maindeck,Harmonized Crescendo,Harmonized Crescendo,Harmonized Crescendo,b93cd38a-1d0c-40e6-aaf1-621a2c88bf46,Instant,6.0,U,True,True,False,unverified
+Maindeck,Improvisation Capstone,Improvisation Capstone,Improvisation Capstone,fd4f0315-567a-4cc5-bc7e-88a9d2cee910,Sorcery — Lesson,7.0,R,True,True,False,unverified
+Maindeck,Island,Island,Island,b2c6aa39-2d2a-459c-a555-fb48ba993373,Basic Land — Island,0.0,U,True,True,False,unverified
+Maindeck,Izzet Signet,Izzet Signet,Izzet Signet,2fda4fe7-8b0c-489c-a000-6d358e614e34,Artifact,2.0,RU,True,True,False,unverified
+Maindeck,Jeska's Will,Jeska's Will,Jeska's Will,0fd114c4-092b-4e28-b0dc-ef529f3bc73e,Sorcery,3.0,R,True,True,True,unverified
+Maindeck,Jeskai Ascendancy,Jeskai Ascendancy,Jeskai Ascendancy,c3c802ba-dfbb-4f63-ae9a-e29c2e30013d,Enchantment,3.0,RUW,True,True,False,unverified
+Maindeck,Jeskai Revelation,Jeskai Revelation,Jeskai Revelation,61b6b1d1-4350-41c1-ac47-835b2831f24a,Instant,7.0,RUW,True,True,False,unverified
+Maindeck,"Jori En, Ruin Diver","Jori En, Ruin Diver","Jori En, Ruin Diver",4cd9b48e-5774-4a1c-857f-9f4a92db9b41,Legendary Creature — Merfolk Wizard,3.0,RU,True,True,False,unverified
+Maindeck,"Kaza, Roil Chaser","Kaza, Roil Chaser","Kaza, Roil Chaser",0b8517c0-0441-4fd9-99ec-2274e57c3cb6,Legendary Creature — Human Wizard,2.0,RU,True,True,False,unverified
+Maindeck,"Kitsa, Otterball Elite","Kitsa, Otterball Elite","Kitsa, Otterball Elite",16414460-11ce-481d-ab54-6f0e0ea7d83d,Legendary Creature — Otter Wizard,2.0,U,True,True,False,unverified
+Maindeck,Mana Confluence,Mana Confluence,Mana Confluence,d0ee5bdc-2b69-4b73-9a20-ffcc18783b29,Land,0.0,,True,True,False,unverified
+Maindeck,Mana Drain,Mana Drain,Mana Drain,74d3277a-38e5-4732-afed-084a56148f20,Instant,2.0,U,True,True,True,unverified
+Maindeck,Mana Sculpt,Mana Sculpt,Mana Sculpt,35e2f82e-7ca3-4a92-9134-b7999eef5337,Instant,3.0,U,True,True,False,unverified
+Maindeck,Minas Tirith,Minas Tirith,Minas Tirith,7b0d7e62-0287-454a-8702-b0bfa7b41245,Legendary Land,0.0,W,True,True,False,unverified
+Maindeck,Mizzix's Mastery,Mizzix's Mastery,Mizzix's Mastery,40362fe0-a1a9-4d76-8c35-eac474b91af5,Sorcery,4.0,R,True,True,False,unverified
+Maindeck,Mountain,Mountain,Mountain,a3fb7228-e76b-4e96-a40e-20b5fed75685,Basic Land — Mountain,0.0,R,True,True,False,unverified
+Maindeck,Mystic Monastery,Mystic Monastery,Mystic Monastery,834b8f71-9a45-42ae-9e99-e749fa6fb45e,Land,0.0,RUW,True,True,False,unverified
+Maindeck,Mystic Sanctuary,Mystic Sanctuary,Mystic Sanctuary,17b60106-a4c7-410a-8ac3-ec8e74e29a7c,Land — Island,0.0,U,True,True,False,unverified
+Maindeck,Mystical Tutor,Mystical Tutor,Mystical Tutor,fb81f95c-70f8-4eb7-8d15-15d0ae23ec03,Instant,1.0,U,True,True,True,unverified
+Maindeck,"Niv-Mizzet, Parun","Niv-Mizzet, Parun","Niv-Mizzet, Parun",33666a98-812f-4892-9f8d-33e0cbecc340,Legendary Creature — Dragon Wizard,6.0,RU,True,True,False,unverified
+Maindeck,Olórin's Searing Light,Olórin's Searing Light,Olórin's Searing Light,e6f2ba06-2c92-48b7-a95f-ea6bf35aa0fe,Instant,4.0,RW,True,True,False,unverified
+Maindeck,"Otawara, Soaring City","Otawara, Soaring City","Otawara, Soaring City",e9b6a394-691c-425a-9307-76d8edc7375e,Legendary Land,0.0,U,True,True,False,unverified
+Maindeck,Path of Ancestry,Path of Ancestry,Path of Ancestry,b473e293-59e3-4e04-acf2-622604aeb25f,Land,0.0,,True,True,False,unverified
+Maindeck,Path to Exile,Path to Exile,Path to Exile,d683d985-9888-4d21-8b5f-69e69ce4a03b,Instant,1.0,W,True,True,False,unverified
+Maindeck,Plains,Plains,Plains,bc71ebf6-2056-41f7-be35-b2e5c34afa99,Basic Land — Plains,0.0,W,True,True,False,unverified
+Maindeck,Plaza of Heroes,Plaza of Heroes,Plaza of Heroes,9c58d241-4d9f-4b46-b8ee-f4587f9acfd6,Land,0.0,,True,True,False,unverified
+Maindeck,Raise the Palisade,Raise the Palisade,Raise the Palisade,f55a3781-fe33-4301-9bb5-6a54b9c13c4f,Sorcery,5.0,U,True,True,False,unverified
+Maindeck,"Ral, Monsoon Mage","Ral, Monsoon Mage","Ral, Monsoon Mage // Ral, Leyline Prodigy",16d40f56-691b-42a7-a5ab-157568921e03,Legendary Creature — Human Wizard // Legendary Planeswalker — Ral,2.0,RU,True,True,False,unverified
+Maindeck,Raugrin Triome,Raugrin Triome,Raugrin Triome,c7fa1dda-9312-4ec8-82cd-a1ba7bc33497,Land — Island Mountain Plains,0.0,RUW,True,True,False,unverified
+Maindeck,Reflecting Pool,Reflecting Pool,Reflecting Pool,67f43ac6-2a58-4b53-b5d7-0330e2a252e2,Land,0.0,,True,True,True,unverified
+Maindeck,Relic of Legends,Relic of Legends,Relic of Legends,4d9554de-c005-41ab-a941-39328ebff9de,Artifact,3.0,,True,True,False,unverified
+Maindeck,Riptide Laboratory,Riptide Laboratory,Riptide Laboratory,444d50dd-a44a-42db-bbf6-d0978e3bd6a3,Land,0.0,U,True,True,False,unverified
+Maindeck,Riverpyre Verge,Riverpyre Verge,Riverpyre Verge,510a6ac5-f098-4145-ac07-771b1b6f7cdf,Land,0.0,RU,True,True,False,unverified
+Maindeck,Roaming Throne,Roaming Throne,Roaming Throne,3640c29b-1534-4952-b297-619ade948431,Artifact Creature — Golem,4.0,,True,True,False,unverified
+Maindeck,Sacred Foundry,Sacred Foundry,Sacred Foundry,45181cb8-2090-4471-ba90-e5a8f04d525f,Land — Mountain Plains,0.0,RW,True,True,False,unverified
+Maindeck,"Samut, Tyrant of Naktamun","Samut, Tyrant of Naktamun","Samut, Tyrant of Naktamun",a275f7ac-7dae-4422-875a-f34f24b6f28a,Legendary Creature — Human Wizard,2.0,U,True,True,False,unverified
+Maindeck,Scalding Tarn,Scalding Tarn,Scalding Tarn,cb027150-848c-4a66-88ad-e20222304dd8,Land,0.0,,True,True,False,unverified
+Maindeck,Sea Gate Restoration,Sea Gate Restoration,"Sea Gate Restoration // Sea Gate, Reborn",4a8d41fe-e04d-484b-a7d1-19be311e6ca7,Sorcery // Land,7.0,U,True,True,False,unverified
+Maindeck,Sea of Clouds,Sea of Clouds,Sea of Clouds,672e190d-8ea0-4a2e-b74f-5d35304631e4,Land,0.0,UW,True,True,False,unverified
+Maindeck,Sink into Stupor,Sink into Stupor,Sink into Stupor // Soporific Springs,bcc6eece-75ea-494c-b33a-d4477d504e0b,Instant // Land,3.0,U,True,True,False,unverified
+Maindeck,Sol Ring,Sol Ring,Sol Ring,6ad8011d-3471-4369-9d68-b264cc027487,Artifact,1.0,,True,True,False,unverified
+Maindeck,Spectator Seating,Spectator Seating,Spectator Seating,cf6d10ed-85c3-48f2-8ba0-2960e03b408b,Land,0.0,RW,True,True,False,unverified
+Maindeck,Spellseeker,Spellseeker,Spellseeker,47a785ed-8095-4685-8daa-02c4e2b0ffcd,Creature — Human Wizard,3.0,U,True,True,True,unverified
+Maindeck,Steam Vents,Steam Vents,Steam Vents,17039058-822d-409f-938c-b727a366ba63,Land — Island Mountain,0.0,RU,True,True,False,unverified
+Maindeck,Stock Up,Stock Up,Stock Up,2251e34e-4ce8-4452-9dc6-d8cce8583996,Sorcery,3.0,U,True,True,False,unverified
+Maindeck,Storm-Kiln Artist,Storm-Kiln Artist,Storm-Kiln Artist,a145ff8c-5812-4bcb-bd16-9839dc25121d,Creature — Dwarf Shaman,4.0,R,True,True,False,unverified
+Maindeck,Stormcarved Coast,Stormcarved Coast,Stormcarved Coast,4722105b-0085-4bb8-bca1-9de0d3eb5600,Land,0.0,RU,True,True,False,unverified
+Maindeck,Sunbillow Verge,Sunbillow Verge,Sunbillow Verge,a202276b-1f1b-4277-95ee-26877a204f5e,Land,0.0,RW,True,True,False,unverified
+Maindeck,Sundown Pass,Sundown Pass,Sundown Pass,5ad0b405-cca4-475e-985c-4d7e3599d87e,Land,0.0,RW,True,True,False,unverified
+Maindeck,Swan Song,Swan Song,Swan Song,8ddfc283-c9b4-41a5-af88-cf0068e986cc,Instant,1.0,U,True,True,False,unverified
+Maindeck,Swords to Plowshares,Swords to Plowshares,Swords to Plowshares,b1544f21-7e98-461b-aed5-e748b0168c52,Instant,1.0,W,True,True,False,unverified
+Maindeck,Talisman of Conviction,Talisman of Conviction,Talisman of Conviction,6c326439-5620-4ec6-a56a-fe9c3d5d2a46,Artifact,2.0,RW,True,True,False,unverified
+Maindeck,Talisman of Creativity,Talisman of Creativity,Talisman of Creativity,14d2979d-5728-42d7-a027-0eb1f754655d,Artifact,2.0,RU,True,True,False,unverified
+Maindeck,Talisman of Progress,Talisman of Progress,Talisman of Progress,00e35322-1a9a-41e3-9ce1-359c8eaa3bc7,Artifact,2.0,UW,True,True,False,unverified
+Maindeck,The Emperor of Palamecia,The Emperor of Palamecia,The Emperor of Palamecia // The Lord Master of Hell,042c01ec-9f1f-432b-bea9-d64d822cd91e,Legendary Creature — Human Noble Wizard // Legendary Creature — Demon Noble Wizard,2.0,RU,True,True,False,unverified
+Maindeck,Thousand-Year Storm,Thousand-Year Storm,Thousand-Year Storm,dd4cf149-2fae-40e5-b50b-639f6bcec65e,Enchantment,6.0,RU,True,True,False,unverified
+Maindeck,Three Tree City,Three Tree City,Three Tree City,da3b17a2-e1e1-44e9-b9b1-ae54a92037db,Legendary Land,0.0,,True,True,False,unverified
+Maindeck,Thundering Falls,Thundering Falls,Thundering Falls,d2bcff58-7a8a-46ef-b6b3-39501d4c8e6e,Land — Island Mountain,0.0,RU,True,True,False,unverified
+Maindeck,Training Center,Training Center,Training Center,e3570ac7-c593-40e3-bbd6-ec3da6d8158d,Land,0.0,RU,True,True,False,unverified
+Maindeck,Turbulent Springs,Turbulent Springs,Turbulent Springs,9aef7510-9f06-4939-8cae-f71330d1105e,Land — Island Mountain,0.0,RU,True,True,False,unverified
+Maindeck,Unexpected Windfall,Unexpected Windfall,Unexpected Windfall,498c10c9-253d-4b15-b48c-1509381b17e8,Instant,4.0,R,True,True,False,unverified
+Maindeck,Urza's Ruinous Blast,Urza's Ruinous Blast,Urza's Ruinous Blast,978e0d87-3ff2-4a73-916c-ff0dc0ab2797,Legendary Sorcery,5.0,W,True,True,False,unverified
+Maindeck,Valakut Awakening,Valakut Awakening,Valakut Awakening // Valakut Stoneforge,ff0ab867-b710-4b1a-baed-95fc3cf68f79,Instant // Land,3.0,R,True,True,False,unverified
+Maindeck,"Veyran, Voice of Duality","Veyran, Voice of Duality","Veyran, Voice of Duality",d57a6b19-bd06-4b07-8ee1-0b45612ba9e4,Legendary Creature — Efreet Wizard,3.0,RU,True,True,False,unverified
+Maindeck,Vivi Ornitier,Vivi Ornitier,Vivi Ornitier,0452be2a-e97a-4269-a9e3-b616265ecb2e,Legendary Creature — Wizard,3.0,RU,True,True,False,unverified
+Maindeck,"Vraska, Soul of Stone","Vraska, Soul of Stone","Vraska, Soul of Stone",cad63b31-667b-4518-bc49-be4ffb82bc63,Legendary Creature — Gorgon Wizard,3.0,RUW,True,True,False,unverified
+Maindeck,Wizard's Staff,Wizard's Staff,Wizard's Staff,30c3c700-46f4-4a77-8c45-5c7e3a21bd62,Artifact — Equipment,2.0,U,True,True,False,unverified
+Testboard,Akroma's Will,Akroma's Will,Akroma's Will,fd949f82-fc10-4e37-8aa9-6c7569fe3c55,Instant,4.0,W,True,True,False,unverified
+Testboard,"Alandra, Sky Dreamer","Alandra, Sky Dreamer","Alandra, Sky Dreamer",97bb1589-2941-4a75-a5f6-916871e51e9e,Legendary Creature — Merfolk Wizard,4.0,U,True,True,False,unverified
+Testboard,Alisaie Leveilleur,Alisaie Leveilleur,Alisaie Leveilleur,4bd1d079-314e-4fb5-9b43-c9c83e5528bc,Legendary Creature — Elf Wizard,3.0,W,True,True,False,unverified
+Testboard,Approach of the Second Sun,Approach of the Second Sun,Approach of the Second Sun,e4125377-34c0-4b54-bdf8-4e88f5d24565,Sorcery,7.0,W,True,True,False,unverified
+Testboard,"Baral, Chief of Compliance","Baral, Chief of Compliance","Baral, Chief of Compliance",baf80db7-2ca8-4bfc-b5b6-25ed51878dd7,Legendary Creature — Human Wizard,2.0,U,True,True,False,unverified
+Testboard,Boros Charm,Boros Charm,Boros Charm,2679d0dd-ba30-4a1c-b6a0-b3ac6c790496,Instant,2.0,RW,True,True,True,unverified
+Testboard,Brainstorm,Brainstorm,Brainstorm,36cd2364-d113-47d1-b2c4-b088d9eb88dd,Instant,1.0,U,True,True,False,unverified
+Testboard,"Cadric, Soul Kindred","Cadric, Soul Kindler","Cadric, Soul Kindler",739bbf44-9169-4749-abea-21c20823915f,Legendary Creature — Dwarf Wizard,4.0,RW,True,True,False,unverified
+Testboard,Capture of Jingzhou,Capture of Jingzhou,Capture of Jingzhou,89aa65d9-2502-40b0-90b6-b25a8e9f6155,Sorcery,5.0,U,True,True,False,unverified
+Testboard,Counterspell,Counterspell,Counterspell,cc187110-1148-4090-bbb8-e205694a39f5,Instant,2.0,U,True,True,False,unverified
+Testboard,Dovin's Veto,Dovin's Veto,Dovin's Veto,1b388371-f9ef-45b4-82a3-ca20a8cd7807,Instant,2.0,UW,True,True,True,unverified
+Testboard,Flashback,Flashback,Flashback,02070488-9203-4304-9392-a111d20218c5,Instant,1.0,R,True,True,False,unverified
+Testboard,Full Throttle,Full Throttle,Full Throttle,3c2f87eb-b0f4-4578-b143-6fba313a82ec,Sorcery,6.0,R,True,True,False,unverified
+Testboard,Gandalf of the Secret Fire,Gandalf of the Secret Fire,Gandalf of the Secret Fire,cbad35cd-9026-43ea-8333-94f3b34459e3,Legendary Creature — Avatar Wizard,4.0,RUW,True,True,False,unverified
+Testboard,Gandalf the Grey,Gandalf the Grey,Gandalf the Grey,dfd12e3c-2b2a-4461-a08d-09d4e6c4626e,Legendary Creature — Avatar Wizard,5.0,RU,True,True,False,unverified
+Testboard,Glen Elendra Archmage,Glen Elendra Archmage,Glen Elendra Archmage,5f3f68b5-8c6a-4181-bb8a-9c73967d198a,Creature — Faerie Wizard,4.0,U,True,True,False,unverified
+Testboard,"Hermes, Overseer of Elpis","Hermes, Overseer of Elpis","Hermes, Overseer of Elpis",63e2cba7-ec1a-44bf-b915-d2ae75851430,Legendary Creature — Elder Wizard,4.0,U,True,True,False,unverified
+Testboard,Inspired Ultimatum,Inspired Ultimatum,Inspired Ultimatum,76ca315a-4979-4fda-8d3f-b7f4e5d3a622,Sorcery,7.0,RUW,True,True,False,unverified
+Testboard,Insurrection,Insurrection,Insurrection,7f7c204f-be1a-47e4-91c6-ba6f906d9012,Sorcery,8.0,R,True,True,False,unverified
+Testboard,Karn's Temporal Sundering,Karn's Temporal Sundering,Karn's Temporal Sundering,5afbd367-19c7-418f-994d-a7958fb1c4ae,Legendary Sorcery,6.0,U,True,True,False,unverified
+Testboard,Krile Baldesion,Krile Baldesion,Krile Baldesion,546a217a-ac24-4fc0-97a8-424cfe1aafc0,Legendary Creature — Dwarf Wizard,2.0,UW,True,True,False,unverified
+Testboard,"Kykar, Wind's Fury","Kykar, Wind's Fury","Kykar, Wind's Fury",71a80491-eea2-4661-9446-26a87efbf4a8,Legendary Creature — Bird Wizard,4.0,RUW,True,True,False,unverified
+Testboard,"Kykar, Zephyr Awakener","Kykar, Zephyr Awakener","Kykar, Zephyr Awakener",0156c94b-e64c-49de-a46c-a203c5e05e98,Legendary Creature — Bird Wizard,4.0,UW,True,True,False,unverified
+Testboard,"Minn, Wily Illusionist","Minn, Wily Illusionist","Minn, Wily Illusionist",d4212d44-d6a0-4c5b-9c54-bc90f36828dd,Legendary Creature — Gnome Wizard,3.0,U,True,True,False,unverified
+Testboard,Mnemonic Deluge,Mnemonic Deluge,Mnemonic Deluge,56de4cdc-4db0-48ec-8a16-f66086507233,Sorcery,9.0,U,True,True,False,unverified
+Testboard,Multiversal Incursion,Multiversal Incursion,Multiversal Incursion,d3678fce-6897-4f2c-bf50-243facb6581b,Sorcery,7.0,U,True,True,False,unverified
+Testboard,"Naru Meha, Master Wizard","Naru Meha, Master Wizard","Naru Meha, Master Wizard",562c9c68-e5a7-45ab-b098-5b649d165ff5,Legendary Creature — Human Wizard,4.0,U,True,True,False,unverified
+Testboard,Nexus of Fate,Nexus of Fate,Nexus of Fate,6c1d22d4-f28e-4041-a9b6-1575e8929b61,Instant,7.0,U,True,True,False,unverified
+Testboard,"Raff, Weatherlight Stalwart","Raff, Weatherlight Stalwart","Raff, Weatherlight Stalwart",41f3acbf-6092-435f-a5af-4d80dd6e1aef,Legendary Creature — Human Wizard,2.0,UW,True,True,False,unverified
+Testboard,Recurring Insight,Recurring Insight,Recurring Insight,c6815bbb-24a5-4c9f-bf30-6190bc766d05,Sorcery,6.0,U,True,True,False,unverified
+Testboard,Solve the Equation,Solve the Equation,Solve the Equation,f02682f0-26c0-4032-9df3-273b6a45d0a8,Sorcery,3.0,U,True,True,False,unverified
+Testboard,"Stenn, Paranoid Partisan","Stenn, Paranoid Partisan","Stenn, Paranoid Partisan",03d2d7dd-54b6-469e-8b1c-c48db8cc0925,Legendary Creature — Human Wizard,2.0,UW,True,True,False,unverified
+Testboard,Step Through,Step Through,Step Through,c4fa89c7-f00d-42ef-bd67-407a288cd054,Sorcery,5.0,U,True,True,False,unverified
+Testboard,Surge to Victory,Surge to Victory,Surge to Victory,8ea414c1-88cf-46d4-9a54-6dee9847c537,Sorcery,6.0,R,True,True,False,unverified
+Testboard,"Talrand, Sky Summoner","Talrand, Sky Summoner","Talrand, Sky Summoner",ea1eb902-a23c-44ff-9169-19baf71de238,Legendary Creature — Merfolk Wizard,4.0,U,True,True,False,unverified
+Testboard,Taunt from the Rampart,Taunt from the Rampart,Taunt from the Rampart,9138a768-d01d-4603-9bae-d3bff6cd2f61,Sorcery,5.0,RW,True,True,False,unverified
+Testboard,Teferi's Protection,Teferi's Protection,Teferi's Protection,0d4ecdb1-ec90-497f-a7a4-1c68092b8757,Instant,3.0,W,True,True,True,unverified
+Testboard,Temporal Manipulation,Temporal Manipulation,Temporal Manipulation,6b6ac99a-7548-4cad-9fe5-ea611618ab9e,Sorcery,5.0,U,True,True,False,unverified
+Testboard,Time Stretch,Time Stretch,Time Stretch,72e56963-a9dd-44dc-a4d3-992b4d89dd28,Sorcery,10.0,U,True,True,False,unverified
+Testboard,Time Warp,Time Warp,Time Warp,dbd6a94b-62ff-4a10-9d52-bdd90b26e425,Sorcery,5.0,U,True,True,False,unverified
+Testboard,"Venat, Heart of Hydaelyn","Venat, Heart of Hydaelyn","Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal",2e5adbcf-6b5c-4ded-a339-8757040ef878,Legendary Creature — Elder Wizard // Legendary Creature — God,3.0,W,True,True,False,unverified
+Testboard,Whirlwind of Thought,Whirlwind of Thought,Whirlwind of Thought,6467cbb7-1e4e-482d-a20f-6cb9fc0f1ad1,Enchantment,4.0,RUW,True,True,False,unverified
+Testboard,Windfall,Windfall,Windfall,08becc07-28bc-4a2f-a6b0-28a2998d2f50,Sorcery,3.0,U,True,True,False,unverified
+Testboard,World at War,World at War,World at War,02a8a5cc-62ce-4ae5-aa7d-760124af7d7b,Sorcery,5.0,R,True,True,False,unverified
+Commander,"Gandalf, Party Guest","Gandalf, Party Guest","Gandalf, Party Guest",11e30c21-41a8-4f2f-b37a-db10656b7cad,Legendary Creature — Avatar Wizard,4.0,RUW,True,True,False,unverified

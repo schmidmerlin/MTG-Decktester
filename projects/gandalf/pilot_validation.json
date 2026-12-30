@@ -1,0 +1,5 @@
+{
+  "cards": {},
+  "status": "not approved",
+  "reason": "Diagnostic fixture tests do not establish full-deck game-path coverage."
+}

@@ -1,0 +1,145 @@
+card,zone,primary_role,mana_value,modal_land
+"Gandalf, Party Guest",Commander,Commander,4.0,False
+"Adeliz, the Cinder Wind",Maindeck,Synergie/Angriff,3.0,False
+"Alania, Divergent Storm",Maindeck,Synergie/Angriff,5.0,False
+An Offer You Can't Refuse,Maindeck,Interaktion,1.0,False
+Arcane Denial,Maindeck,Interaktion,2.0,False
+Arcane Signet,Maindeck,Mana/Ramp,2.0,False
+Archmage Emeritus,Maindeck,Karten/Selektion,4.0,False
+Archmage of Runes,Maindeck,Karten/Selektion,5.0,False
+Arid Mesa,Maindeck,Land,0.0,False
+"Ashling, Rekindled",Maindeck,Karten/Selektion,2.0,False
+"Azami, Lady of Scrolls",Maindeck,Karten/Selektion,5.0,False
+"Balmor, Battlemage Captain",Maindeck,Synergie/Angriff,2.0,False
+Big Score,Maindeck,Mana/Ramp,4.0,False
+Blasphemous Act,Maindeck,Interaktion,9.0,False
+Cavern of Souls,Maindeck,Land,0.0,False
+City of Brass,Maindeck,Land,0.0,False
+Command Tower,Maindeck,Land,0.0,False
+Deflecting Swat,Maindeck,Interaktion,3.0,False
+Deserted Beach,Maindeck,Land,0.0,False
+Distant Melody,Maindeck,Karten/Selektion,4.0,False
+Double Vision,Maindeck,Synergie/Angriff,5.0,False
+"Eiganjo, Seat of the Empire",Maindeck,Land,0.0,False
+Exotic Orchard,Maindeck,Land,0.0,False
+Fellwar Stone,Maindeck,Mana/Ramp,2.0,False
+Flame of Anor,Maindeck,Interaktion,3.0,False
+Flooded Strand,Maindeck,Land,0.0,False
+Frantic Search,Maindeck,Karten/Selektion,3.0,False
+"Gale, Waterdeep Prodigy",Maindeck,Synergie/Angriff,3.0,False
+"Gandalf, Goblins' Bane",Maindeck,Synergie/Angriff,3.0,False
+"Glamdring, Foe-hammer",Maindeck,Synergie/Angriff,2.0,False
+"Gogo, Master of Mimicry",Maindeck,Synergie/Angriff,3.0,False
+Hall of Echoes,Maindeck,Land,0.0,False
+Hallowed Fountain,Maindeck,Land,0.0,False
+Harmonic Prodigy,Maindeck,Synergie/Angriff,2.0,False
+Harmonized Crescendo,Maindeck,Karten/Selektion,6.0,False
+Improvisation Capstone,Maindeck,Synergie/Angriff,7.0,False
+Island,Maindeck,Land,0.0,False
+Izzet Signet,Maindeck,Mana/Ramp,2.0,False
+Jeska's Will,Maindeck,Mana/Ramp,3.0,False
+Jeskai Ascendancy,Maindeck,Synergie/Angriff,3.0,False
+"Jori En, Ruin Diver",Maindeck,Karten/Selektion,3.0,False
+"Kaza, Roil Chaser",Maindeck,Synergie/Angriff,2.0,False
+"Kitsa, Otterball Elite",Maindeck,Karten/Selektion,2.0,False
+Mana Confluence,Maindeck,Land,0.0,False
+Mana Drain,Maindeck,Interaktion,2.0,False
+Mana Sculpt,Maindeck,Interaktion,3.0,False
+Minas Tirith,Maindeck,Land,0.0,False
+Mizzix's Mastery,Maindeck,Synergie/Angriff,4.0,False
+Mountain,Maindeck,Land,0.0,False
+Mystic Monastery,Maindeck,Land,0.0,False
+Mystic Sanctuary,Maindeck,Land,0.0,False
+Mystical Tutor,Maindeck,Karten/Selektion,1.0,False
+"Niv-Mizzet, Parun",Maindeck,Karten/Selektion,6.0,False
+Olórin's Searing Light,Maindeck,Interaktion,4.0,False
+"Otawara, Soaring City",Maindeck,Land,0.0,False
+Path of Ancestry,Maindeck,Land,0.0,False
+Path to Exile,Maindeck,Interaktion,1.0,False
+Plains,Maindeck,Land,0.0,False
+Plaza of Heroes,Maindeck,Land,0.0,False
+Raise the Palisade,Maindeck,Interaktion,5.0,False
+"Ral, Monsoon Mage",Maindeck,Synergie/Angriff,2.0,False
+Raugrin Triome,Maindeck,Land,0.0,False
+Reflecting Pool,Maindeck,Land,0.0,False
+Relic of Legends,Maindeck,Mana/Ramp,3.0,False
+Riptide Laboratory,Maindeck,Land,0.0,False
+Riverpyre Verge,Maindeck,Land,0.0,False
+Roaming Throne,Maindeck,Synergie/Angriff,4.0,False
+Sacred Foundry,Maindeck,Land,0.0,False
+"Samut, Tyrant of Naktamun",Maindeck,Synergie/Angriff,2.0,False
+Scalding Tarn,Maindeck,Land,0.0,False
+Sea Gate Restoration,Maindeck,Karten/Selektion,7.0,True
+Sea of Clouds,Maindeck,Land,0.0,False
+Sink into Stupor,Maindeck,Interaktion,3.0,True
+Sol Ring,Maindeck,Mana/Ramp,1.0,False
+Spectator Seating,Maindeck,Land,0.0,False
+Spellseeker,Maindeck,Karten/Selektion,3.0,False
+Steam Vents,Maindeck,Land,0.0,False
+Stock Up,Maindeck,Karten/Selektion,3.0,False
+Storm-Kiln Artist,Maindeck,Mana/Ramp,4.0,False
+Stormcarved Coast,Maindeck,Land,0.0,False
+Sunbillow Verge,Maindeck,Land,0.0,False
+Sundown Pass,Maindeck,Land,0.0,False
+Swan Song,Maindeck,Interaktion,1.0,False
+Swords to Plowshares,Maindeck,Interaktion,1.0,False
+Talisman of Conviction,Maindeck,Mana/Ramp,2.0,False
+Talisman of Creativity,Maindeck,Mana/Ramp,2.0,False
+Talisman of Progress,Maindeck,Mana/Ramp,2.0,False
+The Emperor of Palamecia,Maindeck,Synergie/Angriff,2.0,False
+Thousand-Year Storm,Maindeck,Synergie/Angriff,6.0,False
+Three Tree City,Maindeck,Mana/Ramp,0.0,False
+Thundering Falls,Maindeck,Land,0.0,False
+Training Center,Maindeck,Land,0.0,False
+Turbulent Springs,Maindeck,Land,0.0,False
+Unexpected Windfall,Maindeck,Mana/Ramp,4.0,False
+Urza's Ruinous Blast,Maindeck,Interaktion,5.0,False
+Valakut Awakening,Maindeck,Karten/Selektion,3.0,True
+"Veyran, Voice of Duality",Maindeck,Synergie/Angriff,3.0,False
+Vivi Ornitier,Maindeck,Synergie/Angriff,3.0,False
+"Vraska, Soul of Stone",Maindeck,Synergie/Angriff,3.0,False
+Wizard's Staff,Maindeck,Synergie/Angriff,2.0,False
+Akroma's Will,Testboard,Testboard,4.0,False
+"Alandra, Sky Dreamer",Testboard,Testboard,4.0,False
+Alisaie Leveilleur,Testboard,Testboard,3.0,False
+Approach of the Second Sun,Testboard,Testboard,7.0,False
+"Baral, Chief of Compliance",Testboard,Testboard,2.0,False
+Boros Charm,Testboard,Testboard,2.0,False
+Brainstorm,Testboard,Testboard,1.0,False
+"Cadric, Soul Kindler",Testboard,Testboard,4.0,False
+Capture of Jingzhou,Testboard,Testboard,5.0,False
+Counterspell,Testboard,Testboard,2.0,False
+Dovin's Veto,Testboard,Testboard,2.0,False
+Flashback,Testboard,Testboard,1.0,False
+Full Throttle,Testboard,Testboard,6.0,False
+Gandalf of the Secret Fire,Testboard,Testboard,4.0,False
+Gandalf the Grey,Testboard,Testboard,5.0,False
+Glen Elendra Archmage,Testboard,Testboard,4.0,False
+"Hermes, Overseer of Elpis",Testboard,Testboard,4.0,False
+Inspired Ultimatum,Testboard,Testboard,7.0,False
+Insurrection,Testboard,Testboard,8.0,False
+Karn's Temporal Sundering,Testboard,Testboard,6.0,False
+Krile Baldesion,Testboard,Testboard,2.0,False
+"Kykar, Wind's Fury",Testboard,Testboard,4.0,False
+"Kykar, Zephyr Awakener",Testboard,Testboard,4.0,False
+"Minn, Wily Illusionist",Testboard,Testboard,3.0,False
+Mnemonic Deluge,Testboard,Testboard,9.0,False
+Multiversal Incursion,Testboard,Testboard,7.0,False
+"Naru Meha, Master Wizard",Testboard,Testboard,4.0,False
+Nexus of Fate,Testboard,Testboard,7.0,False
+"Raff, Weatherlight Stalwart",Testboard,Testboard,2.0,False
+Recurring Insight,Testboard,Testboard,6.0,False
+Solve the Equation,Testboard,Testboard,3.0,False
+"Stenn, Paranoid Partisan",Testboard,Testboard,2.0,False
+Step Through,Testboard,Testboard,5.0,False
+Surge to Victory,Testboard,Testboard,6.0,False
+"Talrand, Sky Summoner",Testboard,Testboard,4.0,False
+Taunt from the Rampart,Testboard,Testboard,5.0,False
+Teferi's Protection,Testboard,Testboard,3.0,False
+Temporal Manipulation,Testboard,Testboard,5.0,False
+Time Stretch,Testboard,Testboard,10.0,False
+Time Warp,Testboard,Testboard,5.0,False
+"Venat, Heart of Hydaelyn",Testboard,Testboard,3.0,False
+Whirlwind of Thought,Testboard,Testboard,4.0,False
+Windfall,Testboard,Testboard,3.0,False
+World at War,Testboard,Testboard,5.0,False
