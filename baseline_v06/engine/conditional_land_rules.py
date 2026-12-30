@@ -28,6 +28,27 @@ FETCH = {'Arid Mesa': ('Mountain', 'Plains'),
          'Marsh Flats': ('Plains', 'Swamp')}
 
 
+# Typed lands and fetches used by the Zurgo mana experiment.
+TYPES.update({
+    'Elegant Parlor': ('Mountain', 'Plains'), 'Raucous Theater': ('Swamp', 'Mountain'),
+    'Turbulent Moor': ('Plains', 'Swamp'), 'Turbulent Steppe': ('Mountain', 'Plains'),
+    'Badlands': ('Swamp', 'Mountain'), 'Plateau': ('Mountain', 'Plains'),
+    'Scrubland': ('Plains', 'Swamp'),
+})
+BASE.update({
+    'Starting Town': 'C', 'Ancient Tomb': 'C', 'Bojuka Bog': 'B',
+    'Dalkovan Encampment': 'W', 'Elegant Parlor': 'RW', 'Nomad Outpost': 'RWB',
+    'Raucous Theater': 'BR', 'Shattered Sanctum': 'WB', 'Sundown Pass': 'RW',
+    'Turbulent Moor': 'WB', 'Turbulent Steppe': 'RW', 'Vault of the Archangel': 'C',
+    'Badlands': 'BR', 'Plateau': 'RW', 'Scrubland': 'WB', 'Gemstone Caverns': 'C',
+})
+FETCH.update({
+    'Wooded Foothills': ('Mountain', 'Forest'), 'Verdant Catacombs': ('Swamp', 'Forest'),
+    'Windswept Heath': ('Forest', 'Plains'), 'Flooded Strand': ('Plains', 'Island'),
+    'Scalding Tarn': ('Island', 'Mountain'), 'Polluted Delta': ('Island', 'Swamp'),
+})
+
+
 @dataclass(frozen=True)
 class LandContext:
     battlefield: tuple = ()
@@ -35,6 +56,8 @@ class LandContext:
     legendary_creature: bool = False
     opponent_land_colors: frozenset = frozenset()
     other_land_mana: frozenset = frozenset()
+    own_turn: int = 1
+    opponent_lands: int = 0
 
 
 def mana_options(name, ctx):
@@ -57,7 +80,16 @@ def entry(name, ctx, *, pay_life=False):
     """Return tapped status and life paid. Fetches must resolve separately."""
     if name in FETCH:
         raise ValueError('Fetch lands must resolve their ability')
-    if name in {'Savai Triome', 'Shadowy Backstreet', 'Malakir Mire'}:
+    if name == 'Starting Town':
+        return ctx.own_turn > 3, 0
+    if name in {'Shattered Sanctum', 'Sundown Pass'}:
+        return len(ctx.battlefield) < 2, 0
+    if name in {'Turbulent Moor', 'Turbulent Steppe'}:
+        return ctx.opponent_lands < 8, 0
+    if name == 'Dalkovan Encampment':
+        return not any(set(TYPES.get(n, ())) & {'Swamp', 'Mountain'} for n in ctx.battlefield), 0
+    if name in {'Savai Triome', 'Shadowy Backstreet', 'Malakir Mire', 'Bojuka Bog',
+                'Elegant Parlor', 'Raucous Theater', 'Nomad Outpost'}:
         return True, 0
     if name in {'Blood Crypt', 'Godless Shrine', 'Sacred Foundry'}:
         return not pay_life, 2 if pay_life else 0

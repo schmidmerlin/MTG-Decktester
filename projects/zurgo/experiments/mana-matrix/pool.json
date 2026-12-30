@@ -1,0 +1,34 @@
+{
+  "lands": [
+    "Starting Town",
+    "Ancient Tomb",
+    "Bojuka Bog",
+    "Dalkovan Encampment",
+    "Elegant Parlor",
+    "Nomad Outpost",
+    "Raucous Theater",
+    "Shattered Sanctum",
+    "Sundown Pass",
+    "Turbulent Moor",
+    "Turbulent Steppe",
+    "Vault of the Archangel",
+    "Wooded Foothills",
+    "Verdant Catacombs",
+    "Windswept Heath",
+    "Flooded Strand",
+    "Scalding Tarn",
+    "Polluted Delta",
+    "Badlands",
+    "Plateau",
+    "Scrubland",
+    "Gemstone Caverns"
+  ],
+  "mana": [
+    "Mox Diamond",
+    "Chrome Mox",
+    "Mox Amber",
+    "Mox Opal",
+    "Lotus Petal",
+    "Simian Spirit Guide"
+  ]
+}

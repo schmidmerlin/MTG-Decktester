@@ -1,0 +1,12 @@
+{
+  "report_title": "Zurgo · B4 · Land- und Mana-Matrix N300",
+  "description": "734 unabhängige Einzel-Swaps. Mainboard-Karten aus 300 gültigen Referenzspielen, neue Karten über ihre gepaarten Varianten gepoolt.",
+  "technical_limits": 1435,
+  "outcomes": {
+    "B4 loss": 169000,
+    "B4 win": 51366,
+    "B4 limit": 715,
+    "B4 technical_limit": 720,
+    "B4 draw": 1
+  }
+}

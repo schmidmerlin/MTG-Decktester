@@ -1,0 +1,13 @@
+{
+  "reason": "Simian Spirit Guide missing power/toughness in oracle snapshot",
+  "changes": [
+    "Added Oracle power 2 and toughness 2",
+    "Added deterministic creature-cast regression test"
+  ],
+  "retained_variants": 702,
+  "retained_variants_contain_guide": false,
+  "reference_contains_guide": false,
+  "source_changes": [
+    "projects/zurgo/mana_matrix_tests.py"
+  ]
+}
