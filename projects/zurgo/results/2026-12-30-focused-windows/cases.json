@@ -1,0 +1,6309 @@
+[
+  {
+    "variant": "Reference",
+    "seed": 5400000005,
+    "outcome": "loss",
+    "decisions": [
+      {
+        "kind": "before_blockers",
+        "context": {
+          "turn": 5,
+          "round": 5,
+          "phase": "combat",
+          "hand": [
+            "Deflecting Swat",
+            "Untimely Malfunction"
+          ],
+          "mana": 0,
+          "red_available": false,
+          "life": 33,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Spectator Seating",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Fell the Profane // Fell Mire",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Dolmen Gate",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 6,
+              "name": "Dollmaker's Shop // Porcelain Gallery",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "Viscera Seer",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 10,
+              "name": "Stadium Headliner",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 15,
+              "name": "Eiganjo, Seat of the Empire",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 16,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 17,
+              "name": "@Warrior",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 18,
+              "name": "@Toy",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            35,
+            40,
+            37
+          ]
+        },
+        "legal_blockers": []
+      },
+      {
+        "kind": "incoming_target",
+        "target": "Zurgo Stormrender",
+        "value": 5.4,
+        "commander": true,
+        "mode": "destroy",
+        "context": {
+          "turn": 5,
+          "round": 5,
+          "phase": "main",
+          "hand": [
+            "Deflecting Swat",
+            "Untimely Malfunction"
+          ],
+          "mana": 0,
+          "red_available": false,
+          "life": 33,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Spectator Seating",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Fell the Profane // Fell Mire",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Dolmen Gate",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 6,
+              "name": "Dollmaker's Shop // Porcelain Gallery",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "Viscera Seer",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "Stadium Headliner",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "Eiganjo, Seat of the Empire",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 16,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 18,
+              "name": "@Toy",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            32,
+            40,
+            37
+          ]
+        },
+        "incoming_resolved": false,
+        "target_still_present": true
+      },
+      {
+        "kind": "cast_choice",
+        "card": "Deflecting Swat",
+        "mode": "redirect",
+        "target": null,
+        "targets": [],
+        "context": {
+          "turn": 5,
+          "round": 5,
+          "phase": "main",
+          "hand": [
+            "Deflecting Swat",
+            "Untimely Malfunction"
+          ],
+          "mana": 0,
+          "red_available": false,
+          "life": 33,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Spectator Seating",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Fell the Profane // Fell Mire",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Dolmen Gate",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 6,
+              "name": "Dollmaker's Shop // Porcelain Gallery",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "Viscera Seer",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "Stadium Headliner",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "Eiganjo, Seat of the Empire",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 16,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 18,
+              "name": "@Toy",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            32,
+            40,
+            37
+          ]
+        },
+        "resolved_cast": true
+      }
+    ],
+    "followup_events": [
+      {
+        "index": 112,
+        "round": 5,
+        "active": 1,
+        "event": "opponent_spell",
+        "player": 1,
+        "name": "Beast Within",
+        "kind": "remove",
+        "cost": 3,
+        "step": "main"
+      },
+      {
+        "index": 113,
+        "round": 5,
+        "active": 1,
+        "event": "stack_push",
+        "label": "targeted effect",
+        "controller": 1,
+        "target": 16,
+        "step": "main"
+      },
+      {
+        "index": 114,
+        "round": 5,
+        "active": 1,
+        "event": "mana",
+        "player": 0,
+        "cost": 0,
+        "reason": "cast:Deflecting Swat",
+        "sources": [],
+        "step": "main"
+      },
+      {
+        "index": 115,
+        "round": 5,
+        "active": 1,
+        "event": "cast",
+        "card": "Deflecting Swat#1",
+        "cost": "{2}{R}",
+        "tax": 0,
+        "mode": "redirect",
+        "x": 0,
+        "step": "main"
+      },
+      {
+        "index": 116,
+        "round": 5,
+        "active": 1,
+        "event": "stack_push",
+        "label": "Deflecting Swat",
+        "controller": 0,
+        "target": null,
+        "step": "main"
+      },
+      {
+        "index": 117,
+        "round": 5,
+        "active": 1,
+        "event": "resolution",
+        "card": "Deflecting Swat#1",
+        "success": true,
+        "step": "main"
+      },
+      {
+        "index": 118,
+        "round": 5,
+        "active": 1,
+        "event": "stack_pop",
+        "label": "Deflecting Swat",
+        "step": "main"
+      },
+      {
+        "index": 119,
+        "round": 5,
+        "active": 1,
+        "event": "redirect",
+        "old": 16,
+        "new": 8,
+        "step": "main"
+      },
+      {
+        "index": 120,
+        "round": 5,
+        "active": 1,
+        "event": "loss",
+        "id": 8,
+        "owner": 2,
+        "actor": 1,
+        "kind": "unit",
+        "mode": "destroy",
+        "cause": "removal",
+        "token": false,
+        "step": "main"
+      },
+      {
+        "index": 121,
+        "round": 5,
+        "active": 1,
+        "event": "stack_pop",
+        "label": "targeted effect",
+        "step": "main"
+      },
+      {
+        "index": 122,
+        "round": 5,
+        "active": 1,
+        "event": "mana",
+        "player": 1,
+        "cost": 2,
+        "reason": "reanimate",
+        "left": 0,
+        "step": "main"
+      },
+      {
+        "index": 123,
+        "round": 5,
+        "active": 1,
+        "event": "develop",
+        "player": 1,
+        "id": 19,
+        "kind": "unit",
+        "power": 4,
+        "traits": [],
+        "commander": false,
+        "token": false,
+        "step": "main"
+      },
+      {
+        "index": 124,
+        "round": 5,
+        "active": 1,
+        "event": "reanimated",
+        "player": 1,
+        "step": "main"
+      },
+      {
+        "index": 125,
+        "round": 5,
+        "active": 2,
+        "event": "start",
+        "player": 2,
+        "mana": 6,
+        "step": "main"
+      },
+      {
+        "index": 126,
+        "round": 5,
+        "active": 2,
+        "event": "mana",
+        "player": 2,
+        "cost": 3,
+        "reason": "wipe",
+        "left": 3,
+        "step": "main"
+      },
+      {
+        "index": 127,
+        "round": 5,
+        "active": 2,
+        "event": "answer",
+        "player": 2,
+        "kind": "wipe",
+        "reason": "develop",
+        "step": "main"
+      },
+      {
+        "index": 128,
+        "round": 5,
+        "active": 2,
+        "event": "opponent_spell",
+        "player": 2,
+        "name": "Toxic Deluge",
+        "kind": "wipe",
+        "cost": 3,
+        "step": "main"
+      },
+      {
+        "index": 129,
+        "round": 5,
+        "active": 2,
+        "event": "mana",
+        "player": 0,
+        "cost": 0,
+        "reason": "cast:Flawless Maneuver",
+        "sources": [],
+        "step": "main"
+      },
+      {
+        "index": 130,
+        "round": 5,
+        "active": 2,
+        "event": "cast",
+        "card": "Flawless Maneuver#1",
+        "cost": "{2}{W}",
+        "tax": 0,
+        "mode": "indestructible",
+        "x": 0,
+        "step": "main"
+      },
+      {
+        "index": 131,
+        "round": 5,
+        "active": 2,
+        "event": "stack_push",
+        "label": "Flawless Maneuver",
+        "controller": 0,
+        "target": null,
+        "step": "main"
+      },
+      {
+        "index": 132,
+        "round": 5,
+        "active": 2,
+        "event": "resolution",
+        "card": "Flawless Maneuver#1",
+        "success": true,
+        "step": "main"
+      },
+      {
+        "index": 133,
+        "round": 5,
+        "active": 2,
+        "event": "stack_pop",
+        "label": "Flawless Maneuver",
+        "step": "main"
+      },
+      {
+        "index": 134,
+        "round": 5,
+        "active": 2,
+        "event": "protected",
+        "reason": "wipe",
+        "step": "main"
+      }
+    ],
+    "event_count": 165
+  },
+  {
+    "variant": "Reference",
+    "seed": 5400000013,
+    "outcome": "loss",
+    "decisions": [
+      {
+        "kind": "before_blockers",
+        "context": {
+          "turn": 4,
+          "round": 4,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 1,
+          "red_available": true,
+          "life": 38,
+          "board": [
+            {
+              "uid": 1,
+              "name": "City of Brass",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Spectator Seating",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Reflecting Pool",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": true
+            },
+            {
+              "uid": 7,
+              "name": "Arena of Glory",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "@Warrior",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            40,
+            37,
+            40
+          ]
+        },
+        "legal_blockers": []
+      },
+      {
+        "kind": "before_blockers",
+        "context": {
+          "turn": 5,
+          "round": 5,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 0,
+          "red_available": false,
+          "life": 39,
+          "board": [
+            {
+              "uid": 1,
+              "name": "City of Brass",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Spectator Seating",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Reflecting Pool",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": true
+            },
+            {
+              "uid": 7,
+              "name": "Arena of Glory",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 14,
+              "name": "Venerated Stormsinger",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "@Warrior",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            35,
+            35,
+            31
+          ]
+        },
+        "legal_blockers": [
+          {
+            "blocker": "unit",
+            "owner": 1,
+            "blocks": [
+              "Zurgo Stormrender",
+              "@Warrior"
+            ]
+          },
+          {
+            "blocker": "unit",
+            "owner": 3,
+            "blocks": [
+              "Elas il-Kor, Sadistic Pilgrim"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "cast_choice",
+        "card": "Untimely Malfunction",
+        "mode": "unblock",
+        "target": null,
+        "targets": [
+          "unit",
+          "unit"
+        ],
+        "context": {
+          "turn": 5,
+          "round": 5,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 0,
+          "red_available": false,
+          "life": 39,
+          "board": [
+            {
+              "uid": 1,
+              "name": "City of Brass",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Spectator Seating",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Reflecting Pool",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": true
+            },
+            {
+              "uid": 7,
+              "name": "Arena of Glory",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 14,
+              "name": "Venerated Stormsinger",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "@Warrior",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            35,
+            35,
+            31
+          ]
+        },
+        "resolved_cast": false
+      },
+      {
+        "kind": "before_blockers",
+        "context": {
+          "turn": 6,
+          "round": 6,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 1,
+          "red_available": true,
+          "life": 41,
+          "board": [
+            {
+              "uid": 1,
+              "name": "City of Brass",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Spectator Seating",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Reflecting Pool",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": true
+            },
+            {
+              "uid": 7,
+              "name": "Arena of Glory",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 14,
+              "name": "Venerated Stormsinger",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 18,
+              "name": "Shadowy Backstreet",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 19,
+              "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 20,
+              "name": "@Warrior",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 16,
+              "name": "unit",
+              "owner": 2,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 17,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            22,
+            33,
+            27
+          ]
+        },
+        "legal_blockers": [
+          {
+            "blocker": "unit",
+            "owner": 2,
+            "blocks": [
+              "Zurgo Stormrender",
+              "@Warrior"
+            ]
+          },
+          {
+            "blocker": "unit",
+            "owner": 3,
+            "blocks": [
+              "Elas il-Kor, Sadistic Pilgrim"
+            ]
+          },
+          {
+            "blocker": "unit",
+            "owner": 3,
+            "blocks": [
+              "Elas il-Kor, Sadistic Pilgrim"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "cast_choice",
+        "card": "Untimely Malfunction",
+        "mode": "unblock",
+        "target": null,
+        "targets": [
+          "unit",
+          "unit"
+        ],
+        "context": {
+          "turn": 6,
+          "round": 6,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 1,
+          "red_available": true,
+          "life": 41,
+          "board": [
+            {
+              "uid": 1,
+              "name": "City of Brass",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Spectator Seating",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Reflecting Pool",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": true
+            },
+            {
+              "uid": 7,
+              "name": "Arena of Glory",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 14,
+              "name": "Venerated Stormsinger",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 18,
+              "name": "Shadowy Backstreet",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 19,
+              "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 20,
+              "name": "@Warrior",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 16,
+              "name": "unit",
+              "owner": 2,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 17,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            22,
+            33,
+            27
+          ]
+        },
+        "resolved_cast": false
+      },
+      {
+        "kind": "before_blockers",
+        "context": {
+          "turn": 7,
+          "round": 7,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 1,
+          "red_available": true,
+          "life": 48,
+          "board": [
+            {
+              "uid": 1,
+              "name": "City of Brass",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Spectator Seating",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Reflecting Pool",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": true
+            },
+            {
+              "uid": 7,
+              "name": "Arena of Glory",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "Venerated Stormsinger",
+              "owner": 0,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 18,
+              "name": "Shadowy Backstreet",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 19,
+              "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 24,
+              "name": "Sol Ring",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 25,
+              "name": "Delney, Streetwise Lookout",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 26,
+              "name": "Blood Artist",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 27,
+              "name": "@Warrior",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 28,
+              "name": "@Warrior",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 21,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 17,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 23,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            18,
+            5,
+            22
+          ]
+        },
+        "legal_blockers": []
+      }
+    ],
+    "followup_events": [],
+    "event_count": 310
+  },
+  {
+    "variant": "Reference",
+    "seed": 5400000017,
+    "outcome": "loss",
+    "decisions": [
+      {
+        "kind": "before_blockers",
+        "context": {
+          "turn": 3,
+          "round": 3,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 4,
+          "red_available": true,
+          "life": 40,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Luxury Suite",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Sol Ring",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Swamp",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Marionette Apprentice",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 5,
+              "name": "@Servo",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "Carrion Feeder",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 9,
+              "name": "Savai Triome",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            40,
+            40,
+            40
+          ]
+        },
+        "legal_blockers": []
+      },
+      {
+        "kind": "incoming_target",
+        "target": "Zurgo Stormrender",
+        "value": 5.4,
+        "commander": true,
+        "mode": "exile",
+        "context": {
+          "turn": 4,
+          "round": 4,
+          "phase": "main",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 3,
+          "red_available": true,
+          "life": 37,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Luxury Suite",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Sol Ring",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Swamp",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Marionette Apprentice",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "@Servo",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 6,
+              "name": "Carrion Feeder",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "Savai Triome",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "Spectator Seating",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            37,
+            40,
+            40
+          ]
+        },
+        "incoming_resolved": false,
+        "target_still_present": true
+      },
+      {
+        "kind": "cast_choice",
+        "card": "Untimely Malfunction",
+        "mode": "redirect",
+        "target": null,
+        "targets": [],
+        "context": {
+          "turn": 4,
+          "round": 4,
+          "phase": "main",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 3,
+          "red_available": true,
+          "life": 37,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Luxury Suite",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Sol Ring",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Swamp",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Marionette Apprentice",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "@Servo",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 6,
+              "name": "Carrion Feeder",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "Savai Triome",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "Spectator Seating",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            37,
+            40,
+            40
+          ]
+        },
+        "resolved_cast": true
+      }
+    ],
+    "followup_events": [
+      {
+        "index": 89,
+        "round": 4,
+        "active": 1,
+        "event": "opponent_spell",
+        "player": 1,
+        "name": "Chaos Warp",
+        "kind": "remove",
+        "cost": 3,
+        "step": "main"
+      },
+      {
+        "index": 90,
+        "round": 4,
+        "active": 1,
+        "event": "stack_push",
+        "label": "targeted effect",
+        "controller": 1,
+        "target": 14,
+        "step": "main"
+      },
+      {
+        "index": 91,
+        "round": 4,
+        "active": 1,
+        "event": "mana",
+        "player": 0,
+        "cost": 2,
+        "reason": "cast:Untimely Malfunction",
+        "sources": [
+          "Savai Triome",
+          "Sol Ring"
+        ],
+        "step": "main"
+      },
+      {
+        "index": 92,
+        "round": 4,
+        "active": 1,
+        "event": "cast",
+        "card": "Untimely Malfunction#1",
+        "cost": "{1}{R}",
+        "tax": 0,
+        "mode": "redirect",
+        "x": 0,
+        "step": "main"
+      },
+      {
+        "index": 93,
+        "round": 4,
+        "active": 1,
+        "event": "stack_push",
+        "label": "Untimely Malfunction",
+        "controller": 0,
+        "target": null,
+        "step": "main"
+      },
+      {
+        "index": 94,
+        "round": 4,
+        "active": 1,
+        "event": "resolution",
+        "card": "Untimely Malfunction#1",
+        "success": true,
+        "step": "main"
+      },
+      {
+        "index": 95,
+        "round": 4,
+        "active": 1,
+        "event": "stack_pop",
+        "label": "Untimely Malfunction",
+        "step": "main"
+      },
+      {
+        "index": 96,
+        "round": 4,
+        "active": 1,
+        "event": "redirect",
+        "old": 14,
+        "new": 10,
+        "step": "main"
+      },
+      {
+        "index": 97,
+        "round": 4,
+        "active": 1,
+        "event": "loss",
+        "id": 10,
+        "owner": 1,
+        "actor": 1,
+        "kind": "unit",
+        "mode": "exile",
+        "cause": "removal",
+        "token": false,
+        "step": "main"
+      },
+      {
+        "index": 98,
+        "round": 4,
+        "active": 1,
+        "event": "stack_pop",
+        "label": "targeted effect",
+        "step": "main"
+      },
+      {
+        "index": 99,
+        "round": 4,
+        "active": 1,
+        "event": "mana",
+        "player": 1,
+        "cost": 2,
+        "reason": "ramp",
+        "left": 0,
+        "step": "main"
+      },
+      {
+        "index": 100,
+        "round": 4,
+        "active": 1,
+        "event": "develop",
+        "player": 1,
+        "id": 15,
+        "kind": "mana_rock",
+        "power": 0,
+        "traits": [],
+        "commander": false,
+        "token": false,
+        "step": "main"
+      },
+      {
+        "index": 101,
+        "round": 4,
+        "active": 1,
+        "event": "body_unaffordable",
+        "player": 1,
+        "cost": 4,
+        "step": "main"
+      },
+      {
+        "index": 102,
+        "round": 4,
+        "active": 2,
+        "event": "start",
+        "player": 2,
+        "mana": 4,
+        "step": "main"
+      },
+      {
+        "index": 103,
+        "round": 4,
+        "active": 2,
+        "event": "mana",
+        "player": 2,
+        "cost": 2,
+        "reason": "remove",
+        "left": 2,
+        "step": "main"
+      },
+      {
+        "index": 104,
+        "round": 4,
+        "active": 2,
+        "event": "answer",
+        "player": 2,
+        "kind": "remove",
+        "reason": "develop",
+        "step": "main"
+      },
+      {
+        "index": 105,
+        "round": 4,
+        "active": 2,
+        "event": "opponent_spell",
+        "player": 2,
+        "name": "Fateful Absence",
+        "kind": "remove",
+        "cost": 2,
+        "step": "main"
+      },
+      {
+        "index": 106,
+        "round": 4,
+        "active": 2,
+        "event": "stack_push",
+        "label": "targeted effect",
+        "controller": 2,
+        "target": 14,
+        "step": "main"
+      },
+      {
+        "index": 107,
+        "round": 4,
+        "active": 2,
+        "event": "response_window",
+        "reason": "removal",
+        "targets": [
+          14
+        ],
+        "affordable": {
+          "protect": 0,
+          "counter": 0
+        },
+        "step": "main"
+      },
+      {
+        "index": 108,
+        "round": 4,
+        "active": 2,
+        "event": "loss",
+        "id": 14,
+        "owner": 0,
+        "actor": 2,
+        "kind": "unit",
+        "mode": "destroy",
+        "cause": "removal",
+        "token": false,
+        "step": "main"
+      },
+      {
+        "index": 109,
+        "round": 4,
+        "active": 2,
+        "event": "trigger_queued",
+        "ability": "Marionette Apprentice",
+        "step": "main"
+      },
+      {
+        "index": 110,
+        "round": 4,
+        "active": 2,
+        "event": "trigger_resolved",
+        "ability": "Marionette Apprentice",
+        "step": "main"
+      },
+      {
+        "index": 111,
+        "round": 4,
+        "active": 2,
+        "event": "zurgo_effect",
+        "amount": 1,
+        "damage": false,
+        "source": "trigger",
+        "step": "main"
+      }
+    ],
+    "event_count": 215
+  },
+  {
+    "variant": "Pyroblast",
+    "seed": 5400000003,
+    "outcome": "loss",
+    "decisions": [
+      {
+        "kind": "counter_response",
+        "spell": "Negate",
+        "known_blue": true,
+        "context": {
+          "turn": 4,
+          "round": 4,
+          "phase": "main",
+          "hand": [
+            "Pyroblast"
+          ],
+          "mana": 3,
+          "red_available": true,
+          "life": 36,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Skullclamp",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "Godless Shrine",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 6,
+              "name": "Esper Sentinel",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "Vault of Champions",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "Sunbillow Verge",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            37,
+            40,
+            39
+          ]
+        }
+      },
+      {
+        "kind": "cast_choice",
+        "card": "Pyroblast",
+        "mode": null,
+        "target": "Negate",
+        "targets": [],
+        "context": {
+          "turn": 4,
+          "round": 4,
+          "phase": "main",
+          "hand": [
+            "Pyroblast"
+          ],
+          "mana": 3,
+          "red_available": true,
+          "life": 36,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Skullclamp",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "Godless Shrine",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 6,
+              "name": "Esper Sentinel",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "Vault of Champions",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "Sunbillow Verge",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            37,
+            40,
+            39
+          ]
+        },
+        "resolved_cast": true
+      }
+    ],
+    "followup_events": [
+      {
+        "index": 117,
+        "round": 4,
+        "active": 0,
+        "event": "opponent_zone",
+        "card": "Negate",
+        "owner": 3,
+        "zone": "graveyard",
+        "void": false,
+        "step": "main"
+      },
+      {
+        "index": 118,
+        "round": 4,
+        "active": 0,
+        "event": "stack_pop",
+        "label": "Pyroblast",
+        "step": "main"
+      },
+      {
+        "index": 119,
+        "round": 4,
+        "active": 0,
+        "event": "stack_pop",
+        "label": "Negate",
+        "step": "main"
+      },
+      {
+        "index": 120,
+        "round": 4,
+        "active": 0,
+        "event": "counter_overcome",
+        "player": 0,
+        "kind": "spell",
+        "step": "main"
+      },
+      {
+        "index": 121,
+        "round": 4,
+        "active": 0,
+        "event": "resolution",
+        "card": "Dark Ritual#1",
+        "success": true,
+        "step": "main"
+      },
+      {
+        "index": 122,
+        "round": 4,
+        "active": 0,
+        "event": "stack_pop",
+        "label": "Dark Ritual",
+        "step": "main"
+      },
+      {
+        "index": 123,
+        "round": 4,
+        "active": 0,
+        "event": "mana",
+        "player": 0,
+        "cost": 5,
+        "reason": "cast:Zurgo Stormrender",
+        "sources": [
+          "Mana Confluence",
+          "Vault of Champions"
+        ],
+        "step": "main"
+      },
+      {
+        "index": 124,
+        "round": 4,
+        "active": 0,
+        "event": "cast",
+        "card": "Zurgo Stormrender#1",
+        "cost": "{R}{W}{B}{2}",
+        "tax": 2,
+        "mode": null,
+        "x": 0,
+        "step": "main"
+      },
+      {
+        "index": 125,
+        "round": 4,
+        "active": 0,
+        "event": "stack_push",
+        "label": "Zurgo Stormrender",
+        "controller": 0,
+        "target": null,
+        "step": "main"
+      },
+      {
+        "index": 126,
+        "round": 4,
+        "active": 0,
+        "event": "resolution",
+        "card": "Zurgo Stormrender#1",
+        "success": true,
+        "step": "main"
+      },
+      {
+        "index": 127,
+        "round": 4,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 11,
+        "kind": "unit",
+        "power": 3,
+        "traits": [
+          "black",
+          "red",
+          "white"
+        ],
+        "commander": true,
+        "token": false,
+        "step": "main"
+      },
+      {
+        "index": 128,
+        "round": 4,
+        "active": 0,
+        "event": "stack_pop",
+        "label": "Zurgo Stormrender",
+        "step": "main"
+      },
+      {
+        "index": 129,
+        "round": 4,
+        "active": 0,
+        "event": "attack",
+        "player": 0,
+        "assignments": [
+          [
+            6,
+            2
+          ]
+        ],
+        "step": "combat"
+      },
+      {
+        "index": 130,
+        "round": 4,
+        "active": 0,
+        "event": "blocks",
+        "player": 0,
+        "blocks": [],
+        "step": "combat"
+      },
+      {
+        "index": 131,
+        "round": 4,
+        "active": 0,
+        "event": "damage",
+        "source": 6,
+        "player": 2,
+        "amount": 1,
+        "commander": false,
+        "step": 1
+      },
+      {
+        "index": 132,
+        "round": 5,
+        "active": 1,
+        "event": "start",
+        "player": 1,
+        "mana": 6,
+        "step": "main"
+      },
+      {
+        "index": 133,
+        "round": 5,
+        "active": 1,
+        "event": "mana",
+        "player": 1,
+        "cost": 4,
+        "reason": "commander",
+        "left": 2,
+        "step": "main"
+      },
+      {
+        "index": 134,
+        "round": 5,
+        "active": 1,
+        "event": "develop",
+        "player": 1,
+        "id": 16,
+        "kind": "unit",
+        "power": 2,
+        "traits": [
+          "vigilance",
+          "white",
+          "blue",
+          "black"
+        ],
+        "commander": true,
+        "token": false,
+        "step": "main"
+      },
+      {
+        "index": 135,
+        "round": 5,
+        "active": 1,
+        "event": "mana",
+        "player": 1,
+        "cost": 2,
+        "reason": "reanimate",
+        "left": 0,
+        "step": "main"
+      }
+    ],
+    "event_count": 184
+  },
+  {
+    "variant": "Pyroblast",
+    "seed": 5400000032,
+    "outcome": "loss",
+    "decisions": [
+      {
+        "kind": "counter_response",
+        "spell": "Negate",
+        "known_blue": true,
+        "context": {
+          "turn": 7,
+          "round": 7,
+          "phase": "combat",
+          "hand": [
+            "Pyroblast"
+          ],
+          "mana": 3,
+          "red_available": false,
+          "life": 33,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Sol Ring",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Lightning Greaves",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Phyrexian Tower",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "Exotic Orchard",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 22,
+              "name": "Battle Angels of Tyr",
+              "owner": 0,
+              "power": 4,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 28,
+              "name": "Carrion Feeder",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 35,
+              "name": "Arena of Glory",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 19,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 31,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 32,
+              "name": "unit",
+              "owner": 1,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 21,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 33,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 27,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 34,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            19,
+            14,
+            9
+          ]
+        }
+      }
+    ],
+    "followup_events": [],
+    "event_count": 271
+  },
+  {
+    "variant": "Red Elemental Blast",
+    "seed": 5400000003,
+    "outcome": "loss",
+    "decisions": [
+      {
+        "kind": "counter_response",
+        "spell": "Negate",
+        "known_blue": true,
+        "context": {
+          "turn": 4,
+          "round": 4,
+          "phase": "main",
+          "hand": [
+            "Red Elemental Blast"
+          ],
+          "mana": 3,
+          "red_available": true,
+          "life": 36,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Skullclamp",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "Godless Shrine",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 6,
+              "name": "Esper Sentinel",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "Vault of Champions",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "Sunbillow Verge",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            37,
+            40,
+            39
+          ]
+        }
+      },
+      {
+        "kind": "cast_choice",
+        "card": "Red Elemental Blast",
+        "mode": null,
+        "target": "Negate",
+        "targets": [],
+        "context": {
+          "turn": 4,
+          "round": 4,
+          "phase": "main",
+          "hand": [
+            "Red Elemental Blast"
+          ],
+          "mana": 3,
+          "red_available": true,
+          "life": 36,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Skullclamp",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "Godless Shrine",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 6,
+              "name": "Esper Sentinel",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "Vault of Champions",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "Sunbillow Verge",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            37,
+            40,
+            39
+          ]
+        },
+        "resolved_cast": true
+      }
+    ],
+    "followup_events": [
+      {
+        "index": 111,
+        "round": 4,
+        "active": 0,
+        "event": "opponent_zone",
+        "card": "Negate",
+        "owner": 3,
+        "zone": "stack",
+        "void": false,
+        "step": "main"
+      },
+      {
+        "index": 112,
+        "round": 4,
+        "active": 0,
+        "event": "stack_push",
+        "label": "Negate",
+        "controller": 3,
+        "target": null,
+        "step": "main"
+      },
+      {
+        "index": 113,
+        "round": 4,
+        "active": 0,
+        "event": "mana",
+        "player": 0,
+        "cost": 1,
+        "reason": "cast:Red Elemental Blast",
+        "sources": [
+          "Sunbillow Verge"
+        ],
+        "step": "main"
+      },
+      {
+        "index": 114,
+        "round": 4,
+        "active": 0,
+        "event": "cast",
+        "card": "Red Elemental Blast#1",
+        "cost": "{R}",
+        "tax": 0,
+        "mode": null,
+        "x": 0,
+        "step": "main"
+      },
+      {
+        "index": 115,
+        "round": 4,
+        "active": 0,
+        "event": "stack_push",
+        "label": "Red Elemental Blast",
+        "controller": 0,
+        "target": null,
+        "step": "main"
+      },
+      {
+        "index": 116,
+        "round": 4,
+        "active": 0,
+        "event": "resolution",
+        "card": "Red Elemental Blast#1",
+        "success": true,
+        "step": "main"
+      },
+      {
+        "index": 117,
+        "round": 4,
+        "active": 0,
+        "event": "opponent_zone",
+        "card": "Negate",
+        "owner": 3,
+        "zone": "graveyard",
+        "void": false,
+        "step": "main"
+      },
+      {
+        "index": 118,
+        "round": 4,
+        "active": 0,
+        "event": "stack_pop",
+        "label": "Red Elemental Blast",
+        "step": "main"
+      },
+      {
+        "index": 119,
+        "round": 4,
+        "active": 0,
+        "event": "stack_pop",
+        "label": "Negate",
+        "step": "main"
+      },
+      {
+        "index": 120,
+        "round": 4,
+        "active": 0,
+        "event": "counter_overcome",
+        "player": 0,
+        "kind": "spell",
+        "step": "main"
+      },
+      {
+        "index": 121,
+        "round": 4,
+        "active": 0,
+        "event": "resolution",
+        "card": "Dark Ritual#1",
+        "success": true,
+        "step": "main"
+      },
+      {
+        "index": 122,
+        "round": 4,
+        "active": 0,
+        "event": "stack_pop",
+        "label": "Dark Ritual",
+        "step": "main"
+      },
+      {
+        "index": 123,
+        "round": 4,
+        "active": 0,
+        "event": "mana",
+        "player": 0,
+        "cost": 5,
+        "reason": "cast:Zurgo Stormrender",
+        "sources": [
+          "Mana Confluence",
+          "Vault of Champions"
+        ],
+        "step": "main"
+      },
+      {
+        "index": 124,
+        "round": 4,
+        "active": 0,
+        "event": "cast",
+        "card": "Zurgo Stormrender#1",
+        "cost": "{R}{W}{B}{2}",
+        "tax": 2,
+        "mode": null,
+        "x": 0,
+        "step": "main"
+      },
+      {
+        "index": 125,
+        "round": 4,
+        "active": 0,
+        "event": "stack_push",
+        "label": "Zurgo Stormrender",
+        "controller": 0,
+        "target": null,
+        "step": "main"
+      },
+      {
+        "index": 126,
+        "round": 4,
+        "active": 0,
+        "event": "resolution",
+        "card": "Zurgo Stormrender#1",
+        "success": true,
+        "step": "main"
+      },
+      {
+        "index": 127,
+        "round": 4,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 11,
+        "kind": "unit",
+        "power": 3,
+        "traits": [
+          "black",
+          "red",
+          "white"
+        ],
+        "commander": true,
+        "token": false,
+        "step": "main"
+      },
+      {
+        "index": 128,
+        "round": 4,
+        "active": 0,
+        "event": "stack_pop",
+        "label": "Zurgo Stormrender",
+        "step": "main"
+      },
+      {
+        "index": 129,
+        "round": 4,
+        "active": 0,
+        "event": "attack",
+        "player": 0,
+        "assignments": [
+          [
+            6,
+            2
+          ]
+        ],
+        "step": "combat"
+      },
+      {
+        "index": 130,
+        "round": 4,
+        "active": 0,
+        "event": "blocks",
+        "player": 0,
+        "blocks": [],
+        "step": "combat"
+      },
+      {
+        "index": 131,
+        "round": 4,
+        "active": 0,
+        "event": "damage",
+        "source": 6,
+        "player": 2,
+        "amount": 1,
+        "commander": false,
+        "step": 1
+      },
+      {
+        "index": 132,
+        "round": 5,
+        "active": 1,
+        "event": "start",
+        "player": 1,
+        "mana": 6,
+        "step": "main"
+      },
+      {
+        "index": 133,
+        "round": 5,
+        "active": 1,
+        "event": "mana",
+        "player": 1,
+        "cost": 4,
+        "reason": "commander",
+        "left": 2,
+        "step": "main"
+      },
+      {
+        "index": 134,
+        "round": 5,
+        "active": 1,
+        "event": "develop",
+        "player": 1,
+        "id": 16,
+        "kind": "unit",
+        "power": 2,
+        "traits": [
+          "vigilance",
+          "white",
+          "blue",
+          "black"
+        ],
+        "commander": true,
+        "token": false,
+        "step": "main"
+      },
+      {
+        "index": 135,
+        "round": 5,
+        "active": 1,
+        "event": "mana",
+        "player": 1,
+        "cost": 2,
+        "reason": "reanimate",
+        "left": 0,
+        "step": "main"
+      }
+    ],
+    "event_count": 184
+  },
+  {
+    "variant": "Red Elemental Blast",
+    "seed": 5400000032,
+    "outcome": "loss",
+    "decisions": [
+      {
+        "kind": "counter_response",
+        "spell": "Negate",
+        "known_blue": true,
+        "context": {
+          "turn": 7,
+          "round": 7,
+          "phase": "combat",
+          "hand": [
+            "Red Elemental Blast"
+          ],
+          "mana": 3,
+          "red_available": false,
+          "life": 33,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Sol Ring",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Lightning Greaves",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Phyrexian Tower",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "Exotic Orchard",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 22,
+              "name": "Battle Angels of Tyr",
+              "owner": 0,
+              "power": 4,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 28,
+              "name": "Carrion Feeder",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 35,
+              "name": "Arena of Glory",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 19,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 31,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 32,
+              "name": "unit",
+              "owner": 1,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 21,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 33,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 27,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 34,
+              "name": "unit",
+              "owner": 3,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            19,
+            14,
+            9
+          ]
+        }
+      }
+    ],
+    "followup_events": [],
+    "event_count": 271
+  },
+  {
+    "variant": "Reference",
+    "seed": 5400000036,
+    "outcome": "loss",
+    "decisions": [
+      {
+        "kind": "before_blockers",
+        "context": {
+          "turn": 7,
+          "round": 7,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 2,
+          "red_available": true,
+          "life": 41,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Vault of Champions",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Carrion Feeder",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Arena of Glory",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "Luxury Suite",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "Bleachbone Verge",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "Venerated Stormsinger",
+              "owner": 0,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 16,
+              "name": "Swamp",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 17,
+              "name": "Pitiless Plunderer",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 22,
+              "name": "Caesar, Legion's Emperor",
+              "owner": 0,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 23,
+              "name": "Fell the Profane // Fell Mire",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 29,
+              "name": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 32,
+              "name": "@Cat Warrior",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 33,
+              "name": "Arabella, Abandoned Doll",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 34,
+              "name": "@Treasure",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 38,
+              "name": "@Warrior",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 39,
+              "name": "@Soldier",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 40,
+              "name": "@Soldier",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 41,
+              "name": "@Treasure",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 35,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 18,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 19,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 6,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 21,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            22,
+            25,
+            31
+          ]
+        },
+        "legal_blockers": [
+          {
+            "blocker": "unit",
+            "owner": 1,
+            "blocks": [
+              "Venerated Stormsinger",
+              "@Warrior",
+              "@Soldier",
+              "@Soldier"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "cast_choice",
+        "card": "Untimely Malfunction",
+        "mode": "unblock",
+        "target": null,
+        "targets": [
+          "unit"
+        ],
+        "context": {
+          "turn": 7,
+          "round": 7,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 2,
+          "red_available": true,
+          "life": 41,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Vault of Champions",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "Carrion Feeder",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Arena of Glory",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "Luxury Suite",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "Bleachbone Verge",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "Venerated Stormsinger",
+              "owner": 0,
+              "power": 3,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 16,
+              "name": "Swamp",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 17,
+              "name": "Pitiless Plunderer",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 22,
+              "name": "Caesar, Legion's Emperor",
+              "owner": 0,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 23,
+              "name": "Fell the Profane // Fell Mire",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 29,
+              "name": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 32,
+              "name": "@Cat Warrior",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 33,
+              "name": "Arabella, Abandoned Doll",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 34,
+              "name": "@Treasure",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 38,
+              "name": "@Warrior",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 39,
+              "name": "@Soldier",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 40,
+              "name": "@Soldier",
+              "owner": 0,
+              "power": 1,
+              "tapped": true,
+              "token": true,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 41,
+              "name": "@Treasure",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 35,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 18,
+              "name": "mana_rock",
+              "owner": 2,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 19,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 6,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 21,
+              "name": "unit",
+              "owner": 3,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            22,
+            25,
+            31
+          ]
+        },
+        "resolved_cast": true
+      }
+    ],
+    "followup_events": [
+      {
+        "index": 236,
+        "round": 7,
+        "active": 0,
+        "event": "zurgo_effect",
+        "amount": 1,
+        "damage": false,
+        "source": "trigger",
+        "step": "combat"
+      },
+      {
+        "index": 237,
+        "round": 7,
+        "active": 0,
+        "event": "loss",
+        "id": 34,
+        "owner": 0,
+        "actor": 0,
+        "kind": "treasure",
+        "mode": "sacrifice",
+        "cause": "treasure_mana",
+        "token": true,
+        "step": "combat"
+      },
+      {
+        "index": 238,
+        "round": 7,
+        "active": 0,
+        "event": "mana",
+        "player": 0,
+        "cost": 2,
+        "reason": "cast:Untimely Malfunction",
+        "sources": [
+          "@Treasure",
+          "Bleachbone Verge"
+        ],
+        "step": "combat"
+      },
+      {
+        "index": 239,
+        "round": 7,
+        "active": 0,
+        "event": "cast",
+        "card": "Untimely Malfunction#1",
+        "cost": "{1}{R}",
+        "tax": 0,
+        "mode": "unblock",
+        "x": 0,
+        "step": "combat"
+      },
+      {
+        "index": 240,
+        "round": 7,
+        "active": 0,
+        "event": "stack_push",
+        "label": "Untimely Malfunction",
+        "controller": 0,
+        "target": null,
+        "step": "combat"
+      },
+      {
+        "index": 241,
+        "round": 7,
+        "active": 0,
+        "event": "resolution",
+        "card": "Untimely Malfunction#1",
+        "success": true,
+        "step": "combat"
+      },
+      {
+        "index": 242,
+        "round": 7,
+        "active": 0,
+        "event": "stack_pop",
+        "label": "Untimely Malfunction",
+        "step": "combat"
+      },
+      {
+        "index": 243,
+        "round": 7,
+        "active": 0,
+        "event": "blocks",
+        "player": 0,
+        "blocks": [],
+        "step": "combat"
+      },
+      {
+        "index": 244,
+        "round": 7,
+        "active": 0,
+        "event": "damage",
+        "source": 13,
+        "player": 1,
+        "amount": 3,
+        "commander": false,
+        "step": 1
+      },
+      {
+        "index": 245,
+        "round": 7,
+        "active": 0,
+        "event": "damage",
+        "source": 38,
+        "player": 1,
+        "amount": 1,
+        "commander": false,
+        "step": 1
+      },
+      {
+        "index": 246,
+        "round": 7,
+        "active": 0,
+        "event": "damage",
+        "source": 39,
+        "player": 1,
+        "amount": 1,
+        "commander": false,
+        "step": 1
+      },
+      {
+        "index": 247,
+        "round": 7,
+        "active": 0,
+        "event": "damage",
+        "source": 40,
+        "player": 1,
+        "amount": 1,
+        "commander": false,
+        "step": 1
+      },
+      {
+        "index": 248,
+        "round": 7,
+        "active": 0,
+        "event": "loss",
+        "id": 38,
+        "owner": 0,
+        "actor": 0,
+        "kind": "unit",
+        "mode": "sacrifice",
+        "cause": "Carrion Feeder",
+        "token": true,
+        "step": "post"
+      },
+      {
+        "index": 249,
+        "round": 7,
+        "active": 0,
+        "event": "trigger_queued",
+        "ability": "Zurgo Stormrender",
+        "step": "post"
+      },
+      {
+        "index": 250,
+        "round": 7,
+        "active": 0,
+        "event": "trigger_queued",
+        "ability": "Pitiless Plunderer",
+        "step": "post"
+      },
+      {
+        "index": 251,
+        "round": 7,
+        "active": 0,
+        "event": "trigger_queued",
+        "ability": "Venerated Stormsinger",
+        "step": "post"
+      },
+      {
+        "index": 252,
+        "round": 7,
+        "active": 0,
+        "event": "trigger_resolved",
+        "ability": "Venerated Stormsinger",
+        "step": "post"
+      },
+      {
+        "index": 253,
+        "round": 7,
+        "active": 0,
+        "event": "zurgo_effect",
+        "amount": 1,
+        "damage": false,
+        "source": "trigger",
+        "step": "post"
+      },
+      {
+        "index": 254,
+        "round": 7,
+        "active": 0,
+        "event": "trigger_resolved",
+        "ability": "Pitiless Plunderer",
+        "step": "post"
+      }
+    ],
+    "event_count": 397
+  },
+  {
+    "variant": "Reference",
+    "seed": 5400000037,
+    "outcome": "loss",
+    "decisions": [
+      {
+        "kind": "before_blockers",
+        "context": {
+          "turn": 3,
+          "round": 3,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 0,
+          "red_available": false,
+          "life": 37,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Blood Crypt",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "Shadowy Backstreet",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "Belladonna Took",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            40,
+            40,
+            40
+          ]
+        },
+        "legal_blockers": [
+          {
+            "blocker": "unit",
+            "owner": 3,
+            "blocks": [
+              "Elas il-Kor, Sadistic Pilgrim"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "cast_choice",
+        "card": "Untimely Malfunction",
+        "mode": "unblock",
+        "target": null,
+        "targets": [
+          "unit"
+        ],
+        "context": {
+          "turn": 3,
+          "round": 3,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 0,
+          "red_available": false,
+          "life": 37,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Blood Crypt",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "Shadowy Backstreet",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "Belladonna Took",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            40,
+            40,
+            40
+          ]
+        },
+        "resolved_cast": false
+      },
+      {
+        "kind": "before_blockers",
+        "context": {
+          "turn": 5,
+          "round": 5,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 1,
+          "red_available": true,
+          "life": 34,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Blood Crypt",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "Shadowy Backstreet",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "Belladonna Took",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "Phyrexian Tower",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "Godless Shrine",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "engine",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            40,
+            40,
+            38
+          ]
+        },
+        "legal_blockers": [
+          {
+            "blocker": "unit",
+            "owner": 3,
+            "blocks": [
+              "Elas il-Kor, Sadistic Pilgrim"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "cast_choice",
+        "card": "Untimely Malfunction",
+        "mode": "unblock",
+        "target": null,
+        "targets": [
+          "unit"
+        ],
+        "context": {
+          "turn": 5,
+          "round": 5,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 1,
+          "red_available": true,
+          "life": 34,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Blood Crypt",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "Shadowy Backstreet",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "Belladonna Took",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "Phyrexian Tower",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "Godless Shrine",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "engine",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            40,
+            40,
+            38
+          ]
+        },
+        "resolved_cast": false
+      },
+      {
+        "kind": "before_blockers",
+        "context": {
+          "turn": 6,
+          "round": 6,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 3,
+          "red_available": true,
+          "life": 37,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Blood Crypt",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "Shadowy Backstreet",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "Belladonna Took",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "Phyrexian Tower",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "Godless Shrine",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 16,
+              "name": "Gravecrawler",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 18,
+              "name": "Savai Triome",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 19,
+              "name": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 20,
+              "name": "@Cat Warrior",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 17,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "engine",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            40,
+            40,
+            34
+          ]
+        },
+        "legal_blockers": [
+          {
+            "blocker": "unit",
+            "owner": 3,
+            "blocks": [
+              "Elas il-Kor, Sadistic Pilgrim"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "cast_choice",
+        "card": "Untimely Malfunction",
+        "mode": "unblock",
+        "target": null,
+        "targets": [
+          "unit"
+        ],
+        "context": {
+          "turn": 6,
+          "round": 6,
+          "phase": "combat",
+          "hand": [
+            "Untimely Malfunction"
+          ],
+          "mana": 3,
+          "red_available": true,
+          "life": 37,
+          "board": [
+            {
+              "uid": 1,
+              "name": "Mana Confluence",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 3,
+              "name": "Blood Crypt",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 4,
+              "name": "Elas il-Kor, Sadistic Pilgrim",
+              "owner": 0,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": true
+            },
+            {
+              "uid": 6,
+              "name": "Shadowy Backstreet",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 7,
+              "name": "Belladonna Took",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 11,
+              "name": "Phyrexian Tower",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 12,
+              "name": "Zurgo Stormrender",
+              "owner": 0,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 15,
+              "name": "Godless Shrine",
+              "owner": 0,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 16,
+              "name": "Gravecrawler",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 18,
+              "name": "Savai Triome",
+              "owner": 0,
+              "power": 0,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 19,
+              "name": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+              "owner": 0,
+              "power": 1,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 20,
+              "name": "@Cat Warrior",
+              "owner": 0,
+              "power": 2,
+              "tapped": false,
+              "token": true,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 8,
+              "name": "unit",
+              "owner": 1,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 13,
+              "name": "unit",
+              "owner": 1,
+              "power": 2,
+              "tapped": true,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 17,
+              "name": "mana_rock",
+              "owner": 1,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 9,
+              "name": "unit",
+              "owner": 2,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 14,
+              "name": "unit",
+              "owner": 2,
+              "power": 4,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 2,
+              "name": "mana_rock",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            },
+            {
+              "uid": 5,
+              "name": "unit",
+              "owner": 3,
+              "power": 3,
+              "tapped": false,
+              "token": false,
+              "commander": true,
+              "attacking": false
+            },
+            {
+              "uid": 10,
+              "name": "engine",
+              "owner": 3,
+              "power": 0,
+              "tapped": false,
+              "token": false,
+              "commander": false,
+              "attacking": false
+            }
+          ],
+          "opponent_life": [
+            40,
+            40,
+            34
+          ]
+        },
+        "resolved_cast": true
+      }
+    ],
+    "followup_events": [
+      {
+        "index": 132,
+        "round": 6,
+        "active": 0,
+        "event": "stack_pop",
+        "label": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+        "step": "main"
+      },
+      {
+        "index": 133,
+        "round": 6,
+        "active": 0,
+        "event": "attack",
+        "player": 0,
+        "assignments": [
+          [
+            4,
+            3
+          ]
+        ],
+        "step": "combat"
+      },
+      {
+        "index": 134,
+        "round": 6,
+        "active": 0,
+        "event": "mana",
+        "player": 0,
+        "cost": 2,
+        "reason": "cast:Untimely Malfunction",
+        "sources": [
+          "Blood Crypt",
+          "Godless Shrine"
+        ],
+        "step": "combat"
+      },
+      {
+        "index": 135,
+        "round": 6,
+        "active": 0,
+        "event": "cast",
+        "card": "Untimely Malfunction#1",
+        "cost": "{1}{R}",
+        "tax": 0,
+        "mode": "unblock",
+        "x": 0,
+        "step": "combat"
+      },
+      {
+        "index": 136,
+        "round": 6,
+        "active": 0,
+        "event": "stack_push",
+        "label": "Untimely Malfunction",
+        "controller": 0,
+        "target": null,
+        "step": "combat"
+      },
+      {
+        "index": 137,
+        "round": 6,
+        "active": 0,
+        "event": "resolution",
+        "card": "Untimely Malfunction#1",
+        "success": true,
+        "step": "combat"
+      },
+      {
+        "index": 138,
+        "round": 6,
+        "active": 0,
+        "event": "stack_pop",
+        "label": "Untimely Malfunction",
+        "step": "combat"
+      },
+      {
+        "index": 139,
+        "round": 6,
+        "active": 0,
+        "event": "blocks",
+        "player": 0,
+        "blocks": [],
+        "step": "combat"
+      },
+      {
+        "index": 140,
+        "round": 6,
+        "active": 0,
+        "event": "damage",
+        "source": 4,
+        "player": 3,
+        "amount": 2,
+        "commander": false,
+        "step": 1
+      },
+      {
+        "index": 141,
+        "round": 6,
+        "active": 1,
+        "event": "start",
+        "player": 1,
+        "mana": 7,
+        "step": "main"
+      },
+      {
+        "index": 142,
+        "round": 6,
+        "active": 1,
+        "event": "mana",
+        "player": 1,
+        "cost": 1,
+        "reason": "routine",
+        "left": 6,
+        "step": "main"
+      },
+      {
+        "index": 143,
+        "round": 6,
+        "active": 1,
+        "event": "mana",
+        "player": 0,
+        "cost": 1,
+        "reason": "cast:Swords to Plowshares",
+        "sources": [
+          "Mana Confluence"
+        ],
+        "step": "combat"
+      },
+      {
+        "index": 144,
+        "round": 6,
+        "active": 1,
+        "event": "cast",
+        "card": "Swords to Plowshares#1",
+        "cost": "{W}",
+        "tax": 0,
+        "mode": null,
+        "x": 0,
+        "step": "combat"
+      },
+      {
+        "index": 145,
+        "round": 6,
+        "active": 1,
+        "event": "stack_push",
+        "label": "Swords to Plowshares",
+        "controller": 0,
+        "target": 8,
+        "step": "combat"
+      },
+      {
+        "index": 146,
+        "round": 6,
+        "active": 1,
+        "event": "resolution",
+        "card": "Swords to Plowshares#1",
+        "success": true,
+        "step": "combat"
+      },
+      {
+        "index": 147,
+        "round": 6,
+        "active": 1,
+        "event": "stack_push",
+        "label": "targeted effect",
+        "controller": 0,
+        "target": 8,
+        "step": "combat"
+      },
+      {
+        "index": 148,
+        "round": 6,
+        "active": 1,
+        "event": "loss",
+        "id": 8,
+        "owner": 1,
+        "actor": 0,
+        "kind": "unit",
+        "mode": "exile",
+        "cause": "removal",
+        "token": false,
+        "step": "combat"
+      },
+      {
+        "index": 149,
+        "round": 6,
+        "active": 1,
+        "event": "stack_pop",
+        "label": "targeted effect",
+        "step": "combat"
+      },
+      {
+        "index": 150,
+        "round": 6,
+        "active": 1,
+        "event": "stack_pop",
+        "label": "Swords to Plowshares",
+        "step": "combat"
+      }
+    ],
+    "event_count": 155
+  }
+]
