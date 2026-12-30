@@ -47,7 +47,9 @@ Swap Signal Review is a decision check within this command.
 9. Publish the complete shared HTML report and verify GitHub Pages. Include
    pre/post tags, retest outcomes, tested swap sets, split and reference,
    qualitative review, pending decisions and approved changes. Offer relevant
-   next steps from SWAP_TESTS.md without starting another run.
+   next steps from SWAP_TESTS.md without starting another run. Rank the
+   options for the current result, including a full-pool or sequential repeat
+   when the changed reference or unresolved interactions justify it.
 
 ## Review modes
 
