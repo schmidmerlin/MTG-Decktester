@@ -28,7 +28,20 @@ class CombatRules:
                 if 'firebending' in getattr(attacker, 'subtypes', ()):
                     self.queue_ability(attacker, 'Firebending 1',
                                        lambda: self.floating.append('R'), attack=True)
-            for source in list(self.players[0].board):
+            # Triggers are popped last-in-first-out. Resolve token makers
+            # before Redoubled so it sees their tokens. If Caesar has no
+            # sacrifice yet, resolve other token makers before Caesar too.
+            caesar = "Caesar, Legion's Emperor"
+            def stack_order(x):
+                name = self.name(x)
+                if name == 'Redoubled Stormsinger':
+                    return 0
+                if name == caesar and not any(u is not x for u in self.units(0)):
+                    return 1
+                if name == caesar:
+                    return 3
+                return 2
+            for source in sorted(self.players[0].board, key=stack_order):
                 if source.phased:
                     continue
                 name = self.name(source)
@@ -115,7 +128,7 @@ class CombatRules:
                     max(options, key=lambda x: x.power).tapped = True
         elif name == 'Mardu Siegebreaker':
             key = self.exiled_links.get(source.uid)
-            if key:
+            if key and self.zones.valid(self.exile_link_refs[source.uid], 'exile'):
                 original = self.exile_snapshots[key]
                 for j in living:
                     for x in self.copy_token(original, attacking=j, delayed=True):
@@ -126,13 +139,12 @@ class CombatRules:
                 for x in self.copy_token(original, attacking=first, delayed=True):
                     attacks.append((x, first))
         elif name == "Caesar, Legion's Emperor":
-            victims = [x for x in self.units(0) if x is not source and x.token]
-            if victims:
-                self.sacrifice_for_cost(min(victims, key=lambda x: x.power), name)
+            victims = self.sacrifice_choices(source)
+            if victims and self.sacrifice_for_cost(victims[0], name):
                 self.add_attack_tokens(attacks, 'Soldier', 1, 1, ('red', 'white'), first, 2,
                                        types=('Soldier',), traits=('haste',))
-                tokens = sum(x.token for x in self.units(0))
-                enemies = [j for j in living if self.players[j].life <= tokens]
+                tokens = sum(x.token and x.kind == 'unit' for x in self.units(0))
+                enemies = [j for j in self.live() if j != 0 and self.players[j].life <= tokens]
                 if enemies:
                     self.change_life(min(enemies, key=lambda j: self.players[j].life), -tokens)
                 else:
@@ -147,11 +159,12 @@ class CombatRules:
                 self.add_attack_tokens(attacks, 'Ninja', 1, 1, ('black',), j, types=('Ninja',))
         elif name == SEPH:
             if getattr(source, 'face', 0):
-                victims = [x for x in self.units(0) if x is not source and x.token]
-                for x in victims:
-                    self.sacrifice_for_cost(x, name)
-                for _ in victims:
-                    self.draw(name)
+                victims = [x for x in self.sacrifice_choices(source)
+                           if self.sacrifice_cost_score(x) <= 4]
+                with self.event_batch():
+                    sacrificed = sum(self.sacrifice_for_cost(x, name) for x in victims)
+                    for _ in range(sacrificed):
+                        self.draw(name)
             else:
                 self.seph_sacrifice(source)
 
