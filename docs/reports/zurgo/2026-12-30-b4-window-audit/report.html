@@ -1,0 +1,65 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><title>Zurgo Verhaltensprüfung</title><style>body{font:16px system-ui;max-width:900px;margin:2rem auto;padding:0 1rem;color:#193047}p,li{line-height:1.55}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd6df;padding:.6rem;text-align:left}th{background:#e3edf5}pre{white-space:pre-wrap;background:#edf2f6;padding:1rem}</style>
+<h1>Zurgo B4 · Verhaltensprüfung</h1>
+<h2>Ergebnis</h2>
+<p>Pyroblast und Red Elemental Blast wurden jeweils in 51 Partien erreicht,</p>
+<p>aber nur einmal gespielt. Der beobachtete Negate wurde in beiden Varianten</p>
+<p>erfolgreich gestoppt. Die Simulation protokollierte pro Blast acht Aufrufe</p>
+<p>mit blauem Counter und fehlendem Mana sowie sechs nachträglich weiterhin</p>
+<p>erfolgreiche blaue Counter. Die Zähler stammen aus verschiedenen Hooks,</p>
+<p>können sich überschneiden und sind keine unabhängigen Partien.</p>
+<p>Die Farbe der fünf benannten Counter im Lab ist korrekt als blau erfasst.</p>
+<p>Die gezielten Tests prüfen beide Blasts, nichtblaue Ziele, fehlendes Mana</p>
+<p>und echte Commander-Casts. Pyroblast darf ein nichtblaues Ziel wählen,</p>
+<p>bewirkt dort aber nichts. Red Elemental Blast verlangt ein blaues Ziel.</p>
+<p>Die aktuelle Politik wartet überwiegend auf einen Counter gegen das eigene</p>
+<p>Deck oder ein gebundenes blaues Permanent. Andere blaue Spells werden durch</p>
+<p>die abstrakten Gegner nicht vollständig ausgespielt. Deshalb unterschätzt</p>
+<p>dieser Test mögliche Einsatzfenster am realen Tisch. Die identische</p>
+<p>Beobachtung belegt keine allgemeine Gleichwertigkeit.</p>
+<h2>Weitere Karten</h2>
+<table>
+<tr><th>Karte</th><th>Beobachtung</th><th>Einordnung</th></tr>
+<tr><td>Deflecting Swat</td><td>26 eigene Zielereignisse, 19 Casts</td><td>Auswahl beschränkt sich auf wertvolle Ziele und modellierte Umleitungen. Weitere Stack-Fenster fehlen.</td></tr>
+<tr><td>Untimely Malfunction</td><td>118 Combat-Fenster, 70 mit legalen Blockern, 24 Casts insgesamt</td><td>Fenster können sich wiederholen. Combat und Umleitung sind vorhanden, die Wahl zwischen Zielen und Modi bleibt heuristisch.</td></tr>
+<tr><td>Mardu Siegebreaker</td><td>19 Casts, 16 Verknüpfungen, 35 Angriffstrigger</td><td>Die korrigierte Zone wird genutzt. Die Zahl der Kopieraufrufe ist keine Zahl überlebender Tokens.</td></tr>
+<tr><td>Yawgmoth</td><td>35 Casts, 129 Opferkosten</td><td>Opferpfad aktiv. Die Bewertung von Lebenspunkten und Opferwert bleibt heuristisch.</td></tr>
+<tr><td>Pitiless Plunderer</td><td>28 Casts, 158 aufgelöste Trigger</td><td>Triggerpfad aktiv. Nutzen des erzeugten Mana für den nächsten Spielzug wurde nicht isoliert.</td></tr>
+<tr><td>Isshin</td><td>42 Casts</td><td>Keine eigene Triggerzahl. Daraus lässt sich der zusätzliche Effekt nicht quantifizieren.</td></tr>
+<tr><td>Sephiroth</td><td>52 Opferkosten</td><td>Transformation und Emblemwirkung in diesem Audit nicht vollständig separat erfasst.</td></tr>
+</table>
+<p>Die sechs weiteren Konfigurationen enthalten die beiden Blasts sowie Blade</p>
+<p>Historian, Ophiomancer, Dawn&#x27;s Truce und Redirect Lightning. Zusätzliche</p>
+<p>Karten wurden einzeln für die Beobachtung anstelle von Dolmen Gate</p>
+<p>eingesetzt. Das ist keine Empfehlung für einen Deckswap.</p>
+<p>- Blade Historian: 93 angebotene Hauptphasenentscheidungen, 81 Mal übergangen,</p>
+<p>  12 Casts. Vier Mana mit zwei roten und zwei weissen Symbolen können</p>
+<p>  relevant sein. Prüfen, ob die Priorität vor einem profitablen Angriff</p>
+<p>  angemessen ist.</p>
+<p>- Ophiomancer: 109 Angebote, 76 Mal übergangen, 33 Casts und 55 aufgelöste</p>
+<p>  Trigger. Die Snake-Bedingung wird geprüft. Nutzen hängt davon ab, wann</p>
+<p>  die Snake geopfert wird.</p>
+<p>- Dawn&#x27;s Truce: 8 Casts. Schutz wird vor allem bei modellierten</p>
+<p>  Removal-/Wipe-Fenstern angeboten. Keine umfassende Prüfung aller</p>
+<p>  Gift-Entscheidungen.</p>
+<p>- Redirect Lightning: 9 Casts. Die Pilotlogik beschränkt die Umleitung</p>
+<p>  auf modellierte gezielte Effekte gegen wertvolle eigene Permanents.</p>
+<h2>Methode und Grenzen</h2>
+<p>Je 300 Versuche für sieben Konfigurationen, Seeds 5400000000–5400000299,</p>
+<p>B4, 36 Länder, Sitzrotation. Ein bis zwei Rundenlimits je Konfiguration.</p>
+<p>Die unveränderte Referenz dient zur Prüfung der vorhandenen Karten.</p>
+<p>Drei Referenzpartien lieferten mit und ohne Beobachter identische Ereignisse</p>
+<p>und Ergebnisse. Die Beobachtung ändert keine Entscheidungen. Mehrfach</p>
+<p>auftretende Fenster und Angebote sind Ereigniszahlen, keine unabhängigen</p>
+<p>Partien. Die Stichprobe dient der Verhaltensdiagnose.</p>
+<h2>Nächste Schritte</h2>
+<p>1. Für Blasts gezielte blaue und nichtblaue Spell-/Permanent-Fixtures sowie</p>
+<p>   Mana- und Prioritätsfenster prüfen. Die vorhandenen Tests bestehen.</p>
+<p>2. Für Blade Historian die Auswahl vor relevantem Combat untersuchen.</p>
+<p>3. Für Ophiomancer und Yawgmoth Opferzeitpunkte und tatsächliche Folgeplays</p>
+<p>   protokollieren. Für Pitiless den Einsatz der Treasures verfolgen.</p>
+<p>4. Erst nach begründeten Pilotkorrekturen die betroffenen Verhaltenstests</p>
+<p>   wiederholen. Ein weiterer Swap-Test ist aktuell nicht erforderlich.</p>
+<p>Reproduktion</p>
+<pre>python3 -m unittest projects.zurgo.opponent_path_tests projects.zurgo.decision_regression_tests -q
+python3 -m projects.zurgo.run_window_audit --out /tmp/zurgo-window-replay --workers 8</pre>
+</html>
