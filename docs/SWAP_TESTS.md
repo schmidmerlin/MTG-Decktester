@@ -117,22 +117,56 @@ Quelllauf, zusätzliche Partien und zusammengeführte N getrennt ausweisen. Jede
 - `Constrained Swaps Transition` bezeichnet die ausdrückliche Entscheidung, von explorativen zu einschränkenden Swaps überzugehen. Wirksame Tags und Nutzer-Overrides bestimmen den erlaubten Pool. Grenzen und Swapzahl dokumentieren. Auf Nutzeranweisung kann erneut exploriert oder zur Exploration zurückgekehrt werden.
 - `Stress Impact Report` bezeichnet die gezielte Auswertung eines Stresstests. Er zeigt besonders auffällige positive und negative Karten beim natürlichen Ziehen. Referenz und Stressbedingungen getrennt halten. Siehe REPORTING.md.
 
+## Sequential Swaps
+
+Use this optional step after concrete swap testing when several replacements
+may interact. Start from a frozen deck, an ordered shortlist and a declared
+bracket, budget and acceptance rule. Default to the usual paired swap design
+of up to 300 games per arm unless the user specifies another budget.
+
+1. Compare the first replacement with the current reference using matched
+   seeds, seats and opponents. Count completed games and report limits.
+2. Apply the declared rule to the paired deck-WR difference and uncertainty.
+   Mark small or uncertain gains as provisional when the rule allows them.
+   Rejected or inconclusive swaps leave the reference unchanged.
+3. Carry only accepted swaps into the next reference. Test the next candidate
+   against that reference. Record the before/after deck hashes, order, result,
+   uncertainty, decision and cumulative changes.
+4. Test the final combination against the original reference on fresh paired
+   seeds. Step gains cannot be added as independent effects. If the combination
+   disappoints, review interactions and consider repeating the sequence in a
+   documented order. Return removed cards to the candidate pool with history.
+
+A test reference is provisional until the user approves a change to the active
+deck. Do not silently start a new run or change the user’s deck.
+
 ## Next Step Recommendation
 
-Nach jedem Bericht eine kurze Auswahl sinnvoller nächster Schritte mit den definierten englischen Namen anbieten und den Nutzer fragen, wie es weitergehen soll. Eine Empfehlung hervorheben und anhand der Ergebnisse begründen. Kein neuer Lauf ohne Auswahl oder ausdrückliche Anweisung starten. Auch Abschluss oder Pause anbieten.
+End every report with the two or three most useful standardized workflow
+steps, ranked with one recommendation and a short reason grounded in the
+results. State the reference deck, candidate pool and relevant budget or missing
+evidence. Offer only steps that can change a decision. The user may select a
+step, pause or finish. No simulation starts automatically.
 
-| Schritt | Wann sinnvoll |
+Use the following guidance to select steps, including repeats when justified.
+
+| Step | When to suggest it |
 |---|---|
-| Exploratory Swaps | Neue Ausgangsliste oder neuer Kandidatenpool ohne ausreichende Exploration |
-| Repeated Exploratory Swaps | Abdeckung oder Trennschärfe ungenügend, Einstufungen unsicher oder Nutzer möchte einen ausgewählten Pool erneut prüfen |
-| Sample Extension | Mehr Beobachtungen für einen konkreten früheren Lauf unter identischen Bedingungen benötigt; neue Seeds verfügbar |
-| Stress Test Request | Situative Karten oder vermutete Schwächen unter gezielter Belastung prüfen, jederzeit möglich |
-| Stress Impact Report | Stressdaten liegen vor und auffällige positive oder negative Karten sollen untersucht werden |
-| Constrained Swaps Transition | Daten und Nutzer-Overrides erlauben eine begründete Eingrenzung, verbleibende Unsicherheit offenlegen |
-| Constrained Swaps | Erlaubter Pool ist festgelegt und konkrete Verbesserungen sollen geprüft werden |
-| Review Proposed Swaps | Austauschvorschläge liegen zur Entscheidung Approved oder Rejected vor |
+| Exploratory Swaps | New or substantially changed pool without sufficient coverage |
+| Repeated Exploratory Swaps | A targeted pool still has missing or ambiguous evidence |
+| Full-pool Exploratory Swaps | After accepted swaps or a changed baseline, when the full pool needs re-evaluation; retain the earlier cohort separately |
+| Constrained Swaps | A qualified pool is ready for controlled replacement tests |
+| Sequential Swaps | Several promising replacements may interact |
+| Repeat Sequential Swaps | A changed reference, failed combined test or ordering effects warrant a new documented sequence |
+| Review Proposed Swaps | Evidence is ready for the user to approve or reject deck changes |
+| Sample Extension | More data on an explicitly compatible prior run could change a decision |
+| Stress Test Request | A specific mechanic or pressure condition remains unresolved |
 
-Nur aktuell sinnvolle Optionen anbieten, üblicherweise zwei bis drei. Bei fehlender Datenbasis die offene Information nennen. Gründe für die Empfehlung und erwarteten Aufwand anhand von N, Unsicherheit und verfügbaren Daten knapp anzeigen. Die Empfehlung ändert keine Tags und genehmigt keine Kartenwechsel. Der Nutzer kann jederzeit andere Schritte und Flags wählen.
+A full-pool repeat is a new cohort when the baseline changes. After a
+successful sequence, suggest full-pool exploration from the proposed new
+baseline if remaining candidates could change value. After a failed combined
+test, suggest reviewing the sequence and testing the decisive interaction.
+Avoid repeating tests solely because a report has been completed.
 
 ## Qualitative Plausibilitätsprüfung
 
