@@ -6,6 +6,18 @@ from profile_answers import BLUE, COUNTERS, WIPES
 
 
 class OpponentRepresentationTests(unittest.TestCase):
+    def test_autonomous_blast_prefers_valuable_blue_target(self):
+        for bracket in ('B3', 'B4'):
+            for blast in ('Pyroblast', 'Red Elemental Blast'):
+                t = table(blast, bracket=bracket)
+                mana(t)
+                white = t.add(1, 'unit', 5, 5, ('white',))
+                blue = t.add(2, 'engine', traits=('blue',))
+                t.hand.append(blast + '#1')
+                self.assertTrue(t.cast_action(blast + '#1'))
+                self.assertEqual(t.owner(white), 1)
+                self.assertIsNone(t.owner(blue))
+
     def test_blue_piece_is_targetable_and_leaves_zone(self):
         for bracket in ('B3', 'B4'):
             t = table('Pyroblast', 'Red Elemental Blast', bracket=bracket)
