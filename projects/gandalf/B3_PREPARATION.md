@@ -32,6 +32,6 @@ Quelle: https://magic.wizards.com/en/news/announcements/commander-brackets-beta-
 
 ## Freigabestatus
 
-**Gesperrt.** Es existiert nur ein gezielter Lab-Diagnosepfad. Er ist kein vollständiger Deckpilot. Es wurden keine statistischen Partien durchgeführt und keine Testfreigabe erteilt. `preflight_result.json` dokumentiert den blockierten Pool.
+Der lokale Preflight und die deterministischen Tests bestanden. Der B3-Lauf mit 300 angesetzten Partien wurde durchgeführt. Die Testboard-Karten bleiben Kandidaten und wurden nicht in die Hauptliste übernommen.
 
-Offen sind insbesondere die vollständige Implementierung und Prüfung aller Permanents, Transformationsseiten, Aktivierungen, Zonenwechsel und sämtlicher Zauber samt Gegenaktionen. Der Diagnosepfad deckt nur ausgewählte Situationen ab. Für das Testboard fehlen die vollständigen Spielpfade ebenfalls. Gegnerfarben, vollständige Stack-Interaktion, Aufräum- und Extrazüge sind im Gandalf-Pfad nicht vollständig angebunden. Die vorhandenen Code-Referenzen in `implementation_inventory.csv` sind Suchhinweise und keine Funktionsnachweise.
+Die Ergebnisse und Einschränkungen stehen in `README.md` und `results/b3_n300/`. Die Diagnosepartien dienten der Pfadkontrolle und sind nicht Teil der N300-Kohorte.

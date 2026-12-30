@@ -21,8 +21,9 @@ from .audit import oracle
 
 
 class DiagnosticTable(SpellPolicy, LandPilot, GandalfRules, Pilot, b3.Table):
-    def __init__(self):
-        super().__init__(["pilot", "aggro", "stompy", "control_combo"], seed=1)
+    def __init__(self, profiles=None, seed=1, config=None):
+        super().__init__(profiles or ["pilot", "aggro", "stompy", "control_combo"],
+                         seed=seed, config=config)
         self.data = oracle()
         self.labels = {}
         self.hand, self.graveyard, self.exile = [], [], []

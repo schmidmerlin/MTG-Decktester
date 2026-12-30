@@ -12,7 +12,8 @@ class Plan:
     x: int = 0
     score: float = 0
 
-COUNTERS = {"An Offer You Can't Refuse", "Arcane Denial", "Mana Drain", "Mana Sculpt", "Swan Song"}
+COUNTERS = {"An Offer You Can't Refuse", "Arcane Denial", "Mana Drain", "Mana Sculpt", "Swan Song",
+            "Counterspell", "Dovin's Veto"}
 REMOVAL = {"Path to Exile", "Swords to Plowshares"}
 
 
@@ -38,7 +39,7 @@ class SpellPolicy:
             if stack_spell is None:
                 return None
             types = set(stack_spell.get("types", ()))
-            if card == "An Offer You Can't Refuse" and "Creature" in types:
+            if card in ("An Offer You Can't Refuse", "Dovin's Veto") and "Creature" in types:
                 return None
             if card == "Swan Song" and not types & {"Enchantment", "Instant", "Sorcery"}:
                 return None

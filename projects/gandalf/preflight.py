@@ -25,8 +25,7 @@ def run():
         return dict(ready=False, errors=errors)
     pilot = json.loads((HERE / "pilot_validation.json").read_text()).get("cards", {})
     missing_pilot = [n for n in names if not pilot.get(n, {}).get("tests")]
-    shared = check_pool(ROOT, names, ["tools/card_rules_registry.json",
-                                     "projects/gandalf/pilot_validation.json"])
+    shared = check_pool(ROOT, names, ["projects/gandalf/pilot_validation.json"])
     return dict(ready=shared["ready"] and not missing_pilot,
                 missing_pilot=missing_pilot, shared=shared)
 

@@ -21,6 +21,9 @@ class LandPilot:
         legendary_colors = {c for p in self.pieces(0)
                             if "Legendary" in self.permanent_data(p).get("type_line", "").split()
                             for c in self.permanent_data(p).get("colors", ())}
+        opponent_colors = {c for i in self.live() if i
+                           for c in getattr(self.players[i], "profile_colors", "")}
+        self.opponent_colors = opponent_colors
         sources = []
         for p in self.pieces(0):
             if p.tapped or p.phased:
@@ -59,29 +62,49 @@ class LandPilot:
                     sources.append(Source(p.uid, ROCKS[n]))
         return sources
 
-    def play_land_face(self, name, *, pay_life=False, chosen_type=None):
+    def play_land_face(self, name, *, pay_life=False, chosen_type=None, fetched=False):
         face = MODAL_LANDS.get(name, name)
         if face in FETCH:
             options = fetch_targets(face, self.fixture_library)
             if not options or self.players[0].life <= 1:
                 return False
             self.players[0].life -= 1
-            selected = sorted(options)[0]
+            wanted = {c for k in getattr(self, "hand", [])
+                      for c in self.card_data(k).get("mana_cost", "") if c in "WUR"}
+            from .mana import LAND_COLORS
+            selected = max(sorted(options), key=lambda k: len(set(LAND_COLORS.get(k, "")) & wanted))
             self.fixture_library.remove(selected)
             self.r.shuffle(self.fixture_library)
             self.note("fetch", card=name, target=selected)
-            return self.play_land_face(selected, pay_life=pay_life)
+            self.note("land", card=name, fetched=fetched)
+            return self.play_land_face(selected, pay_life=pay_life, fetched=True)
         legendary = any("Legendary" in self.permanent_data(p).get("type_line", "").split()
                         and p.kind == "unit" for p in self.pieces(0))
-        tapped, life = enters_tapped(face, [self.land_name(p) for p in self.own_lands()],
-                                     legendary=legendary, opponents=len(self.live()) - 1,
-                                     opponent_lands=self.opponent_land_count, pay_life=pay_life)
+        if face in ("Sea Gate, Reborn", "Soporific Springs"):
+            tapped, life = not pay_life, 3 if pay_life else 0
+        elif face == "Valakut Stoneforge":
+            tapped, life = True, 0
+        else:
+            tapped, life = enters_tapped(face, [self.land_name(p) for p in self.own_lands()],
+                                         legendary=legendary, opponents=len(self.live()) - 1,
+                                         opponent_lands=sum(self.players[i].lands for i in self.live() if i),
+                                         pay_life=pay_life)
         p = self.put(name)
         p.kind, p.card_types, p.land_face, p.tapped = "land", {"land"}, face, tapped
         p.chosen_type = chosen_type
         self.players[0].life -= life
         self.players[0].lands += 1
-        self.note("land", card=name, tapped=tapped, life=life)
+        if not fetched:
+            self.note("land", card=name, tapped=tapped, life=life)
+        if face == "Mystic Sanctuary" and not tapped:
+            options = [k for k in getattr(self, "graveyard", [])
+                       if {"Instant", "Sorcery"} & set(self.data[k]["type_line"].split())]
+            if options:
+                k = max(options, key=self.tutor_score if hasattr(self, "tutor_score") else lambda k: self.data[k]["cmc"])
+                self.graveyard.remove(k)
+                self.fixture_library.append(k)
+        if face == "Thundering Falls":
+            self.scry_or_surveil(surveil=True)
         return True
 
     def pay_cost(self, printed, *, free=False, x=0, tax=0, reduction=0, card=None):
@@ -96,6 +119,16 @@ class LandPilot:
         if plan is None:
             return False
         used, rest = plan
+        self.pending_path_scry = False
+        self.last_uncounterable = False
+        for source, _ in used:
+            p = next(p for p in self.pieces(0) if p.uid == source.key)
+            n = self.permanent_name(p)
+            if n == "Cavern of Souls" and source.restriction.startswith("creature:"):
+                self.last_uncounterable = True
+            if n == "Path of Ancestry" and card and "Creature" in self.data[card]["type_line"].split():
+                self.pending_path_scry = bool({"Wizard", "Avatar"} & set(self.data[card]["type_line"].split()))
+        self.last_mana_spent = len(self.mana_pool) + sum(len(out) for _, out in used) - len(rest)
         pieces = {p.uid: p for p in self.pieces(0)}
         for source, _ in used:
             permanent = pieces[source.key]
@@ -109,7 +142,7 @@ class LandPilot:
 
     def activate_tree_city(self, piece, color):
         if (self.permanent_name(piece) != "Three Tree City" or piece.tapped
-                or self.owner(piece) != 0 or color not in "WURC"):
+                or self.owner(piece) != 0 or color not in "WUR"):
             return False
         chosen = getattr(piece, "chosen_type", None)
         amount = sum(self.has_type(p, chosen) for p in self.units(0)) if chosen else 0
@@ -201,9 +234,40 @@ class LandPilot:
         reduction = self.next_spell_reduction
         for p in self.pieces(0):
             name = self.permanent_name(p)
-            if name in ("Archmage of Runes", "Ral, Monsoon Mage"):
+            if name in ("Archmage of Runes", "Ral, Monsoon Mage", "Baral, Chief of Compliance") and not getattr(p, "face", 0):
+                reduction += 1
+            if name == "Stenn, Paranoid Partisan" and getattr(p, "chosen_card_type", "") in spell_type(self.card_data(card)).split():
                 reduction += 1
             if name == "Glamdring, Foe-hammer":
                 equipped = next((q for q in self.units(0) if q.uid == p.attached_to), None)
                 reduction += max(0, equipped.power) if equipped else 0
         return reduction
+
+
+    def scry_or_surveil(self, *, surveil=False):
+        library = getattr(self, "fixture_library", [])
+        if not library:
+            return
+        top = library[-1]
+        if self.data[top]["cmc"] >= 5 and len(self.own_lands()) < 5:
+            library.pop()
+            if surveil:
+                self.graveyard.append(top)
+            else:
+                library.insert(0, top)
+        self.note("surveil" if surveil else "scry", amount=1)
+
+    def protect_with_plaza(self, target):
+        plaza = next((p for p in self.own_lands()
+                      if self.permanent_name(p) == "Plaza of Heroes" and not p.tapped), None)
+        if (plaza is None or self.owner(target) != 0 or target.kind != "unit"
+                or "Legendary" not in self.permanent_data(target).get("type_line", "").split()):
+            return False
+        plaza.tapped = True
+        if not self.pay_cost("{3}"):
+            plaza.tapped = False
+            return False
+        self.remove(plaza, "exile", "Plaza of Heroes", 0)
+        target.shield = "hexproof"
+        self.boost(target, traits=("indestructible",))
+        return True

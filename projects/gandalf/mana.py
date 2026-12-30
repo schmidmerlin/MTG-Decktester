@@ -12,6 +12,7 @@ TYPES = {
     "Turbulent Springs": {"Island", "Mountain"},
 }
 LAND_COLORS = {
+    "Sea Gate, Reborn": "U", "Soporific Springs": "U", "Valakut Stoneforge": "R",
     "Island": "U", "Mountain": "R", "Plains": "W", "Hallowed Fountain": "WU",
     "Sacred Foundry": "RW", "Steam Vents": "UR", "Raugrin Triome": "URW",
     "Mystic Sanctuary": "U", "Thundering Falls": "UR", "Turbulent Springs": "UR",

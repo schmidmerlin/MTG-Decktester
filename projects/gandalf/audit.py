@@ -30,6 +30,8 @@ def oracle():
 def audit():
     zones, cards = submitted(), oracle()
     registry = json.loads((ROOT / "tools/card_rules_registry.json").read_text())["cards"]
+    pilot_path = HERE / "pilot_validation.json"
+    pilot = json.loads(pilot_path.read_text()).get("cards", {}) if pilot_path.exists() else {}
     rows, issues = [], []
     for zone, names in zones.items():
         for name in names:
@@ -48,7 +50,7 @@ def audit():
                              identity=identity, commander_legal=legal,
                              within_identity=in_colors,
                              shared_registry_entry=canonical in registry,
-                             gandalf_game_path="unverified"))
+                             gandalf_game_path="indexed tests" if canonical in pilot else "excluded"))
     if len(zones["Maindeck"]) != 99:
         issues.append(f"Main deck has {len(zones['Maindeck'])} cards; requires 99.")
     duplicates = [n for n, count in Counter(zones["Maindeck"] + zones["Commander"]).items()
@@ -61,7 +63,7 @@ def audit():
 if __name__ == "__main__":
     zones, rows, issues = audit()
     with (HERE / "card_registry.csv").open("w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=rows[0].keys())
+        writer = csv.DictWriter(f, fieldnames=rows[0].keys(), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     print(json.dumps({"counts": {k: len(v) for k, v in zones.items()},
