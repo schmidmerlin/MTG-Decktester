@@ -180,3 +180,11 @@ exploration, validate the actual candidate coverage against 100 Drawn / 40 T4
 before marking the cohort complete. Paired supplementary arms may have lower
 coverage and must show this explicitly. Technical limits remain separate from
 completed games. A validation pass does not certify the accuracy of the pilot.
+
+## GitHub Pages deployment check
+
+After publishing a report to `main`, perform the empty-push refresh described
+in [GitHub Pages](GITHUB_PAGES.md) when needed to resolve a 404. An empty commit
+may not trigger the path-filtered workflow. If no run starts, dispatch the
+Pages workflow on `main` manually. Verify the rendered report URL before
+sharing it and report any remaining deployment failure.
