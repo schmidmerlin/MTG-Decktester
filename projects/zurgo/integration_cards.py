@@ -12,6 +12,7 @@ class CardRules:
     def init_cards(self):
         self.copy_names = {}
         self.exile_snapshots = {}
+        self.exile_link_refs = {}
         self.walker_used = set()
         self.exiled_playable = []
         self.cast_noncreature = set()
@@ -128,17 +129,29 @@ class CardRules:
         return x
 
     def link_creature(self, source):
+        # The duration has already ended if the source left before ETB resolves.
         if self.owner(source) != 0:
             return
         choices = [x for x in self.units(0) if x is not source and not x.token
-                   and x.uid in self.ids and 'shroud' not in x.traits]
+                   and x.uid in self.ids and self.legal(x, 'exile', 0)]
         if not choices:
             return
-        target = max(choices, key=lambda x: (not x.commander, self.value(x)))
+        # Copying a legendary creature usually loses the attacking copy to
+        # the legend rule. Prefer useful ETB effects or nonlegendary copies.
+        def score(x):
+            name = self.name(x)
+            legendary = 'Legendary' in self.carddata.get(name, {}).get('type_line', '')
+            etb = name in ('Ajani, Nacatl Pariah // Ajani, Nacatl Avenger',
+                           'Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel',
+                           'Firebender Ascension', 'Mardu Siegebreaker')
+            return (not legendary or etb, etb, self.value(x))
+        target = max(choices, key=score)
         key = self.ids[target.uid]
-        self.exile_snapshots[key] = target
         if self.remove(target, 'exile', 'Mardu Siegebreaker', 0):
+            ref = self.zones.move(key, 'exile')
+            self.exile_snapshots[key] = target
             self.exiled_links[source.uid] = key
+            self.exile_link_refs[source.uid] = ref
 
     def copy_token(self, original, *, attacking=None, delayed=False):
         count = 2 ** (len(self.permanents_named('Mondrak, Glory Dominus'))
@@ -179,10 +192,23 @@ class CardRules:
             return False
         return self.remove(victim, 'sacrifice', reason, 0)
 
+    def sacrifice_cost_score(self, x):
+        """Lower scores are cheaper to sacrifice at this point in the turn."""
+        attacking = x.uid in self.attacking
+        delayed = getattr(x, 'delayed', False)
+        return (self.value(x) + (5 if not x.token else 0)
+                + (max(0, x.power) if attacking else 0)
+                - (3 if delayed and not attacking else 0))
+
+    def sacrifice_choices(self, source):
+        return sorted((x for x in self.units(0) if x is not source),
+                      key=self.sacrifice_cost_score)
+
     def seph_sacrifice(self, source):
-        choices = [x for x in self.units(0) if x is not source and x.token]
-        if choices and self.sacrifice_for_cost(min(choices, key=lambda x: x.power), 'Sephiroth'):
-            self.draw('Sephiroth')
+        choices = self.sacrifice_choices(source)
+        if choices and self.sacrifice_cost_score(choices[0]) <= 6:
+            if self.sacrifice_for_cost(choices[0], 'Sephiroth'):
+                self.draw('Sephiroth')
 
     def activate_walkers(self):
         for x in list(self.players[0].board):
