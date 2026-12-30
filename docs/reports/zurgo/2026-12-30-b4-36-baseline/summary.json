@@ -1,15 +1,1 @@
-{
-  "valid": 500,
-  "wins": 105,
-  "wr": 21.0,
-  "outcomes": {
-    "loss": 425,
-    "win": 110,
-    "technical_limit": 2,
-    "limit": 3
-  },
-  "seed_start": 4800000000,
-  "attempts": 540,
-  "used": "first 500 valid",
-  "note": "Conditional card metrics are descriptive; not causal. Testpool membership is not new game-path validation."
-}
+{"report_title": "Zurgo \u00b7 B4 \u00b7 36 lands", "description": "500 valid games, fixed experimental baseline. Testboard cards have no observations in this cohort.", "outcomes": {"B4 loss": 425, "B4 win": 110, "B4 technical_limit": 2, "B4 limit": 3}}
