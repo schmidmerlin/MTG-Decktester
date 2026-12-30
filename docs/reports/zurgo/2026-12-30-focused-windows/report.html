@@ -1,0 +1,56 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><title>Zurgo Einsatzanalyse</title><style>body{font:16px system-ui;max-width:850px;margin:2rem auto;padding:0 1rem;color:#20344a}p{line-height:1.6}pre{white-space:pre-wrap;background:#edf2f6;padding:1rem}</style>
+<h1>Zurgo B4 · Einzelne Einsatzentscheidungen</h1>
+<h2>Befunde</h2>
+<p>**Deflecting Swat:** Seed 5400000005, Zug 5. Ein gegnerischer Destroy</p>
+<p>zielte auf Zurgo (Board Value 5.4). Swat wurde kostenlos gespielt und</p>
+<p>leitete den Effekt auf eine gegnerische Kreatur um. Kurz danach traf ein</p>
+<p>Exile-Wipe Zurgo und weitere Kreaturen. Das ist ein plausibler Schutz</p>
+<p>gegen die erste Aktion. Der spätere Wipe war beim Einsatz nicht bekannt.</p>
+<p>Ein zu früher Einsatz auf ein schwaches Ziel ist in diesem Fall nicht belegt.</p>
+<p>Die Regel schützt Ziele ab Value 5 sowie den Commander. Sie vergleicht</p>
+<p>den unmittelbaren Verlust kaum mit anderen Schutzoptionen oder dem</p>
+<p>Wert des Aufhebens. Einen niedrig bewerteten Nichtcommander unter 5</p>
+<p>sollte dieser Pfad bereits überspringen. Ein schwaches Ziel kann dennoch</p>
+<p>überbewertet sein, wenn es bald ersetzbar ist.</p>
+<p>**Pyroblast und Red Elemental Blast:** Seed 5400000003, Zug 4.</p>
+<p>Beide Varianten stoppten separat einen Negate. Drei Mana waren verfügbar,</p>
+<p>Rot war zahlbar. Seed 5400000032, Zug 7: drei Mana verfügbar, kein rotes</p>
+<p>Mana. Beide Blasts blieben auf der Hand. Der Counter wurde nicht</p>
+<p>gestoppt. Der Pilot kann hier mit den vorhandenen Quellen nicht zahlen.</p>
+<p>Die Logs zeigen noch nicht, ob in einer früheren Entscheidung Rot</p>
+<p>hätte reserviert werden sollen.</p>
+<p>**Untimely Malfunction:** Seed 5400000037, Zug 6. Der Pilot zahlte</p>
+<p>{1}{R}, um einen potenziellen Blocker mit Stärke 3 für den angreifenden 2/2</p>
+<p>Elas zu sperren. Elas verursachte anschliessend 2 Schaden. Der Pilot</p>
+<p>prüft vor dem Cast, ob ein legaler Blocker existiert. Er bewertet den</p>
+<p>zusätzlichen Schaden, einen möglichen Tausch und den Wert des Aufhebens</p>
+<p>kaum. Das ist ein plausibler Kandidat für übermässigen Verbrauch.</p>
+<p>Ob der Gegner ohne Spell tatsächlich geblockt hätte, ist offen.</p>
+<p>Im selben Seed scheiterten frühere Cast-Versuche in Zug 3 und 5 an</p>
+<p>fehlendem Mana. Die Karte blieb auf der Hand. Seed 5400000036 zeigt</p>
+<p>einen weiteren Einsatz gegen einen potenziellen Blocker mehrerer</p>
+<p>Angreifer. Der Nutzen lässt sich aus dem anschliessenden Schaden allein</p>
+<p>nicht kausal ableiten.</p>
+<p>Seed 5400000017, Zug 4: Untimely leitete ein Exile auf Zurgo auf eine</p>
+<p>gegnerische Kreatur um. Ein anderer Gegner zerstörte Zurgo später.</p>
+<p>Die Umleitung war für den ersten Effekt wirksam.</p>
+<h2>Nächste Schritte</h2>
+<p>1. Swat bei Nichtcommandern mit Value nahe 5 prüfen. Schutzwert und</p>
+<p>   erwarteten Nutzen der Alternative beim Einsatz protokollieren.</p>
+<p>2. Für beide Blasts rote Mana-Reservierung anhand der zum Entscheidungszeitpunkt</p>
+<p>   sichtbaren Optionen untersuchen.</p>
+<p>3. Untimely nur an relevanten Blockern testen. In den ausgewählten</p>
+<p>   Zuständen Einsatz gegen Aufheben vergleichen, mit gleichen Seeds.</p>
+<p>4. Erst nach dieser Prüfung die Entscheidungsregeln ändern und gezielt</p>
+<p>   erneut testen.</p>
+<h2>Methode</h2>
+<p>B4, 36-Länder-Referenz. Für die Blast-Fälle wurde jeweils Dolmen Gate</p>
+<p>durch genau einen Blast ersetzt. Die Pilotregeln blieben unverändert.</p>
+<p>Die Fälle wurden anhand früherer Fenster und einer kleinen zusätzlichen</p>
+<p>Seed-Suche ausgewählt. Die Stichprobe ist gezielt ausgewählt und nicht</p>
+<p>repräsentativ. Kein N300 und kein Stärkevergleich. Die Zustände enthalten</p>
+<p>keine zukünftigen Draws. Die Fallprotokolle enthalten Entscheidungszustände</p>
+<p>und ausgewählte Folgeereignisse.</p>
+<p>Reproduktion der vollständigen ausgewählten Protokolle</p>
+<pre>python3 -m projects.zurgo.focused_window_cases /tmp/zurgo-cases.json</pre>
+</html>
