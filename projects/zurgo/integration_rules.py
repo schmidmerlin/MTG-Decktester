@@ -223,7 +223,10 @@ class EventRules:
                         self.push('Sephiroth emblem', self.drain_one)
                 if owner == 0 and x.uid in self.exiled_links:
                     linked = self.exiled_links.pop(x.uid)
-                    self.push('Return exiled creature', lambda k=linked: self.return_card(k))
+                    ref = self.exile_link_refs.pop(x.uid, None)
+                    # 'Until' returns the card immediately, without a trigger.
+                    if ref and self.zones.valid(ref, 'exile'):
+                        self.return_card(linked)
                 if died and getattr(x, 'rebirth', False):
                     key = self.ids.get(x.uid)
                     if key:
@@ -242,6 +245,7 @@ class EventRules:
         self.drain_one()
         count = self.death_counts.get(source.uid, 0) + 1
         self.death_counts[source.uid] = count
-        if count == 4 and self.owner(source) == 0:
+        if count == 4 and self.owner(source) == 0 and not getattr(source, 'face', 0):
             self.transform(source)
             self.emblems += 1
+
