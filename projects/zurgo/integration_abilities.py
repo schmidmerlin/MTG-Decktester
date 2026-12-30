@@ -137,18 +137,23 @@ class AbilityRules:
                     self.exiled_playable.append(self.library.pop())
                     self.note('exile_playable', source='Professional Face-Breaker')
         for x in self.permanents_named('Yawgmoth, Thran Physician'):
-            victims = [u for u in self.units(0) if u is not x and u.token]
-            if not victims or self.players[0].life <= 5 or self.life_locked():
-                continue
-            victim = min(victims, key=self.value)
-            self.change_life(0, -1)
-            with self.event_batch():
-                self.sacrifice_for_cost(victim, 'Yawgmoth')
-                targets = [u for u in self.units() if self.owner(u) != 0 and self.legal(u, 'exile', 0)]
-                if targets:
-                    target = self.choose_target(0, targets)
-                    self.weaken(target, 1, counters=True)
-                self.draw('Yawgmoth')
+            # Spend life for useful cards while preserving a safety margin.
+            # Bound by the current board so sacrifice/death loops cannot run away.
+            for _ in range(len(self.units(0))):
+                victims = self.sacrifice_choices(x)
+                if (not victims or self.players[0].life <= 5 or self.life_locked()
+                        or self.sacrifice_cost_score(victims[0]) > 5 or not self.library):
+                    break
+                victim = victims[0]
+                self.change_life(0, -1)
+                with self.event_batch():
+                    self.sacrifice_for_cost(victim, 'Yawgmoth')
+                    targets = [u for u in self.units() if self.owner(u) != 0
+                               and self.legal(u, 'exile', 0)]
+                    if targets:
+                        target = self.choose_target(0, targets)
+                        self.weaken(target, 1, counters=True)
+                    self.draw('Yawgmoth')
         for x in self.permanents_named('Grim Hireling'):
             treasure = [u for u in self.players[0].board if self.name(u) == '@Treasure' and not u.phased]
             targets = [u for u in self.units() if self.owner(u) != 0 and self.legal(u, 'exile', 0)
