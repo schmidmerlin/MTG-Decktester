@@ -385,8 +385,17 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
                 self.remove(rangers[0], 'sacrifice', 'Ranger-Captain of Eos', 0)
                 self.ranger_lock = True
         if name in ('Pyroblast', 'Red Elemental Blast'):
-            target = kwargs.get('target') or next(iter(self.spell_candidates(name)), None)
-            if target not in self.spell_candidates(name):
+            candidates = self.spell_candidates(name)
+            # Pyroblast can legally target nonblue objects, but cannot remove
+            # them. Prefer a useful blue permanent when choosing autonomously.
+            blue = [c for c in candidates if 'U' in c.colors]
+            def blast_value(c):
+                piece = next((x for x in self.pieces()
+                              if getattr(x, 'opponent_card', None) is c), None)
+                return (self.target_score(0, piece) + 2 * (piece.kind in ('engine', 'part'))
+                        if piece is not None else 0)
+            target = kwargs.get('target') or (max(blue, key=blast_value) if blue else None)
+            if target not in candidates:
                 return False
             kwargs['target'] = target
         if name == 'Redirect Lightning' and not getattr(self, 'redirect_window', False):
