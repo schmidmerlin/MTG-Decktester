@@ -56,9 +56,26 @@ an explicit compatible extension is authorised. Report deck win-rate changes,
 uncertainty and limits. Test combined accepted candidates together when
 interactions could matter. Multi-card exploration cannot prove a single swap.
 
+## 5b. Sequential Swaps (optional)
+
+Use Sequential Swaps when a shortlist of concrete replacements is available
+and interactions with earlier accepted changes may matter. Test each swap
+against the latest accepted test reference with matched seeds, seats and
+opponents. Freeze the order, game budget and acceptance rule before starting.
+Carry accepted swaps forward and leave the reference unchanged after rejected
+or inconclusive swaps. Record both references, the paired deck-WR difference,
+uncertainty and the decision at each step. Small positive differences can be
+provisional under the declared rule. Validate the final combined reference
+against the original on fresh paired seeds. Keep the active deck unchanged
+until the user approves it. See [Swap Tests](SWAP_TESTS.md).
+
 ## 6. Decide on deck changes
 
-Present proposed changes and evidence. Ask for approval when changing the
+After every report, recommend the most useful standardized next workflow
+steps for the observed result. Repeating full-pool exploration or Sequential
+Swaps is appropriate when the reference or the evidence has changed. See
+[Reporting](REPORTING.md) for the decision guidance. Present proposed changes
+and evidence. Ask for approval when changing the
 active list. If there are no proposed changes, finish with the review and
 next-step recommendation. Never require a separate approval for routine
 implementation or validation within an authorised test.
