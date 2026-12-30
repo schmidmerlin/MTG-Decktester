@@ -1,0 +1,3152 @@
+{
+  "seed": 5400000000,
+  "attempts_per_configuration": 300,
+  "bracket": "B4",
+  "reference": "b4-36-sequential",
+  "injected_cut": "Dolmen Gate",
+  "observer_equivalence": "3 reference games: identical events and outcomes",
+  "outcomes": {
+    "Reference": {
+      "loss": 241,
+      "win": 58,
+      "limit": 1
+    },
+    "Pyroblast": {
+      "loss": 240,
+      "win": 58,
+      "limit": 2
+    },
+    "Red Elemental Blast": {
+      "loss": 240,
+      "win": 58,
+      "limit": 2
+    },
+    "Blade Historian": {
+      "loss": 237,
+      "win": 61,
+      "limit": 2
+    },
+    "Ophiomancer": {
+      "loss": 240,
+      "win": 58,
+      "limit": 2
+    },
+    "Dawn's Truce": {
+      "loss": 243,
+      "win": 56,
+      "limit": 1
+    },
+    "Redirect Lightning": {
+      "loss": 240,
+      "win": 58,
+      "limit": 2
+    }
+  },
+  "events": {
+    "Reference": {
+      "Sephiroth|sacrifice": 52,
+      "Isshin, Two Heavens as One|access": 57,
+      "Isshin, Two Heavens as One|main_held": 394,
+      "Isshin, Two Heavens as One|main_offered": 87,
+      "Isshin, Two Heavens as One|cast": 42,
+      "Isshin, Two Heavens as One|resolution": 42,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 692,
+      "Pitiless Plunderer|main_offered": 145,
+      "Pitiless Plunderer|main_passed": 117,
+      "Mardu Siegebreaker|access": 57,
+      "Mardu Siegebreaker|main_held": 627,
+      "Mardu Siegebreaker|main_offered": 125,
+      "Mardu Siegebreaker|main_passed": 106,
+      "Isshin, Two Heavens as One|main_passed": 45,
+      "Deflecting Swat|access": 50,
+      "Untimely Malfunction|access": 53,
+      "Deflecting Swat|main_held": 657,
+      "Untimely Malfunction|main_held": 630,
+      "Untimely Malfunction|block_window": 118,
+      "Deflecting Swat|targeted_own": 26,
+      "Untimely Malfunction|targeted_own": 26,
+      "Deflecting Swat|cast": 19,
+      "Deflecting Swat|resolution": 19,
+      "Yawgmoth, Thran Physician|access": 49,
+      "Yawgmoth, Thran Physician|main_held": 455,
+      "Yawgmoth, Thran Physician|main_offered": 86,
+      "Yawgmoth, Thran Physician|main_passed": 51,
+      "Yawgmoth, Thran Physician|cast": 35,
+      "Yawgmoth, Thran Physician|resolution": 35,
+      "Yawgmoth, Thran Physician|sacrifice": 129,
+      "Pitiless Plunderer|cast": 28,
+      "Pitiless Plunderer|resolution": 28,
+      "Pitiless Plunderer|trigger_resolved": 158,
+      "Mardu Siegebreaker|cast": 19,
+      "Mardu Siegebreaker|resolution": 19,
+      "Mardu Siegebreaker|link_attempt": 19,
+      "Mardu Siegebreaker|linked": 16,
+      "Untimely Malfunction|legal_blocker_window": 70,
+      "Untimely Malfunction|cast": 24,
+      "Untimely Malfunction|resolution": 24,
+      "Mardu Siegebreaker|trigger_resolved": 35,
+      "Mardu Siegebreaker|copies": 72
+    },
+    "Pyroblast": {
+      "Sephiroth|sacrifice": 52,
+      "Isshin, Two Heavens as One|access": 56,
+      "Isshin, Two Heavens as One|main_held": 391,
+      "Isshin, Two Heavens as One|main_offered": 87,
+      "Isshin, Two Heavens as One|cast": 42,
+      "Isshin, Two Heavens as One|resolution": 42,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 677,
+      "Pyroblast|access": 51,
+      "Pyroblast|main_held": 710,
+      "Pitiless Plunderer|main_offered": 142,
+      "Pitiless Plunderer|main_passed": 112,
+      "Pyroblast|blue_counter_affordable": 1,
+      "Pyroblast|opponent_spell_window": 1,
+      "Pyroblast|cast": 1,
+      "Pyroblast|resolution": 1,
+      "Pyroblast|spell_stopped": 1,
+      "Mardu Siegebreaker|access": 59,
+      "Mardu Siegebreaker|main_held": 627,
+      "Mardu Siegebreaker|main_offered": 126,
+      "Mardu Siegebreaker|main_passed": 106,
+      "Isshin, Two Heavens as One|main_passed": 45,
+      "Deflecting Swat|access": 51,
+      "Untimely Malfunction|access": 54,
+      "Deflecting Swat|main_held": 667,
+      "Untimely Malfunction|main_held": 635,
+      "Untimely Malfunction|block_window": 122,
+      "Untimely Malfunction|legal_blocker_window": 72,
+      "Deflecting Swat|targeted_own": 25,
+      "Untimely Malfunction|targeted_own": 27,
+      "Deflecting Swat|cast": 18,
+      "Deflecting Swat|resolution": 18,
+      "Yawgmoth, Thran Physician|access": 51,
+      "Yawgmoth, Thran Physician|main_held": 456,
+      "Yawgmoth, Thran Physician|main_offered": 86,
+      "Yawgmoth, Thran Physician|main_passed": 51,
+      "Yawgmoth, Thran Physician|cast": 35,
+      "Yawgmoth, Thran Physician|resolution": 35,
+      "Yawgmoth, Thran Physician|sacrifice": 113,
+      "Pitiless Plunderer|cast": 30,
+      "Pitiless Plunderer|resolution": 30,
+      "Pitiless Plunderer|trigger_resolved": 145,
+      "Mardu Siegebreaker|cast": 20,
+      "Mardu Siegebreaker|resolution": 20,
+      "Mardu Siegebreaker|link_attempt": 20,
+      "Mardu Siegebreaker|linked": 18,
+      "Untimely Malfunction|cast": 25,
+      "Untimely Malfunction|resolution": 25,
+      "Mardu Siegebreaker|trigger_resolved": 36,
+      "Mardu Siegebreaker|copies": 80,
+      "Pyroblast|blue_counter_no_mana": 8,
+      "Pyroblast|blue_counter_not_stopped": 6
+    },
+    "Red Elemental Blast": {
+      "Sephiroth|sacrifice": 52,
+      "Isshin, Two Heavens as One|access": 56,
+      "Isshin, Two Heavens as One|main_held": 391,
+      "Isshin, Two Heavens as One|main_offered": 87,
+      "Isshin, Two Heavens as One|cast": 42,
+      "Isshin, Two Heavens as One|resolution": 42,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 677,
+      "Red Elemental Blast|access": 51,
+      "Red Elemental Blast|main_held": 710,
+      "Pitiless Plunderer|main_offered": 142,
+      "Pitiless Plunderer|main_passed": 112,
+      "Red Elemental Blast|blue_counter_affordable": 1,
+      "Red Elemental Blast|opponent_spell_window": 1,
+      "Red Elemental Blast|cast": 1,
+      "Red Elemental Blast|resolution": 1,
+      "Red Elemental Blast|spell_stopped": 1,
+      "Mardu Siegebreaker|access": 59,
+      "Mardu Siegebreaker|main_held": 627,
+      "Mardu Siegebreaker|main_offered": 126,
+      "Mardu Siegebreaker|main_passed": 106,
+      "Isshin, Two Heavens as One|main_passed": 45,
+      "Deflecting Swat|access": 51,
+      "Untimely Malfunction|access": 54,
+      "Deflecting Swat|main_held": 667,
+      "Untimely Malfunction|main_held": 635,
+      "Untimely Malfunction|block_window": 122,
+      "Untimely Malfunction|legal_blocker_window": 72,
+      "Deflecting Swat|targeted_own": 25,
+      "Untimely Malfunction|targeted_own": 27,
+      "Deflecting Swat|cast": 18,
+      "Deflecting Swat|resolution": 18,
+      "Yawgmoth, Thran Physician|access": 51,
+      "Yawgmoth, Thran Physician|main_held": 456,
+      "Yawgmoth, Thran Physician|main_offered": 86,
+      "Yawgmoth, Thran Physician|main_passed": 51,
+      "Yawgmoth, Thran Physician|cast": 35,
+      "Yawgmoth, Thran Physician|resolution": 35,
+      "Yawgmoth, Thran Physician|sacrifice": 113,
+      "Pitiless Plunderer|cast": 30,
+      "Pitiless Plunderer|resolution": 30,
+      "Pitiless Plunderer|trigger_resolved": 145,
+      "Mardu Siegebreaker|cast": 20,
+      "Mardu Siegebreaker|resolution": 20,
+      "Mardu Siegebreaker|link_attempt": 20,
+      "Mardu Siegebreaker|linked": 18,
+      "Untimely Malfunction|cast": 25,
+      "Untimely Malfunction|resolution": 25,
+      "Mardu Siegebreaker|trigger_resolved": 36,
+      "Mardu Siegebreaker|copies": 80,
+      "Red Elemental Blast|blue_counter_no_mana": 8,
+      "Red Elemental Blast|blue_counter_not_stopped": 6
+    },
+    "Blade Historian": {
+      "Sephiroth|sacrifice": 53,
+      "Isshin, Two Heavens as One|access": 57,
+      "Isshin, Two Heavens as One|main_held": 392,
+      "Isshin, Two Heavens as One|main_offered": 88,
+      "Isshin, Two Heavens as One|cast": 43,
+      "Isshin, Two Heavens as One|resolution": 43,
+      "Pitiless Plunderer|access": 60,
+      "Pitiless Plunderer|main_held": 682,
+      "Blade Historian|access": 51,
+      "Blade Historian|main_held": 618,
+      "Pitiless Plunderer|main_offered": 147,
+      "Pitiless Plunderer|main_passed": 116,
+      "Blade Historian|main_offered": 93,
+      "Blade Historian|main_passed": 81,
+      "Mardu Siegebreaker|access": 59,
+      "Mardu Siegebreaker|main_held": 627,
+      "Mardu Siegebreaker|main_offered": 126,
+      "Mardu Siegebreaker|main_passed": 106,
+      "Isshin, Two Heavens as One|main_passed": 45,
+      "Deflecting Swat|access": 52,
+      "Untimely Malfunction|access": 54,
+      "Deflecting Swat|main_held": 676,
+      "Untimely Malfunction|main_held": 643,
+      "Untimely Malfunction|block_window": 124,
+      "Untimely Malfunction|legal_blocker_window": 73,
+      "Deflecting Swat|targeted_own": 25,
+      "Untimely Malfunction|targeted_own": 27,
+      "Deflecting Swat|cast": 18,
+      "Deflecting Swat|resolution": 18,
+      "Yawgmoth, Thran Physician|access": 51,
+      "Yawgmoth, Thran Physician|main_held": 456,
+      "Yawgmoth, Thran Physician|main_offered": 86,
+      "Yawgmoth, Thran Physician|main_passed": 51,
+      "Yawgmoth, Thran Physician|cast": 35,
+      "Yawgmoth, Thran Physician|resolution": 35,
+      "Yawgmoth, Thran Physician|sacrifice": 113,
+      "Pitiless Plunderer|cast": 31,
+      "Pitiless Plunderer|resolution": 31,
+      "Pitiless Plunderer|trigger_resolved": 144,
+      "Mardu Siegebreaker|cast": 20,
+      "Mardu Siegebreaker|resolution": 20,
+      "Mardu Siegebreaker|link_attempt": 20,
+      "Mardu Siegebreaker|linked": 18,
+      "Untimely Malfunction|cast": 24,
+      "Untimely Malfunction|resolution": 24,
+      "Mardu Siegebreaker|trigger_resolved": 36,
+      "Mardu Siegebreaker|copies": 80,
+      "Blade Historian|cast": 12,
+      "Blade Historian|resolution": 12
+    },
+    "Ophiomancer": {
+      "Sephiroth|sacrifice": 52,
+      "Isshin, Two Heavens as One|access": 57,
+      "Isshin, Two Heavens as One|main_held": 392,
+      "Isshin, Two Heavens as One|main_offered": 88,
+      "Isshin, Two Heavens as One|cast": 43,
+      "Isshin, Two Heavens as One|resolution": 43,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 678,
+      "Ophiomancer|access": 51,
+      "Ophiomancer|main_held": 387,
+      "Ophiomancer|main_offered": 109,
+      "Ophiomancer|main_passed": 76,
+      "Pitiless Plunderer|main_offered": 141,
+      "Pitiless Plunderer|main_passed": 111,
+      "Mardu Siegebreaker|access": 58,
+      "Mardu Siegebreaker|main_held": 638,
+      "Mardu Siegebreaker|main_offered": 128,
+      "Mardu Siegebreaker|main_passed": 109,
+      "Isshin, Two Heavens as One|main_passed": 45,
+      "Deflecting Swat|access": 50,
+      "Untimely Malfunction|access": 53,
+      "Deflecting Swat|main_held": 658,
+      "Untimely Malfunction|main_held": 618,
+      "Untimely Malfunction|block_window": 117,
+      "Untimely Malfunction|legal_blocker_window": 71,
+      "Deflecting Swat|targeted_own": 24,
+      "Untimely Malfunction|targeted_own": 25,
+      "Deflecting Swat|cast": 17,
+      "Deflecting Swat|resolution": 17,
+      "Ophiomancer|cast": 33,
+      "Ophiomancer|resolution": 33,
+      "Ophiomancer|trigger_resolved": 55,
+      "Yawgmoth, Thran Physician|access": 51,
+      "Yawgmoth, Thran Physician|main_held": 456,
+      "Yawgmoth, Thran Physician|main_offered": 86,
+      "Yawgmoth, Thran Physician|main_passed": 50,
+      "Yawgmoth, Thran Physician|cast": 36,
+      "Yawgmoth, Thran Physician|resolution": 36,
+      "Yawgmoth, Thran Physician|sacrifice": 117,
+      "Pitiless Plunderer|cast": 30,
+      "Pitiless Plunderer|resolution": 30,
+      "Pitiless Plunderer|trigger_resolved": 152,
+      "Mardu Siegebreaker|cast": 19,
+      "Mardu Siegebreaker|resolution": 19,
+      "Mardu Siegebreaker|link_attempt": 19,
+      "Mardu Siegebreaker|linked": 16,
+      "Untimely Malfunction|cast": 23,
+      "Untimely Malfunction|resolution": 23,
+      "Mardu Siegebreaker|trigger_resolved": 34,
+      "Mardu Siegebreaker|copies": 68
+    },
+    "Dawn's Truce": {
+      "Sephiroth|sacrifice": 52,
+      "Isshin, Two Heavens as One|access": 58,
+      "Isshin, Two Heavens as One|main_held": 391,
+      "Isshin, Two Heavens as One|main_offered": 87,
+      "Isshin, Two Heavens as One|cast": 42,
+      "Isshin, Two Heavens as One|resolution": 42,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 672,
+      "Dawn's Truce|access": 52,
+      "Dawn's Truce|main_held": 672,
+      "Pitiless Plunderer|main_offered": 137,
+      "Pitiless Plunderer|main_passed": 108,
+      "Mardu Siegebreaker|access": 61,
+      "Mardu Siegebreaker|main_held": 633,
+      "Mardu Siegebreaker|main_offered": 121,
+      "Mardu Siegebreaker|main_passed": 103,
+      "Isshin, Two Heavens as One|main_passed": 45,
+      "Deflecting Swat|access": 50,
+      "Untimely Malfunction|access": 54,
+      "Deflecting Swat|main_held": 657,
+      "Untimely Malfunction|main_held": 604,
+      "Untimely Malfunction|block_window": 115,
+      "Untimely Malfunction|legal_blocker_window": 68,
+      "Untimely Malfunction|cast": 27,
+      "Untimely Malfunction|resolution": 27,
+      "Deflecting Swat|targeted_own": 22,
+      "Deflecting Swat|cast": 15,
+      "Deflecting Swat|resolution": 15,
+      "Yawgmoth, Thran Physician|access": 50,
+      "Yawgmoth, Thran Physician|main_held": 455,
+      "Yawgmoth, Thran Physician|main_offered": 84,
+      "Yawgmoth, Thran Physician|main_passed": 48,
+      "Yawgmoth, Thran Physician|cast": 36,
+      "Yawgmoth, Thran Physician|resolution": 36,
+      "Yawgmoth, Thran Physician|sacrifice": 147,
+      "Pitiless Plunderer|cast": 29,
+      "Pitiless Plunderer|resolution": 29,
+      "Pitiless Plunderer|trigger_resolved": 149,
+      "Mardu Siegebreaker|cast": 18,
+      "Mardu Siegebreaker|resolution": 18,
+      "Mardu Siegebreaker|link_attempt": 18,
+      "Mardu Siegebreaker|linked": 17,
+      "Untimely Malfunction|targeted_own": 23,
+      "Mardu Siegebreaker|trigger_resolved": 30,
+      "Mardu Siegebreaker|copies": 66,
+      "Dawn's Truce|cast": 8,
+      "Dawn's Truce|resolution": 8
+    },
+    "Redirect Lightning": {
+      "Sephiroth|sacrifice": 52,
+      "Isshin, Two Heavens as One|access": 56,
+      "Isshin, Two Heavens as One|main_held": 391,
+      "Isshin, Two Heavens as One|main_offered": 87,
+      "Isshin, Two Heavens as One|cast": 42,
+      "Isshin, Two Heavens as One|resolution": 42,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 675,
+      "Redirect Lightning|access": 51,
+      "Redirect Lightning|main_held": 671,
+      "Pitiless Plunderer|main_offered": 141,
+      "Pitiless Plunderer|main_passed": 111,
+      "Mardu Siegebreaker|access": 59,
+      "Mardu Siegebreaker|main_held": 627,
+      "Mardu Siegebreaker|main_offered": 123,
+      "Mardu Siegebreaker|main_passed": 103,
+      "Isshin, Two Heavens as One|main_passed": 45,
+      "Deflecting Swat|access": 51,
+      "Untimely Malfunction|access": 54,
+      "Deflecting Swat|main_held": 669,
+      "Untimely Malfunction|main_held": 630,
+      "Untimely Malfunction|block_window": 120,
+      "Untimely Malfunction|legal_blocker_window": 72,
+      "Deflecting Swat|targeted_own": 26,
+      "Untimely Malfunction|targeted_own": 27,
+      "Deflecting Swat|cast": 17,
+      "Deflecting Swat|resolution": 17,
+      "Yawgmoth, Thran Physician|access": 51,
+      "Yawgmoth, Thran Physician|main_held": 454,
+      "Yawgmoth, Thran Physician|main_offered": 85,
+      "Yawgmoth, Thran Physician|main_passed": 50,
+      "Yawgmoth, Thran Physician|cast": 35,
+      "Yawgmoth, Thran Physician|resolution": 35,
+      "Yawgmoth, Thran Physician|sacrifice": 114,
+      "Pitiless Plunderer|cast": 30,
+      "Pitiless Plunderer|resolution": 30,
+      "Pitiless Plunderer|trigger_resolved": 145,
+      "Mardu Siegebreaker|cast": 20,
+      "Mardu Siegebreaker|resolution": 20,
+      "Mardu Siegebreaker|link_attempt": 20,
+      "Mardu Siegebreaker|linked": 18,
+      "Untimely Malfunction|cast": 25,
+      "Untimely Malfunction|resolution": 25,
+      "Mardu Siegebreaker|trigger_resolved": 36,
+      "Mardu Siegebreaker|copies": 80,
+      "Redirect Lightning|cast": 9,
+      "Redirect Lightning|resolution": 9
+    }
+  },
+  "event_games": {
+    "Reference": {
+      "Sephiroth|sacrifice": 25,
+      "Isshin, Two Heavens as One|access": 57,
+      "Isshin, Two Heavens as One|main_held": 55,
+      "Isshin, Two Heavens as One|main_offered": 50,
+      "Isshin, Two Heavens as One|cast": 42,
+      "Isshin, Two Heavens as One|resolution": 42,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 56,
+      "Pitiless Plunderer|main_offered": 51,
+      "Pitiless Plunderer|main_passed": 46,
+      "Mardu Siegebreaker|access": 57,
+      "Mardu Siegebreaker|main_held": 55,
+      "Mardu Siegebreaker|main_offered": 48,
+      "Mardu Siegebreaker|main_passed": 41,
+      "Isshin, Two Heavens as One|main_passed": 40,
+      "Deflecting Swat|access": 50,
+      "Untimely Malfunction|access": 53,
+      "Deflecting Swat|main_held": 47,
+      "Untimely Malfunction|main_held": 51,
+      "Untimely Malfunction|block_window": 47,
+      "Deflecting Swat|targeted_own": 24,
+      "Untimely Malfunction|targeted_own": 19,
+      "Deflecting Swat|cast": 19,
+      "Deflecting Swat|resolution": 19,
+      "Yawgmoth, Thran Physician|access": 49,
+      "Yawgmoth, Thran Physician|main_held": 48,
+      "Yawgmoth, Thran Physician|main_offered": 41,
+      "Yawgmoth, Thran Physician|main_passed": 24,
+      "Yawgmoth, Thran Physician|cast": 35,
+      "Yawgmoth, Thran Physician|resolution": 35,
+      "Yawgmoth, Thran Physician|sacrifice": 28,
+      "Pitiless Plunderer|cast": 28,
+      "Pitiless Plunderer|resolution": 28,
+      "Pitiless Plunderer|trigger_resolved": 15,
+      "Mardu Siegebreaker|cast": 19,
+      "Mardu Siegebreaker|resolution": 19,
+      "Mardu Siegebreaker|link_attempt": 19,
+      "Mardu Siegebreaker|linked": 16,
+      "Untimely Malfunction|legal_blocker_window": 39,
+      "Untimely Malfunction|cast": 24,
+      "Untimely Malfunction|resolution": 24,
+      "Mardu Siegebreaker|trigger_resolved": 17,
+      "Mardu Siegebreaker|copies": 14
+    },
+    "Pyroblast": {
+      "Sephiroth|sacrifice": 27,
+      "Isshin, Two Heavens as One|access": 56,
+      "Isshin, Two Heavens as One|main_held": 54,
+      "Isshin, Two Heavens as One|main_offered": 50,
+      "Isshin, Two Heavens as One|cast": 42,
+      "Isshin, Two Heavens as One|resolution": 42,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 56,
+      "Pyroblast|access": 51,
+      "Pyroblast|main_held": 50,
+      "Pitiless Plunderer|main_offered": 52,
+      "Pitiless Plunderer|main_passed": 46,
+      "Pyroblast|blue_counter_affordable": 1,
+      "Pyroblast|opponent_spell_window": 1,
+      "Pyroblast|cast": 1,
+      "Pyroblast|resolution": 1,
+      "Pyroblast|spell_stopped": 1,
+      "Mardu Siegebreaker|access": 59,
+      "Mardu Siegebreaker|main_held": 57,
+      "Mardu Siegebreaker|main_offered": 50,
+      "Mardu Siegebreaker|main_passed": 41,
+      "Isshin, Two Heavens as One|main_passed": 40,
+      "Deflecting Swat|access": 51,
+      "Untimely Malfunction|access": 54,
+      "Deflecting Swat|main_held": 48,
+      "Untimely Malfunction|main_held": 52,
+      "Untimely Malfunction|block_window": 48,
+      "Untimely Malfunction|legal_blocker_window": 41,
+      "Deflecting Swat|targeted_own": 23,
+      "Untimely Malfunction|targeted_own": 19,
+      "Deflecting Swat|cast": 18,
+      "Deflecting Swat|resolution": 18,
+      "Yawgmoth, Thran Physician|access": 51,
+      "Yawgmoth, Thran Physician|main_held": 50,
+      "Yawgmoth, Thran Physician|main_offered": 42,
+      "Yawgmoth, Thran Physician|main_passed": 24,
+      "Yawgmoth, Thran Physician|cast": 35,
+      "Yawgmoth, Thran Physician|resolution": 35,
+      "Yawgmoth, Thran Physician|sacrifice": 26,
+      "Pitiless Plunderer|cast": 30,
+      "Pitiless Plunderer|resolution": 30,
+      "Pitiless Plunderer|trigger_resolved": 14,
+      "Mardu Siegebreaker|cast": 20,
+      "Mardu Siegebreaker|resolution": 20,
+      "Mardu Siegebreaker|link_attempt": 20,
+      "Mardu Siegebreaker|linked": 18,
+      "Untimely Malfunction|cast": 25,
+      "Untimely Malfunction|resolution": 25,
+      "Mardu Siegebreaker|trigger_resolved": 17,
+      "Mardu Siegebreaker|copies": 15,
+      "Pyroblast|blue_counter_no_mana": 5,
+      "Pyroblast|blue_counter_not_stopped": 4
+    },
+    "Red Elemental Blast": {
+      "Sephiroth|sacrifice": 27,
+      "Isshin, Two Heavens as One|access": 56,
+      "Isshin, Two Heavens as One|main_held": 54,
+      "Isshin, Two Heavens as One|main_offered": 50,
+      "Isshin, Two Heavens as One|cast": 42,
+      "Isshin, Two Heavens as One|resolution": 42,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 56,
+      "Red Elemental Blast|access": 51,
+      "Red Elemental Blast|main_held": 50,
+      "Pitiless Plunderer|main_offered": 52,
+      "Pitiless Plunderer|main_passed": 46,
+      "Red Elemental Blast|blue_counter_affordable": 1,
+      "Red Elemental Blast|opponent_spell_window": 1,
+      "Red Elemental Blast|cast": 1,
+      "Red Elemental Blast|resolution": 1,
+      "Red Elemental Blast|spell_stopped": 1,
+      "Mardu Siegebreaker|access": 59,
+      "Mardu Siegebreaker|main_held": 57,
+      "Mardu Siegebreaker|main_offered": 50,
+      "Mardu Siegebreaker|main_passed": 41,
+      "Isshin, Two Heavens as One|main_passed": 40,
+      "Deflecting Swat|access": 51,
+      "Untimely Malfunction|access": 54,
+      "Deflecting Swat|main_held": 48,
+      "Untimely Malfunction|main_held": 52,
+      "Untimely Malfunction|block_window": 48,
+      "Untimely Malfunction|legal_blocker_window": 41,
+      "Deflecting Swat|targeted_own": 23,
+      "Untimely Malfunction|targeted_own": 19,
+      "Deflecting Swat|cast": 18,
+      "Deflecting Swat|resolution": 18,
+      "Yawgmoth, Thran Physician|access": 51,
+      "Yawgmoth, Thran Physician|main_held": 50,
+      "Yawgmoth, Thran Physician|main_offered": 42,
+      "Yawgmoth, Thran Physician|main_passed": 24,
+      "Yawgmoth, Thran Physician|cast": 35,
+      "Yawgmoth, Thran Physician|resolution": 35,
+      "Yawgmoth, Thran Physician|sacrifice": 26,
+      "Pitiless Plunderer|cast": 30,
+      "Pitiless Plunderer|resolution": 30,
+      "Pitiless Plunderer|trigger_resolved": 14,
+      "Mardu Siegebreaker|cast": 20,
+      "Mardu Siegebreaker|resolution": 20,
+      "Mardu Siegebreaker|link_attempt": 20,
+      "Mardu Siegebreaker|linked": 18,
+      "Untimely Malfunction|cast": 25,
+      "Untimely Malfunction|resolution": 25,
+      "Mardu Siegebreaker|trigger_resolved": 17,
+      "Mardu Siegebreaker|copies": 15,
+      "Red Elemental Blast|blue_counter_no_mana": 5,
+      "Red Elemental Blast|blue_counter_not_stopped": 4
+    },
+    "Blade Historian": {
+      "Sephiroth|sacrifice": 28,
+      "Isshin, Two Heavens as One|access": 57,
+      "Isshin, Two Heavens as One|main_held": 55,
+      "Isshin, Two Heavens as One|main_offered": 51,
+      "Isshin, Two Heavens as One|cast": 43,
+      "Isshin, Two Heavens as One|resolution": 43,
+      "Pitiless Plunderer|access": 60,
+      "Pitiless Plunderer|main_held": 57,
+      "Blade Historian|access": 51,
+      "Blade Historian|main_held": 49,
+      "Pitiless Plunderer|main_offered": 53,
+      "Pitiless Plunderer|main_passed": 47,
+      "Blade Historian|main_offered": 34,
+      "Blade Historian|main_passed": 34,
+      "Mardu Siegebreaker|access": 59,
+      "Mardu Siegebreaker|main_held": 57,
+      "Mardu Siegebreaker|main_offered": 50,
+      "Mardu Siegebreaker|main_passed": 41,
+      "Isshin, Two Heavens as One|main_passed": 40,
+      "Deflecting Swat|access": 52,
+      "Untimely Malfunction|access": 54,
+      "Deflecting Swat|main_held": 49,
+      "Untimely Malfunction|main_held": 52,
+      "Untimely Malfunction|block_window": 48,
+      "Untimely Malfunction|legal_blocker_window": 41,
+      "Deflecting Swat|targeted_own": 23,
+      "Untimely Malfunction|targeted_own": 19,
+      "Deflecting Swat|cast": 18,
+      "Deflecting Swat|resolution": 18,
+      "Yawgmoth, Thran Physician|access": 51,
+      "Yawgmoth, Thran Physician|main_held": 50,
+      "Yawgmoth, Thran Physician|main_offered": 42,
+      "Yawgmoth, Thran Physician|main_passed": 24,
+      "Yawgmoth, Thran Physician|cast": 35,
+      "Yawgmoth, Thran Physician|resolution": 35,
+      "Yawgmoth, Thran Physician|sacrifice": 26,
+      "Pitiless Plunderer|cast": 31,
+      "Pitiless Plunderer|resolution": 31,
+      "Pitiless Plunderer|trigger_resolved": 14,
+      "Mardu Siegebreaker|cast": 20,
+      "Mardu Siegebreaker|resolution": 20,
+      "Mardu Siegebreaker|link_attempt": 20,
+      "Mardu Siegebreaker|linked": 18,
+      "Untimely Malfunction|cast": 24,
+      "Untimely Malfunction|resolution": 24,
+      "Mardu Siegebreaker|trigger_resolved": 17,
+      "Mardu Siegebreaker|copies": 15,
+      "Blade Historian|cast": 12,
+      "Blade Historian|resolution": 12
+    },
+    "Ophiomancer": {
+      "Sephiroth|sacrifice": 28,
+      "Isshin, Two Heavens as One|access": 57,
+      "Isshin, Two Heavens as One|main_held": 55,
+      "Isshin, Two Heavens as One|main_offered": 51,
+      "Isshin, Two Heavens as One|cast": 43,
+      "Isshin, Two Heavens as One|resolution": 43,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 56,
+      "Ophiomancer|access": 51,
+      "Ophiomancer|main_held": 50,
+      "Ophiomancer|main_offered": 46,
+      "Ophiomancer|main_passed": 36,
+      "Pitiless Plunderer|main_offered": 52,
+      "Pitiless Plunderer|main_passed": 46,
+      "Mardu Siegebreaker|access": 58,
+      "Mardu Siegebreaker|main_held": 56,
+      "Mardu Siegebreaker|main_offered": 48,
+      "Mardu Siegebreaker|main_passed": 41,
+      "Isshin, Two Heavens as One|main_passed": 40,
+      "Deflecting Swat|access": 50,
+      "Untimely Malfunction|access": 53,
+      "Deflecting Swat|main_held": 47,
+      "Untimely Malfunction|main_held": 51,
+      "Untimely Malfunction|block_window": 47,
+      "Untimely Malfunction|legal_blocker_window": 40,
+      "Deflecting Swat|targeted_own": 23,
+      "Untimely Malfunction|targeted_own": 18,
+      "Deflecting Swat|cast": 17,
+      "Deflecting Swat|resolution": 17,
+      "Ophiomancer|cast": 33,
+      "Ophiomancer|resolution": 33,
+      "Ophiomancer|trigger_resolved": 32,
+      "Yawgmoth, Thran Physician|access": 51,
+      "Yawgmoth, Thran Physician|main_held": 50,
+      "Yawgmoth, Thran Physician|main_offered": 42,
+      "Yawgmoth, Thran Physician|main_passed": 23,
+      "Yawgmoth, Thran Physician|cast": 36,
+      "Yawgmoth, Thran Physician|resolution": 36,
+      "Yawgmoth, Thran Physician|sacrifice": 27,
+      "Pitiless Plunderer|cast": 30,
+      "Pitiless Plunderer|resolution": 30,
+      "Pitiless Plunderer|trigger_resolved": 15,
+      "Mardu Siegebreaker|cast": 19,
+      "Mardu Siegebreaker|resolution": 19,
+      "Mardu Siegebreaker|link_attempt": 19,
+      "Mardu Siegebreaker|linked": 16,
+      "Untimely Malfunction|cast": 23,
+      "Untimely Malfunction|resolution": 23,
+      "Mardu Siegebreaker|trigger_resolved": 16,
+      "Mardu Siegebreaker|copies": 13
+    },
+    "Dawn's Truce": {
+      "Sephiroth|sacrifice": 26,
+      "Isshin, Two Heavens as One|access": 58,
+      "Isshin, Two Heavens as One|main_held": 54,
+      "Isshin, Two Heavens as One|main_offered": 50,
+      "Isshin, Two Heavens as One|cast": 42,
+      "Isshin, Two Heavens as One|resolution": 42,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 56,
+      "Dawn's Truce|access": 52,
+      "Dawn's Truce|main_held": 51,
+      "Pitiless Plunderer|main_offered": 51,
+      "Pitiless Plunderer|main_passed": 45,
+      "Mardu Siegebreaker|access": 61,
+      "Mardu Siegebreaker|main_held": 58,
+      "Mardu Siegebreaker|main_offered": 49,
+      "Mardu Siegebreaker|main_passed": 43,
+      "Isshin, Two Heavens as One|main_passed": 40,
+      "Deflecting Swat|access": 50,
+      "Untimely Malfunction|access": 54,
+      "Deflecting Swat|main_held": 47,
+      "Untimely Malfunction|main_held": 52,
+      "Untimely Malfunction|block_window": 48,
+      "Untimely Malfunction|legal_blocker_window": 41,
+      "Untimely Malfunction|cast": 27,
+      "Untimely Malfunction|resolution": 27,
+      "Deflecting Swat|targeted_own": 20,
+      "Deflecting Swat|cast": 15,
+      "Deflecting Swat|resolution": 15,
+      "Yawgmoth, Thran Physician|access": 50,
+      "Yawgmoth, Thran Physician|main_held": 49,
+      "Yawgmoth, Thran Physician|main_offered": 42,
+      "Yawgmoth, Thran Physician|main_passed": 22,
+      "Yawgmoth, Thran Physician|cast": 36,
+      "Yawgmoth, Thran Physician|resolution": 36,
+      "Yawgmoth, Thran Physician|sacrifice": 28,
+      "Pitiless Plunderer|cast": 29,
+      "Pitiless Plunderer|resolution": 29,
+      "Pitiless Plunderer|trigger_resolved": 14,
+      "Mardu Siegebreaker|cast": 18,
+      "Mardu Siegebreaker|resolution": 18,
+      "Mardu Siegebreaker|link_attempt": 18,
+      "Mardu Siegebreaker|linked": 17,
+      "Untimely Malfunction|targeted_own": 17,
+      "Mardu Siegebreaker|trigger_resolved": 15,
+      "Mardu Siegebreaker|copies": 14,
+      "Dawn's Truce|cast": 8,
+      "Dawn's Truce|resolution": 8
+    },
+    "Redirect Lightning": {
+      "Sephiroth|sacrifice": 27,
+      "Isshin, Two Heavens as One|access": 56,
+      "Isshin, Two Heavens as One|main_held": 54,
+      "Isshin, Two Heavens as One|main_offered": 50,
+      "Isshin, Two Heavens as One|cast": 42,
+      "Isshin, Two Heavens as One|resolution": 42,
+      "Pitiless Plunderer|access": 59,
+      "Pitiless Plunderer|main_held": 56,
+      "Redirect Lightning|access": 51,
+      "Redirect Lightning|main_held": 50,
+      "Pitiless Plunderer|main_offered": 52,
+      "Pitiless Plunderer|main_passed": 46,
+      "Mardu Siegebreaker|access": 59,
+      "Mardu Siegebreaker|main_held": 57,
+      "Mardu Siegebreaker|main_offered": 50,
+      "Mardu Siegebreaker|main_passed": 41,
+      "Isshin, Two Heavens as One|main_passed": 40,
+      "Deflecting Swat|access": 51,
+      "Untimely Malfunction|access": 54,
+      "Deflecting Swat|main_held": 48,
+      "Untimely Malfunction|main_held": 52,
+      "Untimely Malfunction|block_window": 48,
+      "Untimely Malfunction|legal_blocker_window": 41,
+      "Deflecting Swat|targeted_own": 23,
+      "Untimely Malfunction|targeted_own": 19,
+      "Deflecting Swat|cast": 17,
+      "Deflecting Swat|resolution": 17,
+      "Yawgmoth, Thran Physician|access": 51,
+      "Yawgmoth, Thran Physician|main_held": 50,
+      "Yawgmoth, Thran Physician|main_offered": 42,
+      "Yawgmoth, Thran Physician|main_passed": 24,
+      "Yawgmoth, Thran Physician|cast": 35,
+      "Yawgmoth, Thran Physician|resolution": 35,
+      "Yawgmoth, Thran Physician|sacrifice": 27,
+      "Pitiless Plunderer|cast": 30,
+      "Pitiless Plunderer|resolution": 30,
+      "Pitiless Plunderer|trigger_resolved": 14,
+      "Mardu Siegebreaker|cast": 20,
+      "Mardu Siegebreaker|resolution": 20,
+      "Mardu Siegebreaker|link_attempt": 20,
+      "Mardu Siegebreaker|linked": 18,
+      "Untimely Malfunction|cast": 25,
+      "Untimely Malfunction|resolution": 25,
+      "Mardu Siegebreaker|trigger_resolved": 17,
+      "Mardu Siegebreaker|copies": 15,
+      "Redirect Lightning|cast": 9,
+      "Redirect Lightning|resolution": 9
+    }
+  },
+  "examples": {
+    "Reference": {
+      "Sephiroth:sacrifice": {
+        "index": 0,
+        "round": 3,
+        "turn": 3,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Isshin, Two Heavens as One:access": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:main_held": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:main_offered": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:cast": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:resolution": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:access": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:main_held": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_offered": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_passed": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Dolmen Gate"
+      },
+      "Mardu Siegebreaker:access": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:main_held": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_offered": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_passed": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Warleader's Call"
+      },
+      "Isshin, Two Heavens as One:main_passed": {
+        "index": 4,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Zurgo Stormrender"
+      },
+      "Deflecting Swat:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Untimely Malfunction:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Deflecting Swat:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:block_window": {
+        "index": 5,
+        "round": 5,
+        "turn": 5,
+        "phase": "combat",
+        "blockers": []
+      },
+      "Deflecting Swat:targeted_own": {
+        "index": 5,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Untimely Malfunction:targeted_own": {
+        "index": 5,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Deflecting Swat:cast": {
+        "index": 5,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": null
+      },
+      "Deflecting Swat:resolution": {
+        "index": 5,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:access": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:main_held": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_offered": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_passed": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Isshin, Two Heavens as One"
+      },
+      "Yawgmoth, Thran Physician:cast": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:resolution": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:sacrifice": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Pitiless Plunderer:cast": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:resolution": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:trigger_resolved": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:cast": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:resolution": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:link_attempt": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1",
+        "zone": "exile"
+      },
+      "Mardu Siegebreaker:linked": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1"
+      },
+      "Untimely Malfunction:legal_blocker_window": {
+        "index": 13,
+        "round": 5,
+        "turn": 5,
+        "phase": "combat"
+      },
+      "Untimely Malfunction:cast": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Untimely Malfunction:resolution": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:trigger_resolved": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:copies": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "original": "Carrion Feeder"
+      }
+    },
+    "Pyroblast": {
+      "Sephiroth:sacrifice": {
+        "index": 0,
+        "round": 3,
+        "turn": 3,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Isshin, Two Heavens as One:access": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:main_held": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:main_offered": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:cast": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:resolution": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:access": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:main_held": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Pyroblast:access": {
+        "index": 3,
+        "round": 3,
+        "turn": 2,
+        "phase": "main",
+        "success": null
+      },
+      "Pyroblast:main_held": {
+        "index": 3,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_offered": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_passed": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Dark Ritual"
+      },
+      "Pyroblast:blue_counter_affordable": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "spell": "Negate"
+      },
+      "Pyroblast:opponent_spell_window": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "spell": "Negate",
+        "colors": [
+          "U"
+        ],
+        "zone": "hand"
+      },
+      "Pyroblast:cast": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Pyroblast:resolution": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Pyroblast:spell_stopped": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "spell": "Negate"
+      },
+      "Mardu Siegebreaker:access": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:main_held": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_offered": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_passed": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Warleader's Call"
+      },
+      "Isshin, Two Heavens as One:main_passed": {
+        "index": 4,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Zurgo Stormrender"
+      },
+      "Deflecting Swat:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Untimely Malfunction:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Deflecting Swat:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:block_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "blockers": [
+          "unit"
+        ]
+      },
+      "Untimely Malfunction:legal_blocker_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Deflecting Swat:targeted_own": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Untimely Malfunction:targeted_own": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Deflecting Swat:cast": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Deflecting Swat:resolution": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:access": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:main_held": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_offered": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_passed": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Isshin, Two Heavens as One"
+      },
+      "Yawgmoth, Thran Physician:cast": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:resolution": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:sacrifice": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Pitiless Plunderer:cast": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:resolution": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:trigger_resolved": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:cast": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:resolution": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:link_attempt": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1",
+        "zone": "exile"
+      },
+      "Mardu Siegebreaker:linked": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1"
+      },
+      "Untimely Malfunction:cast": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Untimely Malfunction:resolution": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:trigger_resolved": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:copies": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "original": "Carrion Feeder"
+      },
+      "Pyroblast:blue_counter_no_mana": {
+        "index": 32,
+        "round": 7,
+        "turn": 7,
+        "phase": "combat",
+        "spell": "Negate"
+      },
+      "Pyroblast:blue_counter_not_stopped": {
+        "index": 65,
+        "round": 3,
+        "turn": 3,
+        "phase": "main",
+        "spell": "Arcane Denial",
+        "kind": "unit"
+      }
+    },
+    "Red Elemental Blast": {
+      "Sephiroth:sacrifice": {
+        "index": 0,
+        "round": 3,
+        "turn": 3,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Isshin, Two Heavens as One:access": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:main_held": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:main_offered": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:cast": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:resolution": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:access": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:main_held": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Red Elemental Blast:access": {
+        "index": 3,
+        "round": 3,
+        "turn": 2,
+        "phase": "main",
+        "success": null
+      },
+      "Red Elemental Blast:main_held": {
+        "index": 3,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_offered": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_passed": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Dark Ritual"
+      },
+      "Red Elemental Blast:blue_counter_affordable": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "spell": "Negate"
+      },
+      "Red Elemental Blast:opponent_spell_window": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "spell": "Negate",
+        "colors": [
+          "U"
+        ],
+        "zone": "hand"
+      },
+      "Red Elemental Blast:cast": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Red Elemental Blast:resolution": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Red Elemental Blast:spell_stopped": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "spell": "Negate"
+      },
+      "Mardu Siegebreaker:access": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:main_held": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_offered": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_passed": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Warleader's Call"
+      },
+      "Isshin, Two Heavens as One:main_passed": {
+        "index": 4,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Zurgo Stormrender"
+      },
+      "Deflecting Swat:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Untimely Malfunction:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Deflecting Swat:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:block_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "blockers": [
+          "unit"
+        ]
+      },
+      "Untimely Malfunction:legal_blocker_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Deflecting Swat:targeted_own": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Untimely Malfunction:targeted_own": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Deflecting Swat:cast": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Deflecting Swat:resolution": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:access": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:main_held": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_offered": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_passed": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Isshin, Two Heavens as One"
+      },
+      "Yawgmoth, Thran Physician:cast": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:resolution": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:sacrifice": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Pitiless Plunderer:cast": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:resolution": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:trigger_resolved": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:cast": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:resolution": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:link_attempt": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1",
+        "zone": "exile"
+      },
+      "Mardu Siegebreaker:linked": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1"
+      },
+      "Untimely Malfunction:cast": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Untimely Malfunction:resolution": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:trigger_resolved": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:copies": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "original": "Carrion Feeder"
+      },
+      "Red Elemental Blast:blue_counter_no_mana": {
+        "index": 32,
+        "round": 7,
+        "turn": 7,
+        "phase": "combat",
+        "spell": "Negate"
+      },
+      "Red Elemental Blast:blue_counter_not_stopped": {
+        "index": 65,
+        "round": 3,
+        "turn": 3,
+        "phase": "main",
+        "spell": "Arcane Denial",
+        "kind": "unit"
+      }
+    },
+    "Blade Historian": {
+      "Sephiroth:sacrifice": {
+        "index": 0,
+        "round": 3,
+        "turn": 3,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Isshin, Two Heavens as One:access": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:main_held": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:main_offered": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:cast": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:resolution": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:access": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:main_held": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Blade Historian:access": {
+        "index": 3,
+        "round": 3,
+        "turn": 2,
+        "phase": "main",
+        "success": null
+      },
+      "Blade Historian:main_held": {
+        "index": 3,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_offered": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_passed": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Dark Ritual"
+      },
+      "Blade Historian:main_offered": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Blade Historian:main_passed": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Dark Ritual"
+      },
+      "Mardu Siegebreaker:access": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:main_held": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_offered": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_passed": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Warleader's Call"
+      },
+      "Isshin, Two Heavens as One:main_passed": {
+        "index": 4,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Zurgo Stormrender"
+      },
+      "Deflecting Swat:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Untimely Malfunction:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Deflecting Swat:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:block_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "blockers": [
+          "unit"
+        ]
+      },
+      "Untimely Malfunction:legal_blocker_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Deflecting Swat:targeted_own": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Untimely Malfunction:targeted_own": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Deflecting Swat:cast": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Deflecting Swat:resolution": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:access": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:main_held": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_offered": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_passed": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Isshin, Two Heavens as One"
+      },
+      "Yawgmoth, Thran Physician:cast": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:resolution": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:sacrifice": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Pitiless Plunderer:cast": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:resolution": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:trigger_resolved": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:cast": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:resolution": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:link_attempt": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1",
+        "zone": "exile"
+      },
+      "Mardu Siegebreaker:linked": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1"
+      },
+      "Untimely Malfunction:cast": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Untimely Malfunction:resolution": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:trigger_resolved": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:copies": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "original": "Carrion Feeder"
+      },
+      "Blade Historian:cast": {
+        "index": 72,
+        "round": 10,
+        "turn": 10,
+        "phase": "main",
+        "success": null
+      },
+      "Blade Historian:resolution": {
+        "index": 72,
+        "round": 10,
+        "turn": 10,
+        "phase": "main",
+        "success": true
+      }
+    },
+    "Ophiomancer": {
+      "Sephiroth:sacrifice": {
+        "index": 0,
+        "round": 3,
+        "turn": 3,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Isshin, Two Heavens as One:access": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:main_held": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:main_offered": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:cast": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:resolution": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:access": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:main_held": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Ophiomancer:access": {
+        "index": 3,
+        "round": 3,
+        "turn": 2,
+        "phase": "main",
+        "success": null
+      },
+      "Ophiomancer:main_held": {
+        "index": 3,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Ophiomancer:main_offered": {
+        "index": 3,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Ophiomancer:main_passed": {
+        "index": 3,
+        "round": 3,
+        "turn": 3,
+        "phase": "main",
+        "chosen": "Zurgo Stormrender"
+      },
+      "Pitiless Plunderer:main_offered": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_passed": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Dark Ritual"
+      },
+      "Mardu Siegebreaker:access": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:main_held": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_offered": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_passed": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Warleader's Call"
+      },
+      "Isshin, Two Heavens as One:main_passed": {
+        "index": 4,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Zurgo Stormrender"
+      },
+      "Deflecting Swat:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Untimely Malfunction:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Deflecting Swat:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:block_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "blockers": [
+          "unit"
+        ]
+      },
+      "Untimely Malfunction:legal_blocker_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Deflecting Swat:targeted_own": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Untimely Malfunction:targeted_own": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Deflecting Swat:cast": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Deflecting Swat:resolution": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Ophiomancer:cast": {
+        "index": 6,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Ophiomancer:resolution": {
+        "index": 6,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Ophiomancer:trigger_resolved": {
+        "index": 6,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:access": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:main_held": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_offered": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_passed": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Isshin, Two Heavens as One"
+      },
+      "Yawgmoth, Thran Physician:cast": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:resolution": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:sacrifice": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Pitiless Plunderer:cast": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:resolution": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:trigger_resolved": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:cast": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:resolution": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:link_attempt": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1",
+        "zone": "exile"
+      },
+      "Mardu Siegebreaker:linked": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1"
+      },
+      "Untimely Malfunction:cast": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Untimely Malfunction:resolution": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:trigger_resolved": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:copies": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "original": "Carrion Feeder"
+      }
+    },
+    "Dawn's Truce": {
+      "Sephiroth:sacrifice": {
+        "index": 0,
+        "round": 3,
+        "turn": 3,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Isshin, Two Heavens as One:access": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:main_held": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:main_offered": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:cast": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:resolution": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:access": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:main_held": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Dawn's Truce:access": {
+        "index": 3,
+        "round": 3,
+        "turn": 2,
+        "phase": "main",
+        "success": null
+      },
+      "Dawn's Truce:main_held": {
+        "index": 3,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_offered": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_passed": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Dark Ritual"
+      },
+      "Mardu Siegebreaker:access": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:main_held": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_offered": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_passed": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Warleader's Call"
+      },
+      "Isshin, Two Heavens as One:main_passed": {
+        "index": 4,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Zurgo Stormrender"
+      },
+      "Deflecting Swat:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Untimely Malfunction:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Deflecting Swat:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:block_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "blockers": [
+          "unit"
+        ]
+      },
+      "Untimely Malfunction:legal_blocker_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Untimely Malfunction:cast": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "success": null
+      },
+      "Untimely Malfunction:resolution": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "success": true
+      },
+      "Deflecting Swat:targeted_own": {
+        "index": 8,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Deflecting Swat:cast": {
+        "index": 8,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": null
+      },
+      "Deflecting Swat:resolution": {
+        "index": 8,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:access": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:main_held": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_offered": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_passed": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Isshin, Two Heavens as One"
+      },
+      "Yawgmoth, Thran Physician:cast": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:resolution": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:sacrifice": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Pitiless Plunderer:cast": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:resolution": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:trigger_resolved": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:cast": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:resolution": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:link_attempt": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1",
+        "zone": "exile"
+      },
+      "Mardu Siegebreaker:linked": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1"
+      },
+      "Untimely Malfunction:targeted_own": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "exile",
+        "value": 5.4,
+        "commander": true
+      },
+      "Mardu Siegebreaker:trigger_resolved": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:copies": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "original": "Carrion Feeder"
+      },
+      "Dawn's Truce:cast": {
+        "index": 74,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Dawn's Truce:resolution": {
+        "index": 74,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      }
+    },
+    "Redirect Lightning": {
+      "Sephiroth:sacrifice": {
+        "index": 0,
+        "round": 3,
+        "turn": 3,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Isshin, Two Heavens as One:access": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:main_held": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:main_offered": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Isshin, Two Heavens as One:cast": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Isshin, Two Heavens as One:resolution": {
+        "index": 1,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:access": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:main_held": {
+        "index": 3,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Redirect Lightning:access": {
+        "index": 3,
+        "round": 3,
+        "turn": 2,
+        "phase": "main",
+        "success": null
+      },
+      "Redirect Lightning:main_held": {
+        "index": 3,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_offered": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Pitiless Plunderer:main_passed": {
+        "index": 3,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Dark Ritual"
+      },
+      "Mardu Siegebreaker:access": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:main_held": {
+        "index": 4,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_offered": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main"
+      },
+      "Mardu Siegebreaker:main_passed": {
+        "index": 4,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "chosen": "Warleader's Call"
+      },
+      "Isshin, Two Heavens as One:main_passed": {
+        "index": 4,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Zurgo Stormrender"
+      },
+      "Deflecting Swat:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Untimely Malfunction:access": {
+        "index": 5,
+        "round": 0,
+        "turn": 0,
+        "phase": "",
+        "success": null
+      },
+      "Deflecting Swat:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:main_held": {
+        "index": 5,
+        "round": 1,
+        "turn": 1,
+        "phase": "main"
+      },
+      "Untimely Malfunction:block_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "blockers": [
+          "unit"
+        ]
+      },
+      "Untimely Malfunction:legal_blocker_window": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Deflecting Swat:targeted_own": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Untimely Malfunction:targeted_own": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "target": "Zurgo Stormrender",
+        "mode": "destroy",
+        "value": 5.4,
+        "commander": true
+      },
+      "Deflecting Swat:cast": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Deflecting Swat:resolution": {
+        "index": 5,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:access": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:main_held": {
+        "index": 9,
+        "round": 3,
+        "turn": 3,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_offered": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main"
+      },
+      "Yawgmoth, Thran Physician:main_passed": {
+        "index": 9,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "chosen": "Isshin, Two Heavens as One"
+      },
+      "Yawgmoth, Thran Physician:cast": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": null
+      },
+      "Yawgmoth, Thran Physician:resolution": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "main",
+        "success": true
+      },
+      "Yawgmoth, Thran Physician:sacrifice": {
+        "index": 9,
+        "round": 6,
+        "turn": 6,
+        "phase": "post",
+        "victim": "@Warrior",
+        "token": true,
+        "attacking": false
+      },
+      "Pitiless Plunderer:cast": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": null
+      },
+      "Pitiless Plunderer:resolution": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "main",
+        "success": true
+      },
+      "Pitiless Plunderer:trigger_resolved": {
+        "index": 10,
+        "round": 5,
+        "turn": 5,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:cast": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": null
+      },
+      "Mardu Siegebreaker:resolution": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:link_attempt": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1",
+        "zone": "exile"
+      },
+      "Mardu Siegebreaker:linked": {
+        "index": 12,
+        "round": 9,
+        "turn": 9,
+        "phase": "main",
+        "linked": "Venerated Stormsinger#1"
+      },
+      "Untimely Malfunction:cast": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": null
+      },
+      "Untimely Malfunction:resolution": {
+        "index": 17,
+        "round": 4,
+        "turn": 4,
+        "phase": "main",
+        "success": true
+      },
+      "Mardu Siegebreaker:trigger_resolved": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat"
+      },
+      "Mardu Siegebreaker:copies": {
+        "index": 18,
+        "round": 6,
+        "turn": 6,
+        "phase": "combat",
+        "original": "Carrion Feeder"
+      },
+      "Redirect Lightning:cast": {
+        "index": 52,
+        "round": 7,
+        "turn": 7,
+        "phase": "main",
+        "success": null
+      },
+      "Redirect Lightning:resolution": {
+        "index": 52,
+        "round": 7,
+        "turn": 7,
+        "phase": "main",
+        "success": true
+      }
+    }
+  }
+}
