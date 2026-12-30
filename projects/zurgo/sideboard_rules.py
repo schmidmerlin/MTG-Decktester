@@ -11,6 +11,7 @@ from .full_adapter import FullPilot, FullB3, FullB4, b3, b4, run_table
 from .integration_spells import SPELLS, REMOVAL, RESPONSES
 from .sideboard_preflight import load_pool, require_ready
 from .opponent_objects import OpponentObjects
+from .opponent_representation import OpponentRepresentation, BLUE_SPELLS
 
 BOARD_SPELLS = {
     'Abrade', 'Dark Ritual', 'Demonic Tutor', 'Enlightened Tutor',
@@ -28,7 +29,7 @@ REMOVAL.update(TARGETED)
 RESPONSES.update({"Dawn's Truce", 'Flare of Fortitude', 'Redirect Lightning'})
 
 
-class SideboardRules(OpponentObjects):
+class SideboardRules(OpponentRepresentation, OpponentObjects):
     def prepare_sideboard(self, data, names):
         super().prepare_full(data, names)
         for k, record in self.cards.items():
@@ -638,11 +639,11 @@ class SideboardRules(OpponentObjects):
         with self.event_batch():
             results = super().remove_many(events)
             for (x, mode, cause, actor), (owner, unit, artifact), ok in zip(events, before, results):
-                if ok:
+                if ok and mode != 'phase':
                     external = self.foreign_keys.get(self.ids.get(x.uid)) if owner == 0 else getattr(x, 'opponent_card', None)
                     if external is not None:
                         destination = ('exile' if mode == 'exile' else 'hand' if mode == 'bounce' else 'graveyard')
-                        self.opponent_move(external, destination)
+                        self.opponent_move(external, 'ceased' if x.token and owner != 0 else destination)
                 if not ok or mode not in ('destroy', 'sacrifice', 'die', 'legend'):
                     continue
                 for source, name, count in sources:
@@ -901,17 +902,46 @@ class SideboardRules(OpponentObjects):
         if i and getattr(self, 'ranger_lock', False) and kind in ('counter', 'remove', 'wipe'):
             return False
         selected = None
-        if i and kind == 'counter' and hasattr(self.players[i], 'response_pool'):
+        if i and hasattr(self.players[i], 'response_pool'):
             previous = getattr(self, 'counter_window', '')
-            self.counter_window = why
+            self.counter_window = why if kind == 'counter' else ''
             try:
-                selected = self.select_answer(i, kind)
+                selected = self.select_answer(i, kind, getattr(self, 'response_target', None)
+                                              if kind == 'remove' else None)
             finally:
                 self.counter_window = previous
         result = super().answer(i, kind, why)
         if result and i and kind == 'counter':
             self.last_counter_seat = i
             self.last_counter_name = selected['spell'].name if selected else None
+        if result and i and selected:
+            spell = selected['spell']
+            target = getattr(self, 'response_target', None)
+            respond = (kind == 'counter' and getattr(self, 'window_caster', None) == 0
+                       or kind == 'remove' and target is not None
+                       and self.owner(target) == 0 and self.value(target) >= 5)
+            return self.named_opponent_action(i, spell, kind, respond=respond)
+        return result
+
+    def profile_wipe(self, i):
+        previous = getattr(self, '_wipe_stopped', False)
+        self._wipe_stopped = False
+        try:
+            return super().profile_wipe(i)
+        finally:
+            self._wipe_stopped = previous
+
+    def answer_specific(self, i, c, kind, cost=None):
+        if kind == 'wipe' and getattr(self, '_wipe_stopped', False):
+            return False
+        result = super().answer_specific(i, c, kind, cost)
+        if result and i:
+            own = sum(self.value(x) for x in self.units(0))
+            resolved = self.named_opponent_action(i, c['spell'], kind,
+                                                  respond=kind == 'wipe' and own >= 8)
+            if kind == 'wipe' and not resolved:
+                self._wipe_stopped = True
+            return resolved
         return result
 
     def respond_to_abstract_counter(self, caster):
@@ -937,7 +967,12 @@ class SideboardRules(OpponentObjects):
             self.blast_response = False
 
     def counter_development(self, i, kind):
-        countered = super().counter_development(i, kind)
+        previous = getattr(self, 'window_caster', None)
+        self.window_caster = i
+        try:
+            countered = super().counter_development(i, kind)
+        finally:
+            self.window_caster = previous
         if countered and i == 0 and not getattr(self, 'blast_response', False):
             if not self.respond_to_abstract_counter(i):
                 self.note('counter_overcome', player=i, kind=kind)
@@ -945,7 +980,12 @@ class SideboardRules(OpponentObjects):
         return countered
 
     def intercept(self, i, why, targets):
-        countered = super().intercept(i, why, targets)
+        previous = getattr(self, 'window_caster', None)
+        self.window_caster = i
+        try:
+            countered = super().intercept(i, why, targets)
+        finally:
+            self.window_caster = previous
         if countered and i == 0 and not getattr(self, 'blast_response', False):
             if not self.respond_to_abstract_counter(i):
                 self.note('counter_overcome', player=i, kind=why)
