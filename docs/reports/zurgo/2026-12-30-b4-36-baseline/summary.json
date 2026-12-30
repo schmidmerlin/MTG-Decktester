@@ -1,0 +1,15 @@
+{
+  "valid": 500,
+  "wins": 105,
+  "wr": 21.0,
+  "outcomes": {
+    "loss": 425,
+    "win": 110,
+    "technical_limit": 2,
+    "limit": 3
+  },
+  "seed_start": 4800000000,
+  "attempts": 540,
+  "used": "first 500 valid",
+  "note": "Conditional card metrics are descriptive; not causal. Testpool membership is not new game-path validation."
+}
