@@ -1,0 +1,108 @@
+{
+  "isshin_multiplier": [
+    {
+      "seed": 5100000000,
+      "seq": 445,
+      "round": 8,
+      "phase": "combat",
+      "data": {
+        "source": "Zurgo Stormrender",
+        "count": 2
+      }
+    }
+  ],
+  "mardu_copy": [
+    {
+      "seed": 5100000004,
+      "seq": 146,
+      "round": 5,
+      "phase": "combat",
+      "data": {
+        "original": "Warren Soultrader",
+        "attacking": 1,
+        "count": 1,
+        "surviving": 1
+      }
+    }
+  ],
+  "seph_transform": [
+    {
+      "seed": 5100000009,
+      "seq": 329,
+      "round": 7,
+      "phase": "combat",
+      "data": {
+        "card": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel"
+      }
+    }
+  ],
+  "plunderer_treasure": [
+    {
+      "seed": 5100000011,
+      "seq": 184,
+      "round": 5,
+      "phase": "combat",
+      "data": {
+        "count": 1
+      }
+    }
+  ],
+  "yawgmoth_sacrifice": [
+    {
+      "seed": 5100000011,
+      "seq": 283,
+      "round": 6,
+      "phase": "post",
+      "data": {
+        "reason": "Yawgmoth",
+        "victim": "@Cat Warrior",
+        "context": {
+          "hand": [
+            "Minas Tirith#1",
+            "Delney, Streetwise Lookout#1",
+            "Swamp#3",
+            "Malakir Rebirth // Malakir Mire#1",
+            "Ainok Strike Leader#1",
+            "Arid Mesa#1"
+          ],
+          "mana": 2,
+          "life": 36
+        }
+      }
+    }
+  ],
+  "redirect": [
+    {
+      "seed": 5100000013,
+      "seq": 157,
+      "round": 4,
+      "phase": "main",
+      "data": {
+        "card": "Deflecting Swat#1",
+        "redirects": 1
+      }
+    }
+  ],
+  "mardu_invalid_link": [
+    {
+      "seed": 5100000168,
+      "seq": 236,
+      "round": 7,
+      "phase": "main",
+      "data": {
+        "card": "Zurgo Stormrender#1",
+        "zone": "command"
+      }
+    },
+    {
+      "seed": 5100000222,
+      "seq": 105,
+      "round": 5,
+      "phase": "main",
+      "data": {
+        "card": "Zurgo Stormrender#1",
+        "zone": "command"
+      }
+    }
+  ]
+}
