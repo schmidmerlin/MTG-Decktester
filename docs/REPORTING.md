@@ -188,3 +188,23 @@ in [GitHub Pages](GITHUB_PAGES.md) to avoid the observed 404. An empty commit
 may not trigger the path-filtered workflow. If no run starts, dispatch the
 Pages workflow on `main` manually. Verify the rendered report URL before
 sharing it and report any remaining deployment failure.
+
+## Next step recommendations
+
+End every report with a short, result-driven recommendation using the
+standard names in [Swap Tests](SWAP_TESTS.md). Rank two or three useful
+options and mark the preferred one. Explain what decision each could change,
+which reference and pool it uses, and the relevant budget or evidence gap.
+
+Consider the workflow again after every report. A changed baseline can justify
+Full-pool Exploratory Swaps. Promising replacements can justify Sequential
+Swaps. A failed combination or changed ordering can justify Repeat Sequential
+Swaps. A validated combination can go to Review Proposed Swaps. Include
+Sample Extension only for an explicitly compatible run. Offer pause or finish
+when further testing is unlikely to change a decision. Do not start a run
+automatically or repeat the same menu regardless of results.
+
+For Sequential Swaps report the ordered replacements, reference hashes,
+paired wins and valid N per arm, WR differences with uncertainty, limits,
+decisions, cumulative reference and final combined validation. Keep
+provisional test references separate from approved deck changes.
