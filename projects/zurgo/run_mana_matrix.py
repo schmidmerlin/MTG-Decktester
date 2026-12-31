@@ -13,6 +13,7 @@ from .playable_adapter import b4, run_table
 from .review_adapter import submitted
 from .run_b4_individual_grid import sources, sha
 from .run_b3_presence import summarize, is_land
+from .land_metrics import include_fetches
 from .sideboard_preflight import load_pool, check_selected_pool
 
 ROOT=Path(__file__).resolve().parents[2]
@@ -42,7 +43,9 @@ def play(deck,seed,seat):
             return super().add(*a,**kw)
     t=Bounded(['pilot',*pod],seed,cfg);t.setup();t.starting_seat=seat
     t.prepare_sideboard(DATA,[COMMANDER,*deck])
-    return summarize(run_table(t,'B4',seat,cfg.limit,fixture='zurgo-mana-matrix'))
+    result=run_table(t,'B4',seat,cfg.limit,fixture='zurgo-mana-matrix')
+    events=result['events']
+    return include_fetches(summarize(result),events,result['seat'])
 
 def attempt(deck,i):
     try:
@@ -62,12 +65,13 @@ def run_reference(deck):
 def measure(job):
     signal.signal(signal.SIGALRM,alarm)
     v,reference=job
-    selected=[];outcomes=Counter();metrics={k:Counter() for k in ('drawn','played','t4','tutored')}
+    selected=[];outcomes=Counter();fetch_counts=Counter();metrics={k:Counter() for k in ('drawn','played','t4','tutored')}
     for i,ref in enumerate(reference):
         r=attempt(v['maindeck'],i);outcomes[r['outcome']]+=1
         if r['outcome']=='error':raise RuntimeError(v['id']+': '+r['reason'])
         if r['outcome'] not in VALID or ref['outcome'] not in VALID:continue
         win=r['outcome']=='win';rw=ref['outcome']=='win'
+        for n in set(r.get('fetched',[])) & {v['incoming'],v['outgoing']}:fetch_counts[n]+=1
         selected.append((i,int(win),int(rw)))
         for k in metrics:
             for n in set(r.get(k,[])) & {v['incoming'],v['outgoing']}:
@@ -80,7 +84,7 @@ def measure(job):
         n=N,wins=sum(a for _,a,b in selected),reference_wins=sum(b for _,a,b in selected),
         delta_pp=100*d,lo_pp=100*(d-1.96*se),hi_pp=100*(d+1.96*se),
         paired_indices=[i for i,_,_ in selected],outcomes=dict(outcomes),
-        metrics={k:dict(c) for k,c in metrics.items()})
+        metrics={k:dict(c) for k,c in metrics.items()},land_fetch_games=dict(fetch_counts))
 
 def build():
     cfg=json.loads((ROOT/'projects/zurgo/experiments/b4-36-retest-pool/list.json').read_text())
@@ -113,7 +117,7 @@ def main():
     deck,variants=build()
     if a.preflight_only:
         print('Preflight passed:',len(variants),'variants',flush=True);return
-    manifest=dict(n=N,seed=SEED,bracket='B4',sources=sources() | {'baseline_v06/engine/conditional_land_rules.py':hashlib.sha256((ROOT/'baseline_v06/engine/conditional_land_rules.py').read_bytes()).hexdigest()},baseline_hash=sha(deck),
+    manifest=dict(n=N,seed=SEED,bracket='B4',land_metric_schema='fetch-inclusive-v1',sources=sources() | {'baseline_v06/engine/conditional_land_rules.py':hashlib.sha256((ROOT/'baseline_v06/engine/conditional_land_rules.py').read_bytes()).hexdigest()},baseline_hash=sha(deck),
         pool_hash=hashlib.sha256((POOL/'pool.json').read_bytes()+(POOL/'oracle.json').read_bytes()).hexdigest(),
         variants=[{k:v for k,v in q.items() if k!='maindeck'}|{'hash':sha(q['maindeck'])} for q in variants])
     a.out.mkdir(parents=True,exist_ok=True)
