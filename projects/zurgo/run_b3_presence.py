@@ -63,15 +63,19 @@ def select(main, board, coverage, variant_id):
 def summarize(result):
     events = result.pop('events')
     seat = result['seat']
-    drawn, played, early, tutored = set(), set(), set(), set()
-    # Direct tutors may receive the card before logging the search event.
-    # Index actual searches first so new tutor names work without a whitelist.
+    natural, drawn, played, early, tutored = set(), set(), set(), set(), set()
     top_tutors = {'Enlightened Tutor', 'Vampiric Tutor', 'Mystical Tutor',
                   'Worldly Tutor', 'Imperial Seal'}
     searches = {(e.get('source'), e.get('card')) for e in events
                 if e.get('event') == 'search' and isinstance(e.get('card'), str)}
-    top = {}
-    tutor_access = []
+    top, tutor_access = {}, []
+    pending_fetch = None
+
+    def early_access(e):
+        rnd = e.get('round', 999)
+        return e.get('source') == 'opening' or rnd < 4 or (
+            rnd == 4 and (e.get('active', 0) + seat) % 4 <= seat)
+
     for e in events:
         kind = e['event']
         card = e.get('card')
@@ -81,26 +85,37 @@ def summarize(result):
         source = e.get('source')
         if kind == 'search' and source in top_tutors:
             top[card] = source
+        if kind == 'fetch':
+            pending_fetch = (name, e.get('target'))
         if kind == 'access':
             direct = source in DIRECT_TUTORS or (source, card) in searches
             if card in top or direct:
                 tutor = top.pop(card, source)
                 tutored.add(name)
-                tutor_access.append(dict(card=name, source=tutor,
+                tutor_access.append(dict(card=name, source=tutor, round=e.get('round'),
                                          mode='topdeck' if tutor in top_tutors else 'direct'))
-            elif source != 'bounce' and not (source == 'Zurgo Stormrender' and name == 'Zurgo Stormrender'):
+                # Tutor access contributes to Drawn and T4 as well as Tutor Draw.
                 drawn.add(name)
-                rnd = e.get('round', 999)
-                # Same own-turn cutoff used by the standard Zurgo T4 metric.
-                before_end = rnd < 4 or (rnd == 4 and
-                    (e.get('active', 0) + seat) % 4 <= seat)
-                if source == 'opening' or before_end:
+                if early_access(e):
+                    early.add(name)
+            elif source != 'bounce' and not (source == 'Zurgo Stormrender' and name == 'Zurgo Stormrender'):
+                natural.add(name)
+                drawn.add(name)
+                if early_access(e):
                     early.add(name)
         if kind in ('cast', 'land'):
             played.add(name)
-    return dict(outcome=result['outcome'], reason=result.get('reason'), round=result.get('round'),
-                drawn=sorted(drawn), played=sorted(played), t4=sorted(early),
-                tutored=sorted(tutored), tutor_access=tutor_access)
+        if kind == 'land' and e.get('fetched'):
+            # A fetched land counts as Drawn and Played in Zurgo reports.
+            drawn.add(name)
+            if early_access(e):
+                early.add(name)
+            if pending_fetch and pending_fetch[1] == card:
+                played.add(pending_fetch[0])
+            pending_fetch = None
+    return dict(metric_schema='tutor-fetch-inclusive-v1', outcome=result['outcome'], reason=result.get('reason'), round=result.get('round'),
+                drawn=sorted(drawn), drawn_natural=sorted(natural), played=sorted(played),
+                t4=sorted(early), tutored=sorted(tutored), tutor_access=tutor_access)
 
 
 def alarm_handler(signum, frame):
@@ -155,7 +170,7 @@ def main():
               'projects/zurgo/sideboard_cards.json', 'projects/zurgo/pilot_validation.json',
               'baseline_v06/Lab/core.py', 'baseline_v06/Lab/b3.py',
               'baseline_v06/Lab/b4.py', 'baseline_v06/Lab/pilot.py']
-    manifest = dict(bracket='B3', target_per_presence_state=TARGET, block=BLOCK, swaps=SWAPS,
+    manifest = dict(metric_schema='tutor-fetch-inclusive-v1', bracket='B3', target_per_presence_state=TARGET, block=BLOCK, swaps=SWAPS,
                     board_limit=BOARD_LIMIT, game_timeout_seconds=TIME_LIMIT,
                     selection='weighted without replacement by remaining presence deficit; 0.01 floor',
                     seed_base=SEED, seats='index modulo 4', max_variants=args.max_variants,
@@ -204,7 +219,7 @@ def main():
                 break
             if minimum >= TARGET:
                 break
-    summary = dict(outcomes=dict(outcomes), variants=len(variants),
+    summary = dict(metric_schema='tutor-fetch-inclusive-v1', outcomes=dict(outcomes), variants=len(variants),
                    target_reached=all(min(coverage[n]['in'], coverage[n]['out']) >= TARGET for n in treatment),
                    stats={n: {k: dict(v) for k, v in metrics.items()} for n, metrics in stats.items()},
                    eligible=sorted(treatment), main=mainlist, board=board)
