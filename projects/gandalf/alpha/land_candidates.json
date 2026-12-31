@@ -1,0 +1,68 @@
+[
+  {
+    "card": "Polluted Delta",
+    "role": "Fetch Island",
+    "notes": "Island, Hallowed Fountain, Steam Vents, Raugrin Triome, Mystic Sanctuary, Thundering Falls, Turbulent Springs",
+    "scryfall": "https://scryfall.com/search?q=%21%22Polluted+Delta%22"
+  },
+  {
+    "card": "Misty Rainforest",
+    "role": "Fetch Island",
+    "notes": "Same current targets as Polluted Delta; no Forest in Alpha",
+    "scryfall": "https://scryfall.com/search?q=%21%22Misty+Rainforest%22"
+  },
+  {
+    "card": "Bloodstained Mire",
+    "role": "Fetch Mountain",
+    "notes": "Mountain, Sacred Foundry, Steam Vents, Raugrin Triome, Thundering Falls, Turbulent Springs",
+    "scryfall": "https://scryfall.com/search?q=%21%22Bloodstained+Mire%22"
+  },
+  {
+    "card": "Wooded Foothills",
+    "role": "Fetch Mountain",
+    "notes": "Same current targets as Bloodstained Mire; no Forest in Alpha",
+    "scryfall": "https://scryfall.com/search?q=%21%22Wooded+Foothills%22"
+  },
+  {
+    "card": "Marsh Flats",
+    "role": "Fetch Plains",
+    "notes": "Plains, Hallowed Fountain, Sacred Foundry, Raugrin Triome",
+    "scryfall": "https://scryfall.com/search?q=%21%22Marsh+Flats%22"
+  },
+  {
+    "card": "Windswept Heath",
+    "role": "Fetch Plains",
+    "notes": "Same current targets as Marsh Flats; no Forest in Alpha",
+    "scryfall": "https://scryfall.com/search?q=%21%22Windswept+Heath%22"
+  },
+  {
+    "card": "Spirebluff Canal",
+    "role": "Fast UR",
+    "notes": "Untapped with at most two other lands",
+    "scryfall": "https://scryfall.com/search?q=%21%22Spirebluff+Canal%22"
+  },
+  {
+    "card": "Seachrome Coast",
+    "role": "Fast WU",
+    "notes": "Untapped with at most two other lands",
+    "scryfall": "https://scryfall.com/search?q=%21%22Seachrome+Coast%22"
+  },
+  {
+    "card": "Inspiring Vantage",
+    "role": "Fast RW",
+    "notes": "Untapped with at most two other lands",
+    "scryfall": "https://scryfall.com/search?q=%21%22Inspiring+Vantage%22"
+  },
+  {
+    "card": "Meticulous Archive",
+    "role": "Surveil WU",
+    "notes": "Tapped, Island and Plains; surveil 1",
+    "scryfall": "https://scryfall.com/search?q=%21%22Meticulous+Archive%22"
+  },
+  {
+    "card": "Elegant Parlor",
+    "role": "Surveil RW",
+    "notes": "Tapped, Mountain and Plains; surveil 1",
+    "scryfall": "https://scryfall.com/search?q=%21%22Elegant+Parlor%22"
+  }
+]
