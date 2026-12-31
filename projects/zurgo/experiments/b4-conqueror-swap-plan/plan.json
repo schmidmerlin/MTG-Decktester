@@ -5,17 +5,17 @@
   "bracket": "B4",
   "proposed_n": 300,
   "seed_policy": "paired seeds and seats, one shared baseline",
-  "assumption": "Named cards are outgoing; Talisman provisionally includes both existing Talismans.",
+  "assumption": "Named cards are outgoing; both existing Talismans included. Anguished Unmaking replaces Charismatic Conqueror in the test plan.",
   "variants": [
     {
-      "in": "Ophiomancer",
-      "out": "Charismatic Conqueror",
-      "deck_sha256": "22ad59bfc13797dc8834b081727560e7b0b9d077c749c78dddd5e9b0d0fec48e"
+      "in": "Vindicate",
+      "out": "Anguished Unmaking",
+      "deck_sha256": "2c787fd004c690cb345373d125f7d60e4afeed9e486078793bc09927e50cf3ed"
     },
     {
-      "in": "Anointed Procession",
-      "out": "Charismatic Conqueror",
-      "deck_sha256": "f2d373acac598c7bb511f16c65bf946d405654f1f5363f3954235e1827c60d3e"
+      "in": "Dawn's Truce",
+      "out": "Anguished Unmaking",
+      "deck_sha256": "01febaa6ce3d69cab9303902b8bf37ee383de1c836c6793f7f0b1123ac1bd54d"
     },
     {
       "in": "Dawn's Truce",
