@@ -1,0 +1,11 @@
+{
+  "attempts": 5000,
+  "outcomes": {
+    "win": 1179,
+    "loss": 3790,
+    "limit": 23,
+    "technical_limit": 7,
+    "draw": 1
+  },
+  "seconds": 115.45204869200006
+}

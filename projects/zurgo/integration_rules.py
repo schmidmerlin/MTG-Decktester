@@ -114,8 +114,10 @@ class EventRules:
             self.life_gained_turn = True
 
     def token(self, *args, **kwargs):
+        amount = kwargs.pop('amount', 1)
         with self.event_batch():
-            return super().token(*args, **kwargs)
+            create = super().token
+            return [piece for _ in range(amount) for piece in create(*args, **kwargs)]
 
     def treasure(self):
         with self.event_batch():

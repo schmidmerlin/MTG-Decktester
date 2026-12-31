@@ -505,6 +505,106 @@
       "tests": [
         "projects/zurgo/gc_black_tests.py::BlackTutorTests.test_imperial_cast_searches_top_and_loses_life"
       ]
+    },
+    "Akroma's Will": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_akroma_both_requires_commander",
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_akroma_single_mode_without_commander"
+      ]
+    },
+    "Yawgmoth, Thran Physician": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_yawgmoth_path"
+      ]
+    },
+    "Boros Charm": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_boros_path"
+      ]
+    },
+    "Ashnod's Altar": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_altar_path"
+      ]
+    },
+    "Clever Concealment": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_clever_path"
+      ]
+    },
+    "Dolmen Gate": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_dolmen_path"
+      ]
+    },
+    "Mayhem Devil": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_mayhem_path"
+      ]
+    },
+    "Firebender Ascension": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_firebender_path"
+      ]
+    },
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_sephiroth_path"
+      ]
     }
   }
 }

@@ -1,0 +1,23 @@
+{
+  "outcomes": {
+    "win": 1179,
+    "loss": 3790,
+    "limit": 23,
+    "technical_limit": 7,
+    "draw": 1
+  },
+  "technical_limits": 30,
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "run": {
+    "attempts": 5000,
+    "outcomes": {
+      "win": 1179,
+      "loss": 3790,
+      "limit": 23,
+      "technical_limit": 7,
+      "draw": 1
+    },
+    "seconds": 115.45204869200006
+  },
+  "description": "Unpaired B4 single random swaps against the accepted Gamble main. Conditional card metrics."
+}

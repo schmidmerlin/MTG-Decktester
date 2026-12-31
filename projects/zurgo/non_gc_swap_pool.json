@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    "Iroas, God of Victory",
+    "Ophiomancer",
+    "Bartolomé del Presidio",
+    "Yawgmoth, Thran Physician",
+    "Simian Spirit Guide",
+    "Pyroblast",
+    "Red Elemental Blast",
+    "Archivist of Oghma",
+    "Ranger-Captain of Eos",
+    "Akroma's Will",
+    "Boros Charm",
+    "Dawn's Truce",
+    "Stridehangar Automaton",
+    "Aggravated Assault",
+    "Ashnod's Altar",
+    "Clever Concealment",
+    "Dolmen Gate",
+    "Mayhem Devil",
+    "Firebender Ascension",
+    "Gravecrawler",
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel"
+  ],
+  "reference": "current_main.json",
+  "sources": [
+    "next_gc_test_pool.json",
+    "current_main.json:testpool"
+  ],
+  "excluded": "Cards in current main and Game Changers"
+}

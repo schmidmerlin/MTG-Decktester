@@ -80,7 +80,7 @@
     "Venerated Stormsinger",
     "Sacred Foundry",
     "Savai Triome",
-    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+    "Gamble",
     "Shadowy Backstreet",
     "Shizo, Death's Storehouse",
     "Skullclamp",
@@ -117,7 +117,8 @@
     "Mayhem Devil",
     "Yawgmoth, Thran Physician",
     "Firebender Ascension",
-    "Gravecrawler"
+    "Gravecrawler",
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel"
   ],
   "land_candidates": [
     "Verdant Catacombs",
@@ -186,9 +187,13 @@
     [
       "Jeska's Will",
       "Gravecrawler"
+    ],
+    [
+      "Gamble",
+      "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel"
     ]
   ],
-  "deck_sha256": "6d2ee5f9213607d75329f560e712878298e1565066281d834ae9a3c1117d80d1",
+  "deck_sha256": "a22d158c565929a7bae49d67129d18d6c79eacc7a27edcf85e28941a4ea2cc1c",
   "testpool_sources": {
     "new_candidates": [
       "Blade Historian",
@@ -236,5 +241,5 @@
     "evidence": "projects/zurgo/results/2026-12-31-b4-land-sequential",
     "status": "Candidates only; no land changes applied."
   },
-  "reference_source": "projects/zurgo/results/2026-12-31-b4-bolas-jeska-n1000/manifest.json"
+  "reference_source": "User accepted Gamble for Sephiroth after the GC screen"
 }

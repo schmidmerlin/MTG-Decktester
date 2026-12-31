@@ -8,7 +8,7 @@ REMOVAL = {'Swords to Plowshares', 'Path to Exile', 'Anguished Unmaking',
            'Dire Tactics', 'Despark', FELL}
 RESPONSES = {'Boros Charm', 'Flawless Maneuver', 'Clever Concealment',
              'Teferi\'s Protection', 'Deflecting Swat', 'Untimely Malfunction', MALAKIR}
-SPELLS = REMOVAL | RESPONSES | {'Grand Crescendo'}
+SPELLS = REMOVAL | RESPONSES | {'Grand Crescendo', "Akroma's Will"}
 
 
 class SpellRules:
@@ -34,6 +34,8 @@ class SpellRules:
         return candidates
 
     def choose_spell_target(self, name):
+        if name == "Akroma's Will":
+            return True  # Neither mode targets.
         choices = self.spell_candidates(name)
         if not choices:
             return None
@@ -134,6 +136,18 @@ class SpellRules:
                 target.loyalty = getattr(target, 'loyalty', 4) - 4
                 if target.loyalty <= 0:
                     self.remove(target, 'die', 'Boros Charm', 0)
+        elif name == "Akroma's Will":
+            if mode not in ('combat', 'protection', 'both'):
+                raise ValueError('Invalid Akroma mode')
+            for u in self.units(0):
+                traits = []
+                if mode in ('combat', 'both'):
+                    traits.extend(('flying', 'vigilance', 'double'))
+                if mode in ('protection', 'both'):
+                    traits.extend(('lifelink', 'indestructible', 'protection_colors'))
+                for trait in traits:
+                    self.grant_trait(u, trait)
+            self.refresh_board()
         elif name == 'Clever Concealment':
             for u in targets:
                 if self.owner(u) == 0 and u.kind != 'land' and self.legal(u, 'exile', 0):
@@ -169,6 +183,11 @@ class SpellRules:
     def cast_action(self, key, *, target=None, mode=None, x=0, targets=(), face=0, squad=None):
         name = self.cards[key]['name']
         targets = tuple(targets)
+        if name == "Akroma's Will":
+            commander = any(u.commander for u in self.units(0))
+            mode = mode or ('both' if commander else 'combat')
+            if mode not in ('combat', 'protection', 'both') or (mode == 'both' and not commander):
+                return False
         if not self.legal_target_list(name, mode, targets):
             return False
         if key != self.cmd and key not in self.hand and key not in self.exiled_playable:
@@ -250,9 +269,9 @@ class SpellRules:
         in_hand = {self.cards[k]['name']: k for k in self.hand}
         options = []
         if mode == 'destroy':
-            for name in ('Flawless Maneuver', 'Boros Charm', 'Grand Crescendo'):
+            for name in ('Flawless Maneuver', 'Boros Charm', 'Grand Crescendo', "Akroma's Will"):
                 if name in in_hand and any(u.kind == 'unit' for u in threatened):
-                    options.append((name, 'indestructible', ()))
+                    options.append((name, 'protection' if name == "Akroma's Will" else 'indestructible', ()))
         if 'Clever Concealment' in in_hand:
             eligible = tuple(u for u in threatened if u.kind != 'land' and 'shroud' not in u.traits)
             if eligible:
