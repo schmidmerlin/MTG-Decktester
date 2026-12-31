@@ -1,0 +1,58 @@
+{
+  "cards": {
+    "Irenicus's Vile Duplication": {
+      "rules": [
+        "projects/gandalf/throughput_pilot.py",
+        "projects/gandalf/mentor_experiment.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_throughput_pilot.py::ThroughputTests.test_irenicus_copies_without_legend_and_flying"
+      ]
+    },
+    "Flow State": {
+      "rules": [
+        "projects/gandalf/throughput_pilot.py",
+        "projects/gandalf/mentor_experiment.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_throughput_pilot.py::ThroughputTests.test_flow_state_threshold"
+      ]
+    },
+    "Spark Double": {
+      "rules": [
+        "projects/gandalf/throughput_pilot.py",
+        "projects/gandalf/mentor_experiment.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_throughput_pilot.py::ThroughputTests.test_clones_and_iconoclast"
+      ]
+    },
+    "Quantum Misalignment": {
+      "rules": [
+        "projects/gandalf/throughput_pilot.py",
+        "projects/gandalf/mentor_experiment.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_throughput_pilot.py::ThroughputTests.test_quantum_rebound_only_from_hand"
+      ]
+    },
+    "Third Path Iconoclast": {
+      "rules": [
+        "projects/gandalf/throughput_pilot.py",
+        "projects/gandalf/mentor_experiment.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_throughput_pilot.py::ThroughputTests.test_clones_and_iconoclast"
+      ]
+    },
+    "Monastery Mentor": {
+      "rules": [
+        "projects/gandalf/throughput_pilot.py",
+        "projects/gandalf/mentor_experiment.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_mentor_experiment.py::MentorTests.test_noncreature_cast_creates_monk_and_prowess"
+      ]
+    }
+  }
+}
