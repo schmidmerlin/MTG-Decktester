@@ -126,6 +126,7 @@ def main():
     (run/'selection.json').write_text(json.dumps(dict(candidates=candidates,variants=len(arms),
         games_per_arm=GAMES,reference_blocks=6,swaps_per_variant=4),indent=2,ensure_ascii=False)+'\n')
     (run/'summary.json').write_text(json.dumps(dict(report_title='Zurgo B4 · Game Changer Exploration',
+        metric_schema=json.loads((run/'plan.json').read_text()).get('metric_schema','legacy') if (run/'plan.json').exists() else 'legacy',
         description='48 zufällige Vierfach-Swaps, sechs Referenzblöcke. Delta aus Varianten mit minus ohne Karte. '
         'Mehrfachwechsel und gemeinsame Seeds erzeugen Abhängigkeiten. Alle Kartenwerte aus gültigen Spielen.',
         completed=completed,wins=outcomes['win'],outcomes=dict(outcomes),technical_limits=outcomes['limit']+outcomes['technical_limit'],
