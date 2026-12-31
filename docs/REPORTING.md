@@ -225,3 +225,15 @@ beträgt und wie viele Partien der gesamte Auftrag verbraucht. Mehr als
 300 pro Variante nur mit direktem Nutzerbefehl für diesen Lauf. Autonom
 höchstens 5'000 Partien insgesamt, bei ausdrücklich genehmigten grossen
 Projekten höchstens 20'000. Auftrag und Freigabe dokumentieren.
+
+## Landtests mit Fetchlands
+
+Bei Landtests enthalten WR Drawn und WR Played zusätzlich die erfolgreich
+über Fetchlands ins Spiel gebrachten Zielländer. WR T4 enthält diese
+Zugriffe bis Ende des eigenen vierten Zuges. Pro Partie und Land zählt jede
+Kennzahl höchstens einmal. Die Fetch-Karte und ihr Ziel werden jeweils
+unter ihrem eigenen Namen erfasst. Die drei Kennzahlen sind in diesem
+Sonderfall inklusive Fetch-Zugriff zu beschriften. Natürliche Draws bleiben
+in den Rohdaten separat nachvollziehbar. Andere Decktests behalten ihre
+bisherigen Definitionen. Alte aggregierte Berichte ohne Fetch-Ereignisse
+bleiben unverändert.
