@@ -1,0 +1,109 @@
+{
+  "start": 960000,
+  "games": 300,
+  "pilot": "strategic",
+  "profiles": "balanced",
+  "variants": {
+    "original": {
+      "outcomes": {
+        "loss": 247,
+        "win": 51,
+        "limit": 2
+      },
+      "decided": 298,
+      "wr": 17.114093959731544,
+      "mean_gandalf_resolves": 5.87,
+      "mean_gandalf_casts": 2.28
+    },
+    "swap1": {
+      "outcomes": {
+        "loss": 246,
+        "win": 53,
+        "limit": 1
+      },
+      "decided": 299,
+      "wr": 17.725752508361204,
+      "mean_gandalf_resolves": 6.043333333333333,
+      "mean_gandalf_casts": 2.3266666666666667
+    },
+    "kykar_path": {
+      "outcomes": {
+        "loss": 250,
+        "win": 49,
+        "limit": 1
+      },
+      "decided": 299,
+      "wr": 16.387959866220736,
+      "mean_gandalf_resolves": 6.183333333333334,
+      "mean_gandalf_casts": 2.203333333333333
+    }
+  },
+  "swaps": [
+    [
+      "Kwain, Itinerant Meddler",
+      "Jori En, Ruin Diver"
+    ],
+    [
+      "Sygg, River Guide",
+      "Gale, Waterdeep Prodigy"
+    ],
+    [
+      "Sygg, Wanderwine Wisdom",
+      "Wizard's Staff"
+    ],
+    [
+      "Savage Beating",
+      "Roaming Throne"
+    ],
+    [
+      "Insurrection",
+      "Boros Charm"
+    ],
+    [
+      "Wheel of Fortune",
+      "Swan Song"
+    ],
+    [
+      "Tolarian Winds",
+      "Talisman of Conviction"
+    ],
+    [
+      "High Tide",
+      "Talisman of Creativity"
+    ]
+  ],
+  "hybrid_swaps": [
+    [
+      "Alania, Divergent Storm",
+      "Kykar, Wind's Fury"
+    ],
+    [
+      "Azami, Lady of Scrolls",
+      "Raff, Weatherlight Stalwart"
+    ],
+    [
+      "Mana Drain",
+      "Smothering Tithe"
+    ],
+    [
+      "Improvisation Capstone",
+      "Path of the Pyromancer"
+    ],
+    [
+      "Double Vision",
+      "Great Train Heist"
+    ],
+    [
+      "Thousand-Year Storm",
+      "Surge to Victory"
+    ],
+    [
+      "Urza's Ruinous Blast",
+      "Akroma's Will"
+    ],
+    [
+      "Mana Sculpt",
+      "Boros Charm"
+    ]
+  ]
+}

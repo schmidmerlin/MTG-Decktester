@@ -1,0 +1,130 @@
+{
+  "start": 950160,
+  "games": 80,
+  "pilot": "strategic",
+  "profiles": "balanced",
+  "variants": {
+    "original": {
+      "outcomes": {
+        "loss": 65,
+        "win": 14,
+        "limit": 1
+      },
+      "decided": 79,
+      "wr": 17.72151898734177,
+      "mean_gandalf_resolves": 5.425,
+      "mean_gandalf_casts": 2.1125
+    },
+    "swap1": {
+      "outcomes": {
+        "loss": 62,
+        "win": 17,
+        "limit": 1
+      },
+      "decided": 79,
+      "wr": 21.518987341772153,
+      "mean_gandalf_resolves": 5.4625,
+      "mean_gandalf_casts": 2.15
+    },
+    "swap2": {
+      "outcomes": {
+        "loss": 65,
+        "win": 15
+      },
+      "decided": 80,
+      "wr": 18.75,
+      "mean_gandalf_resolves": 5.4875,
+      "mean_gandalf_casts": 2.0
+    },
+    "swap3": {
+      "outcomes": {
+        "loss": 65,
+        "win": 13,
+        "limit": 2
+      },
+      "decided": 78,
+      "wr": 16.666666666666668,
+      "mean_gandalf_resolves": 5.5125,
+      "mean_gandalf_casts": 2.0875
+    },
+    "swap4": {
+      "outcomes": {
+        "loss": 63,
+        "win": 15,
+        "limit": 2
+      },
+      "decided": 78,
+      "wr": 19.23076923076923,
+      "mean_gandalf_resolves": 5.9,
+      "mean_gandalf_casts": 2.2
+    }
+  },
+  "swaps": [
+    [
+      "Kwain, Itinerant Meddler",
+      "Jori En, Ruin Diver"
+    ],
+    [
+      "Sygg, River Guide",
+      "Gale, Waterdeep Prodigy"
+    ],
+    [
+      "Sygg, Wanderwine Wisdom",
+      "Wizard's Staff"
+    ],
+    [
+      "Savage Beating",
+      "Roaming Throne"
+    ],
+    [
+      "Insurrection",
+      "Boros Charm"
+    ],
+    [
+      "Wheel of Fortune",
+      "Swan Song"
+    ],
+    [
+      "Tolarian Winds",
+      "Talisman of Conviction"
+    ],
+    [
+      "High Tide",
+      "Talisman of Creativity"
+    ]
+  ],
+  "hybrid_swaps": [
+    [
+      "Alania, Divergent Storm",
+      "Kykar, Wind's Fury"
+    ],
+    [
+      "Azami, Lady of Scrolls",
+      "Raff, Weatherlight Stalwart"
+    ],
+    [
+      "Mana Drain",
+      "Smothering Tithe"
+    ],
+    [
+      "Improvisation Capstone",
+      "Path of the Pyromancer"
+    ],
+    [
+      "Double Vision",
+      "Great Train Heist"
+    ],
+    [
+      "Thousand-Year Storm",
+      "Surge to Victory"
+    ],
+    [
+      "Urza's Ruinous Blast",
+      "Akroma's Will"
+    ],
+    [
+      "Mana Sculpt",
+      "Boros Charm"
+    ]
+  ]
+}

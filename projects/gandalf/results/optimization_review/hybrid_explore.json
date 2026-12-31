@@ -1,0 +1,107 @@
+{
+  "start": 950080,
+  "games": 80,
+  "pilot": "strategic",
+  "profiles": "balanced",
+  "variants": {
+    "original": {
+      "outcomes": {
+        "win": 20,
+        "loss": 58,
+        "limit": 2
+      },
+      "decided": 78,
+      "wr": 25.641025641025642,
+      "mean_gandalf_resolves": 6.275,
+      "mean_gandalf_casts": 2.2
+    },
+    "hybrid4": {
+      "outcomes": {
+        "win": 14,
+        "loss": 66
+      },
+      "decided": 80,
+      "wr": 17.5,
+      "mean_gandalf_resolves": 6.175,
+      "mean_gandalf_casts": 2.1
+    },
+    "hybrid8": {
+      "outcomes": {
+        "win": 16,
+        "loss": 64
+      },
+      "decided": 80,
+      "wr": 20.0,
+      "mean_gandalf_resolves": 6.2375,
+      "mean_gandalf_casts": 2.375
+    }
+  },
+  "swaps": [
+    [
+      "Kwain, Itinerant Meddler",
+      "Jori En, Ruin Diver"
+    ],
+    [
+      "Sygg, River Guide",
+      "Gale, Waterdeep Prodigy"
+    ],
+    [
+      "Sygg, Wanderwine Wisdom",
+      "Wizard's Staff"
+    ],
+    [
+      "Savage Beating",
+      "Roaming Throne"
+    ],
+    [
+      "Insurrection",
+      "Boros Charm"
+    ],
+    [
+      "Wheel of Fortune",
+      "Swan Song"
+    ],
+    [
+      "Tolarian Winds",
+      "Talisman of Conviction"
+    ],
+    [
+      "High Tide",
+      "Talisman of Creativity"
+    ]
+  ],
+  "hybrid_swaps": [
+    [
+      "Alania, Divergent Storm",
+      "Kykar, Wind's Fury"
+    ],
+    [
+      "Azami, Lady of Scrolls",
+      "Raff, Weatherlight Stalwart"
+    ],
+    [
+      "Mana Drain",
+      "Smothering Tithe"
+    ],
+    [
+      "Improvisation Capstone",
+      "Path of the Pyromancer"
+    ],
+    [
+      "Double Vision",
+      "Great Train Heist"
+    ],
+    [
+      "Thousand-Year Storm",
+      "Surge to Victory"
+    ],
+    [
+      "Urza's Ruinous Blast",
+      "Akroma's Will"
+    ],
+    [
+      "Mana Sculpt",
+      "Boros Charm"
+    ]
+  ]
+}
