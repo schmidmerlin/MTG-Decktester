@@ -1,0 +1,551 @@
+{
+  "games_per_variant": 500,
+  "seed": 997000,
+  "selection_seed": 20261231,
+  "candidates": [
+    "Inspired Ultimatum",
+    "Alisaie Leveilleur",
+    "Hermes, Overseer of Elpis",
+    "Kwain, Itinerant Meddler",
+    "Naru Meha, Master Wizard",
+    "Savage Beating",
+    "Whirlwind of Thought",
+    "Counterspell",
+    "Fierce Guardianship",
+    "Akroma's Will",
+    "Mnemonic Deluge",
+    "Storm of Souls",
+    "Intuition",
+    "World at War",
+    "Baral, Chief of Compliance",
+    "Flashback",
+    "Stenn, Paranoid Partisan",
+    "Talrand, Sky Summoner",
+    "Monastery Mentor",
+    "Third Path Iconoclast",
+    "Irenicus's Vile Duplication",
+    "Spark Double",
+    "Sakashima the Impostor",
+    "Quantum Misalignment",
+    "Flow State",
+    "Expressive Iteration"
+  ],
+  "variants": [
+    {
+      "id": 0,
+      "added": [
+        "Hermes, Overseer of Elpis",
+        "Talrand, Sky Summoner",
+        "Storm of Souls"
+      ],
+      "removed": [
+        "Archmage of Runes",
+        "Swords to Plowshares",
+        "Ral, Monsoon Mage"
+      ],
+      "sha256": "7889087d4bdb6259a3fe3e5b59c231639de8e283a701a472d0ff997315cd965a"
+    },
+    {
+      "id": 1,
+      "added": [
+        "Talrand, Sky Summoner",
+        "Counterspell",
+        "Kwain, Itinerant Meddler"
+      ],
+      "removed": [
+        "Relic of Legends",
+        "Izzet Signet",
+        "Path to Exile"
+      ],
+      "sha256": "d937858e0c0ad53e3527ff697de7acff72aedc07407f0290055d64ff3a02519c"
+    },
+    {
+      "id": 2,
+      "added": [
+        "Counterspell",
+        "Irenicus's Vile Duplication",
+        "Mnemonic Deluge"
+      ],
+      "removed": [
+        "Harmonic Prodigy",
+        "The Emperor of Palamecia",
+        "Kaza, Roil Chaser"
+      ],
+      "sha256": "71ca998874c4b7c8bd9bb538376d9de4d7e572d49f14356c479e564f40a03949"
+    },
+    {
+      "id": 3,
+      "added": [
+        "Irenicus's Vile Duplication",
+        "Stenn, Paranoid Partisan",
+        "Third Path Iconoclast"
+      ],
+      "removed": [
+        "Fellwar Stone",
+        "Gogo, Master of Mimicry",
+        "Sol Ring"
+      ],
+      "sha256": "f8a4a4895b68d09e7f48b4dd4919b31fe786a93b03785217e0e99121831cbfff"
+    },
+    {
+      "id": 4,
+      "added": [
+        "Stenn, Paranoid Partisan",
+        "World at War",
+        "Savage Beating"
+      ],
+      "removed": [
+        "Samut, Tyrant of Naktamun",
+        "Jeskai Ascendancy",
+        "Kitsa, Otterball Elite"
+      ],
+      "sha256": "eb7550dcdb1ebb0dfa64e162b573dc754a35517c09c40735a5de25381232c052"
+    },
+    {
+      "id": 5,
+      "added": [
+        "World at War",
+        "Intuition",
+        "Flashback"
+      ],
+      "removed": [
+        "Jeska's Will",
+        "Raise the Palisade",
+        "Urza's Ruinous Blast"
+      ],
+      "sha256": "a7a40eedd61d2e09b442fe5a7b17715eb7bdb4ba05123729105c22c637282a4e"
+    },
+    {
+      "id": 6,
+      "added": [
+        "Intuition",
+        "Storm of Souls",
+        "Sakashima the Impostor"
+      ],
+      "removed": [
+        "Mana Drain",
+        "Storm-Kiln Artist",
+        "Roaming Throne"
+      ],
+      "sha256": "e41c1b2515fc95428a2407e0cd7bee0abbbb8208b27a51bc974b25dda5ed85a3"
+    },
+    {
+      "id": 7,
+      "added": [
+        "Storm of Souls",
+        "Kwain, Itinerant Meddler",
+        "Monastery Mentor"
+      ],
+      "removed": [
+        "Spellseeker",
+        "Stock Up",
+        "Talisman of Creativity"
+      ],
+      "sha256": "f89137c7ecee4467265abdd0a33dd335ef30918ccfc653f0bf8ada222cc93bf0"
+    },
+    {
+      "id": 8,
+      "added": [
+        "Kwain, Itinerant Meddler",
+        "Mnemonic Deluge",
+        "Naru Meha, Master Wizard"
+      ],
+      "removed": [
+        "Blasphemous Act",
+        "Gandalf, Goblins' Bane",
+        "Thousand-Year Storm"
+      ],
+      "sha256": "1796a0666ab6eac6867ae69fd2212292d2ce9d33482918543102d191b40686d2"
+    },
+    {
+      "id": 9,
+      "added": [
+        "Mnemonic Deluge",
+        "Third Path Iconoclast",
+        "Whirlwind of Thought"
+      ],
+      "removed": [
+        "Gale, Waterdeep Prodigy",
+        "Balmor, Battlemage Captain",
+        "Frantic Search"
+      ],
+      "sha256": "4263ad48b3c4e45ee239f3c672ff38ab663a0776c46ec157972adab8f7dbf617"
+    },
+    {
+      "id": 10,
+      "added": [
+        "Third Path Iconoclast",
+        "Savage Beating",
+        "Akroma's Will"
+      ],
+      "removed": [
+        "Wizard's Staff",
+        "Arcane Denial",
+        "Unexpected Windfall"
+      ],
+      "sha256": "7beb30d08b1eed516313104d265666e5581d70049e32e3771663efdb755ba0e6"
+    },
+    {
+      "id": 11,
+      "added": [
+        "Savage Beating",
+        "Flashback",
+        "Alisaie Leveilleur"
+      ],
+      "removed": [
+        "Mystical Tutor",
+        "Deflecting Swat",
+        "Ashling, Rekindled"
+      ],
+      "sha256": "671c4ec3c1e9c91eae95f1ad0818d9017a3f791f14227d4d0f8816f6566e602b"
+    },
+    {
+      "id": 12,
+      "added": [
+        "Flashback",
+        "Sakashima the Impostor",
+        "Quantum Misalignment"
+      ],
+      "removed": [
+        "Distant Melody",
+        "Talisman of Progress",
+        "Veyran, Voice of Duality"
+      ],
+      "sha256": "17ed72ee6cb6c7285cfcf56c745bdb1091bb5027d320f90ed082641e367d6b5b"
+    },
+    {
+      "id": 13,
+      "added": [
+        "Sakashima the Impostor",
+        "Monastery Mentor",
+        "Baral, Chief of Compliance"
+      ],
+      "removed": [
+        "Talisman of Conviction",
+        "Niv-Mizzet, Parun",
+        "An Offer You Can't Refuse"
+      ],
+      "sha256": "5e6ff4f286a105ba2babd3a87a82c08ea29c624c6f29c6462cebc056acdadd40"
+    },
+    {
+      "id": 14,
+      "added": [
+        "Monastery Mentor",
+        "Naru Meha, Master Wizard",
+        "Inspired Ultimatum"
+      ],
+      "removed": [
+        "Alania, Divergent Storm",
+        "Jori En, Ruin Diver",
+        "Ol\u00f3rin's Searing Light"
+      ],
+      "sha256": "f0355ea2d585aa44cd54381974782baed9a33a9f2b32b6003c311b6d98bf7ad6"
+    },
+    {
+      "id": 15,
+      "added": [
+        "Naru Meha, Master Wizard",
+        "Whirlwind of Thought",
+        "Spark Double"
+      ],
+      "removed": [
+        "Archmage Emeritus",
+        "Vraska, Soul of Stone",
+        "Harmonized Crescendo"
+      ],
+      "sha256": "c5d374cdc302bd159bc062e54b89361e4c23b1195317162860370bd4f27acabc"
+    },
+    {
+      "id": 16,
+      "added": [
+        "Whirlwind of Thought",
+        "Akroma's Will",
+        "Flow State"
+      ],
+      "removed": [
+        "Mana Sculpt",
+        "Big Score",
+        "Azami, Lady of Scrolls"
+      ],
+      "sha256": "7a55749a15e035b3a99223628770d299576dba7ba26c603b755f073176971fac"
+    },
+    {
+      "id": 17,
+      "added": [
+        "Akroma's Will",
+        "Alisaie Leveilleur",
+        "Fierce Guardianship"
+      ],
+      "removed": [
+        "Mystical Tutor",
+        "Double Vision",
+        "Swan Song"
+      ],
+      "sha256": "1d5dbcdeeae3f720f86c8c551e1685944284471e96475c5dd206a2ef4759e708"
+    },
+    {
+      "id": 18,
+      "added": [
+        "Alisaie Leveilleur",
+        "Quantum Misalignment",
+        "Expressive Iteration"
+      ],
+      "removed": [
+        "Mizzix's Mastery",
+        "Flame of Anor",
+        "Adeliz, the Cinder Wind"
+      ],
+      "sha256": "8bdb63d8f646c697d84735744c64785ecd0add02ee36efbd53faff7aa7cff6b2"
+    },
+    {
+      "id": 19,
+      "added": [
+        "Quantum Misalignment",
+        "Baral, Chief of Compliance",
+        "Hermes, Overseer of Elpis"
+      ],
+      "removed": [
+        "Arcane Signet",
+        "Improvisation Capstone",
+        "Glamdring, Foe-hammer"
+      ],
+      "sha256": "0d21bf3bce30042532ce99953e71ed47d3736584bd131c1f92c2156c2539dfaf"
+    },
+    {
+      "id": 20,
+      "added": [
+        "Baral, Chief of Compliance",
+        "Inspired Ultimatum",
+        "Talrand, Sky Summoner"
+      ],
+      "removed": [
+        "Vivi Ornitier",
+        "The Emperor of Palamecia",
+        "Distant Melody"
+      ],
+      "sha256": "7b6d217158d9682871fef1bbb14902629837c74d1326897565efc3db6c6b955b"
+    },
+    {
+      "id": 21,
+      "added": [
+        "Inspired Ultimatum",
+        "Spark Double",
+        "Counterspell"
+      ],
+      "removed": [
+        "Gale, Waterdeep Prodigy",
+        "Ol\u00f3rin's Searing Light",
+        "Archmage Emeritus"
+      ],
+      "sha256": "66ee129a423d018294ca4591077646eb0eefe126f0a7c4bc26f2447a0e03f38d"
+    },
+    {
+      "id": 22,
+      "added": [
+        "Spark Double",
+        "Flow State",
+        "Irenicus's Vile Duplication"
+      ],
+      "removed": [
+        "An Offer You Can't Refuse",
+        "Kaza, Roil Chaser",
+        "Blasphemous Act"
+      ],
+      "sha256": "ba1bea22340952ff6ce9b67793e0ab72ff5fbe4c77aa45045c7e7c154b06d91f"
+    },
+    {
+      "id": 23,
+      "added": [
+        "Flow State",
+        "Fierce Guardianship",
+        "Stenn, Paranoid Partisan"
+      ],
+      "removed": [
+        "Jeska's Will",
+        "Path to Exile",
+        "Harmonized Crescendo"
+      ],
+      "sha256": "b07dd94e397b977d9a93fa8eafd2ddacf4d40cc67906a4b74982d1b68b60f7d6"
+    },
+    {
+      "id": 24,
+      "added": [
+        "Fierce Guardianship",
+        "Expressive Iteration",
+        "World at War"
+      ],
+      "removed": [
+        "Mana Drain",
+        "Roaming Throne",
+        "Big Score"
+      ],
+      "sha256": "19e4d4ab467a2bb71c1766560791763b93457872a4ea1184011eb8c639f9c32f"
+    },
+    {
+      "id": 25,
+      "added": [
+        "Expressive Iteration",
+        "Hermes, Overseer of Elpis",
+        "Intuition"
+      ],
+      "removed": [
+        "Mana Drain",
+        "Relic of Legends",
+        "Talisman of Creativity"
+      ],
+      "sha256": "324f13dc551e6585becc3a3e621d5c3266b3755bf619d4aefbb1c00beac30468"
+    }
+  ],
+  "baseline": [
+    "Adeliz, the Cinder Wind",
+    "Alania, Divergent Storm",
+    "An Offer You Can't Refuse",
+    "Arcane Denial",
+    "Arcane Signet",
+    "Archmage Emeritus",
+    "Archmage of Runes",
+    "Arid Mesa",
+    "Ashling, Rekindled",
+    "Azami, Lady of Scrolls",
+    "Balmor, Battlemage Captain",
+    "Big Score",
+    "Blasphemous Act",
+    "Cavern of Souls",
+    "City of Brass",
+    "Command Tower",
+    "Deflecting Swat",
+    "Deserted Beach",
+    "Distant Melody",
+    "Double Vision",
+    "Eiganjo, Seat of the Empire",
+    "Exotic Orchard",
+    "Fellwar Stone",
+    "Flame of Anor",
+    "Flooded Strand",
+    "Frantic Search",
+    "Gale, Waterdeep Prodigy",
+    "Gandalf, Goblins' Bane",
+    "Glamdring, Foe-hammer",
+    "Gogo, Master of Mimicry",
+    "Hall of Echoes",
+    "Hallowed Fountain",
+    "Harmonic Prodigy",
+    "Harmonized Crescendo",
+    "Improvisation Capstone",
+    "Island",
+    "Izzet Signet",
+    "Jeska's Will",
+    "Jeskai Ascendancy",
+    "Jori En, Ruin Diver",
+    "Kaza, Roil Chaser",
+    "Kitsa, Otterball Elite",
+    "Mana Confluence",
+    "Mana Drain",
+    "Mana Sculpt",
+    "Minas Tirith",
+    "Mizzix's Mastery",
+    "Mountain",
+    "Mystic Monastery",
+    "Mystic Sanctuary",
+    "Mystical Tutor",
+    "Niv-Mizzet, Parun",
+    "Ol\u00f3rin's Searing Light",
+    "Otawara, Soaring City",
+    "Path of Ancestry",
+    "Path to Exile",
+    "Plains",
+    "Plaza of Heroes",
+    "Raise the Palisade",
+    "Ral, Monsoon Mage",
+    "Raugrin Triome",
+    "Reflecting Pool",
+    "Relic of Legends",
+    "Riptide Laboratory",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Sacred Foundry",
+    "Samut, Tyrant of Naktamun",
+    "Scalding Tarn",
+    "Sea Gate Restoration",
+    "Sea of Clouds",
+    "Sink into Stupor",
+    "Sol Ring",
+    "Spectator Seating",
+    "Spellseeker",
+    "Steam Vents",
+    "Stock Up",
+    "Storm-Kiln Artist",
+    "Stormcarved Coast",
+    "Sunbillow Verge",
+    "Sundown Pass",
+    "Swan Song",
+    "Swords to Plowshares",
+    "Talisman of Conviction",
+    "Talisman of Creativity",
+    "Talisman of Progress",
+    "The Emperor of Palamecia",
+    "Thousand-Year Storm",
+    "Three Tree City",
+    "Thundering Falls",
+    "Training Center",
+    "Turbulent Springs",
+    "Unexpected Windfall",
+    "Urza's Ruinous Blast",
+    "Valakut Awakening",
+    "Veyran, Voice of Duality",
+    "Vivi Ornitier",
+    "Vraska, Soul of Stone",
+    "Wizard's Staff"
+  ],
+  "design": "three nonland swaps, 3 appearances per incoming card, paired seeds",
+  "pilot": "ThroughputPilot",
+  "source_hashes": {
+    "activations.py": "d95d8306c1d07de068a1b8c5fa02b069aa099a89316f2edefdee225b7c1e766f",
+    "archive_review.py": "6d4b8c42ba9bc0d93acb4c4809d45088a050e3440763361bcf763c84d289bf49",
+    "archive_v1.py": "2d16bf7b5179b0a217b058942c754c19c93d859d7160124917590010f92db438",
+    "audit.py": "e51656bb053abf2afe93b21f513976c061d8ae6797e692c4b770dc592bd2ed8c",
+    "build_pool_validation.py": "7ae9c13594b53c815d690c9c01a2b3b598ab0a23d40e27582d13674e915ce22f",
+    "build_validation.py": "20cff47ad8b445fefac537288981ba03fbcfaa72ea9f7b7f5aa50c9f7df6cbec",
+    "card_decisions.py": "e35159528998a9b81ffa7e49730619392da13c7a4c2911d25fc46c983b2a0a47",
+    "compare_aggro.py": "21400860f1d115b13494f67cdcbd03c2a283fd71be82f50fd1f034edec8c23c4",
+    "compare_pilots.py": "b72f1c8dce2f7549cd9f4eca0803d441fbe3b19ee069c3225f3bac31a38076a0",
+    "development_policy.py": "5305dcb3d47aeccbec44c3291e21516e2af2056ffe9623639beb92a7ccb55b36",
+    "diagnose_pool.py": "b3a9cb34bdadd45c850daee6b351adfd618760c06e918f2070c2d543cccd91f4",
+    "diagnostic.py": "460b6f0030f574d30eb54eeabb0be9f43e93b855e18933d3f3915414cfad5c06",
+    "effects.py": "642f41a53f8c04049de060b28bd42d3aa1f21c67bbfda25d7fbff9e71438b326",
+    "evidence.py": "b2d1bff98a937d6474bc9cf7c05ac7298b666c57a904bcec12d5ee60569f8aee",
+    "fetch_future_oracle.py": "4cc7da4ba6dc8c89a4c8b25cb8f03f5f7f2d3be1f187c7716b0f0be3b8070461",
+    "fetch_oracle.py": "fb63c532a8c416f2dab412125ad691df5fcb6d024bb1cb0d6469cad68ee60e46",
+    "future_pool.py": "dc069eedcba3a7d08e8dc12e7a8b61bef705628ac1eb0db15802f329bc290a32",
+    "inventory.py": "d3a671cd2e3b5872ef0d55f3a6470fe340a7aeb6b6b69cccf13eb9b453a941f1",
+    "land_pilot.py": "b2ad4fdd3f8d9b59ce346f0ece7efdcf9cf7a71c7a41771b17b67694efebfbdd",
+    "mana.py": "6475f5897ad7b27717d486773527f16dc69ba24abf3235f5b404d7fe57507b09",
+    "mentor_experiment.py": "625d1d34c059829acd4849136a2764105441e2d8225f105347cbbeb308420f79",
+    "paired_review.py": "ff50d0fad729d6149122320a94a25fcd349cb8c8d77fa472578f63664d8ce2c9",
+    "pilot_combat.py": "4abde040831aa3f3caeb9be6548b2e82622e9d17fd4fed340e6c3952963c186b",
+    "pilot_review.py": "ed6a436141c76313b2730795d515b97f9201b45702ad20e9b42fd56d141b8429",
+    "playable.py": "ec973a303fdf5ef27e0cc582d84bd7d62d930a45126f7544743133897e7ad5e2",
+    "pool_cards.py": "03f1093ce5a83739c5f76efacf86b9dec7b6a32950d2c9cdbe95dd6df29026ce",
+    "pool_review.py": "2257ab0856246db6a3bdd68e0023591e2cc1e3ee0b2aaefe82a37201e8de764f",
+    "preflight.py": "2580dd2aaceed6c4d8201e58d2e86a3c7f95447aa90a3ccc7fda5b5556cdd826",
+    "probe_pool.py": "0742e34f37d8f761bd3a9dca7eab28f997228e45fd7d2335d497860b0afbb26e",
+    "qualify_pool.py": "782440a8d6bd5fcb69b2bdf0971a94af1446992776de5950a56a7ab9c4d0714a",
+    "render_pool_report.py": "12be08097395ca1c132ec5b410827937e9bbe0145c39102f29eabd121c26e74d",
+    "render_standard_report.py": "a0d80ede3e7f745f32358d1e1446fc5ec239adc176faece6fd01325eab834ff0",
+    "replay_card_diagnostics.py": "00586d112f31a4a5b1a297c76deec690edc44499470e3b64c38c31596f99ff4f",
+    "report.py": "88e37df2111982f28ed29e84b6a08eddeb5c21b20351a1198a1ab2bde2e3869d",
+    "roles.py": "2d4145cade2f31c88266907b40f9129785fdd0587c6ba65eba514839c919e659",
+    "rules.py": "4b3198e62f3a16727d3b3a7abb5cc2a75f0a2844d112519146835144fabad1e9",
+    "run_b3.py": "db4e625749e85436104b2ab71abd42acceb512b9a2994196084045ea0d90864b",
+    "run_pool.py": "a3fff2a5e6467ad5d6efd3ec596b58553468477ce4c0473f347629b6a34b894f",
+    "spell_policy.py": "2a43d197775dde82dbb1f45442eeb08b92a3e3f2599a9d37fadab8c122d815ef",
+    "strategy.py": "02ea1c6c14685b551852687ebcf70b8d41bc0380557b0eb4a735c39ed06fe4b1",
+    "throughput_pilot.py": "7207dddff9de3f16f126480cd0a4044682b8296547d83b7bb861b5ff95c9a8d0",
+    "throughput_swap.py": "615b7cc21655dcc036ecb6fad5a25fbe818d14a42e459432133da504b245711d",
+    "v1_cards.py": "4dd24356d91e82ccd525a0749413c6324a64ebd44852b353afb5c4c893fb5919",
+    "verify_pool_results.py": "9d8169929b06f5f47ae73e6382a70c90aba4138d4dae8b05de9aa26b46517366",
+    "throughput_oracle.json": "cea7e10447e2122e1d22e83b9e8f2d24cec89ad566e84414f8e4118982da5fc7"
+  },
+  "opponents": "B3 calibrated balanced",
+  "status": "finished"
+}

@@ -1,0 +1,366 @@
+[
+  {
+    "id": 0,
+    "added": [
+      "Hermes, Overseer of Elpis",
+      "Talrand, Sky Summoner",
+      "Storm of Souls"
+    ],
+    "removed": [
+      "Archmage of Runes",
+      "Swords to Plowshares",
+      "Ral, Monsoon Mage"
+    ],
+    "sha256": "7889087d4bdb6259a3fe3e5b59c231639de8e283a701a472d0ff997315cd965a"
+  },
+  {
+    "id": 1,
+    "added": [
+      "Talrand, Sky Summoner",
+      "Counterspell",
+      "Kwain, Itinerant Meddler"
+    ],
+    "removed": [
+      "Relic of Legends",
+      "Izzet Signet",
+      "Path to Exile"
+    ],
+    "sha256": "d937858e0c0ad53e3527ff697de7acff72aedc07407f0290055d64ff3a02519c"
+  },
+  {
+    "id": 2,
+    "added": [
+      "Counterspell",
+      "Irenicus's Vile Duplication",
+      "Mnemonic Deluge"
+    ],
+    "removed": [
+      "Harmonic Prodigy",
+      "The Emperor of Palamecia",
+      "Kaza, Roil Chaser"
+    ],
+    "sha256": "71ca998874c4b7c8bd9bb538376d9de4d7e572d49f14356c479e564f40a03949"
+  },
+  {
+    "id": 3,
+    "added": [
+      "Irenicus's Vile Duplication",
+      "Stenn, Paranoid Partisan",
+      "Third Path Iconoclast"
+    ],
+    "removed": [
+      "Fellwar Stone",
+      "Gogo, Master of Mimicry",
+      "Sol Ring"
+    ],
+    "sha256": "f8a4a4895b68d09e7f48b4dd4919b31fe786a93b03785217e0e99121831cbfff"
+  },
+  {
+    "id": 4,
+    "added": [
+      "Stenn, Paranoid Partisan",
+      "World at War",
+      "Savage Beating"
+    ],
+    "removed": [
+      "Samut, Tyrant of Naktamun",
+      "Jeskai Ascendancy",
+      "Kitsa, Otterball Elite"
+    ],
+    "sha256": "eb7550dcdb1ebb0dfa64e162b573dc754a35517c09c40735a5de25381232c052"
+  },
+  {
+    "id": 5,
+    "added": [
+      "World at War",
+      "Intuition",
+      "Flashback"
+    ],
+    "removed": [
+      "Jeska's Will",
+      "Raise the Palisade",
+      "Urza's Ruinous Blast"
+    ],
+    "sha256": "a7a40eedd61d2e09b442fe5a7b17715eb7bdb4ba05123729105c22c637282a4e"
+  },
+  {
+    "id": 6,
+    "added": [
+      "Intuition",
+      "Storm of Souls",
+      "Sakashima the Impostor"
+    ],
+    "removed": [
+      "Mana Drain",
+      "Storm-Kiln Artist",
+      "Roaming Throne"
+    ],
+    "sha256": "e41c1b2515fc95428a2407e0cd7bee0abbbb8208b27a51bc974b25dda5ed85a3"
+  },
+  {
+    "id": 7,
+    "added": [
+      "Storm of Souls",
+      "Kwain, Itinerant Meddler",
+      "Monastery Mentor"
+    ],
+    "removed": [
+      "Spellseeker",
+      "Stock Up",
+      "Talisman of Creativity"
+    ],
+    "sha256": "f89137c7ecee4467265abdd0a33dd335ef30918ccfc653f0bf8ada222cc93bf0"
+  },
+  {
+    "id": 8,
+    "added": [
+      "Kwain, Itinerant Meddler",
+      "Mnemonic Deluge",
+      "Naru Meha, Master Wizard"
+    ],
+    "removed": [
+      "Blasphemous Act",
+      "Gandalf, Goblins' Bane",
+      "Thousand-Year Storm"
+    ],
+    "sha256": "1796a0666ab6eac6867ae69fd2212292d2ce9d33482918543102d191b40686d2"
+  },
+  {
+    "id": 9,
+    "added": [
+      "Mnemonic Deluge",
+      "Third Path Iconoclast",
+      "Whirlwind of Thought"
+    ],
+    "removed": [
+      "Gale, Waterdeep Prodigy",
+      "Balmor, Battlemage Captain",
+      "Frantic Search"
+    ],
+    "sha256": "4263ad48b3c4e45ee239f3c672ff38ab663a0776c46ec157972adab8f7dbf617"
+  },
+  {
+    "id": 10,
+    "added": [
+      "Third Path Iconoclast",
+      "Savage Beating",
+      "Akroma's Will"
+    ],
+    "removed": [
+      "Wizard's Staff",
+      "Arcane Denial",
+      "Unexpected Windfall"
+    ],
+    "sha256": "7beb30d08b1eed516313104d265666e5581d70049e32e3771663efdb755ba0e6"
+  },
+  {
+    "id": 11,
+    "added": [
+      "Savage Beating",
+      "Flashback",
+      "Alisaie Leveilleur"
+    ],
+    "removed": [
+      "Mystical Tutor",
+      "Deflecting Swat",
+      "Ashling, Rekindled"
+    ],
+    "sha256": "671c4ec3c1e9c91eae95f1ad0818d9017a3f791f14227d4d0f8816f6566e602b"
+  },
+  {
+    "id": 12,
+    "added": [
+      "Flashback",
+      "Sakashima the Impostor",
+      "Quantum Misalignment"
+    ],
+    "removed": [
+      "Distant Melody",
+      "Talisman of Progress",
+      "Veyran, Voice of Duality"
+    ],
+    "sha256": "17ed72ee6cb6c7285cfcf56c745bdb1091bb5027d320f90ed082641e367d6b5b"
+  },
+  {
+    "id": 13,
+    "added": [
+      "Sakashima the Impostor",
+      "Monastery Mentor",
+      "Baral, Chief of Compliance"
+    ],
+    "removed": [
+      "Talisman of Conviction",
+      "Niv-Mizzet, Parun",
+      "An Offer You Can't Refuse"
+    ],
+    "sha256": "5e6ff4f286a105ba2babd3a87a82c08ea29c624c6f29c6462cebc056acdadd40"
+  },
+  {
+    "id": 14,
+    "added": [
+      "Monastery Mentor",
+      "Naru Meha, Master Wizard",
+      "Inspired Ultimatum"
+    ],
+    "removed": [
+      "Alania, Divergent Storm",
+      "Jori En, Ruin Diver",
+      "Ol\u00f3rin's Searing Light"
+    ],
+    "sha256": "f0355ea2d585aa44cd54381974782baed9a33a9f2b32b6003c311b6d98bf7ad6"
+  },
+  {
+    "id": 15,
+    "added": [
+      "Naru Meha, Master Wizard",
+      "Whirlwind of Thought",
+      "Spark Double"
+    ],
+    "removed": [
+      "Archmage Emeritus",
+      "Vraska, Soul of Stone",
+      "Harmonized Crescendo"
+    ],
+    "sha256": "c5d374cdc302bd159bc062e54b89361e4c23b1195317162860370bd4f27acabc"
+  },
+  {
+    "id": 16,
+    "added": [
+      "Whirlwind of Thought",
+      "Akroma's Will",
+      "Flow State"
+    ],
+    "removed": [
+      "Mana Sculpt",
+      "Big Score",
+      "Azami, Lady of Scrolls"
+    ],
+    "sha256": "7a55749a15e035b3a99223628770d299576dba7ba26c603b755f073176971fac"
+  },
+  {
+    "id": 17,
+    "added": [
+      "Akroma's Will",
+      "Alisaie Leveilleur",
+      "Fierce Guardianship"
+    ],
+    "removed": [
+      "Mystical Tutor",
+      "Double Vision",
+      "Swan Song"
+    ],
+    "sha256": "1d5dbcdeeae3f720f86c8c551e1685944284471e96475c5dd206a2ef4759e708"
+  },
+  {
+    "id": 18,
+    "added": [
+      "Alisaie Leveilleur",
+      "Quantum Misalignment",
+      "Expressive Iteration"
+    ],
+    "removed": [
+      "Mizzix's Mastery",
+      "Flame of Anor",
+      "Adeliz, the Cinder Wind"
+    ],
+    "sha256": "8bdb63d8f646c697d84735744c64785ecd0add02ee36efbd53faff7aa7cff6b2"
+  },
+  {
+    "id": 19,
+    "added": [
+      "Quantum Misalignment",
+      "Baral, Chief of Compliance",
+      "Hermes, Overseer of Elpis"
+    ],
+    "removed": [
+      "Arcane Signet",
+      "Improvisation Capstone",
+      "Glamdring, Foe-hammer"
+    ],
+    "sha256": "0d21bf3bce30042532ce99953e71ed47d3736584bd131c1f92c2156c2539dfaf"
+  },
+  {
+    "id": 20,
+    "added": [
+      "Baral, Chief of Compliance",
+      "Inspired Ultimatum",
+      "Talrand, Sky Summoner"
+    ],
+    "removed": [
+      "Vivi Ornitier",
+      "The Emperor of Palamecia",
+      "Distant Melody"
+    ],
+    "sha256": "7b6d217158d9682871fef1bbb14902629837c74d1326897565efc3db6c6b955b"
+  },
+  {
+    "id": 21,
+    "added": [
+      "Inspired Ultimatum",
+      "Spark Double",
+      "Counterspell"
+    ],
+    "removed": [
+      "Gale, Waterdeep Prodigy",
+      "Ol\u00f3rin's Searing Light",
+      "Archmage Emeritus"
+    ],
+    "sha256": "66ee129a423d018294ca4591077646eb0eefe126f0a7c4bc26f2447a0e03f38d"
+  },
+  {
+    "id": 22,
+    "added": [
+      "Spark Double",
+      "Flow State",
+      "Irenicus's Vile Duplication"
+    ],
+    "removed": [
+      "An Offer You Can't Refuse",
+      "Kaza, Roil Chaser",
+      "Blasphemous Act"
+    ],
+    "sha256": "ba1bea22340952ff6ce9b67793e0ab72ff5fbe4c77aa45045c7e7c154b06d91f"
+  },
+  {
+    "id": 23,
+    "added": [
+      "Flow State",
+      "Fierce Guardianship",
+      "Stenn, Paranoid Partisan"
+    ],
+    "removed": [
+      "Jeska's Will",
+      "Path to Exile",
+      "Harmonized Crescendo"
+    ],
+    "sha256": "b07dd94e397b977d9a93fa8eafd2ddacf4d40cc67906a4b74982d1b68b60f7d6"
+  },
+  {
+    "id": 24,
+    "added": [
+      "Fierce Guardianship",
+      "Expressive Iteration",
+      "World at War"
+    ],
+    "removed": [
+      "Mana Drain",
+      "Roaming Throne",
+      "Big Score"
+    ],
+    "sha256": "19e4d4ab467a2bb71c1766560791763b93457872a4ea1184011eb8c639f9c32f"
+  },
+  {
+    "id": 25,
+    "added": [
+      "Expressive Iteration",
+      "Hermes, Overseer of Elpis",
+      "Intuition"
+    ],
+    "removed": [
+      "Mana Drain",
+      "Relic of Legends",
+      "Talisman of Creativity"
+    ],
+    "sha256": "324f13dc551e6585becc3a3e621d5c3266b3755bf619d4aefbb1c00beac30468"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "penalty": 4.0,
+  "bootstrap": 60,
+  "bootstrap_unit": "shared seed",
+  "reference_probability": 0.25366349288557954,
+  "valid": 12888,
+  "excluded": {
+    "limit": 112
+  },
+  "warning": "Regularised relative composition associations, not causal individual effects. Intervals describe stability; three swaps can interact."
+}
