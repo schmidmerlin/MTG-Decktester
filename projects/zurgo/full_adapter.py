@@ -310,6 +310,9 @@ class FullPilot(ZurgoDefenseRules, ResourceRules, LandAbilities, AbilityRules, S
                          ('Mondrak, Glory Dominus', 'Isshin, Two Heavens as One',
                           'Rising of the Day', "Warleader's Call", ELSPETH) else
                          7 if name in SPELLS else 8 if self.cards[k]['kind'] == 'engine' else 5)
+                adjust = getattr(self, 'main_action_score', None)
+                if adjust is not None:
+                    score = adjust(k, score)
                 options.append((score, k, face, x))
             observer = getattr(self, 'observe_main_choice', None)
             if observer is not None:

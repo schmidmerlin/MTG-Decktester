@@ -62,3 +62,27 @@ Deterministische Tests in `tutor_review_tests.py` prüfen Entwicklung vor
 Finisher, Ergänzung zur Hand, Opferausgang mit Zurgo, kostenlosen Schutz
 sowie bisherige Tutor-Kosten und Zugriffsprovenienz. Es wurden keine neuen
 statistischen Partien durchgeführt. Die historischen WR bleiben unverändert.
+
+## Planung vor und nach dem Tutor
+
+Der Zurgo-Tutor-Pilot prüft vor dem Einsatz zusätzlich, ob der Tutor
+gegenüber einer bereits verfügbaren Entwicklung sinnvoll ist. Er plant
+mit den sichtbaren Handkarten, dem Board und dem tatsächlich bezahlbaren
+Farbmana nach den Tutorkosten. Bestehende Schutzreserven bleiben
+berücksichtigt. Topdeck-Tutoren planen konservativ mit dem nächsten
+eigenen Zug und ohne einen zusätzlichen Landdrop. Diabolic Intent
+berücksichtigt die Opferkosten, Gamble ein fehlendes Abwurfpufferblatt.
+
+Bei der Auflösung wird das Ziel anhand des dann aktuellen Zustands
+erneut gewählt. Der Pilot priorisiert ein tatsächlich erhaltenes Ziel
+bei den folgenden legalen Spielentscheidungen. Der Log enthält den
+Planungshorizont `now`, `reserve`, `next_turn` oder `unavailable`.
+
+Die Vorschau nimmt keine unbekannten zukünftigen Karten vorweg und
+simuliert keine vollständige Zugfolge. Zusätzliche Kartenzüge in diesem
+Zug werden für Topdeck-Tutoren noch nicht vorausgesagt. Die Zielsuche
+prüft bis zu 16 strategisch priorisierte Kandidaten auf die
+Manafolge. Gegnerreaktionen und zufällige Abwürfe können den Plan ändern.
+
+Gezielte Tests stehen in `tutor_planning_tests.py`. Für diese Änderung
+wurden keine statistischen Deckläufe gestartet.

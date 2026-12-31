@@ -120,15 +120,18 @@
     },
     "Demonic Tutor": {
       "rules": [
-        "projects/zurgo/sideboard_rules.py"
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/tutor_planning.py"
       ],
       "tests": [
-        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_demonic_tutor_to_hand"
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_demonic_tutor_to_hand",
+        "projects/zurgo/tutor_planning_tests.py::TutorPlanningTests.test_tutor_does_not_spend_same_mana_twice"
       ]
     },
     "Enlightened Tutor": {
       "rules": [
-        "projects/zurgo/sideboard_rules.py"
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/tutor_planning.py"
       ],
       "tests": [
         "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_enlightened_tutor_top_artifact_or_enchantment"
@@ -152,10 +155,12 @@
     },
     "Gamble": {
       "rules": [
-        "projects/zurgo/sideboard_rules.py"
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/tutor_planning.py"
       ],
       "tests": [
-        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_gamble_search_then_random_discard"
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_gamble_search_then_random_discard",
+        "projects/zurgo/tutor_planning_tests.py::TutorPlanningTests.test_intent_needs_sacrifice_and_gamble_needs_discard_buffer"
       ]
     },
     "Gravecrawler": {
@@ -338,7 +343,8 @@
     },
     "Vampiric Tutor": {
       "rules": [
-        "projects/zurgo/sideboard_rules.py"
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/tutor_planning.py"
       ],
       "tests": [
         "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_vampiric_tutor_life_and_top"
@@ -482,16 +488,19 @@
     "Diabolic Intent": {
       "rules": [
         "projects/zurgo/tutor_review_rules.py",
-        "projects/zurgo/sideboard_rules.py"
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/tutor_planning.py"
       ],
       "tests": [
         "projects/zurgo/tutor_review_tests.py::TutorReviewTests.test_intent_requires_creature_and_pays_before_resolution",
-        "projects/zurgo/tutor_review_tests.py::TutorReviewTests.test_intent_no_mana_does_not_sacrifice"
+        "projects/zurgo/tutor_review_tests.py::TutorReviewTests.test_intent_no_mana_does_not_sacrifice",
+        "projects/zurgo/tutor_planning_tests.py::TutorPlanningTests.test_intent_needs_sacrifice_and_gamble_needs_discard_buffer"
       ]
     },
     "Imperial Seal": {
       "rules": [
-        "projects/zurgo/gc_black_rules.py"
+        "projects/zurgo/gc_black_rules.py",
+        "projects/zurgo/tutor_planning.py"
       ],
       "tests": [
         "projects/zurgo/gc_black_tests.py::BlackTutorTests.test_imperial_cast_searches_top_and_loses_life"

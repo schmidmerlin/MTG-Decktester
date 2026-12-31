@@ -3,6 +3,7 @@ import csv
 from functools import lru_cache
 from pathlib import Path
 from .gc_explore_rules import GcPilot
+from .tutor_planning import TutorPlanning, PLANNED_TUTORS
 from .sideboard_rules import BOARD_SPELLS
 from .integration_spells import SPELLS
 
@@ -35,7 +36,7 @@ def intent_data():
                 colors=['B'], color_identity=['B'], keywords=[], layout='normal')
 
 
-class TutorPilot(GcPilot):
+class TutorPilot(TutorPlanning, GcPilot):
     def prepare_sideboard(self, data, names):
         super().prepare_sideboard(data, names)
         self.tutor_priors = priors()
@@ -177,9 +178,8 @@ class TutorPilot(GcPilot):
     def allow_main_cast(self, name):
         if name == INTENT:
             return bool(self.units(0)) and bool(self.tutor_candidates(name))
-        if name in TUTORS:
-            return bool(self.tutor_candidates(name)) and (
-                name not in ('Vampiric Tutor', 'Enlightened Tutor') or self.players[0].mana >= 2)
+        if name in PLANNED_TUTORS:
+            return self.should_tutor(name)
         return super().allow_main_cast(name)
 
     def choose_spell_target(self, name):
@@ -201,7 +201,15 @@ class TutorPilot(GcPilot):
         # Reuse identical mana checks only during this decision.
         self._tutor_mana = {}
         try:
-            return super().tutor_choice(name)
+            plan = self.planned_tutor(name)
+            if not plan:
+                return None
+            key = plan['target']
+            if self.tutor_is_on_stack(name):
+                self.planned_tutor_target = key
+            self.note('tutor_decision', source=name, card=key, score=plan['value'],
+                      horizon=plan['horizon'])
+            return key
         finally:
             self._tutor_mana = None
 

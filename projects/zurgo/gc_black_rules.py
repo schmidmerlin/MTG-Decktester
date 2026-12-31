@@ -16,11 +16,6 @@ def imperial_data():
 
 
 class BlackTutorPilot(TutorPilot):
-    def allow_main_cast(self, name):
-        if name == IMPERIAL:
-            return bool(self.tutor_candidates(name)) and (not self.hand or self.players[0].mana >= 3)
-        return super().allow_main_cast(name)
-
     def tutor_score(self, key, tutor):
         return super().tutor_score(key, 'Vampiric Tutor' if tutor == IMPERIAL else tutor)
 
