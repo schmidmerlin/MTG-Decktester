@@ -1,0 +1,23 @@
+{
+  "report_title": "Zurgo B4 – balancierter Randomswap",
+  "description": "700 gültige Swap-Partien. Kartenwerte stammen ausschliesslich aus den Swap-Partien. Die unabhängige Baseline wird separat ausgewiesen.",
+  "completed": 700,
+  "wins": 176,
+  "outcomes": {
+    "B4 loss": 524,
+    "B4 win": 176,
+    "B4 technical_limit": 4,
+    "B4 limit": 3
+  },
+  "technical_limits": 7,
+  "baseline": {
+    "outcomes": {
+      "win": 72,
+      "loss": 228,
+      "limit": 1
+    },
+    "valid": 300,
+    "wr": 24.0
+  },
+  "total_attempts": 1008
+}
