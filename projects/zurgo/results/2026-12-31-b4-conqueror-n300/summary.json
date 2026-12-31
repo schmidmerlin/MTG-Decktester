@@ -1,0 +1,14 @@
+{
+  "report_title": "Zurgo B4 · Charismatic Conqueror N300",
+  "description": "Unveränderte Hauptliste mit korrigierter Charismatic-Conqueror- und Gegnerlogik.",
+  "completed": 300,
+  "wins": 73,
+  "outcomes": {
+    "loss": 227,
+    "win": 73,
+    "limit": 1,
+    "technical_limit": 1
+  },
+  "technical_limits": 2,
+  "errors": 0
+}
