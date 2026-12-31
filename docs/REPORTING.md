@@ -17,19 +17,17 @@ kompatiblen Kohorte mit der Karte in der jeweiligen Startdeckliste
 verwenden, auch aus unterschiedlichen Swap-Varianten. Keine ausschliessliche
 Auswertung der Baseline.
 
-1. **WR Drawn**: Karte in der behaltenen Starthand, natürlich gezogen oder
-   durch einen aufgelösten Tutor erhalten. Erfolgreich gefetchte Länder
-   zählen ebenfalls. Zurückgemischte Mulligan-Karten zählen nicht.
-2. **WR Played**: Karte tatsächlich gewirkt oder als Land gespielt. Auch
-   gecounterte Spells zählen. Eine über Tutorzugriff gespielte Karte zählt
-   hier ebenfalls. Wiederholtes Spielen erhöht N nicht. Die Kennzahl
-   beschreibt beobachtete Spielentscheidungen und keinen isolierten
-   kausalen Karteneffekt.
+1. **WR Drawn**: Karte in der behaltenen Starthand oder natürlich gezogen.
+   Erfolgreiche Fetch-Ziele zählen ebenfalls. Sonstige Tutor-Zugriffe
+   zählen ausschliesslich unter Tutor Draw. Zurückgemischte
+   Mulligan-Karten zählen nicht.
+2. **WR Played**: Karte tatsächlich gewirkt, als Land gespielt oder
+   durch einen Tutor direkt ins Spiel gebracht. Gefetchte Länder und
+   gecounterte Spells zählen. Wiederholtes Spielen erhöht N nicht.
+   Ein Tutor auf die Hand zählt erst bei tatsächlichem Spielen.
 3. **WR Drawn until end of T4**: Dieselben Zugriffe wie bei Drawn bis
-   einschliesslich Ende des eigenen vierten Zuges.
-   Der eigene Zug ist massgeblich, nicht die globale Runde. Ausspielen ist
-   keine Voraussetzung. Endet die Partie früher, zählen nur tatsächlich
-   beobachtete Zugriffe. Keine hypothetischen Draws ergänzen.
+   einschliesslich Ende des eigenen vierten Zuges. Der eigene Zug ist
+   massgeblich. Endet die Partie früher, zählen nur beobachtete Zugriffe.
 
 Für alle drei Indizes gelten Remis als gültige Spiele ohne Sieg.
 Technische Abbrüche sowie Zeit- und Rundenlimits getrennt ausweisen und aus
@@ -240,19 +238,17 @@ bleiben unverändert.
 
 ## Access provenance is intentional
 
-Drawn and T4 include natural draws, resolved direct tutor access, and
-topdeck tutors when the card is actually received. A successful fetch
-adds its land target to Drawn, Played and, before the cutoff, T4.
-Played requires an actual cast or land play; a tutor alone does not
-constitute playing its target. Count each card once per game per metric.
+Drawn and T4 include natural draws and successful fetch targets. Other
+tutor access is excluded from Drawn and T4. A resolved direct-to-board
+tutor contributes to Played, as do actual casts and land plays. A tutor
+to hand alone does not count as Played. Track direct-to-board sources
+separately from tutor draws.
 
-Also report Tutor Draw N and WR separately using games with actual tutor
-access to that card. This is an overlapping subset of Drawn. Preserve
-natural-only access, tutor source and mode for auditing. A search preview
-or unresolved search does not count. Other zone changes need their own
-source and do not automatically count as draws.
+Report Tutor Draw N and WR for cards actually received by direct tutors
+or drawn after a topdeck tutor. Count each card once per game. Search
+previews and unresolved searches do not count. Keep source and mode for
+audit. Other zone changes do not automatically count as draws.
 
-This is the current definition. Mark new cohorts with
-`tutor-fetch-inclusive-v1`. Preserve historical definitions and never
-silently pool them with the new cohort. Recompute old data only when
-the recorded events support the new definition.
+Use `tutor-draw-separate-board-played-v2` for the updated definition.
+Preserve historical cohorts and do not pool incompatible definitions.
+Recompute old data only if the recorded events support it.
