@@ -89,13 +89,34 @@ class V1Cards:
         self.restricted_mana[:] = old
         return max(scores)[2]
 
+    def keep_ashling_wizard(self):
+        """Prefer the Wizard face when it preserves a Gandalf casting window."""
+        from .rules import GANDALF
+        from .playable import ADVENTURES
+
+        gandalf_present = any(self.permanent_name(p) == GANDALF for p in self.pieces(0))
+        if not gandalf_present and not self.command:
+            return False
+        limit = 2 * self.wizard_count(legendary=True)
+        lower = limit - 2
+        for k in self.hand:
+            if ({"Instant", "Sorcery"} & set(spell_type(self.data[k]).split())
+                    and lower < self.data[k]["cmc"] <= limit):
+                return True
+            if k in ADVENTURES and lower < ADVENTURES[k][1] <= limit:
+                return True
+        # With Gandalf on the battlefield, favour keeping the higher ceiling
+        # for cards drawn before combat as well.
+        return gandalf_present
+
     def ashling_start(self):
         for p in list(self.pieces(0)):
             if self.permanent_name(p) != "Ashling, Rekindled":
                 continue
             if getattr(p, "face", 0):
                 self.restricted_mana.extend([(self.ashling_mana_color(), "large")] * 2)
-                if self.can_pay("{R}") and self.pay_cost("{R}"):
+                if (not self.keep_ashling_wizard()
+                        and self.can_pay("{R}") and self.pay_cost("{R}")):
                     self.transform(p)
                     self.queue_ability(p, "Ashling loot", self.loot_one)
             elif self.can_pay("{U}") and self.pay_cost("{U}"):
