@@ -1,0 +1,305 @@
+{
+  "scope": "Gandalf fixed four-swap reference; future cut selection",
+  "sources": [
+    "fixed-four-b3-n1000",
+    "fixed-four-b4-n600"
+  ],
+  "rule": "Exclude lands and modal lands; competition ranks, ties included. Protect improved B4 ranks, B4 top 30, and existing protected interaction except Urza's Ruinous Blast, explicitly nominated for cutting.",
+  "ranked_nonlands": 60,
+  "protected": {
+    "Adeliz, the Cinder Wind": {
+      "b3_rank": 40,
+      "b4_rank": 12,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Akroma's Will": {
+      "b3_rank": 3,
+      "b4_rank": 24,
+      "reasons": [
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Alania, Divergent Storm": {
+      "b3_rank": 14,
+      "b4_rank": 5,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "An Offer You Can't Refuse": {
+      "b3_rank": 28,
+      "b4_rank": 9,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30",
+        "Existing interaction protection"
+      ]
+    },
+    "Arcane Denial": {
+      "b3_rank": 38,
+      "b4_rank": 44,
+      "reasons": [
+        "Existing interaction protection"
+      ]
+    },
+    "Arcane Signet": {
+      "b3_rank": 48,
+      "b4_rank": 14,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Archmage Emeritus": {
+      "b3_rank": 59,
+      "b4_rank": 42,
+      "reasons": [
+        "B4 Drawn rank improved"
+      ]
+    },
+    "Azami, Lady of Scrolls": {
+      "b3_rank": 20,
+      "b4_rank": 2,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Balmor, Battlemage Captain": {
+      "b3_rank": 36,
+      "b4_rank": 15,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Deflecting Swat": {
+      "b3_rank": 52,
+      "b4_rank": 6,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30",
+        "Existing interaction protection"
+      ]
+    },
+    "Distant Melody": {
+      "b3_rank": 13,
+      "b4_rank": 4,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Fellwar Stone": {
+      "b3_rank": 60,
+      "b4_rank": 50,
+      "reasons": [
+        "B4 Drawn rank improved"
+      ]
+    },
+    "Flame of Anor": {
+      "b3_rank": 6,
+      "b4_rank": 17,
+      "reasons": [
+        "B4 nonland Drawn top 30",
+        "Existing interaction protection"
+      ]
+    },
+    "Frantic Search": {
+      "b3_rank": 53,
+      "b4_rank": 30,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Gogo, Master of Mimicry": {
+      "b3_rank": 22,
+      "b4_rank": 8,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Harmonic Prodigy": {
+      "b3_rank": 21,
+      "b4_rank": 28,
+      "reasons": [
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Hermes, Overseer of Elpis": {
+      "b3_rank": 45,
+      "b4_rank": 23,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Improvisation Capstone": {
+      "b3_rank": 9,
+      "b4_rank": 19,
+      "reasons": [
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Irenicus's Vile Duplication": {
+      "b3_rank": 30,
+      "b4_rank": 10,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Jeska's Will": {
+      "b3_rank": 56,
+      "b4_rank": 36,
+      "reasons": [
+        "B4 Drawn rank improved"
+      ]
+    },
+    "Jeskai Ascendancy": {
+      "b3_rank": 51,
+      "b4_rank": 11,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Mana Sculpt": {
+      "b3_rank": 39,
+      "b4_rank": 52,
+      "reasons": [
+        "Existing interaction protection"
+      ]
+    },
+    "Mizzix's Mastery": {
+      "b3_rank": 16,
+      "b4_rank": 25,
+      "reasons": [
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Monastery Mentor": {
+      "b3_rank": 47,
+      "b4_rank": 34,
+      "reasons": [
+        "B4 Drawn rank improved"
+      ]
+    },
+    "Niv-Mizzet, Parun": {
+      "b3_rank": 42,
+      "b4_rank": 18,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Ol\u00f3rin's Searing Light": {
+      "b3_rank": 2,
+      "b4_rank": 20,
+      "reasons": [
+        "B4 nonland Drawn top 30",
+        "Existing interaction protection"
+      ]
+    },
+    "Path to Exile": {
+      "b3_rank": 10,
+      "b4_rank": 54,
+      "reasons": [
+        "Existing interaction protection"
+      ]
+    },
+    "Quantum Misalignment": {
+      "b3_rank": 18,
+      "b4_rank": 3,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Raise the Palisade": {
+      "b3_rank": 43,
+      "b4_rank": 12,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30",
+        "Existing interaction protection"
+      ]
+    },
+    "Roaming Throne": {
+      "b3_rank": 40,
+      "b4_rank": 26,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Savage Beating": {
+      "b3_rank": 7,
+      "b4_rank": 21,
+      "reasons": [
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Spellseeker": {
+      "b3_rank": 11,
+      "b4_rank": 22,
+      "reasons": [
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Storm of Souls": {
+      "b3_rank": 19,
+      "b4_rank": 1,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Swan Song": {
+      "b3_rank": 58,
+      "b4_rank": 40,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "Existing interaction protection"
+      ]
+    },
+    "Talisman of Creativity": {
+      "b3_rank": 54,
+      "b4_rank": 27,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Talisman of Progress": {
+      "b3_rank": 57,
+      "b4_rank": 29,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Talrand, Sky Summoner": {
+      "b3_rank": 50,
+      "b4_rank": 6,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    },
+    "Vraska, Soul of Stone": {
+      "b3_rank": 27,
+      "b4_rank": 16,
+      "reasons": [
+        "B4 Drawn rank improved",
+        "B4 nonland Drawn top 30"
+      ]
+    }
+  }
+}
