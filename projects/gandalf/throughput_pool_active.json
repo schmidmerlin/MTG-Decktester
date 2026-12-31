@@ -1,0 +1,144 @@
+{
+  "source": "throughput-b3-round2-c4-safe-n500",
+  "reference": "throughput_round2_reference.json",
+  "criterion": "Drawn WR strictly more than 1 percentage point below unweighted candidate mean, among the ten returned cards",
+  "candidate_mean_pct": 48.99920599821032,
+  "cutoff_pct": 47.99920599821033,
+  "active": [
+    {
+      "card": "Quantum Misalignment",
+      "drawn_n": 490,
+      "drawn_wr": 57.55102040816327,
+      "difference_pp": 8.551814409952941
+    },
+    {
+      "card": "Talrand, Sky Summoner",
+      "drawn_n": 468,
+      "drawn_wr": 54.27350427350427,
+      "difference_pp": 5.27429827529395
+    },
+    {
+      "card": "Flashback",
+      "drawn_n": 452,
+      "drawn_wr": 54.20353982300885,
+      "difference_pp": 5.2043338247985265
+    },
+    {
+      "card": "Monastery Mentor",
+      "drawn_n": 493,
+      "drawn_wr": 53.34685598377283,
+      "difference_pp": 4.347649985562496
+    },
+    {
+      "card": "Storm of Souls",
+      "drawn_n": 468,
+      "drawn_wr": 51.49572649572649,
+      "difference_pp": 2.4965204975161726
+    },
+    {
+      "card": "Third Path Iconoclast",
+      "drawn_n": 482,
+      "drawn_wr": 51.244813278008294,
+      "difference_pp": 2.2456072797979756
+    },
+    {
+      "card": "Sakashima the Impostor",
+      "drawn_n": 491,
+      "drawn_wr": 50.71283095723014,
+      "difference_pp": 1.7136249590198191
+    },
+    {
+      "card": "Savage Beating",
+      "drawn_n": 479,
+      "drawn_wr": 50.10438413361169,
+      "difference_pp": 1.105178135401368
+    },
+    {
+      "card": "Mana Drain",
+      "drawn_n": 481,
+      "drawn_wr": 50.1039501039501,
+      "difference_pp": 1.1047441057397807
+    },
+    {
+      "card": "Jeska's Will",
+      "drawn_n": 473,
+      "drawn_wr": 49.471458773784356,
+      "difference_pp": 0.4722527755740319
+    },
+    {
+      "card": "Fierce Guardianship",
+      "drawn_n": 490,
+      "drawn_wr": 49.38775510204081,
+      "difference_pp": 0.38854910383049307
+    },
+    {
+      "card": "Intuition",
+      "drawn_n": 507,
+      "drawn_wr": 49.30966469428008,
+      "difference_pp": 0.3104586960697556
+    },
+    {
+      "card": "Sol Ring",
+      "drawn_n": 460,
+      "drawn_wr": 48.26086956521739,
+      "difference_pp": -0.738336432992932
+    },
+    {
+      "card": "Mnemonic Deluge",
+      "drawn_n": 504,
+      "drawn_wr": 46.82539682539682,
+      "difference_pp": -2.173809172813498
+    },
+    {
+      "card": "Inspired Ultimatum",
+      "drawn_n": 464,
+      "drawn_wr": 46.33620689655172,
+      "difference_pp": -2.662999101658599
+    }
+  ],
+  "temporarily_excluded": [
+    {
+      "card": "Wizard's Staff",
+      "drawn_n": 458,
+      "drawn_wr": 41.26637554585153,
+      "difference_pp": -7.732830452358795
+    },
+    {
+      "card": "Blasphemous Act",
+      "drawn_n": 467,
+      "drawn_wr": 41.7558886509636,
+      "difference_pp": -7.243317347246727
+    },
+    {
+      "card": "Kaza, Roil Chaser",
+      "drawn_n": 454,
+      "drawn_wr": 44.713656387665196,
+      "difference_pp": -4.285549610545125
+    },
+    {
+      "card": "Mystical Tutor",
+      "drawn_n": 465,
+      "drawn_wr": 45.806451612903224,
+      "difference_pp": -3.1927543853070977
+    },
+    {
+      "card": "Swords to Plowshares",
+      "drawn_n": 403,
+      "drawn_wr": 46.65012406947891,
+      "difference_pp": -2.3490819287314153
+    },
+    {
+      "card": "Talisman of Conviction",
+      "drawn_n": 431,
+      "drawn_wr": 47.56380510440835,
+      "difference_pp": -1.4354008938019707
+    },
+    {
+      "card": "Double Vision",
+      "drawn_n": 458,
+      "drawn_wr": 47.59825327510917,
+      "difference_pp": -1.400952723101153
+    }
+  ],
+  "active_deck_unchanged": true
+}
