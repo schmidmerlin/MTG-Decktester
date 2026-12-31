@@ -169,6 +169,8 @@ class GandalfEffects:
             return self.free_plan(key)
         if key in ("Big Score", "Unexpected Windfall", "Stock Up", "Urza's Ruinous Blast"):
             return self.free_plan(key)
+        if key == "Expropriate":
+            return Plan(key, score=8 + len(self.live()))
         if key == "Sink into Stupor":
             targets = [p for p in self.pieces() if self.owner(p) != 0 and p.kind != "land"
                        and self.legal(p, "bounce", 0)]
@@ -639,7 +641,31 @@ class GandalfEffects:
                         self.boost(p, int(self.data[k]["cmc"]), 0)
                     self.surge_spell = k
         elif key == "Expropriate":
-            raise NotImplementedError("Excluded from the selected pool")
+            # Scenario assumption: our vote is time; each opponent votes money.
+            # Votes do not target. Choose one permanent owned by each money voter.
+            self.extra_turns.append(0)
+            self.note("expropriate_vote", player=0, vote="time")
+            for i in self.live():
+                if i == 0:
+                    continue
+                self.note("expropriate_vote", player=i, vote="money")
+                options = self.pieces(i)
+                if not options:
+                    continue
+                p = max(options, key=lambda q: (self.value(q), -q.uid))
+                self.players[i].board.remove(p)
+                self.players[0].board.append(p)
+                # The opponent model has no card text. Preserve its exposed
+                # characteristics in a synthetic data entry for our board.
+                name = "@expropriate-" + str(p.uid)
+                self.data[name] = dict(name=name, type_line={
+                    "unit": "Creature", "land": "Land", "walker": "Planeswalker"
+                }.get(p.kind, "Artifact"), power=str(p.base_power),
+                    toughness=str(p.base_tough), keywords=list(p.base_traits),
+                    cmc=0, mana_cost="")
+                self.labels[p.uid] = name
+                self.note("expropriate_control", player=i, permanent=p.uid, kind=p.kind)
+            self.note("expropriate_exile", card=key)
         elif key in ("Improvisation Capstone", "Aminatou's Augury", "Call Forth the Tempest"):
             self.resolve_exile_spell(key)
         else:

@@ -1,0 +1,32 @@
+{
+  "incoming": [
+    "Mnemonic Deluge",
+    "Intuition",
+    "Inspired Ultimatum",
+    "World at War",
+    "Dragonstorm",
+    "Sakashima the Impostor",
+    "Mana Drain",
+    "Expressive Iteration",
+    "Expropriate"
+  ],
+  "outgoing": [
+    "Ral, Monsoon Mage",
+    "Talisman of Progress",
+    "Urza's Ruinous Blast",
+    "Talisman of Creativity",
+    "Gogo, Master of Mimicry"
+  ],
+  "executed_labels": [
+    "baseline",
+    "in-00-out-00",
+    "in-01-out-00",
+    "in-02-out-00",
+    "in-03-out-00",
+    "in-04-out-00",
+    "in-05-out-00",
+    "in-06-out-00",
+    "in-07-out-00",
+    "in-08-out-00"
+  ]
+}

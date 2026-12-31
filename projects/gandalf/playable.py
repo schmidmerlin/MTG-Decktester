@@ -274,7 +274,9 @@ class GandalfPilotBase(ActivatedAbilities, GandalfEffects, DiagnosticTable):
                 else:
                     self.graveyard.append(front)
                 return
-            if suspend_after and success:
+            if key == "Expropriate" and success:
+                self.exile.append(key)
+            elif suspend_after and success:
                 self.exile.append(key)
                 self.suspended.append([key, 3])
             elif key == "Improvisation Capstone" and success:

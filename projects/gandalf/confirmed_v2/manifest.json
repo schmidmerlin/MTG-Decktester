@@ -1,0 +1,30 @@
+{
+  "version": "confirmed_v2",
+  "parent": "Alpha fixed-four reference",
+  "confirmed_swaps": {
+    "Izzet Signet": "Approach of the Second Sun",
+    "Archmage Emeritus": "Unexpected Windfall"
+  },
+  "protected": [
+    "Arcane Signet"
+  ],
+  "incoming": [
+    "Mnemonic Deluge",
+    "Intuition",
+    "Inspired Ultimatum",
+    "World at War",
+    "Dragonstorm",
+    "Sakashima the Impostor",
+    "Mana Drain",
+    "Expressive Iteration",
+    "Expropriate"
+  ],
+  "outgoing": [
+    "Ral, Monsoon Mage",
+    "Talisman of Progress",
+    "Urza's Ruinous Blast",
+    "Talisman of Creativity",
+    "Gogo, Master of Mimicry"
+  ],
+  "deck_sha256": "b85b9c3279c70663de638f7b828799c72c644a384f4d0a8a2e0c714ec900e2a4"
+}
