@@ -4,7 +4,12 @@
     "fixed-four-b3-n1000",
     "fixed-four-b4-n600"
   ],
-  "rule": "Exclude lands and modal lands; competition ranks, ties included. Protect improved B4 ranks, B4 top 30, and existing protected interaction except Urza's Ruinous Blast, explicitly nominated for cutting.",
+  "rule": "Exclude lands and modal lands; competition ranks, ties included. Protect improved B4 ranks, B4 top 30, and existing protected interaction except explicit cut nominations.",
+  "explicit_cuts": [
+    "Fellwar Stone",
+    "Mana Sculpt",
+    "Urza's Ruinous Blast"
+  ],
   "ranked_nonlands": 60,
   "protected": {
     "Adeliz, the Cinder Wind": {
@@ -94,13 +99,6 @@
         "B4 nonland Drawn top 30"
       ]
     },
-    "Fellwar Stone": {
-      "b3_rank": 60,
-      "b4_rank": 50,
-      "reasons": [
-        "B4 Drawn rank improved"
-      ]
-    },
     "Flame of Anor": {
       "b3_rank": 6,
       "b4_rank": 17,
@@ -168,13 +166,6 @@
       "reasons": [
         "B4 Drawn rank improved",
         "B4 nonland Drawn top 30"
-      ]
-    },
-    "Mana Sculpt": {
-      "b3_rank": 39,
-      "b4_rank": 52,
-      "reasons": [
-        "Existing interaction protection"
       ]
     },
     "Mizzix's Mastery": {
