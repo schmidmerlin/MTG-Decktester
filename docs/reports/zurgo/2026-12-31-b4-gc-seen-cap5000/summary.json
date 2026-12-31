@@ -1,0 +1,28 @@
+{
+  "outcomes": {
+    "loss": 3783,
+    "win": 1196,
+    "technical_limit": 7,
+    "limit": 14
+  },
+  "technical_limits": 21,
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "run": {
+    "attempts": 5000,
+    "drawn": {
+      "Gamble": 409,
+      "Orcish Bowmasters": 411
+    },
+    "outcomes": {
+      "loss": 3783,
+      "win": 1196,
+      "technical_limit": 7,
+      "limit": 14
+    },
+    "seconds": 345.1036450910001,
+    "target": 500,
+    "cap": 5000,
+    "target_met": false
+  },
+  "description": "Unpaired B4 single random nonland cuts. Coverage capped at 5,000 attempts. Drawn includes successful fetches; tutor access separate."
+}

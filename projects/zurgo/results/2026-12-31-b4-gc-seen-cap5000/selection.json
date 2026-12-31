@@ -1,0 +1,8 @@
+{
+  "candidates": [
+    "Orcish Bowmasters",
+    "Gamble"
+  ],
+  "method": "random single cut",
+  "target": 500
+}
