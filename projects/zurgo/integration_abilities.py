@@ -74,7 +74,8 @@ class AbilityRules:
         for source in self.permanents_named('Charismatic Conqueror'):
             for _ in range(self.trigger_count(source)):
                 def choice(p=piece, i=seat):
-                    if self.owner(p) == i and not p.tapped and p.kind == 'unit' and 'haste' not in p.traits:
+                    if (self.owner(p) == i and not p.phased and not p.tapped
+                            and p.kind == 'unit' and 'haste' not in p.traits):
                         p.tapped = True
                         self.note('opponent_tap', player=i, id=p.uid)
                     else:
@@ -84,7 +85,12 @@ class AbilityRules:
 
     def add(self, i, kind, power=0, tough=0, traits=(), commander=False, token=False):
         x = super().add(i, kind, power, tough, traits, commander, token)
-        if i and hasattr(self, 'pending') and hasattr(self, 'ids'):
+        if i and kind == 'land':
+            # The portable opponent model may assign artifact to abstract
+            # permanents. A generic land has no artifact subtype.
+            x.card_types = {'land'}
+        if (i and hasattr(self, 'pending') and hasattr(self, 'ids')
+                and not getattr(self, 'defer_opponent_entry', False)):
             self.opponent_entered(x, i)
         return x
 

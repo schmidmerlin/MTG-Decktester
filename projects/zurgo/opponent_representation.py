@@ -16,7 +16,17 @@ BLUE_WHITE = {'Dovin’s Veto', 'Supreme Verdict'}
 
 
 class OpponentRepresentation:
+    # Resolve entry triggers only after the represented permanent has its
+    # final types. AbilityRules also supports pilots without this adapter.
+    defer_opponent_entry = True
+
     def add(self, i, kind, power=0, tough=0, traits=(), commander=False, token=False):
+        x = self.add_represented(i, kind, power, tough, traits, commander, token)
+        if i and hasattr(self, 'pending') and hasattr(self, 'ids'):
+            self.opponent_entered(x, i)
+        return x
+
+    def add_represented(self, i, kind, power=0, tough=0, traits=(), commander=False, token=False):
         x = super().add(i, kind, power, tough, traits, commander, token)
         if not i or not hasattr(self, 'opponent_cards') or kind == 'land':
             return x

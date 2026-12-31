@@ -511,7 +511,7 @@ class InteractionTests(unittest.TestCase):
         permanent(t, 'Professional Face-Breaker')
         t.treasure()
         t.hand = []
-        t.activate_extra()
+        self.assertTrue(t.activate_facebreaker())
         self.assertTrue(t.exiled_playable)
         self.assertFalse(any(t.name(x) == '@Treasure' for x in t.players[0].board))
         seer = permanent(t, 'Viscera Seer')
