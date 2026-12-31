@@ -1,0 +1,18 @@
+{
+  "report_title": "Zurgo B4 · Baseline N1000",
+  "completed": 1000,
+  "wins": 217,
+  "overall_wr": 21.7,
+  "overall_lo": 19.256080207751964,
+  "overall_hi": 24.360514322530456,
+  "outcomes": {
+    "loss": 783,
+    "win": 217,
+    "limit": 3,
+    "technical_limit": 2
+  },
+  "technical_limits": 5,
+  "draw_denials": 1064,
+  "games_with_draw_denial": 437,
+  "description": "Unchanged 36-land baseline. Drawn/T4 include successful fetches, tutor draws are separate; Played includes tutor-to-board. No swaps."
+}
