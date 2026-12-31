@@ -29,7 +29,7 @@ ROCKS = {"Sol Ring": ("CC",), "Arcane Signet": ("W", "U", "R"),
          "Talisman of Conviction": ("C", "R", "W"), "Talisman of Creativity": ("C", "U", "R"),
          "Talisman of Progress": ("C", "W", "U"), "Relic of Legends": ("W", "U", "R")}
 
-FETCH.update({"Bloodstained Mire": {"Swamp", "Mountain"},
+FETCH.update({"Marsh Flats": {"Plains", "Swamp"}, "Bloodstained Mire": {"Swamp", "Mountain"},
               "Misty Rainforest": {"Forest", "Island"},
               "Polluted Delta": {"Swamp", "Island"},
               "Windswept Heath": {"Forest", "Plains"},
