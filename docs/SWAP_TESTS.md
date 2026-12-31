@@ -109,7 +109,7 @@ Python übernimmt Zufallsauswahl, Zählung und Berichte. ChatGPT konzentriert si
 
 Eine Sample Extension erweitert auf ausdrückliche Nutzeranweisung die Stichprobe eines benannten früheren Durchlaufs. Sie ist die einzige Ausnahme von der getrennten Auswertung. Dieselbe Deckliste beziehungsweise dasselbe dokumentierte Swap-Auswahlverfahren, Pilot, Kartenregeln, Engine, Gegnerprofile und Gewichte, Sitzverteilung, Szenario, Messdefinitionen und Abbruchregeln müssen übereinstimmen. Neue, bisher nicht verwendete Seeds nutzen. Bei abweichenden Bedingungen einen neuen Durchlauf starten.
 
-Quelllauf, zusätzliche Partien und zusammengeführte N getrennt ausweisen. Jede Partie nur einmal zählen. Die Erweiterung kann das Ziel von 300 Partien pro Variante auf ausdrücklichen Auftrag überschreiten. Alle anderen neuen Läufe bleiben getrennt, auch bei gleicher Kartenliste. Bestehende Karten erhalten in jedem Bericht ihre eigenen Messwerte und N aus genau diesem Durchlauf.
+Quelllauf, zusätzliche Partien und zusammengeführte N getrennt ausweisen. Jede Partie nur einmal zählen. Die Erweiterung darf 300 Partien pro Variante nur auf direkten Nutzerbefehl überschreiten. Alle anderen neuen Läufe bleiben getrennt, auch bei gleicher Kartenliste. Bestehende Karten erhalten in jedem Bericht ihre eigenen Messwerte und N aus genau diesem Durchlauf.
 
 ## Übergänge und Anfragen
 
@@ -304,11 +304,14 @@ when existing evidence already answers the decision.
    rather than repeating a full matrix at every step.
 4. Before execution record the number of arms, games per arm, reference
    reuse, confirmation and combination reserves, maximum total simulated
-   games and expected runtime from a small pilot. The default aggregate
+   games and expected runtime from a small pilot. The autonomous aggregate
    ceiling is 5,000 games per assignment, including pilots, references,
    confirmations, retries and parallel jobs. This is a ceiling, not a
-   target. A larger budget or longer per-arm run requires explicit user
-   authorisation. If the plan exceeds the ceiling, narrow the plan or ask
+   target. Large projects may use at most 20,000 total only on direct user
+   authorisation of the larger budget. N > 300 per variant is forbidden
+   without a direct user command for that run, including N1000 and sample
+   extensions. A larger aggregate budget does not authorise N > 300.
+   If the plan exceeds the authorised ceiling, narrow the plan or ask
    before launching. Do not silently restart a new budget in a next step.
 5. Enforce the ceiling in the runner where supported. Track actual games
    across all jobs and stop scheduling before the cap. Stop early when
