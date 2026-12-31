@@ -2,7 +2,7 @@
 from itertools import combinations
 
 from .rules import spell_type
-from .spell_policy import Plan
+from .spell_policy import Plan, COUNTERS
 
 
 RECOVERY = {"Mizzix's Mastery", "Flashback", "Mnemonic Deluge", "Surge to Victory"}
@@ -44,6 +44,20 @@ class CardDecisionPolicy:
                and self.can_pay(self.data[k].get("mana_cost", ""), card=k)
                for k in self.hand if k != "Step Through"):
             return False
+        # Preserve a relevant answer for the next opponent turn.
+        for k in self.hand:
+            if k in COUNTERS and self.can_pay(self.data[k].get("mana_cost", ""), card=k):
+                if not self.can_pay("{2}" + self.data[k].get("mana_cost", ""), card=k):
+                    return False
+        # Prefer an immediately useful non-Wizard play over a slow search.
+        for k in self.hand:
+            if k == "Step Through" or k in COUNTERS or self.is_land_option(k):
+                continue
+            typ = set(spell_type(self.data[k]).split())
+            if "Creature" not in typ and typ & {"Instant", "Sorcery"}:
+                plan = self.plan_spell(k)
+                if plan and plan.score >= 7 and self.can_pay(self.data[k].get("mana_cost", ""), card=k):
+                    return False
         if not self.pay_cost("{2}"):
             return False
         self.hand.remove("Step Through")

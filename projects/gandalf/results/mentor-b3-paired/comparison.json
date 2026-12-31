@@ -1,0 +1,34 @@
+{
+  "baseline": {
+    "outcomes": {
+      "loss": 234,
+      "win": 63,
+      "limit": 3
+    },
+    "decided": 297,
+    "wr": 21.21212121212121
+  },
+  "strategic": {
+    "outcomes": {
+      "loss": 220,
+      "win": 77,
+      "limit": 3
+    },
+    "decided": 297,
+    "wr": 25.925925925925927
+  },
+  "pairs": {
+    "limit/limit": 3,
+    "loss/loss": 217,
+    "loss/win": 17,
+    "win/loss": 3,
+    "win/win": 60
+  },
+  "paired_decided": 297,
+  "paired_delta_pp": 4.713804713804714,
+  "paired_bootstrap_95_pp": [
+    2.0202020202020203,
+    7.744107744107744
+  ],
+  "note": "Only pairs decided in both arms enter the paired difference. Shared RNG paths can diverge after different actions."
+}
