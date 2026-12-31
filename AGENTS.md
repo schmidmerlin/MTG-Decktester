@@ -24,3 +24,7 @@ current assignment and its scope.
 - After implementing a card and passing its relevant game-path tests,
   register and approve it autonomously within the assigned scope.
   Confirm the pool preflight before authorised simulations.
+
+- Before any statistical swap run, follow the aggregate budget and shortlist
+  gate in [Swap Tests](docs/SWAP_TESTS.md). Do not launch exhaustive or
+  long-running searches by default. Record planned and actual total games.
