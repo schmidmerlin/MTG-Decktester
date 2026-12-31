@@ -64,7 +64,14 @@ def summarize(result):
     events = result.pop('events')
     seat = result['seat']
     drawn, played, early, tutored = set(), set(), set(), set()
-    top = set()
+    # Direct tutors may receive the card before logging the search event.
+    # Index actual searches first so new tutor names work without a whitelist.
+    top_tutors = {'Enlightened Tutor', 'Vampiric Tutor', 'Mystical Tutor',
+                  'Worldly Tutor', 'Imperial Seal'}
+    searches = {(e.get('source'), e.get('card')) for e in events
+                if e.get('event') == 'search' and isinstance(e.get('card'), str)}
+    top = {}
+    tutor_access = []
     for e in events:
         kind = e['event']
         card = e.get('card')
@@ -72,27 +79,28 @@ def summarize(result):
             continue
         name = card.rsplit('#', 1)[0]
         source = e.get('source')
-        if kind == 'search' and source in ('Enlightened Tutor', 'Vampiric Tutor'):
-            top.add(card)
+        if kind == 'search' and source in top_tutors:
+            top[card] = source
         if kind == 'access':
-            if source in DIRECT_TUTORS or card in top:
+            direct = source in DIRECT_TUTORS or (source, card) in searches
+            if card in top or direct:
+                tutor = top.pop(card, source)
                 tutored.add(name)
-                top.discard(card)
-            elif source not in ('bounce', 'Zurgo Stormrender') or name != 'Zurgo Stormrender':
-                if source != 'bounce':
-                    drawn.add(name)
-                    rnd = e.get('round', 999)
-                    # The table rotates seats by the starting position. On round
-                    # four, draws after the pilot's turn are outside the window.
-                    before_end = rnd < 4 or (rnd == 4 and
-                        (e.get('active', 0) + seat) % 4 <= seat)
-                    if source == 'opening' or before_end:
-                        early.add(name)
+                tutor_access.append(dict(card=name, source=tutor,
+                                         mode='topdeck' if tutor in top_tutors else 'direct'))
+            elif source != 'bounce' and not (source == 'Zurgo Stormrender' and name == 'Zurgo Stormrender'):
+                drawn.add(name)
+                rnd = e.get('round', 999)
+                # Same own-turn cutoff used by the standard Zurgo T4 metric.
+                before_end = rnd < 4 or (rnd == 4 and
+                    (e.get('active', 0) + seat) % 4 <= seat)
+                if source == 'opening' or before_end:
+                    early.add(name)
         if kind in ('cast', 'land'):
             played.add(name)
     return dict(outcome=result['outcome'], reason=result.get('reason'), round=result.get('round'),
                 drawn=sorted(drawn), played=sorted(played), t4=sorted(early),
-                tutored=sorted(tutored))
+                tutored=sorted(tutored), tutor_access=tutor_access)
 
 
 def alarm_handler(signum, frame):
