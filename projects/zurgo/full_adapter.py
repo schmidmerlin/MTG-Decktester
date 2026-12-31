@@ -1,4 +1,5 @@
 """Full-list Zurgo development path on the existing Python Lab engine."""
+from .zurgo_defense import ZurgoDefenseRules
 from .review_adapter import ReviewedPilot, b3, b4, records, submitted, run_table
 from .integration_resources import ResourceRules
 from .integration_lands import LandAbilities
@@ -10,7 +11,7 @@ from .integration_spells import SpellRules, SPELLS, RESPONSES
 from .review_mana import BASE, FETCH, TYPES
 
 
-class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRules, CombatRules, EventRules, ReviewedPilot):
+class FullPilot(ZurgoDefenseRules, ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRules, CombatRules, EventRules, ReviewedPilot):
     def prepare_full(self, data, names):
         self.init_events()
         self.init_cards()
@@ -109,6 +110,7 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
         if 'protection_humans' in a.traits and 'Human' in getattr(b, 'subtypes', ()):
             return False
         return super().can_block(a, b)
+
 
     def attack_willingness(self, i, x):
         if i != 0:
