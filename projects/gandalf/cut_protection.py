@@ -5,6 +5,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 POLICY = HERE / "cut_protection.json"
+EXPLICIT_CUTS = {"Urza's Ruinous Blast", "Fellwar Stone", "Mana Sculpt"}
 
 
 def build_policy():
@@ -23,10 +24,12 @@ def build_policy():
     a,b=ranks(b3),ranks(b4)
     interaction=set(json.loads((HERE/"fixed_swap_reference.json").read_text())
                     ["proposed_protected_interaction"]) & set(b3)
-    # The user explicitly nominated this card for cutting.
-    interaction.discard("Urza's Ruinous Blast")
+    # Explicit cut nominations override all protection reasons.
+    interaction -= EXPLICIT_CUTS
     cards={}
     for n in sorted(names):
+        if n in EXPLICIT_CUTS:
+            continue
         reasons=[]
         if b[n]<a[n]:reasons.append("B4 Drawn rank improved")
         if b[n]<=30:reasons.append("B4 nonland Drawn top 30")
@@ -34,8 +37,8 @@ def build_policy():
         if reasons:cards[n]=dict(b3_rank=a[n],b4_rank=b[n],reasons=reasons)
     return dict(scope="Gandalf fixed four-swap reference; future cut selection",
         sources=["fixed-four-b3-n1000","fixed-four-b4-n600"],
-        rule="Exclude lands and modal lands; competition ranks, ties included. Protect improved B4 ranks, B4 top 30, and existing protected interaction except Urza's Ruinous Blast, explicitly nominated for cutting.",
-        ranked_nonlands=len(names),protected=cards)
+        rule="Exclude lands and modal lands; competition ranks, ties included. Protect improved B4 ranks, B4 top 30, and existing protected interaction except explicit cut nominations.",
+        explicit_cuts=sorted(EXPLICIT_CUTS),ranked_nonlands=len(names),protected=cards)
 
 
 def eligible_cuts(main):
