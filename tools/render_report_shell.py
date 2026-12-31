@@ -115,6 +115,12 @@ def render_run(run, bracket, title=None, description=None):
     outcomes = {k: v for k, v in summary.get("outcomes", {}).items() if k.startswith(bracket)}
     panel = attach("<body></body>", data).removeprefix("<body>").removesuffix("</body>")
     page = TEMPLATE.read_text(encoding="utf8")
+    if summary.get("metric_schema") == "tutor-draw-separate-board-played-v2":
+        page = page.replace(
+            "Metric definitions follow the recorded cohort. Tutor Draw is reported separately. Played is conditional on use. Rank sum",
+            "Drawn and T4 include natural draws and fetched lands. Other tutor "
+            "access is reported under Tutor Draw. Played includes direct-to-board "
+            "tutors, casts and land plays. Rank sum")
     page = page.replace("<title>MTG Decktester report template</title>",
                         "<title>" + esc(title or summary.get("report_title", f"Deck report · {bracket}")) + "</title>")
     slots = {
