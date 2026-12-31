@@ -1,7 +1,7 @@
 """Land-test access metrics including successful fetches.
 
-Only land tests use this convention. The ordinary deck metrics retain their
-natural-draw and actual-play definitions.
+The Zurgo summarizer also counts tutor and fetch access in Drawn.
+This helper keeps land-fetch augmentation idempotent.
 """
 
 def include_fetches(summary, events, seat):
@@ -31,7 +31,7 @@ def include_fetches(summary, events, seat):
         if rnd < 4 or (rnd == 4 and (event.get('active', 0) + seat) % 4 <= seat):
             fetched_early.add(name)
     result.update(
-        drawn_natural=sorted(drawn),
+        drawn_natural=sorted(summary.get('drawn_natural', drawn)),
         played_direct_or_fetched=sorted(played | fetched | sources),
         fetch_sources=sorted(sources),
         fetched=sorted(fetched),
