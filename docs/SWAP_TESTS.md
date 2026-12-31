@@ -322,9 +322,9 @@ when existing evidence already answers the decision.
    completed and failed games, candidate selection, pair matrix, uncertainty
    and remaining budget. Record a decision before any further run.
 
-## Land tests: include fetch access
+## Fetch access in land tests
 
-For land tests, Drawn, Played and T4 include the fetched target when it
+Drawn, Played and T4 include the fetched land target when it
 actually enters the battlefield through a fetch. This is an effective
 land-access convention. The fetch land itself keeps its own observations.
 Count each land at most once per game per metric, even if it was also
