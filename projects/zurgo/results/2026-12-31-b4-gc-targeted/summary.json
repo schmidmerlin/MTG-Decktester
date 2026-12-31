@@ -1,0 +1,13 @@
+{
+  "report_title": "Zurgo B4 · Gezielte GC-Wechsel",
+  "description": "15 einzelne Wechsel mit gepaarter Referenz, alle Kartenmetriken aus gültigen Spielen.",
+  "completed": 4788,
+  "wins": 1306,
+  "outcomes": {
+    "loss": 3482,
+    "win": 1306,
+    "limit": 12
+  },
+  "technical_limits": 12,
+  "errors": 0
+}

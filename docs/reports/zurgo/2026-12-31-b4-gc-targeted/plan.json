@@ -1,0 +1,199 @@
+{
+  "bracket": "B4",
+  "seed": 7200000000,
+  "n": 300,
+  "max_games": 4800,
+  "reference_hash": "d1bcdb4fe833bce6959e8e029d1b6f657eff952619f76dff11d5cbfaf2e7e2ed",
+  "sources": {
+    "baseline_v06/Lab/b3.py": "85acafd29903c308080ddbd77f4bf0017fa7fa209bd768d6ad101794deed089d",
+    "baseline_v06/Lab/b4.py": "03e9a8b915afdfc194353f6f377df95e90d79f8399d748227245311cdd418fbe",
+    "baseline_v06/Lab/core.py": "a869b944b7588a70fe8255d75983f3d13519e6bc5c8501c408efb465a3505387",
+    "baseline_v06/Lab/pilot.py": "0c9cb00b39f0d81cae1c18919077c51d0bfeb8bbd8e27e735542677e1188676b",
+    "baseline_v06/Lab/profile_answers.py": "4dadac05d778b571958422bed176a068aa3e54e8850975715982a7b5fc75e5d3",
+    "projects/zurgo/analysis_logging.py": "ab653e59b2c3142ce331c154e7f3c77378d1930c316ba1ecb2e847ce5488f4a9",
+    "projects/zurgo/analysis_logging_tests.py": "5596639cba3533b2f36db18c373a717d9e17f28a37c57b853c38dca86d3f83f4",
+    "projects/zurgo/analyze_behavior.py": "b897d78bf7bf63441ef4192f002cd122968be3d1f130c769fded464940347db0",
+    "projects/zurgo/audit_mardu_link.py": "09abd6c440ba8090b94885b3f06de4fc535b8fcb98aec4f9c1a418ae9b98a46b",
+    "projects/zurgo/audit_review.py": "c14df9507d3536e0f3fc4302a7b2e2e2e56aaf6db43cbb8207c6c1deff9e6df5",
+    "projects/zurgo/behaviour_windows.py": "37f788529890ef5e92d71b961714ea82e4da8af6ad38e288af1be73226cd2c00",
+    "projects/zurgo/build_full_register.py": "efa434f13bb2d3d69dce3eef2d6fbd0a0c9faa3e7045f5ca5ba981ffda43f1c5",
+    "projects/zurgo/build_plausibility_review.py": "7b364f2ba0e31d36bcea3b15048c261326d6140c218c575d916b0984e1551620",
+    "projects/zurgo/build_retest_reports.py": "71153767c1e7e85c25434be49bce60ca3c35ac2a91c62eb27370d6f21acda329",
+    "projects/zurgo/build_standard_reports.py": "8f44fa4535221500b36a90d8bc3377a3e7dafb499c8962aa32dbfe99dcf31b8a",
+    "projects/zurgo/cards.json": "289b5d9eb02c3b705c5991e0afa85c89191bc86334f66e0c2ea19c32fa2f2995",
+    "projects/zurgo/decision_regression_tests.py": "b033fc198febb4b89b64b2c449464443eb63b36759aa9f0c134757179f015d62",
+    "projects/zurgo/deck.txt": "983ef021933ffcafb6e46e3712eefe453de6b526c994a6545239a4f3b147b3cf",
+    "projects/zurgo/focused_window_cases.py": "1dac3ba5bc1ced9a75453d3ca1c0165452065de8945e08f428cc6191c504349e",
+    "projects/zurgo/full_adapter.py": "75dfa08c963b1a43ee39f5ae862a5c4c4dfd42a6ae365f2e55cb79e23a4b29fe",
+    "projects/zurgo/full_diagnostics.py": "11d6f0d26e5c14ceb8bf8d6272d1e83b3c56dc1bbd0b46de3a31c4956460ca19",
+    "projects/zurgo/full_preflight.py": "8ddbff1ae10dbe6e342db51fdf6ccfddd82ac2dca609aa137ceada877cf931c2",
+    "projects/zurgo/full_tests.py": "d55510804e030c7a50c9bda7dcf6d3e9fe7104939161d7d8f50379ffbb770073",
+    "projects/zurgo/gc_explore_rules.py": "43ed58a4e484862a2be7fe9cfe72707842e091b82ecb70a2931dd0ce3ce79efd",
+    "projects/zurgo/gc_explore_tests.py": "9fb0ea6bc51279289f6d28adfa564b5f0079bc3aac54e2cbb75804b5da90e73c",
+    "projects/zurgo/integration_abilities.py": "15c25e3491f8324c4932eb95f8d9acf1d99f16222ca075318f8a011ed9daafe0",
+    "projects/zurgo/integration_cards.py": "b10b0271512daa1be32f2a2058dce011816cd1ab8fa0f3b52520bf21c0f49bbd",
+    "projects/zurgo/integration_combat.py": "804542fa11ccc58af44d60e1755bb5a2f100578384549474ebb6d0baf1c159e9",
+    "projects/zurgo/integration_lands.py": "aa2e7d2cf60e56872d784ffe4f80660a6928ec1a5afeae3ad7a29f500e0e836f",
+    "projects/zurgo/integration_resources.py": "6606e3b5b3fadf80baf1116eaa86869a8435a16c1d5a12943cd9933754d24c30",
+    "projects/zurgo/integration_rules.py": "bc748dc34fceb97baa2ec41a5aff4d056ae9ade0c1d0f59ba3b0a051aeffb6ce",
+    "projects/zurgo/integration_spells.py": "d0b0e63f3dbf302bcbbbdbdc03c0cc56465776ee565d24d96aeed082bd60b81b",
+    "projects/zurgo/integration_tests.py": "4cdccf5eb4a7d0588bb2d5bbac1ee3589553e38ff8ff562b37d62527dd370941",
+    "projects/zurgo/land_metrics.py": "c00e141aae552d21ec1297cdd5fcedc2c70f360f4be37c4ecebd025eea6ffaee",
+    "projects/zurgo/land_metrics_tests.py": "4034e6021386876a3f775b82f5a51772f7faa083a12f8861c8e50fe7feb532a0",
+    "projects/zurgo/mana_matrix_rules.py": "697c01d4984a92b18133c99b791db588912a9e0fb59848387112fba060737173",
+    "projects/zurgo/mana_matrix_tests.py": "99931e7e4e52326a93da3d8864f5e20c810fc9ab2b238e843c6e52e4eaec0f26",
+    "projects/zurgo/mardu_commander_tests.py": "86f3c13394d1cf8e528243d81ce0c841d2c7b934070854be68cad7726b8c30f3",
+    "projects/zurgo/n300_report.py": "1b84afba86641c869de78f0eea5e32d8aa84618acba833bee8ad45c62fdc2803",
+    "projects/zurgo/opponent_objects.py": "7c1b46cc80397e8037f70a2ffd85e7c05cfd1f5165b4c855aa741146dc356bc6",
+    "projects/zurgo/opponent_path_tests.py": "d1b21b00784c58acfe1bf1845886ec95416297723022a48e293c944c9ba1030e",
+    "projects/zurgo/opponent_representation.py": "f16e92c11d5a3fa47f1766e95cb6e19875ad7b4a278bf434addd92acfff4b7dd",
+    "projects/zurgo/opponent_representation_tests.py": "19e3d4f190fe3359ba83247697df43e67e0e73fbcf96b73d0172c64ff4a9709e",
+    "projects/zurgo/pilot_review_tests.py": "c4d7ae5241d021a68c58aa826ca8e6203293f2fec5280d118bcb9eb151abdf53",
+    "projects/zurgo/pilot_validation.json": "b82361ba988a0ea7d29e2ac958da6d355524f01a010cad9664b99a18343f0810",
+    "projects/zurgo/plausibility_edge_tests.py": "ecce9a5636495e87628d087b6d75c3e450850b1232a57ffa71d5405a7e161295",
+    "projects/zurgo/plausibility_review_tests.py": "c8b462c3a5d6fcd413fbbbccd57084f68330e4144c552d177613f8c653df2303",
+    "projects/zurgo/playable_adapter.py": "7e6dc587ce852af3229a543414a3075b9f2b22f818ce680f5dfb3436aadd96f1",
+    "projects/zurgo/presence_tests.py": "595f8d7de1dfdf89db7e336ef997633ce80780bb6af770d2e01bb45303c28d00",
+    "projects/zurgo/reference_adapter.py": "23a6efc59dded49ad96b837efd21c7a673b4e88f12034d594473212c619e5d07",
+    "projects/zurgo/report_b3_presence.py": "f75cd86fb8337a1dc082bc86fa082cfba95a3da79890e55f4afb17a5eb8521e7",
+    "projects/zurgo/report_b4_blast_screen.py": "147e8d8e8237d09e68c88bc182c7f08ba5cdb8d4d1cdb21f474b0e5750b794f4",
+    "projects/zurgo/resolution.py": "012d7b40102ce6175c88b767327c5b8f873edb6000f046813c8fc293e20dd1bc",
+    "projects/zurgo/resolution_tests.py": "daf7543e67d5343a793e51015f342b7aef987d2fba5cc119927a87f4ad89e7fb",
+    "projects/zurgo/retest_tests.py": "5acb3c8f96a0c80f07fbee117301ed8c865d0a6f270966a9560681c5026bbca1",
+    "projects/zurgo/review_adapter.py": "146a180df035fd64ea003be75c049820986ec0bed153a4518384b09080beeff2",
+    "projects/zurgo/review_mana.py": "90b67dd97eacd54874483b3b1ddf6b11c2723c0d09d5f05f9993cd7515a9b506",
+    "projects/zurgo/review_rules.py": "be45ca6721ea394157b40cf426291906e5bdf44b7ce55d7bcc7fd1990b67dfb9",
+    "projects/zurgo/review_tests.py": "ec9f3913768098e0e9262f4196f189c9e9faf10ac97bf8fdaf81b2600ad9dc8b",
+    "projects/zurgo/run_analysis_logging.py": "fbc6697d8dca0cb28a960c80c4bab74a0d702c37e25edd8a4d36c70ba12f8903",
+    "projects/zurgo/run_b3_presence.py": "18a169ee122eb7809e61860a54683a41acc5ac35e6f567a7df6773ad085aa39a",
+    "projects/zurgo/run_b4_blast_screen.py": "71ff937a4c877010232fcff369e5f264668b949b250f1b87ddaae3cc76b185d7",
+    "projects/zurgo/run_b4_card_screen.py": "99aabfe88fe9ad67ac9915e5792385db809ee4dddd725dd5bc08a123fd1fa6c8",
+    "projects/zurgo/run_b4_card_screen_extension.py": "3e94b9b419b4534ce64b50d6faeaf8891d89cc7833ed348f203917e07542a31b",
+    "projects/zurgo/run_b4_card_screen_prepared.py": "fcebbcb9f0a4c524da778751be334eb101ab1b72777d8d169d11e4f411dddc91",
+    "projects/zurgo/run_b4_combinations.py": "59124d47c118a3986576b5435fae62a42077c9deef0a8aef6dba4b87b0e87fcf",
+    "projects/zurgo/run_b4_combined_n1000.py": "383b339a07e8b52269642ad6c982c777e0d547f2da209cb8f9281287a17baafe",
+    "projects/zurgo/run_b4_expanded_grid.py": "f55bb4d5ffac8badf27ca68157d225d4edcb040998e3eb7ba15354aed48d9338",
+    "projects/zurgo/run_b4_individual_grid.py": "b188bee82efa9ebafd595c2d84134c3c0b5af75aeeb9e36e0131c352d86c6234",
+    "projects/zurgo/run_b4_n700_matrix.py": "a470ca51df4c0d5fecafe6d74252101d5cd36be3f2c92920fe67bd22632d41c4",
+    "projects/zurgo/run_b4_selected_sequential.py": "0c6fa7f7cbb83de84afe72b5fedb32f172ff27b5179689249e3a577aef3506ff",
+    "projects/zurgo/run_blast_behavior.py": "40c9565476c29fda8628592dc8ebe8da4d097883550aa231ed99cd29b0cb9d31",
+    "projects/zurgo/run_card_behaviour_study.py": "f3f2fca352ffb29cefc8836c65b55b731c575b4d8d27cf3bd7e412dba5b9b5bc",
+    "projects/zurgo/run_fetch_extension.py": "9a0080b020a0bd0d822da0de7c803a0ad37bf0ec1a0bb9e14bb155677ecef62c",
+    "projects/zurgo/run_gc_explore.py": "44b3d552721f47fbea2758bed76e66dd1b3184ad98a87c4cd2aad3c54e8f1d4d",
+    "projects/zurgo/run_gc_targeted.py": "c37d4de32b763fcc101bf64f664f5af9736d7aaccfd7bda11767c939ffe185ee",
+    "projects/zurgo/run_land_shortlist.py": "bb04c8f9f8dae28832b86e8155c74d4c44441d710dc17afd36edcc6e5f2cb183",
+    "projects/zurgo/run_mana_matrix.py": "bdacedd23670bd56b3e01b805d9278449f0d09d17be6c029f795aeed792f63d3",
+    "projects/zurgo/run_n300.py": "46ffab10e57084e8a468f21b417f57e7727fe15914450363ab0eace111ef7e29",
+    "projects/zurgo/run_n300_retest.py": "3206f4d443e05fdd69d369300d1507ddc3350be22f4248e32f0a644046308f80",
+    "projects/zurgo/run_sideboard.py": "76f42933c41177c276a48d275a67b049508472c9e8ed8b5d0c266056d06ae2ab",
+    "projects/zurgo/run_two_fetch_extension.py": "3fd5eaf38b646dfa8440158a1f266c951d418f7be53129478b3948b8f25a18a1",
+    "projects/zurgo/run_window_audit.py": "d497c31cca58ed7f5b1d0ff5505e5ddccc1b3398b597510007477bc301cc2545",
+    "projects/zurgo/sideboard_cards.json": "679d0d6a75b8ec86816c6adb1ddb3ba7040505507176203d4e041bc5bf34a544",
+    "projects/zurgo/sideboard_diagnostic_report.py": "47b2b49a6d2759a1a73afa21ce4193154b76c2503bb3fb9e29e07c5230b6e29d",
+    "projects/zurgo/sideboard_path_tests.py": "fe5994c5bcc9ab881c821ae7f9db49991cc581895b2d6137c6b47b6ed038cee1",
+    "projects/zurgo/sideboard_preflight.py": "a18de6a99647c4a8a57d5fe2bbd5a4ffacec9565528d0c43d7cd3b43a0b50a42",
+    "projects/zurgo/sideboard_rules.py": "f4ff35c67489644f899f2f30faa8ec1bec3700b1f24873189a7076e879721a2d",
+    "projects/zurgo/sideboard_swaps.py": "156b2d98ed15cca2e647ab412255f7e8045b70c4c31c4b34bbe56f0a29491f4e",
+    "projects/zurgo/sideboard_tests.py": "f7ef43430f0c2dc7799f24256f0544f882c1e208687f0fe3f3523da6e9afc8e3",
+    "projects/zurgo/validate_deck.py": "f5a6fa2481daff53a258c2d729a1692504b246443c45b09556173a2f1b134414"
+  },
+  "selection": "Four weak nonland slots selected using previous GC and combined B4 metrics; Teferi protection is the incumbent GC. All 3 x 5 individual swaps.",
+  "arms": [
+    {
+      "id": "reference",
+      "incoming": "",
+      "outgoing": "",
+      "deck_hash": "d1bcdb4fe833bce6959e8e029d1b6f657eff952619f76dff11d5cbfaf2e7e2ed"
+    },
+    {
+      "id": "pair-01",
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Dire Tactics",
+      "deck_hash": "eae54b0f23af2686e84dd3d1a7b24c60d64f8b1df771ffedc27e7370796cfd2c"
+    },
+    {
+      "id": "pair-02",
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Untimely Malfunction",
+      "deck_hash": "a9689b990a2d09a2712a3203029df25b0f7552b6cd3bd20d7feedc999ebffe99"
+    },
+    {
+      "id": "pair-03",
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Karlach, Fury of Avernus",
+      "deck_hash": "f557043ab621b415d898c8f67404fb38a535e965a8cfcc71c9391a35e08c4117"
+    },
+    {
+      "id": "pair-04",
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Firebender Ascension",
+      "deck_hash": "a4778bbbcbef408c33a3ab848690bb1ac57ea6825d9d36df9cf0abbc70dae391"
+    },
+    {
+      "id": "pair-05",
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Teferi's Protection",
+      "deck_hash": "d416d4a73b228d0792579eafb0409fcfc75b6943362324b724815c87843e47be"
+    },
+    {
+      "id": "pair-06",
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Dire Tactics",
+      "deck_hash": "12d7bc54c85fe7a45c5efd2aaa06a6b311d0f9cf6f970ee2ffe94339ea4c8064"
+    },
+    {
+      "id": "pair-07",
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Untimely Malfunction",
+      "deck_hash": "bb043a748fd0c7f2cb3010fbd66e6a4c1e82a5dd27acb7fbe380bf43f68c02a2"
+    },
+    {
+      "id": "pair-08",
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Karlach, Fury of Avernus",
+      "deck_hash": "0cfc822b5d065887e265a1dc5cce9c2b83d9364b94153307efba5aa80d90f91f"
+    },
+    {
+      "id": "pair-09",
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Firebender Ascension",
+      "deck_hash": "a9e9ab8bed15993c86cd447fd2ed9673a891e3ee61cfddb5572b60a0a70ab374"
+    },
+    {
+      "id": "pair-10",
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Teferi's Protection",
+      "deck_hash": "302b245f19b774ec46f05ca3603ad73c50a3e01f5d6810e927f47912cd319b6e"
+    },
+    {
+      "id": "pair-11",
+      "incoming": "Jeska's Will",
+      "outgoing": "Dire Tactics",
+      "deck_hash": "e17ee23f6934337cdd1c3ea37dfbf0f63f2a1deff883a868f926a7736233e091"
+    },
+    {
+      "id": "pair-12",
+      "incoming": "Jeska's Will",
+      "outgoing": "Untimely Malfunction",
+      "deck_hash": "d3bbb933d4ecdf57c51f246bf8a4c24a507c268384b6903d62ba73e5691d3d32"
+    },
+    {
+      "id": "pair-13",
+      "incoming": "Jeska's Will",
+      "outgoing": "Karlach, Fury of Avernus",
+      "deck_hash": "043e46a22b4f1fe38bbc4eab522af309e0e280d4c8b3a5d799c454269128185a"
+    },
+    {
+      "id": "pair-14",
+      "incoming": "Jeska's Will",
+      "outgoing": "Firebender Ascension",
+      "deck_hash": "a37c7f12e48b65ee32acf9418c9d48959f0086f82781bdace7bdc3d837990e70"
+    },
+    {
+      "id": "pair-15",
+      "incoming": "Jeska's Will",
+      "outgoing": "Teferi's Protection",
+      "deck_hash": "5405d1f43129fc1b1ea4bc4f8b5f98747b7d9991c94447840c568bce51b6fea1"
+    }
+  ]
+}
