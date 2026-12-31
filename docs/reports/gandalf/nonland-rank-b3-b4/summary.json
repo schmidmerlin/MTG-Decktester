@@ -1,0 +1,24 @@
+{
+  "report_title": "Gandalf \u00b7 B3 + B4 nonland ranking",
+  "technical_limits": {
+    "B3": 53,
+    "B4": 94
+  },
+  "unmeasured_metrics": [
+    "tutored"
+  ],
+  "outcomes": {
+    "B3": "12,347 valid; 53 limits",
+    "B4": "17,506 valid; 94 limits"
+  },
+  "cards": 86,
+  "ranked": 85,
+  "eligible_out": 24,
+  "method": "Competition ranks by Drawn WR within shared nonlands, N>=20, excluding commander; sum B3+B4 ranks, lower is better.",
+  "sources": [
+    "alpha-random-b3-300",
+    "alpha-random-b4-300",
+    "alpha/cut_protection.json"
+  ],
+  "limitations": "Exploratory 2+1 swaps. Pair ranks are hypothetical rank gaps, not tested pair effects."
+}

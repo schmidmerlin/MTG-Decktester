@@ -1,0 +1,9 @@
+{
+  "source_paths": [
+    "docs/reports/gandalf/alpha-random-b3-300/cards.csv",
+    "docs/reports/gandalf/alpha-random-b4-300/cards.csv",
+    "projects/gandalf/alpha/cut_protection.json"
+  ],
+  "minimum_n": 20,
+  "ranking": "Competition ranks by Drawn WR within shared nonlands, N>=20, excluding commander; sum B3+B4 ranks, lower is better."
+}

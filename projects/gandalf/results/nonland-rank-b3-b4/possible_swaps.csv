@@ -1,0 +1,601 @@
+incoming,out,in_rank_sum,out_rank_sum,rank_gain,pair_rank
+Inspired Ultimatum,Izzet Signet,7,148,141,1
+Inspired Ultimatum,"Ral, Monsoon Mage",7,146,139,2
+Intuition,Izzet Signet,14,148,134,3
+Intuition,"Ral, Monsoon Mage",14,146,132,4
+Mnemonic Deluge,Izzet Signet,16,148,132,4
+Mnemonic Deluge,"Ral, Monsoon Mage",16,146,130,6
+Inspired Ultimatum,Flashback,7,130,123,7
+Intuition,Flashback,14,130,116,8
+Inspired Ultimatum,Fellwar Stone,7,122,115,9
+Mnemonic Deluge,Flashback,16,130,114,10
+Inspired Ultimatum,Relic of Legends,7,117,110,11
+Inspired Ultimatum,"Samut, Tyrant of Naktamun",7,115,108,12
+Intuition,Fellwar Stone,14,122,108,12
+Mnemonic Deluge,Fellwar Stone,16,122,106,14
+Approach of the Second Sun,Izzet Signet,44,148,104,15
+Intuition,Relic of Legends,14,117,103,16
+Unexpected Windfall,Izzet Signet,45,148,103,16
+World at War,Izzet Signet,45,148,103,16
+Approach of the Second Sun,"Ral, Monsoon Mage",44,146,102,19
+Intuition,"Samut, Tyrant of Naktamun",14,115,101,20
+Mnemonic Deluge,Relic of Legends,16,117,101,20
+Unexpected Windfall,"Ral, Monsoon Mage",45,146,101,20
+World at War,"Ral, Monsoon Mage",45,146,101,20
+Mnemonic Deluge,"Samut, Tyrant of Naktamun",16,115,99,24
+Inspired Ultimatum,Mana Sculpt,7,103,96,25
+Inspired Ultimatum,"Kitsa, Otterball Elite",7,101,94,26
+Expressive Iteration,Izzet Signet,59,148,89,27
+Intuition,Mana Sculpt,14,103,89,27
+Dragonstorm,Izzet Signet,60,148,88,29
+Expressive Iteration,"Ral, Monsoon Mage",59,146,87,30
+Intuition,"Kitsa, Otterball Elite",14,101,87,30
+Mnemonic Deluge,Mana Sculpt,16,103,87,30
+Sakashima the Impostor,Izzet Signet,61,148,87,30
+Approach of the Second Sun,Flashback,44,130,86,34
+Dragonstorm,"Ral, Monsoon Mage",60,146,86,34
+Mnemonic Deluge,"Kitsa, Otterball Elite",16,101,85,36
+Sakashima the Impostor,"Ral, Monsoon Mage",61,146,85,36
+Unexpected Windfall,Flashback,45,130,85,36
+World at War,Flashback,45,130,85,36
+Inspired Ultimatum,Alisaie Leveilleur,7,91,84,40
+Inspired Ultimatum,Big Score,7,90,83,41
+Inspired Ultimatum,Harmonized Crescendo,7,89,82,42
+Inspired Ultimatum,Third Path Iconoclast,7,89,82,42
+Cyclonic Rift,Izzet Signet,69,148,79,44
+Approach of the Second Sun,Fellwar Stone,44,122,78,45
+Cyclonic Rift,"Ral, Monsoon Mage",69,146,77,46
+Intuition,Alisaie Leveilleur,14,91,77,46
+Unexpected Windfall,Fellwar Stone,45,122,77,46
+World at War,Fellwar Stone,45,122,77,46
+Intuition,Big Score,14,90,76,50
+Intuition,Harmonized Crescendo,14,89,75,51
+Intuition,Third Path Iconoclast,14,89,75,51
+Mnemonic Deluge,Alisaie Leveilleur,16,91,75,51
+Mnemonic Deluge,Big Score,16,90,74,54
+Approach of the Second Sun,Relic of Legends,44,117,73,55
+Inspired Ultimatum,Archmage of Runes,7,80,73,55
+Mnemonic Deluge,Harmonized Crescendo,16,89,73,55
+Mnemonic Deluge,Third Path Iconoclast,16,89,73,55
+Inspired Ultimatum,Urza's Ruinous Blast,7,79,72,59
+Unexpected Windfall,Relic of Legends,45,117,72,59
+World at War,Relic of Legends,45,117,72,59
+Approach of the Second Sun,"Samut, Tyrant of Naktamun",44,115,71,62
+Expressive Iteration,Flashback,59,130,71,62
+Inspired Ultimatum,Flow State,7,78,71,62
+Dragonstorm,Flashback,60,130,70,65
+Unexpected Windfall,"Samut, Tyrant of Naktamun",45,115,70,65
+World at War,"Samut, Tyrant of Naktamun",45,115,70,65
+Sakashima the Impostor,Flashback,61,130,69,68
+Inspired Ultimatum,Spark Double,7,73,66,69
+Intuition,Archmage of Runes,14,80,66,69
+Intuition,Urza's Ruinous Blast,14,79,65,71
+Intuition,Flow State,14,78,64,72
+Mnemonic Deluge,Archmage of Runes,16,80,64,72
+Expressive Iteration,Fellwar Stone,59,122,63,74
+Mana Drain,Izzet Signet,85,148,63,74
+Mnemonic Deluge,Urza's Ruinous Blast,16,79,63,74
+Dragonstorm,Fellwar Stone,60,122,62,77
+Mnemonic Deluge,Flow State,16,78,62,77
+Cyclonic Rift,Flashback,69,130,61,79
+Mana Drain,"Ral, Monsoon Mage",85,146,61,79
+Sakashima the Impostor,Fellwar Stone,61,122,61,79
+Approach of the Second Sun,Mana Sculpt,44,103,59,82
+Intuition,Spark Double,14,73,59,82
+Winds of Abandon,Izzet Signet,89,148,59,82
+"Ashling, Rekindled",Izzet Signet,90,148,58,85
+Expressive Iteration,Relic of Legends,59,117,58,85
+Unexpected Windfall,Mana Sculpt,45,103,58,85
+World at War,Mana Sculpt,45,103,58,85
+Approach of the Second Sun,"Kitsa, Otterball Elite",44,101,57,89
+Dragonstorm,Relic of Legends,60,117,57,89
+Inspired Ultimatum,"Gale, Waterdeep Prodigy",7,64,57,89
+Inspired Ultimatum,"Veyran, Voice of Duality",7,64,57,89
+Mnemonic Deluge,Spark Double,16,73,57,89
+Winds of Abandon,"Ral, Monsoon Mage",89,146,57,89
+"Ashling, Rekindled","Ral, Monsoon Mage",90,146,56,95
+Expressive Iteration,"Samut, Tyrant of Naktamun",59,115,56,95
+Sakashima the Impostor,Relic of Legends,61,117,56,95
+Unexpected Windfall,"Kitsa, Otterball Elite",45,101,56,95
+World at War,"Kitsa, Otterball Elite",45,101,56,95
+Dragonstorm,"Samut, Tyrant of Naktamun",60,115,55,100
+Sakashima the Impostor,"Samut, Tyrant of Naktamun",61,115,54,101
+Cyclonic Rift,Fellwar Stone,69,122,53,102
+Intuition,"Gale, Waterdeep Prodigy",14,64,50,103
+Intuition,"Veyran, Voice of Duality",14,64,50,103
+Cyclonic Rift,Relic of Legends,69,117,48,105
+Mnemonic Deluge,"Gale, Waterdeep Prodigy",16,64,48,105
+Mnemonic Deluge,"Veyran, Voice of Duality",16,64,48,105
+Approach of the Second Sun,Alisaie Leveilleur,44,91,47,108
+Approach of the Second Sun,Big Score,44,90,46,109
+Cyclonic Rift,"Samut, Tyrant of Naktamun",69,115,46,109
+Unexpected Windfall,Alisaie Leveilleur,45,91,46,109
+World at War,Alisaie Leveilleur,45,91,46,109
+Approach of the Second Sun,Harmonized Crescendo,44,89,45,113
+Approach of the Second Sun,Third Path Iconoclast,44,89,45,113
+Mana Drain,Flashback,85,130,45,113
+Unexpected Windfall,Big Score,45,90,45,113
+World at War,Big Score,45,90,45,113
+Expressive Iteration,Mana Sculpt,59,103,44,118
+Unexpected Windfall,Harmonized Crescendo,45,89,44,118
+Unexpected Windfall,Third Path Iconoclast,45,89,44,118
+World at War,Harmonized Crescendo,45,89,44,118
+World at War,Third Path Iconoclast,45,89,44,118
+Dragonstorm,Mana Sculpt,60,103,43,123
+Expressive Iteration,"Kitsa, Otterball Elite",59,101,42,124
+Sakashima the Impostor,Mana Sculpt,61,103,42,124
+Dragonstorm,"Kitsa, Otterball Elite",60,101,41,126
+Surge to Victory,Izzet Signet,107,148,41,126
+Winds of Abandon,Flashback,89,130,41,126
+"Ashling, Rekindled",Flashback,90,130,40,129
+Sakashima the Impostor,"Kitsa, Otterball Elite",61,101,40,129
+Inspired Ultimatum,"Jori En, Ruin Diver",7,46,39,131
+Inspired Ultimatum,"Naru Meha, Master Wizard",7,46,39,131
+Murmuring Mystic,Izzet Signet,109,148,39,131
+Surge to Victory,"Ral, Monsoon Mage",107,146,39,131
+Mana Drain,Fellwar Stone,85,122,37,135
+Murmuring Mystic,"Ral, Monsoon Mage",109,146,37,135
+Approach of the Second Sun,Archmage of Runes,44,80,36,137
+Approach of the Second Sun,Urza's Ruinous Blast,44,79,35,138
+Unexpected Windfall,Archmage of Runes,45,80,35,138
+World at War,Archmage of Runes,45,80,35,138
+Approach of the Second Sun,Flow State,44,78,34,141
+Cyclonic Rift,Mana Sculpt,69,103,34,141
+Unexpected Windfall,Urza's Ruinous Blast,45,79,34,141
+World at War,Urza's Ruinous Blast,45,79,34,141
+Unexpected Windfall,Flow State,45,78,33,145
+Winds of Abandon,Fellwar Stone,89,122,33,145
+World at War,Flow State,45,78,33,145
+"Ashling, Rekindled",Fellwar Stone,90,122,32,148
+Cyclonic Rift,"Kitsa, Otterball Elite",69,101,32,148
+Expressive Iteration,Alisaie Leveilleur,59,91,32,148
+Intuition,"Jori En, Ruin Diver",14,46,32,148
+Intuition,"Naru Meha, Master Wizard",14,46,32,148
+Mana Drain,Relic of Legends,85,117,32,148
+Dragonstorm,Alisaie Leveilleur,60,91,31,154
+Expressive Iteration,Big Score,59,90,31,154
+Dragonstorm,Big Score,60,90,30,156
+Expressive Iteration,Harmonized Crescendo,59,89,30,156
+Expressive Iteration,Third Path Iconoclast,59,89,30,156
+Mana Drain,"Samut, Tyrant of Naktamun",85,115,30,156
+Mnemonic Deluge,"Jori En, Ruin Diver",16,46,30,156
+Mnemonic Deluge,"Naru Meha, Master Wizard",16,46,30,156
+Sakashima the Impostor,Alisaie Leveilleur,61,91,30,156
+Approach of the Second Sun,Spark Double,44,73,29,163
+Dragonstorm,Harmonized Crescendo,60,89,29,163
+Dragonstorm,Third Path Iconoclast,60,89,29,163
+Sakashima the Impostor,Big Score,61,90,29,163
+Sakashima the Impostor,Harmonized Crescendo,61,89,28,167
+Sakashima the Impostor,Third Path Iconoclast,61,89,28,167
+Unexpected Windfall,Spark Double,45,73,28,167
+Winds of Abandon,Relic of Legends,89,117,28,167
+World at War,Spark Double,45,73,28,167
+"Ashling, Rekindled",Relic of Legends,90,117,27,172
+Winds of Abandon,"Samut, Tyrant of Naktamun",89,115,26,173
+"Ashling, Rekindled","Samut, Tyrant of Naktamun",90,115,25,174
+Inspired Ultimatum,"Kwain, Itinerant Meddler",7,31,24,175
+Surge to Victory,Flashback,107,130,23,176
+Cyclonic Rift,Alisaie Leveilleur,69,91,22,177
+Cyclonic Rift,Big Score,69,90,21,178
+Expressive Iteration,Archmage of Runes,59,80,21,178
+Inspired Ultimatum,Stock Up,7,28,21,178
+Murmuring Mystic,Flashback,109,130,21,178
+Approach of the Second Sun,"Gale, Waterdeep Prodigy",44,64,20,182
+Approach of the Second Sun,"Veyran, Voice of Duality",44,64,20,182
+Cyclonic Rift,Harmonized Crescendo,69,89,20,182
+Cyclonic Rift,Third Path Iconoclast,69,89,20,182
+Dragonstorm,Archmage of Runes,60,80,20,182
+Expressive Iteration,Urza's Ruinous Blast,59,79,20,182
+Dragonstorm,Urza's Ruinous Blast,60,79,19,188
+Expressive Iteration,Flow State,59,78,19,188
+Sakashima the Impostor,Archmage of Runes,61,80,19,188
+Unexpected Windfall,"Gale, Waterdeep Prodigy",45,64,19,188
+Unexpected Windfall,"Veyran, Voice of Duality",45,64,19,188
+World at War,"Gale, Waterdeep Prodigy",45,64,19,188
+World at War,"Veyran, Voice of Duality",45,64,19,188
+Dragonstorm,Flow State,60,78,18,195
+Mana Drain,Mana Sculpt,85,103,18,195
+Sakashima the Impostor,Urza's Ruinous Blast,61,79,18,195
+Intuition,"Kwain, Itinerant Meddler",14,31,17,198
+Sakashima the Impostor,Flow State,61,78,17,198
+Mana Drain,"Kitsa, Otterball Elite",85,101,16,200
+Farewell,Izzet Signet,133,148,15,201
+Mnemonic Deluge,"Kwain, Itinerant Meddler",16,31,15,201
+Surge to Victory,Fellwar Stone,107,122,15,201
+Expressive Iteration,Spark Double,59,73,14,204
+Intuition,Stock Up,14,28,14,204
+Winds of Abandon,Mana Sculpt,89,103,14,204
+"Ashling, Rekindled",Mana Sculpt,90,103,13,207
+Dragonstorm,Spark Double,60,73,13,207
+Farewell,"Ral, Monsoon Mage",133,146,13,207
+Murmuring Mystic,Fellwar Stone,109,122,13,207
+Mnemonic Deluge,Stock Up,16,28,12,211
+Sakashima the Impostor,Spark Double,61,73,12,211
+Winds of Abandon,"Kitsa, Otterball Elite",89,101,12,211
+"Ashling, Rekindled","Kitsa, Otterball Elite",90,101,11,214
+Cyclonic Rift,Archmage of Runes,69,80,11,214
+Cyclonic Rift,Urza's Ruinous Blast,69,79,10,216
+Inspired Ultimatum,"Gandalf, Goblins' Bane",7,17,10,216
+Surge to Victory,Relic of Legends,107,117,10,216
+Cyclonic Rift,Flow State,69,78,9,219
+Murmuring Mystic,Relic of Legends,109,117,8,220
+Surge to Victory,"Samut, Tyrant of Naktamun",107,115,8,220
+Inspired Ultimatum,Vivi Ornitier,7,14,7,222
+Mana Drain,Alisaie Leveilleur,85,91,6,223
+Murmuring Mystic,"Samut, Tyrant of Naktamun",109,115,6,223
+Expressive Iteration,"Gale, Waterdeep Prodigy",59,64,5,225
+Expressive Iteration,"Veyran, Voice of Duality",59,64,5,225
+Mana Drain,Big Score,85,90,5,225
+Cyclonic Rift,Spark Double,69,73,4,228
+Dragonstorm,"Gale, Waterdeep Prodigy",60,64,4,228
+Dragonstorm,"Veyran, Voice of Duality",60,64,4,228
+Mana Drain,Harmonized Crescendo,85,89,4,228
+Mana Drain,Third Path Iconoclast,85,89,4,228
+Intuition,"Gandalf, Goblins' Bane",14,17,3,233
+Sakashima the Impostor,"Gale, Waterdeep Prodigy",61,64,3,233
+Sakashima the Impostor,"Veyran, Voice of Duality",61,64,3,233
+The Emperor of Palamecia,Izzet Signet,145,148,3,233
+Approach of the Second Sun,"Jori En, Ruin Diver",44,46,2,237
+Approach of the Second Sun,"Naru Meha, Master Wizard",44,46,2,237
+Winds of Abandon,Alisaie Leveilleur,89,91,2,237
+"Ashling, Rekindled",Alisaie Leveilleur,90,91,1,240
+Mnemonic Deluge,"Gandalf, Goblins' Bane",16,17,1,240
+The Emperor of Palamecia,"Ral, Monsoon Mage",145,146,1,240
+Unexpected Windfall,"Jori En, Ruin Diver",45,46,1,240
+Unexpected Windfall,"Naru Meha, Master Wizard",45,46,1,240
+Winds of Abandon,Big Score,89,90,1,240
+World at War,"Jori En, Ruin Diver",45,46,1,240
+World at War,"Naru Meha, Master Wizard",45,46,1,240
+"Ashling, Rekindled",Big Score,90,90,0,248
+Intuition,Vivi Ornitier,14,14,0,248
+Winds of Abandon,Harmonized Crescendo,89,89,0,248
+Winds of Abandon,Third Path Iconoclast,89,89,0,248
+"Ashling, Rekindled",Harmonized Crescendo,90,89,-1,252
+"Ashling, Rekindled",Third Path Iconoclast,90,89,-1,252
+Mnemonic Deluge,Vivi Ornitier,16,14,-2,254
+Farewell,Flashback,133,130,-3,255
+Sol Ring,Izzet Signet,152,148,-4,256
+Surge to Victory,Mana Sculpt,107,103,-4,256
+Cyclonic Rift,"Gale, Waterdeep Prodigy",69,64,-5,258
+Cyclonic Rift,"Veyran, Voice of Duality",69,64,-5,258
+Mana Drain,Archmage of Runes,85,80,-5,258
+Mana Drain,Urza's Ruinous Blast,85,79,-6,261
+Murmuring Mystic,Mana Sculpt,109,103,-6,261
+Sol Ring,"Ral, Monsoon Mage",152,146,-6,261
+Surge to Victory,"Kitsa, Otterball Elite",107,101,-6,261
+Mana Drain,Flow State,85,78,-7,265
+Double Vision,Izzet Signet,156,148,-8,266
+Murmuring Mystic,"Kitsa, Otterball Elite",109,101,-8,266
+Storm-Kiln Artist,Izzet Signet,156,148,-8,266
+Talisman of Conviction,Izzet Signet,157,148,-9,269
+Winds of Abandon,Archmage of Runes,89,80,-9,269
+"Ashling, Rekindled",Archmage of Runes,90,80,-10,271
+Double Vision,"Ral, Monsoon Mage",156,146,-10,271
+Storm-Kiln Artist,"Ral, Monsoon Mage",156,146,-10,271
+Whirlwind of Thought,Izzet Signet,158,148,-10,271
+Winds of Abandon,Urza's Ruinous Blast,89,79,-10,271
+"Ashling, Rekindled",Urza's Ruinous Blast,90,79,-11,276
+Farewell,Fellwar Stone,133,122,-11,276
+Talisman of Conviction,"Ral, Monsoon Mage",157,146,-11,276
+Winds of Abandon,Flow State,89,78,-11,276
+"Ashling, Rekindled",Flow State,90,78,-12,280
+Fierce Guardianship,Izzet Signet,160,148,-12,280
+Mana Drain,Spark Double,85,73,-12,280
+Whirlwind of Thought,"Ral, Monsoon Mage",158,146,-12,280
+Approach of the Second Sun,"Kwain, Itinerant Meddler",44,31,-13,284
+Expressive Iteration,"Jori En, Ruin Diver",59,46,-13,284
+Expressive Iteration,"Naru Meha, Master Wizard",59,46,-13,284
+Dragonstorm,"Jori En, Ruin Diver",60,46,-14,287
+Dragonstorm,"Naru Meha, Master Wizard",60,46,-14,287
+Fierce Guardianship,"Ral, Monsoon Mage",160,146,-14,287
+Unexpected Windfall,"Kwain, Itinerant Meddler",45,31,-14,287
+World at War,"Kwain, Itinerant Meddler",45,31,-14,287
+Sakashima the Impostor,"Jori En, Ruin Diver",61,46,-15,292
+Sakashima the Impostor,"Naru Meha, Master Wizard",61,46,-15,292
+The Emperor of Palamecia,Flashback,145,130,-15,292
+Thousand-Year Storm,Izzet Signet,163,148,-15,292
+Approach of the Second Sun,Stock Up,44,28,-16,296
+Farewell,Relic of Legends,133,117,-16,296
+Surge to Victory,Alisaie Leveilleur,107,91,-16,296
+Winds of Abandon,Spark Double,89,73,-16,296
+"Ashling, Rekindled",Spark Double,90,73,-17,300
+Surge to Victory,Big Score,107,90,-17,300
+Thousand-Year Storm,"Ral, Monsoon Mage",163,146,-17,300
+Unexpected Windfall,Stock Up,45,28,-17,300
+World at War,Stock Up,45,28,-17,300
+Farewell,"Samut, Tyrant of Naktamun",133,115,-18,305
+Murmuring Mystic,Alisaie Leveilleur,109,91,-18,305
+Surge to Victory,Harmonized Crescendo,107,89,-18,305
+Surge to Victory,Third Path Iconoclast,107,89,-18,305
+Murmuring Mystic,Big Score,109,90,-19,309
+Murmuring Mystic,Harmonized Crescendo,109,89,-20,310
+Murmuring Mystic,Third Path Iconoclast,109,89,-20,310
+Swords to Plowshares,Izzet Signet,168,148,-20,310
+Mana Drain,"Gale, Waterdeep Prodigy",85,64,-21,313
+Mana Drain,"Veyran, Voice of Duality",85,64,-21,313
+Sol Ring,Flashback,152,130,-22,315
+Swords to Plowshares,"Ral, Monsoon Mage",168,146,-22,315
+Cyclonic Rift,"Jori En, Ruin Diver",69,46,-23,317
+Cyclonic Rift,"Naru Meha, Master Wizard",69,46,-23,317
+The Emperor of Palamecia,Fellwar Stone,145,122,-23,317
+Winds of Abandon,"Gale, Waterdeep Prodigy",89,64,-25,320
+Winds of Abandon,"Veyran, Voice of Duality",89,64,-25,320
+"Ashling, Rekindled","Gale, Waterdeep Prodigy",90,64,-26,322
+"Ashling, Rekindled","Veyran, Voice of Duality",90,64,-26,322
+Double Vision,Flashback,156,130,-26,322
+Storm-Kiln Artist,Flashback,156,130,-26,322
+Approach of the Second Sun,"Gandalf, Goblins' Bane",44,17,-27,326
+Surge to Victory,Archmage of Runes,107,80,-27,326
+Talisman of Conviction,Flashback,157,130,-27,326
+Expressive Iteration,"Kwain, Itinerant Meddler",59,31,-28,329
+Surge to Victory,Urza's Ruinous Blast,107,79,-28,329
+The Emperor of Palamecia,Relic of Legends,145,117,-28,329
+Unexpected Windfall,"Gandalf, Goblins' Bane",45,17,-28,329
+Whirlwind of Thought,Flashback,158,130,-28,329
+World at War,"Gandalf, Goblins' Bane",45,17,-28,329
+Dragonstorm,"Kwain, Itinerant Meddler",60,31,-29,335
+Murmuring Mystic,Archmage of Runes,109,80,-29,335
+Surge to Victory,Flow State,107,78,-29,335
+Approach of the Second Sun,Vivi Ornitier,44,14,-30,338
+Farewell,Mana Sculpt,133,103,-30,338
+Fierce Guardianship,Flashback,160,130,-30,338
+Murmuring Mystic,Urza's Ruinous Blast,109,79,-30,338
+Sakashima the Impostor,"Kwain, Itinerant Meddler",61,31,-30,338
+Sol Ring,Fellwar Stone,152,122,-30,338
+The Emperor of Palamecia,"Samut, Tyrant of Naktamun",145,115,-30,338
+Expressive Iteration,Stock Up,59,28,-31,345
+Murmuring Mystic,Flow State,109,78,-31,345
+Unexpected Windfall,Vivi Ornitier,45,14,-31,345
+World at War,Vivi Ornitier,45,14,-31,345
+Dragonstorm,Stock Up,60,28,-32,349
+Farewell,"Kitsa, Otterball Elite",133,101,-32,349
+Sakashima the Impostor,Stock Up,61,28,-33,351
+Thousand-Year Storm,Flashback,163,130,-33,351
+Double Vision,Fellwar Stone,156,122,-34,353
+Storm-Kiln Artist,Fellwar Stone,156,122,-34,353
+Surge to Victory,Spark Double,107,73,-34,353
+Sol Ring,Relic of Legends,152,117,-35,356
+Talisman of Conviction,Fellwar Stone,157,122,-35,356
+Murmuring Mystic,Spark Double,109,73,-36,358
+Whirlwind of Thought,Fellwar Stone,158,122,-36,358
+Sol Ring,"Samut, Tyrant of Naktamun",152,115,-37,360
+Cyclonic Rift,"Kwain, Itinerant Meddler",69,31,-38,361
+Fierce Guardianship,Fellwar Stone,160,122,-38,361
+Swords to Plowshares,Flashback,168,130,-38,361
+Double Vision,Relic of Legends,156,117,-39,364
+Mana Drain,"Jori En, Ruin Diver",85,46,-39,364
+Mana Drain,"Naru Meha, Master Wizard",85,46,-39,364
+Storm-Kiln Artist,Relic of Legends,156,117,-39,364
+Talisman of Conviction,Relic of Legends,157,117,-40,368
+Cyclonic Rift,Stock Up,69,28,-41,369
+Double Vision,"Samut, Tyrant of Naktamun",156,115,-41,369
+Storm-Kiln Artist,"Samut, Tyrant of Naktamun",156,115,-41,369
+Thousand-Year Storm,Fellwar Stone,163,122,-41,369
+Whirlwind of Thought,Relic of Legends,158,117,-41,369
+Expressive Iteration,"Gandalf, Goblins' Bane",59,17,-42,374
+Farewell,Alisaie Leveilleur,133,91,-42,374
+Talisman of Conviction,"Samut, Tyrant of Naktamun",157,115,-42,374
+The Emperor of Palamecia,Mana Sculpt,145,103,-42,374
+Dragonstorm,"Gandalf, Goblins' Bane",60,17,-43,378
+Farewell,Big Score,133,90,-43,378
+Fierce Guardianship,Relic of Legends,160,117,-43,378
+Surge to Victory,"Gale, Waterdeep Prodigy",107,64,-43,378
+Surge to Victory,"Veyran, Voice of Duality",107,64,-43,378
+Whirlwind of Thought,"Samut, Tyrant of Naktamun",158,115,-43,378
+Winds of Abandon,"Jori En, Ruin Diver",89,46,-43,378
+Winds of Abandon,"Naru Meha, Master Wizard",89,46,-43,378
+"Ashling, Rekindled","Jori En, Ruin Diver",90,46,-44,386
+"Ashling, Rekindled","Naru Meha, Master Wizard",90,46,-44,386
+Farewell,Harmonized Crescendo,133,89,-44,386
+Farewell,Third Path Iconoclast,133,89,-44,386
+Sakashima the Impostor,"Gandalf, Goblins' Bane",61,17,-44,386
+The Emperor of Palamecia,"Kitsa, Otterball Elite",145,101,-44,386
+Expressive Iteration,Vivi Ornitier,59,14,-45,392
+Fierce Guardianship,"Samut, Tyrant of Naktamun",160,115,-45,392
+Murmuring Mystic,"Gale, Waterdeep Prodigy",109,64,-45,392
+Murmuring Mystic,"Veyran, Voice of Duality",109,64,-45,392
+Dragonstorm,Vivi Ornitier,60,14,-46,396
+Swords to Plowshares,Fellwar Stone,168,122,-46,396
+Thousand-Year Storm,Relic of Legends,163,117,-46,396
+Sakashima the Impostor,Vivi Ornitier,61,14,-47,399
+Thousand-Year Storm,"Samut, Tyrant of Naktamun",163,115,-48,400
+Sol Ring,Mana Sculpt,152,103,-49,401
+Sol Ring,"Kitsa, Otterball Elite",152,101,-51,402
+Swords to Plowshares,Relic of Legends,168,117,-51,402
+Cyclonic Rift,"Gandalf, Goblins' Bane",69,17,-52,404
+Double Vision,Mana Sculpt,156,103,-53,405
+Farewell,Archmage of Runes,133,80,-53,405
+Storm-Kiln Artist,Mana Sculpt,156,103,-53,405
+Swords to Plowshares,"Samut, Tyrant of Naktamun",168,115,-53,405
+Farewell,Urza's Ruinous Blast,133,79,-54,409
+Mana Drain,"Kwain, Itinerant Meddler",85,31,-54,409
+Talisman of Conviction,Mana Sculpt,157,103,-54,409
+The Emperor of Palamecia,Alisaie Leveilleur,145,91,-54,409
+Cyclonic Rift,Vivi Ornitier,69,14,-55,413
+Double Vision,"Kitsa, Otterball Elite",156,101,-55,413
+Farewell,Flow State,133,78,-55,413
+Storm-Kiln Artist,"Kitsa, Otterball Elite",156,101,-55,413
+The Emperor of Palamecia,Big Score,145,90,-55,413
+Whirlwind of Thought,Mana Sculpt,158,103,-55,413
+Talisman of Conviction,"Kitsa, Otterball Elite",157,101,-56,419
+The Emperor of Palamecia,Harmonized Crescendo,145,89,-56,419
+The Emperor of Palamecia,Third Path Iconoclast,145,89,-56,419
+Fierce Guardianship,Mana Sculpt,160,103,-57,422
+Mana Drain,Stock Up,85,28,-57,422
+Whirlwind of Thought,"Kitsa, Otterball Elite",158,101,-57,422
+Winds of Abandon,"Kwain, Itinerant Meddler",89,31,-58,425
+"Ashling, Rekindled","Kwain, Itinerant Meddler",90,31,-59,426
+Fierce Guardianship,"Kitsa, Otterball Elite",160,101,-59,426
+Farewell,Spark Double,133,73,-60,428
+Thousand-Year Storm,Mana Sculpt,163,103,-60,428
+Sol Ring,Alisaie Leveilleur,152,91,-61,430
+Surge to Victory,"Jori En, Ruin Diver",107,46,-61,430
+Surge to Victory,"Naru Meha, Master Wizard",107,46,-61,430
+Winds of Abandon,Stock Up,89,28,-61,430
+"Ashling, Rekindled",Stock Up,90,28,-62,434
+Sol Ring,Big Score,152,90,-62,434
+Thousand-Year Storm,"Kitsa, Otterball Elite",163,101,-62,434
+Murmuring Mystic,"Jori En, Ruin Diver",109,46,-63,437
+Murmuring Mystic,"Naru Meha, Master Wizard",109,46,-63,437
+Sol Ring,Harmonized Crescendo,152,89,-63,437
+Sol Ring,Third Path Iconoclast,152,89,-63,437
+Double Vision,Alisaie Leveilleur,156,91,-65,441
+Storm-Kiln Artist,Alisaie Leveilleur,156,91,-65,441
+Swords to Plowshares,Mana Sculpt,168,103,-65,441
+The Emperor of Palamecia,Archmage of Runes,145,80,-65,441
+Double Vision,Big Score,156,90,-66,445
+Storm-Kiln Artist,Big Score,156,90,-66,445
+Talisman of Conviction,Alisaie Leveilleur,157,91,-66,445
+The Emperor of Palamecia,Urza's Ruinous Blast,145,79,-66,445
+Double Vision,Harmonized Crescendo,156,89,-67,449
+Double Vision,Third Path Iconoclast,156,89,-67,449
+Storm-Kiln Artist,Harmonized Crescendo,156,89,-67,449
+Storm-Kiln Artist,Third Path Iconoclast,156,89,-67,449
+Swords to Plowshares,"Kitsa, Otterball Elite",168,101,-67,449
+Talisman of Conviction,Big Score,157,90,-67,449
+The Emperor of Palamecia,Flow State,145,78,-67,449
+Whirlwind of Thought,Alisaie Leveilleur,158,91,-67,449
+Mana Drain,"Gandalf, Goblins' Bane",85,17,-68,457
+Talisman of Conviction,Harmonized Crescendo,157,89,-68,457
+Talisman of Conviction,Third Path Iconoclast,157,89,-68,457
+Whirlwind of Thought,Big Score,158,90,-68,457
+Farewell,"Gale, Waterdeep Prodigy",133,64,-69,461
+Farewell,"Veyran, Voice of Duality",133,64,-69,461
+Fierce Guardianship,Alisaie Leveilleur,160,91,-69,461
+Whirlwind of Thought,Harmonized Crescendo,158,89,-69,461
+Whirlwind of Thought,Third Path Iconoclast,158,89,-69,461
+Fierce Guardianship,Big Score,160,90,-70,466
+Fierce Guardianship,Harmonized Crescendo,160,89,-71,467
+Fierce Guardianship,Third Path Iconoclast,160,89,-71,467
+Mana Drain,Vivi Ornitier,85,14,-71,467
+Sol Ring,Archmage of Runes,152,80,-72,470
+The Emperor of Palamecia,Spark Double,145,73,-72,470
+Thousand-Year Storm,Alisaie Leveilleur,163,91,-72,470
+Winds of Abandon,"Gandalf, Goblins' Bane",89,17,-72,470
+"Ashling, Rekindled","Gandalf, Goblins' Bane",90,17,-73,474
+Sol Ring,Urza's Ruinous Blast,152,79,-73,474
+Thousand-Year Storm,Big Score,163,90,-73,474
+Sol Ring,Flow State,152,78,-74,477
+Thousand-Year Storm,Harmonized Crescendo,163,89,-74,477
+Thousand-Year Storm,Third Path Iconoclast,163,89,-74,477
+Winds of Abandon,Vivi Ornitier,89,14,-75,480
+"Ashling, Rekindled",Vivi Ornitier,90,14,-76,481
+Double Vision,Archmage of Runes,156,80,-76,481
+Storm-Kiln Artist,Archmage of Runes,156,80,-76,481
+Surge to Victory,"Kwain, Itinerant Meddler",107,31,-76,481
+Double Vision,Urza's Ruinous Blast,156,79,-77,485
+Storm-Kiln Artist,Urza's Ruinous Blast,156,79,-77,485
+Swords to Plowshares,Alisaie Leveilleur,168,91,-77,485
+Talisman of Conviction,Archmage of Runes,157,80,-77,485
+Double Vision,Flow State,156,78,-78,489
+Murmuring Mystic,"Kwain, Itinerant Meddler",109,31,-78,489
+Storm-Kiln Artist,Flow State,156,78,-78,489
+Swords to Plowshares,Big Score,168,90,-78,489
+Talisman of Conviction,Urza's Ruinous Blast,157,79,-78,489
+Whirlwind of Thought,Archmage of Runes,158,80,-78,489
+Sol Ring,Spark Double,152,73,-79,495
+Surge to Victory,Stock Up,107,28,-79,495
+Swords to Plowshares,Harmonized Crescendo,168,89,-79,495
+Swords to Plowshares,Third Path Iconoclast,168,89,-79,495
+Talisman of Conviction,Flow State,157,78,-79,495
+Whirlwind of Thought,Urza's Ruinous Blast,158,79,-79,495
+Fierce Guardianship,Archmage of Runes,160,80,-80,501
+Whirlwind of Thought,Flow State,158,78,-80,501
+Fierce Guardianship,Urza's Ruinous Blast,160,79,-81,503
+Murmuring Mystic,Stock Up,109,28,-81,503
+The Emperor of Palamecia,"Gale, Waterdeep Prodigy",145,64,-81,503
+The Emperor of Palamecia,"Veyran, Voice of Duality",145,64,-81,503
+Fierce Guardianship,Flow State,160,78,-82,507
+Double Vision,Spark Double,156,73,-83,508
+Storm-Kiln Artist,Spark Double,156,73,-83,508
+Thousand-Year Storm,Archmage of Runes,163,80,-83,508
+Talisman of Conviction,Spark Double,157,73,-84,511
+Thousand-Year Storm,Urza's Ruinous Blast,163,79,-84,511
+Thousand-Year Storm,Flow State,163,78,-85,513
+Whirlwind of Thought,Spark Double,158,73,-85,513
+Farewell,"Jori En, Ruin Diver",133,46,-87,515
+Farewell,"Naru Meha, Master Wizard",133,46,-87,515
+Fierce Guardianship,Spark Double,160,73,-87,515
+Sol Ring,"Gale, Waterdeep Prodigy",152,64,-88,518
+Sol Ring,"Veyran, Voice of Duality",152,64,-88,518
+Swords to Plowshares,Archmage of Runes,168,80,-88,518
+Swords to Plowshares,Urza's Ruinous Blast,168,79,-89,521
+Surge to Victory,"Gandalf, Goblins' Bane",107,17,-90,522
+Swords to Plowshares,Flow State,168,78,-90,522
+Thousand-Year Storm,Spark Double,163,73,-90,522
+Double Vision,"Gale, Waterdeep Prodigy",156,64,-92,525
+Double Vision,"Veyran, Voice of Duality",156,64,-92,525
+Murmuring Mystic,"Gandalf, Goblins' Bane",109,17,-92,525
+Storm-Kiln Artist,"Gale, Waterdeep Prodigy",156,64,-92,525
+Storm-Kiln Artist,"Veyran, Voice of Duality",156,64,-92,525
+Surge to Victory,Vivi Ornitier,107,14,-93,530
+Talisman of Conviction,"Gale, Waterdeep Prodigy",157,64,-93,530
+Talisman of Conviction,"Veyran, Voice of Duality",157,64,-93,530
+Whirlwind of Thought,"Gale, Waterdeep Prodigy",158,64,-94,533
+Whirlwind of Thought,"Veyran, Voice of Duality",158,64,-94,533
+Murmuring Mystic,Vivi Ornitier,109,14,-95,535
+Swords to Plowshares,Spark Double,168,73,-95,535
+Fierce Guardianship,"Gale, Waterdeep Prodigy",160,64,-96,537
+Fierce Guardianship,"Veyran, Voice of Duality",160,64,-96,537
+The Emperor of Palamecia,"Jori En, Ruin Diver",145,46,-99,539
+The Emperor of Palamecia,"Naru Meha, Master Wizard",145,46,-99,539
+Thousand-Year Storm,"Gale, Waterdeep Prodigy",163,64,-99,539
+Thousand-Year Storm,"Veyran, Voice of Duality",163,64,-99,539
+Farewell,"Kwain, Itinerant Meddler",133,31,-102,543
+Swords to Plowshares,"Gale, Waterdeep Prodigy",168,64,-104,544
+Swords to Plowshares,"Veyran, Voice of Duality",168,64,-104,544
+Farewell,Stock Up,133,28,-105,546
+Sol Ring,"Jori En, Ruin Diver",152,46,-106,547
+Sol Ring,"Naru Meha, Master Wizard",152,46,-106,547
+Double Vision,"Jori En, Ruin Diver",156,46,-110,549
+Double Vision,"Naru Meha, Master Wizard",156,46,-110,549
+Storm-Kiln Artist,"Jori En, Ruin Diver",156,46,-110,549
+Storm-Kiln Artist,"Naru Meha, Master Wizard",156,46,-110,549
+Talisman of Conviction,"Jori En, Ruin Diver",157,46,-111,553
+Talisman of Conviction,"Naru Meha, Master Wizard",157,46,-111,553
+Whirlwind of Thought,"Jori En, Ruin Diver",158,46,-112,555
+Whirlwind of Thought,"Naru Meha, Master Wizard",158,46,-112,555
+Fierce Guardianship,"Jori En, Ruin Diver",160,46,-114,557
+Fierce Guardianship,"Naru Meha, Master Wizard",160,46,-114,557
+The Emperor of Palamecia,"Kwain, Itinerant Meddler",145,31,-114,557
+Farewell,"Gandalf, Goblins' Bane",133,17,-116,560
+The Emperor of Palamecia,Stock Up,145,28,-117,561
+Thousand-Year Storm,"Jori En, Ruin Diver",163,46,-117,561
+Thousand-Year Storm,"Naru Meha, Master Wizard",163,46,-117,561
+Farewell,Vivi Ornitier,133,14,-119,564
+Sol Ring,"Kwain, Itinerant Meddler",152,31,-121,565
+Swords to Plowshares,"Jori En, Ruin Diver",168,46,-122,566
+Swords to Plowshares,"Naru Meha, Master Wizard",168,46,-122,566
+Sol Ring,Stock Up,152,28,-124,568
+Double Vision,"Kwain, Itinerant Meddler",156,31,-125,569
+Storm-Kiln Artist,"Kwain, Itinerant Meddler",156,31,-125,569
+Talisman of Conviction,"Kwain, Itinerant Meddler",157,31,-126,571
+Whirlwind of Thought,"Kwain, Itinerant Meddler",158,31,-127,572
+Double Vision,Stock Up,156,28,-128,573
+Storm-Kiln Artist,Stock Up,156,28,-128,573
+The Emperor of Palamecia,"Gandalf, Goblins' Bane",145,17,-128,573
+Fierce Guardianship,"Kwain, Itinerant Meddler",160,31,-129,576
+Talisman of Conviction,Stock Up,157,28,-129,576
+Whirlwind of Thought,Stock Up,158,28,-130,578
+The Emperor of Palamecia,Vivi Ornitier,145,14,-131,579
+Fierce Guardianship,Stock Up,160,28,-132,580
+Thousand-Year Storm,"Kwain, Itinerant Meddler",163,31,-132,580
+Sol Ring,"Gandalf, Goblins' Bane",152,17,-135,582
+Thousand-Year Storm,Stock Up,163,28,-135,582
+Swords to Plowshares,"Kwain, Itinerant Meddler",168,31,-137,584
+Sol Ring,Vivi Ornitier,152,14,-138,585
+Double Vision,"Gandalf, Goblins' Bane",156,17,-139,586
+Storm-Kiln Artist,"Gandalf, Goblins' Bane",156,17,-139,586
+Swords to Plowshares,Stock Up,168,28,-140,588
+Talisman of Conviction,"Gandalf, Goblins' Bane",157,17,-140,588
+Whirlwind of Thought,"Gandalf, Goblins' Bane",158,17,-141,590
+Double Vision,Vivi Ornitier,156,14,-142,591
+Storm-Kiln Artist,Vivi Ornitier,156,14,-142,591
+Fierce Guardianship,"Gandalf, Goblins' Bane",160,17,-143,593
+Talisman of Conviction,Vivi Ornitier,157,14,-143,593
+Whirlwind of Thought,Vivi Ornitier,158,14,-144,595
+Fierce Guardianship,Vivi Ornitier,160,14,-146,596
+Thousand-Year Storm,"Gandalf, Goblins' Bane",163,17,-146,596
+Thousand-Year Storm,Vivi Ornitier,163,14,-149,598
+Swords to Plowshares,"Gandalf, Goblins' Bane",168,17,-151,599
+Swords to Plowshares,Vivi Ornitier,168,14,-154,600
