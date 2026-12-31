@@ -217,3 +217,11 @@ arm, total planned and actual games, retries, elapsed time and remaining
 budget. Separate screening from confirmation and combined tests. Explain
 why further tests could change a decision. Follow the budget and stopping
 rules in [Swap Tests](SWAP_TESTS.md). Do not report only the winning pair.
+
+## Budget compliance
+
+Im Plan und Bericht getrennt ausweisen, ob N pro Variante höchstens 300
+beträgt und wie viele Partien der gesamte Auftrag verbraucht. Mehr als
+300 pro Variante nur mit direktem Nutzerbefehl für diesen Lauf. Autonom
+höchstens 5'000 Partien insgesamt, bei ausdrücklich genehmigten grossen
+Projekten höchstens 20'000. Auftrag und Freigabe dokumentieren.
