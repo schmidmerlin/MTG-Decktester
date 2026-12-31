@@ -1,0 +1,13 @@
+{
+  "report_title": "Zurgo B4 – Kartenvergleich korrigiert",
+  "description": "Alle aufgezeichneten gültigen Spiele der kompatiblen B4-Kohorte. Drawn, Played und T4 je Karte; Referenz einmal gezählt. Varianten teilen Seeds und sind nicht unabhängig.",
+  "completed": 4802,
+  "wins": 1216,
+  "outcomes": {
+    "B4 loss": 3586,
+    "B4 win": 1216,
+    "B4 limit": 3,
+    "B4 technical_limit": 2
+  },
+  "technical_limits": 5
+}

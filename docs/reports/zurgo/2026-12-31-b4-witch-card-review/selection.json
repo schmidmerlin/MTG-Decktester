@@ -1,0 +1,80 @@
+{
+  "reference": "projects/zurgo/experiments/b4-36-land-revert/list.json",
+  "variants": [
+    {
+      "id": "witch",
+      "incoming": "Witch Enchanter // Witch-Blessed Meadow",
+      "outgoing": "Fell the Profane // Fell Mire"
+    },
+    {
+      "id": "swap-00",
+      "incoming": "Vindicate",
+      "outgoing": "Anguished Unmaking"
+    },
+    {
+      "id": "swap-01",
+      "incoming": "Dawn's Truce",
+      "outgoing": "Anguished Unmaking"
+    },
+    {
+      "id": "swap-02",
+      "incoming": "Dawn's Truce",
+      "outgoing": "Teferi's Protection"
+    },
+    {
+      "id": "swap-03",
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Teferi's Protection"
+    },
+    {
+      "id": "swap-04",
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Viscera Seer"
+    },
+    {
+      "id": "swap-05",
+      "incoming": "Ophiomancer",
+      "outgoing": "Viscera Seer"
+    },
+    {
+      "id": "swap-06",
+      "incoming": "Chrome Mox",
+      "outgoing": "Phyrexian Altar"
+    },
+    {
+      "id": "swap-07",
+      "incoming": "Jeska's Will",
+      "outgoing": "Phyrexian Altar"
+    },
+    {
+      "id": "swap-08",
+      "incoming": "Chrome Mox",
+      "outgoing": "Talisman of Conviction"
+    },
+    {
+      "id": "swap-09",
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Talisman of Conviction"
+    },
+    {
+      "id": "swap-10",
+      "incoming": "Chrome Mox",
+      "outgoing": "Talisman of Hierarchy"
+    },
+    {
+      "id": "swap-11",
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Talisman of Hierarchy"
+    },
+    {
+      "id": "swap-12",
+      "incoming": "Vindicate",
+      "outgoing": "Dire Tactics"
+    },
+    {
+      "id": "swap-13",
+      "incoming": "Abrade",
+      "outgoing": "Dire Tactics"
+    }
+  ]
+}
