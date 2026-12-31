@@ -28,3 +28,8 @@ current assignment and its scope.
 - Before any statistical swap run, follow the aggregate budget and shortlist
   gate in [Swap Tests](docs/SWAP_TESTS.md). Do not launch exhaustive or
   long-running searches by default. Record planned and actual total games.
+
+- No scope expansion to N > 300 per variant without a direct user command.
+  The autonomous total budget is 5,000 games per assignment. Large projects
+  may use up to 20,000 only with explicit budget authorisation. See
+  [Swap Tests](docs/SWAP_TESTS.md). Never infer an N1000 command.
