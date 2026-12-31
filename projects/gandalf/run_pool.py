@@ -12,12 +12,13 @@ from .pool_review import zones, data, inventory, select
 from .strategy import StrategicPilot
 from .pool_cards import PoolCards
 from .development_policy import DevelopmentPolicy
+from .card_decisions import CardDecisionPolicy
 from .qualify_pool import qualified_candidates
 from . import run_b3
 from tools.pool_readiness import check_pool
 
 
-class PoolPilot(DevelopmentPolicy, PoolCards, StrategicPilot):
+class PoolPilot(CardDecisionPolicy, DevelopmentPolicy, PoolCards, StrategicPilot):
     """Pool data adapter. Card behavior must be implemented and validated separately."""
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)

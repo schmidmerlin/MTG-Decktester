@@ -1,0 +1,2705 @@
+[
+  {
+    "seed": 970012,
+    "block": 1,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970023,
+    "block": 3,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      }
+    ]
+  },
+  {
+    "seed": 970026,
+    "block": 3,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      }
+    ]
+  },
+  {
+    "seed": 970099,
+    "block": 15,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      }
+    ]
+  },
+  {
+    "seed": 970100,
+    "block": 15,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      }
+    ]
+  },
+  {
+    "seed": 970162,
+    "block": 23,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Step Through",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970171,
+    "block": 24,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      }
+    ]
+  },
+  {
+    "seed": 970242,
+    "block": 32,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970254,
+    "block": 34,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      }
+    ]
+  },
+  {
+    "seed": 970256,
+    "block": 34,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      }
+    ]
+  },
+  {
+    "seed": 970258,
+    "block": 35,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Step Through",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Step Through",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970259,
+    "block": 35,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Step Through",
+        "new_permanents": [],
+        "hand_added": [
+          "Vivi Ornitier"
+        ],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970264,
+    "block": 35,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Step Through",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970349,
+    "block": 47,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      }
+    ]
+  },
+  {
+    "seed": 970380,
+    "block": 52,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Step Through",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970381,
+    "block": 52,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Step Through",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970389,
+    "block": 54,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Step Through",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970390,
+    "block": 54,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Step Through",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Step Through",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970587,
+    "block": 81,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970680,
+    "block": 94,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Path to Exile",
+          "Swords to Plowshares"
+        ],
+        "grave_added": [
+          "Blasphemous Act",
+          "Flame of Anor"
+        ],
+        "library_removed": [
+          "Blasphemous Act",
+          "Flame of Anor",
+          "Path to Exile",
+          "Swords to Plowshares"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Vivi Ornitier",
+          "Vraska, Soul of Stone"
+        ],
+        "grave_added": [
+          "Windswept Heath",
+          "Wizard's Staff"
+        ],
+        "library_removed": [
+          "Vivi Ornitier",
+          "Vraska, Soul of Stone",
+          "Windswept Heath",
+          "Wizard's Staff"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Unexpected Windfall",
+          "Urza's Ruinous Blast"
+        ],
+        "grave_added": [
+          "Valakut Awakening",
+          "Veyran, Voice of Duality"
+        ],
+        "library_removed": [
+          "Unexpected Windfall",
+          "Urza's Ruinous Blast",
+          "Valakut Awakening",
+          "Veyran, Voice of Duality"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Step Through",
+        "new_permanents": [],
+        "hand_added": [
+          "Kitsa, Otterball Elite",
+          "Vivi Ornitier"
+        ],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970681,
+    "block": 94,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Blasphemous Act",
+          "Flame of Anor"
+        ],
+        "grave_added": [
+          "Frantic Search",
+          "Jeska's Will"
+        ],
+        "library_removed": [
+          "Blasphemous Act",
+          "Flame of Anor",
+          "Frantic Search",
+          "Jeska's Will"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970740,
+    "block": 101,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970904,
+    "block": 123,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Swords to Plowshares",
+          "World at War"
+        ],
+        "grave_added": [
+          "Blasphemous Act",
+          "Frantic Search"
+        ],
+        "library_removed": [
+          "Blasphemous Act",
+          "Frantic Search",
+          "Swords to Plowshares",
+          "World at War"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970906,
+    "block": 124,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970907,
+    "block": 124,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970908,
+    "block": 124,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970910,
+    "block": 125,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Mystical Tutor",
+          "Wooded Foothills"
+        ],
+        "grave_added": [
+          "Path to Exile",
+          "Swords to Plowshares"
+        ],
+        "library_removed": [
+          "Mystical Tutor",
+          "Path to Exile",
+          "Swords to Plowshares",
+          "Wooded Foothills"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Urza's Ruinous Blast",
+          "Veyran, Voice of Duality"
+        ],
+        "grave_added": [
+          "Vivi Ornitier",
+          "Wheel of Fortune"
+        ],
+        "library_removed": [
+          "Urza's Ruinous Blast",
+          "Veyran, Voice of Duality",
+          "Vivi Ornitier",
+          "Wheel of Fortune"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Talisman of Conviction",
+          "Talisman of Progress"
+        ],
+        "grave_added": [
+          "Thousand-Year Storm",
+          "Thundering Falls"
+        ],
+        "library_removed": [
+          "Talisman of Conviction",
+          "Talisman of Progress",
+          "Thousand-Year Storm",
+          "Thundering Falls"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Spellseeker",
+          "Stormcarved Coast"
+        ],
+        "grave_added": [
+          "Sunbillow Verge",
+          "Sundown Pass"
+        ],
+        "library_removed": [
+          "Spellseeker",
+          "Stormcarved Coast",
+          "Sunbillow Verge",
+          "Sundown Pass"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      }
+    ]
+  },
+  {
+    "seed": 970915,
+    "block": 125,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Volcanic Island",
+          "Wizard's Staff"
+        ],
+        "grave_added": [
+          "Blasphemous Act",
+          "Swords to Plowshares"
+        ],
+        "library_removed": [
+          "Blasphemous Act",
+          "Swords to Plowshares",
+          "Volcanic Island",
+          "Wizard's Staff"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Talisman of Conviction",
+          "Thundering Falls"
+        ],
+        "grave_added": [
+          "Urza's Ruinous Blast",
+          "Valakut Awakening"
+        ],
+        "library_removed": [
+          "Talisman of Conviction",
+          "Thundering Falls",
+          "Urza's Ruinous Blast",
+          "Valakut Awakening"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Scalding Tarn",
+          "Sea of Clouds"
+        ],
+        "grave_added": [
+          "Sink into Stupor",
+          "Stormcarved Coast"
+        ],
+        "library_removed": [
+          "Scalding Tarn",
+          "Sea of Clouds",
+          "Sink into Stupor",
+          "Stormcarved Coast"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970970,
+    "block": 133,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970971,
+    "block": 133,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 970999,
+    "block": 137,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971000,
+    "block": 137,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971013,
+    "block": 140,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Blasphemous Act",
+          "Path to Exile"
+        ],
+        "grave_added": [
+          "Flame of Anor",
+          "Frantic Search"
+        ],
+        "library_removed": [
+          "Blasphemous Act",
+          "Flame of Anor",
+          "Frantic Search",
+          "Path to Exile"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971015,
+    "block": 140,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Blasphemous Act",
+          "Swords to Plowshares"
+        ],
+        "grave_added": [
+          "Flame of Anor",
+          "Frantic Search"
+        ],
+        "library_removed": [
+          "Blasphemous Act",
+          "Flame of Anor",
+          "Frantic Search",
+          "Swords to Plowshares"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Vivi Ornitier",
+          "Wheel of Fortune"
+        ],
+        "grave_added": [
+          "Mystical Tutor",
+          "Path to Exile"
+        ],
+        "library_removed": [
+          "Mystical Tutor",
+          "Path to Exile",
+          "Vivi Ornitier",
+          "Wheel of Fortune"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971035,
+    "block": 142,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971122,
+    "block": 155,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971209,
+    "block": 166,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971213,
+    "block": 166,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971217,
+    "block": 167,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, the Firemind"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, the Firemind"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971260,
+    "block": 174,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971269,
+    "block": 175,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Blasphemous Act",
+          "Swords to Plowshares"
+        ],
+        "grave_added": [
+          "Flame of Anor",
+          "Frantic Search"
+        ],
+        "library_removed": [
+          "Blasphemous Act",
+          "Flame of Anor",
+          "Frantic Search",
+          "Swords to Plowshares"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971281,
+    "block": 177,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971284,
+    "block": 177,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      }
+    ]
+  },
+  {
+    "seed": 971562,
+    "block": 215,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971876,
+    "block": 259,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Visionary"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Visionary"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971898,
+    "block": 262,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971946,
+    "block": 268,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, the Firemind"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, the Firemind"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 971980,
+    "block": 272,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 972034,
+    "block": 280,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 972038,
+    "block": 280,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 972069,
+    "block": 285,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, the Firemind"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, the Firemind"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 972300,
+    "block": 313,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 972326,
+    "block": 318,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 972558,
+    "block": 352,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 972582,
+    "block": 356,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 972723,
+    "block": 375,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 972764,
+    "block": 381,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 972890,
+    "block": 396,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 972909,
+    "block": 399,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Visionary"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Visionary"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 973352,
+    "block": 457,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      },
+      {
+        "card": "Brain Freeze",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": 3
+      }
+    ]
+  },
+  {
+    "seed": 973390,
+    "block": 463,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 973465,
+    "block": 472,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Path to Exile",
+          "Swords to Plowshares"
+        ],
+        "grave_added": [
+          "Flame of Anor",
+          "Frantic Search"
+        ],
+        "library_removed": [
+          "Flame of Anor",
+          "Frantic Search",
+          "Path to Exile",
+          "Swords to Plowshares"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 973466,
+    "block": 472,
+    "outcome": "loss",
+    "historical": "loss",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [
+          "Niv-Mizzet, Parun"
+        ],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [
+          "Niv-Mizzet, Parun"
+        ],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Gifts Ungiven",
+        "new_permanents": [],
+        "hand_added": [
+          "Path to Exile",
+          "Wizard's Staff"
+        ],
+        "grave_added": [
+          "Blasphemous Act",
+          "Swords to Plowshares"
+        ],
+        "library_removed": [
+          "Blasphemous Act",
+          "Path to Exile",
+          "Swords to Plowshares",
+          "Wizard's Staff"
+        ],
+        "milled": null
+      }
+    ]
+  },
+  {
+    "seed": 973600,
+    "block": 490,
+    "outcome": "win",
+    "historical": "win",
+    "observations_match": true,
+    "resolutions": [
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      },
+      {
+        "card": "Dragonstorm",
+        "new_permanents": [],
+        "hand_added": [],
+        "grave_added": [],
+        "library_removed": [],
+        "milled": null
+      }
+    ]
+  }
+]

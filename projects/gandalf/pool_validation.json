@@ -35,10 +35,13 @@
       "rules": [
         "projects/gandalf/pool_cards.py",
         "projects/gandalf/v1_cards.py",
-        "projects/gandalf/effects.py"
+        "projects/gandalf/effects.py",
+        "projects/gandalf/card_decisions.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_intuition_and_gifts_split_distinct_names"
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_intuition_and_gifts_split_distinct_names",
+        "projects/gandalf/tests/test_card_decisions.py::CardDecisionTests.test_gifts_recovery_changes_grave_value",
+        "projects/gandalf/tests/test_card_decisions.py::CardDecisionTests.test_gifts_distinct_cards_and_adversarial_split"
       ]
     },
     "Helping Hand": {
@@ -78,7 +81,8 @@
         "projects/gandalf/effects.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_dragonstorm_puts_dragon_without_cast"
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_dragonstorm_puts_dragon_without_cast",
+        "projects/gandalf/tests/test_card_decisions.py::CardDecisionTests.test_dragonstorm_storm_exhausts_available_dragons"
       ]
     },
     "Fierce Guardianship": {
@@ -138,7 +142,8 @@
         "projects/gandalf/effects.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_storm_copies_do_not_count_as_casts"
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_storm_copies_do_not_count_as_casts",
+        "projects/gandalf/tests/test_card_decisions.py::CardDecisionTests.test_brain_freeze_storm_copies_mill_three_each"
       ]
     },
     "Complete the Circuit": {
@@ -785,10 +790,14 @@
       "rules": [
         "projects/gandalf/pool_cards.py",
         "projects/gandalf/v1_cards.py",
-        "projects/gandalf/effects.py"
+        "projects/gandalf/effects.py",
+        "projects/gandalf/card_decisions.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_solve_and_step_through"
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_solve_and_step_through",
+        "projects/gandalf/tests/test_card_decisions.py::CardDecisionTests.test_wizardcycling_pays_discards_and_tutors_without_casting",
+        "projects/gandalf/tests/test_card_decisions.py::CardDecisionTests.test_step_through_does_not_retarget_on_resolution",
+        "projects/gandalf/tests/test_card_decisions.py::CardDecisionTests.test_step_through_requires_two_legal_targets"
       ]
     },
     "Taunt from the Rampart": {
