@@ -16,6 +16,27 @@ class LandMetricsTests(unittest.TestCase):
         self.assertEqual(r['t4'], ['Polluted Delta', 'Swamp'])
         self.assertEqual(r['drawn_natural'], ['Polluted Delta'])
 
+    def test_fetch_source_is_played_even_without_land_event(self):
+        base = dict(drawn=['Arid Mesa'], played=[], t4=['Arid Mesa'])
+        events = [dict(event='fetch', card='Arid Mesa', target='Plains#2'),
+                  dict(event='land', card='Plains#2', fetched=True, round=2, active=0)]
+        r = include_fetches(base, events, 0)
+        self.assertEqual(r['played'], ['Arid Mesa', 'Plains'])
+        self.assertEqual(r['fetch_sources'], ['Arid Mesa'])
+        self.assertEqual(r['t4'], ['Arid Mesa', 'Plains'])
+
+    def test_real_pilot_fetch_source_and_target(self):
+        from .mana_matrix_tests import fixture, land
+        t = fixture('Arid Mesa')
+        land(t, 'Arid Mesa')
+        events = t.log
+        target = t.name(t.lands()[0])
+        r = include_fetches(dict(drawn=['Arid Mesa'], played=[], t4=['Arid Mesa']), events, 0)
+        self.assertIn('Arid Mesa', r['played'])
+        self.assertIn(target, r['drawn'])
+        self.assertIn(target, r['played'])
+        self.assertIn(target, r['t4'])
+
     def test_t4_cutoff_and_failed_fetch(self):
         events = [
             dict(event='fetch', card='Fetch', target='Never entered#1'),

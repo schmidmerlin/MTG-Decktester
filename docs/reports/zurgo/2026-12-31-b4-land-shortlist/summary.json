@@ -1,0 +1,13 @@
+{
+  "report_title": "Zurgo B4 · Land-Shortlist 5 × 6",
+  "description": "30 Einzelwechsel mit je 300 Versuchen und einer gemeinsamen Referenz. Drawn, Played und T4 enthalten erfolgreiche Fetch-Ziele. Kartenwerte aus allen gültigen Spielen, Referenz einmal gezählt. Played für Fetchländer selbst fehlt in diesem Lauf. Die Quelle wurde nicht protokolliert und ist nicht rekonstruierbar.",
+  "completed": 9234,
+  "wins": 1944,
+  "technical_limits": 66,
+  "outcomes": {
+    "B4 loss": 7290,
+    "B4 win": 1944,
+    "B4 limit": 63,
+    "B4 technical_limit": 3
+  }
+}

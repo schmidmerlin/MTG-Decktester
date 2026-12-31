@@ -1,0 +1,160 @@
+{
+  "arms": 31,
+  "attempts": 9300,
+  "elapsed_seconds": 272.343907298,
+  "outcomes": {
+    "pair-06": {
+      "loss": 232,
+      "win": 66,
+      "limit": 2
+    },
+    "pair-01": {
+      "loss": 236,
+      "win": 62,
+      "limit": 2
+    },
+    "pair-03": {
+      "loss": 234,
+      "win": 64,
+      "limit": 2
+    },
+    "pair-05": {
+      "loss": 236,
+      "win": 62,
+      "limit": 2
+    },
+    "pair-04": {
+      "loss": 236,
+      "win": 62,
+      "limit": 2
+    },
+    "pair-02": {
+      "loss": 236,
+      "win": 62,
+      "limit": 2
+    },
+    "pair-07": {
+      "loss": 236,
+      "win": 62,
+      "limit": 2
+    },
+    "pair-08": {
+      "loss": 236,
+      "win": 62,
+      "limit": 2
+    },
+    "pair-09": {
+      "loss": 234,
+      "win": 64,
+      "limit": 2
+    },
+    "pair-10": {
+      "loss": 236,
+      "win": 62,
+      "limit": 2
+    },
+    "pair-11": {
+      "loss": 236,
+      "win": 62,
+      "limit": 2
+    },
+    "pair-13": {
+      "loss": 235,
+      "win": 63,
+      "limit": 2
+    },
+    "pair-12": {
+      "loss": 232,
+      "win": 66,
+      "limit": 2
+    },
+    "pair-15": {
+      "loss": 235,
+      "win": 63,
+      "limit": 2
+    },
+    "pair-16": {
+      "loss": 237,
+      "win": 61,
+      "limit": 2
+    },
+    "pair-14": {
+      "loss": 236,
+      "win": 62,
+      "limit": 2
+    },
+    "pair-21": {
+      "loss": 235,
+      "win": 63,
+      "limit": 2
+    },
+    "pair-20": {
+      "loss": 236,
+      "win": 62,
+      "limit": 2
+    },
+    "pair-19": {
+      "loss": 235,
+      "win": 63,
+      "limit": 2
+    },
+    "pair-22": {
+      "loss": 237,
+      "win": 61,
+      "limit": 2
+    },
+    "pair-17": {
+      "loss": 237,
+      "win": 61,
+      "limit": 2
+    },
+    "pair-18": {
+      "loss": 232,
+      "win": 65,
+      "technical_limit": 1,
+      "limit": 2
+    },
+    "pair-25": {
+      "loss": 233,
+      "win": 64,
+      "limit": 3
+    },
+    "pair-26": {
+      "loss": 235,
+      "win": 63,
+      "limit": 2
+    },
+    "pair-23": {
+      "loss": 237,
+      "win": 61,
+      "limit": 2
+    },
+    "pair-24": {
+      "loss": 232,
+      "win": 65,
+      "technical_limit": 1,
+      "limit": 2
+    },
+    "pair-27": {
+      "loss": 238,
+      "win": 60,
+      "limit": 2
+    },
+    "pair-29": {
+      "loss": 235,
+      "win": 63,
+      "limit": 2
+    },
+    "pair-30": {
+      "loss": 235,
+      "win": 62,
+      "limit": 2,
+      "technical_limit": 1
+    },
+    "pair-28": {
+      "loss": 236,
+      "win": 62,
+      "limit": 2
+    }
+  }
+}

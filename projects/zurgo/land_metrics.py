@@ -10,8 +10,11 @@ def include_fetches(summary, events, seat):
     drawn = set(summary.get('drawn', ()))
     played = set(summary.get('played', ()))
     early = set(summary.get('t4', ()))
-    fetched, fetched_early = set(), set()
+    fetched, fetched_early, sources = set(), set(), set()
+    pending_source = None
     for event in events:
+        if event.get('event') == 'fetch' and isinstance(event.get('card'), str):
+            pending_source = (event['card'].rsplit('#', 1)[0], event.get('target'))
         # Count the target only after it actually enters the battlefield.
         if event.get('event') != 'land' or not event.get('fetched'):
             continue
@@ -19,6 +22,9 @@ def include_fetches(summary, events, seat):
         if not isinstance(card, str):
             continue
         name = card.rsplit('#', 1)[0]
+        if pending_source and pending_source[1] == card:
+            sources.add(pending_source[0])
+        pending_source = None
         fetched.add(name)
         rnd = event.get('round', 999)
         # Same own-turn cutoff as the standard Zurgo T4 summarizer.
@@ -26,11 +32,12 @@ def include_fetches(summary, events, seat):
             fetched_early.add(name)
     result.update(
         drawn_natural=sorted(drawn),
-        played_direct_or_fetched=sorted(played | fetched),
+        played_direct_or_fetched=sorted(played | fetched | sources),
+        fetch_sources=sorted(sources),
         fetched=sorted(fetched),
         fetched_t4=sorted(fetched_early),
         drawn=sorted(drawn | fetched),
-        played=sorted(played | fetched),
+        played=sorted(played | fetched | sources),
         t4=sorted(early | fetched_early),
     )
     return result

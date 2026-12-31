@@ -1,0 +1,11 @@
+{
+  "issue": "Fetch source was absent from Played; fetched targets were included.",
+  "affected": "Played for fetch lands only; marked unavailable in cards.csv.",
+  "original_source_sha256": "3c15c8e28c3f52906bbf6bb959b27b38a608088c3b963652a4e56071902d5121",
+  "corrected_source_sha256": "c00e141aae552d21ec1297cdd5fcedc2c70f360f4be37c4ecebd025eea6ffaee",
+  "additional_simulations": 0,
+  "tests": [
+    "projects.zurgo.land_metrics_tests",
+    "projects.zurgo.mana_matrix_tests"
+  ]
+}

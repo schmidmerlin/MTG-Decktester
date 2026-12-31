@@ -1,0 +1,20 @@
+{
+  "reference": "b4-36-land-revert",
+  "in_cards": [
+    "Verdant Catacombs",
+    "Polluted Delta",
+    "Windswept Heath",
+    "Flooded Strand",
+    "Ancient Tomb"
+  ],
+  "out_cards": [
+    "Mountain",
+    "Arena of Glory",
+    "Savai Triome",
+    "Caves of Koilos",
+    "Malakir Rebirth // Malakir Mire",
+    "Mana Confluence"
+  ],
+  "n": 300,
+  "arms": 31
+}
