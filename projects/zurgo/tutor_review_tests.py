@@ -75,7 +75,7 @@ class TutorReviewTests(unittest.TestCase):
         self.assertTrue(t.cast_action('Gamble#1'))
         self.assertNotIn('Blood Artist#1', t.hand)
 
-    def test_top_search_counts_as_tutor_and_draw(self):
+    def test_top_search_counts_only_as_tutor_draw(self):
         from projects.zurgo.run_b3_presence import summarize
         t = table_t('Vampiric Tutor', 'Blood Artist')
         mana(t)
@@ -85,5 +85,18 @@ class TutorReviewTests(unittest.TestCase):
         t.draw('turn')
         result = summarize(dict(events=t.log, seat=0, outcome='win'))
         self.assertIn('Blood Artist', result['tutored'])
-        self.assertIn('Blood Artist', result['drawn'])
+        self.assertNotIn('Blood Artist', result['drawn'])
         self.assertNotIn('Blood Artist', result['drawn_natural'])
+
+class TutorBoardMetricTests(unittest.TestCase):
+    def test_direct_board_tutor_is_played_without_draw(self):
+        from projects.zurgo.run_b3_presence import summarize
+        t = table_t('Blood Artist')
+        t.library = ['Blood Artist#1']
+        permanent = t.put_tutored_on_battlefield('Blood Artist#1', 'Board tutor')
+        self.assertIsNotNone(permanent)
+        result = summarize(dict(events=list(t.log), seat=0, outcome='win'))
+        self.assertIn('Blood Artist', result['played'])
+        self.assertNotIn('Blood Artist', result['drawn'])
+        self.assertNotIn('Blood Artist', result['tutored'])
+        self.assertEqual(result['tutor_board_access'][0]['source'], 'Board tutor')
