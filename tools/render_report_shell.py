@@ -20,7 +20,7 @@ COLORS = {
 }
 HEADERS = ("Bracket", "Card", "Origin", "Category", "In-deck N", "In-deck WR",
            "Drawn N", "Drawn WR", "Played N", "Played WR", "T4 N", "T4 WR",
-           "Rank sum", "Tutor N", "Tutor WR", "Coverage", "Assessment", "Status",
+           "Rank sum", "Tutor Draw N", "Tutor Draw WR", "Coverage", "Assessment", "Status",
            "Recommendation", "In blocks", "Out blocks", "Out games", "Reason")
 
 
