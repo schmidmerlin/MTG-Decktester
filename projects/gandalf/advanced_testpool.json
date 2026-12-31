@@ -1,0 +1,24 @@
+{
+  "name": "Gandalf advanced retest pool",
+  "status": "deferred",
+  "reference_unchanged": true,
+  "source": "throughput-b3-round2-c4-safe-n500",
+  "notes": "Separate shortlist for later targeted retesting. Inclusion does not authorise a simulation or change the active pool.",
+  "cards": [
+    {
+      "card": "Swords to Plowshares",
+      "drawn_n": 403,
+      "drawn_wr": 46.650124069478906
+    },
+    {
+      "card": "Jeska's Will",
+      "drawn_n": 473,
+      "drawn_wr": 49.471458773784356
+    },
+    {
+      "card": "Mana Drain",
+      "drawn_n": 481,
+      "drawn_wr": 50.103950103950105
+    }
+  ]
+}
