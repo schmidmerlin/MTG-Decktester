@@ -1,0 +1,17 @@
+{
+  "attempts": 900,
+  "elapsed_seconds": 78.03873112899987,
+  "outcomes": {
+    "pair-02": {
+      "loss": 226,
+      "win": 73,
+      "limit": 1
+    },
+    "pair-01": {
+      "loss": 229,
+      "win": 69,
+      "limit": 1,
+      "technical_limit": 1
+    }
+  }
+}

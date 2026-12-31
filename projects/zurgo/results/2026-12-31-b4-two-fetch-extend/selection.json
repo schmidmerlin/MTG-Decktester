@@ -1,0 +1,13 @@
+{
+  "pairs": [
+    [
+      "Scalding Tarn",
+      "Mountain"
+    ],
+    [
+      "Windswept Heath",
+      "Mana Confluence"
+    ]
+  ],
+  "reference_once_per_cohort": true
+}

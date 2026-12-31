@@ -1,0 +1,13 @@
+{
+  "report_title": "Zurgo B4 · Two fetch extensions",
+  "description": "Nur die beiden angeforderten Wechsel. Kartenwerte aus den relevanten Kohorten und einmaligen Referenzen. Played für Fetch-Quellen nur aus den neueren Kohorten.",
+  "completed": 2383,
+  "wins": 546,
+  "technical_limits": 17,
+  "outcomes": {
+    "B4 loss": 1837,
+    "B4 win": 546,
+    "B4 limit": 13,
+    "B4 technical_limit": 4
+  }
+}
