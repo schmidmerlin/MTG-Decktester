@@ -33,3 +33,9 @@ current assignment and its scope.
   The autonomous total budget is 5,000 games per assignment. Large projects
   may use up to 20,000 only with explicit budget authorisation. See
   [Swap Tests](docs/SWAP_TESTS.md). Never infer an N1000 command.
+
+- Preserve user-specified pilot behaviour and access provenance. Before
+  changing tutor priorities or metric definitions, read
+  [Intended behaviour](projects/zurgo/INTENDED_BEHAVIOUR.md) and
+  [Reporting](docs/REPORTING.md). Do not silently revert a user override.
+  Add or run regression tests for affected paths.
