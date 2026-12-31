@@ -1,0 +1,229 @@
+{
+  "bracket": "B4",
+  "lands": 36,
+  "commander": [
+    "Zurgo Stormrender"
+  ],
+  "maindeck": [
+    "Adeline, Resplendent Cathar",
+    "Ainok Strike Leader",
+    "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+    "Anguished Unmaking",
+    "Anim Pakal, Thousandth Moon",
+    "Arabella, Abandoned Doll",
+    "Blood Artist",
+    "Arena of Glory",
+    "Arid Mesa",
+    "Marionette Apprentice",
+    "Aurelia, the Warleader",
+    "Battlefield Forge",
+    "Belladonna Took",
+    "Blazemire Verge",
+    "Bleachbone Verge",
+    "Blood Crypt",
+    "Bloodstained Mire",
+    "Battle Angels of Tyr",
+    "Caesar, Legion's Emperor",
+    "Caves of Koilos",
+    "Charismatic Conqueror",
+    "City of Brass",
+    "Flare of Fortitude",
+    "Command Tower",
+    "Deflecting Swat",
+    "Delney, Streetwise Lookout",
+    "Despark",
+    "Dire Tactics",
+    "Dollmaker's Shop // Porcelain Gallery",
+    "Arcane Signet",
+    "Eiganjo, Seat of the Empire",
+    "Elas il-Kor, Sadistic Pilgrim",
+    "Elspeth, Storm Slayer",
+    "Endless Foot Assault",
+    "Esper Sentinel",
+    "Exotic Orchard",
+    "Fell the Profane // Fell Mire",
+    "Firebender Ascension",
+    "Flawless Maneuver",
+    "General Kreat, the Boltbringer",
+    "Carrion Feeder",
+    "Godless Shrine",
+    "Ragavan, Nimble Pilferer",
+    "Grim Hireling",
+    "Hammers of Moradin",
+    "Hero of Bladehold",
+    "Isshin, Two Heavens as One",
+    "Lightning Greaves",
+    "Luxury Suite",
+    "Malakir Rebirth // Malakir Mire",
+    "Mana Confluence",
+    "Mardu Siegebreaker",
+    "Marsh Flats",
+    "Gravecrawler",
+    "Blade Historian",
+    "Minas Tirith",
+    "Mondrak, Glory Dominus",
+    "Mountain",
+    "Mountain",
+    "Myrel, Shield of Argive",
+    "Ocelot Pride",
+    "Path to Exile",
+    "Phyrexian Altar",
+    "Phyrexian Tower",
+    "Pitiless Plunderer",
+    "Plains",
+    "Plains",
+    "Professional Face-Breaker",
+    "Purphoros, God of the Forge",
+    "Dark Ritual",
+    "Redoubled Stormsinger",
+    "Reflecting Pool",
+    "Venerated Stormsinger",
+    "Sacred Foundry",
+    "Savai Triome",
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+    "Shadowy Backstreet",
+    "Shizo, Death's Storehouse",
+    "Skullclamp",
+    "Sokenzan, Crucible of Defiance",
+    "Sol Ring",
+    "Spectator Seating",
+    "Stadium Headliner",
+    "Sunbillow Verge",
+    "Swamp",
+    "Swamp",
+    "Swamp",
+    "Swords to Plowshares",
+    "Karlach, Fury of Avernus",
+    "Talisman of Hierarchy",
+    "Teferi's Protection",
+    "Untimely Malfunction",
+    "Vault of Champions",
+    "Viscera Seer",
+    "Voice of Victory",
+    "Warleader's Call",
+    "Warren Soultrader",
+    "Windcrag Siege",
+    "Talisman of Conviction"
+  ],
+  "testpool": [
+    "Ophiomancer",
+    "Pyroblast",
+    "Red Elemental Blast",
+    "Dawn's Truce",
+    "Ashnod's Altar",
+    "Boros Charm",
+    "Clever Concealment",
+    "Dolmen Gate",
+    "Mayhem Devil",
+    "Yawgmoth, Thran Physician"
+  ],
+  "land_candidates": [
+    "Verdant Catacombs",
+    "Polluted Delta",
+    "Windswept Heath",
+    "Flooded Strand",
+    "Ancient Tomb"
+  ],
+  "accepted_swaps": [
+    [
+      "Venerated Stormsinger",
+      "Rising of the Day"
+    ],
+    [
+      "Gravecrawler",
+      "Martyr's Cause"
+    ],
+    [
+      "Marionette Apprentice",
+      "Ashnod's Altar"
+    ],
+    [
+      "Karlach, Fury of Avernus",
+      "Talisman of Conviction"
+    ],
+    [
+      "Ragavan, Nimble Pilferer",
+      "Grand Crescendo"
+    ],
+    [
+      "Dark Ritual",
+      "Reconnaissance"
+    ],
+    [
+      "Blood Artist",
+      "Arcane Signet"
+    ],
+    [
+      "Carrion Feeder",
+      "Goblin Bombardment"
+    ],
+    [
+      "Battle Angels of Tyr",
+      "Boros Charm"
+    ],
+    [
+      "Flare of Fortitude",
+      "Clever Concealment"
+    ],
+    [
+      "Arcane Signet",
+      "Dolmen Gate"
+    ],
+    [
+      "Blade Historian",
+      "Mayhem Devil"
+    ],
+    [
+      "Talisman of Conviction",
+      "Yawgmoth, Thran Physician"
+    ]
+  ],
+  "deck_sha256": "d1bcdb4fe833bce6959e8e029d1b6f657eff952619f76dff11d5cbfaf2e7e2ed",
+  "testpool_sources": {
+    "new_candidates": [
+      "Blade Historian",
+      "Ophiomancer",
+      "Pyroblast",
+      "Red Elemental Blast",
+      "Dawn's Truce"
+    ],
+    "previously_removed": [
+      "Ashnod's Altar",
+      "Arcane Signet",
+      "Boros Charm",
+      "Clever Concealment",
+      "Dolmen Gate",
+      "Mayhem Devil",
+      "Yawgmoth, Thran Physician"
+    ]
+  },
+  "land_swap_review": {
+    "reference": "projects/zurgo/experiments/b4-36-retest-pool/list.json",
+    "promising_in": [
+      "Verdant Catacombs",
+      "Polluted Delta",
+      "Windswept Heath",
+      "Flooded Strand"
+    ],
+    "promising_out": [
+      "Mountain",
+      "Arena of Glory",
+      "Savai Triome",
+      "Caves of Koilos"
+    ],
+    "previous_net_swaps": [
+      {
+        "in": "Polluted Delta",
+        "out": "Malakir Rebirth // Malakir Mire",
+        "note": "Sequential via Turbulent Moor; not a direct isolated confirmation."
+      },
+      {
+        "in": "Ancient Tomb",
+        "out": "Mana Confluence",
+        "note": "Tested after the preceding land changes."
+      }
+    ],
+    "evidence": "projects/zurgo/results/2026-12-31-b4-land-sequential",
+    "status": "Candidates only; no land changes applied."
+  }
+}
