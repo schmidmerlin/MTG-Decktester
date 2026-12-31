@@ -1,0 +1,73 @@
+tutor,target,searched_n,searched_wins,searched_wr,accessed_n,accessed_wins,accessed_wr,played_n,played_wins,played_wr,access_then_play_n,access_then_play_wins,access_then_play_wr
+Demonic Tutor,Sol Ring,12,1,8.333333333333334,12,1,8.333333333333334,12,1,8.333333333333334,12,1,8.333333333333334
+Demonic Tutor,Flawless Maneuver,10,3,30.0,10,3,30.0,2,1,50.0,2,1,50.0
+Demonic Tutor,Viscera Seer,10,2,20.0,10,2,20.0,10,2,20.0,10,2,20.0
+Demonic Tutor,Ainok Strike Leader,8,0,0.0,8,0,0.0,8,0,0.0,8,0,0.0
+Demonic Tutor,Warren Soultrader,7,2,28.571428571428573,7,2,28.571428571428573,7,2,28.571428571428573,7,2,28.571428571428573
+Demonic Tutor,Marsh Flats,4,1,25.0,4,1,25.0,0,0,,0,0,
+Demonic Tutor,Swords to Plowshares,4,0,0.0,4,0,0.0,3,0,0.0,3,0,0.0
+Demonic Tutor,"Anim Pakal, Thousandth Moon",3,1,33.333333333333336,3,1,33.333333333333336,3,1,33.333333333333336,3,1,33.333333333333336
+Demonic Tutor,Dire Tactics,2,0,0.0,2,0,0.0,0,0,,0,0,
+Demonic Tutor,"Caesar, Legion's Emperor",1,0,0.0,1,0,0.0,0,0,,0,0,
+Demonic Tutor,Deflecting Swat,1,0,0.0,1,0,0.0,0,0,,0,0,
+Demonic Tutor,Esper Sentinel,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Demonic Tutor,"Ragavan, Nimble Pilferer",1,1,100.0,1,1,100.0,1,1,100.0,1,1,100.0
+Demonic Tutor,Teferi's Protection,1,1,100.0,1,1,100.0,0,0,,0,0,
+Diabolic Intent,Ainok Strike Leader,10,2,20.0,10,2,20.0,10,2,20.0,10,2,20.0
+Diabolic Intent,"Anim Pakal, Thousandth Moon",10,1,10.0,10,1,10.0,9,1,11.11111111111111,9,1,11.11111111111111
+Diabolic Intent,Sol Ring,10,0,0.0,10,0,0.0,10,0,0.0,10,0,0.0
+Diabolic Intent,Flawless Maneuver,7,2,28.571428571428573,7,2,28.571428571428573,1,0,0.0,1,0,0.0
+Diabolic Intent,Viscera Seer,7,1,14.285714285714286,7,1,14.285714285714286,7,1,14.285714285714286,7,1,14.285714285714286
+Diabolic Intent,Marsh Flats,6,0,0.0,6,0,0.0,0,0,,0,0,
+Diabolic Intent,Warren Soultrader,6,2,33.333333333333336,6,2,33.333333333333336,5,2,40.0,5,2,40.0
+Diabolic Intent,Swords to Plowshares,3,0,0.0,3,0,0.0,2,0,0.0,2,0,0.0
+Diabolic Intent,"Caesar, Legion's Emperor",1,0,0.0,1,0,0.0,0,0,,0,0,
+Diabolic Intent,"Delney, Streetwise Lookout",1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Diabolic Intent,Dire Tactics,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Diabolic Intent,"Elas il-Kor, Sadistic Pilgrim",1,1,100.0,1,1,100.0,1,1,100.0,1,1,100.0
+Diabolic Intent,"Ragavan, Nimble Pilferer",1,1,100.0,1,1,100.0,1,1,100.0,1,1,100.0
+Enlightened Tutor,"Arabella, Abandoned Doll",18,5,27.77777777777778,15,5,33.333333333333336,15,5,33.333333333333336,15,5,33.333333333333336
+Enlightened Tutor,Arcane Signet,16,0,0.0,16,0,0.0,15,0,0.0,15,0,0.0
+Enlightened Tutor,Phyrexian Altar,15,5,33.333333333333336,12,4,33.333333333333336,13,5,38.46153846153846,12,4,33.333333333333336
+Enlightened Tutor,Sol Ring,10,3,30.0,10,3,30.0,10,3,30.0,10,3,30.0
+Enlightened Tutor,Esper Sentinel,3,0,0.0,3,0,0.0,3,0,0.0,3,0,0.0
+Gamble,Sol Ring,19,2,10.526315789473685,19,2,10.526315789473685,15,2,13.333333333333334,15,2,13.333333333333334
+Gamble,Flawless Maneuver,9,4,44.44444444444444,9,4,44.44444444444444,2,1,50.0,2,1,50.0
+Gamble,Warren Soultrader,8,3,37.5,8,3,37.5,5,2,40.0,5,2,40.0
+Gamble,Ainok Strike Leader,7,1,14.285714285714286,7,1,14.285714285714286,7,1,14.285714285714286,7,1,14.285714285714286
+Gamble,Viscera Seer,5,1,20.0,5,1,20.0,3,0,0.0,3,0,0.0
+Gamble,"Anim Pakal, Thousandth Moon",4,1,25.0,4,1,25.0,4,1,25.0,4,1,25.0
+Gamble,Arcane Signet,3,1,33.333333333333336,3,1,33.333333333333336,1,0,0.0,1,0,0.0
+Gamble,Deflecting Swat,2,0,0.0,2,0,0.0,1,0,0.0,1,0,0.0
+Gamble,Swords to Plowshares,2,1,50.0,2,1,50.0,1,1,100.0,1,1,100.0
+Gamble,"Elas il-Kor, Sadistic Pilgrim",1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Gamble,Esper Sentinel,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Gamble,Marsh Flats,1,1,100.0,1,1,100.0,0,0,,0,0,
+Gamble,"Ragavan, Nimble Pilferer",1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Gamble,Teferi's Protection,1,1,100.0,1,1,100.0,0,0,,0,0,
+Imperial Seal,Warren Soultrader,13,6,46.15384615384615,11,5,45.45454545454545,12,6,50.0,11,5,45.45454545454545
+Imperial Seal,Ainok Strike Leader,10,0,0.0,10,0,0.0,10,0,0.0,10,0,0.0
+Imperial Seal,Flawless Maneuver,10,3,30.0,9,3,33.333333333333336,0,0,,0,0,
+Imperial Seal,Sol Ring,9,0,0.0,9,0,0.0,9,0,0.0,9,0,0.0
+Imperial Seal,"Anim Pakal, Thousandth Moon",8,2,25.0,7,2,28.571428571428573,7,2,28.571428571428573,7,2,28.571428571428573
+Imperial Seal,Arcane Signet,5,1,20.0,5,1,20.0,5,1,20.0,5,1,20.0
+Imperial Seal,Deflecting Swat,2,0,0.0,2,0,0.0,1,0,0.0,1,0,0.0
+Imperial Seal,"Caesar, Legion's Emperor",1,0,0.0,0,0,,0,0,,0,0,
+Imperial Seal,Esper Sentinel,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Imperial Seal,"Karlach, Fury of Avernus",1,0,0.0,0,0,,0,0,,0,0,
+Imperial Seal,Marsh Flats,1,0,0.0,1,0,0.0,0,0,,0,0,
+Imperial Seal,"Ragavan, Nimble Pilferer",1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Imperial Seal,Teferi's Protection,1,1,100.0,1,1,100.0,0,0,,0,0,
+Vampiric Tutor,Warren Soultrader,12,6,50.0,11,5,45.45454545454545,12,6,50.0,11,5,45.45454545454545
+Vampiric Tutor,Flawless Maneuver,10,3,30.0,9,3,33.333333333333336,0,0,,0,0,
+Vampiric Tutor,Ainok Strike Leader,9,0,0.0,9,0,0.0,9,0,0.0,9,0,0.0
+Vampiric Tutor,Sol Ring,9,0,0.0,9,0,0.0,9,0,0.0,9,0,0.0
+Vampiric Tutor,"Anim Pakal, Thousandth Moon",8,2,25.0,7,2,28.571428571428573,7,2,28.571428571428573,7,2,28.571428571428573
+Vampiric Tutor,Arcane Signet,5,1,20.0,5,1,20.0,5,1,20.0,5,1,20.0
+Vampiric Tutor,Deflecting Swat,2,0,0.0,2,0,0.0,1,0,0.0,1,0,0.0
+Vampiric Tutor,"Ragavan, Nimble Pilferer",2,1,50.0,2,1,50.0,2,1,50.0,2,1,50.0
+Vampiric Tutor,"Caesar, Legion's Emperor",1,0,0.0,0,0,,0,0,,0,0,
+Vampiric Tutor,Esper Sentinel,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Vampiric Tutor,"Karlach, Fury of Avernus",1,0,0.0,0,0,,0,0,,0,0,
+Vampiric Tutor,Marsh Flats,1,0,0.0,1,0,0.0,0,0,,0,0,
+Vampiric Tutor,Teferi's Protection,1,1,100.0,1,1,100.0,0,0,,0,0,
