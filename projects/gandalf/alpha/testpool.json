@@ -1,0 +1,236 @@
+{
+  "status": "candidate pool only",
+  "reference": "fixed-four-b3-n1000 / fixed-four-b4-n600",
+  "notes": [
+    "No deck changes or simulations authorised by this pool.",
+    "GC status follows the December 14, 2026 Wizards list.",
+    "Validate unimplemented card paths before any simulation.",
+    "Explicit cut protection remains in cut_protection.json."
+  ],
+  "already_in_main": [
+    "Third Path Iconoclast",
+    "Savage Beating",
+    "Jeska's Will",
+    "Frantic Search",
+    "Quantum Misalignment",
+    "Talrand, Sky Summoner",
+    "Flashback",
+    "Monastery Mentor",
+    "Storm of Souls"
+  ],
+  "cards": [
+    {
+      "card": "Sakashima the Impostor",
+      "game_changer": false,
+      "sources": [
+        "Previous remaining pool",
+        "Previous active pool",
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Sakashima+the+Impostor%22"
+    },
+    {
+      "card": "Mana Drain",
+      "game_changer": true,
+      "sources": [
+        "Previous remaining pool",
+        "Previous active pool",
+        "Reviewed historical candidates",
+        "Selected interaction candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Mana+Drain%22"
+    },
+    {
+      "card": "Fierce Guardianship",
+      "game_changer": true,
+      "sources": [
+        "Previous remaining pool",
+        "Previous active pool",
+        "Reviewed historical candidates",
+        "Selected interaction candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Fierce+Guardianship%22"
+    },
+    {
+      "card": "Swords to Plowshares",
+      "game_changer": false,
+      "sources": [
+        "Previous remaining pool"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Swords+to+Plowshares%22"
+    },
+    {
+      "card": "Thousand-Year Storm",
+      "game_changer": false,
+      "sources": [
+        "Previous remaining pool"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Thousand-Year+Storm%22"
+    },
+    {
+      "card": "Ashling, Rekindled",
+      "game_changer": false,
+      "sources": [
+        "Previous remaining pool"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Ashling%2C+Rekindled%22"
+    },
+    {
+      "card": "Storm-Kiln Artist",
+      "game_changer": false,
+      "sources": [
+        "Previous remaining pool",
+        "Selected value candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Storm-Kiln+Artist%22"
+    },
+    {
+      "card": "The Emperor of Palamecia",
+      "game_changer": false,
+      "sources": [
+        "Previous remaining pool"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22The+Emperor+of+Palamecia%22"
+    },
+    {
+      "card": "Intuition",
+      "game_changer": true,
+      "sources": [
+        "Previous active pool",
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Intuition%22"
+    },
+    {
+      "card": "Sol Ring",
+      "game_changer": false,
+      "sources": [
+        "Previous active pool",
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Sol+Ring%22"
+    },
+    {
+      "card": "Mnemonic Deluge",
+      "game_changer": false,
+      "sources": [
+        "Previous active pool",
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Mnemonic+Deluge%22"
+    },
+    {
+      "card": "Inspired Ultimatum",
+      "game_changer": false,
+      "sources": [
+        "Previous active pool",
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Inspired+Ultimatum%22"
+    },
+    {
+      "card": "Expressive Iteration",
+      "game_changer": false,
+      "sources": [
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Expressive+Iteration%22"
+    },
+    {
+      "card": "World at War",
+      "game_changer": false,
+      "sources": [
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22World+at+War%22"
+    },
+    {
+      "card": "Unexpected Windfall",
+      "game_changer": false,
+      "sources": [
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Unexpected+Windfall%22"
+    },
+    {
+      "card": "Double Vision",
+      "game_changer": false,
+      "sources": [
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Double+Vision%22"
+    },
+    {
+      "card": "Talisman of Conviction",
+      "game_changer": false,
+      "sources": [
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Talisman+of+Conviction%22"
+    },
+    {
+      "card": "Dragonstorm",
+      "game_changer": false,
+      "sources": [
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Dragonstorm%22"
+    },
+    {
+      "card": "Whirlwind of Thought",
+      "game_changer": false,
+      "sources": [
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Whirlwind+of+Thought%22"
+    },
+    {
+      "card": "Approach of the Second Sun",
+      "game_changer": false,
+      "sources": [
+        "Reviewed historical candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Approach+of+the+Second+Sun%22"
+    },
+    {
+      "card": "Murmuring Mystic",
+      "game_changer": false,
+      "sources": [
+        "Selected value candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Murmuring+Mystic%22"
+    },
+    {
+      "card": "Surge to Victory",
+      "game_changer": false,
+      "sources": [
+        "Selected value candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Surge+to+Victory%22"
+    },
+    {
+      "card": "Cyclonic Rift",
+      "game_changer": true,
+      "sources": [
+        "Selected interaction candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Cyclonic+Rift%22"
+    },
+    {
+      "card": "Farewell",
+      "game_changer": true,
+      "sources": [
+        "Selected interaction candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Farewell%22"
+    },
+    {
+      "card": "Winds of Abandon",
+      "game_changer": false,
+      "sources": [
+        "Selected interaction candidates"
+      ],
+      "scryfall": "https://scryfall.com/search?q=%21%22Winds+of+Abandon%22"
+    }
+  ]
+}
