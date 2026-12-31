@@ -121,8 +121,8 @@ Quelllauf, zusätzliche Partien und zusammengeführte N getrennt ausweisen. Jede
 
 Use this optional step after concrete swap testing when several replacements
 may interact. Start from a frozen deck, an ordered shortlist and a declared
-bracket, budget and acceptance rule. Default to the usual paired swap design
-of up to 300 games per arm unless the user specifies another budget.
+bracket, budget and acceptance rule. Use the bounded shortlist and aggregate budget procedure below. A per-arm
+maximum is not a target for every arm.
 
 1. Compare the first replacement with the current reference using matched
    seeds, seats and opponents. Count completed games and report limits.
@@ -278,3 +278,43 @@ unless explicitly included.
 
 Use [Review Swaps](REVIEW_SWAPS.md) for the complete before/retest/after
 workflow. Swap Signal Review is its final qualification step.
+
+## Resource limits and shortlist gate
+
+Before any statistical swap run, including land and mana tests, prepare a
+plan from existing compatible results and card roles. Identify promising IN
+and weak or replaceable OUT candidates together. Normally shortlist 3–5 per
+side where available. Respect protected cards, legal deck construction and
+user overrides. Record reasons and uncertainties. Do not start a new search
+when existing evidence already answers the decision.
+
+1. Enumerate legal one-for-one pairs within the shortlist. Use a bounded
+   matrix so each promising IN and OUT can be compared across alternatives.
+   Exclude redundant or infeasible pairs with reasons. Do not enumerate
+   every possible multi-card combination.
+2. Plan a shared reference and matched seeds, seats and opponents. Reuse
+   reference results within the same compatible seed schedule. Start with
+   a small screen, normally 30–50 games per arm. Inspect paired deck wins,
+   uncertainty, role coverage and relevant behaviour. Small differences
+   are provisional. Do not treat a screen as confirmation.
+3. Confirm only decision-relevant finalists, normally up to 300 games per
+   arm in total. Reuse compatible screen games where declared. Test a
+   small combined reference on fresh seeds only if interactions could change
+   the decision. Use Sequential Swaps for ordering effects when needed,
+   rather than repeating a full matrix at every step.
+4. Before execution record the number of arms, games per arm, reference
+   reuse, confirmation and combination reserves, maximum total simulated
+   games and expected runtime from a small pilot. The default aggregate
+   ceiling is 5,000 games per assignment, including pilots, references,
+   confirmations, retries and parallel jobs. This is a ceiling, not a
+   target. A larger budget or longer per-arm run requires explicit user
+   authorisation. If the plan exceeds the ceiling, narrow the plan or ask
+   before launching. Do not silently restart a new budget in a next step.
+5. Enforce the ceiling in the runner where supported. Track actual games
+   across all jobs and stop scheduling before the cap. Stop early when
+   evidence cannot change a decision, results are inconclusive within
+   budget, or a technical issue appears. Report limits and untested
+   candidates. Never run for hours unattended merely to force a winner.
+6. Report planned versus actual games, elapsed time, reference reuse,
+   completed and failed games, candidate selection, pair matrix, uncertainty
+   and remaining budget. Record a decision before any further run.
