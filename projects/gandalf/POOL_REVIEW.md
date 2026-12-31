@@ -9,7 +9,7 @@ Baseline-WR. Alle 91 Kandidaten erreichten mindestens 100 Drawn- und 40
 T4-Beobachtungen. Der Bericht enthält alle 191 verschiedenen Karten
 inklusive Commander. Die aktive Deckliste blieb unverändert.
 
-Der kombinierte Bericht liegt unter results/pool_b3_exploration/report.html,
+Der standardisierte Bericht liegt unter results/pool_b3_exploration/standard_report/report.html,
 die vollständigen Werte samt N, Siegen, Wilson-Intervallen und Rängen in
 cards.csv. Manifest und Partiedaten erlauben eine unabhängige Prüfung.
 

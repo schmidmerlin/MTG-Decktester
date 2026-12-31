@@ -1,0 +1,14 @@
+{
+  "outcomes": {
+    "B3": {
+      "loss": 2958,
+      "win": 854,
+      "limit": 23
+    }
+  },
+  "technical_limits": 23,
+  "games": 3835,
+  "wr": 22.402938090241342,
+  "report_title": "Gandalf \u00b7 B3 \u00b7 Full-pool exploratory swaps",
+  "description": "3,835 games \u00b7 521 variants \u00b7 10-card swaps \u00b7 original list unchanged. All compatible variant games are pooled per card. Candidate coverage target 100 Drawn / 40 T4. Tutor access and draw ordinals were not recorded separately. Land metrics include successful fetch access; other cards use natural draws. 23 limits excluded; 854 wins, 2,958 losses. Global decided WR 22.40%. Reference: original Gandalf B3 list. The first 397 blocks used the original selector; subsequent blocks used the corrected constrained selector."
+}
