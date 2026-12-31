@@ -1,0 +1,94 @@
+{
+  "name": "Gandalf Intuition benchmark retest",
+  "status": "awaiting_design_confirmation",
+  "source": "throughput-b3-round2-c4-safe-n500",
+  "benchmark": {
+    "card": "Intuition",
+    "drawn_wr_pct": 49.30966469428008,
+    "drawn_n": 507
+  },
+  "selection": "WR Drawn strictly above Intuition plus the three preserved cards; benchmark excluded from candidates",
+  "candidates": [
+    {
+      "card": "Quantum Misalignment",
+      "drawn_wr_pct": 57.55102040816327,
+      "drawn_n": 490,
+      "preserved": false
+    },
+    {
+      "card": "Talrand, Sky Summoner",
+      "drawn_wr_pct": 54.27350427350427,
+      "drawn_n": 468,
+      "preserved": false
+    },
+    {
+      "card": "Flashback",
+      "drawn_wr_pct": 54.203539823008846,
+      "drawn_n": 452,
+      "preserved": false
+    },
+    {
+      "card": "Monastery Mentor",
+      "drawn_wr_pct": 53.34685598377282,
+      "drawn_n": 493,
+      "preserved": false
+    },
+    {
+      "card": "Storm of Souls",
+      "drawn_wr_pct": 51.495726495726494,
+      "drawn_n": 468,
+      "preserved": false
+    },
+    {
+      "card": "Third Path Iconoclast",
+      "drawn_wr_pct": 51.2448132780083,
+      "drawn_n": 482,
+      "preserved": false
+    },
+    {
+      "card": "Sakashima the Impostor",
+      "drawn_wr_pct": 50.712830957230146,
+      "drawn_n": 491,
+      "preserved": false
+    },
+    {
+      "card": "Savage Beating",
+      "drawn_wr_pct": 50.10438413361169,
+      "drawn_n": 479,
+      "preserved": false
+    },
+    {
+      "card": "Mana Drain",
+      "drawn_wr_pct": 50.103950103950105,
+      "drawn_n": 481,
+      "preserved": true
+    },
+    {
+      "card": "Jeska's Will",
+      "drawn_wr_pct": 49.471458773784356,
+      "drawn_n": 473,
+      "preserved": true
+    },
+    {
+      "card": "Fierce Guardianship",
+      "drawn_wr_pct": 49.38775510204081,
+      "drawn_n": 490,
+      "preserved": false
+    },
+    {
+      "card": "Swords to Plowshares",
+      "drawn_wr_pct": 46.650124069478906,
+      "drawn_n": 403,
+      "preserved": true
+    }
+  ],
+  "proposed_design": {
+    "reference": "throughput_round2_reference.json main minus Thousand-Year Storm plus Intuition",
+    "comparison": "one-for-one candidate versus Intuition, same seeds",
+    "games_per_arm": 300,
+    "opponent": "B3",
+    "constraints": "legal deck, maximum three Game Changers, protect other interaction and ramp",
+    "execution_authorised": false
+  },
+  "active_deck_unchanged": true
+}
