@@ -366,7 +366,12 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
 
     def play_post_main(self):
         self.tactical_finish()
+        self.activate_facebreaker()
         self.play_main(allow_land=False)
+        for _ in range(5):
+            if not self.activate_facebreaker():
+                break
+            self.play_main(allow_land=False)
         self.activate_walkers()
         self.activate_room()
         self.equip_greaves()

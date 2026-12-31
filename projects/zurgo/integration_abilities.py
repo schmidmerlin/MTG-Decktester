@@ -125,17 +125,41 @@ class AbilityRules:
                                 self.treasure()
                         self.push(name, reward)
 
+    def activate_facebreaker(self):
+        if not self.has_card('Professional Face-Breaker') or not self.library:
+            return False
+        treasure = next((t for t in self.players[0].board
+                         if self.name(t) == '@Treasure' and not t.phased), None)
+        if treasure is None:
+            return False
+        # Only reserve a spell if this Treasure is actually needed to cast it.
+        hand_costs = [(self.cards[k]['name'], self.card_cost(self.cards[k]['name']))
+                      for k in self.hand if self.cards[k]['kind'] != 'land']
+        affordable = {n for n, cost in hand_costs if self.mana_plan(cost) is not None}
+        was_tapped = treasure.tapped
+        treasure.tapped = True
+        try:
+            lost = {n for n, cost in hand_costs
+                    if n in affordable and self.mana_plan(cost) is None}
+        finally:
+            treasure.tapped = was_tapped
+        protection = {"Teferi's Protection", 'Flawless Maneuver', 'Boros Charm',
+                      'Grand Crescendo', 'Flare of Fortitude', "Dawn's Truce"}
+        if lost & protection or (lost and self.players[0].mana < 5):
+            return False
+        if not self.remove(treasure, 'sacrifice', 'Face-Breaker', 0):
+            return False
+        key = self.library.pop()
+        self.zones.move(key, 'exile')
+        self.exiled_playable.append(key)
+        self.note('exile_playable', source='Professional Face-Breaker', card=key)
+        self.sync_mana()
+        return True
+
     def activate_extra(self):
         self.activate_utility()
         self.activate_stadium()
         self.activate_proliferate()
-        for x in self.permanents_named('Professional Face-Breaker'):
-            treasure = next((t for t in self.players[0].board
-                             if self.name(t) == '@Treasure' and not t.phased), None)
-            if treasure and self.library and (not self.hand or self.players[0].mana >= 5):
-                if self.remove(treasure, 'sacrifice', 'Face-Breaker', 0):
-                    self.exiled_playable.append(self.library.pop())
-                    self.note('exile_playable', source='Professional Face-Breaker')
         for x in self.permanents_named('Yawgmoth, Thran Physician'):
             # Spend life for useful cards while preserving a safety margin.
             # Bound by the current board so sacrifice/death loops cannot run away.

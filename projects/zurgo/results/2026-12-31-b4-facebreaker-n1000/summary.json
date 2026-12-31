@@ -1,0 +1,14 @@
+{
+  "report_title": "Zurgo B4 · Face-Breaker N1000",
+  "description": "Unveränderte Hauptliste mit überarbeiteter Angriffs- und Face-Breaker-Pilotlogik.",
+  "completed": 1000,
+  "wins": 216,
+  "outcomes": {
+    "win": 216,
+    "limit": 4,
+    "loss": 784,
+    "technical_limit": 3
+  },
+  "technical_limits": 7,
+  "errors": 0
+}

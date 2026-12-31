@@ -6,12 +6,56 @@ ROOM = "Dollmaker's Shop // Porcelain Gallery"
 
 
 class CombatRules:
+    def attack_bonus(self, i, attacker, defender, damage, assigned, blocks):
+        bonus = super().attack_bonus(i, attacker, defender, damage, assigned, blocks)
+        if i != 0 or not self.has_card('Professional Face-Breaker') or damage <= 0:
+            return bonus
+        if not any(self.projection(x, blocks.get(x.uid, [])) > 0 for x in assigned):
+            bonus += 5
+        return bonus
+
+    def token_attack_projection(self, defender, attackers):
+        """Estimate player damage after the defender assigns available blockers."""
+        if self.damage_prevented(defender):
+            return 0
+        blockers = [b for b in self.units(defender) if not b.tapped]
+        damage = 0
+        for a in sorted(attackers, key=lambda u: u.power, reverse=True):
+            legal = [b for b in blockers if self.can_block(a, b)]
+            needed = 2 if 'menace' in a.traits else 1
+            chosen = []
+            if len(legal) >= needed:
+                chosen = sorted(legal, key=lambda b: (-b.power, -b.tough))[:needed]
+                blockers = [b for b in blockers if b not in chosen]
+            damage += self.projection(a, chosen)
+        return damage
+
+    def token_attack_defender(self, attacks, label, power, tough, colors, defender, types, traits):
+        from types import SimpleNamespace
+        probe = SimpleNamespace(uid=-1, kind='unit', power=power, tough=tough, damage=0,
+                                traits=tuple(traits) + tuple(colors), subtypes=set(types),
+                                card_types={'creature'}, token=True)
+        foes = [j for j in self.live() if j != 0]
+        if not foes:
+            return defender
+        face = self.has_card('Professional Face-Breaker')
+        def score(j):
+            group = [a for a, d in attacks if d == j and self.owner(a) == 0]
+            before = self.token_attack_projection(j, group)
+            after = self.token_attack_projection(j, group + [probe])
+            new_hit = int(before == 0 and after > 0)
+            return (5 * new_hit * face + after - before,
+                    new_hit, -len(group), j == defender, -j)
+        return max(foes, key=score)
+
     def add_attack_tokens(self, attacks, label, power, tough, colors, defender,
-                          count=1, delayed=False, types=(), traits=()):
+                          count=1, delayed=False, types=(), traits=(), free_target=False):
         for _ in range(count):
-            for x in self.token(label, power, tough, colors, attacking=defender,
+            target = (self.token_attack_defender(attacks, label, power, tough, colors,
+                       defender, types, traits) if delayed or free_target else defender)
+            for x in self.token(label, power, tough, colors, attacking=target,
                                 delayed=delayed, types=types, traits=traits):
-                attacks.append((x, defender))
+                attacks.append((x, target))
 
     def after_attackers(self, i, attacks):
         # The fixture pilot has its own Mobilize hook. All attack triggers
@@ -98,9 +142,9 @@ class CombatRules:
             source.plus_counters = getattr(source, 'plus_counters', 0) + 1
             self.refresh_board()
             self.add_attack_tokens(attacks, 'Gnome', 1, 1, (), first,
-                                   source.plus_counters, types=('Gnome', 'Artifact'))
+                                   source.plus_counters, types=('Gnome', 'Artifact'), free_target=True)
         elif name == 'General Kreat, the Boltbringer':
-            self.add_attack_tokens(attacks, 'Goblin', 1, 1, ('red',), first, types=('Goblin',))
+            self.add_attack_tokens(attacks, 'Goblin', 1, 1, ('red',), first, types=('Goblin',), free_target=True)
         elif name == 'Myrel, Shield of Argive':
             for _ in range(sum('Soldier' in getattr(x, 'subtypes', ()) for x in self.units(0))):
                 self.token('Soldier', 1, 1, types=('Soldier', 'Artifact'))
@@ -136,13 +180,15 @@ class CombatRules:
         elif name == 'Redoubled Stormsinger':
             tokens = [x for x in self.entered_tokens if x.kind == 'unit' and self.owner(x) == 0]
             for original in tokens:
-                for x in self.copy_token(original, attacking=first, delayed=True):
-                    attacks.append((x, first))
+                target = self.token_attack_defender(attacks, self.name(original), original.power,
+                    original.tough, (), first, getattr(original, 'subtypes', ()), original.traits)
+                for x in self.copy_token(original, attacking=target, delayed=True):
+                    attacks.append((x, target))
         elif name == "Caesar, Legion's Emperor":
             victims = self.sacrifice_choices(source)
             if victims and self.sacrifice_for_cost(victims[0], name):
                 self.add_attack_tokens(attacks, 'Soldier', 1, 1, ('red', 'white'), first, 2,
-                                       types=('Soldier',), traits=('haste',))
+                                       types=('Soldier',), traits=('haste',), free_target=True)
                 tokens = sum(x.token and x.kind == 'unit' for x in self.units(0))
                 enemies = [j for j in self.live() if j != 0 and self.players[j].life <= tokens]
                 if enemies:
