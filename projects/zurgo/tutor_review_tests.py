@@ -75,7 +75,7 @@ class TutorReviewTests(unittest.TestCase):
         self.assertTrue(t.cast_action('Gamble#1'))
         self.assertNotIn('Blood Artist#1', t.hand)
 
-    def test_top_search_is_not_natural_draw(self):
+    def test_top_search_counts_as_tutor_and_draw(self):
         from projects.zurgo.run_b3_presence import summarize
         t = table_t('Vampiric Tutor', 'Blood Artist')
         mana(t)
@@ -85,4 +85,5 @@ class TutorReviewTests(unittest.TestCase):
         t.draw('turn')
         result = summarize(dict(events=t.log, seat=0, outcome='win'))
         self.assertIn('Blood Artist', result['tutored'])
-        self.assertNotIn('Blood Artist', result['drawn'])
+        self.assertIn('Blood Artist', result['drawn'])
+        self.assertNotIn('Blood Artist', result['drawn_natural'])
