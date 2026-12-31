@@ -10,6 +10,8 @@ default target; do not restore it to first priority. It may still be chosen
 when a concrete situation justifies it. Preserve the current user overrides
 and explain any proposed change before applying it.
 
+The current scenario policy is documented in [Tutor game-state review](TUTOR_GAMESTATE_REVIEW.md). Use the corrected Played WR as a bounded secondary signal and inspect hand, mana, board, protection and attacking-token sacrifice opportunities.
+
 The current scenario-aware implementation is
 `tutor_review_rules.TutorPilot`. Older GcPilot and SideboardRules policies
 are historical or fallback paths. A runner must explicitly select and test

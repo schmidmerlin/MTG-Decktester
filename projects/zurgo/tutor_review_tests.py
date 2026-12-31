@@ -50,11 +50,12 @@ class TutorReviewTests(unittest.TestCase):
 
     def test_clamp_not_default_and_context_changes_choice(self):
         t = table_t('Demonic Tutor', 'Skullclamp', 'Blood Artist', 'Karlach, Fury of Avernus')
+        mana(t)
         t.library = ['Skullclamp#1','Blood Artist#1','Karlach, Fury of Avernus#1']
         self.assertNotEqual(t.tutor_choice('Demonic Tutor'), 'Skullclamp#1')
         for _ in range(4):
             t.token('Soldier', 1, 1)
-        self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Blood Artist#1')
+        self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Karlach, Fury of Avernus#1')
 
     def test_enlightened_only_legal_types_and_vampiric_top(self):
         t = table_t('Vampiric Tutor', 'Blood Artist', 'Skullclamp')
@@ -100,3 +101,41 @@ class TutorBoardMetricTests(unittest.TestCase):
         self.assertNotIn('Blood Artist', result['drawn'])
         self.assertNotIn('Blood Artist', result['tutored'])
         self.assertEqual(result['tutor_board_access'][0]['source'], 'Board tutor')
+
+class TutorGameStateTests(unittest.TestCase):
+    def test_develop_before_finisher(self):
+        t = table_t('Demonic Tutor', 'Adeline, Resplendent Cathar', 'Blade Historian')
+        mana(t)
+        t.library = ['Adeline, Resplendent Cathar#1', 'Blade Historian#1']
+        self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Adeline, Resplendent Cathar#1')
+
+    def test_hand_proactive_enables_finisher(self):
+        t = table_t('Demonic Tutor', 'Adeline, Resplendent Cathar',
+                    'Blade Historian', 'Anim Pakal, Thousandth Moon')
+        mana(t)
+        for _ in range(3):
+            t.token('Soldier', 1, 1)
+        t.hand = ['Adeline, Resplendent Cathar#1']
+        t.library = ['Blade Historian#1', 'Anim Pakal, Thousandth Moon#1']
+        self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Blade Historian#1')
+
+    def test_zurgo_tokens_prefer_sacrifice_outlet(self):
+        t = table_t('Demonic Tutor', 'Viscera Seer', 'Blade Historian')
+        mana(t)
+        self.assertTrue(t.cast_action(t.cmd))
+        t.token('Warrior', 1, 1)
+        t.library = ['Viscera Seer#1', 'Blade Historian#1']
+        self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Viscera Seer#1')
+
+    def test_wide_zurgo_board_values_free_protection(self):
+        t = table_t('Demonic Tutor', 'Flawless Maneuver', 'Blade Historian')
+        mana(t)
+        self.assertTrue(t.cast_action(t.cmd))
+        for _ in range(3):
+            t.token('Warrior', 1, 1)
+        t.library = ['Flawless Maneuver#1', 'Blade Historian#1']
+        # An outlet is absent, but no token-engine card beyond Zurgo is
+        # required to justify protecting an already wide board.
+        t.token('Warrior', 1, 1)
+        self.assertGreater(t.tutor_score('Flawless Maneuver#1', 'Demonic Tutor'),
+                           t.tutor_score('Blade Historian#1', 'Demonic Tutor'))
