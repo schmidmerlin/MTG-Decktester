@@ -1,0 +1,137 @@
+tutor,version,target,searched_n,searched_wins,played_n,played_wins
+Demonic Tutor,old,Ainok Strike Leader,8,0,8,0
+Demonic Tutor,old,"Anim Pakal, Thousandth Moon",3,1,3,1
+Demonic Tutor,old,"Caesar, Legion's Emperor",1,0,0,0
+Demonic Tutor,old,Deflecting Swat,1,0,0,0
+Demonic Tutor,old,Dire Tactics,2,0,0,0
+Demonic Tutor,old,Esper Sentinel,1,0,1,0
+Demonic Tutor,old,Flawless Maneuver,10,3,2,1
+Demonic Tutor,old,Marsh Flats,4,1,0,0
+Demonic Tutor,old,"Ragavan, Nimble Pilferer",1,1,1,1
+Demonic Tutor,old,Sol Ring,12,1,12,1
+Demonic Tutor,old,Swords to Plowshares,4,0,3,0
+Demonic Tutor,old,Teferi's Protection,1,1,0,0
+Demonic Tutor,old,Viscera Seer,10,2,10,2
+Demonic Tutor,old,Warren Soultrader,7,2,7,2
+Demonic Tutor,new,Ainok Strike Leader,9,0,9,0
+Demonic Tutor,new,"Caesar, Legion's Emperor",1,0,1,0
+Demonic Tutor,new,Deflecting Swat,1,0,0,0
+Demonic Tutor,new,Dire Tactics,2,0,0,0
+Demonic Tutor,new,Flawless Maneuver,10,4,2,2
+Demonic Tutor,new,Ocelot Pride,1,0,1,0
+Demonic Tutor,new,Phyrexian Tower,4,2,4,2
+Demonic Tutor,new,Sol Ring,13,1,13,1
+Demonic Tutor,new,Stadium Headliner,1,1,1,1
+Demonic Tutor,new,Swords to Plowshares,4,0,3,0
+Demonic Tutor,new,Teferi's Protection,1,1,0,0
+Demonic Tutor,new,Viscera Seer,11,2,11,2
+Demonic Tutor,new,Warren Soultrader,7,2,7,2
+Vampiric Tutor,old,Ainok Strike Leader,9,0,9,0
+Vampiric Tutor,old,"Anim Pakal, Thousandth Moon",8,2,7,2
+Vampiric Tutor,old,Arcane Signet,5,1,5,1
+Vampiric Tutor,old,"Caesar, Legion's Emperor",1,0,0,0
+Vampiric Tutor,old,Deflecting Swat,2,0,1,0
+Vampiric Tutor,old,Esper Sentinel,1,0,1,0
+Vampiric Tutor,old,Flawless Maneuver,10,3,0,0
+Vampiric Tutor,old,"Karlach, Fury of Avernus",1,0,0,0
+Vampiric Tutor,old,Marsh Flats,1,0,0,0
+Vampiric Tutor,old,"Ragavan, Nimble Pilferer",2,1,2,1
+Vampiric Tutor,old,Sol Ring,9,0,9,0
+Vampiric Tutor,old,Teferi's Protection,1,1,0,0
+Vampiric Tutor,old,Warren Soultrader,12,6,12,6
+Vampiric Tutor,new,Ainok Strike Leader,13,3,13,3
+Vampiric Tutor,new,Arcane Signet,5,1,5,1
+Vampiric Tutor,new,"Caesar, Legion's Emperor",5,0,2,0
+Vampiric Tutor,new,Deflecting Swat,2,0,1,0
+Vampiric Tutor,new,Flawless Maneuver,9,3,0,0
+Vampiric Tutor,new,"Karlach, Fury of Avernus",1,0,0,0
+Vampiric Tutor,new,Ocelot Pride,2,1,2,1
+Vampiric Tutor,new,Sol Ring,10,0,10,0
+Vampiric Tutor,new,Stadium Headliner,2,0,2,0
+Vampiric Tutor,new,Teferi's Protection,1,1,0,0
+Vampiric Tutor,new,Warren Soultrader,12,6,12,6
+Diabolic Intent,old,Ainok Strike Leader,10,2,10,2
+Diabolic Intent,old,"Anim Pakal, Thousandth Moon",10,1,9,1
+Diabolic Intent,old,"Caesar, Legion's Emperor",1,0,0,0
+Diabolic Intent,old,"Delney, Streetwise Lookout",1,0,1,0
+Diabolic Intent,old,Dire Tactics,1,0,1,0
+Diabolic Intent,old,"Elas il-Kor, Sadistic Pilgrim",1,1,1,1
+Diabolic Intent,old,Flawless Maneuver,7,2,1,0
+Diabolic Intent,old,Marsh Flats,6,0,0,0
+Diabolic Intent,old,"Ragavan, Nimble Pilferer",1,1,1,1
+Diabolic Intent,old,Sol Ring,10,0,10,0
+Diabolic Intent,old,Swords to Plowshares,3,0,2,0
+Diabolic Intent,old,Viscera Seer,7,1,7,1
+Diabolic Intent,old,Warren Soultrader,6,2,5,2
+Diabolic Intent,new,Ainok Strike Leader,12,3,12,3
+Diabolic Intent,new,Battle Angels of Tyr,1,0,0,0
+Diabolic Intent,new,Blade Historian,2,0,2,0
+Diabolic Intent,new,"Caesar, Legion's Emperor",6,0,5,0
+Diabolic Intent,new,Dire Tactics,2,0,1,0
+Diabolic Intent,new,"Elas il-Kor, Sadistic Pilgrim",1,1,1,1
+Diabolic Intent,new,Flawless Maneuver,7,2,1,0
+Diabolic Intent,new,Phyrexian Tower,5,0,5,0
+Diabolic Intent,new,Sol Ring,11,0,11,0
+Diabolic Intent,new,Stadium Headliner,1,1,1,1
+Diabolic Intent,new,Swords to Plowshares,3,0,2,0
+Diabolic Intent,new,Viscera Seer,7,1,7,1
+Diabolic Intent,new,Warren Soultrader,6,2,5,2
+Enlightened Tutor,old,"Arabella, Abandoned Doll",18,5,15,5
+Enlightened Tutor,old,Arcane Signet,16,0,15,0
+Enlightened Tutor,old,Esper Sentinel,3,0,3,0
+Enlightened Tutor,old,Phyrexian Altar,15,5,13,5
+Enlightened Tutor,old,Sol Ring,10,3,10,3
+Enlightened Tutor,new,"Arabella, Abandoned Doll",21,5,18,5
+Enlightened Tutor,new,Arcane Signet,14,0,12,0
+Enlightened Tutor,new,Phyrexian Altar,14,5,12,5
+Enlightened Tutor,new,Sol Ring,13,4,13,4
+Gamble,old,Ainok Strike Leader,7,1,7,1
+Gamble,old,"Anim Pakal, Thousandth Moon",4,1,4,1
+Gamble,old,Arcane Signet,3,1,1,0
+Gamble,old,Deflecting Swat,2,0,1,0
+Gamble,old,"Elas il-Kor, Sadistic Pilgrim",1,0,1,0
+Gamble,old,Esper Sentinel,1,0,1,0
+Gamble,old,Flawless Maneuver,9,4,2,1
+Gamble,old,Marsh Flats,1,1,0,0
+Gamble,old,"Ragavan, Nimble Pilferer",1,0,1,0
+Gamble,old,Sol Ring,19,2,15,2
+Gamble,old,Swords to Plowshares,2,1,1,1
+Gamble,old,Teferi's Protection,1,1,0,0
+Gamble,old,Viscera Seer,5,1,3,0
+Gamble,old,Warren Soultrader,8,3,5,2
+Gamble,new,Ainok Strike Leader,9,1,9,1
+Gamble,new,Arcane Signet,3,1,1,0
+Gamble,new,"Caesar, Legion's Emperor",2,0,2,0
+Gamble,new,Deflecting Swat,2,0,1,0
+Gamble,new,Flawless Maneuver,9,4,2,1
+Gamble,new,Ocelot Pride,4,2,4,2
+Gamble,new,Sol Ring,19,2,15,2
+Gamble,new,Stadium Headliner,1,0,1,0
+Gamble,new,Swords to Plowshares,1,1,1,1
+Gamble,new,Teferi's Protection,1,1,0,0
+Gamble,new,Viscera Seer,5,1,3,0
+Gamble,new,Warren Soultrader,7,3,4,2
+Imperial Seal,old,Ainok Strike Leader,10,0,10,0
+Imperial Seal,old,"Anim Pakal, Thousandth Moon",8,2,7,2
+Imperial Seal,old,Arcane Signet,5,1,5,1
+Imperial Seal,old,"Caesar, Legion's Emperor",1,0,0,0
+Imperial Seal,old,Deflecting Swat,2,0,1,0
+Imperial Seal,old,Esper Sentinel,1,0,1,0
+Imperial Seal,old,Flawless Maneuver,10,3,0,0
+Imperial Seal,old,"Karlach, Fury of Avernus",1,0,0,0
+Imperial Seal,old,Marsh Flats,1,0,0,0
+Imperial Seal,old,"Ragavan, Nimble Pilferer",1,0,1,0
+Imperial Seal,old,Sol Ring,9,0,9,0
+Imperial Seal,old,Teferi's Protection,1,1,0,0
+Imperial Seal,old,Warren Soultrader,13,6,12,6
+Imperial Seal,new,Ainok Strike Leader,15,4,15,4
+Imperial Seal,new,Arcane Signet,5,1,5,1
+Imperial Seal,new,"Caesar, Legion's Emperor",5,0,2,0
+Imperial Seal,new,Deflecting Swat,2,0,1,0
+Imperial Seal,new,Flawless Maneuver,9,3,0,0
+Imperial Seal,new,"Karlach, Fury of Avernus",1,0,0,0
+Imperial Seal,new,Ocelot Pride,1,0,1,0
+Imperial Seal,new,Sol Ring,10,0,10,0
+Imperial Seal,new,Stadium Headliner,1,0,1,0
+Imperial Seal,new,Teferi's Protection,1,1,0,0
+Imperial Seal,new,Warren Soultrader,12,6,12,6

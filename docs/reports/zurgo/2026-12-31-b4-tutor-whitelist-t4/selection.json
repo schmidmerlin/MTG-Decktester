@@ -1,0 +1,23 @@
+{
+  "tutors": [
+    "Demonic Tutor",
+    "Vampiric Tutor",
+    "Diabolic Intent",
+    "Enlightened Tutor",
+    "Gamble",
+    "Imperial Seal"
+  ],
+  "cuts": [
+    "Pitiless Plunderer",
+    "Belladonna Took",
+    "Windcrag Siege",
+    "Firebender Ascension",
+    "Isshin, Two Heavens as One",
+    "Deflecting Swat",
+    "Untimely Malfunction",
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel"
+  ],
+  "deck_sha256": "d1bcdb4fe833bce6959e8e029d1b6f657eff952619f76dff11d5cbfaf2e7e2ed",
+  "seed": 8640000000,
+  "target_t4": 50
+}

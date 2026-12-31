@@ -1,0 +1,65 @@
+tutor,target,searched_n,searched_wins,searched_wr,accessed_n,accessed_wins,accessed_wr,played_n,played_wins,played_wr,access_then_play_n,access_then_play_wins,access_then_play_wr
+Demonic Tutor,Sol Ring,13,1,7.6923076923076925,13,1,7.6923076923076925,13,1,7.6923076923076925,13,1,7.6923076923076925
+Demonic Tutor,Viscera Seer,11,2,18.181818181818183,11,2,18.181818181818183,11,2,18.181818181818183,11,2,18.181818181818183
+Demonic Tutor,Flawless Maneuver,10,4,40.0,10,4,40.0,2,2,100.0,2,2,100.0
+Demonic Tutor,Ainok Strike Leader,9,0,0.0,9,0,0.0,9,0,0.0,9,0,0.0
+Demonic Tutor,Warren Soultrader,7,2,28.571428571428573,7,2,28.571428571428573,7,2,28.571428571428573,7,2,28.571428571428573
+Demonic Tutor,Phyrexian Tower,4,2,50.0,4,2,50.0,4,2,50.0,4,2,50.0
+Demonic Tutor,Swords to Plowshares,4,0,0.0,4,0,0.0,3,0,0.0,3,0,0.0
+Demonic Tutor,Dire Tactics,2,0,0.0,2,0,0.0,0,0,,0,0,
+Demonic Tutor,"Caesar, Legion's Emperor",1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Demonic Tutor,Deflecting Swat,1,0,0.0,1,0,0.0,0,0,,0,0,
+Demonic Tutor,Ocelot Pride,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Demonic Tutor,Stadium Headliner,1,1,100.0,1,1,100.0,1,1,100.0,1,1,100.0
+Demonic Tutor,Teferi's Protection,1,1,100.0,1,1,100.0,0,0,,0,0,
+Diabolic Intent,Ainok Strike Leader,12,3,25.0,12,3,25.0,12,3,25.0,12,3,25.0
+Diabolic Intent,Sol Ring,11,0,0.0,11,0,0.0,11,0,0.0,11,0,0.0
+Diabolic Intent,Flawless Maneuver,7,2,28.571428571428573,7,2,28.571428571428573,1,0,0.0,1,0,0.0
+Diabolic Intent,Viscera Seer,7,1,14.285714285714286,7,1,14.285714285714286,7,1,14.285714285714286,7,1,14.285714285714286
+Diabolic Intent,"Caesar, Legion's Emperor",6,0,0.0,6,0,0.0,5,0,0.0,5,0,0.0
+Diabolic Intent,Warren Soultrader,6,2,33.333333333333336,6,2,33.333333333333336,5,2,40.0,5,2,40.0
+Diabolic Intent,Phyrexian Tower,5,0,0.0,5,0,0.0,5,0,0.0,5,0,0.0
+Diabolic Intent,Swords to Plowshares,3,0,0.0,3,0,0.0,2,0,0.0,2,0,0.0
+Diabolic Intent,Blade Historian,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Diabolic Intent,Dire Tactics,2,0,0.0,2,0,0.0,1,0,0.0,1,0,0.0
+Diabolic Intent,Battle Angels of Tyr,1,0,0.0,1,0,0.0,0,0,,0,0,
+Diabolic Intent,"Elas il-Kor, Sadistic Pilgrim",1,1,100.0,1,1,100.0,1,1,100.0,1,1,100.0
+Diabolic Intent,Stadium Headliner,1,1,100.0,1,1,100.0,1,1,100.0,1,1,100.0
+Enlightened Tutor,"Arabella, Abandoned Doll",21,5,23.80952380952381,18,5,27.77777777777778,18,5,27.77777777777778,18,5,27.77777777777778
+Enlightened Tutor,Arcane Signet,14,0,0.0,14,0,0.0,12,0,0.0,12,0,0.0
+Enlightened Tutor,Phyrexian Altar,14,5,35.714285714285715,11,4,36.36363636363637,12,5,41.666666666666664,11,4,36.36363636363637
+Enlightened Tutor,Sol Ring,13,4,30.76923076923077,13,4,30.76923076923077,13,4,30.76923076923077,13,4,30.76923076923077
+Gamble,Sol Ring,19,2,10.526315789473685,19,2,10.526315789473685,15,2,13.333333333333334,15,2,13.333333333333334
+Gamble,Ainok Strike Leader,9,1,11.11111111111111,9,1,11.11111111111111,9,1,11.11111111111111,9,1,11.11111111111111
+Gamble,Flawless Maneuver,9,4,44.44444444444444,9,4,44.44444444444444,2,1,50.0,2,1,50.0
+Gamble,Warren Soultrader,7,3,42.857142857142854,7,3,42.857142857142854,4,2,50.0,4,2,50.0
+Gamble,Viscera Seer,5,1,20.0,5,1,20.0,3,0,0.0,3,0,0.0
+Gamble,Ocelot Pride,4,2,50.0,4,2,50.0,4,2,50.0,4,2,50.0
+Gamble,Arcane Signet,3,1,33.333333333333336,3,1,33.333333333333336,1,0,0.0,1,0,0.0
+Gamble,"Caesar, Legion's Emperor",2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Gamble,Deflecting Swat,2,0,0.0,2,0,0.0,1,0,0.0,1,0,0.0
+Gamble,Stadium Headliner,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Gamble,Swords to Plowshares,1,1,100.0,1,1,100.0,1,1,100.0,1,1,100.0
+Gamble,Teferi's Protection,1,1,100.0,1,1,100.0,0,0,,0,0,
+Imperial Seal,Ainok Strike Leader,15,4,26.666666666666668,15,4,26.666666666666668,15,4,26.666666666666668,15,4,26.666666666666668
+Imperial Seal,Warren Soultrader,12,6,50.0,11,5,45.45454545454545,12,6,50.0,11,5,45.45454545454545
+Imperial Seal,Sol Ring,10,0,0.0,10,0,0.0,10,0,0.0,10,0,0.0
+Imperial Seal,Flawless Maneuver,9,3,33.333333333333336,8,3,37.5,0,0,,0,0,
+Imperial Seal,Arcane Signet,5,1,20.0,5,1,20.0,5,1,20.0,5,1,20.0
+Imperial Seal,"Caesar, Legion's Emperor",5,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Imperial Seal,Deflecting Swat,2,0,0.0,2,0,0.0,1,0,0.0,1,0,0.0
+Imperial Seal,"Karlach, Fury of Avernus",1,0,0.0,0,0,,0,0,,0,0,
+Imperial Seal,Ocelot Pride,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Imperial Seal,Stadium Headliner,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Imperial Seal,Teferi's Protection,1,1,100.0,1,1,100.0,0,0,,0,0,
+Vampiric Tutor,Ainok Strike Leader,13,3,23.076923076923077,13,3,23.076923076923077,13,3,23.076923076923077,13,3,23.076923076923077
+Vampiric Tutor,Warren Soultrader,12,6,50.0,11,5,45.45454545454545,12,6,50.0,11,5,45.45454545454545
+Vampiric Tutor,Sol Ring,10,0,0.0,10,0,0.0,10,0,0.0,10,0,0.0
+Vampiric Tutor,Flawless Maneuver,9,3,33.333333333333336,8,3,37.5,0,0,,0,0,
+Vampiric Tutor,Arcane Signet,5,1,20.0,5,1,20.0,5,1,20.0,5,1,20.0
+Vampiric Tutor,"Caesar, Legion's Emperor",5,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Vampiric Tutor,Deflecting Swat,2,0,0.0,2,0,0.0,1,0,0.0,1,0,0.0
+Vampiric Tutor,Ocelot Pride,2,1,50.0,2,1,50.0,2,1,50.0,2,1,50.0
+Vampiric Tutor,Stadium Headliner,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Vampiric Tutor,"Karlach, Fury of Avernus",1,0,0.0,0,0,,0,0,,0,0,
+Vampiric Tutor,Teferi's Protection,1,1,100.0,1,1,100.0,0,0,,0,0,

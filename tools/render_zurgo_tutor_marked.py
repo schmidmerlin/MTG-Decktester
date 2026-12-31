@@ -66,6 +66,17 @@ def main(folder):
         if seen[t]>5:continue
         extra+='<tr>'+''.join('<td>'+esc(x)+'</td>' for x in (t,r['target'],r['searched_n'],r['searched_wr']+'%',r['played_n'],r['played_wr']+'%' if r['played_wr'] else '–'))+'</tr>'
     extra+='</tbody></table>'
+    if (folder/'comparison.csv').exists():
+        extra+='<h2>Vorher / nachher</h2><p><a href="comparison.csv">Tutorvergleich</a> · <a href="target_comparison.csv">Zielvergleich</a></p>'
+        extra+='<table><thead><tr>'+''.join('<th>'+x+'</th>' for x in
+            ('Tutor','Drawn vorher','Drawn nachher','Played vorher','Played nachher','T4 vorher','T4 nachher'))+'</tr></thead><tbody>'
+        for r in read(folder/'comparison.csv'):
+            vals=[r['tutor']]
+            for m in ('drawn','played','t4'):
+                for v in ('old','new'):
+                    vals.append(f"{float(r[v+'_'+m+'_wr']):.1f}% ({r[v+'_'+m+'_wins']}/{r[v+'_'+m+'_n']})")
+            extra+='<tr>'+''.join('<td>'+esc(x)+'</td>' for x in vals)+'</tr>'
+        extra+='</tbody></table>'
     page=render_run(folder,'B4',title=summary['report_title'],description=summary['description'])
     (folder/'report.html').write_text(page.replace('</body>',extra+'</body>'),encoding='utf8')
 if __name__=='__main__':main(Path(sys.argv[1]))

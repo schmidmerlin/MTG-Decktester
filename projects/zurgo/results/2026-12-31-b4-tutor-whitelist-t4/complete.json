@@ -1,0 +1,75 @@
+[
+  {
+    "card": "Imperial Seal",
+    "attempts": 519,
+    "valid": 518,
+    "t4_n": 50,
+    "target_met": true,
+    "outcomes": {
+      "loss": 411,
+      "win": 107,
+      "limit": 1
+    }
+  },
+  {
+    "card": "Enlightened Tutor",
+    "attempts": 519,
+    "valid": 518,
+    "t4_n": 50,
+    "target_met": true,
+    "outcomes": {
+      "loss": 412,
+      "win": 106,
+      "limit": 1
+    }
+  },
+  {
+    "card": "Vampiric Tutor",
+    "attempts": 519,
+    "valid": 518,
+    "t4_n": 50,
+    "target_met": true,
+    "outcomes": {
+      "loss": 411,
+      "win": 107,
+      "limit": 1
+    }
+  },
+  {
+    "card": "Gamble",
+    "attempts": 519,
+    "valid": 518,
+    "t4_n": 50,
+    "target_met": true,
+    "outcomes": {
+      "loss": 410,
+      "win": 108,
+      "limit": 1
+    }
+  },
+  {
+    "card": "Diabolic Intent",
+    "attempts": 539,
+    "valid": 537,
+    "t4_n": 50,
+    "target_met": true,
+    "outcomes": {
+      "loss": 432,
+      "win": 105,
+      "technical_limit": 1,
+      "limit": 1
+    }
+  },
+  {
+    "card": "Demonic Tutor",
+    "attempts": 519,
+    "valid": 518,
+    "t4_n": 50,
+    "target_met": true,
+    "outcomes": {
+      "loss": 414,
+      "win": 104,
+      "limit": 1
+    }
+  }
+]
