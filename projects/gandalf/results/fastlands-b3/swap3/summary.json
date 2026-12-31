@@ -1,0 +1,15 @@
+{
+  "games": 300,
+  "valid": 299,
+  "outcomes": {
+    "win": 148,
+    "loss": 151,
+    "limit": 1
+  },
+  "technical_limits": 1,
+  "unmeasured_metrics": [
+    "tutored"
+  ],
+  "report_title": "Gandalf B3 \u00b7 swap3",
+  "description": "300 games, 299 valid. Limits excluded. Tutor access unmeasured. Rank minimum N=20."
+}
