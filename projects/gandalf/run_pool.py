@@ -11,11 +11,13 @@ from .audit import HERE
 from .pool_review import zones, data, inventory, select
 from .strategy import StrategicPilot
 from .pool_cards import PoolCards
+from .development_policy import DevelopmentPolicy
+from .qualify_pool import qualified_candidates
 from . import run_b3
 from tools.pool_readiness import check_pool
 
 
-class PoolPilot(PoolCards, StrategicPilot):
+class PoolPilot(DevelopmentPolicy, PoolCards, StrategicPilot):
     """Pool data adapter. Card behavior must be implemented and validated separately."""
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -23,7 +25,7 @@ class PoolPilot(PoolCards, StrategicPilot):
 
 
 def candidates():
-    return [r["card"] for r in inventory() if r["eligible"] and not r["original_main"]]
+    return qualified_candidates()
 
 
 def readiness():
@@ -50,6 +52,21 @@ def observations(game, names):
     return seen
 
 
+def check_run_identity(out, seed, budget, resume):
+    files = sorted(HERE.glob("*.py")) + [HERE / name for name in (
+        "deck_baseline.txt", "foreign_reference.txt", "foreign_oracle.json",
+        "oracle.json", "pool_validation.json", "pilot_validation.json",
+        "pool_qualification.json")]
+    identity = dict(seed=seed, budget=budget, files={
+        p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in files})
+    marker = out / "run_identity.json"
+    if resume:
+        if not marker.exists() or json.loads(marker.read_text()) != identity:
+            raise ValueError("Cannot resume with a different pilot, pool or run configuration")
+    else:
+        marker.write_text(json.dumps(identity, indent=2) + "\n")
+
+
 def execute(out, budget, seed, resume=False):
     if not 1 <= budget <= 5000:
         raise ValueError("Total budget must be 1–5000")
@@ -58,6 +75,7 @@ def execute(out, budget, seed, resume=False):
         raise RuntimeError("Pool is not behaviorally validated")
     out = Path(out)
     out.mkdir(parents=True, exist_ok=resume)
+    check_run_identity(out, seed, budget, resume)
     z = zones()
     main = z["Maindeck"]
     side = candidates()
@@ -165,8 +183,7 @@ def execute(out, budget, seed, resume=False):
     (out / "manifest.json").write_text(json.dumps(dict(bracket="B3", seed=seed,
         budget=budget, games=total, outcomes=dict(outcomes), blocks=blocks, source_sha256=hashes,
         profiles="balanced", pilot="PoolPilot", max_games_per_block=300,
-        selection_note=("First 397 blocks recovered after selector failure; subsequent blocks use constrained selection."
-                        if resume else "Constrained selection throughout."),
+        selection_note="Constrained selection throughout; development-first pilot and qualified pool.",
         undercovered=sorted(needs()), status="complete" if not needs() else "budget_limited"),
         indent=2, ensure_ascii=False)+"\n")
     from .render_pool_report import render

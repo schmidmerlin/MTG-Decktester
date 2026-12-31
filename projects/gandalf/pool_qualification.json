@@ -1,0 +1,1345 @@
+{
+  "metric": "WR Drawn",
+  "threshold": 30,
+  "cohort": "pool_b3_exploration",
+  "baseline_unchanged": true,
+  "cards": {
+    "Adeliz, the Cinder Wind": {
+      "origin": "main",
+      "drawn_n": 1092,
+      "drawn_wr": 33.15018315018315,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Akroma's Will": {
+      "origin": "candidate",
+      "drawn_n": 150,
+      "drawn_wr": 42.0,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Alandra, Sky Dreamer": {
+      "origin": "candidate",
+      "drawn_n": 153,
+      "drawn_wr": 32.6797385620915,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Alania, Divergent Storm": {
+      "origin": "main",
+      "drawn_n": 1035,
+      "drawn_wr": 36.03864734299517,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Alisaie Leveilleur": {
+      "origin": "candidate",
+      "drawn_n": 129,
+      "drawn_wr": 45.736434108527135,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "An Offer You Can't Refuse": {
+      "origin": "main",
+      "drawn_n": 1023,
+      "drawn_wr": 31.964809384164223,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Approach of the Second Sun": {
+      "origin": "candidate",
+      "drawn_n": 124,
+      "drawn_wr": 40.32258064516129,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Arcane Denial": {
+      "origin": "main",
+      "drawn_n": 1071,
+      "drawn_wr": 33.05322128851541,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Arcane Signet": {
+      "origin": "main",
+      "drawn_n": 1070,
+      "drawn_wr": 31.682242990654206,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Archmage Emeritus": {
+      "origin": "main",
+      "drawn_n": 994,
+      "drawn_wr": 36.519114688128774,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Archmage of Runes": {
+      "origin": "main",
+      "drawn_n": 949,
+      "drawn_wr": 36.459430979978926,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Arid Mesa": {
+      "origin": "main",
+      "drawn_n": 1029,
+      "drawn_wr": 31.19533527696793,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Ashling, Rekindled": {
+      "origin": "main",
+      "drawn_n": 1055,
+      "drawn_wr": 32.70142180094787,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Azami, Lady of Scrolls": {
+      "origin": "main",
+      "drawn_n": 954,
+      "drawn_wr": 33.0188679245283,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Balmor, Battlemage Captain": {
+      "origin": "main",
+      "drawn_n": 1064,
+      "drawn_wr": 34.58646616541353,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Baral, Chief of Compliance": {
+      "origin": "candidate",
+      "drawn_n": 148,
+      "drawn_wr": 38.513513513513516,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Big Score": {
+      "origin": "main",
+      "drawn_n": 1014,
+      "drawn_wr": 34.51676528599606,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Blasphemous Act": {
+      "origin": "main",
+      "drawn_n": 1011,
+      "drawn_wr": 31.25618199802176,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Bloodstained Mire": {
+      "origin": "candidate",
+      "drawn_n": 131,
+      "drawn_wr": 34.35114503816794,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Boros Charm": {
+      "origin": "candidate",
+      "drawn_n": 133,
+      "drawn_wr": 34.58646616541353,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Brain Freeze": {
+      "origin": "candidate",
+      "drawn_n": 105,
+      "drawn_wr": 33.333333333333336,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Brainstorm": {
+      "origin": "candidate",
+      "drawn_n": 118,
+      "drawn_wr": 33.898305084745765,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Cadric, Soul Kindler": {
+      "origin": "candidate",
+      "drawn_n": 133,
+      "drawn_wr": 33.08270676691729,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Capture of Jingzhou": {
+      "origin": "candidate",
+      "drawn_n": 100,
+      "drawn_wr": 30.0,
+      "pool_eligible": false,
+      "reason": "Extra-turn limit: three pool options retained"
+    },
+    "Cavern of Souls": {
+      "origin": "main",
+      "drawn_n": 1080,
+      "drawn_wr": 34.72222222222222,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "City of Brass": {
+      "origin": "main",
+      "drawn_n": 1049,
+      "drawn_wr": 30.123927550047664,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Command Tower": {
+      "origin": "main",
+      "drawn_n": 1123,
+      "drawn_wr": 31.34461264470169,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Complete the Circuit": {
+      "origin": "candidate",
+      "drawn_n": 128,
+      "drawn_wr": 32.8125,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Counterspell": {
+      "origin": "candidate",
+      "drawn_n": 123,
+      "drawn_wr": 42.27642276422764,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Curiosity": {
+      "origin": "candidate",
+      "drawn_n": 123,
+      "drawn_wr": 26.829268292682926,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Deflecting Swat": {
+      "origin": "main",
+      "drawn_n": 1020,
+      "drawn_wr": 33.333333333333336,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Deserted Beach": {
+      "origin": "main",
+      "drawn_n": 998,
+      "drawn_wr": 34.86973947895792,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Distant Melody": {
+      "origin": "main",
+      "drawn_n": 1017,
+      "drawn_wr": 35.2015732546706,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Double Vision": {
+      "origin": "main",
+      "drawn_n": 1023,
+      "drawn_wr": 33.13782991202346,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Dovin's Veto": {
+      "origin": "candidate",
+      "drawn_n": 137,
+      "drawn_wr": 37.956204379562045,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Dragonstorm": {
+      "origin": "candidate",
+      "drawn_n": 136,
+      "drawn_wr": 42.64705882352941,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Dream Halls": {
+      "origin": "candidate",
+      "drawn_n": 151,
+      "drawn_wr": 33.11258278145695,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Eiganjo, Seat of the Empire": {
+      "origin": "main",
+      "drawn_n": 1056,
+      "drawn_wr": 33.23863636363637,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Emry, Lurker of the Loch": {
+      "origin": "candidate",
+      "drawn_n": 120,
+      "drawn_wr": 34.166666666666664,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Enlightened Tutor": {
+      "origin": "candidate",
+      "drawn_n": 113,
+      "drawn_wr": 28.31858407079646,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Exotic Orchard": {
+      "origin": "main",
+      "drawn_n": 1067,
+      "drawn_wr": 31.865042174320525,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Fellwar Stone": {
+      "origin": "main",
+      "drawn_n": 1078,
+      "drawn_wr": 31.16883116883117,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Fierce Guardianship": {
+      "origin": "candidate",
+      "drawn_n": 116,
+      "drawn_wr": 41.37931034482759,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Flame of Anor": {
+      "origin": "main",
+      "drawn_n": 1017,
+      "drawn_wr": 35.79154375614553,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Flashback": {
+      "origin": "candidate",
+      "drawn_n": 134,
+      "drawn_wr": 37.3134328358209,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Flooded Strand": {
+      "origin": "main",
+      "drawn_n": 1088,
+      "drawn_wr": 33.088235294117645,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Force of Will": {
+      "origin": "candidate",
+      "drawn_n": 103,
+      "drawn_wr": 33.980582524271846,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Frantic Search": {
+      "origin": "main",
+      "drawn_n": 1060,
+      "drawn_wr": 32.35849056603774,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Full Throttle": {
+      "origin": "candidate",
+      "drawn_n": 108,
+      "drawn_wr": 34.25925925925926,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Gale, Waterdeep Prodigy": {
+      "origin": "main",
+      "drawn_n": 1098,
+      "drawn_wr": 33.78870673952641,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Gamble": {
+      "origin": "candidate",
+      "drawn_n": 101,
+      "drawn_wr": 30.693069306930692,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Gandalf of the Secret Fire": {
+      "origin": "candidate",
+      "drawn_n": 119,
+      "drawn_wr": 28.571428571428573,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Gandalf the Grey": {
+      "origin": "candidate",
+      "drawn_n": 158,
+      "drawn_wr": 37.9746835443038,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Gandalf, Goblins' Bane": {
+      "origin": "main",
+      "drawn_n": 1040,
+      "drawn_wr": 40.19230769230769,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Gandalf, Party Guest": {
+      "origin": "commander",
+      "drawn_n": 0,
+      "drawn_wr": null,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Gifts Ungiven": {
+      "origin": "candidate",
+      "drawn_n": 116,
+      "drawn_wr": 31.03448275862069,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Glamdring, Foe-hammer": {
+      "origin": "main",
+      "drawn_n": 1027,
+      "drawn_wr": 34.27458617332035,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Glen Elendra Archmage": {
+      "origin": "candidate",
+      "drawn_n": 140,
+      "drawn_wr": 34.285714285714285,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Gogo, Master of Mimicry": {
+      "origin": "main",
+      "drawn_n": 1056,
+      "drawn_wr": 34.18560606060606,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Great Train Heist": {
+      "origin": "candidate",
+      "drawn_n": 121,
+      "drawn_wr": 33.88429752066116,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Hall of Echoes": {
+      "origin": "main",
+      "drawn_n": 1079,
+      "drawn_wr": 35.032437442075995,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Hallowed Fountain": {
+      "origin": "main",
+      "drawn_n": 1568,
+      "drawn_wr": 30.165816326530614,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Harmonic Prodigy": {
+      "origin": "main",
+      "drawn_n": 1038,
+      "drawn_wr": 34.00770712909441,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Harmonized Crescendo": {
+      "origin": "main",
+      "drawn_n": 991,
+      "drawn_wr": 33.50151362260343,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Helping Hand": {
+      "origin": "candidate",
+      "drawn_n": 120,
+      "drawn_wr": 35.0,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Hermes, Overseer of Elpis": {
+      "origin": "candidate",
+      "drawn_n": 126,
+      "drawn_wr": 42.857142857142854,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "High Tide": {
+      "origin": "candidate",
+      "drawn_n": 127,
+      "drawn_wr": 37.79527559055118,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Improvisation Capstone": {
+      "origin": "main",
+      "drawn_n": 949,
+      "drawn_wr": 42.465753424657535,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Inspired Ultimatum": {
+      "origin": "candidate",
+      "drawn_n": 136,
+      "drawn_wr": 47.05882352941177,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Insurrection": {
+      "origin": "candidate",
+      "drawn_n": 118,
+      "drawn_wr": 34.74576271186441,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Intuition": {
+      "origin": "candidate",
+      "drawn_n": 102,
+      "drawn_wr": 39.21568627450981,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Island": {
+      "origin": "main",
+      "drawn_n": 1130,
+      "drawn_wr": 33.89380530973451,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Izzet Signet": {
+      "origin": "main",
+      "drawn_n": 1076,
+      "drawn_wr": 31.50557620817844,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Jeska's Will": {
+      "origin": "main",
+      "drawn_n": 1054,
+      "drawn_wr": 31.119544592030362,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Jeskai Ascendancy": {
+      "origin": "main",
+      "drawn_n": 1013,
+      "drawn_wr": 34.846989141164855,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Jori En, Ruin Diver": {
+      "origin": "main",
+      "drawn_n": 1020,
+      "drawn_wr": 36.27450980392157,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Karn's Temporal Sundering": {
+      "origin": "candidate",
+      "drawn_n": 113,
+      "drawn_wr": 36.283185840707965,
+      "pool_eligible": true,
+      "reason": "Retained extra-turn option"
+    },
+    "Kaza, Roil Chaser": {
+      "origin": "main",
+      "drawn_n": 1102,
+      "drawn_wr": 33.03085299455535,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Kitsa, Otterball Elite": {
+      "origin": "main",
+      "drawn_n": 1014,
+      "drawn_wr": 35.30571992110453,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Krile Baldesion": {
+      "origin": "candidate",
+      "drawn_n": 146,
+      "drawn_wr": 32.19178082191781,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Kwain, Itinerant Meddler": {
+      "origin": "candidate",
+      "drawn_n": 122,
+      "drawn_wr": 42.622950819672134,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Kykar, Wind's Fury": {
+      "origin": "candidate",
+      "drawn_n": 139,
+      "drawn_wr": 31.654676258992804,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Kykar, Zephyr Awakener": {
+      "origin": "candidate",
+      "drawn_n": 128,
+      "drawn_wr": 33.59375,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Lotus Petal": {
+      "origin": "candidate",
+      "drawn_n": 122,
+      "drawn_wr": 28.688524590163933,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Mana Confluence": {
+      "origin": "main",
+      "drawn_n": 1116,
+      "drawn_wr": 31.810035842293907,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Mana Drain": {
+      "origin": "main",
+      "drawn_n": 717,
+      "drawn_wr": 36.68061366806137,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Mana Sculpt": {
+      "origin": "main",
+      "drawn_n": 1055,
+      "drawn_wr": 32.796208530805686,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Marsh Flats": {
+      "origin": "candidate",
+      "drawn_n": 128,
+      "drawn_wr": 32.03125,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Massimo, the Magician": {
+      "origin": "candidate",
+      "drawn_n": 147,
+      "drawn_wr": 35.374149659863946,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Minamo, School at Water's Edge": {
+      "origin": "candidate",
+      "drawn_n": 121,
+      "drawn_wr": 23.96694214876033,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Minas Tirith": {
+      "origin": "main",
+      "drawn_n": 1071,
+      "drawn_wr": 32.773109243697476,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Minn, Wily Illusionist": {
+      "origin": "candidate",
+      "drawn_n": 154,
+      "drawn_wr": 35.064935064935064,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Misty Rainforest": {
+      "origin": "candidate",
+      "drawn_n": 126,
+      "drawn_wr": 35.714285714285715,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Mizzix's Mastery": {
+      "origin": "main",
+      "drawn_n": 1000,
+      "drawn_wr": 34.0,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Mnemonic Deluge": {
+      "origin": "candidate",
+      "drawn_n": 140,
+      "drawn_wr": 40.714285714285715,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Mountain": {
+      "origin": "main",
+      "drawn_n": 1143,
+      "drawn_wr": 33.1583552055993,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Multiversal Incursion": {
+      "origin": "candidate",
+      "drawn_n": 135,
+      "drawn_wr": 34.81481481481482,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Mystic Monastery": {
+      "origin": "main",
+      "drawn_n": 1002,
+      "drawn_wr": 34.231536926147704,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Mystic Sanctuary": {
+      "origin": "main",
+      "drawn_n": 1039,
+      "drawn_wr": 34.07122232916266,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Mystical Tutor": {
+      "origin": "main",
+      "drawn_n": 690,
+      "drawn_wr": 34.20289855072464,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Narset, Parter of Veils": {
+      "origin": "candidate",
+      "drawn_n": 115,
+      "drawn_wr": 18.26086956521739,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Naru Meha, Master Wizard": {
+      "origin": "candidate",
+      "drawn_n": 108,
+      "drawn_wr": 42.592592592592595,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Nexus of Fate": {
+      "origin": "candidate",
+      "drawn_n": 135,
+      "drawn_wr": 36.2962962962963,
+      "pool_eligible": false,
+      "reason": "Extra-turn limit: three pool options retained"
+    },
+    "Niv-Mizzet, Parun": {
+      "origin": "main",
+      "drawn_n": 932,
+      "drawn_wr": 40.87982832618026,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Niv-Mizzet, Visionary": {
+      "origin": "candidate",
+      "drawn_n": 112,
+      "drawn_wr": 24.107142857142858,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Niv-Mizzet, the Firemind": {
+      "origin": "candidate",
+      "drawn_n": 111,
+      "drawn_wr": 29.72972972972973,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Olórin's Searing Light": {
+      "origin": "main",
+      "drawn_n": 1034,
+      "drawn_wr": 32.97872340425532,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Otawara, Soaring City": {
+      "origin": "main",
+      "drawn_n": 1095,
+      "drawn_wr": 33.60730593607306,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Path of Ancestry": {
+      "origin": "main",
+      "drawn_n": 1028,
+      "drawn_wr": 34.04669260700389,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Path of the Pyromancer": {
+      "origin": "candidate",
+      "drawn_n": 138,
+      "drawn_wr": 35.507246376811594,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Path to Exile": {
+      "origin": "main",
+      "drawn_n": 1035,
+      "drawn_wr": 34.492753623188406,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Personal Tutor": {
+      "origin": "candidate",
+      "drawn_n": 139,
+      "drawn_wr": 30.215827338129497,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Plains": {
+      "origin": "main",
+      "drawn_n": 1097,
+      "drawn_wr": 32.72561531449408,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Plateau": {
+      "origin": "candidate",
+      "drawn_n": 115,
+      "drawn_wr": 33.04347826086956,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Plaza of Heroes": {
+      "origin": "main",
+      "drawn_n": 1055,
+      "drawn_wr": 33.93364928909953,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Polluted Delta": {
+      "origin": "candidate",
+      "drawn_n": 124,
+      "drawn_wr": 35.483870967741936,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Raff, Weatherlight Stalwart": {
+      "origin": "candidate",
+      "drawn_n": 116,
+      "drawn_wr": 28.448275862068964,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Raise the Palisade": {
+      "origin": "main",
+      "drawn_n": 1018,
+      "drawn_wr": 34.282907662082515,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Ral, Monsoon Mage": {
+      "origin": "main",
+      "drawn_n": 989,
+      "drawn_wr": 32.55813953488372,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Raugrin Triome": {
+      "origin": "main",
+      "drawn_n": 2190,
+      "drawn_wr": 27.35159817351598,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Recurring Insight": {
+      "origin": "candidate",
+      "drawn_n": 113,
+      "drawn_wr": 26.548672566371682,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Reflecting Pool": {
+      "origin": "main",
+      "drawn_n": 1022,
+      "drawn_wr": 32.681017612524464,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Relic of Legends": {
+      "origin": "main",
+      "drawn_n": 1065,
+      "drawn_wr": 30.328638497652584,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Riptide Laboratory": {
+      "origin": "main",
+      "drawn_n": 1044,
+      "drawn_wr": 34.57854406130268,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Riverpyre Verge": {
+      "origin": "main",
+      "drawn_n": 1029,
+      "drawn_wr": 36.44314868804665,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Roaming Throne": {
+      "origin": "main",
+      "drawn_n": 989,
+      "drawn_wr": 34.98483316481294,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Sacred Foundry": {
+      "origin": "main",
+      "drawn_n": 1153,
+      "drawn_wr": 34.08499566348656,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Samut, Tyrant of Naktamun": {
+      "origin": "main",
+      "drawn_n": 1061,
+      "drawn_wr": 32.23374175306315,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Savage Beating": {
+      "origin": "candidate",
+      "drawn_n": 127,
+      "drawn_wr": 42.51968503937008,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Scalding Tarn": {
+      "origin": "main",
+      "drawn_n": 1050,
+      "drawn_wr": 32.38095238095238,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Sea Gate Restoration": {
+      "origin": "main",
+      "drawn_n": 1045,
+      "drawn_wr": 31.483253588516746,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Sea of Clouds": {
+      "origin": "main",
+      "drawn_n": 1097,
+      "drawn_wr": 33.54603463992707,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Shivan Reef": {
+      "origin": "candidate",
+      "drawn_n": 123,
+      "drawn_wr": 35.77235772357724,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Silence": {
+      "origin": "candidate",
+      "drawn_n": 120,
+      "drawn_wr": 34.166666666666664,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Sink into Stupor": {
+      "origin": "main",
+      "drawn_n": 1055,
+      "drawn_wr": 33.08056872037915,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Smothering Tithe": {
+      "origin": "candidate",
+      "drawn_n": 105,
+      "drawn_wr": 37.142857142857146,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Sol Ring": {
+      "origin": "main",
+      "drawn_n": 1110,
+      "drawn_wr": 33.693693693693696,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Solve the Equation": {
+      "origin": "candidate",
+      "drawn_n": 127,
+      "drawn_wr": 33.85826771653543,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Spectator Seating": {
+      "origin": "main",
+      "drawn_n": 1154,
+      "drawn_wr": 33.10225303292894,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Spellseeker": {
+      "origin": "main",
+      "drawn_n": 1023,
+      "drawn_wr": 32.35581622678397,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Steam Vents": {
+      "origin": "main",
+      "drawn_n": 1309,
+      "drawn_wr": 31.856378915202445,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Stenn, Paranoid Partisan": {
+      "origin": "candidate",
+      "drawn_n": 129,
+      "drawn_wr": 37.98449612403101,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Step Through": {
+      "origin": "candidate",
+      "drawn_n": 150,
+      "drawn_wr": 30.666666666666668,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Stock Up": {
+      "origin": "main",
+      "drawn_n": 1051,
+      "drawn_wr": 33.206470028544246,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Storm of Souls": {
+      "origin": "candidate",
+      "drawn_n": 135,
+      "drawn_wr": 39.25925925925926,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Storm-Kiln Artist": {
+      "origin": "main",
+      "drawn_n": 1031,
+      "drawn_wr": 34.82056256062076,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Stormcarved Coast": {
+      "origin": "main",
+      "drawn_n": 1060,
+      "drawn_wr": 34.81132075471698,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Sunbillow Verge": {
+      "origin": "main",
+      "drawn_n": 1042,
+      "drawn_wr": 33.10940499040307,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Sundering Eruption": {
+      "origin": "candidate",
+      "drawn_n": 125,
+      "drawn_wr": 32.0,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Sundown Pass": {
+      "origin": "main",
+      "drawn_n": 1089,
+      "drawn_wr": 34.43526170798898,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Surge to Victory": {
+      "origin": "candidate",
+      "drawn_n": 126,
+      "drawn_wr": 33.333333333333336,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Swan Song": {
+      "origin": "main",
+      "drawn_n": 1039,
+      "drawn_wr": 33.20500481231954,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Swords to Plowshares": {
+      "origin": "main",
+      "drawn_n": 948,
+      "drawn_wr": 31.11814345991561,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Sygg, River Guide": {
+      "origin": "candidate",
+      "drawn_n": 125,
+      "drawn_wr": 32.0,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Sygg, Wanderwine Wisdom": {
+      "origin": "candidate",
+      "drawn_n": 134,
+      "drawn_wr": 33.582089552238806,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Talisman of Conviction": {
+      "origin": "main",
+      "drawn_n": 1044,
+      "drawn_wr": 31.03448275862069,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Talisman of Creativity": {
+      "origin": "main",
+      "drawn_n": 1105,
+      "drawn_wr": 32.217194570135746,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Talisman of Progress": {
+      "origin": "main",
+      "drawn_n": 1040,
+      "drawn_wr": 30.673076923076923,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Talrand, Sky Summoner": {
+      "origin": "candidate",
+      "drawn_n": 159,
+      "drawn_wr": 35.84905660377358,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Taunt from the Rampart": {
+      "origin": "candidate",
+      "drawn_n": 117,
+      "drawn_wr": 33.333333333333336,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Teferi's Protection": {
+      "origin": "candidate",
+      "drawn_n": 113,
+      "drawn_wr": 11.504424778761061,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Temporal Manipulation": {
+      "origin": "candidate",
+      "drawn_n": 100,
+      "drawn_wr": 40.0,
+      "pool_eligible": true,
+      "reason": "Retained extra-turn option"
+    },
+    "The Emperor of Palamecia": {
+      "origin": "main",
+      "drawn_n": 1080,
+      "drawn_wr": 33.148148148148145,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Thousand-Year Storm": {
+      "origin": "main",
+      "drawn_n": 1040,
+      "drawn_wr": 31.25,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Three Tree City": {
+      "origin": "main",
+      "drawn_n": 1060,
+      "drawn_wr": 31.32075471698113,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Thundering Falls": {
+      "origin": "main",
+      "drawn_n": 1146,
+      "drawn_wr": 34.20593368237347,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Time Stretch": {
+      "origin": "candidate",
+      "drawn_n": 105,
+      "drawn_wr": 38.095238095238095,
+      "pool_eligible": true,
+      "reason": "Retained extra-turn option"
+    },
+    "Time Warp": {
+      "origin": "candidate",
+      "drawn_n": 123,
+      "drawn_wr": 34.146341463414636,
+      "pool_eligible": false,
+      "reason": "Extra-turn limit: three pool options retained"
+    },
+    "Timetwister": {
+      "origin": "candidate",
+      "drawn_n": 115,
+      "drawn_wr": 36.52173913043478,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Tolarian Winds": {
+      "origin": "candidate",
+      "drawn_n": 133,
+      "drawn_wr": 30.075187969924812,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Training Center": {
+      "origin": "main",
+      "drawn_n": 1046,
+      "drawn_wr": 32.504780114722756,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Tundra": {
+      "origin": "candidate",
+      "drawn_n": 113,
+      "drawn_wr": 37.16814159292036,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Turbulent Shore": {
+      "origin": "candidate",
+      "drawn_n": 125,
+      "drawn_wr": 32.0,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Turbulent Springs": {
+      "origin": "main",
+      "drawn_n": 1108,
+      "drawn_wr": 34.65703971119134,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Underworld Breach": {
+      "origin": "candidate",
+      "drawn_n": 104,
+      "drawn_wr": 27.884615384615383,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Unexpected Windfall": {
+      "origin": "main",
+      "drawn_n": 1030,
+      "drawn_wr": 34.95145631067961,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Urza's Ruinous Blast": {
+      "origin": "main",
+      "drawn_n": 950,
+      "drawn_wr": 37.26315789473684,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Valakut Awakening": {
+      "origin": "main",
+      "drawn_n": 1019,
+      "drawn_wr": 35.03434739941119,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Venat, Heart of Hydaelyn": {
+      "origin": "candidate",
+      "drawn_n": 125,
+      "drawn_wr": 36.8,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Veyran, Voice of Duality": {
+      "origin": "main",
+      "drawn_n": 1014,
+      "drawn_wr": 34.714003944773175,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Vivi Ornitier": {
+      "origin": "main",
+      "drawn_n": 1075,
+      "drawn_wr": 39.627906976744185,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Volcanic Island": {
+      "origin": "candidate",
+      "drawn_n": 131,
+      "drawn_wr": 37.404580152671755,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Vraska, Soul of Stone": {
+      "origin": "main",
+      "drawn_n": 1051,
+      "drawn_wr": 35.77545195052331,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Wheel of Fortune": {
+      "origin": "candidate",
+      "drawn_n": 115,
+      "drawn_wr": 33.04347826086956,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Wheel of Misfortune": {
+      "origin": "candidate",
+      "drawn_n": 113,
+      "drawn_wr": 30.088495575221238,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Whirlwind of Thought": {
+      "origin": "candidate",
+      "drawn_n": 125,
+      "drawn_wr": 42.4,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Windfall": {
+      "origin": "candidate",
+      "drawn_n": 114,
+      "drawn_wr": 28.07017543859649,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "Windswept Heath": {
+      "origin": "candidate",
+      "drawn_n": 114,
+      "drawn_wr": 35.96491228070175,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Wizard's Staff": {
+      "origin": "main",
+      "drawn_n": 1097,
+      "drawn_wr": 30.72014585232452,
+      "pool_eligible": true,
+      "reason": ""
+    },
+    "Wooded Foothills": {
+      "origin": "candidate",
+      "drawn_n": 120,
+      "drawn_wr": 27.5,
+      "pool_eligible": false,
+      "reason": "WR Drawn below 30%"
+    },
+    "World at War": {
+      "origin": "candidate",
+      "drawn_n": 137,
+      "drawn_wr": 38.68613138686131,
+      "pool_eligible": true,
+      "reason": ""
+    }
+  }
+}

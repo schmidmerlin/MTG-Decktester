@@ -61,3 +61,7 @@ Ein neuer Lauf würde eine andere, korrigierte Auswahl verwenden. Die
 gespeicherten Blocklisten und Seeds sind für die genaue Rekonstruktion
 massgeblich. Die Ergebnisprüfung bestätigte alle Zähler und die Legalität
 aller 521 Varianten.
+
+## Subsequent qualification
+
+The user-directed filtered candidate pool and development-first pilot are documented in [POOL_QUALIFICATION.md](POOL_QUALIFICATION.md). The results above remain the historical exploration cohort.
