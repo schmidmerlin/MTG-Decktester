@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "The One Ring": {
+      "loss": 256,
+      "win": 64
+    },
+    "Orcish Bowmasters": {
+      "loss": 257,
+      "win": 63
+    },
+    "Jeska's Will": {
+      "loss": 251,
+      "win": 69
+    },
+    "Bolas's Citadel": {
+      "loss": 253,
+      "win": 67
+    },
+    "reference": {
+      "loss": 254,
+      "win": 66
+    }
+  },
+  "seconds": 57.10790720300065
+}

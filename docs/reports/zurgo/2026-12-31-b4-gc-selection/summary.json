@@ -1,0 +1,12 @@
+{
+  "report_title": "Zurgo B4 · GC-Auswahl",
+  "description": "Sieben Kandidaten, je 300 gültige gepaarte Partien.",
+  "completed": 2400,
+  "wins": 505,
+  "outcomes": {
+    "loss": 1895,
+    "win": 505
+  },
+  "technical_limits": 0,
+  "errors": 0
+}

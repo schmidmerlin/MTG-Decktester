@@ -1,0 +1,19 @@
+{
+  "candidates": [
+    "Jeska's Will",
+    "Bolas's Citadel",
+    "The One Ring",
+    "Orcish Bowmasters",
+    "Demonic Tutor",
+    "Vampiric Tutor",
+    "Imperial Seal"
+  ],
+  "n": 300,
+  "reference": "b4-36-land-revert",
+  "protected": "Top 20 Drawn and Teferi’s Protection",
+  "seed": 8420000000,
+  "sources": [
+    "2026-12-31-b4-gc-finalists",
+    "2026-12-31-b4-gc-black"
+  ]
+}

@@ -161,21 +161,24 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
 
     def token(self, *args, **kwargs):
         artifact = 'Artifact' in kwargs.get('types', ())
-        made = self.create_board_tokens(artifact, *args, **kwargs)
+        amount = kwargs.pop('amount', 1)
+        made = self.create_board_tokens(artifact, *args, amount=amount, **kwargs)
         return made
 
-    def create_board_tokens(self, artifact, *args, **kwargs):
+    def create_board_tokens(self, artifact, *args, amount=1, **kwargs):
         multiplier = 2 ** len(self.permanents_named('Anointed Procession'))
         create = super().token
         with self.event_batch():
-            made = [x for _ in range(multiplier) for x in create(*args, **kwargs)]
+            made = [x for _ in range(multiplier * amount) for x in create(*args, **kwargs)]
             if artifact:
                 for x in made:
                     x.card_types.add('artifact')
-                if self.has_card('Stridehangar Automaton'):
-                    for _ in range(multiplier):
+                if made and self.has_card('Stridehangar Automaton'):
+                    for _ in range(multiplier * len(self.permanents_named('Stridehangar Automaton'))):
                         made.extend(create('Thopter', 1, 1, traits=('flying',),
-                                           types=('Thopter', 'Artifact')))
+                                           types=('Thopter', 'Artifact'),
+                                           delayed=kwargs.get('delayed', False),
+                                           attacking=kwargs.get('attacking')))
                     for x in made:
                         if 'Thopter' in getattr(x, 'subtypes', ()):
                             x.card_types.add('artifact')
@@ -776,6 +779,10 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
         super().refresh_board()
         for x in self.units(0):
             extra = []
+            if 'Thopter' in getattr(x, 'subtypes', ()):
+                bonus = len(self.permanents_named('Stridehangar Automaton'))
+                x.power += bonus
+                x.tough += bonus
             if self.name(x) == 'Bloodghast' and any(
                     self.players[i].life <= 10 for i in self.live() if i != 0):
                 extra.append('haste')

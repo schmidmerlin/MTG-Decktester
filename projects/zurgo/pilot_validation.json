@@ -11,10 +11,14 @@
     },
     "Aggravated Assault": {
       "rules": [
-        "projects/zurgo/sideboard_rules.py"
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/gc_pool_validation_tests.py"
       ],
       "tests": [
-        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_aggravated_assault_pays_for_extra_combat"
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_aggravated_assault_pays_for_extra_combat",
+        "projects/zurgo/gc_pool_validation_tests.py::GcPoolValidationTests.test_assault_requires_two_red_and_consumes_mana",
+        "projects/zurgo/gc_pool_validation_tests.py::GcPoolValidationTests.test_assault_repeated_payments_untap_before_combat"
       ]
     },
     "Anointed Procession": {
@@ -306,10 +310,14 @@
     },
     "Stridehangar Automaton": {
       "rules": [
-        "projects/zurgo/sideboard_rules.py"
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/gc_pool_validation_tests.py"
       ],
       "tests": [
-        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_stridehangar_adds_thopter_to_treasure"
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_stridehangar_adds_thopter_to_treasure",
+        "projects/zurgo/gc_pool_validation_tests.py::GcPoolValidationTests.test_stride_artifact_batch_and_persistent_tokens",
+        "projects/zurgo/gc_pool_validation_tests.py::GcPoolValidationTests.test_stride_inherits_delayed_sacrifice_only_for_artifact_event"
       ]
     },
     "Swiftfoot Boots": {
@@ -479,6 +487,14 @@
       "tests": [
         "projects/zurgo/tutor_review_tests.py::TutorReviewTests.test_intent_requires_creature_and_pays_before_resolution",
         "projects/zurgo/tutor_review_tests.py::TutorReviewTests.test_intent_no_mana_does_not_sacrifice"
+      ]
+    },
+    "Imperial Seal": {
+      "rules": [
+        "projects/zurgo/gc_black_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/gc_black_tests.py::BlackTutorTests.test_imperial_cast_searches_top_and_loses_life"
       ]
     }
   }

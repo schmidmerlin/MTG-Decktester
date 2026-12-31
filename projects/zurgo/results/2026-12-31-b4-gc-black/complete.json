@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "Imperial Seal": {
+      "loss": 255,
+      "win": 65
+    },
+    "Vampiric Tutor": {
+      "loss": 257,
+      "win": 63
+    },
+    "Demonic Tutor": {
+      "loss": 256,
+      "win": 64
+    }
+  },
+  "seconds": 35.98086127100032
+}

@@ -1,0 +1,24 @@
+{
+  "reference": "experiments/b4-36-land-revert/list.json",
+  "status": "proposed pool; no non-GC statistical run authorised in this step",
+  "gc_slots_total": 3,
+  "incumbent_gc": "Teferi's Protection",
+  "candidates": [
+    "Iroas, God of Victory",
+    "Ophiomancer",
+    "Bartolomé del Presidio",
+    "Yawgmoth, Thran Physician",
+    "Simian Spirit Guide",
+    "Pyroblast",
+    "Red Elemental Blast",
+    "Archivist of Oghma",
+    "Ranger-Captain of Eos",
+    "Akroma's Will",
+    "Boros Charm",
+    "Dawn's Truce",
+    "Stridehangar Automaton",
+    "Aggravated Assault"
+  ],
+  "verified_first": ["Aggravated Assault", "Stridehangar Automaton"],
+  "requires_further_validation": ["Akroma's Will", "Boros Charm"]
+}

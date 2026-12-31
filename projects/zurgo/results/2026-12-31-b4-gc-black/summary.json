@@ -1,0 +1,50 @@
+[
+  {
+    "card": "Demonic Tutor",
+    "n": 300,
+    "wins": 62,
+    "reference_wins": 64,
+    "deck_wr": 20.666666666666668,
+    "reference_wr": 21.333333333333332,
+    "delta_pp": -0.6666666666666667,
+    "delta_low": -1.9733333333333332,
+    "delta_high": 0.6399999999999999,
+    "attempts": 320,
+    "outcomes": {
+      "loss": 256,
+      "win": 64
+    }
+  },
+  {
+    "card": "Vampiric Tutor",
+    "n": 300,
+    "wins": 61,
+    "reference_wins": 64,
+    "deck_wr": 20.333333333333332,
+    "reference_wr": 21.333333333333332,
+    "delta_pp": -1.0,
+    "delta_low": -2.4589420580170613,
+    "delta_high": 0.4589420580170615,
+    "attempts": 320,
+    "outcomes": {
+      "loss": 257,
+      "win": 63
+    }
+  },
+  {
+    "card": "Imperial Seal",
+    "n": 300,
+    "wins": 63,
+    "reference_wins": 64,
+    "deck_wr": 21.0,
+    "reference_wr": 21.333333333333332,
+    "delta_pp": -0.33333333333333337,
+    "delta_low": -1.4662007042638034,
+    "delta_high": 0.7995340375971367,
+    "attempts": 320,
+    "outcomes": {
+      "loss": 255,
+      "win": 65
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "card": "Jeska's Will",
+    "n": 300,
+    "wins": 67,
+    "reference_wins": 64,
+    "deck_wr": 22.333333333333332,
+    "reference_wr": 21.333333333333332,
+    "delta_pp": 1.0,
+    "delta_low": -0.4589420580170615,
+    "delta_high": 2.4589420580170613,
+    "attempts": 320,
+    "outcomes": {
+      "loss": 251,
+      "win": 69
+    }
+  },
+  {
+    "card": "Bolas's Citadel",
+    "n": 300,
+    "wins": 65,
+    "reference_wins": 64,
+    "deck_wr": 21.666666666666668,
+    "reference_wr": 21.333333333333332,
+    "delta_pp": 0.33333333333333337,
+    "delta_low": -0.7995340375971367,
+    "delta_high": 1.4662007042638034,
+    "attempts": 320,
+    "outcomes": {
+      "loss": 253,
+      "win": 67
+    }
+  },
+  {
+    "card": "The One Ring",
+    "n": 300,
+    "wins": 62,
+    "reference_wins": 64,
+    "deck_wr": 20.666666666666668,
+    "reference_wr": 21.333333333333332,
+    "delta_pp": -0.6666666666666667,
+    "delta_low": -1.9733333333333332,
+    "delta_high": 0.6399999999999999,
+    "attempts": 320,
+    "outcomes": {
+      "loss": 256,
+      "win": 64
+    }
+  },
+  {
+    "card": "Orcish Bowmasters",
+    "n": 300,
+    "wins": 61,
+    "reference_wins": 64,
+    "deck_wr": 20.333333333333332,
+    "reference_wr": 21.333333333333332,
+    "delta_pp": -1.0,
+    "delta_low": -2.127815540315254,
+    "delta_high": 0.12781554031525405,
+    "attempts": 320,
+    "outcomes": {
+      "loss": 257,
+      "win": 63
+    }
+  }
+]

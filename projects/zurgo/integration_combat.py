@@ -146,8 +146,9 @@ class CombatRules:
         elif name == 'General Kreat, the Boltbringer':
             self.add_attack_tokens(attacks, 'Goblin', 1, 1, ('red',), first, types=('Goblin',), free_target=True)
         elif name == 'Myrel, Shield of Argive':
-            for _ in range(sum('Soldier' in getattr(x, 'subtypes', ()) for x in self.units(0))):
-                self.token('Soldier', 1, 1, types=('Soldier', 'Artifact'))
+            count = sum('Soldier' in getattr(x, 'subtypes', ()) for x in self.units(0))
+            if count:
+                self.token('Soldier', 1, 1, types=('Soldier', 'Artifact'), amount=count)
         elif name == 'Arabella, Abandoned Doll':
             amount = sum(x.power <= 2 for x in self.units(0))
             self.hit_all(amount, damage=True, source=source)
