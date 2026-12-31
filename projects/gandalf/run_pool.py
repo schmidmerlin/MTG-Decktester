@@ -10,11 +10,12 @@ from unittest.mock import patch
 from .audit import HERE
 from .pool_review import zones, data, inventory, select
 from .strategy import StrategicPilot
+from .pool_cards import PoolCards
 from . import run_b3
 from tools.pool_readiness import check_pool
 
 
-class PoolPilot(StrategicPilot):
+class PoolPilot(PoolCards, StrategicPilot):
     """Pool data adapter. Card behavior must be implemented and validated separately."""
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -40,7 +41,7 @@ def observations(game, names):
         if n not in names:
             continue
         if e["event"] == "access" and e.get("source_kind",
-                "natural" if e.get("source") == "opening" else "") == "natural":
+                "natural" if e.get("source") == "opening" else "") in ("natural", "fetch"):
             seen["drawn"].add(n)
             if e.get("own_turn", 999) <= 4:
                 seen["t4"].add(n)
@@ -49,14 +50,14 @@ def observations(game, names):
     return seen
 
 
-def execute(out, budget, seed):
+def execute(out, budget, seed, resume=False):
     if not 1 <= budget <= 5000:
         raise ValueError("Total budget must be 1–5000")
     ready = readiness()
     if not ready["ready"]:
         raise RuntimeError("Pool is not behaviorally validated")
     out = Path(out)
-    out.mkdir(parents=True, exist_ok=False)
+    out.mkdir(parents=True, exist_ok=resume)
     z = zones()
     main = z["Maindeck"]
     side = candidates()
@@ -67,7 +68,35 @@ def execute(out, budget, seed):
     total = 0
     def needs():
         return {n for n in side if counts[n]["drawn"][0] < 100 or counts[n]["t4"][0] < 40}
-    with (out / "games.jsonl").open("w") as f:
+    if resume:
+        checkpoint = out / "blocks.json"
+        if not checkpoint.exists():
+            checkpoint = out / "recovered_blocks.json"
+        blocks = json.loads(checkpoint.read_text())
+        by_id = {b["id"]: b for b in blocks}
+        with (out / "games.jsonl").open() as existing:
+            for line in existing:
+                g = json.loads(line)
+                if g["seed"] != seed + total or g["seat"] != total % 4:
+                    raise ValueError("Incompatible seed schedule")
+                b = by_id[g["block"]]
+                present = (set(main)-set(b["removed"])) | set(b["added"]) | set(commander)
+                if any(not set(g[k]) <= present for k in ("drawn", "played", "t4")):
+                    raise ValueError("Invalid recovered observations")
+                outcome = g["outcome"]
+                outcomes[outcome] += 1
+                if outcome != "limit":
+                    for n in present:
+                        counts[n]["overall"][0] += 1
+                        counts[n]["overall"][1] += outcome == "win"
+                    for kind in ("drawn", "played", "t4"):
+                        for n in g[kind]:
+                            counts[n][kind][0] += 1
+                            counts[n][kind][1] += outcome == "win"
+                total += 1
+        if total > budget:
+            raise ValueError("Existing games exceed budget")
+    with (out / "games.jsonl").open("a" if resume else "w") as f:
         while total < budget and needs():
             v = select(main, side, seed + len(blocks), size=10, needs=needs())
             block = dict(id=len(blocks), added=v["added"], removed=v["removed"], games=0)
@@ -98,6 +127,8 @@ def execute(out, budget, seed):
                     block["games"] += 1
             block["mean_added_drawn"] = draws / len(v["added"])
             blocks.append(block)
+            f.flush()
+            (out / "blocks.json").write_text(json.dumps(blocks, indent=2)+"\n")
     rows = []
     for n in dict.fromkeys(commander + main + side):
         row = dict(card=n, origin="commander" if n in commander else "main" if n in main else "candidate")
@@ -134,14 +165,19 @@ def execute(out, budget, seed):
     (out / "manifest.json").write_text(json.dumps(dict(bracket="B3", seed=seed,
         budget=budget, games=total, outcomes=dict(outcomes), blocks=blocks, source_sha256=hashes,
         profiles="balanced", pilot="PoolPilot", max_games_per_block=300,
+        selection_note=("First 397 blocks recovered after selector failure; subsequent blocks use constrained selection."
+                        if resume else "Constrained selection throughout."),
         undercovered=sorted(needs()), status="complete" if not needs() else "budget_limited"),
         indent=2, ensure_ascii=False)+"\n")
+    from .render_pool_report import render
+    render(out)
     return dict(games=total, outcomes=dict(outcomes), undercovered=len(needs()))
 
 
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--execute", action="store_true")
+    p.add_argument("--resume", action="store_true")
     p.add_argument("--out", type=Path)
     p.add_argument("--budget", type=int, default=5000)
     p.add_argument("--seed", type=int, default=970000)
@@ -151,7 +187,7 @@ def main():
     if a.execute:
         if not a.out:
             p.error("--out required")
-        print(json.dumps(execute(a.out, a.budget, a.seed), indent=2))
+        print(json.dumps(execute(a.out, a.budget, a.seed, resume=a.resume), indent=2))
     else:
         print(json.dumps(readiness(), indent=2))
 

@@ -1,5 +1,6 @@
 """Prepare the B3 candidate pool without approving unverified game paths."""
 import csv
+from functools import lru_cache
 import json
 import random
 import sys
@@ -40,6 +41,7 @@ def zones():
     return read_deck(HERE / "deck_baseline.txt")
 
 
+@lru_cache(maxsize=1)
 def data():
     cards = oracle()
     foreign = json.loads((HERE / "foreign_oracle.json").read_text())
@@ -82,6 +84,50 @@ def inventory():
 
 
 def select(main, candidates, seed, size=10, needs=None):
+    """Choose without replacement, enforcing B3 limits on the resulting list."""
+    if not legal_deck(main) or set(main) & set(candidates):
+        raise ValueError("Invalid baseline or overlapping candidates")
+    if not 1 <= size <= min(len(main), len(candidates)):
+        raise ValueError("Invalid swap size")
+    rng = random.Random(seed)
+    needs = set(candidates) if needs is None else set(needs)
+    for _ in range(1000):
+        priority = [n for n in candidates if n in needs]
+        rest = [n for n in candidates if n not in needs]
+        rng.shuffle(priority)
+        rng.shuffle(rest)
+        added = []
+        for n in priority + rest:
+            trial = set(added) | {n}
+            if len(trial & GC) > 3 or len(trial & EXTRA_TURNS) > 1 or any(c <= trial for c in COMBOS):
+                continue
+            added.append(n)
+            if len(added) == size:
+                break
+        if len(added) != size:
+            continue
+        incoming = set(added)
+        forced = set()
+        for combo in COMBOS:
+            if combo & incoming:
+                forced.update((combo & set(main)) - incoming)
+        if incoming & EXTRA_TURNS:
+            forced.update(set(main) & EXTRA_TURNS)
+        available_gc = list((set(main) & GC) - forced)
+        available_gc.sort()
+        rng.shuffle(available_gc)
+        excess = len((set(main) - forced | incoming) & GC) - 3
+        forced.update(available_gc[:max(0, excess)])
+        if len(forced) > size:
+            continue
+        removed = sorted(forced) + rng.sample([n for n in main if n not in forced], size-len(forced))
+        result = [n for n in main if n not in removed] + added
+        if legal_deck(result):
+            return dict(added=added, removed=removed, main=result)
+    raise ValueError("No legal swap found")
+
+
+def select_legacy(main, candidates, seed, size=10, needs=None):
     """Choose without replacement, enforcing B3 limits on the resulting list."""
     if not legal_deck(main) or set(main) & set(candidates):
         raise ValueError("Invalid baseline or overlapping candidates")

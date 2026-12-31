@@ -1,15 +1,25 @@
 """Find broken basic game paths. A passing probe is not behavioral approval."""
 import csv
 from .pool_review import inventory, data
-from .tests.test_card_paths import fixture
+from .run_pool import PoolPilot
 from .rules import GANDALF, spell_type
 from .spell_policy import COUNTERS
 
 
 def probe(name):
-    t = fixture()
+    t = PoolPilot(seed=24)
+    t.initialize_effects()
+    t.library = ["Island"] * 25 + ["Frantic Search", "Arcane Signet", "Stock Up", "Plains", "Mountain", "Swords to Plowshares"]
+    t.fixture_library = t.library
+    t.playable_exile = []
+    t.command, t.command_casts, t.land_dropped = True, 0, False
+    t.phase = "main"
+    t.players[0].turns = 3
+    t.mana_pool = list("WURC" * 20)
     t.data.update(data())
     t.counter_development = lambda *a: False
+    t.graveyard = ["Frantic Search", "Stock Up", "Balmor, Battlemage Captain"]
+    t.library.append("Niv-Mizzet, the Firemind")
     t.put(GANDALF)
     t.put("Balmor, Battlemage Captain")
     for i in range(1, 4):
@@ -17,7 +27,12 @@ def probe(name):
         t.players[i].stock = 5
         t.players[i].lands = 3
     typ = set(spell_type(t.data[name]).split())
-    if "Land" in typ:
+    if name == "High Tide":
+        t.play_land_face("Island")
+    if name in ("Fierce Guardianship", "Force of Will"):
+        t.hand = [name, "Frantic Search"]
+        ok = t.answer(0, "counter", "spell")
+    elif "Land" in typ:
         ok = t.play_land_face(name, pay_life=True, chosen_type="Wizard")
     elif name in COUNTERS:
         t.hand = [name]
@@ -28,7 +43,7 @@ def probe(name):
     elif typ & {"Instant", "Sorcery"}:
         if name in ("Savage Beating", "Great Train Heist"):
             t.phase, t.active = "combat", 0
-        t.hand = [name, "Island"]
+        t.hand = [name, "Island", "Brainstorm"]
         ok = t.cast_from_hand(name, free=True)
         if ok:
             t.resolve_gandalf_triggers()

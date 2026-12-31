@@ -28,7 +28,7 @@ def aggregate(path):
                 if card not in stats:
                     continue
                 kind = event["event"]
-                if kind == "access" and event.get("source_kind", "natural" if event.get("source") == "opening" else "") == "natural":
+                if kind == "access" and event.get("source_kind", "natural" if event.get("source") == "opening" else "") in ("natural", "fetch"):
                     seen["drawn"].add(card)
                     if event.get("own_turn", 999) <= 4:
                         seen["t4"].add(card)

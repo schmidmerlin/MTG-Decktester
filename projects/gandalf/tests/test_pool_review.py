@@ -42,3 +42,23 @@ class PoolReviewTests(unittest.TestCase):
         self.assertTrue(t.play_land_face("Marsh Flats"))
         self.assertNotIn("Marsh Flats", [t.land_name(p) for p in t.own_lands()])
         self.assertTrue(any(t.land_name(p) in ("Plains", "Hallowed Fountain") for p in t.own_lands()))
+
+    def test_fetch_counts_as_access_and_play_until_t4(self):
+        from projects.gandalf.run_pool import observations
+        t = fixture()
+        t.data.update(data())
+        t.library = ["Plains"]
+        t.fixture_library = t.library
+        t.players[0].turns = 4
+        self.assertTrue(t.play_land_face("Marsh Flats"))
+        seen = observations({"events": t.log}, {"Marsh Flats", "Plains"})
+        self.assertIn("Plains", seen["drawn"])
+        self.assertIn("Plains", seen["played"])
+        self.assertIn("Plains", seen["t4"])
+
+    def test_turbulent_land_counts_all_opponents_lands(self):
+        t = fixture()
+        for i in range(1, 4):
+            t.players[i].lands = 3
+        self.assertTrue(t.play_land_face("Turbulent Shore"))
+        self.assertFalse(t.own_lands()[0].tapped)

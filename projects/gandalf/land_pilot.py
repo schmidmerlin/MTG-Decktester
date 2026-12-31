@@ -81,7 +81,11 @@ class LandPilot:
             self.r.shuffle(self.fixture_library)
             self.note("fetch", card=name, target=selected)
             self.note("land", card=name, fetched=fetched)
-            return self.play_land_face(selected, pay_life=pay_life, fetched=True)
+            ok = self.play_land_face(selected, pay_life=pay_life, fetched=True)
+            if ok:
+                self.note("access", card=selected, source="fetch", source_kind="fetch")
+                self.note("land", card=selected, fetched=True)
+            return ok
         legendary = any("Legendary" in self.permanent_data(p).get("type_line", "").split()
                         and p.kind == "unit" for p in self.pieces(0))
         if face in ("Sea Gate, Reborn", "Soporific Springs", "Volcanic Fissure"):
@@ -91,7 +95,7 @@ class LandPilot:
         else:
             tapped, life = enters_tapped(face, [self.land_name(p) for p in self.own_lands()],
                                          legendary=legendary, opponents=len(self.live()) - 1,
-                                         opponent_lands=max((self.players[i].lands for i in self.live() if i), default=0),
+                                         opponent_lands=sum(self.players[i].lands for i in self.live() if i),
                                          pay_life=pay_life)
         p = self.put(name)
         p.kind, p.card_types, p.land_face, p.tapped = "land", {"land"}, face, tapped
