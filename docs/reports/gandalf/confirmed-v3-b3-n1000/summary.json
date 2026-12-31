@@ -1,0 +1,28 @@
+{
+  "bracket": "B3",
+  "attempts": 1000,
+  "outcomes": {
+    "loss": 467,
+    "win": 529,
+    "limit": 4
+  },
+  "technical_limits": 4,
+  "valid": 996,
+  "wr": 53.11244979919679,
+  "unmeasured_metrics": [
+    "tutored"
+  ],
+  "bottom10": [
+    "Inspired Ultimatum",
+    "Flow State",
+    "Harmonized Crescendo",
+    "Spark Double",
+    "Stock Up",
+    "Veyran, Voice of Duality",
+    "Fellwar Stone",
+    "Ral, Monsoon Mage",
+    "Naru Meha, Master Wizard",
+    "Flashback"
+  ],
+  "swap_tests_started": false
+}

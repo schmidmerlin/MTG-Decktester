@@ -1,0 +1,12 @@
+{
+  "version": "confirmed_v3",
+  "parent": "confirmed_v2",
+  "confirmed_swaps": {
+    "Talisman of Creativity": "Expropriate",
+    "Talisman of Progress": "Inspired Ultimatum"
+  },
+  "protected": [
+    "Arcane Signet"
+  ],
+  "deck_sha256": "62f2605a9dd5f2d142bf327b473cf25fa70b4c0652213860547154687b81c8f1"
+}

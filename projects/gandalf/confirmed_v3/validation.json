@@ -1,0 +1,12 @@
+{
+  "cards": {
+    "Expropriate": {
+      "rules": ["projects/gandalf/effects.py", "projects/gandalf/playable.py"],
+      "tests": [
+        "projects/gandalf/tests/test_expropriate.py::ExpropriateTests.test_one_time_vote_and_best_permanent_per_opponent",
+        "projects/gandalf/tests/test_expropriate.py::ExpropriateTests.test_empty_or_eliminated_opponents_do_not_supply_permanents",
+        "projects/gandalf/tests/test_expropriate.py::ExpropriateTests.test_free_cast_and_exile"
+      ]
+    }
+  }
+}
