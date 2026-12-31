@@ -87,6 +87,7 @@ def main():
     table(run/'cards.csv',rows)
     dump(run/'summary.json',dict(report_title='Zurgo · B4 · Land- und Mana-Matrix N300',
         description='734 unabhängige Einzel-Swaps. Mainboard-Karten aus 300 gültigen Referenzspielen, neue Karten über ihre gepaarten Varianten gepoolt.',
+        land_metric_schema=cfg.get('land_metric_schema','natural-only-legacy'),
         technical_limits=outcomes['technical_limit']+outcomes['limit'],
         outcomes={'B4 '+k:v for k,v in outcomes.items()}))
     dump(run/'selection.json',dict(reference='B4 36 lands with Blade Historian and Talisman of Conviction',n=300,variants=734))
@@ -116,13 +117,17 @@ def main():
     (run/'analysis.md').write_text(text)
     page=render_run(run,'B4')
     cols=[('incoming','Rein'),('outgoing','Raus'),('group','Gruppe'),('wr','WR %'),('reference_wr','Ref %'),
-          ('delta_pp','Δ PP'),('lo_pp','95% unten'),('hi_pp','95% oben'),('drawn_wr','Drawn WR'),('drawn_n','Drawn N')]
+          ('delta_pp','Δ PP'),('lo_pp','95% unten'),('hi_pp','95% oben'),('drawn_wr','Drawn WR'),('drawn_n','Drawn N'),('played_wr','Played WR'),('played_n','Played N'),('t4_wr','T4 WR'),('t4_n','T4 N')]
     h='<h2>Alle 734 Einzel-Swaps</h2><p><a href="swaps.csv">Swap CSV</a></p><table><thead><tr>'
     h+=''.join(f'<th tabindex="0" onclick="sortSwap(this,{i})">{label}</th>' for i,(_,label) in enumerate(cols))
     h+='</tr></thead><tbody>'
     for r in swaps:
         h+='<tr>'+''.join('<td>'+html.escape(f'{r[k]:.2f}' if isinstance(r[k],float) else str(r[k]))+'</td>' for k,_ in cols)+'</tr>'
     h+='</tbody></table><script>function sortSwap(th,i){let t=th.closest("table"),b=t.tBodies[0],a=[...b.rows],d=th.dataset.dir==="1"?-1:1;th.dataset.dir=d;a.sort((x,y)=>{let u=x.cells[i].textContent,v=y.cells[i].textContent;return d*(u!==""&&v!==""&&!isNaN(+u)&&!isNaN(+v)?+u-+v:u.localeCompare(v))});a.forEach(x=>b.appendChild(x))}</script>'
+    if cfg.get('land_metric_schema') == 'fetch-inclusive-v1':
+        h+='<p>Landmetriken enthalten erfolgreiche Fetch-Ziele in Drawn, Played und T4 bis Ende des eigenen vierten Zuges. Ein Land zählt je Spiel und Kennzahl höchstens einmal.</p>'
+    else:
+        h+='<p>Historische Auswertung ohne fetch-inklusive Landmetriken.</p>'
     h+='<h2>Methodik und Grenzen</h2><p>'+html.escape(text).replace('\n','<br>')+'</p>'
     (run/'report.html').write_text(page.replace('</body>',h+'</body>'))
     print('Complete:',len(swaps),'outcomes:',dict(outcomes))
