@@ -50,24 +50,24 @@ changed pool or design is a new cohort. Neither operation is automatic.
 
 ## 5. Test concrete swaps
 
-Select promising individual replacements. Compare against the unchanged deck
-with matched seeds, seats and opponents, up to 300 games per variant unless
-an explicit compatible extension is authorised. Report deck win-rate changes,
-uncertainty and limits. Test combined accepted candidates together when
-interactions could matter. Multi-card exploration cannot prove a single swap.
+First identify several promising IN and OUT candidates together using existing
+compatible evidence and role coverage. Build a bounded matrix of legal
+one-for-one replacements (normally 3–5 candidates per side when available).
+Screen the matrix against a shared unchanged reference with matched seeds,
+seats and opponents. Reuse reference games. Narrow to the decisions that
+matter before confirming finalists. Follow the aggregate budget and stopping
+rules in [Swap Tests](SWAP_TESTS.md). Multi-card exploration supplies
+hypotheses, not proof of an individual replacement.
 
 ## 5b. Sequential Swaps (optional)
 
-Use Sequential Swaps when a shortlist of concrete replacements is available
-and interactions with earlier accepted changes may matter. Test each swap
-against the latest accepted test reference with matched seeds, seats and
-opponents. Freeze the order, game budget and acceptance rule before starting.
-Carry accepted swaps forward and leave the reference unchanged after rejected
-or inconclusive swaps. Record both references, the paired deck-WR difference,
-uncertainty and the decision at each step. Small positive differences can be
-provisional under the declared rule. Validate the final combined reference
-against the original on fresh paired seeds. Keep the active deck unchanged
-until the user approves it. See [Swap Tests](SWAP_TESTS.md).
+Use Sequential Swaps only when several already screened replacements may
+interact. Freeze the shortlist, order, acceptance rule and total budget.
+Carry accepted changes into the next test reference and leave rejected or
+inconclusive swaps out. Record paired results and decisions. Validate the
+final combination against the original on fresh paired seeds within the
+budget. Avoid testing the full pool or all combinations at each step.
+Keep the active deck unchanged until user approval.
 
 ## 6. Decide on deck changes
 
