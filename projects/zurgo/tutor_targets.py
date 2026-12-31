@@ -29,18 +29,15 @@ INTERACTION = frozenset({
     'Untimely Malfunction',
 })
 # Selection uses the latest B4 played WR (at least 20 plays, >=40%).
-# Unmeasured protection/outlet targets remain provisional. Ramp and mana
-# outlets are excluded even when they have another useful role.
+# Ramp, mana outlets and unmeasured targets are excluded.
 TUTOR_TARGETS = frozenset({
     'Anguished Unmaking',
     'Arabella, Abandoned Doll',
     'Aurelia, the Warleader',
     'Battle Angels of Tyr',
     'Blade Historian',
-    "Dawn's Truce",
     'Flare of Fortitude',
     'Flawless Maneuver',
-    'Goblin Bombardment',
     'Karlach, Fury of Avernus',
     'Untimely Malfunction',
 })

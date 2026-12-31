@@ -1,0 +1,97 @@
+tutor,version,target,searched_n,searched_wins,played_n,played_wins
+Demonic Tutor,old,Ainok Strike Leader,9,0,9,0
+Demonic Tutor,old,"Caesar, Legion's Emperor",1,0,1,0
+Demonic Tutor,old,Deflecting Swat,1,0,0,0
+Demonic Tutor,old,Dire Tactics,2,0,0,0
+Demonic Tutor,old,Flawless Maneuver,10,4,2,2
+Demonic Tutor,old,Ocelot Pride,1,0,1,0
+Demonic Tutor,old,Phyrexian Tower,4,2,4,2
+Demonic Tutor,old,Sol Ring,13,1,13,1
+Demonic Tutor,old,Stadium Headliner,1,1,1,1
+Demonic Tutor,old,Swords to Plowshares,4,0,3,0
+Demonic Tutor,old,Teferi's Protection,1,1,0,0
+Demonic Tutor,old,Viscera Seer,11,2,11,2
+Demonic Tutor,old,Warren Soultrader,7,2,7,2
+Demonic Tutor,new,Anguished Unmaking,4,0,2,0
+Demonic Tutor,new,"Arabella, Abandoned Doll",15,1,15,1
+Demonic Tutor,new,Battle Angels of Tyr,2,2,2,2
+Demonic Tutor,new,Blade Historian,1,1,1,1
+Demonic Tutor,new,Flawless Maneuver,33,9,10,4
+Demonic Tutor,new,Untimely Malfunction,3,2,2,2
+Vampiric Tutor,old,Ainok Strike Leader,13,3,13,3
+Vampiric Tutor,old,Arcane Signet,5,1,5,1
+Vampiric Tutor,old,"Caesar, Legion's Emperor",5,0,2,0
+Vampiric Tutor,old,Deflecting Swat,2,0,1,0
+Vampiric Tutor,old,Flawless Maneuver,9,3,0,0
+Vampiric Tutor,old,"Karlach, Fury of Avernus",1,0,0,0
+Vampiric Tutor,old,Ocelot Pride,2,1,2,1
+Vampiric Tutor,old,Sol Ring,10,0,10,0
+Vampiric Tutor,old,Stadium Headliner,2,0,2,0
+Vampiric Tutor,old,Teferi's Protection,1,1,0,0
+Vampiric Tutor,old,Warren Soultrader,12,6,12,6
+Vampiric Tutor,new,Anguished Unmaking,9,1,5,0
+Vampiric Tutor,new,"Arabella, Abandoned Doll",21,1,21,1
+Vampiric Tutor,new,Battle Angels of Tyr,8,2,4,2
+Vampiric Tutor,new,Flawless Maneuver,20,7,2,0
+Vampiric Tutor,new,"Karlach, Fury of Avernus",2,0,0,0
+Vampiric Tutor,new,Untimely Malfunction,4,2,2,1
+Diabolic Intent,old,Ainok Strike Leader,12,3,12,3
+Diabolic Intent,old,Battle Angels of Tyr,1,0,0,0
+Diabolic Intent,old,Blade Historian,2,0,2,0
+Diabolic Intent,old,"Caesar, Legion's Emperor",6,0,5,0
+Diabolic Intent,old,Dire Tactics,2,0,1,0
+Diabolic Intent,old,"Elas il-Kor, Sadistic Pilgrim",1,1,1,1
+Diabolic Intent,old,Flawless Maneuver,7,2,1,0
+Diabolic Intent,old,Phyrexian Tower,5,0,5,0
+Diabolic Intent,old,Sol Ring,11,0,11,0
+Diabolic Intent,old,Stadium Headliner,1,1,1,1
+Diabolic Intent,old,Swords to Plowshares,3,0,2,0
+Diabolic Intent,old,Viscera Seer,7,1,7,1
+Diabolic Intent,old,Warren Soultrader,6,2,5,2
+Diabolic Intent,new,Anguished Unmaking,7,0,3,0
+Diabolic Intent,new,"Arabella, Abandoned Doll",26,3,26,3
+Diabolic Intent,new,Battle Angels of Tyr,10,1,7,1
+Diabolic Intent,new,Blade Historian,4,1,4,1
+Diabolic Intent,new,Flawless Maneuver,15,5,3,2
+Diabolic Intent,new,Untimely Malfunction,2,1,1,1
+Enlightened Tutor,old,"Arabella, Abandoned Doll",21,5,18,5
+Enlightened Tutor,old,Arcane Signet,14,0,12,0
+Enlightened Tutor,old,Phyrexian Altar,14,5,12,5
+Enlightened Tutor,old,Sol Ring,13,4,13,4
+Enlightened Tutor,new,"Arabella, Abandoned Doll",57,12,49,12
+Gamble,old,Ainok Strike Leader,9,1,9,1
+Gamble,old,Arcane Signet,3,1,1,0
+Gamble,old,"Caesar, Legion's Emperor",2,0,2,0
+Gamble,old,Deflecting Swat,2,0,1,0
+Gamble,old,Flawless Maneuver,9,4,2,1
+Gamble,old,Ocelot Pride,4,2,4,2
+Gamble,old,Sol Ring,19,2,15,2
+Gamble,old,Stadium Headliner,1,0,1,0
+Gamble,old,Swords to Plowshares,1,1,1,1
+Gamble,old,Teferi's Protection,1,1,0,0
+Gamble,old,Viscera Seer,5,1,3,0
+Gamble,old,Warren Soultrader,7,3,4,2
+Gamble,new,Anguished Unmaking,5,1,2,0
+Gamble,new,"Arabella, Abandoned Doll",21,2,19,2
+Gamble,new,Battle Angels of Tyr,5,2,4,2
+Gamble,new,Blade Historian,1,1,1,1
+Gamble,new,Flawless Maneuver,27,10,4,2
+Gamble,new,"Karlach, Fury of Avernus",1,1,1,1
+Gamble,new,Untimely Malfunction,5,1,0,0
+Imperial Seal,old,Ainok Strike Leader,15,4,15,4
+Imperial Seal,old,Arcane Signet,5,1,5,1
+Imperial Seal,old,"Caesar, Legion's Emperor",5,0,2,0
+Imperial Seal,old,Deflecting Swat,2,0,1,0
+Imperial Seal,old,Flawless Maneuver,9,3,0,0
+Imperial Seal,old,"Karlach, Fury of Avernus",1,0,0,0
+Imperial Seal,old,Ocelot Pride,1,0,1,0
+Imperial Seal,old,Sol Ring,10,0,10,0
+Imperial Seal,old,Stadium Headliner,1,0,1,0
+Imperial Seal,old,Teferi's Protection,1,1,0,0
+Imperial Seal,old,Warren Soultrader,12,6,12,6
+Imperial Seal,new,Anguished Unmaking,9,1,5,0
+Imperial Seal,new,"Arabella, Abandoned Doll",20,1,20,1
+Imperial Seal,new,Battle Angels of Tyr,8,2,4,2
+Imperial Seal,new,Flawless Maneuver,21,7,2,0
+Imperial Seal,new,"Karlach, Fury of Avernus",2,0,0,0
+Imperial Seal,new,Untimely Malfunction,4,1,2,0

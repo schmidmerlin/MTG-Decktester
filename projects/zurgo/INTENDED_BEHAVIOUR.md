@@ -61,6 +61,6 @@ The current whitelist excludes ramp and mana-producing sacrifice outlets.
 For other targets, the latest B4 whitelist retest's Played WR is the
 selection snapshot. Cards below 40% with at least 20 plays were removed.
 The 40% cutoff is a practical selection threshold, not a significance test.
-Unmeasured cards remain provisional. The review and counts are recorded in
+Dawn’s Truce and Goblin Bombardment were subsequently excluded by user instruction. The review and counts are recorded in
 `tutor_target_review.csv`. The older bounded scoring priors remain unchanged.
 Deck construction and ordinary plays are unaffected.

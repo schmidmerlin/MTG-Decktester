@@ -10,14 +10,14 @@ Battle Angels of Tyr,72,133,54.14,keep
 Blade Historian,48,106,45.28,keep
 Blood Artist,142,428,33.18,remove_low_played_wr
 "Caesar, Legion's Emperor",85,225,37.78,remove_low_played_wr
-Dawn's Truce,0,0,,keep_unmeasured
+Dawn's Truce,0,0,,remove_user_unmeasured
 Deflecting Swat,61,173,35.26,remove_low_played_wr
 Dire Tactics,77,222,34.68,remove_low_played_wr
 "Elas il-Kor, Sadistic Pilgrim",132,367,35.97,remove_low_played_wr
 Flare of Fortitude,68,155,43.87,keep
 Flawless Maneuver,78,173,45.09,keep
 "General Kreat, the Boltbringer",102,297,34.34,remove_low_played_wr
-Goblin Bombardment,0,0,,keep_unmeasured
+Goblin Bombardment,0,0,,remove_user_unmeasured
 Hero of Bladehold,64,271,23.62,remove_low_played_wr
 Jeska's Will,0,0,,remove_ramp
 "Karlach, Fury of Avernus",95,190,50.0,keep

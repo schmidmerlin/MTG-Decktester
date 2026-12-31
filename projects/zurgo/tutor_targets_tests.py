@@ -30,6 +30,8 @@ class TutorTargetsTests(unittest.TestCase):
             self.assertEqual(t.tutor_candidates(tutor), [ARABELLA+'#1'])
         self.assertFalse(TUTOR_TARGETS & RAMP)
         self.assertFalse(TUTOR_TARGETS.intersection(EXCLUDED))
+        self.assertNotIn("Dawn's Truce", TUTOR_TARGETS)
+        self.assertNotIn('Goblin Bombardment', TUTOR_TARGETS)
 
     def test_no_fallback_to_unlisted_card(self):
         t = table_t('Demonic Tutor', *EXCLUDED)

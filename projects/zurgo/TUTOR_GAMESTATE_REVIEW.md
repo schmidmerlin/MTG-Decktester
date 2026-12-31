@@ -102,6 +102,6 @@ requested or performed.
 The current list is in `tutor_targets.TUTOR_TARGETS`. The review uses
 the Played WR from the 2026-12-31 B4 whitelist retest, excludes ramp and
 mana-producing sacrifice outlets, and removes targets below 40% with
-at least 20 plays. Unmeasured targets remain provisional. See
+at least 20 plays. Dawn’s Truce and Goblin Bombardment were subsequently excluded by user instruction. See
 `tutor_target_review.csv` for all decisions and counts. Earlier target
 examples and results are historical. The existing scoring priors are unchanged.
