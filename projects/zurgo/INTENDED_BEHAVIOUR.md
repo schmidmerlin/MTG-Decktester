@@ -33,3 +33,10 @@ Changes to the intended policy or metric definitions require an explicit
 user instruction. Routine bug fixes and regression tests that preserve
 the policy can proceed autonomously. Record the affected runner, tests
 and evidence. Do not rewrite earlier results using a different definition.
+
+
+## Zurgo-specific enemy blocking
+
+Only the Zurgo full-list adapter adjusts enemy blocks when Zurgo is on the battlefield. After the shared block proposal, a defender declines a proposed block that would kill an attacking token if the resulting combat is not projected lethal. With a visible sacrifice outlet the shared block decision is retained. Other decks and the shared engine remain unchanged.
+
+This is a heuristic. It does not reassign freed blockers or model every sacrifice cost, first-strike interaction or combat trigger. The shared `blocks` event is recorded before this adjustment. Use the `zurgo_draw_denial` event to identify declined blocks in logs. The actual damage step uses the adjusted blocks.
