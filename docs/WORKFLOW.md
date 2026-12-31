@@ -48,6 +48,15 @@ coverage target and budget before running. A Sample Extension adds new seeds
 to an explicitly named compatible cohort under identical conditions. A
 changed pool or design is a new cohort. Neither operation is automatic.
 
+## Simulation budget
+
+No scope creep. N > 300 per variant, including extensions and N1000
+comparisons, requires a direct user command specifying the requested
+scope. The autonomous total is at most 5,000 games per assignment across
+all arms and stages. A large project may use at most 20,000 total only
+with explicit user authorisation of the larger budget. See
+[Swap Tests](SWAP_TESTS.md) for counting and stopping rules.
+
 ## 5. Test concrete swaps
 
 First identify several promising IN and OUT candidates together using existing
@@ -119,7 +128,7 @@ From the repository root, examples for planning only
 ```sh
 python3 projects/aragorn/tests/run_workflow.py --mode explore --bracket B4 \
   --pool projects/aragorn/qualified_pool_b4.json --land-protected \
-  --threshold 2 --batch 4 --max-games 20000 --seed-start 900000
+  --threshold 2 --batch 4 --max-games 5000 --seed-start 900000
 python3 projects/aragorn/tests/run_workflow.py --mode contrast --bracket both \
   --games 300 --seed-start 900000
 ```
