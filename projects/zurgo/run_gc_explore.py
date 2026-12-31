@@ -128,7 +128,7 @@ def main():
             for b in range(BLOCKS)]
     jobs = refs + arms
     assert len(jobs)*GAMES == 2160 and len(jobs)*GAMES <= 5000
-    manifest = dict(bracket='B4', seed=SEED, games_per_arm=GAMES, blocks=BLOCKS,
+    manifest = dict(metric_schema='tutor-fetch-inclusive-v1', bracket='B4', seed=SEED, games_per_arm=GAMES, blocks=BLOCKS,
         max_games=len(jobs)*GAMES, candidates=names, eligible_out=eligible,
         reference_hash=sha(deck), sources=sources(),
         design='Six independent seed blocks; eight random balanced 4-in/4-out variants per block; '
