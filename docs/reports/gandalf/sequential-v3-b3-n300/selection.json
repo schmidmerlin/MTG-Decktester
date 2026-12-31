@@ -1,0 +1,26 @@
+{
+  "pairs": [
+    [
+      "Expropriate",
+      "Talisman of Creativity"
+    ],
+    [
+      "Intuition",
+      "Urza's Ruinous Blast"
+    ],
+    [
+      "Inspired Ultimatum",
+      "Talisman of Progress"
+    ],
+    [
+      "Sakashima the Impostor",
+      "Ral, Monsoon Mage"
+    ],
+    [
+      "Expressive Iteration",
+      "Gogo, Master of Mimicry"
+    ]
+  ],
+  "screen_seed": 31000000,
+  "validation_seed": 32000000
+}
