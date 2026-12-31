@@ -19,11 +19,12 @@ versus hand, and scenario changes through the active game path.
 
 ## Access provenance
 
-Follow [Reporting](../../docs/REPORTING.md). Preserve direct tutor and
-topdeck-then-draw access, actual casts and land plays, and successful
-fetches. Apply the fetch-inclusive convention only in land tests.
-The source and mode should remain available for audit. Distinguish
-search decisions or previews from resolved access.
+Tutor draws count in Drawn and, when received by the cutoff, T4.
+Report Tutor Draw N and WR separately for the same actual tutor access.
+A tutor alone does not count as Played. Successfully fetched lands count
+in Drawn, Played and T4 when early enough. Preserve natural-only access,
+source and mode for audit. See [Reporting](../../docs/REPORTING.md).
+Search previews do not count as resolved access.
 
 ## Change control
 
