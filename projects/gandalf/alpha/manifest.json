@@ -1,0 +1,19 @@
+{
+  "version": "Alpha",
+  "source": "fixed-four B3 N1000 / B4 N600",
+  "commander": "Gandalf, Party Guest",
+  "main_cards": 99,
+  "land_cards": 36,
+  "modal_lands": 3,
+  "sha256": {
+    "deck.txt": "adbefbf3207c4524b65cbfeeb2ae8f06d3f94865ba75da008a0919839afa3d1f",
+    "testpool.json": "632297487d43e310e9413720f453dc032d9cad5739c8b38c3b5dbdc53aef7516",
+    "cut_protection.json": "f11f9bfa0c5a5888fddedea7f177ede7141027018e5f6ff18929cf3d1f83ff94",
+    "land_candidates.json": "fe630270b727481b68ad7ebc08ad5b0393f960d1287a9ece2db39559783540f4"
+  },
+  "next_iteration": {
+    "regular_swaps": 2,
+    "land_swaps": 1,
+    "status": "awaiting land review"
+  }
+}
