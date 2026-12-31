@@ -1,0 +1,81 @@
+{
+  "status": "draft_not_run",
+  "baseline": "projects/zurgo/experiments/b4-36-land-revert/list.json",
+  "deck_sha256": "d1bcdb4fe833bce6959e8e029d1b6f657eff952619f76dff11d5cbfaf2e7e2ed",
+  "bracket": "B4",
+  "proposed_n": 300,
+  "seed_policy": "paired seeds and seats, one shared baseline",
+  "assumption": "Named cards are outgoing; Talisman provisionally includes both existing Talismans.",
+  "variants": [
+    {
+      "in": "Ophiomancer",
+      "out": "Charismatic Conqueror",
+      "deck_sha256": "22ad59bfc13797dc8834b081727560e7b0b9d077c749c78dddd5e9b0d0fec48e"
+    },
+    {
+      "in": "Anointed Procession",
+      "out": "Charismatic Conqueror",
+      "deck_sha256": "f2d373acac598c7bb511f16c65bf946d405654f1f5363f3954235e1827c60d3e"
+    },
+    {
+      "in": "Dawn's Truce",
+      "out": "Teferi's Protection",
+      "deck_sha256": "4076897bace548d0e697a0fa47c1760fc96f3b48a0ce39a795daaf3044f238da"
+    },
+    {
+      "in": "Iroas, God of Victory",
+      "out": "Teferi's Protection",
+      "deck_sha256": "2a349e48d649ae1524aa13c2e52e1cf0ba7808e263f64066ab2cdbd467cbb9bb"
+    },
+    {
+      "in": "Bartolomé del Presidio",
+      "out": "Viscera Seer",
+      "deck_sha256": "76e4b870fd2209ff52c4445796c4425f907d488e2427211e083c873e88a8df53"
+    },
+    {
+      "in": "Ophiomancer",
+      "out": "Viscera Seer",
+      "deck_sha256": "4d99e5666f028f3af660cdf4411664da8d58c901ce8bbd9faac388c79de56264"
+    },
+    {
+      "in": "Chrome Mox",
+      "out": "Phyrexian Altar",
+      "deck_sha256": "8b708dde0d661bffb9c68429532c0e04badf797cf7b5d8a3f5dfef0ae0936ab5"
+    },
+    {
+      "in": "Jeska's Will",
+      "out": "Phyrexian Altar",
+      "deck_sha256": "0e05778e66d64ee485566624db3d0559485c66ca887c7ddc07c8b7b36c2b925d"
+    },
+    {
+      "in": "Chrome Mox",
+      "out": "Talisman of Conviction",
+      "deck_sha256": "d782744210c2241a01d08606734d9df550da56d244e9c54f6a8d963a45edf311"
+    },
+    {
+      "in": "Simian Spirit Guide",
+      "out": "Talisman of Conviction",
+      "deck_sha256": "3b720dc1c2cec84789e60a735ec6ebe3b0567176205929609dc4274fdc115807"
+    },
+    {
+      "in": "Chrome Mox",
+      "out": "Talisman of Hierarchy",
+      "deck_sha256": "ccdd4da0f1c1e07f40ee624764d20f8f1f3e03622b622888e38da3f18c198723"
+    },
+    {
+      "in": "Simian Spirit Guide",
+      "out": "Talisman of Hierarchy",
+      "deck_sha256": "778e4aeb12a122bc633f522f029ed048431f1df68192913f309ecdc14eafda86"
+    },
+    {
+      "in": "Vindicate",
+      "out": "Dire Tactics",
+      "deck_sha256": "dde46f50e06f4a45c42f691ee36d34ab78c3adcc3798fdc659d1668b6e381b23"
+    },
+    {
+      "in": "Abrade",
+      "out": "Dire Tactics",
+      "deck_sha256": "9f9b6f30661bf8de8d0167067248798215757aead49d1274c2b5dffc6628c296"
+    }
+  ]
+}
