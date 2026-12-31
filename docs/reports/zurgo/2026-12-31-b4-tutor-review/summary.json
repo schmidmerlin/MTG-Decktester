@@ -1,0 +1,12 @@
+{
+  "report_title": "Zurgo B4 \u00b7 Tutor review",
+  "description": "1500 valid single-swap games. Each tutor has 300 games; all cuts exclude lands and baseline top 20. Card metrics use games containing that card. Top tutor access is separate. Seeds and cuts shared across arms.",
+  "completed": 1500,
+  "wins": 332,
+  "technical_limits": 6,
+  "outcomes": {
+    "loss": 1168,
+    "win": 332,
+    "technical_limit": 6
+  }
+}

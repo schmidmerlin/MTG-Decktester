@@ -1,0 +1,88 @@
+import unittest
+from projects.zurgo.gc_explore_tests import table, mana, permanent
+from projects.zurgo.tutor_review_rules import TutorPilot, INTENT, intent_data
+from projects.zurgo.review_adapter import submitted
+from projects.zurgo.sideboard_preflight import load_pool
+from projects.zurgo.playable_adapter import b4
+from projects.zurgo.gc_explore_tests import POOL
+import json
+
+
+def table_t(*names):
+    data, zones = submitted()
+    data.update(load_pool()[3])
+    data.update(json.loads(POOL.read_text()))
+    data[INTENT] = intent_data()
+    main = list(zones['Maindeck'])
+    main[:len(names)] = names
+    t = TutorPilot(['pilot','board','control','board'], 900, b4.High.default_config())
+    t.setup()
+    t.prepare_sideboard(data, zones['Commander'] + main)
+    t.hand = []
+    t.active = 0
+    t.phase = 'main'
+    t.players[0].turns = 4
+    for p in t.players[1:]:
+        p.answers.clear()
+    return t
+
+
+class TutorReviewTests(unittest.TestCase):
+    def test_intent_requires_creature_and_pays_before_resolution(self):
+        t = table_t(INTENT, "Blood Artist")
+        mana(t)
+        t.hand = [INTENT+'#1']
+        self.assertFalse(t.cast_action(INTENT+'#1'))
+        victim = t.token('Soldier', 1, 1)[0]
+        t.library = ['Blood Artist#1']
+        self.assertTrue(t.cast_action(INTENT+'#1'))
+        self.assertIn('Blood Artist#1', t.hand)
+        self.assertNotIn(victim, t.units(0))
+        events = [e['event'] for e in t.log]
+        self.assertLess(events.index('cast'), events.index('search'))
+
+    def test_intent_no_mana_does_not_sacrifice(self):
+        t = table_t(INTENT, "Blood Artist")
+        victim = t.token('Soldier', 1, 1)[0]
+        t.hand = [INTENT+'#1']
+        self.assertFalse(t.cast_action(INTENT+'#1'))
+        self.assertIn(victim, t.units(0))
+
+    def test_clamp_not_default_and_context_changes_choice(self):
+        t = table_t('Demonic Tutor', 'Skullclamp', 'Blood Artist', 'Karlach, Fury of Avernus')
+        t.library = ['Skullclamp#1','Blood Artist#1','Karlach, Fury of Avernus#1']
+        self.assertNotEqual(t.tutor_choice('Demonic Tutor'), 'Skullclamp#1')
+        for _ in range(4):
+            t.token('Soldier', 1, 1)
+        self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Blood Artist#1')
+
+    def test_enlightened_only_legal_types_and_vampiric_top(self):
+        t = table_t('Vampiric Tutor', 'Blood Artist', 'Skullclamp')
+        t.library = ['Blood Artist#1','Skullclamp#1']
+        self.assertEqual(t.tutor_candidates('Enlightened Tutor'), ['Skullclamp#1'])
+        mana(t)
+        t.hand = ['Vampiric Tutor#1']
+        life = t.players[0].life
+        self.assertTrue(t.cast_action('Vampiric Tutor#1'))
+        self.assertEqual(t.players[0].life, life-2)
+        self.assertIn(t.library[-1], ['Blood Artist#1','Skullclamp#1'])
+
+    def test_gamble_discards_after_search(self):
+        t = table_t('Gamble', 'Blood Artist')
+        mana(t)
+        t.library = ['Blood Artist#1']
+        t.hand = ['Gamble#1']
+        self.assertTrue(t.cast_action('Gamble#1'))
+        self.assertNotIn('Blood Artist#1', t.hand)
+
+    def test_top_search_is_not_natural_draw(self):
+        from projects.zurgo.run_b3_presence import summarize
+        t = table_t('Vampiric Tutor', 'Blood Artist')
+        mana(t)
+        t.library = ['Blood Artist#1']
+        t.hand = ['Vampiric Tutor#1']
+        self.assertTrue(t.cast_action('Vampiric Tutor#1'))
+        t.draw('turn')
+        result = summarize(dict(events=t.log, seat=0, outcome='win'))
+        self.assertIn('Blood Artist', result['tutored'])
+        self.assertNotIn('Blood Artist', result['drawn'])

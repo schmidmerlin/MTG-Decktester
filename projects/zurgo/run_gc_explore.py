@@ -11,7 +11,7 @@ import time
 import traceback
 
 from . import run_mana_matrix as engine
-from .gc_explore_rules import GcPilot
+from .tutor_review_rules import TutorPilot as GcPilot
 from .run_land_shortlist import BASE
 from .run_b3_presence import is_land, summarize
 from .land_metrics import include_fetches

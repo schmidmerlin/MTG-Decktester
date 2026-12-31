@@ -1,0 +1,12 @@
+{
+  "attempts": 1506,
+  "valid": 1500,
+  "reused_attempts": 0,
+  "seconds": 230.55291209799998,
+  "previous_recorded_attempts_discarded": 2191,
+  "recorded_attempts_all_phases": 3981,
+  "interrupted_in_flight": "unbekannt; bis zu wenige zusätzliche parallel gestartete Versuche",
+  "reason": "Pilotkorrektur für Removal-Ziele; vorherige Kohorten nicht zusammengeführt.",
+  "additional_correction_attempts": 140,
+  "correction_failed": 1
+}

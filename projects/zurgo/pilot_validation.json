@@ -470,6 +470,16 @@
         "projects/zurgo/gc_explore_tests.py::GcExploreTests.test_breach_escapes_and_sacrifices",
         "projects/zurgo/gc_explore_tests.py::GcExploreTests.test_breach_requires_three_other_cards"
       ]
+    },
+    "Diabolic Intent": {
+      "rules": [
+        "projects/zurgo/tutor_review_rules.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/tutor_review_tests.py::TutorReviewTests.test_intent_requires_creature_and_pays_before_resolution",
+        "projects/zurgo/tutor_review_tests.py::TutorReviewTests.test_intent_no_mana_does_not_sacrifice"
+      ]
     }
   }
 }
