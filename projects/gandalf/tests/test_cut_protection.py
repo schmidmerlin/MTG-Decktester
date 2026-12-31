@@ -17,5 +17,8 @@ class CutProtectionTests(unittest.TestCase):
             self.assertIn(n,policy)
         self.assertIn("Urza's Ruinous Blast",cuts)
         self.assertIn('Relic of Legends',cuts)
+        self.assertIn('Fellwar Stone',cuts)
+        self.assertIn('Mana Sculpt',cuts)
+        self.assertNotIn('Archmage Emeritus',cuts)
         self.assertNotIn('Island',cuts)
         self.assertNotIn('Sink into Stupor',cuts)
