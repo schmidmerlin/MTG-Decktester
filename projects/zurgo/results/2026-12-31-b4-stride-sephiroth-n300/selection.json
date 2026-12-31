@@ -1,0 +1,19 @@
+{
+  "incoming": [
+    "Stridehangar Automaton",
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel"
+  ],
+  "outgoing": [
+    "Path to Exile",
+    "Dire Tactics",
+    "Arcane Signet",
+    "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+    "Mondrak, Glory Dominus",
+    "Pitiless Plunderer",
+    "Untimely Malfunction",
+    "Arabella, Abandoned Doll",
+    "Teferi's Protection",
+    "Talisman of Hierarchy"
+  ],
+  "target": 300
+}

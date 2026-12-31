@@ -1,0 +1,17 @@
+{
+  "report_title": "Zurgo B4 · Gamble baseline N500",
+  "completed": 500,
+  "wins": 119,
+  "overall_wr": 23.799999999999997,
+  "overall_lo": 20.27590191807921,
+  "overall_hi": 27.723613522106128,
+  "outcomes": {
+    "win": 119,
+    "loss": 381,
+    "limit": 1
+  },
+  "technical_limits": 1,
+  "draw_denials": 527,
+  "games_with_draw_denial": 211,
+  "description": "Current Gamble 36-land baseline. Drawn/T4 include successful fetches, tutor draws are separate; Played includes tutor-to-board. No additional swaps."
+}
