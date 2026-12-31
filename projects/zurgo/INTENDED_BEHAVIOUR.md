@@ -19,12 +19,11 @@ versus hand, and scenario changes through the active game path.
 
 ## Access provenance
 
-Tutor draws count in Drawn and, when received by the cutoff, T4.
-Report Tutor Draw N and WR separately for the same actual tutor access.
-A tutor alone does not count as Played. Successfully fetched lands count
-in Drawn, Played and T4 when early enough. Preserve natural-only access,
-source and mode for audit. See [Reporting](../../docs/REPORTING.md).
-Search previews do not count as resolved access.
+Drawn and T4 include natural draws and successful fetch targets only.
+Other tutors count under Tutor Draw N and WR when the card is actually
+received. Direct tutor-to-board effects count as Played. A tutor to hand
+counts as Played only if the card is subsequently cast or played.
+Preserve source and mode. See [Reporting](../../docs/REPORTING.md).
 
 ## Change control
 
