@@ -208,3 +208,12 @@ For Sequential Swaps report the ordered replacements, reference hashes,
 paired wins and valid N per arm, WR differences with uncertainty, limits,
 decisions, cumulative reference and final combined validation. Keep
 provisional test references separate from approved deck changes.
+
+## Simulation budget and swap selection
+
+Every swap report includes the IN and OUT shortlists and their reasons,
+tested and untested pairs, the shared reference, seed schedule, games per
+arm, total planned and actual games, retries, elapsed time and remaining
+budget. Separate screening from confirmation and combined tests. Explain
+why further tests could change a decision. Follow the budget and stopping
+rules in [Swap Tests](SWAP_TESTS.md). Do not report only the winning pair.
