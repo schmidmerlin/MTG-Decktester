@@ -1,0 +1,10 @@
+{
+  "attempts": 2160,
+  "outcomes": {
+    "loss": 1618,
+    "win": 529,
+    "limit": 11,
+    "technical_limit": 2
+  },
+  "elapsed_seconds": 52.76567773299985
+}

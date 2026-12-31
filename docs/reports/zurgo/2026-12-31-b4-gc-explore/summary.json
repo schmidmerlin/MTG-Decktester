@@ -1,0 +1,14 @@
+{
+  "report_title": "Zurgo B4 · Game Changer Exploration",
+  "description": "48 zufällige Vierfach-Swaps, sechs Referenzblöcke. Delta aus Varianten mit minus ohne Karte. Mehrfachwechsel und gemeinsame Seeds erzeugen Abhängigkeiten. Alle Kartenwerte aus gültigen Spielen.",
+  "completed": 2147,
+  "wins": 529,
+  "outcomes": {
+    "win": 529,
+    "loss": 1618,
+    "limit": 11,
+    "technical_limit": 2
+  },
+  "technical_limits": 13,
+  "errors": 0
+}

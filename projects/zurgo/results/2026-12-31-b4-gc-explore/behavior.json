@@ -1,0 +1,34 @@
+{
+  "outcomes": {
+    "win": 529,
+    "loss": 1618,
+    "limit": 11,
+    "technical_limit": 2
+  },
+  "actions": {
+    "tithe_payment": 962,
+    "tithe_treasure": 23,
+    "escape_cast": 4
+  },
+  "tutor_evaluation_calls": {
+    "Deflecting Swat": 5,
+    "Sol Ring": 469,
+    "Marionette Apprentice": 235,
+    "Skullclamp": 619,
+    "Vault of Champions": 100,
+    "Dark Ritual": 23,
+    "Teferi's Protection": 27,
+    "Talisman of Hierarchy": 17,
+    "Elas il-Kor, Sadistic Pilgrim": 20,
+    "Windcrag Siege": 7,
+    "Viscera Seer": 9,
+    "Swamp": 22,
+    "Flawless Maneuver": 3,
+    "Warleader's Call": 5,
+    "Purphoros, God of the Forge": 1,
+    "Esper Sentinel": 6,
+    "Isshin, Two Heavens as One": 2,
+    "Karlach, Fury of Avernus": 1
+  },
+  "warning": "Tutor counts include previews and are not resolved searches."
+}

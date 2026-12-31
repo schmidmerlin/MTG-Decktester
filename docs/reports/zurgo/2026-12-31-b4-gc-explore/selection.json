@@ -1,0 +1,16 @@
+{
+  "candidates": [
+    "Jeska's Will",
+    "Smothering Tithe",
+    "Demonic Tutor",
+    "The One Ring",
+    "Vampiric Tutor",
+    "Orcish Bowmasters",
+    "Underworld Breach",
+    "Bolas's Citadel"
+  ],
+  "variants": 48,
+  "games_per_arm": 40,
+  "reference_blocks": 6,
+  "swaps_per_variant": 4
+}

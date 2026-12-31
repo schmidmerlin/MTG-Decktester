@@ -449,6 +449,24 @@
         "projects/zurgo/opponent_path_tests.py::OpponentPathTests.test_ragavan_competing_x_spell_does_not_break_planning"
       ],
       "scope_note": "Explicit opponent fixtures exercised; abstract Lab opponents do not supply all required live card objects/searches."
+    },
+    "Smothering Tithe": {
+      "rules": [
+        "projects/zurgo/gc_explore_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/gc_explore_tests.py::GcExploreTests.test_tithe_draws_and_payment",
+        "projects/zurgo/gc_explore_tests.py::GcExploreTests.test_tithe_normal_draw"
+      ]
+    },
+    "Underworld Breach": {
+      "rules": [
+        "projects/zurgo/gc_explore_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/gc_explore_tests.py::GcExploreTests.test_breach_escapes_and_sacrifices",
+        "projects/zurgo/gc_explore_tests.py::GcExploreTests.test_breach_requires_three_other_cards"
+      ]
     }
   }
 }
