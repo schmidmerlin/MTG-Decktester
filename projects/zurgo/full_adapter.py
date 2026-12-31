@@ -30,7 +30,7 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
         self.resolving_state = False
         cards = records(data, names)
         for record in cards.values():
-            if record['name'] in (FELL, MALAKIR):
+            if self.land_face(record['name']) != record['name']:
                 record['kind'] = 'land'
         for key in cards:
             self.zones.move(key, 'command' if key == next(iter(cards)) else 'library')
@@ -253,7 +253,7 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
                 break
             available = self.hand + self.exiled_playable
             lands = [k for k in available if self.cards[k]['kind'] == 'land' and
-                     (self.cards[k]['name'] not in (FELL, MALAKIR) or
+                     (self.land_face(self.cards[k]['name']) == self.cards[k]['name'] or
                       p.lands < 4 or self.mana_plan(self.card_cost(self.cards[k]['name'])) is None)]
             if allow_land and not land_played and lands:
                 have = {c for x in self.lands() for c in self.land_mana(x)}
@@ -280,7 +280,7 @@ class FullPilot(ResourceRules, LandAbilities, AbilityRules, SpellRules, CardRule
                 name = self.cards[k]['name']
                 if not self.allow_main_cast(name):
                     continue
-                if self.cards[k]['kind'] == 'land' and name not in (FELL, MALAKIR):
+                if self.cards[k]['kind'] == 'land' and self.land_face(name) == name:
                     continue
                 if name in RESPONSES:
                     continue

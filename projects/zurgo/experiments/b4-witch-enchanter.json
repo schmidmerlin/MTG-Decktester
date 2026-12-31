@@ -1,0 +1,30 @@
+{
+  "Witch Enchanter // Witch-Blessed Meadow": {
+    "name": "Witch Enchanter // Witch-Blessed Meadow",
+    "cmc": 4,
+    "type_line": "Creature — Human Warlock // Land",
+    "power": "2",
+    "toughness": "2",
+    "color_identity": ["W"],
+    "layout": "modal_dfc",
+    "scryfall_uri": "https://scryfall.com/card/mh3/239/witch-enchanter",
+    "card_faces": [
+      {
+        "name": "Witch Enchanter",
+        "mana_cost": "{3}{W}",
+        "type_line": "Creature — Human Warlock",
+        "oracle_text": "When this creature enters, destroy target artifact or enchantment an opponent controls.",
+        "power": "2",
+        "toughness": "2",
+        "colors": ["W"]
+      },
+      {
+        "name": "Witch-Blessed Meadow",
+        "mana_cost": "",
+        "type_line": "Land",
+        "oracle_text": "As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {W}.",
+        "colors": []
+      }
+    ]
+  }
+}

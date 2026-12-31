@@ -1,0 +1,256 @@
+{
+  "reference_outcomes": {
+    "loss": 225,
+    "win": 75
+  },
+  "variants": [
+    {
+      "id": "witch",
+      "n": 300,
+      "wins": 76,
+      "reference_wins": 75,
+      "delta_pp": 0.33333333333333337,
+      "lo_pp": -0.7995340375971367,
+      "hi_pp": 1.4662007042638034,
+      "outcomes": {
+        "loss": 224,
+        "win": 76
+      },
+      "witch": {
+        "land": 36,
+        "cast": 14,
+        "etb": 12
+      },
+      "incoming": "Witch Enchanter // Witch-Blessed Meadow",
+      "outgoing": "Fell the Profane // Fell Mire"
+    },
+    {
+      "id": "swap-00",
+      "n": 300,
+      "wins": 72,
+      "reference_wins": 75,
+      "delta_pp": -1.0,
+      "lo_pp": -2.127815540315254,
+      "hi_pp": 0.12781554031525405,
+      "outcomes": {
+        "loss": 228,
+        "win": 72,
+        "limit": 1
+      },
+      "witch": {},
+      "incoming": "Vindicate",
+      "outgoing": "Anguished Unmaking"
+    },
+    {
+      "id": "swap-01",
+      "n": 300,
+      "wins": 75,
+      "reference_wins": 75,
+      "delta_pp": 0.0,
+      "lo_pp": -0.9254966427137757,
+      "hi_pp": 0.9254966427137757,
+      "outcomes": {
+        "loss": 225,
+        "win": 75
+      },
+      "witch": {},
+      "incoming": "Dawn's Truce",
+      "outgoing": "Anguished Unmaking"
+    },
+    {
+      "id": "swap-02",
+      "n": 300,
+      "wins": 74,
+      "reference_wins": 75,
+      "delta_pp": -0.33333333333333337,
+      "lo_pp": -2.0643667100964316,
+      "hi_pp": 1.397700043429765,
+      "outcomes": {
+        "loss": 226,
+        "win": 74
+      },
+      "witch": {},
+      "incoming": "Dawn's Truce",
+      "outgoing": "Teferi's Protection"
+    },
+    {
+      "id": "swap-03",
+      "n": 300,
+      "wins": 79,
+      "reference_wins": 75,
+      "delta_pp": 1.3333333333333335,
+      "lo_pp": -0.7306140991580319,
+      "hi_pp": 3.3972807658246986,
+      "outcomes": {
+        "loss": 221,
+        "win": 79
+      },
+      "witch": {},
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Teferi's Protection"
+    },
+    {
+      "id": "swap-04",
+      "n": 300,
+      "wins": 78,
+      "reference_wins": 75,
+      "delta_pp": 1.0,
+      "lo_pp": -0.7277314502912567,
+      "hi_pp": 2.727731450291257,
+      "outcomes": {
+        "loss": 222,
+        "win": 78
+      },
+      "witch": {},
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Viscera Seer"
+    },
+    {
+      "id": "swap-05",
+      "n": 300,
+      "wins": 77,
+      "reference_wins": 75,
+      "delta_pp": 0.6666666666666667,
+      "lo_pp": -0.934558431017056,
+      "hi_pp": 2.2678917643503897,
+      "outcomes": {
+        "loss": 223,
+        "win": 77
+      },
+      "witch": {},
+      "incoming": "Ophiomancer",
+      "outgoing": "Viscera Seer"
+    },
+    {
+      "id": "swap-06",
+      "n": 300,
+      "wins": 77,
+      "reference_wins": 75,
+      "delta_pp": 0.6666666666666667,
+      "lo_pp": -0.934558431017056,
+      "hi_pp": 2.2678917643503897,
+      "outcomes": {
+        "loss": 223,
+        "win": 77
+      },
+      "witch": {},
+      "incoming": "Chrome Mox",
+      "outgoing": "Phyrexian Altar"
+    },
+    {
+      "id": "swap-07",
+      "n": 300,
+      "wins": 77,
+      "reference_wins": 75,
+      "delta_pp": 0.6666666666666667,
+      "lo_pp": -1.182783481114213,
+      "hi_pp": 2.5161168144475465,
+      "outcomes": {
+        "loss": 223,
+        "win": 77
+      },
+      "witch": {},
+      "incoming": "Jeska's Will",
+      "outgoing": "Phyrexian Altar"
+    },
+    {
+      "id": "swap-08",
+      "n": 300,
+      "wins": 77,
+      "reference_wins": 76,
+      "delta_pp": 0.33333333333333337,
+      "lo_pp": -1.6295779196636853,
+      "hi_pp": 2.296244586330352,
+      "outcomes": {
+        "loss": 223,
+        "win": 77,
+        "technical_limit": 1,
+        "limit": 1
+      },
+      "witch": {},
+      "incoming": "Chrome Mox",
+      "outgoing": "Talisman of Conviction"
+    },
+    {
+      "id": "swap-09",
+      "n": 300,
+      "wins": 80,
+      "reference_wins": 75,
+      "delta_pp": 1.6666666666666667,
+      "lo_pp": 0.2155737150035397,
+      "hi_pp": 3.1177596183297935,
+      "outcomes": {
+        "loss": 220,
+        "win": 80
+      },
+      "witch": {},
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Talisman of Conviction"
+    },
+    {
+      "id": "swap-10",
+      "n": 300,
+      "wins": 78,
+      "reference_wins": 75,
+      "delta_pp": 1.0,
+      "lo_pp": -1.1675202503493411,
+      "hi_pp": 3.1675202503493414,
+      "outcomes": {
+        "loss": 222,
+        "win": 78
+      },
+      "witch": {},
+      "incoming": "Chrome Mox",
+      "outgoing": "Talisman of Hierarchy"
+    },
+    {
+      "id": "swap-11",
+      "n": 300,
+      "wins": 78,
+      "reference_wins": 75,
+      "delta_pp": 1.0,
+      "lo_pp": -0.7277314502912567,
+      "hi_pp": 2.727731450291257,
+      "outcomes": {
+        "loss": 222,
+        "win": 78
+      },
+      "witch": {},
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Talisman of Hierarchy"
+    },
+    {
+      "id": "swap-12",
+      "n": 300,
+      "wins": 70,
+      "reference_wins": 76,
+      "delta_pp": -2.0,
+      "lo_pp": -3.837058382457513,
+      "hi_pp": -0.16294161754248707,
+      "outcomes": {
+        "loss": 230,
+        "win": 70,
+        "technical_limit": 1
+      },
+      "witch": {},
+      "incoming": "Vindicate",
+      "outgoing": "Dire Tactics"
+    },
+    {
+      "id": "swap-13",
+      "n": 300,
+      "wins": 72,
+      "reference_wins": 75,
+      "delta_pp": -1.0,
+      "lo_pp": -2.4589420580170613,
+      "hi_pp": 0.4589420580170615,
+      "outcomes": {
+        "loss": 228,
+        "win": 72
+      },
+      "witch": {},
+      "incoming": "Abrade",
+      "outgoing": "Dire Tactics"
+    }
+  ]
+}
