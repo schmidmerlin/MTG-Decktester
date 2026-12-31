@@ -192,7 +192,10 @@
         "projects/zurgo/sideboard_rules.py"
       ],
       "tests": [
-        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_jeskas_will_both_with_commander"
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_jeskas_will_both_with_commander",
+        "projects/zurgo/shortlist_implementation_tests.py::ShortlistImplementationTests.test_jeska_uses_mana_to_unlock_a_spell",
+        "projects/zurgo/shortlist_implementation_tests.py::ShortlistImplementationTests.test_jeska_uses_cards_without_mana_payoff",
+        "projects/zurgo/shortlist_implementation_tests.py::ShortlistImplementationTests.test_jeska_uses_both_with_commander"
       ]
     },
     "Karlach, Fury of Avernus": {

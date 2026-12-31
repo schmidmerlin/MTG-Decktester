@@ -412,8 +412,8 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
             victims = [u for u in self.units(0) if not u.token and 'white' in u.traits]
             if not victims:
                 return False
-        if name == 'Jeska\x27s Will':
-            kwargs.setdefault('mode', 'both' if any(u.commander for u in self.units(0)) else 'cards')
+        if name == 'Jeska\x27s Will' and 'mode' not in kwargs:
+            kwargs['mode'] = self.jeskas_mode(key)
         if name == 'Helping Hand':
             kwargs['target'] = kwargs.get('target') or self.choose_spell_target(name)
             if kwargs['target'] not in self.reanimation_candidates():
@@ -434,6 +434,41 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
         finally:
             self.board_cast_mode = previous
             self.board_cast_key = previous_key
+
+    def jeskas_mode(self, key):
+        """Prefer mana when it unlocks another spell after paying for Will."""
+        if any(u.commander for u in self.units(0)):
+            return 'both'
+        payment = self.mana_plan(self.card_cost("Jeska's Will"))
+        opponents = [i for i in self.live() if i != 0]
+        red = max((self.players[i].stock for i in opponents), default=0)
+        if payment is None or not red:
+            return 'cards'
+        sources, rest = payment
+        saved = self.floating
+        try:
+            for source, _ in sources:
+                source.tapped = True
+            self.floating = list(rest)
+            choices = [k for k in self.hand if k != key and self.cards[k]['kind'] != 'land']
+            if self.zones.locations.get(self.cmd) == 'command':
+                choices.append(self.cmd)
+            for candidate in choices:
+                name = self.cards[candidate]['name']
+                cost = self.card_cost(name).replace('{X}', '{0}')
+                tax = 2 * self.players[0].cmd_casts if candidate == self.cmd else 0
+                if self.mana_plan(cost, tax) is not None:
+                    continue
+                self.floating = list(rest) + list('R' * red)
+                unlocks = self.mana_plan(cost, tax) is not None
+                self.floating = list(rest)
+                if unlocks:
+                    return 'mana'
+            return 'cards'
+        finally:
+            self.floating = saved
+            for source, _ in sources:
+                source.tapped = False
 
     @contextmanager
     def stack_frame(self, label, controller, target=None):

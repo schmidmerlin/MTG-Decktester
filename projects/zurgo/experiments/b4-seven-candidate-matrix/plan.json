@@ -1,0 +1,2744 @@
+{
+  "status": "awaiting_budget_authorisation",
+  "bracket": "B4",
+  "baseline": "projects/zurgo/experiments/b4-36-land-revert/list.json",
+  "deck_sha256": "d1bcdb4fe833bce6959e8e029d1b6f657eff952619f76dff11d5cbfaf2e7e2ed",
+  "incoming": [
+    "Jeska's Will",
+    "Orcish Bowmasters",
+    "Vampiric Tutor",
+    "Simian Spirit Guide",
+    "Iroas, God of Victory",
+    "Ophiomancer",
+    "Bartolomé del Presidio"
+  ],
+  "outgoing": [
+    "Adeline, Resplendent Cathar",
+    "Ainok Strike Leader",
+    "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+    "Anguished Unmaking",
+    "Anim Pakal, Thousandth Moon",
+    "Arabella, Abandoned Doll",
+    "Arcane Signet",
+    "Aurelia, the Warleader",
+    "Battle Angels of Tyr",
+    "Belladonna Took",
+    "Blade Historian",
+    "Blood Artist",
+    "Caesar, Legion's Emperor",
+    "Carrion Feeder",
+    "Charismatic Conqueror",
+    "Dark Ritual",
+    "Deflecting Swat",
+    "Delney, Streetwise Lookout",
+    "Despark",
+    "Dire Tactics",
+    "Dollmaker's Shop // Porcelain Gallery",
+    "Elas il-Kor, Sadistic Pilgrim",
+    "Elspeth, Storm Slayer",
+    "Endless Foot Assault",
+    "Esper Sentinel",
+    "Firebender Ascension",
+    "Flare of Fortitude",
+    "Flawless Maneuver",
+    "General Kreat, the Boltbringer",
+    "Gravecrawler",
+    "Grim Hireling",
+    "Hammers of Moradin",
+    "Hero of Bladehold",
+    "Isshin, Two Heavens as One",
+    "Karlach, Fury of Avernus",
+    "Lightning Greaves",
+    "Mardu Siegebreaker",
+    "Marionette Apprentice",
+    "Mondrak, Glory Dominus",
+    "Myrel, Shield of Argive",
+    "Ocelot Pride",
+    "Path to Exile",
+    "Phyrexian Altar",
+    "Pitiless Plunderer",
+    "Professional Face-Breaker",
+    "Purphoros, God of the Forge",
+    "Ragavan, Nimble Pilferer",
+    "Redoubled Stormsinger",
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+    "Skullclamp",
+    "Sol Ring",
+    "Stadium Headliner",
+    "Swords to Plowshares",
+    "Talisman of Conviction",
+    "Talisman of Hierarchy",
+    "Teferi's Protection",
+    "Untimely Malfunction",
+    "Venerated Stormsinger",
+    "Viscera Seer",
+    "Voice of Victory",
+    "Warleader's Call",
+    "Warren Soultrader",
+    "Windcrag Siege"
+  ],
+  "arms": [
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Adeline, Resplendent Cathar",
+      "legal": true,
+      "deck_sha256": "81fa3b017649d38c26651d73df4f1c5dc5e70cf2bd61a223da46fe249697d6bd"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Ainok Strike Leader",
+      "legal": true,
+      "deck_sha256": "c2e7ebedb3484b6a451e35829660c3d3cbac08906eabcf1c672506d9d1b759ef"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+      "legal": true,
+      "deck_sha256": "b3c586fb9ade9bb0ff305573d4cccd756a6850e2dead0ea5df2775c15ae949c1"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Anguished Unmaking",
+      "legal": true,
+      "deck_sha256": "dc49174d17428a6a672b40bedf4af01646e614e0a9a182011c9aeed5811662cd"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Anim Pakal, Thousandth Moon",
+      "legal": true,
+      "deck_sha256": "ebb8dd83951c8d36cfdd52118784dc6cfa30603de817281a7169a8e1d41233a2"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Arabella, Abandoned Doll",
+      "legal": true,
+      "deck_sha256": "108abdeb366ada61100a9ba77d1b464b0d24e8b433ef18de9896ea91768bd24c"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Arcane Signet",
+      "legal": true,
+      "deck_sha256": "76c5a30fb6d0cb7b9daa651c20a6373ede3a835cc447900e6bbeccb366cc72b1"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Aurelia, the Warleader",
+      "legal": true,
+      "deck_sha256": "6b6445fa514317783d616c4bf5a7bcd3ccb47a47e0a7bee301ed83ed618cb5ec"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Battle Angels of Tyr",
+      "legal": true,
+      "deck_sha256": "abd91e4d1ebf44b41772fe7fed51ed8b400a23d633f2de7e6d44dccfd79453c9"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Belladonna Took",
+      "legal": true,
+      "deck_sha256": "3b102a1e3cd00655336a36059124ccff5efee9fa8a6b0e701869d862cebe9e0a"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Blade Historian",
+      "legal": true,
+      "deck_sha256": "e2e048d762ee4a06efdf6607f42673065a4d5da3f177bf967bbfe72b9160c4d8"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Blood Artist",
+      "legal": true,
+      "deck_sha256": "6133be67029e15166c1b0888cd4ac28a032072929b961d7268c3d1cc964b3806"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Caesar, Legion's Emperor",
+      "legal": true,
+      "deck_sha256": "add8c311174ecc968140194ce6c665afc067affcaa7fb72bd89da612e2296629"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Carrion Feeder",
+      "legal": true,
+      "deck_sha256": "c1c637327e74139e725e3e4b6d0e06caf6e0da48c23862b1420169d1fb8dcd2c"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Charismatic Conqueror",
+      "legal": true,
+      "deck_sha256": "14f697c272bef9e308a1d2c1c7570d15b88be453115ae8a14d736b622597e78b"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Dark Ritual",
+      "legal": true,
+      "deck_sha256": "b5b15fd7ad43a082ce729c86d009785e0ffe3f18010dc2c451273859ea61abaf"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Deflecting Swat",
+      "legal": true,
+      "deck_sha256": "fee88c6022109eaf027ac69da4d5c26412e6fb729770de8449e97c136ab818f8"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Delney, Streetwise Lookout",
+      "legal": true,
+      "deck_sha256": "bbb40d9df7272ac40453311ed533a9b2f573ae944e917097994e11c532b287e1"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Despark",
+      "legal": true,
+      "deck_sha256": "c741b7db1bfb972a08b3f33ef15b663ae3ef0581da0f250e637bd43bb164fe1b"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Dire Tactics",
+      "legal": true,
+      "deck_sha256": "e17ee23f6934337cdd1c3ea37dfbf0f63f2a1deff883a868f926a7736233e091"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Dollmaker's Shop // Porcelain Gallery",
+      "legal": true,
+      "deck_sha256": "b1a9b02bb46b2a783b240e5b28cdfb14d7fbf87cda7a07662dfa8d762aa3d0fd"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Elas il-Kor, Sadistic Pilgrim",
+      "legal": true,
+      "deck_sha256": "8d38258bc35cc2d5a769ab78f3ff1a838e6805e6caa84628f7adb1bb69c42e53"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Elspeth, Storm Slayer",
+      "legal": true,
+      "deck_sha256": "c4461b46ae2d8ce6d781a9ad1813da1c814e430ad66c3996567271d06c874936"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Endless Foot Assault",
+      "legal": true,
+      "deck_sha256": "b3f50a5656c9d07636199b4c3a43617afb2055ff77b508db78a0c6a7670e4af7"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Esper Sentinel",
+      "legal": true,
+      "deck_sha256": "5862115a253f34fa88973e6e7798b11b3e8a30feb48e144e288922ef7f40e64e"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Firebender Ascension",
+      "legal": true,
+      "deck_sha256": "a37c7f12e48b65ee32acf9418c9d48959f0086f82781bdace7bdc3d837990e70"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Flare of Fortitude",
+      "legal": true,
+      "deck_sha256": "782d6da26500b744720c1faa95ffde4ae682017c564640f8c8c1a95f9c81ffcd"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Flawless Maneuver",
+      "legal": true,
+      "deck_sha256": "258d4f75acf71609530866b11af5e74853dbd0b9ef62d489e0a6d7ee31440706"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "General Kreat, the Boltbringer",
+      "legal": true,
+      "deck_sha256": "9457cdc4e99fff43ed52fada4db896f05e29ffc62cd69074a005ae917296adf8"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Gravecrawler",
+      "legal": true,
+      "deck_sha256": "fc1fd508723823da4b61fce0e65b8c8b0411a73ab0b049184b3a82ddde9f77f8"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Grim Hireling",
+      "legal": true,
+      "deck_sha256": "05d0d4c9c0e4e1c72f05dae546943fa3d7883d5f692ee03898d5c56c7706fea5"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Hammers of Moradin",
+      "legal": true,
+      "deck_sha256": "977442487e4b0407670ab659d5f9f6df1e1463b52da133c1320cf5f03ffa904a"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Hero of Bladehold",
+      "legal": true,
+      "deck_sha256": "6eec9aa2fd8c1593823f08fe2182ad3fa33d4a1e98bd2d32bb33c52910b8b347"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Isshin, Two Heavens as One",
+      "legal": true,
+      "deck_sha256": "0d92d14935e4b50a2f8995c720bf80ee22469a474080c666f31627baa7233f2b"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Karlach, Fury of Avernus",
+      "legal": true,
+      "deck_sha256": "043e46a22b4f1fe38bbc4eab522af309e0e280d4c8b3a5d799c454269128185a"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Lightning Greaves",
+      "legal": true,
+      "deck_sha256": "2935eb4fe8a6cfa32207acf0b43bb724beb51cc59d5874b82da93990a96c579f"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Mardu Siegebreaker",
+      "legal": true,
+      "deck_sha256": "2fad01238a999bc2873bdc026997ecb129eb44a35bf04aab1ae3b5adcf642135"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Marionette Apprentice",
+      "legal": true,
+      "deck_sha256": "26be8c4bfacc994bb43ecf24152d8012c3d4303740f03135e2b45fd4e428dc69"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Mondrak, Glory Dominus",
+      "legal": true,
+      "deck_sha256": "a93af85e05a040f42f8d41344c2e6dbc0c77de748bd590d0b6774ed3bb0f9ade"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Myrel, Shield of Argive",
+      "legal": true,
+      "deck_sha256": "9e84cdbd8cf4b979e9fdf4b7b4879191062dc7199b35e9f7c48facaa5f1fc8d4"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Ocelot Pride",
+      "legal": true,
+      "deck_sha256": "0db3a76a5a9b6f0fe8440855ca5c9f5dacef3747d97f2fca35909d2a2d13fafc"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Path to Exile",
+      "legal": true,
+      "deck_sha256": "7e6b7cacf4c773c8ac8f297b11e2e40dc5e953c1930611f310214ba8e50492b6"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Phyrexian Altar",
+      "legal": true,
+      "deck_sha256": "0e05778e66d64ee485566624db3d0559485c66ca887c7ddc07c8b7b36c2b925d"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Pitiless Plunderer",
+      "legal": true,
+      "deck_sha256": "1a597e8b5224111ba556fb41d092898645afc7ed3269d70b50f3627da6b3ca48"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Professional Face-Breaker",
+      "legal": true,
+      "deck_sha256": "f571521081edb77700bb8829f4ba07b3b93fb3fc613672597c8f83380aeb056a"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Purphoros, God of the Forge",
+      "legal": true,
+      "deck_sha256": "574a129b6ba135e261dd5600bc0d48904eece96ff4ef5773779312e69dfaf42f"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Ragavan, Nimble Pilferer",
+      "legal": true,
+      "deck_sha256": "dcb95a20c2ee3486d14b2465eae08f69299a00ccf136fcaeab618640128d3b5a"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Redoubled Stormsinger",
+      "legal": true,
+      "deck_sha256": "b57368b5cb7fc2940c5d0fab74268fa26aeb754f3060f847f34e2798978d1142"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "legal": true,
+      "deck_sha256": "5532b101afb8a3fa15926f44a2356c65b2624d337ee53e83dd29953723c675aa"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Skullclamp",
+      "legal": true,
+      "deck_sha256": "fe9973ecf8f3944cfbcb86d8b9038d1a9dcd2b5d348fdd44f1c059f63687edc0"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Sol Ring",
+      "legal": true,
+      "deck_sha256": "29448cfe70b8918e659745a0f253994fda0b414b128af1f6817a3929de9b04e7"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Stadium Headliner",
+      "legal": true,
+      "deck_sha256": "de75958deb0816040f064a4b3329c8602f9224cc0fa53f85e95329a000c6e44e"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Swords to Plowshares",
+      "legal": true,
+      "deck_sha256": "48c537065cea1dac1d2136271a263623932e7767d0bb4ee68a46cba0da38c18c"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Talisman of Conviction",
+      "legal": true,
+      "deck_sha256": "d3070447b6ca20eaf356630b4d5adaef991f53d1b383e19bb5f62be114bfd4ba"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Talisman of Hierarchy",
+      "legal": true,
+      "deck_sha256": "79f53679c8f61023e85a1725f4236f40af03210043b51b7ce8a44e0a7675f903"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Teferi's Protection",
+      "legal": true,
+      "deck_sha256": "5405d1f43129fc1b1ea4bc4f8b5f98747b7d9991c94447840c568bce51b6fea1"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Untimely Malfunction",
+      "legal": true,
+      "deck_sha256": "d3bbb933d4ecdf57c51f246bf8a4c24a507c268384b6903d62ba73e5691d3d32"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Venerated Stormsinger",
+      "legal": true,
+      "deck_sha256": "7f35165bfa67e954e0e4f33f8cd0ed9cca788723f5dbed6bdab8508177c3e200"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Viscera Seer",
+      "legal": true,
+      "deck_sha256": "1e85f345f40ba35ef78ba981e73cfdb611e09196d3489c3b4bca444f5708c341"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Voice of Victory",
+      "legal": true,
+      "deck_sha256": "2c14fcbd91148a8f8ad71c5c20286da7970b91f132654b7f6b35f2f0ef830a6b"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Warleader's Call",
+      "legal": true,
+      "deck_sha256": "e003d4819286d91c23297317b868dc30800ff6efc518f8e65939feb2fd003a35"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Warren Soultrader",
+      "legal": true,
+      "deck_sha256": "e9a94e931beacc0aa4710225e8befa27568f38af6320fe73c86c7560d6e34cc7"
+    },
+    {
+      "incoming": "Jeska's Will",
+      "outgoing": "Windcrag Siege",
+      "legal": true,
+      "deck_sha256": "41caa86cdcfdeec9fb81ad0f43bd12debfb946e5f38df36eb28f5cc4930fafc7"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Adeline, Resplendent Cathar",
+      "legal": true,
+      "deck_sha256": "6e3f2dc46851ba93fa6d085741e84c28cce12097092832343406218cef0845d7"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Ainok Strike Leader",
+      "legal": true,
+      "deck_sha256": "31b8279d126acc01a78bf72856df6bb3cfcf20123c42eb2e0102603f75c42f76"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+      "legal": true,
+      "deck_sha256": "a71a37402e5cc224b15e0b8ee1fc64956fb52879ab0e30b3d409b02156d33649"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Anguished Unmaking",
+      "legal": true,
+      "deck_sha256": "779ee0682ebc3e3cb20d5339b82feefa6c7260aa50081ad9bd2f16e453079339"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Anim Pakal, Thousandth Moon",
+      "legal": true,
+      "deck_sha256": "bf39dc167bde2e3086f5cdc1a31ef9f970654f62b5ff762a55f29048de69d53b"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Arabella, Abandoned Doll",
+      "legal": true,
+      "deck_sha256": "2ed4881329b56758d2ad0961ce1ddb3e17e3db4a599ae7e9366488815ef00ada"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Arcane Signet",
+      "legal": true,
+      "deck_sha256": "57ef9ec872de093f8698f92d5d8e3e8cedfc1cd7f744e732692190af484fcacd"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Aurelia, the Warleader",
+      "legal": true,
+      "deck_sha256": "312b38f6e3e3f7ef61e12f66710b35b5f5785daa5de5cd0e62fba434687662d5"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Battle Angels of Tyr",
+      "legal": true,
+      "deck_sha256": "e971a56c0baf1ac5e6ca4490ea72caef83663cfe9049293ef180b780cbd4530e"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Belladonna Took",
+      "legal": true,
+      "deck_sha256": "8b366d413bf040930e20258dee653f570c515c2d3219e070742a314860beaf84"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Blade Historian",
+      "legal": true,
+      "deck_sha256": "b87d0020a804dd17b3b5e05e0825ad7a2291ac632185aa3952ce534c54a95043"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Blood Artist",
+      "legal": true,
+      "deck_sha256": "b3b5411453ef600a817c2e02158e6e13cb48b6a0fbdc56de2e7da3111f07d4fb"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Caesar, Legion's Emperor",
+      "legal": true,
+      "deck_sha256": "1ef177d6b9ac7d5bae367f3c58df8e76e3c3aa0ba6196ffaef2d686597c552ec"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Carrion Feeder",
+      "legal": true,
+      "deck_sha256": "f208d39b49e55283c7b0c3604434c7cea27eca4abc189bdf0e268b16be0b092d"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Charismatic Conqueror",
+      "legal": true,
+      "deck_sha256": "86b3476049e32c4eda7ee590f55f97b83f212ab7b45e74c45969b1cdde0b0c27"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Dark Ritual",
+      "legal": true,
+      "deck_sha256": "bac70252b1090865e76cd9b5d6898fda925c2e276a91607e3821d406f8597367"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Deflecting Swat",
+      "legal": true,
+      "deck_sha256": "b0b3d004cff3296d195e7aa00d18533ae1dc3558b080a2a5ee1ed6b43faa6418"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Delney, Streetwise Lookout",
+      "legal": true,
+      "deck_sha256": "ebb388fc4cb09d318367cda64d3fdf239e0f27f8d35e2f84afc72443196f9531"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Despark",
+      "legal": true,
+      "deck_sha256": "5ffb19d0a26707c92b2b3b325e4fb512c8cacdf7b382e02fe24f4bd645545806"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Dire Tactics",
+      "legal": true,
+      "deck_sha256": "eae54b0f23af2686e84dd3d1a7b24c60d64f8b1df771ffedc27e7370796cfd2c"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Dollmaker's Shop // Porcelain Gallery",
+      "legal": true,
+      "deck_sha256": "8a13643c36331729432a4e27d289f823c8e3e18fd3274340f748668ab4057e68"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Elas il-Kor, Sadistic Pilgrim",
+      "legal": true,
+      "deck_sha256": "a0542ca1911a35d0ed9ce63fb7ce82455726602bcac3e198c8e088b1047bf166"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Elspeth, Storm Slayer",
+      "legal": true,
+      "deck_sha256": "c25be84958c9900ef15dcdcdae90e7af83a1cd94cb65cd8bc33a9ccf7cb12f44"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Endless Foot Assault",
+      "legal": true,
+      "deck_sha256": "88e4dad678871050188b3b1eca89942a876211b48fa59629038e6265fa2cba82"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Esper Sentinel",
+      "legal": true,
+      "deck_sha256": "6583798d52d296bdedd55f551b215f38a22344114b10fc9c5fd884a9295bf1b5"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Firebender Ascension",
+      "legal": true,
+      "deck_sha256": "a4778bbbcbef408c33a3ab848690bb1ac57ea6825d9d36df9cf0abbc70dae391"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Flare of Fortitude",
+      "legal": true,
+      "deck_sha256": "a06254999b1d33e07a1cc5a3baabd34fb0942bf25534a23cd84f2cede09f4e06"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Flawless Maneuver",
+      "legal": true,
+      "deck_sha256": "0841c76958ef3ff22420f420d20e21bbc705caa792f3bd0d116548d984dec89f"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "General Kreat, the Boltbringer",
+      "legal": true,
+      "deck_sha256": "139e93a0a2f977025ce0e21fecd21deac6b4ad041641d2e97b1c2c3117a9593e"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Gravecrawler",
+      "legal": true,
+      "deck_sha256": "18d5111292f27585db590b5aed3218f365785efbc3dfce08f96d9b22a7d03dcb"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Grim Hireling",
+      "legal": true,
+      "deck_sha256": "6ba2d9428196b237b29f34f150b2b782daedc75ffed1653b8b93563974257372"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Hammers of Moradin",
+      "legal": true,
+      "deck_sha256": "fc8d0ed64a513c5e520751bc520d43aff3c09302c56cfb9503ba63cd091c959f"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Hero of Bladehold",
+      "legal": true,
+      "deck_sha256": "edc83ecfefb9b3df5002abd6385071e68d72307b0e3e087d15540558f20529e5"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Isshin, Two Heavens as One",
+      "legal": true,
+      "deck_sha256": "e1d229e9f826e3624755b8060b12d39aa6e2c4e25ea7b0ce2ca87657bb347bd2"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Karlach, Fury of Avernus",
+      "legal": true,
+      "deck_sha256": "f557043ab621b415d898c8f67404fb38a535e965a8cfcc71c9391a35e08c4117"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Lightning Greaves",
+      "legal": true,
+      "deck_sha256": "7dc82cc55dac265f56903d8170c11ec7dcace0b8e36914bf6aefbaa5d11c6ab9"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Mardu Siegebreaker",
+      "legal": true,
+      "deck_sha256": "848ab777b9de22dda82997f1b8eb20404e4df3adb2a51d07401c3889633e93de"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Marionette Apprentice",
+      "legal": true,
+      "deck_sha256": "a4158f4b65271e451700ce3c21dcf47ad8869f750bfa1f2ab9f87d3217c50138"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Mondrak, Glory Dominus",
+      "legal": true,
+      "deck_sha256": "f8a60a92f5de502d58219cc9e5bfb788556c144ba7f7b291b4e6c7bfe4a0151a"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Myrel, Shield of Argive",
+      "legal": true,
+      "deck_sha256": "07a101534836c634be35a5216dfc3b20d4fca5d05e5ab5a865ef8822869d3206"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Ocelot Pride",
+      "legal": true,
+      "deck_sha256": "8f286634f98f7b4eba424a88c3494773191711c6f23aa2a9477600a7fc231b20"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Path to Exile",
+      "legal": true,
+      "deck_sha256": "d839d47af4f66f84e2de40fca727e3109e33dc9a5661b8d1c9c4686dbb8ab052"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Phyrexian Altar",
+      "legal": true,
+      "deck_sha256": "6d8a686b0893a341af2c9359d0c4ee2b59993a940ffb6f0a158ceac01d904b97"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Pitiless Plunderer",
+      "legal": true,
+      "deck_sha256": "bc3a0b8157931f1e18fa73ddfb321bb5027f7a1f243f41a1ebfb373c2f3546ac"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Professional Face-Breaker",
+      "legal": true,
+      "deck_sha256": "a71869ce670343ea4b4bc12f431e8efd3d021a0fb02aa3bb492d634db93d1fb8"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Purphoros, God of the Forge",
+      "legal": true,
+      "deck_sha256": "93b786dda86617bffec66fbb8c7c748d2e75f5cc99135e11f66ef50996097a6e"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Ragavan, Nimble Pilferer",
+      "legal": true,
+      "deck_sha256": "93d063a6be992342215104041a1d0b3b95af49f1c0a80f3acfb77de4aac537de"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Redoubled Stormsinger",
+      "legal": true,
+      "deck_sha256": "bfc8eace63fde8f3d9e973a29fd6d9d70e312f44bb1b98186647a4e2a58eb049"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "legal": true,
+      "deck_sha256": "6a8b9043c63b4cbcc5d85bec6e9d52646a8a57086ecc4b9a4a41168adbaa9ef4"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Skullclamp",
+      "legal": true,
+      "deck_sha256": "a00b72cb870c5c742d155d75e4b925eb37b87b163b65cfee600ce2819e87af55"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Sol Ring",
+      "legal": true,
+      "deck_sha256": "46a8f10de5da17a849ed54612af9e2eed2d401447799e8cd0016dab262cba88f"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Stadium Headliner",
+      "legal": true,
+      "deck_sha256": "4a6395579b21d6c472d9b920bad6d3401859ca0ab66c9778661356bcb72f15b2"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Swords to Plowshares",
+      "legal": true,
+      "deck_sha256": "016bec95a9cb2d084005bb637e589c9e848af76d6cd9a7bb525f73dd4d1bd4ea"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Talisman of Conviction",
+      "legal": true,
+      "deck_sha256": "7943e5416b5afc21f18aae7e0c26fdb57c8573b49e38d67f0453f23b0000943a"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Talisman of Hierarchy",
+      "legal": true,
+      "deck_sha256": "10a62dd7c3317e6f8e0f291e83599318b633718cb996fc7f8883f1f0dffa81ec"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Teferi's Protection",
+      "legal": true,
+      "deck_sha256": "d416d4a73b228d0792579eafb0409fcfc75b6943362324b724815c87843e47be"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Untimely Malfunction",
+      "legal": true,
+      "deck_sha256": "a9689b990a2d09a2712a3203029df25b0f7552b6cd3bd20d7feedc999ebffe99"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Venerated Stormsinger",
+      "legal": true,
+      "deck_sha256": "b4a0532744e2ef9f918a09c0272a129816e0bc14069022d5549dde2f62612d88"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Viscera Seer",
+      "legal": true,
+      "deck_sha256": "6b0e7337986e372d56df9749a320828823efd6a52da2ec529a2dd610165d635e"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Voice of Victory",
+      "legal": true,
+      "deck_sha256": "54c429c7dd51a77421cfd105676b9f6d22a22420d7b739e268dcc9ca0f461ac6"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Warleader's Call",
+      "legal": true,
+      "deck_sha256": "3c29a9aaa4b274c92c1d4c55011774bb075ea55988c66950856e13c1ce717fa3"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Warren Soultrader",
+      "legal": true,
+      "deck_sha256": "84d81463bbb3896d8f293452168859424055e7f228c97b70f74970ad5172fb7a"
+    },
+    {
+      "incoming": "Orcish Bowmasters",
+      "outgoing": "Windcrag Siege",
+      "legal": true,
+      "deck_sha256": "81c28fe7fa390d60001213bcfdc77a2fc6f27be80601c2e61a10ae075224ab27"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Adeline, Resplendent Cathar",
+      "legal": true,
+      "deck_sha256": "bc320e8fc9735e6be8e1ce4621e7d524240a8c4d63c8f23974fa565284de3b6e"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Ainok Strike Leader",
+      "legal": true,
+      "deck_sha256": "9b0b6bfe5a3fecb32d02df04bd0c37863c6dfa0311015cf79904d5d2bcc4d9ef"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+      "legal": true,
+      "deck_sha256": "541735350ad3c560ba8d3c4a40f9fa0d52eeaa03390da8ba1fa38ac59ad50f69"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Anguished Unmaking",
+      "legal": true,
+      "deck_sha256": "0fbcff19d0fdf74120c68f5b5df01d43de1bbea6b639ce4b70357cf192664b37"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Anim Pakal, Thousandth Moon",
+      "legal": true,
+      "deck_sha256": "146c5351e4c745083f432a557fe2305ff6683e250dd70d63efdd823207ca167b"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Arabella, Abandoned Doll",
+      "legal": true,
+      "deck_sha256": "2efa15121b2ca993754c3b92de535eb8ab6b834b17194fee9de7f0450a4d7e9f"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Arcane Signet",
+      "legal": true,
+      "deck_sha256": "5450034cb4138a0a197c4fcd0f63f4091233a0bc0b1d122217604374ac153758"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Aurelia, the Warleader",
+      "legal": true,
+      "deck_sha256": "1080fdddcb51fdf7383457d9d3bc7c106f68df15dc2f27d33994570e8d0a9cd1"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Battle Angels of Tyr",
+      "legal": true,
+      "deck_sha256": "f012f530f6e5520e08c337f0a1daeac49f564c737526db06de39b6ed5b198cc0"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Belladonna Took",
+      "legal": true,
+      "deck_sha256": "eeb3885051957fbdf5d1227b00cff9fd1f36ba5f4469a78d800be9dac476381f"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Blade Historian",
+      "legal": true,
+      "deck_sha256": "82c456832c7b97f0e24185109f0e8cec2a9a19c5f2713c5d42a45d2e5f9b28c7"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Blood Artist",
+      "legal": true,
+      "deck_sha256": "2f8363473b28b2890c1c26b118d087e8f3be6cacee2ca3cc0c5328ca011a472d"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Caesar, Legion's Emperor",
+      "legal": true,
+      "deck_sha256": "e2445db869bcc3af1c4972417db0a062e24f7316f6f31bb7ebc0045c8f281705"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Carrion Feeder",
+      "legal": true,
+      "deck_sha256": "a5b0aec017f602abb8ba59f36386e5c3483301111175083b4e9c4ed6f04901a6"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Charismatic Conqueror",
+      "legal": true,
+      "deck_sha256": "70db4f31f993f82103b1f5963d85d9d241103ca5a9f4029f158c64bd0231d96d"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Dark Ritual",
+      "legal": true,
+      "deck_sha256": "e37c0db88d0ecfdbca9958d41c29cabda968c0b1940775812e321fdeec0eec18"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Deflecting Swat",
+      "legal": true,
+      "deck_sha256": "5dd979e67931df2489c27abf263cf319f7d653eea62cd85dd85a58579fbe457f"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Delney, Streetwise Lookout",
+      "legal": true,
+      "deck_sha256": "2e63cc69bc88682bd3ae377fd507a80b69e4979e9d8c30f5949837c7ecfdad10"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Despark",
+      "legal": true,
+      "deck_sha256": "51db1d166da1603aa8013511eeda8ce45fd9bec18a12f1e6c7035efcec0fcd12"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Dire Tactics",
+      "legal": true,
+      "deck_sha256": "12d7bc54c85fe7a45c5efd2aaa06a6b311d0f9cf6f970ee2ffe94339ea4c8064"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Dollmaker's Shop // Porcelain Gallery",
+      "legal": true,
+      "deck_sha256": "077de178b88b33775411855918c6922589dcc65dcb86fa7c356eb2b04c896c05"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Elas il-Kor, Sadistic Pilgrim",
+      "legal": true,
+      "deck_sha256": "45618dbfda18d78557b5da2f7bc17d9aff178adde4931d3a5a6830e51257b92f"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Elspeth, Storm Slayer",
+      "legal": true,
+      "deck_sha256": "130c6109d7f3d6824a781ce040177592cd51c2b23f97c55796584263df089400"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Endless Foot Assault",
+      "legal": true,
+      "deck_sha256": "8d4294c7529f377370ce2493e5b8fa91cec580ea8284deb49f94f18f6c30c468"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Esper Sentinel",
+      "legal": true,
+      "deck_sha256": "9b98178375753721f87e6322709fc2fc83260820e0db0883fd55a62d3dcfa7c8"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Firebender Ascension",
+      "legal": true,
+      "deck_sha256": "a9e9ab8bed15993c86cd447fd2ed9673a891e3ee61cfddb5572b60a0a70ab374"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Flare of Fortitude",
+      "legal": true,
+      "deck_sha256": "b33fccac28ce5e5a29bbc2c226dd59270b82e7a53abd3480b61ed5f8a57aa741"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Flawless Maneuver",
+      "legal": true,
+      "deck_sha256": "f1de5cf3f5f89d319d1a4a345e144d93a8b932c49950e633322ec2259c0a26b8"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "General Kreat, the Boltbringer",
+      "legal": true,
+      "deck_sha256": "e97f03e387db5cf43cfb03e80621dc930c30ea7bdfa544992b8739f9603f543d"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Gravecrawler",
+      "legal": true,
+      "deck_sha256": "2caa4e41a95aff376d9481e4c02d741629db72b6c921436614f601fc46fac1aa"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Grim Hireling",
+      "legal": true,
+      "deck_sha256": "2e726fceb6a348ee4cd70713861923017b18d24e737d961bcdf1f8d594f9a692"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Hammers of Moradin",
+      "legal": true,
+      "deck_sha256": "21b3670299650909a4a99c73582891c1b80b0454b139e5698501af6a0a4d9dcc"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Hero of Bladehold",
+      "legal": true,
+      "deck_sha256": "460f730813d52497f789e9eb3c1d57d0cf0fde87f89f340fc2fad581b76317df"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Isshin, Two Heavens as One",
+      "legal": true,
+      "deck_sha256": "7035eb3d772ff4e514490db4364279427754ee646d3cdcff2db01fbf375f3ae8"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Karlach, Fury of Avernus",
+      "legal": true,
+      "deck_sha256": "0cfc822b5d065887e265a1dc5cce9c2b83d9364b94153307efba5aa80d90f91f"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Lightning Greaves",
+      "legal": true,
+      "deck_sha256": "b5a0fa27c81db15a27ab1d34b07e93e9e5b2385657bdc8ed0adfa4b2ee4122f4"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Mardu Siegebreaker",
+      "legal": true,
+      "deck_sha256": "4fe0b8fc24479e92580785a79f94ce97ff41d54b976625c3d3fea04427828f34"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Marionette Apprentice",
+      "legal": true,
+      "deck_sha256": "ffea3dcd0aaf404123b0c1aeee46b2bafbbb12667026ab5c295606e2edaf9845"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Mondrak, Glory Dominus",
+      "legal": true,
+      "deck_sha256": "97783192c1169ab579aecf723a81b39e5ee5c2578c02ae6c2e113abf120b6d81"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Myrel, Shield of Argive",
+      "legal": true,
+      "deck_sha256": "cffb7a6c530263b97410a098c91b89a5350276150602d96b8318f742d156c42d"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Ocelot Pride",
+      "legal": true,
+      "deck_sha256": "6bec51b21098ddd0f0e9d627d7006e99e81a0a2bd6bae7c1633cf1f15902da11"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Path to Exile",
+      "legal": true,
+      "deck_sha256": "1d67ec1f62357361bbd436b36f2d76d8128527b35c38154dba087d2be5f6b362"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Phyrexian Altar",
+      "legal": true,
+      "deck_sha256": "245364b50c051c277e41d628bb3e10a3475184fbb648ab161c396118d234e7c1"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Pitiless Plunderer",
+      "legal": true,
+      "deck_sha256": "3c5a730b6ed28121f22168b3eb11b648da5b9e662860ddd72e4c6845157a349d"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Professional Face-Breaker",
+      "legal": true,
+      "deck_sha256": "6ac1a06119c17899cb9a2fb7dab20edd66252e9003be7b647e52989b2b00e328"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Purphoros, God of the Forge",
+      "legal": true,
+      "deck_sha256": "57fbdfc9c87b6e6dc9ffa7d3d1b799e94ce57d7d7a829e28e2c638dc1ffb9403"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Ragavan, Nimble Pilferer",
+      "legal": true,
+      "deck_sha256": "55d997c31075b7875d2cb6840e5de8a78f5c14f031a99b8f35ad8eb5e7874f69"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Redoubled Stormsinger",
+      "legal": true,
+      "deck_sha256": "8d05d553bcc7e5b155d2cf33e83d3e89c9f9e7218e828913302551cb99ee6bfe"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "legal": true,
+      "deck_sha256": "2e5c97ffb8dac60e7431254f88c65c2d746360da8a8d5db76268aa3093aa64f5"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Skullclamp",
+      "legal": true,
+      "deck_sha256": "33d528d2242c3560955aa51af4b52a31433098516e503b852b7aaa3630c87509"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Sol Ring",
+      "legal": true,
+      "deck_sha256": "dda145caa39b79d39fc37193c76b1baaed4a58bcc124969266b025bdbf645ddf"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Stadium Headliner",
+      "legal": true,
+      "deck_sha256": "33cdbaf5945a90e7fe7ef0dae9ff87afb8275d3dfdcd4b9c3f5753a3e79f158b"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Swords to Plowshares",
+      "legal": true,
+      "deck_sha256": "1d64e126bd0954d2352fd64c5bcbc6c0fd68b37da4abfb2d0bf5eed02199d326"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Talisman of Conviction",
+      "legal": true,
+      "deck_sha256": "0144d09222fcfd81c49ec356d5bd2fc809bc3dfcf21cf7efd8d7d58295e0a590"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Talisman of Hierarchy",
+      "legal": true,
+      "deck_sha256": "23201833d136f655ed4ac259bfe2011bc24dd25fa741f780b32d8daa280581d4"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Teferi's Protection",
+      "legal": true,
+      "deck_sha256": "302b245f19b774ec46f05ca3603ad73c50a3e01f5d6810e927f47912cd319b6e"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Untimely Malfunction",
+      "legal": true,
+      "deck_sha256": "bb043a748fd0c7f2cb3010fbd66e6a4c1e82a5dd27acb7fbe380bf43f68c02a2"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Venerated Stormsinger",
+      "legal": true,
+      "deck_sha256": "4603172c634f068ebb9cb207819d9b479468381d95849061867924c634f7309a"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Viscera Seer",
+      "legal": true,
+      "deck_sha256": "2eafb938f37510d0cb4ac20297971eec14bb2408a11b5ee33b006d1c2fcb0d1f"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Voice of Victory",
+      "legal": true,
+      "deck_sha256": "4a0234c7a24922b7b00c07f08d162409fec56bb761e6d865112223dacfc0ba4e"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Warleader's Call",
+      "legal": true,
+      "deck_sha256": "b6482915886c458a660cae9b025e18ba882a6c4090b7d5f078937dd6969a75ac"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Warren Soultrader",
+      "legal": true,
+      "deck_sha256": "019c5ae7a00c20d56cff182bdff93305a4e31355081e636289edaf21538aceac"
+    },
+    {
+      "incoming": "Vampiric Tutor",
+      "outgoing": "Windcrag Siege",
+      "legal": true,
+      "deck_sha256": "5b6e9f9aeaaba346aea55124ce3a2a431cbec3c73c4cd649d687ff233f092eec"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Adeline, Resplendent Cathar",
+      "legal": true,
+      "deck_sha256": "eee3180192f2dfc92857d3983b0205effba48f71ef7e97cb22d8196338c6a2a5"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Ainok Strike Leader",
+      "legal": true,
+      "deck_sha256": "cc3c65549dd18c7891363c3c8e07b966c1981b4ad318611176e43e4119367656"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+      "legal": true,
+      "deck_sha256": "7f909b37e38a820bc89f73bedb6d36f8e9636396453a51ef30a42052a3eb12f8"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Anguished Unmaking",
+      "legal": true,
+      "deck_sha256": "4b0dbe323f35115b86779d533888d0b82a4e2d77611d3391d0c4c3459fbc6a08"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Anim Pakal, Thousandth Moon",
+      "legal": true,
+      "deck_sha256": "544f742ddc1d7dd856de15e6faf85ce1c1bb598938876a39d8aa1ec3ed8be208"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Arabella, Abandoned Doll",
+      "legal": true,
+      "deck_sha256": "3b35dca4162a44a369e2a0dab80d2b33ce9a8c7350ea3464be2feab3149fd863"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Arcane Signet",
+      "legal": true,
+      "deck_sha256": "d956e2d2574e7f832ba1b76ddd7b4b426a0c946847ed2ea89cded97f9781e3f3"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Aurelia, the Warleader",
+      "legal": true,
+      "deck_sha256": "4e66fc35ce2a4746950d3abac3115ad9638c8ab14236c2abae11c7e34b8ea81e"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Battle Angels of Tyr",
+      "legal": true,
+      "deck_sha256": "a23b544f7f7b349c7d92ff6839efe102936e0e9d45da69b35b98dd6cc39ba10c"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Belladonna Took",
+      "legal": true,
+      "deck_sha256": "6e9d38d18e9d91c858ec9f24f4a16e4d26b1222b2a3ed5a1276780f6fc5dcefe"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Blade Historian",
+      "legal": true,
+      "deck_sha256": "fb939a220d68304a23d2d9392e379f0a537f847c141d5a55cd064abde56ef7f6"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Blood Artist",
+      "legal": true,
+      "deck_sha256": "24185bf2881f8805f0adf2ed94d1be3dcd7eba4313e2284d34a217d1fd43106d"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Caesar, Legion's Emperor",
+      "legal": true,
+      "deck_sha256": "c196cd0fe065a4b77dadc3c17bbc4db79ff096902595c3be11198f02df946623"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Carrion Feeder",
+      "legal": true,
+      "deck_sha256": "45126344b1ece3e34bebda48e09f17c63d88c13ea6c2b63651727b610e52c1d8"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Charismatic Conqueror",
+      "legal": true,
+      "deck_sha256": "b9a429ace816a44de6df0ddaeb8a21646bce4c661c6adf2497d43eaa71708aed"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Dark Ritual",
+      "legal": true,
+      "deck_sha256": "f68c21c4336ae049abb4a88b8e98bb78f2d17491fbb4b3b487c8a051b2deca99"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Deflecting Swat",
+      "legal": true,
+      "deck_sha256": "247d0044d8d5e6fdd92450988233507d4681e16631aaeed2044651a52d81329e"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Delney, Streetwise Lookout",
+      "legal": true,
+      "deck_sha256": "ca7e3c845d53a08a1e416212f9d98a4841bafe5439ec25b821bd7204a6de43f6"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Despark",
+      "legal": true,
+      "deck_sha256": "489ebae4d908e08382617fa5a4d8ffe62852235666d676147ffb1e9f9837cd4b"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Dire Tactics",
+      "legal": true,
+      "deck_sha256": "1068ae17617a6c6a07ada00441454aa0236ba3b11954c29a87d3bfd278f72626"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Dollmaker's Shop // Porcelain Gallery",
+      "legal": true,
+      "deck_sha256": "a93195d989fbe78557b5f65652ff28ff7352143f3d9143e0f8686c522bce2c57"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Elas il-Kor, Sadistic Pilgrim",
+      "legal": true,
+      "deck_sha256": "fa871fc64a3dd1ab05d8cf6a8071e9f80a9ffea7be4b329c8f2ad1c01fa9aa44"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Elspeth, Storm Slayer",
+      "legal": true,
+      "deck_sha256": "7057ad3c0a1fec6332345554dced1ecafe4d6b52579afd59346233786ee40b8a"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Endless Foot Assault",
+      "legal": true,
+      "deck_sha256": "9e10f47f0a2953aa7ec69d7e4120bc520af75638a06f5667e498328ee3fdca05"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Esper Sentinel",
+      "legal": true,
+      "deck_sha256": "34dc62af28e23e0bd7fd18a92485e07709188135327428c2a1e4992d28ad60f9"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Firebender Ascension",
+      "legal": true,
+      "deck_sha256": "c196987a49f3a008f9db902fa53e740cb802a9afdf4b230da9db50eb39a5323d"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Flare of Fortitude",
+      "legal": true,
+      "deck_sha256": "b4f6ec8fffe50c8358dad400a7e6023697bb41ba34167fd45d7ff7f593fe65b0"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Flawless Maneuver",
+      "legal": true,
+      "deck_sha256": "b08b44c47f458df5cdc318b8c57391521b52ca0a6da2640fa1316847d8d26071"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "General Kreat, the Boltbringer",
+      "legal": true,
+      "deck_sha256": "ecc339780ef43c7fb751522794d8076bc6d1188124d30660489077741a06070e"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Gravecrawler",
+      "legal": true,
+      "deck_sha256": "d78091dd21e72c1157f7bd4f7c099b162dfd82e04a5068cbca629840e5523d4b"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Grim Hireling",
+      "legal": true,
+      "deck_sha256": "32b009be8054d1d1999375a9a4ad711bf6df3b9232cf7e23d059d58759790704"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Hammers of Moradin",
+      "legal": true,
+      "deck_sha256": "4b5026b2d00c6da1b624b3434793d2a4701ef883dd5691aee99b35f68e94dc55"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Hero of Bladehold",
+      "legal": true,
+      "deck_sha256": "755831f563bde7a24c78c40899500f729cd6865f25e0990bd2488cc5d8b9828a"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Isshin, Two Heavens as One",
+      "legal": true,
+      "deck_sha256": "8c3c52f4b0758966c5015e02e832c932b6b0cee4f7abd661447b2094698648bf"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Karlach, Fury of Avernus",
+      "legal": true,
+      "deck_sha256": "7e9e54351ae98345ff1fe090cee27a38bc4136824a3b98a516dc0b49ef212eb7"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Lightning Greaves",
+      "legal": true,
+      "deck_sha256": "46db50d4e1f5b261cb43615b8c6ea3b4f5b1af994ae2e4196e11f63e807c0dcb"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Mardu Siegebreaker",
+      "legal": true,
+      "deck_sha256": "3b658ea457fe0131d34f6214ca32b578cf3fecfc414ae6a8e2772e1bff823b68"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Marionette Apprentice",
+      "legal": true,
+      "deck_sha256": "102d6ec48005f50a78248357f5ee8b81a31535a8f5cb41ba3e967486d08e76a2"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Mondrak, Glory Dominus",
+      "legal": true,
+      "deck_sha256": "38afd8976097adbc43404b45796455ba22d4e314adbdd5b41b54b5c559c3a915"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Myrel, Shield of Argive",
+      "legal": true,
+      "deck_sha256": "6eb280455b5bf3e495af3cb77ac0db371826d7705303204bd7caaf11719c9a21"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Ocelot Pride",
+      "legal": true,
+      "deck_sha256": "adf7c0f0fb4f9e848c76db237613f010158a7507bb5c485ffd47d842f23fa7ef"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Path to Exile",
+      "legal": true,
+      "deck_sha256": "6915a5449f3c9bc96cc6104992db28357244e031bd3bd9f36a9e18707d4a3777"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Phyrexian Altar",
+      "legal": true,
+      "deck_sha256": "3b7aa042fd6f805212780fd610829b262ad7e7ae1f3d27effb98517c4c33a537"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Pitiless Plunderer",
+      "legal": true,
+      "deck_sha256": "589db786e365eda676f680d94aced02453707c5d7e517dd926a0d28d39b9ea64"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Professional Face-Breaker",
+      "legal": true,
+      "deck_sha256": "8f9af5c2f8349ea5d0a789e2c952ea3bf19e2a62261851d94ec4084e338c71f4"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Purphoros, God of the Forge",
+      "legal": true,
+      "deck_sha256": "76816119020be3c66cfa592eb40f175bc33f3ec407d86f9fe1d2e652fb2bbe43"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Ragavan, Nimble Pilferer",
+      "legal": true,
+      "deck_sha256": "e1e8c09fa2309f062e90e803a9fed7ea75bddc1cb6a163d01cd8c0a1ff835671"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Redoubled Stormsinger",
+      "legal": true,
+      "deck_sha256": "8d649640ea65579c633d5e3c242fc4616fcc041c258bb0f94b743b3c569d5204"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "legal": true,
+      "deck_sha256": "f8be22f55539fa86d2a487cdfd375f7b252bff184f05d3188c15b8d610cdc71b"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Skullclamp",
+      "legal": true,
+      "deck_sha256": "5efacaa8ea33c77b0d74823acf314ca2b6b49a35ecec42b00e3d552a5265a467"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Sol Ring",
+      "legal": true,
+      "deck_sha256": "131e2201b3c376f80c06ba3ad8fddf258549cefbf092a14bbc38c846611fdd0f"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Stadium Headliner",
+      "legal": true,
+      "deck_sha256": "eef791f2c844123271a3bd396f73a35c91977766584d20c758833ebcd8622d14"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Swords to Plowshares",
+      "legal": true,
+      "deck_sha256": "342b30841152b5fe76d8683af05cdb25e4d96cd969f84faa36ef6a90c1795e8f"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Talisman of Conviction",
+      "legal": true,
+      "deck_sha256": "3b720dc1c2cec84789e60a735ec6ebe3b0567176205929609dc4274fdc115807"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Talisman of Hierarchy",
+      "legal": true,
+      "deck_sha256": "778e4aeb12a122bc633f522f029ed048431f1df68192913f309ecdc14eafda86"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Teferi's Protection",
+      "legal": true,
+      "deck_sha256": "280ae42c4e361b78f798b821eff8bfd9c7a3ccdb23956a8be4c7251b896e7fae"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Untimely Malfunction",
+      "legal": true,
+      "deck_sha256": "a54259e4d5e9ed2b5e05b85bd795368784db513d8b2d7c42717b52d88d3e92d1"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Venerated Stormsinger",
+      "legal": true,
+      "deck_sha256": "e83b8baac7dea056994128cee140420a255ba1536ea33f8314d81b6d9199637f"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Viscera Seer",
+      "legal": true,
+      "deck_sha256": "00ccadab3468032d6c282d858018a8f0251af1fa60cc339564c0dfce01468862"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Voice of Victory",
+      "legal": true,
+      "deck_sha256": "c8378b67023019892bdda8344a53d87eeeff0e43431510e98d9c0f21624394ed"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Warleader's Call",
+      "legal": true,
+      "deck_sha256": "1c732d8b0d9ca932823c0a41afa47e497fe9b4a04c61cb3cf6cde69a84390b57"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Warren Soultrader",
+      "legal": true,
+      "deck_sha256": "1336f6ba5158779bfd52bb9e7a1c9946d075b763b5b8622e8f4e92a033be4fba"
+    },
+    {
+      "incoming": "Simian Spirit Guide",
+      "outgoing": "Windcrag Siege",
+      "legal": true,
+      "deck_sha256": "2be85ce26c24e1860e0605cda00deb221964855f89b517c6d109c2b9d65fb2f2"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Adeline, Resplendent Cathar",
+      "legal": true,
+      "deck_sha256": "402ffe01c0d52bd14437ba979f5cf22f0423330550727471b38ab6ee8bf1f82b"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Ainok Strike Leader",
+      "legal": true,
+      "deck_sha256": "b0310c941d7018c332ae57bd9652a0b28983da09b15aa5c01e5e5269d4fe8049"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+      "legal": true,
+      "deck_sha256": "430625ae53da2bb0d30c30732c9e053c5bdc9fa295107058959134fd43fd14e0"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Anguished Unmaking",
+      "legal": true,
+      "deck_sha256": "d5522ea1eb42544f0cff732c784a1bb8f3a1415914c85a15719b3012901e9118"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Anim Pakal, Thousandth Moon",
+      "legal": true,
+      "deck_sha256": "97823345e9758b96c2bffe70520cdff23561b75325b9a32325faa93de1148a71"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Arabella, Abandoned Doll",
+      "legal": true,
+      "deck_sha256": "149c6d6c97a41b434cb452214246e615ac86faaf4c61139e385283dc266123e1"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Arcane Signet",
+      "legal": true,
+      "deck_sha256": "98abb96d50e68aff821abe93a3b331d9f7cb6be060d570f319404b56fea2893d"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Aurelia, the Warleader",
+      "legal": true,
+      "deck_sha256": "36b5b4c8ab4f461fce7fa94bc0f18f120a7c3aec22f38ba9b331510ee85987f9"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Battle Angels of Tyr",
+      "legal": true,
+      "deck_sha256": "6159f31d5a84fa1e47a8676f630663952d44adc6a031e1e420b71c7d1204a647"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Belladonna Took",
+      "legal": true,
+      "deck_sha256": "d577dcd52733fcbc1b10f84194fd9058135576995f0be86638750d9222e9953b"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Blade Historian",
+      "legal": true,
+      "deck_sha256": "3b76221fdb151d14f62ff01780423486da63bef419ece8e00ca2d6ac5c3c23d8"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Blood Artist",
+      "legal": true,
+      "deck_sha256": "1523f7a66e8d4429bcca252c4622072f3742fa871b71eb6c20523b9b5ab41fd1"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Caesar, Legion's Emperor",
+      "legal": true,
+      "deck_sha256": "1c96884dd93d463960c7da236b0f13dc239710c770be6b4bbe062ccef6571041"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Carrion Feeder",
+      "legal": true,
+      "deck_sha256": "7486c6ed141caf3a07472568cba4c426c71e36779f576d476b775ccd5696b6dc"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Charismatic Conqueror",
+      "legal": true,
+      "deck_sha256": "bb134c6ad7904d72eccbc480b96d807326591188dc10b16d411bfeca3778c985"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Dark Ritual",
+      "legal": true,
+      "deck_sha256": "f0632b77d20739d278cddc11e0a583252ee4c6aec4d153e5fb0df6b6ebc6f315"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Deflecting Swat",
+      "legal": true,
+      "deck_sha256": "7732ee2b0f51c471cbee3745633e7e458e1bba3311bf1ece772a5204ceff7b26"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Delney, Streetwise Lookout",
+      "legal": true,
+      "deck_sha256": "31553506e1debca658a56fca550ac2243c229a5d6d7600a18b68177eb68a3f15"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Despark",
+      "legal": true,
+      "deck_sha256": "86ebb3fa2532b31f613c484a3029e2d20f8bf4bae47c5bb3286fe9e9407f1b7b"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Dire Tactics",
+      "legal": true,
+      "deck_sha256": "48441bab422f852b6d6a95152371239d01e2b0c4ca679e718671155238300635"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Dollmaker's Shop // Porcelain Gallery",
+      "legal": true,
+      "deck_sha256": "ab3e5c2117732e096f3d2a1dda28d843c2765e37fdcc9f33edc34250513cd90e"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Elas il-Kor, Sadistic Pilgrim",
+      "legal": true,
+      "deck_sha256": "3a4e6848a475302665c7d132d835fa90c127cf486120211132599908c02e8208"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Elspeth, Storm Slayer",
+      "legal": true,
+      "deck_sha256": "0c22e4f69de5ea3e317ab8226d9621b4ec17ba1c837aac500f798415d7cc9368"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Endless Foot Assault",
+      "legal": true,
+      "deck_sha256": "7ed8b5b8c385946a45ee9a213ff4077c205abdb0da913124b0de60548373026a"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Esper Sentinel",
+      "legal": true,
+      "deck_sha256": "8ba1d66facd63f5f173031c9e02da2f9df4192d91ee64b42ca0c1f030001566e"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Firebender Ascension",
+      "legal": true,
+      "deck_sha256": "56fcd24259ab4b699d840c87e96ed40a36a1d2cde097ed078387264b98db1675"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Flare of Fortitude",
+      "legal": true,
+      "deck_sha256": "e5c7e4e6d250974e2c57b17160a7d63b1a7b1a98843b2157f78f23266f54e35d"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Flawless Maneuver",
+      "legal": true,
+      "deck_sha256": "4d3ce77d3a97ed826317ff9854df17582f84509fad166fbfb1cd18c894e1d015"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "General Kreat, the Boltbringer",
+      "legal": true,
+      "deck_sha256": "32344ad3349db599b4c280f266a1f15b2395e20b3712b565e3ae86a80a42eee2"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Gravecrawler",
+      "legal": true,
+      "deck_sha256": "d12dd7819fd5a5b1c5d5562a03da8e9198b67161d2a4774698db2dfe7feee426"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Grim Hireling",
+      "legal": true,
+      "deck_sha256": "20b56b06911f3200202604c6ba71d9b0c01983c99a8257cec2556027b359866e"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Hammers of Moradin",
+      "legal": true,
+      "deck_sha256": "8c2e8c1095fbbc7eccd85db9978aa93cb809c6ddc703fcb91b0429533a24ae3e"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Hero of Bladehold",
+      "legal": true,
+      "deck_sha256": "80f02419f95039af3077e8ffa9d98b86da119bb8227b740ebcf70a4c58031031"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Isshin, Two Heavens as One",
+      "legal": true,
+      "deck_sha256": "bedd72da087ffc3bd4a75ba6f585620a79cbfd550e4d7859f6f1bbb80b40fa46"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Karlach, Fury of Avernus",
+      "legal": true,
+      "deck_sha256": "b72d4896911aef0bdef880406797dd1d65bd1a1c268070e23439c899c4428f02"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Lightning Greaves",
+      "legal": true,
+      "deck_sha256": "dd7c223b62d720626f49b52f35b3db051effcfe30103cffa84f4af877032c22c"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Mardu Siegebreaker",
+      "legal": true,
+      "deck_sha256": "6ee83846339a9819ca82b122c8aa4691e44080b9b18f4a5400f5cc5e9d2b239f"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Marionette Apprentice",
+      "legal": true,
+      "deck_sha256": "edf35e75131513fe72eca3f41a0b6aa81c0d766eb0d2747dea8cd0800d30803a"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Mondrak, Glory Dominus",
+      "legal": true,
+      "deck_sha256": "41632c50dae2b610551c9447701709f73d9007ab48ed074bd7f2e91dea72dab7"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Myrel, Shield of Argive",
+      "legal": true,
+      "deck_sha256": "d3e1fa4acfbb40f96e3d6cea3cfcd6bd731a28620206c3861080453ff6d5790e"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Ocelot Pride",
+      "legal": true,
+      "deck_sha256": "0b2cace878a215d5da7776eddad2c94fdfb9b2ed1e1f01d683cb65a1f2b0e58e"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Path to Exile",
+      "legal": true,
+      "deck_sha256": "6b62302c0e06bb3d73156104826dcae79cb23b9ed2248ea8165f90860ac972fd"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Phyrexian Altar",
+      "legal": true,
+      "deck_sha256": "9a6414c9129e1901b89380a84f4811c15e673eb5dfcba49ed6f56779a42a1b02"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Pitiless Plunderer",
+      "legal": true,
+      "deck_sha256": "cffffe127d3da64b3771f2115f087165944e92359fabcb7c935b871de5376bb4"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Professional Face-Breaker",
+      "legal": true,
+      "deck_sha256": "92f8fbb6bf1774e36c0e3546b5888e18f973948c15b2ef8e2e82e0401de27b27"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Purphoros, God of the Forge",
+      "legal": true,
+      "deck_sha256": "09af7ce545f0c56a7c27976d1685fcbfeb608d4d7647203350000e62a526b6e2"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Ragavan, Nimble Pilferer",
+      "legal": true,
+      "deck_sha256": "a59b8a642d966348b4cd022c6982ce04a2671c52507a2247e75d9db4a3bfd663"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Redoubled Stormsinger",
+      "legal": true,
+      "deck_sha256": "f8d22fd320516b6e2549915c62491ceae0e2ff7e9192bb366e260a461e3e2510"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "legal": true,
+      "deck_sha256": "fc45372c0abfd611856bb8a755365ee6c5da522a575c5a9c1cde8eb7835fd4fb"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Skullclamp",
+      "legal": true,
+      "deck_sha256": "dd3677dc90676bc50741e71160377fcb0d82d2881571971dc37c6d4a105de21a"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Sol Ring",
+      "legal": true,
+      "deck_sha256": "3b368d8637d89e3b8a86ed8eaab18a03888bb6e5cf5b0cb345db8667f26dc9b1"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Stadium Headliner",
+      "legal": true,
+      "deck_sha256": "a46b50f24a1946ee03513427310586aaa00b289f578d03672ec00f1c6a482a58"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Swords to Plowshares",
+      "legal": true,
+      "deck_sha256": "024c4a0c6d5f64d412ce6080447cffb13ffbdb81a469baedc89a2d0ced7af3ce"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Talisman of Conviction",
+      "legal": true,
+      "deck_sha256": "43783a2611c558b127e21cb22fc8c5792414c97717afc86555d3b82a57640463"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Talisman of Hierarchy",
+      "legal": true,
+      "deck_sha256": "2026f49dbf6783b1f6981e38759c9efa813177e7ac6f4299a939320f23a349ae"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Teferi's Protection",
+      "legal": true,
+      "deck_sha256": "2a349e48d649ae1524aa13c2e52e1cf0ba7808e263f64066ab2cdbd467cbb9bb"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Untimely Malfunction",
+      "legal": true,
+      "deck_sha256": "3cb4e7d655acdef18a0686b8304b750a8a65fe53e35c5a90a434583a0ca76051"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Venerated Stormsinger",
+      "legal": true,
+      "deck_sha256": "257dc1d78310f3f295e17cafba526936e3d033fe14c4661239fd108b1c0f1fee"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Viscera Seer",
+      "legal": true,
+      "deck_sha256": "7abbf063ad91a4d3869028e91a3992b7d60c8ac1814cacf4ecd0e16f71b6e6f1"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Voice of Victory",
+      "legal": true,
+      "deck_sha256": "475b067c678670f990c7f36ec3ae45754ea458c807dda33bd3cd10b7420dc16c"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Warleader's Call",
+      "legal": true,
+      "deck_sha256": "dea0b0446b2a249cb76e678ab8f35ac603ea55ae86fc6548071248051a425ae1"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Warren Soultrader",
+      "legal": true,
+      "deck_sha256": "a8d279a270e79effd106e559edc7ce75af789cfad585f11e419f037444981a30"
+    },
+    {
+      "incoming": "Iroas, God of Victory",
+      "outgoing": "Windcrag Siege",
+      "legal": true,
+      "deck_sha256": "c201f078041158ae04fffe9c677cb4d487ce45627ebac754489ac06aea36a7ee"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Adeline, Resplendent Cathar",
+      "legal": true,
+      "deck_sha256": "134aeaa188f2d2469ac90b907f126322509e11bb9e1b1d15fb7c00d3d33a9b26"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Ainok Strike Leader",
+      "legal": true,
+      "deck_sha256": "00c185fd55729b53327d6b1f40922a615286e23f50d84bbc1bf077e6beb71a5e"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+      "legal": true,
+      "deck_sha256": "18502e872598834b2e96f5df7f2903ac9efe3e6328e9601649f7d752fd94c817"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Anguished Unmaking",
+      "legal": true,
+      "deck_sha256": "2a69f2ffa6969aacefa6deda3d4b656e50ffdd9a54950f833d22a9789c9b5edd"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Anim Pakal, Thousandth Moon",
+      "legal": true,
+      "deck_sha256": "6e3d5a7dc6f262339a976c63f72ef2067596d8cd43e84085033061750d9bd74d"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Arabella, Abandoned Doll",
+      "legal": true,
+      "deck_sha256": "5b545c63b0e249c907f699b4976764e761f164cb1fbb3743fd92d0d054248ef2"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Arcane Signet",
+      "legal": true,
+      "deck_sha256": "1d7c140032e6ee71447f972a18913906f0ef7534d8b14697c3fb523dee0d27c2"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Aurelia, the Warleader",
+      "legal": true,
+      "deck_sha256": "28259cb27dfb4e73af4a07408b02ba5caac7c951993a6bbc7ef8d279233ae614"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Battle Angels of Tyr",
+      "legal": true,
+      "deck_sha256": "536512faff888ab70682a07b9cab09822158d8f37007b93553dd78b5308288e7"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Belladonna Took",
+      "legal": true,
+      "deck_sha256": "10f12788a346e8ee6a0d2eee56e30edc87129eb0ac6abeafbdc3f53c2d7ff31f"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Blade Historian",
+      "legal": true,
+      "deck_sha256": "982126b5398837844cfedb04b6e8fda74284a31e6f2ba9d684e8686d5e1f3080"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Blood Artist",
+      "legal": true,
+      "deck_sha256": "430d2791eecfa60f3ae4bfbd0f30088bcf289f33bbff0b1b7020bb0b53d1b0c9"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Caesar, Legion's Emperor",
+      "legal": true,
+      "deck_sha256": "87d9cec9f24d4132588be79b6b7da2f6065e152a4cef2feea55157a795d784d8"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Carrion Feeder",
+      "legal": true,
+      "deck_sha256": "f8423c4650174fd6b71e9a8f059038d54090ad7791eddd3103068553f8ad1e4b"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Charismatic Conqueror",
+      "legal": true,
+      "deck_sha256": "22ad59bfc13797dc8834b081727560e7b0b9d077c749c78dddd5e9b0d0fec48e"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Dark Ritual",
+      "legal": true,
+      "deck_sha256": "389b2c9bd505515d2f7822dd53f8c9663b81cbd9a0bdd34389e58fe85a4f7706"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Deflecting Swat",
+      "legal": true,
+      "deck_sha256": "8b65dd67ed29608dbf0deb3f51741860ca9701b96911a72b8d0b6270693e302c"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Delney, Streetwise Lookout",
+      "legal": true,
+      "deck_sha256": "43e42d1df42f5418aa29a7e27d4caea98ea7732b947e5dbd58d8129b6c8c39d8"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Despark",
+      "legal": true,
+      "deck_sha256": "d48018722ae1009238cae3895d31a00d5481a3db39a19f62f086f81d8308fdda"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Dire Tactics",
+      "legal": true,
+      "deck_sha256": "65ab788963bc5e09b20697eaed841be0f90c1c8d06c8294846741dc3f0a266bf"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Dollmaker's Shop // Porcelain Gallery",
+      "legal": true,
+      "deck_sha256": "6ec74455f54c6bc55aedfa288c08adc68df67937e4e31e955fcff322071fdba1"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Elas il-Kor, Sadistic Pilgrim",
+      "legal": true,
+      "deck_sha256": "1c6449b64759e20309eb819118fad605874f799d7d1305a0914f83863c7ace09"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Elspeth, Storm Slayer",
+      "legal": true,
+      "deck_sha256": "9267b233a20d135f929a6a6a0cc5a6a6662232e4abb512a183fcfc4e63781a25"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Endless Foot Assault",
+      "legal": true,
+      "deck_sha256": "0faf8ae54cbe9686043f1a8bae89df3829384899b0cc9d3c796db7adcbc82be7"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Esper Sentinel",
+      "legal": true,
+      "deck_sha256": "e517af7da66597e910de335fef2080fd67826a0183f53f30c36043bbb577d93e"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Firebender Ascension",
+      "legal": true,
+      "deck_sha256": "0735ee2d266717d85ef433e5c0b4ddfbdf020be623c97b474606cbe0545acf05"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Flare of Fortitude",
+      "legal": true,
+      "deck_sha256": "5d9e28315f819eae3f134b957b39eb84ce26c3e6cd62754d5d46fe14a2e989ee"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Flawless Maneuver",
+      "legal": true,
+      "deck_sha256": "7a83bd86bad246714e1e9746dd72036ee79c8c934b4648e1fcd67456ed4a108c"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "General Kreat, the Boltbringer",
+      "legal": true,
+      "deck_sha256": "c03613ad94475e57ab6382a1f095a13507d05d6800a43868e90b85064e4e44fa"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Gravecrawler",
+      "legal": true,
+      "deck_sha256": "0b4f50ffb2c46d8a009249a1988df2ed28e6172714a96cff703687d2290dcd90"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Grim Hireling",
+      "legal": true,
+      "deck_sha256": "7aba0f4c50341d7e3aafa89c2863155b9b46b25e2034c51d315a6ac6a538267e"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Hammers of Moradin",
+      "legal": true,
+      "deck_sha256": "87b240acf940aa6b90aa2d3fab82d2b07c2a6953d372d87ea33876c27c8105d1"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Hero of Bladehold",
+      "legal": true,
+      "deck_sha256": "783d116f859b7f0cb847684cd7f93c6bcee09d1c9a4e20e1c09cda48d68ca567"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Isshin, Two Heavens as One",
+      "legal": true,
+      "deck_sha256": "1b3f7d68d06f681bd3aec5a0368d9e20b44d077970629a796bd5ca8cd29ead86"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Karlach, Fury of Avernus",
+      "legal": true,
+      "deck_sha256": "c3207c7ccced338db5d28643494c8fbe94770902149adf1e7c260ac51bf26e4f"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Lightning Greaves",
+      "legal": true,
+      "deck_sha256": "45a40d49f7e14d46db24dbb05d574da338eec4b2560fc6d8b8b49a780e8dd39e"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Mardu Siegebreaker",
+      "legal": true,
+      "deck_sha256": "35dfa48333c2944de07802e52228270b4d4406068ca6836ebf427c8d43c2123c"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Marionette Apprentice",
+      "legal": true,
+      "deck_sha256": "c8ac1f7327321723c49b41fcb38700334dfe845e4bd3f55cde1c678ac19dd7e0"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Mondrak, Glory Dominus",
+      "legal": true,
+      "deck_sha256": "0f22e9752cce6f92c2b8638cbf2446ffe3b843d3feb212d3aea45d560d968056"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Myrel, Shield of Argive",
+      "legal": true,
+      "deck_sha256": "451e110da6a06321b93cedd46fba8fc584f4f36306072207bfb703474037d2ef"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Ocelot Pride",
+      "legal": true,
+      "deck_sha256": "bb6f7b1d750ed55e5f9b19f790287bb64f225b6c639e37a882726f959d2d7405"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Path to Exile",
+      "legal": true,
+      "deck_sha256": "df24fb752e48f26dc33385d09707ea9d1708e6dc6765a1e7cea202d16ee7ea5f"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Phyrexian Altar",
+      "legal": true,
+      "deck_sha256": "20567396cac2408e3fdce4b052a81f43c7ebff9832f50f78d6bd796b224f79dd"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Pitiless Plunderer",
+      "legal": true,
+      "deck_sha256": "9090462c92aa7cc130a2935ac2166e2fbca9e9a9eaf27bf15a06b8dad7ba1dd4"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Professional Face-Breaker",
+      "legal": true,
+      "deck_sha256": "c773fc155ef82ad55936053f00744fc04fca00e7291663dd745a2526fcada964"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Purphoros, God of the Forge",
+      "legal": true,
+      "deck_sha256": "e6867727b234848a83a6382ca03c216e783128566b1f71b1a716dbbfda5acdc8"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Ragavan, Nimble Pilferer",
+      "legal": true,
+      "deck_sha256": "38f899111d2b6d20bc10d84cc57f1a52b95e73e96adff523efa1671bdc086db8"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Redoubled Stormsinger",
+      "legal": true,
+      "deck_sha256": "4380bbb767e228be6120c02b133d591e0c87ea3e6148f3fb35c2aeb7769ae0f5"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "legal": true,
+      "deck_sha256": "f0fe0a79b0eaca983de17312ccfbd92ece8588f073faf65389e3eda3b1690428"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Skullclamp",
+      "legal": true,
+      "deck_sha256": "e4b4af39b34832b0094fdd404100bacede2de170025fc26b8435f1bd0f321780"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Sol Ring",
+      "legal": true,
+      "deck_sha256": "a2d24431e87be6bbb9ff159d5e948a96e07e977df5c7a9a4527b0547148587d3"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Stadium Headliner",
+      "legal": true,
+      "deck_sha256": "920c22149f136e4c7503886fd2c1fef1bdde0541311c6bedfd9c18b66d55c1d3"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Swords to Plowshares",
+      "legal": true,
+      "deck_sha256": "5dbc52d62981233c561b8a5fbbe7d9ed764fbb3e36a79e94a68a0a620a34b428"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Talisman of Conviction",
+      "legal": true,
+      "deck_sha256": "65fb26e2a8585f018d0d1e065c143a95f863a268b28f6fadcc9908e08088250f"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Talisman of Hierarchy",
+      "legal": true,
+      "deck_sha256": "6b0a3990e15ad4c8e0d6ae0529cbfe67151dd26cdddef0e3235cb737d1892805"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Teferi's Protection",
+      "legal": true,
+      "deck_sha256": "9a32c6306ce92397901fffc5529e2e873c7719c7b0f5237420a0edec7b660f81"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Untimely Malfunction",
+      "legal": true,
+      "deck_sha256": "52271cd19c8b84cc02797145e753d1bc7c4a5a928714c8bbe6d00fa183d5386b"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Venerated Stormsinger",
+      "legal": true,
+      "deck_sha256": "ecdbd3ec1076671b5fc360c85c067fa301a8f7107a465fc274430d088bab6326"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Viscera Seer",
+      "legal": true,
+      "deck_sha256": "4d99e5666f028f3af660cdf4411664da8d58c901ce8bbd9faac388c79de56264"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Voice of Victory",
+      "legal": true,
+      "deck_sha256": "ef8e1aa9ba7cc20b5658b32f294de4c8f91b9b3bb5e93768818a0d63f9304627"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Warleader's Call",
+      "legal": true,
+      "deck_sha256": "47c536b34e85f05f2b00ca5383207e78473dca28e04ea98dd379cae1a6c80e92"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Warren Soultrader",
+      "legal": true,
+      "deck_sha256": "e6a6371710952e68d03726d48a85101a070953efc776f5daaa35ccaaa93611d4"
+    },
+    {
+      "incoming": "Ophiomancer",
+      "outgoing": "Windcrag Siege",
+      "legal": true,
+      "deck_sha256": "38730458e299bfbdcd1a277240b18ceb2fa499b282886481778583c0a8391c5b"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Adeline, Resplendent Cathar",
+      "legal": true,
+      "deck_sha256": "e21ee896a4da72feacee4e5a5e39bb60876b6ab78b96259ece55623ede53ae01"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Ainok Strike Leader",
+      "legal": true,
+      "deck_sha256": "4f2a093fee9223fa4a8f713a57355316e8eb7c32c7d243f3e09e79acd492adf6"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+      "legal": true,
+      "deck_sha256": "497568f88fb80ce06e637ea156f73958e8590f8a677bf7cca04d197780dba380"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Anguished Unmaking",
+      "legal": true,
+      "deck_sha256": "3fc270bf79276b29e660085addeb092cb0faba5db44b07e96eba40b291c534f2"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Anim Pakal, Thousandth Moon",
+      "legal": true,
+      "deck_sha256": "6d5615d8db5bdda1ba5ad13b2436005d132bd4efd35b5fc57cdd208681230681"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Arabella, Abandoned Doll",
+      "legal": true,
+      "deck_sha256": "be20b57c59032d3235c333cc288707441d8cc3738c920de7ec0d15beb842a81d"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Arcane Signet",
+      "legal": true,
+      "deck_sha256": "014e6e9d09494dbf556d66ebb00d04ef414cb22a1f473c3c23a326ce568178e1"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Aurelia, the Warleader",
+      "legal": true,
+      "deck_sha256": "d258e2719c5641d3063e7b274664a9c27817ffc08398896e59d76d193a3f2b36"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Battle Angels of Tyr",
+      "legal": true,
+      "deck_sha256": "aff6adf67236e454509fe7efc0a64e9e434bd3338ed526d592b0123970ddb7b6"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Belladonna Took",
+      "legal": true,
+      "deck_sha256": "ea36c5a275a81e9770d4b388b5c48a100aff1dc0ab197ab5b4ad2e554483aa40"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Blade Historian",
+      "legal": true,
+      "deck_sha256": "5e91b2a9d021a04724e214df655009d6eb9ff23fd6e19980e721ca4cf810435f"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Blood Artist",
+      "legal": true,
+      "deck_sha256": "d6bae17064e27fd9fa1be47b7b1a81f6fc3f0498e17c93ea6fcea2ef5a99d6e3"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Caesar, Legion's Emperor",
+      "legal": true,
+      "deck_sha256": "b02a7e7b3123a92018c0dcbd614fa23101beac6e47937fb323d655fb5d9c26c8"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Carrion Feeder",
+      "legal": true,
+      "deck_sha256": "18dd9c3b173e50fbc88a54c6ebd4f3c5953a40b37812dfd33fe1280c126abf5d"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Charismatic Conqueror",
+      "legal": true,
+      "deck_sha256": "0cb6703cb044dcccfe60e8d64a4c001db593fba0e8b556b8eb3d14dd7a6158e5"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Dark Ritual",
+      "legal": true,
+      "deck_sha256": "2db632f7424626f7b3a136acb85375fcf9f9c490f12b531bd8b1575188641567"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Deflecting Swat",
+      "legal": true,
+      "deck_sha256": "d7eee614deb418ca46010ddaff31568cab02d7a050b327209cb10e98c8792de0"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Delney, Streetwise Lookout",
+      "legal": true,
+      "deck_sha256": "297cd10c9e512673844090d76b9e57884b54eb15fcea127ed72fef55c491541d"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Despark",
+      "legal": true,
+      "deck_sha256": "9b56e861beb933e628f872f750cf41ce20a40b3973efb807cae228f313a35ccc"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Dire Tactics",
+      "legal": true,
+      "deck_sha256": "f446c3c24c85e6587932f29d00b5be3684349a707c290645dbbdf9ffc803ec85"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Dollmaker's Shop // Porcelain Gallery",
+      "legal": true,
+      "deck_sha256": "188922938ffce58c8a941c1f8bf18837cf778e4828891ad918bc67007bc83616"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Elas il-Kor, Sadistic Pilgrim",
+      "legal": true,
+      "deck_sha256": "939efb033d4932033742373afbfbcadd2df964e6992ce0879e37a10d96efb06c"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Elspeth, Storm Slayer",
+      "legal": true,
+      "deck_sha256": "d2cb053982aeeb6e9281c4382eef67d21ef5cd0c29467b9ae85baabb428d216d"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Endless Foot Assault",
+      "legal": true,
+      "deck_sha256": "652856765dc9974bb6b8e82f7d80d975bf516f15073d7f478de97483d5a67764"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Esper Sentinel",
+      "legal": true,
+      "deck_sha256": "b10edece00f07042a2de6bc62441c4a2622b4519524f1c865c980d566107e4d2"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Firebender Ascension",
+      "legal": true,
+      "deck_sha256": "701652034442aec326a601e7635c57f20920edf7f31171e5a6a6d1ecc871ed36"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Flare of Fortitude",
+      "legal": true,
+      "deck_sha256": "61e30071a3daca7af822fdf065229acdb31b53f6f2d886374b444f7a85908c1e"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Flawless Maneuver",
+      "legal": true,
+      "deck_sha256": "9478cbeb73abefca51592f5aecfd4a811f9fb4c403645638c9d7e61d01326316"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "General Kreat, the Boltbringer",
+      "legal": true,
+      "deck_sha256": "6ff5440d77f1d20c1df2c45eb82cc75cbd947d1abeb11be6040f92eda9e103f9"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Gravecrawler",
+      "legal": true,
+      "deck_sha256": "252a9dd8c1c60044694bbb2b00f4cd8f2534c2741485cc51991fa15844f97b36"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Grim Hireling",
+      "legal": true,
+      "deck_sha256": "33d10cdd517170e3551bde35b9c768f5af54843b670cf7f2c16c54f368e0e059"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Hammers of Moradin",
+      "legal": true,
+      "deck_sha256": "910a8b75d6009480b041f3c008607dcd4a940b9b7d8a6ef46ca9cdbc22942d4a"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Hero of Bladehold",
+      "legal": true,
+      "deck_sha256": "68629a30885e91137af12f185fe805c86b5b23507137ed100d0467dd83ed9e16"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Isshin, Two Heavens as One",
+      "legal": true,
+      "deck_sha256": "8e147c452dd9cbf0cdd227ae6e0681714745bff5c90c83ce7f6a554caa3af6b4"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Karlach, Fury of Avernus",
+      "legal": true,
+      "deck_sha256": "fa9a4371a611e568f02837afb3d06343832bf1839f6a1551a9935f088fbc63bd"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Lightning Greaves",
+      "legal": true,
+      "deck_sha256": "434d9d9193b89dc45b21d201944c8db2e875d1da1f3a88c8212b6146352e0313"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Mardu Siegebreaker",
+      "legal": true,
+      "deck_sha256": "1e5bb655cd924aafe23c517a9b04dbd40f67302fe0f4ad9d66ab47bd0c52d235"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Marionette Apprentice",
+      "legal": true,
+      "deck_sha256": "19aef059d6243d38ca029aa3109488b62795325db4dd5c380ecdd12db0f8ab08"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Mondrak, Glory Dominus",
+      "legal": true,
+      "deck_sha256": "aae7cb543b38a6486e332b31cfd4d7a283e6fd010472a8e1e29bea6bebe9eb8e"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Myrel, Shield of Argive",
+      "legal": true,
+      "deck_sha256": "c3088081e261526ea83ed9befba608943f3e0827cf74126a798abb23d7d4d9bd"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Ocelot Pride",
+      "legal": true,
+      "deck_sha256": "e3f55058d6834247aa3151d7c384c81527cc7232a4a0bbc374148fceda55cc7b"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Path to Exile",
+      "legal": true,
+      "deck_sha256": "e4678241bb579b64836ea228eece89e6c3484bfa7cd7ec0474f44f31f40effcd"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Phyrexian Altar",
+      "legal": true,
+      "deck_sha256": "ea5d7787e13b73c671aa3dd1035b1920fcb5a3889b93b7301163c24093f444f4"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Pitiless Plunderer",
+      "legal": true,
+      "deck_sha256": "8ec140cb64f5336ceddbf7177e3d699abd43164abef6fa83ab7cbdf21fcc24f3"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Professional Face-Breaker",
+      "legal": true,
+      "deck_sha256": "272eb61b8ad5be6f54fc777b314d3d321cb63c0c2876dc30889ab3993dc2ef98"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Purphoros, God of the Forge",
+      "legal": true,
+      "deck_sha256": "d48b1aecf92bae8695c7778964351e7b5d9ddadd3d2a467dcdc0969c6580d909"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Ragavan, Nimble Pilferer",
+      "legal": true,
+      "deck_sha256": "8cad5354939adc276c945d8cd091b1d08ef33b2fce9108b566008cb588f96c99"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Redoubled Stormsinger",
+      "legal": true,
+      "deck_sha256": "cc78b45618a2940923dafba3ec27631f68b466fa2460c0cbc9794ddcafeaefd2"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "legal": true,
+      "deck_sha256": "58848701811bdf0b16f983cc909e93b39146920cd9817d37ed4d5d8b2f94545b"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Skullclamp",
+      "legal": true,
+      "deck_sha256": "6de91f0fcefdc8d832cabde44a89771896f28b468384b5c255c0b9f2532f64e9"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Sol Ring",
+      "legal": true,
+      "deck_sha256": "b5007798b935a8d867a8133692253949ddde4501dd2e3179c3f2392c0ad1993d"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Stadium Headliner",
+      "legal": true,
+      "deck_sha256": "6f45112b84ce2bd4b01cafc0a0abbdf8c8535761f6c8abbb4979e1f4f7d11093"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Swords to Plowshares",
+      "legal": true,
+      "deck_sha256": "c958a0ac30609a0796bc3f404383fe4678b3d0a1454a66727d537eea3f354d0f"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Talisman of Conviction",
+      "legal": true,
+      "deck_sha256": "3a01b170910d97c09164f28a21285eef801669556bf6f39c1f8a9c70ec033c7e"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Talisman of Hierarchy",
+      "legal": true,
+      "deck_sha256": "0b307205cbd803a85aeb7cf3dcb7e7804d1017f6700b86fdba84a7949c13bd8b"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Teferi's Protection",
+      "legal": true,
+      "deck_sha256": "3af132e2a49cd0f0bb2cef923137fef525b69c70735b4858598c35ec8a3c9c0d"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Untimely Malfunction",
+      "legal": true,
+      "deck_sha256": "7bed40fa01caa43f1c4463e0ce629a4da3b12ae540746dc195ae9b5a4da3f303"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Venerated Stormsinger",
+      "legal": true,
+      "deck_sha256": "edd3b1d239f77609fc4409a1cbfc385c1abcde372c8a440468a0ade3af3ffa08"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Viscera Seer",
+      "legal": true,
+      "deck_sha256": "76e4b870fd2209ff52c4445796c4425f907d488e2427211e083c873e88a8df53"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Voice of Victory",
+      "legal": true,
+      "deck_sha256": "4b8dabb5fe4004e0bd3e68211d006bbea4b6c20101382062c4338b02bb485c27"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Warleader's Call",
+      "legal": true,
+      "deck_sha256": "369d4b45426d7c85b9aba7ff1e058f22dba10d43c045b019257106e909e7f2a6"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Warren Soultrader",
+      "legal": true,
+      "deck_sha256": "322bd82b497d4e1ba4e036960a4790ab1dbf1e8e9155e242ee7cf9474ca16c76"
+    },
+    {
+      "incoming": "Bartolomé del Presidio",
+      "outgoing": "Windcrag Siege",
+      "legal": true,
+      "deck_sha256": "63d26090879adcfdb5f22561c4a4fa42d9cc413200604abaf579e83f85e4592f"
+    }
+  ],
+  "proposed": {
+    "screen_n": 30,
+    "reference_n": 300,
+    "finalists": 5,
+    "final_n": 300,
+    "planned_games": 14880,
+    "max_games_authorisation_requested": 16000,
+    "seed_policy": "matched seeds, seat index modulo 4, shared reference",
+    "metrics": [
+      "drawn",
+      "played",
+      "t4"
+    ],
+    "selection": "Drawn WR primary, role coverage and paired deck outcomes as checks",
+    "limits": "No simulation until budget approval; no N above 300 per arm"
+  }
+}
