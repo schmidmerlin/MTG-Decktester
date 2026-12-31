@@ -237,3 +237,21 @@ Sonderfall inklusive Fetch-Zugriff zu beschriften. Natürliche Draws bleiben
 in den Rohdaten separat nachvollziehbar. Andere Decktests behalten ihre
 bisherigen Definitionen. Alte aggregierte Berichte ohne Fetch-Ereignisse
 bleiben unverändert.
+
+## Access provenance is intentional
+
+Keep natural Drawn, actual Played, tutor access and fetch access traceable.
+A direct tutor to hand and a topdeck tutor followed by an actual draw are
+both tutor access. Record the source and mode; a search without a received
+card is not a tutor draw. Do not count a tutored card as a natural draw.
+Played includes a card actually cast or played regardless of its access
+source. Preserve source information for recursion, impulse access and
+other zone changes where available. Do not infer a natural draw from a
+zone change alone.
+
+Land tests explicitly include successfully fetched lands in Drawn, Played
+and T4 through the end of the pilot's fourth turn. This land-only convention
+is documented in SWAP_TESTS.md. Keep natural and fetch access distinguishable.
+Do not apply it to nonland cards. Count each card at most once per game
+per metric. Preserve historical cohort definitions and label missing
+provenance rather than inventing data.
