@@ -86,3 +86,12 @@ Manafolge. Gegnerreaktionen und zufällige Abwürfe können den Plan ändern.
 
 Gezielte Tests stehen in `tutor_planning_tests.py`. Für diese Änderung
 wurden keine statistischen Deckläufe gestartet.
+
+## Whitelist update
+
+The active policy now filters every tutor candidate through
+`tutor_targets.TUTOR_TARGETS` before ranking. Arabella is included with
+proactive plays, Phyrexian Altar with sacrifice outlets, and Anim Pakal
+is excluded. Older examples mentioning Anim Pakal as a tutor target are
+historical. Ordinary casting remains unchanged. No statistical rerun was
+requested or performed.

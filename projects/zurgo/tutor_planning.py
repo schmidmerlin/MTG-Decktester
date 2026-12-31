@@ -1,5 +1,6 @@
 """Bounded, visible-information plans for the Zurgo tutor pilot."""
 from contextlib import contextmanager
+from . import tutor_targets as targets
 
 TOP_TUTORS = {'Vampiric Tutor', 'Enlightened Tutor', 'Imperial Seal'}
 PLANNED_TUTORS = TOP_TUTORS | {'Demonic Tutor', 'Diabolic Intent', 'Gamble'}
@@ -96,15 +97,7 @@ class TutorPlanning:
         # Prefer an already-held, castable play when it serves the same goal.
         from .integration_spells import RESPONSES
         target = self.cards[plan['target']]['name']
-        roles = (
-            {'Adeline, Resplendent Cathar', "Caesar, Legion's Emperor",
-             'Anim Pakal, Thousandth Moon', 'Ainok Strike Leader', 'Hero of Bladehold',
-             'Battle Angels of Tyr', 'Voice of Victory'},
-            {'Aurelia, the Warleader', 'Blade Historian', 'Karlach, Fury of Avernus'},
-            {'Sol Ring', 'Arcane Signet', 'Talisman of Conviction', 'Talisman of Hierarchy', "Jeska's Will"},
-            {'Viscera Seer', 'Phyrexian Altar', "Ashnod's Altar", 'Warren Soultrader',
-             'Goblin Bombardment', 'Phyrexian Tower'},
-        )
+        roles = (targets.PROACTIVE, targets.FINISHERS, targets.RAMP, targets.OUTLETS)
         with self.projected_mana() as _:
             for key in self.hand:
                 name = self.cards[key]['name']

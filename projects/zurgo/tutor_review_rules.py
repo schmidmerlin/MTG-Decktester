@@ -4,6 +4,7 @@ from functools import lru_cache
 from pathlib import Path
 from .gc_explore_rules import GcPilot
 from .tutor_planning import TutorPlanning, PLANNED_TUTORS
+from . import tutor_targets as targets
 from .sideboard_rules import BOARD_SPELLS
 from .integration_spells import SPELLS
 
@@ -37,6 +38,11 @@ def intent_data():
 
 
 class TutorPilot(TutorPlanning, GcPilot):
+    def tutor_candidates(self, name):
+        # Apply the strategic whitelist after the tutor's rules restrictions.
+        return [key for key in super().tutor_candidates(name)
+                if self.cards[key]['name'] in targets.TUTOR_TARGETS]
+
     def prepare_sideboard(self, data, names):
         super().prepare_sideboard(data, names)
         self.tutor_priors = priors()
@@ -84,22 +90,14 @@ class TutorPilot(TutorPlanning, GcPilot):
         if top:
             score -= 1
 
-        finishers = {'Aurelia, the Warleader', 'Blade Historian',
-                     'Karlach, Fury of Avernus'}
-        proactive = {'Adeline, Resplendent Cathar', "Caesar, Legion's Emperor",
-                     'Anim Pakal, Thousandth Moon', 'Ainok Strike Leader',
-                     'Hero of Bladehold', 'Battle Angels of Tyr', 'Voice of Victory'}
-        tokens_engines = proactive | {'Zurgo Stormrender', 'General Kreat, the Boltbringer',
-                         'Stadium Headliner', 'Ocelot Pride'}
-        outlets = {'Viscera Seer', 'Phyrexian Altar', "Ashnod's Altar",
-                   'Warren Soultrader', 'Goblin Bombardment', 'Phyrexian Tower'}
-        protection = {'Flawless Maneuver', "Teferi's Protection", 'Flare of Fortitude',
-                      "Dawn's Truce", 'Deflecting Swat'}
-        ramp = {'Sol Ring', 'Arcane Signet', 'Talisman of Conviction',
-                'Talisman of Hierarchy', "Jeska's Will"}
-        death = {'Blood Artist', 'Elas il-Kor, Sadistic Pilgrim', 'Marionette Apprentice'}
-        interaction = {'Swords to Plowshares', 'Anguished Unmaking', 'Dire Tactics',
-                       'Untimely Malfunction'}
+        finishers = targets.FINISHERS
+        proactive = targets.PROACTIVE
+        tokens_engines = targets.TOKEN_ENGINES
+        outlets = targets.OUTLETS
+        protection = targets.PROTECTION
+        ramp = targets.RAMP
+        death = targets.DEATH
+        interaction = targets.INTERACTION
         # Count pieces already available in hand or on the battlefield.
         available = board | hand
         board_engines = board & tokens_engines

@@ -40,3 +40,16 @@ and evidence. Do not rewrite earlier results using a different definition.
 Only the Zurgo full-list adapter adjusts enemy blocks when Zurgo is on the battlefield. After the shared block proposal, a defender declines a proposed block that would kill an attacking token if the resulting combat is not projected lethal. With a visible sacrifice outlet the shared block decision is retained. Other decks and the shared engine remain unchanged.
 
 This is a heuristic. It does not reassign freed blockers or model every sacrifice cost, first-strike interaction or combat trigger. The shared `blocks` event is recorded before this adjustment. Use the `zurgo_draw_denial` event to identify declined blocks in logs. The actual damage step uses the adjusted blocks.
+
+## Explicit tutor whitelist
+
+The active TutorPilot and BlackTutorPilot may select only names in
+`tutor_targets.TUTOR_TARGETS`. The whitelist is applied after each tutor's
+legal restrictions. With no legal whitelisted target the pilot declines to
+cast the tutor. There is no fallback to arbitrary library cards or lands.
+
+Arabella, Abandoned Doll is a proactive target and Phyrexian Altar is a
+sacrifice outlet. Anim Pakal, Thousandth Moon is excluded from tutor
+selection. This does not change the decklist or normal casting of Anim Pakal.
+Skullclamp remains a situational target with its existing penalty.
+The shared role sets in `tutor_targets.py` define the complete whitelist.
