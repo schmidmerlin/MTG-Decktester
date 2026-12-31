@@ -13,8 +13,9 @@ def run():
     names = zones["Commander"] + zones["Maindeck"] + zones["Testboard"]
     cards = oracle()
     errors = []
-    if len(names) != len(set(names)):
-        errors.append("Duplicate selected names")
+    from collections import Counter
+    if any(c > 1 and n not in ("Island", "Mountain", "Plains") for n, c in Counter(names).items()):
+        errors.append("Duplicate nonbasic names")
     for n in names:
         if n not in cards:
             errors.append("Missing Oracle: " + n)

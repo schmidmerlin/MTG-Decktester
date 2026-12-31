@@ -1,1592 +1,1208 @@
 {
-  "status": "executable path index",
+  "status": "V1 executable paths and focused checks",
   "cards": {
     "Gandalf, Party Guest": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths",
-        "projects/gandalf/tests/test_gandalf.py::GandalfTests.test_count_is_rechecked_on_resolution"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
     "Adeliz, the Cinder Wind": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Alania, Divergent Storm": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "An Offer You Can't Refuse": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_counter_paths"
-      ]
-    },
-    "Arcane Denial": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_counter_paths"
-      ]
-    },
-    "Arcane Signet": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Archmage Emeritus": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Archmage of Runes": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Arid Mesa": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
     "Ashling, Rekindled": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Azami, Lady of Scrolls": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
     "Balmor, Battlemage Captain": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Big Score": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Blasphemous Act": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Cavern of Souls": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "City of Brass": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Command Tower": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Deflecting Swat": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_swat_free_only_with_commander"
-      ]
-    },
-    "Deserted Beach": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Distant Melody": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Double Vision": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Eiganjo, Seat of the Empire": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Exotic Orchard": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Fellwar Stone": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Flame of Anor": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Flooded Strand": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Frantic Search": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Gale, Waterdeep Prodigy": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Gandalf, Goblins' Bane": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths",
-        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_adventure_permissions_and_gandalf"
-      ]
-    },
-    "Glamdring, Foe-hammer": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths",
-        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_gleam_mills_and_returns_spells"
-      ]
-    },
-    "Gogo, Master of Mimicry": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Hall of Echoes": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Hallowed Fountain": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Harmonic Prodigy": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Harmonized Crescendo": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Improvisation Capstone": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths",
-        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_paradigm_exiles_and_casts_at_main"
-      ]
-    },
-    "Island": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Izzet Signet": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Jeska's Will": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Jeskai Ascendancy": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Jori En, Ruin Diver": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Kaza, Roil Chaser": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Kitsa, Otterball Elite": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Mana Confluence": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Mana Drain": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_counter_paths"
-      ]
-    },
-    "Mana Sculpt": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_counter_paths"
-      ]
-    },
-    "Minas Tirith": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Mizzix's Mastery": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Mountain": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Mystic Monastery": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Mystic Sanctuary": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Mystical Tutor": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Niv-Mizzet, Parun": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Olórin's Searing Light": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Otawara, Soaring City": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Path of Ancestry": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Path to Exile": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Plains": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Plaza of Heroes": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Raise the Palisade": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Ral, Monsoon Mage": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Raugrin Triome": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Reflecting Pool": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Relic of Legends": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Riptide Laboratory": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Riverpyre Verge": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Roaming Throne": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Sacred Foundry": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Samut, Tyrant of Naktamun": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Scalding Tarn": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Sea Gate Restoration": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Sea of Clouds": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Sink into Stupor": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Sol Ring": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Spectator Seating": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Spellseeker": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Steam Vents": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Stock Up": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Storm-Kiln Artist": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Stormcarved Coast": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Sunbillow Verge": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Sundown Pass": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Swan Song": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_counter_paths"
-      ]
-    },
-    "Swords to Plowshares": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Talisman of Conviction": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Talisman of Creativity": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Talisman of Progress": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "The Emperor of Palamecia": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Thousand-Year Storm": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Three Tree City": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Thundering Falls": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Training Center": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Turbulent Springs": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_land_paths"
-      ]
-    },
-    "Unexpected Windfall": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Urza's Ruinous Blast": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Valakut Awakening": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Veyran, Voice of Duality": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Vivi Ornitier": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Vraska, Soul of Stone": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Wizard's Staff": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Akroma's Will": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Alandra, Sky Dreamer": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Alisaie Leveilleur": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Approach of the Second Sun": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
     "Baral, Chief of Compliance": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
-    "Boros Charm": {
+    "Gandalf, Goblins' Bane": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
-    "Brainstorm": {
+    "Kaza, Roil Chaser": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
-    "Cadric, Soul Kindler": {
+    "Kitsa, Otterball Elite": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Capture of Jingzhou": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Counterspell": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_counter_paths"
-      ]
-    },
-    "Dovin's Veto": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_counter_paths"
-      ]
-    },
-    "Flashback": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Full Throttle": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Gandalf of the Secret Fire": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Gandalf the Grey": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Glen Elendra Archmage": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Hermes, Overseer of Elpis": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Inspired Ultimatum": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Insurrection": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Karn's Temporal Sundering": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Krile Baldesion": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Kykar, Wind's Fury": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Kykar, Zephyr Awakener": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Minn, Wily Illusionist": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Mnemonic Deluge": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Multiversal Incursion": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Naru Meha, Master Wizard": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Nexus of Fate": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
     "Raff, Weatherlight Stalwart": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
-    "Recurring Insight": {
+    "Ral, Monsoon Mage": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
-    "Solve the Equation": {
+    "Samut, Tyrant of Naktamun": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
     "Stenn, Paranoid Partisan": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
-    "Step Through": {
+    "The Emperor of Palamecia": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Vivi Ornitier": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Veyran, Voice of Duality": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Harmonic Prodigy": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Sygg, River Guide": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Kykar, Wind's Fury": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Massimo, the Magician": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_massimo_links_and_casts_copy_on_hit"
+      ]
+    },
+    "Kwain, Itinerant Meddler": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_kwain_tithe_and_sculpture"
+      ]
+    },
+    "Sygg, Wanderwine Wisdom": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_sygg_enter_and_transform"
+      ]
+    },
+    "Jeskai Ascendancy": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Glamdring, Foe-hammer": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Emry, Lurker of the Loch": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_emry_mill_and_affinity"
+      ]
+    },
+    "Vraska, Soul of Stone": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Niv-Mizzet, Parun": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Smothering Tithe": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_kwain_tithe_and_sculpture"
+      ]
+    },
+    "Storm-Kiln Artist": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Spellseeker": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Archmage Emeritus": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Frantic Search": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Jeska's Will": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Path of the Pyromancer": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_pyromancer"
       ]
     },
     "Surge to Victory": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_surge_and_sundering"
       ]
     },
-    "Talrand, Sky Summoner": {
+    "Great Train Heist": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_great_train_additional_cost_and_timing"
       ]
     },
-    "Taunt from the Rampart": {
+    "Savage Beating": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_savage_beating_requires_combat_and_entwine_payment"
       ]
     },
-    "Teferi's Protection": {
+    "Insurrection": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Temporal Manipulation": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Time Stretch": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Time Warp": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
-      ]
-    },
-    "Venat, Heart of Hydaelyn": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
-      ]
-    },
-    "Whirlwind of Thought": {
-      "rules": [
-        "projects/gandalf/playable.py",
-        "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
-        "projects/gandalf/land_pilot.py"
-      ],
-      "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_permanent_cast_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
     "Windfall": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     },
-    "World at War": {
+    "Wheel of Fortune": {
       "rules": [
+        "projects/gandalf/v1_cards.py",
         "projects/gandalf/playable.py",
         "projects/gandalf/effects.py",
-        "projects/gandalf/activations.py",
+        "projects/gandalf/mana.py",
         "projects/gandalf/land_pilot.py"
       ],
       "tests": [
-        "projects/gandalf/tests/test_card_paths.py::CardPaths.test_spell_resolution_paths"
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_wheels"
+      ]
+    },
+    "Tolarian Winds": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_wheels"
+      ]
+    },
+    "Mizzix's Mastery": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Solve the Equation": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Mystical Tutor": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Deflecting Swat": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Silence": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_high_tide_and_silence"
+      ]
+    },
+    "Sink into Stupor": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Sea Gate Restoration": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Brainstorm": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Arcane Denial": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Swords to Plowshares": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Path to Exile": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Stock Up": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Distant Melody": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Flame of Anor": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Akroma's Will": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "An Offer You Can't Refuse": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Big Score": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Blasphemous Act": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "High Tide": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_high_tide_and_silence"
+      ]
+    },
+    "Chart a Course": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_chart_and_tutors"
+      ]
+    },
+    "Personal Tutor": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_chart_and_tutors"
+      ]
+    },
+    "Sol Ring": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Arcane Signet": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Izzet Signet": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Talisman of Progress": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Arid Mesa": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Bloodstained Mire": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Cavern of Souls": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "City of Brass": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Command Tower": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Flooded Strand": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Hallowed Fountain": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Mana Confluence": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Minamo, School at Water's Edge": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Misty Rainforest": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Mystic Sanctuary": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Otawara, Soaring City": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Plaza of Heroes": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Polluted Delta": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Raugrin Triome": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Reflecting Pool": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Sacred Foundry": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Scalding Tarn": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Sea of Clouds": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Shivan Reef": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Spectator Seating": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Steam Vents": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Training Center": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Turbulent Springs": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Windswept Heath": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Wooded Foothills": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Plateau": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Tundra": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Volcanic Island": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Sundering Eruption": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path",
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_surge_and_sundering"
+      ]
+    },
+    "Island": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Mountain": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Plains": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
+      ]
+    },
+    "Turbulent Shore": {
+      "rules": [
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/playable.py",
+        "projects/gandalf/effects.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_every_selected_card_game_path"
       ]
     }
   }

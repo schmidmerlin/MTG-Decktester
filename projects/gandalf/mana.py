@@ -29,6 +29,17 @@ ROCKS = {"Sol Ring": ("CC",), "Arcane Signet": ("W", "U", "R"),
          "Talisman of Conviction": ("C", "R", "W"), "Talisman of Creativity": ("C", "U", "R"),
          "Talisman of Progress": ("C", "W", "U"), "Relic of Legends": ("W", "U", "R")}
 
+FETCH.update({"Bloodstained Mire": {"Swamp", "Mountain"},
+              "Misty Rainforest": {"Forest", "Island"},
+              "Polluted Delta": {"Swamp", "Island"},
+              "Windswept Heath": {"Forest", "Plains"},
+              "Wooded Foothills": {"Mountain", "Forest"}})
+TYPES.update({"Plateau": {"Mountain", "Plains"}, "Tundra": {"Plains", "Island"},
+              "Volcanic Island": {"Island", "Mountain"},
+              "Turbulent Shore": {"Plains", "Island"}})
+LAND_COLORS.update({"Plateau": "RW", "Tundra": "WU", "Volcanic Island": "UR",
+                    "Turbulent Shore": "WU", "Shivan Reef": "UR", "Volcanic Fissure": "R", "Minamo, School at Water's Edge": "U"})
+
 
 def enters_tapped(name, lands, *, legendary=False, opponents=3, opponent_lands=0, pay_life=False):
     if name in FETCH:
@@ -45,7 +56,7 @@ def enters_tapped(name, lands, *, legendary=False, opponents=3, opponent_lands=0
         return sum("Island" in TYPES.get(n, ()) for n in lands) < 3, 0
     if name == "Minas Tirith":
         return not legendary, 0
-    if name == "Turbulent Springs":
+    if name in ("Turbulent Springs", "Turbulent Shore"):
         return opponent_lands < 8, 0
     if name not in LAND_COLORS:
         raise KeyError(name)

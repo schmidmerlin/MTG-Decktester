@@ -4,8 +4,9 @@ from .mana import (FETCH, LAND_COLORS, ROCKS, Source, casting_cost, enters_tappe
 
 MODAL_LANDS = {"Sea Gate Restoration": "Sea Gate, Reborn",
                "Sink into Stupor": "Soporific Springs",
-               "Valakut Awakening": "Valakut Stoneforge"}
-MODAL_COLORS = {"Sea Gate, Reborn": "U", "Soporific Springs": "U", "Valakut Stoneforge": "R"}
+               "Valakut Awakening": "Valakut Stoneforge",
+               "Sundering Eruption": "Volcanic Fissure"}
+MODAL_COLORS = {"Sea Gate, Reborn": "U", "Soporific Springs": "U", "Valakut Stoneforge": "R", "Volcanic Fissure": "R"}
 
 
 class LandPilot:
@@ -39,7 +40,10 @@ class LandPilot:
                     others = [self.land_name(q) for q in lands if q is not p]
                     colors = land_colors(face, others, opponent_colors=self.opponent_colors,
                                          legendary_colors=legendary_colors)
-                if face == "Cavern of Souls":
+                if face == "Shivan Reef":
+                    sources.append(Source(p.uid, ("C",)))
+                    sources.append(Source(p.uid, tuple("UR"), life=1))
+                elif face == "Cavern of Souls":
                     sources.append(Source(p.uid, ("C",)))
                     if getattr(p, "chosen_type", None):
                         sources.append(Source(p.uid, tuple("WUR"), "creature:" + p.chosen_type))
@@ -80,14 +84,14 @@ class LandPilot:
             return self.play_land_face(selected, pay_life=pay_life, fetched=True)
         legendary = any("Legendary" in self.permanent_data(p).get("type_line", "").split()
                         and p.kind == "unit" for p in self.pieces(0))
-        if face in ("Sea Gate, Reborn", "Soporific Springs"):
+        if face in ("Sea Gate, Reborn", "Soporific Springs", "Volcanic Fissure"):
             tapped, life = not pay_life, 3 if pay_life else 0
         elif face == "Valakut Stoneforge":
             tapped, life = True, 0
         else:
             tapped, life = enters_tapped(face, [self.land_name(p) for p in self.own_lands()],
                                          legendary=legendary, opponents=len(self.live()) - 1,
-                                         opponent_lands=sum(self.players[i].lands for i in self.live() if i),
+                                         opponent_lands=max((self.players[i].lands for i in self.live() if i), default=0),
                                          pay_life=pay_life)
         p = self.put(name)
         p.kind, p.card_types, p.land_face, p.tapped = "land", {"land"}, face, tapped

@@ -206,6 +206,7 @@ class DiagnosticTable(SpellPolicy, LandPilot, GandalfRules, Pilot, b3.Table):
     def put_sculpture(self):
         p = self.put_treasure()
         p.kind, p.power, p.tough = "unit", 1, 1
+        p.base_power, p.base_tough = 1, 1
         p.card_types = {"artifact", "creature"}
         self.labels[p.uid] = "@Sculpture"
         return p

@@ -366,13 +366,6 @@ class GandalfEffects:
     def start_main_effects(self):
         for p in self.pieces(0):
             n = self.permanent_name(p)
-            if n == "Ashling, Rekindled":
-                if getattr(p, "face", 0):
-                    self.mana_pool.extend("UU")
-                    if self.pay_cost("{R}"):
-                        self.transform(p)
-                elif self.pay_cost("{U}"):
-                    self.transform(p)
             if n == "Kaza, Roil Chaser" and not p.tapped:
                 pass
 

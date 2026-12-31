@@ -78,8 +78,8 @@ def write(path, dest, label="Gandalf B3"):
                     key+"_hi": min(100, 100*(center+margin))})
 
     for zone in ("Commander", "Maindeck", "Testboard"):
-        for n in zones[zone]:
-            row = dict(card=n, zone=zone, origin=zone, role=roles.get(n, ""),
+        for n in dict.fromkeys(zones[zone]):
+            row = dict(card=n, copies=zones[zone].count(n), zone=zone, origin=zone, role=roles.get(n, ""),
                        category=roles.get(n, ""), bracket="B3")
             metric(row, "overall", valid, outcomes["win"])
             metric(row, "tutored", *tutors[n])
@@ -95,7 +95,7 @@ def write(path, dest, label="Gandalf B3"):
         ranks = [r[k+"_rank"] for k in ("drawn", "played", "t4")]
         r["rank_sum"] = sum(ranks) if all(ranks) else ""
     with (dest / "cards.csv").open("w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0]))
+        w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
     (dest / "summary.json").write_text(json.dumps(
@@ -103,11 +103,11 @@ def write(path, dest, label="Gandalf B3"):
              decided=valid, wins=outcomes["win"], wr=100*outcomes["win"]/valid if valid else None),
         indent=2) + "\n")
     with (dest / "sources.csv").open("w", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["source", "access_events"])
         w.writerows(sorted(sources.items()))
     with (dest / "composition.csv").open("w", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["zone", "role", "count"])
         w.writerows((z, r, count) for (z, r), count in sorted(Counter(
             (row["zone"], row["role"]) for row in rows).items()))

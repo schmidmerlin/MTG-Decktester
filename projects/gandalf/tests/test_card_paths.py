@@ -9,7 +9,7 @@ from projects.gandalf.spell_policy import COUNTERS
 def fixture():
     t = GandalfPilot(seed=24)
     t.initialize_effects()
-    t.library = ["Island"] * 25 + ["Frantic Search", "Arcane Signet", "Stock Up", "Plains", "Swords to Plowshares"]
+    t.library = ["Island"] * 25 + ["Frantic Search", "Arcane Signet", "Stock Up", "Plains", "Mountain", "Swords to Plowshares"]
     t.fixture_library = t.library
     t.playable_exile = []
     t.command = True

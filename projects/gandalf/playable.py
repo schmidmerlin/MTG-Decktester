@@ -4,6 +4,7 @@ from .diagnostic import DiagnosticTable
 from .rules import GANDALF, Pending, spell_face, spell_type
 from .effects import GandalfEffects
 from .activations import ActivatedAbilities
+from .v1_cards import V1Cards
 from .land_pilot import MODAL_LANDS
 
 
@@ -11,7 +12,7 @@ ADVENTURES = {"Gandalf, Goblins' Bane": ("Flameshape", 2),
               "Glamdring, Foe-hammer": ("Gleam of Death", 4)}
 
 
-class GandalfPilot(ActivatedAbilities, GandalfEffects, DiagnosticTable):
+class GandalfPilotBase(ActivatedAbilities, GandalfEffects, DiagnosticTable):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         for front, (back, value) in ADVENTURES.items():
@@ -49,8 +50,9 @@ class GandalfPilot(ActivatedAbilities, GandalfEffects, DiagnosticTable):
             self.cast_from_hand(chosen, free=True)
 
     def load_deck(self, main):
-        if len(main) != 99 or len(set(main)) != 99:
-            raise ValueError("Expected 99 distinct main cards")
+        from collections import Counter
+        if len(main) != 99 or any(c > 1 and n not in ("Island", "Mountain", "Plains") for n, c in Counter(main).items()):
+            raise ValueError("Expected 99 cards with singleton nonbasics")
         self.library = list(main)
         self.r.shuffle(self.library)
         self.fixture_library = self.library
@@ -138,7 +140,7 @@ class GandalfPilot(ActivatedAbilities, GandalfEffects, DiagnosticTable):
             return ok
         if commander:
             self.command = True
-        elif not p.token:
+        elif not p.token and original in self.data:
             if mode == "bounce":
                 self.hand.append(original)
                 self.note("access", card=original, source="bounce", source_kind="bounce")
@@ -226,7 +228,14 @@ class GandalfPilot(ActivatedAbilities, GandalfEffects, DiagnosticTable):
             reduction += 2
         if key == "Blasphemous Act":
             reduction += len(self.units())
-        if not self.pay_cost(cost, free=free, x=x, reduction=reduction, card=key):
+        plan = self.prepare_v1_plan(key, plan, free=free, cost=cost, reduction=reduction)
+        if plan is None:
+            return False
+        additional = self.additional_v1_cost(key, plan)
+        if key == "Mizzix's Mastery" and "overload" in plan.modes:
+            cost = "{5}{R}{R}{R}"
+        payment = ("" if free else cost) + additional
+        if not self.pay_cost(payment, x=x, reduction=reduction, card=key):
             return False
         self.next_spell_reduction = 0
         zone.remove(key)
@@ -684,3 +693,7 @@ class GandalfPilot(ActivatedAbilities, GandalfEffects, DiagnosticTable):
                     self.sync_mana_count()
                     return True
         return super().intercept(i, why, targets)
+
+
+class GandalfPilot(V1Cards, GandalfPilotBase):
+    """Active Legendary Aggro V1 pilot."""
