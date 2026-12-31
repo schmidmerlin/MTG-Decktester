@@ -321,3 +321,17 @@ when existing evidence already answers the decision.
 6. Report planned versus actual games, elapsed time, reference reuse,
    completed and failed games, candidate selection, pair matrix, uncertainty
    and remaining budget. Record a decision before any further run.
+
+## Land tests: include fetch access
+
+For land tests, Drawn, Played and T4 include the fetched target when it
+actually enters the battlefield through a fetch. This is an effective
+land-access convention. The fetch land itself keeps its own observations.
+Count each land at most once per game per metric, even if it was also
+naturally drawn or played directly. Failed searches do not count.
+
+T4 includes a successful fetch through the end of the pilot's fourth turn.
+A later fetch contributes to Drawn and Played only. Keep natural access and
+fetch access distinguishable in the raw data. Apply the same definition to
+all compatible reference and variant games. Do not change nonland metrics.
+Historical summaries without fetch events cannot be retroactively converted.
