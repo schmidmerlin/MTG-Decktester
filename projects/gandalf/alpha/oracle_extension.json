@@ -1,0 +1,176 @@
+{
+  "Murmuring Mystic": {
+    "name": "Murmuring Mystic",
+    "mana_cost": "{3}{U}",
+    "cmc": 4,
+    "type_line": "Creature \u2014 Human Wizard",
+    "color_identity": [
+      "U"
+    ],
+    "colors": [
+      "U"
+    ],
+    "oracle_text": "Whenever you cast an instant or sorcery spell, create a 1/1 blue Bird Illusion creature token with flying.",
+    "keywords": [],
+    "layout": "normal",
+    "legalities": {
+      "commander": "legal"
+    },
+    "power": "1",
+    "toughness": "5"
+  },
+  "Cyclonic Rift": {
+    "name": "Cyclonic Rift",
+    "mana_cost": "{1}{U}",
+    "cmc": 2,
+    "type_line": "Instant",
+    "color_identity": [
+      "U"
+    ],
+    "colors": [
+      "U"
+    ],
+    "oracle_text": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U}",
+    "keywords": [],
+    "layout": "normal",
+    "legalities": {
+      "commander": "legal"
+    }
+  },
+  "Farewell": {
+    "name": "Farewell",
+    "mana_cost": "{4}{W}{W}",
+    "cmc": 6,
+    "type_line": "Sorcery",
+    "color_identity": [
+      "W"
+    ],
+    "colors": [
+      "W"
+    ],
+    "oracle_text": "Choose one or more \u2014\n\u2022 Exile all artifacts.\n\u2022 Exile all creatures.\n\u2022 Exile all enchantments.\n\u2022 Exile all graveyards.",
+    "keywords": [],
+    "layout": "normal",
+    "legalities": {
+      "commander": "legal"
+    }
+  },
+  "Winds of Abandon": {
+    "name": "Winds of Abandon",
+    "mana_cost": "{1}{W}",
+    "cmc": 2,
+    "type_line": "Sorcery",
+    "color_identity": [
+      "W"
+    ],
+    "colors": [
+      "W"
+    ],
+    "oracle_text": "Exile target creature you don't control. For each creature exiled this way, its controller searches their library for a basic land card. Those players put those cards onto the battlefield tapped, then shuffle.\nOverload {4}{W}{W}",
+    "keywords": [],
+    "layout": "normal",
+    "legalities": {
+      "commander": "legal"
+    }
+  },
+  "Spirebluff Canal": {
+    "name": "Spirebluff Canal",
+    "mana_cost": "",
+    "cmc": 0,
+    "type_line": "Land",
+    "color_identity": [
+      "U",
+      "R"
+    ],
+    "colors": [
+      "U",
+      "R"
+    ],
+    "oracle_text": "This land enters tapped unless you control two or fewer other lands.",
+    "keywords": [],
+    "layout": "normal",
+    "legalities": {
+      "commander": "legal"
+    }
+  },
+  "Seachrome Coast": {
+    "name": "Seachrome Coast",
+    "mana_cost": "",
+    "cmc": 0,
+    "type_line": "Land",
+    "color_identity": [
+      "W",
+      "U"
+    ],
+    "colors": [
+      "W",
+      "U"
+    ],
+    "oracle_text": "This land enters tapped unless you control two or fewer other lands.",
+    "keywords": [],
+    "layout": "normal",
+    "legalities": {
+      "commander": "legal"
+    }
+  },
+  "Inspiring Vantage": {
+    "name": "Inspiring Vantage",
+    "mana_cost": "",
+    "cmc": 0,
+    "type_line": "Land",
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "colors": [
+      "R",
+      "W"
+    ],
+    "oracle_text": "This land enters tapped unless you control two or fewer other lands.",
+    "keywords": [],
+    "layout": "normal",
+    "legalities": {
+      "commander": "legal"
+    }
+  },
+  "Meticulous Archive": {
+    "name": "Meticulous Archive",
+    "mana_cost": "",
+    "cmc": 0,
+    "type_line": "Land \u2014 Plains Island",
+    "color_identity": [
+      "W",
+      "U"
+    ],
+    "colors": [
+      "W",
+      "U"
+    ],
+    "oracle_text": "This land enters tapped.\nWhen this land enters, surveil 1.",
+    "keywords": [],
+    "layout": "normal",
+    "legalities": {
+      "commander": "legal"
+    }
+  },
+  "Elegant Parlor": {
+    "name": "Elegant Parlor",
+    "mana_cost": "",
+    "cmc": 0,
+    "type_line": "Land \u2014 Mountain Plains",
+    "color_identity": [
+      "R",
+      "W"
+    ],
+    "colors": [
+      "R",
+      "W"
+    ],
+    "oracle_text": "This land enters tapped.\nWhen this land enters, surveil 1.",
+    "keywords": [],
+    "layout": "normal",
+    "legalities": {
+      "commander": "legal"
+    }
+  }
+}

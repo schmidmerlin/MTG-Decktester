@@ -41,13 +41,20 @@ LAND_COLORS.update({"Plateau": "RW", "Tundra": "WU", "Volcanic Island": "UR",
                     "Turbulent Shore": "WU", "Shivan Reef": "UR", "Volcanic Fissure": "R", "Minamo, School at Water's Edge": "U"})
 
 
+TYPES.update({"Meticulous Archive": {"Plains", "Island"}, "Elegant Parlor": {"Mountain", "Plains"}})
+LAND_COLORS.update({"Spirebluff Canal": "UR", "Seachrome Coast": "WU", "Inspiring Vantage": "RW",
+                    "Meticulous Archive": "WU", "Elegant Parlor": "RW"})
+
+
 def enters_tapped(name, lands, *, legendary=False, opponents=3, opponent_lands=0, pay_life=False):
     if name in FETCH:
         raise ValueError("Fetch must resolve its activated ability")
     if name in ("Hallowed Fountain", "Sacred Foundry", "Steam Vents"):
         return (not pay_life, 2 if pay_life else 0)
-    if name in ("Raugrin Triome", "Mystic Monastery", "Path of Ancestry", "Thundering Falls"):
+    if name in ("Raugrin Triome", "Mystic Monastery", "Path of Ancestry", "Thundering Falls", "Meticulous Archive", "Elegant Parlor"):
         return True, 0
+    if name in ("Spirebluff Canal", "Seachrome Coast", "Inspiring Vantage"):
+        return len(lands) > 2, 0
     if name in ("Deserted Beach", "Stormcarved Coast", "Sundown Pass"):
         return len(lands) < 2, 0
     if name in ("Sea of Clouds", "Spectator Seating", "Training Center"):

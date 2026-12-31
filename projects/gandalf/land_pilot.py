@@ -111,7 +111,7 @@ class LandPilot:
                 k = max(options, key=self.tutor_score if hasattr(self, "tutor_score") else lambda k: self.data[k]["cmc"])
                 self.graveyard.remove(k)
                 self.fixture_library.append(k)
-        if face == "Thundering Falls":
+        if face in ("Thundering Falls", "Meticulous Archive", "Elegant Parlor"):
             self.scry_or_surveil(surveil=True)
         return True
 

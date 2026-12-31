@@ -1,0 +1,110 @@
+{
+  "cards": {
+    "Murmuring Mystic": {
+      "rules": [
+        "projects/gandalf/alpha_pilot.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_alpha_pilot.py::AlphaTests.test_mystic_cast_not_resolution"
+      ]
+    },
+    "Cyclonic Rift": {
+      "rules": [
+        "projects/gandalf/alpha_pilot.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_alpha_pilot.py::AlphaTests.test_rift_free_never_overloads"
+      ]
+    },
+    "Farewell": {
+      "rules": [
+        "projects/gandalf/alpha_pilot.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_alpha_pilot.py::AlphaTests.test_farewell_modes"
+      ]
+    },
+    "Winds of Abandon": {
+      "rules": [
+        "projects/gandalf/alpha_pilot.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_alpha_pilot.py::AlphaTests.test_winds_overload_plan_has_no_targets"
+      ]
+    },
+    "Spirebluff Canal": {
+      "rules": [
+        "projects/gandalf/alpha_pilot.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_alpha_pilot.py::AlphaTests.test_fastlands"
+      ]
+    },
+    "Seachrome Coast": {
+      "rules": [
+        "projects/gandalf/alpha_pilot.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_alpha_pilot.py::AlphaTests.test_fastlands"
+      ]
+    },
+    "Inspiring Vantage": {
+      "rules": [
+        "projects/gandalf/alpha_pilot.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_alpha_pilot.py::AlphaTests.test_fastlands"
+      ]
+    },
+    "Meticulous Archive": {
+      "rules": [
+        "projects/gandalf/alpha_pilot.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_alpha_pilot.py::AlphaTests.test_surveil_fetch"
+      ]
+    },
+    "Elegant Parlor": {
+      "rules": [
+        "projects/gandalf/alpha_pilot.py",
+        "projects/gandalf/mana.py",
+        "projects/gandalf/land_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_alpha_pilot.py::AlphaTests.test_surveil_fetch"
+      ]
+    },
+    "Sakashima the Impostor": {
+      "rules": [
+        "projects/gandalf/throughput_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_throughput_pilot.py::ThroughputTests.test_clones_and_iconoclast"
+      ]
+    },
+    "Expressive Iteration": {
+      "rules": [
+        "projects/gandalf/throughput_pilot.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_throughput_pilot.py::ThroughputTests.test_iteration_exile_expires"
+      ]
+    }
+  }
+}
