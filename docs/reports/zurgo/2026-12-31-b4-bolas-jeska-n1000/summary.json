@@ -1,0 +1,18 @@
+{
+  "report_title": "Zurgo B4 · Bolas / Jeska N1000",
+  "completed": 1000,
+  "wins": 275,
+  "overall_wr": 27.500000000000004,
+  "overall_lo": 24.822587402252644,
+  "overall_hi": 30.349616729597333,
+  "outcomes": {
+    "loss": 725,
+    "win": 275,
+    "limit": 3
+  },
+  "technical_limits": 3,
+  "draw_denials": 1109,
+  "games_with_draw_denial": 429,
+  "description": "36-land build with Bolas’s Citadel for Firebender Ascension and Jeska’s Will for Gravecrawler. Drawn/T4 include successful fetches, tutor draws are separate; Played includes tutor-to-board. Two swaps.",
+  "metric_schema": "tutor-draw-separate-board-played-v2"
+}
