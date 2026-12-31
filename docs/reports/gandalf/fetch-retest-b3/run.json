@@ -1,0 +1,22 @@
+{
+  "seed": 29031000,
+  "games_per_arm": 300,
+  "deck_sha256": {
+    "alpha": "45c03fc526aa5bb27923cb91cd361ea48a8d820054e112a45a8b3778b46da6ae",
+    "Polluted Delta / Three Tree City": "0e091e806177642066963633fa3521b039f9803468ee00df271ee5d4fb4fa5fa",
+    "Misty Rainforest / Three Tree City": "e7d2f6b3f83ee8b6b07a24c0e5e82ea5094e58d84dd1f5462680effa724ac9ad",
+    "Bloodstained Mire / Three Tree City": "cbc487c85feb14b9ee85001200d46ca5584e34747c22903eadb715315e0e6c67",
+    "Wooded Foothills / Three Tree City": "9ddabcf29d1d90b74cfe9855fd1f763a755a5ce51f4daa97896c30c956432894",
+    "Marsh Flats / Three Tree City": "448bcb18a888ffa3aedcf172f91e40edd4680f23e5212d9b8025c5eff48d979e",
+    "Windswept Heath / Three Tree City": "da967d2276f092836f102cbc36c4d5b61e2c736bc23a2dc0625ef30b233e45af",
+    "Polluted Delta / Mystic Monastery": "854877aaf050fe57f7c73575b424e1ce5fdd1d054e06c76af891d995978c4b79",
+    "Misty Rainforest / Mystic Monastery": "44cafbbcb0c2ff26feb9e18f99e35fca6fe3ed04dae283632f61a35854e88cd2",
+    "Bloodstained Mire / Mystic Monastery": "57608031d843571077ff522f75d85c4d1b44756b334283ce829a3b2e41b42fb4",
+    "Wooded Foothills / Mystic Monastery": "a95a5bab44715000e9f94840f48faa2f34cca86539e698698de5b6b90019a8e8",
+    "Marsh Flats / Mystic Monastery": "41e5e5b87fceb65368f991b766f1c060d0e90618329ec206eeff28e27c9ff435",
+    "Windswept Heath / Mystic Monastery": "a6e018daf803478daf910ae26be209a28f193f5c6a01b946940664d2cecd560c"
+  },
+  "pilot": "AlphaPilot",
+  "opponents": "B3 balanced",
+  "seat": "index % 4"
+}

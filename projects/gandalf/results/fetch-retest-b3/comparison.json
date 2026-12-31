@@ -1,0 +1,313 @@
+{
+  "bracket": "B3",
+  "games_per_arm": 300,
+  "actual_games": 3900,
+  "planned_games": 3900,
+  "seed": 29031000,
+  "reference_sha256": "45c03fc526aa5bb27923cb91cd361ea48a8d820054e112a45a8b3778b46da6ae",
+  "deck_sha256": {
+    "alpha": "45c03fc526aa5bb27923cb91cd361ea48a8d820054e112a45a8b3778b46da6ae",
+    "Polluted Delta / Three Tree City": "0e091e806177642066963633fa3521b039f9803468ee00df271ee5d4fb4fa5fa",
+    "Misty Rainforest / Three Tree City": "e7d2f6b3f83ee8b6b07a24c0e5e82ea5094e58d84dd1f5462680effa724ac9ad",
+    "Bloodstained Mire / Three Tree City": "cbc487c85feb14b9ee85001200d46ca5584e34747c22903eadb715315e0e6c67",
+    "Wooded Foothills / Three Tree City": "9ddabcf29d1d90b74cfe9855fd1f763a755a5ce51f4daa97896c30c956432894",
+    "Marsh Flats / Three Tree City": "448bcb18a888ffa3aedcf172f91e40edd4680f23e5212d9b8025c5eff48d979e",
+    "Windswept Heath / Three Tree City": "da967d2276f092836f102cbc36c4d5b61e2c736bc23a2dc0625ef30b233e45af",
+    "Polluted Delta / Mystic Monastery": "854877aaf050fe57f7c73575b424e1ce5fdd1d054e06c76af891d995978c4b79",
+    "Misty Rainforest / Mystic Monastery": "44cafbbcb0c2ff26feb9e18f99e35fca6fe3ed04dae283632f61a35854e88cd2",
+    "Bloodstained Mire / Mystic Monastery": "57608031d843571077ff522f75d85c4d1b44756b334283ce829a3b2e41b42fb4",
+    "Wooded Foothills / Mystic Monastery": "a95a5bab44715000e9f94840f48faa2f34cca86539e698698de5b6b90019a8e8",
+    "Marsh Flats / Mystic Monastery": "41e5e5b87fceb65368f991b766f1c060d0e90618329ec206eeff28e27c9ff435",
+    "Windswept Heath / Mystic Monastery": "a6e018daf803478daf910ae26be209a28f193f5c6a01b946940664d2cecd560c"
+  },
+  "cuts": [
+    "Three Tree City",
+    "Mystic Monastery"
+  ],
+  "fetches": [
+    "Polluted Delta",
+    "Misty Rainforest",
+    "Bloodstained Mire",
+    "Wooded Foothills",
+    "Marsh Flats",
+    "Windswept Heath"
+  ],
+  "protected": [
+    "Hall of Echoes"
+  ],
+  "comparisons": [
+    {
+      "incoming": "Polluted Delta",
+      "out": "Three Tree City",
+      "arm": "Polluted Delta / Three Tree City",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 135,
+      "variant_only_wins": 11,
+      "reference_only_wins": 13,
+      "delta_pp": -0.6688963210702341,
+      "lo_pp": -3.8847545263596905,
+      "hi_pp": 2.5469618842192223,
+      "decision": "inconclusive"
+    },
+    {
+      "incoming": "Misty Rainforest",
+      "out": "Three Tree City",
+      "arm": "Misty Rainforest / Three Tree City",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 135,
+      "variant_only_wins": 11,
+      "reference_only_wins": 13,
+      "delta_pp": -0.6688963210702341,
+      "lo_pp": -3.8847545263596905,
+      "hi_pp": 2.5469618842192223,
+      "decision": "inconclusive"
+    },
+    {
+      "incoming": "Bloodstained Mire",
+      "out": "Three Tree City",
+      "arm": "Bloodstained Mire / Three Tree City",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 137,
+      "variant_only_wins": 11,
+      "reference_only_wins": 11,
+      "delta_pp": 0.0,
+      "lo_pp": -3.079808303612283,
+      "hi_pp": 3.079808303612283,
+      "decision": "inconclusive"
+    },
+    {
+      "incoming": "Wooded Foothills",
+      "out": "Three Tree City",
+      "arm": "Wooded Foothills / Three Tree City",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 135,
+      "variant_only_wins": 10,
+      "reference_only_wins": 12,
+      "delta_pp": -0.6688963210702341,
+      "lo_pp": -3.7477680857210394,
+      "hi_pp": 2.409975443580571,
+      "decision": "inconclusive"
+    },
+    {
+      "incoming": "Marsh Flats",
+      "out": "Three Tree City",
+      "arm": "Marsh Flats / Three Tree City",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 135,
+      "variant_only_wins": 11,
+      "reference_only_wins": 13,
+      "delta_pp": -0.6688963210702341,
+      "lo_pp": -3.8847545263596905,
+      "hi_pp": 2.5469618842192223,
+      "decision": "inconclusive"
+    },
+    {
+      "incoming": "Windswept Heath",
+      "out": "Three Tree City",
+      "arm": "Windswept Heath / Three Tree City",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 134,
+      "variant_only_wins": 11,
+      "reference_only_wins": 14,
+      "delta_pp": -1.0033444816053512,
+      "lo_pp": -4.28445412902881,
+      "hi_pp": 2.2777651658181073,
+      "decision": "inconclusive"
+    },
+    {
+      "incoming": "Polluted Delta",
+      "out": "Mystic Monastery",
+      "arm": "Polluted Delta / Mystic Monastery",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 134,
+      "variant_only_wins": 12,
+      "reference_only_wins": 15,
+      "delta_pp": -1.0033444816053512,
+      "lo_pp": -4.413325885041278,
+      "hi_pp": 2.406636921830576,
+      "decision": "inconclusive"
+    },
+    {
+      "incoming": "Misty Rainforest",
+      "out": "Mystic Monastery",
+      "arm": "Misty Rainforest / Mystic Monastery",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 134,
+      "variant_only_wins": 12,
+      "reference_only_wins": 15,
+      "delta_pp": -1.0033444816053512,
+      "lo_pp": -4.413325885041278,
+      "hi_pp": 2.406636921830576,
+      "decision": "inconclusive"
+    },
+    {
+      "incoming": "Bloodstained Mire",
+      "out": "Mystic Monastery",
+      "arm": "Bloodstained Mire / Mystic Monastery",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 134,
+      "variant_only_wins": 13,
+      "reference_only_wins": 16,
+      "delta_pp": -1.0033444816053512,
+      "lo_pp": -4.537501499218238,
+      "hi_pp": 2.5308125360075358,
+      "decision": "inconclusive"
+    },
+    {
+      "incoming": "Wooded Foothills",
+      "out": "Mystic Monastery",
+      "arm": "Wooded Foothills / Mystic Monastery",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 134,
+      "variant_only_wins": 13,
+      "reference_only_wins": 16,
+      "delta_pp": -1.0033444816053512,
+      "lo_pp": -4.537501499218238,
+      "hi_pp": 2.5308125360075358,
+      "decision": "inconclusive"
+    },
+    {
+      "incoming": "Marsh Flats",
+      "out": "Mystic Monastery",
+      "arm": "Marsh Flats / Mystic Monastery",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 132,
+      "variant_only_wins": 12,
+      "reference_only_wins": 17,
+      "delta_pp": -1.6722408026755853,
+      "lo_pp": -5.203132255241294,
+      "hi_pp": 1.8586506498901239,
+      "decision": "inconclusive"
+    },
+    {
+      "incoming": "Windswept Heath",
+      "out": "Mystic Monastery",
+      "arm": "Windswept Heath / Mystic Monastery",
+      "valid_pairs": 299,
+      "excluded_pairs": 1,
+      "reference_wins": 137,
+      "variant_wins": 132,
+      "variant_only_wins": 12,
+      "reference_only_wins": 17,
+      "delta_pp": -1.6722408026755853,
+      "lo_pp": -5.203132255241294,
+      "hi_pp": 1.8586506498901239,
+      "decision": "inconclusive"
+    }
+  ],
+  "fetch_targets": {
+    "Polluted Delta / Three Tree City": {
+      "Raugrin Triome": 35,
+      "Hallowed Fountain": 16,
+      "Steam Vents": 7,
+      "Thundering Falls": 2,
+      "Mystic Sanctuary": 2,
+      "Island": 2
+    },
+    "Misty Rainforest / Three Tree City": {
+      "Raugrin Triome": 35,
+      "Hallowed Fountain": 16,
+      "Steam Vents": 7,
+      "Thundering Falls": 2,
+      "Mystic Sanctuary": 2,
+      "Island": 2
+    },
+    "Bloodstained Mire / Three Tree City": {
+      "Raugrin Triome": 40,
+      "Sacred Foundry": 10,
+      "Steam Vents": 7,
+      "Thundering Falls": 1,
+      "Mountain": 4,
+      "Turbulent Springs": 2
+    },
+    "Wooded Foothills / Three Tree City": {
+      "Raugrin Triome": 45,
+      "Sacred Foundry": 9,
+      "Steam Vents": 6,
+      "Thundering Falls": 1,
+      "Mountain": 4,
+      "Turbulent Springs": 2
+    },
+    "Marsh Flats / Three Tree City": {
+      "Raugrin Triome": 35,
+      "Hallowed Fountain": 19,
+      "Sacred Foundry": 6,
+      "Plains": 3
+    },
+    "Windswept Heath / Three Tree City": {
+      "Raugrin Triome": 38,
+      "Hallowed Fountain": 19,
+      "Sacred Foundry": 6,
+      "Plains": 3
+    },
+    "Polluted Delta / Mystic Monastery": {
+      "Raugrin Triome": 44,
+      "Island": 4,
+      "Hallowed Fountain": 17,
+      "Steam Vents": 5,
+      "Thundering Falls": 5
+    },
+    "Misty Rainforest / Mystic Monastery": {
+      "Raugrin Triome": 44,
+      "Island": 4,
+      "Hallowed Fountain": 17,
+      "Thundering Falls": 5,
+      "Steam Vents": 4
+    },
+    "Bloodstained Mire / Mystic Monastery": {
+      "Raugrin Triome": 48,
+      "Steam Vents": 7,
+      "Thundering Falls": 7,
+      "Sacred Foundry": 10,
+      "Mountain": 3
+    },
+    "Wooded Foothills / Mystic Monastery": {
+      "Raugrin Triome": 51,
+      "Sacred Foundry": 10,
+      "Steam Vents": 9,
+      "Mountain": 4,
+      "Thundering Falls": 5,
+      "Turbulent Springs": 1
+    },
+    "Marsh Flats / Mystic Monastery": {
+      "Raugrin Triome": 45,
+      "Hallowed Fountain": 23,
+      "Plains": 4,
+      "Sacred Foundry": 3
+    },
+    "Windswept Heath / Mystic Monastery": {
+      "Raugrin Triome": 45,
+      "Hallowed Fountain": 25,
+      "Sacred Foundry": 6,
+      "Plains": 4
+    }
+  },
+  "rule": "Exploratory paired difference vs Alpha; no automatic deck changes. Limits excluded pairwise.",
+  "limitations": [
+    "Two separate cuts, no combined fetch configuration tested.",
+    "Shared seeds and seats; outcomes may diverge after decisions. 95% normal intervals are approximate.",
+    "No multiple-comparison adjustment. Tutor access not collected."
+  ]
+}

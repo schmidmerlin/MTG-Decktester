@@ -1,0 +1,20 @@
+{
+  "games": 3900,
+  "valid": 3887,
+  "outcomes": {
+    "win": 1748,
+    "loss": 2139,
+    "limit": 13
+  },
+  "technical_limits": 13,
+  "unmeasured_metrics": [
+    "tutored"
+  ],
+  "report_title": "Gandalf B3 \u00b7 Fetch retest",
+  "description": "Pooled card metrics across 13 arms, only games with the card in the starting deck. Paired comparisons are in the overview.",
+  "metric_schema": "natural-fetch-tutor-unmeasured-v1",
+  "limitations": [
+    "Pooled metrics mix arms; use paired deck differences for replacement comparisons.",
+    "Tutor access was not collected. Limits excluded. No combined variant tested."
+  ]
+}
