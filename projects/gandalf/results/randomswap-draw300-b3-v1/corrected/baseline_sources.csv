@@ -1,0 +1,1778 @@
+bracket,card,origin,source,n,wins,wr
+B3,"Adeliz, the Cinder Wind",natural,Arcane Denial,1,1,100.0
+B3,"Adeliz, the Cinder Wind",natural,Archmage Emeritus,2,0,0.0
+B3,"Adeliz, the Cinder Wind",natural,Archmage of Runes,4,2,50.0
+B3,"Adeliz, the Cinder Wind",natural,Azami,2,1,50.0
+B3,"Adeliz, the Cinder Wind",natural,Big Score,2,0,0.0
+B3,"Adeliz, the Cinder Wind",natural,Distant Melody,8,6,75.0
+B3,"Adeliz, the Cinder Wind",natural,Flame of Anor,2,1,50.0
+B3,"Adeliz, the Cinder Wind",natural,Harmonized Crescendo,14,10,71.42857142857143
+B3,"Adeliz, the Cinder Wind",natural,Jori En,3,2,66.66666666666667
+B3,"Adeliz, the Cinder Wind",natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,"Adeliz, the Cinder Wind",natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,"Adeliz, the Cinder Wind",natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,"Adeliz, the Cinder Wind",natural,Unexpected Windfall,5,3,60.0
+B3,"Adeliz, the Cinder Wind",natural,Valakut Awakening,5,2,40.0
+B3,"Adeliz, the Cinder Wind",natural,loot,5,4,80.0
+B3,"Adeliz, the Cinder Wind",natural,opening,25,16,64.0
+B3,"Adeliz, the Cinder Wind",natural,turn,32,16,50.0
+B3,"Adeliz, the Cinder Wind",selection,Flow State,3,2,66.66666666666667
+B3,"Adeliz, the Cinder Wind",selection,Stock Up,2,2,100.0
+B3,Akroma's Will,natural,Archmage Emeritus,4,4,100.0
+B3,Akroma's Will,natural,Archmage of Runes,6,3,50.0
+B3,Akroma's Will,natural,Big Score,2,2,100.0
+B3,Akroma's Will,natural,Distant Melody,5,5,100.0
+B3,Akroma's Will,natural,Flame of Anor,6,5,83.33333333333333
+B3,Akroma's Will,natural,Harmonized Crescendo,14,7,50.0
+B3,Akroma's Will,natural,Jori En,3,3,100.0
+B3,Akroma's Will,natural,Minas Tirith,3,3,100.0
+B3,Akroma's Will,natural,"Niv-Mizzet, Parun",4,4,100.0
+B3,Akroma's Will,natural,Sea Gate Restoration,2,1,50.0
+B3,Akroma's Will,natural,Unexpected Windfall,3,3,100.0
+B3,Akroma's Will,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Akroma's Will,natural,loot,1,1,100.0
+B3,Akroma's Will,natural,opening,15,6,40.0
+B3,Akroma's Will,natural,turn,31,13,41.935483870967744
+B3,Akroma's Will,selection,Gleam of Death,1,1,100.0
+B3,"Alania, Divergent Storm",natural,Archmage Emeritus,4,4,100.0
+B3,"Alania, Divergent Storm",natural,Archmage of Runes,6,5,83.33333333333333
+B3,"Alania, Divergent Storm",natural,Azami,3,1,33.333333333333336
+B3,"Alania, Divergent Storm",natural,Big Score,2,2,100.0
+B3,"Alania, Divergent Storm",natural,Distant Melody,10,5,50.0
+B3,"Alania, Divergent Storm",natural,Flame of Anor,2,0,0.0
+B3,"Alania, Divergent Storm",natural,Harmonized Crescendo,5,3,60.0
+B3,"Alania, Divergent Storm",natural,Jori En,1,1,100.0
+B3,"Alania, Divergent Storm",natural,"Kwain, Itinerant Meddler",3,3,100.0
+B3,"Alania, Divergent Storm",natural,"Niv-Mizzet, Parun",3,2,66.66666666666667
+B3,"Alania, Divergent Storm",natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,"Alania, Divergent Storm",natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,"Alania, Divergent Storm",natural,Valakut Awakening,4,3,75.0
+B3,"Alania, Divergent Storm",natural,loot,1,1,100.0
+B3,"Alania, Divergent Storm",natural,opening,18,9,50.0
+B3,"Alania, Divergent Storm",natural,turn,36,19,52.77777777777778
+B3,"Alania, Divergent Storm",selection,Expressive Iteration,2,0,0.0
+B3,"Alania, Divergent Storm",selection,Flow State,1,0,0.0
+B3,Alisaie Leveilleur,natural,Archmage Emeritus,8,7,87.5
+B3,Alisaie Leveilleur,natural,Archmage of Runes,6,5,83.33333333333333
+B3,Alisaie Leveilleur,natural,Azami,4,1,25.0
+B3,Alisaie Leveilleur,natural,Big Score,1,1,100.0
+B3,Alisaie Leveilleur,natural,Distant Melody,6,3,50.0
+B3,Alisaie Leveilleur,natural,Flame of Anor,1,0,0.0
+B3,Alisaie Leveilleur,natural,Harmonized Crescendo,10,6,60.0
+B3,Alisaie Leveilleur,natural,Jori En,2,2,100.0
+B3,Alisaie Leveilleur,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Alisaie Leveilleur,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Alisaie Leveilleur,natural,Sea Gate Restoration,6,3,50.0
+B3,Alisaie Leveilleur,natural,Valakut Awakening,4,2,50.0
+B3,Alisaie Leveilleur,natural,loot,4,4,100.0
+B3,Alisaie Leveilleur,natural,opening,18,8,44.44444444444444
+B3,Alisaie Leveilleur,natural,turn,28,12,42.857142857142854
+B3,Alisaie Leveilleur,selection,Expressive Iteration,1,1,100.0
+B3,Alisaie Leveilleur,selection,Flow State,2,0,0.0
+B3,Alisaie Leveilleur,selection,Stock Up,5,2,40.0
+B3,An Offer You Can't Refuse,natural,Arcane Denial,1,0,0.0
+B3,An Offer You Can't Refuse,natural,Archmage Emeritus,4,1,25.0
+B3,An Offer You Can't Refuse,natural,Archmage of Runes,4,1,25.0
+B3,An Offer You Can't Refuse,natural,Azami,7,4,57.142857142857146
+B3,An Offer You Can't Refuse,natural,Distant Melody,5,3,60.0
+B3,An Offer You Can't Refuse,natural,Harmonized Crescendo,12,7,58.333333333333336
+B3,An Offer You Can't Refuse,natural,"Kwain, Itinerant Meddler",2,2,100.0
+B3,An Offer You Can't Refuse,natural,Minas Tirith,1,0,0.0
+B3,An Offer You Can't Refuse,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,An Offer You Can't Refuse,natural,Sea Gate Restoration,4,3,75.0
+B3,An Offer You Can't Refuse,natural,Unexpected Windfall,2,1,50.0
+B3,An Offer You Can't Refuse,natural,Valakut Awakening,3,0,0.0
+B3,An Offer You Can't Refuse,natural,loot,3,3,100.0
+B3,An Offer You Can't Refuse,natural,opening,21,11,52.38095238095238
+B3,An Offer You Can't Refuse,natural,turn,27,15,55.55555555555556
+B3,An Offer You Can't Refuse,selection,Gleam of Death,2,1,50.0
+B3,An Offer You Can't Refuse,tutor,tutor,5,4,80.0
+B3,Arcane Denial,natural,Archmage Emeritus,2,0,0.0
+B3,Arcane Denial,natural,Archmage of Runes,2,2,100.0
+B3,Arcane Denial,natural,Azami,1,1,100.0
+B3,Arcane Denial,natural,Distant Melody,6,4,66.66666666666667
+B3,Arcane Denial,natural,Flame of Anor,2,2,100.0
+B3,Arcane Denial,natural,Harmonized Crescendo,5,3,60.0
+B3,Arcane Denial,natural,Jori En,2,1,50.0
+B3,Arcane Denial,natural,"Niv-Mizzet, Parun",4,4,100.0
+B3,Arcane Denial,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Arcane Denial,natural,Sea Gate Restoration,2,0,0.0
+B3,Arcane Denial,natural,Unexpected Windfall,4,2,50.0
+B3,Arcane Denial,natural,Valakut Awakening,3,0,0.0
+B3,Arcane Denial,natural,loot,7,5,71.42857142857143
+B3,Arcane Denial,natural,opening,26,12,46.15384615384615
+B3,Arcane Denial,natural,turn,35,22,62.857142857142854
+B3,Arcane Denial,selection,Expressive Iteration,1,1,100.0
+B3,Arcane Denial,selection,Gleam of Death,1,1,100.0
+B3,Arcane Denial,selection,Stock Up,2,1,50.0
+B3,Arcane Signet,natural,Arcane Denial,1,0,0.0
+B3,Arcane Signet,natural,Archmage Emeritus,4,2,50.0
+B3,Arcane Signet,natural,Archmage of Runes,4,2,50.0
+B3,Arcane Signet,natural,Big Score,4,4,100.0
+B3,Arcane Signet,natural,Distant Melody,5,3,60.0
+B3,Arcane Signet,natural,Flame of Anor,2,2,100.0
+B3,Arcane Signet,natural,Harmonized Crescendo,12,9,75.0
+B3,Arcane Signet,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Arcane Signet,natural,"Niv-Mizzet, Parun",4,4,100.0
+B3,Arcane Signet,natural,Sea Gate Restoration,7,4,57.142857142857146
+B3,Arcane Signet,natural,Unexpected Windfall,2,1,50.0
+B3,Arcane Signet,natural,Valakut Awakening,4,3,75.0
+B3,Arcane Signet,natural,loot,7,6,85.71428571428571
+B3,Arcane Signet,natural,opening,23,8,34.78260869565217
+B3,Arcane Signet,natural,turn,31,10,32.25806451612903
+B3,Archmage Emeritus,natural,Arcane Denial,1,0,0.0
+B3,Archmage Emeritus,natural,Archmage of Runes,6,2,33.333333333333336
+B3,Archmage Emeritus,natural,Azami,1,0,0.0
+B3,Archmage Emeritus,natural,Big Score,2,0,0.0
+B3,Archmage Emeritus,natural,Distant Melody,5,2,40.0
+B3,Archmage Emeritus,natural,Flame of Anor,2,2,100.0
+B3,Archmage Emeritus,natural,Harmonized Crescendo,11,7,63.63636363636363
+B3,Archmage Emeritus,natural,"Kwain, Itinerant Meddler",2,2,100.0
+B3,Archmage Emeritus,natural,"Niv-Mizzet, Parun",5,5,100.0
+B3,Archmage Emeritus,natural,Sea Gate Restoration,2,1,50.0
+B3,Archmage Emeritus,natural,Unexpected Windfall,2,0,0.0
+B3,Archmage Emeritus,natural,Valakut Awakening,3,2,66.66666666666667
+B3,Archmage Emeritus,natural,loot,4,4,100.0
+B3,Archmage Emeritus,natural,opening,17,6,35.294117647058826
+B3,Archmage Emeritus,natural,turn,35,19,54.285714285714285
+B3,Archmage Emeritus,selection,Flow State,1,0,0.0
+B3,Archmage Emeritus,selection,Stock Up,2,0,0.0
+B3,Archmage of Runes,natural,Archmage Emeritus,5,3,60.0
+B3,Archmage of Runes,natural,Azami,1,0,0.0
+B3,Archmage of Runes,natural,Big Score,1,1,100.0
+B3,Archmage of Runes,natural,Distant Melody,5,4,80.0
+B3,Archmage of Runes,natural,Flame of Anor,2,1,50.0
+B3,Archmage of Runes,natural,Harmonized Crescendo,9,6,66.66666666666667
+B3,Archmage of Runes,natural,"Kwain, Itinerant Meddler",2,0,0.0
+B3,Archmage of Runes,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Archmage of Runes,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Archmage of Runes,natural,Sea Gate Restoration,2,1,50.0
+B3,Archmage of Runes,natural,Unexpected Windfall,1,0,0.0
+B3,Archmage of Runes,natural,Valakut Awakening,4,3,75.0
+B3,Archmage of Runes,natural,loot,5,1,20.0
+B3,Archmage of Runes,natural,opening,27,13,48.148148148148145
+B3,Archmage of Runes,natural,turn,28,10,35.714285714285715
+B3,Archmage of Runes,selection,Flow State,1,0,0.0
+B3,Arid Mesa,natural,Archmage Emeritus,2,1,50.0
+B3,Arid Mesa,natural,Archmage of Runes,4,2,50.0
+B3,Arid Mesa,natural,Azami,4,2,50.0
+B3,Arid Mesa,natural,Big Score,3,3,100.0
+B3,Arid Mesa,natural,Distant Melody,3,3,100.0
+B3,Arid Mesa,natural,Flame of Anor,1,0,0.0
+B3,Arid Mesa,natural,Harmonized Crescendo,6,2,33.333333333333336
+B3,Arid Mesa,natural,Jori En,1,1,100.0
+B3,Arid Mesa,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Arid Mesa,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Arid Mesa,natural,Sea Gate Restoration,5,3,60.0
+B3,Arid Mesa,natural,Unexpected Windfall,4,1,25.0
+B3,Arid Mesa,natural,loot,3,0,0.0
+B3,Arid Mesa,natural,opening,16,9,56.25
+B3,Arid Mesa,natural,turn,29,15,51.724137931034484
+B3,Arid Mesa,selection,Expressive Iteration,3,3,100.0
+B3,Arid Mesa,selection,Stock Up,2,2,100.0
+B3,"Azami, Lady of Scrolls",bounce,bounce,2,2,100.0
+B3,"Azami, Lady of Scrolls",natural,Archmage Emeritus,5,3,60.0
+B3,"Azami, Lady of Scrolls",natural,Archmage of Runes,6,4,66.66666666666667
+B3,"Azami, Lady of Scrolls",natural,Distant Melody,5,3,60.0
+B3,"Azami, Lady of Scrolls",natural,Flame of Anor,1,0,0.0
+B3,"Azami, Lady of Scrolls",natural,Harmonized Crescendo,7,4,57.142857142857146
+B3,"Azami, Lady of Scrolls",natural,Jori En,4,4,100.0
+B3,"Azami, Lady of Scrolls",natural,"Kwain, Itinerant Meddler",2,0,0.0
+B3,"Azami, Lady of Scrolls",natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,"Azami, Lady of Scrolls",natural,Sea Gate Restoration,5,3,60.0
+B3,"Azami, Lady of Scrolls",natural,Unexpected Windfall,1,1,100.0
+B3,"Azami, Lady of Scrolls",natural,Valakut Awakening,3,1,33.333333333333336
+B3,"Azami, Lady of Scrolls",natural,loot,2,2,100.0
+B3,"Azami, Lady of Scrolls",natural,opening,20,8,40.0
+B3,"Azami, Lady of Scrolls",natural,turn,29,16,55.172413793103445
+B3,"Azami, Lady of Scrolls",selection,Expressive Iteration,3,1,33.333333333333336
+B3,"Azami, Lady of Scrolls",selection,Flow State,1,1,100.0
+B3,"Azami, Lady of Scrolls",selection,Stock Up,2,0,0.0
+B3,"Balmor, Battlemage Captain",bounce,bounce,1,1,100.0
+B3,"Balmor, Battlemage Captain",natural,Archmage Emeritus,7,5,71.42857142857143
+B3,"Balmor, Battlemage Captain",natural,Archmage of Runes,5,3,60.0
+B3,"Balmor, Battlemage Captain",natural,Azami,7,5,71.42857142857143
+B3,"Balmor, Battlemage Captain",natural,Big Score,1,1,100.0
+B3,"Balmor, Battlemage Captain",natural,Distant Melody,3,1,33.333333333333336
+B3,"Balmor, Battlemage Captain",natural,Flame of Anor,2,1,50.0
+B3,"Balmor, Battlemage Captain",natural,Harmonized Crescendo,8,7,87.5
+B3,"Balmor, Battlemage Captain",natural,Jori En,2,2,100.0
+B3,"Balmor, Battlemage Captain",natural,"Kwain, Itinerant Meddler",2,2,100.0
+B3,"Balmor, Battlemage Captain",natural,Minas Tirith,1,1,100.0
+B3,"Balmor, Battlemage Captain",natural,"Niv-Mizzet, Parun",3,3,100.0
+B3,"Balmor, Battlemage Captain",natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,"Balmor, Battlemage Captain",natural,Sea Gate Restoration,3,1,33.333333333333336
+B3,"Balmor, Battlemage Captain",natural,Unexpected Windfall,3,3,100.0
+B3,"Balmor, Battlemage Captain",natural,Valakut Awakening,4,1,25.0
+B3,"Balmor, Battlemage Captain",natural,loot,4,3,75.0
+B3,"Balmor, Battlemage Captain",natural,opening,16,5,31.25
+B3,"Balmor, Battlemage Captain",natural,turn,28,16,57.142857142857146
+B3,"Balmor, Battlemage Captain",selection,Expressive Iteration,1,0,0.0
+B3,"Balmor, Battlemage Captain",selection,Flow State,4,2,50.0
+B3,"Balmor, Battlemage Captain",selection,Stock Up,6,2,33.333333333333336
+B3,Big Score,natural,Archmage Emeritus,5,2,40.0
+B3,Big Score,natural,Archmage of Runes,3,1,33.333333333333336
+B3,Big Score,natural,Azami,4,1,25.0
+B3,Big Score,natural,Distant Melody,5,4,80.0
+B3,Big Score,natural,Flame of Anor,4,2,50.0
+B3,Big Score,natural,Harmonized Crescendo,11,7,63.63636363636363
+B3,Big Score,natural,Jori En,2,2,100.0
+B3,Big Score,natural,"Kwain, Itinerant Meddler",2,1,50.0
+B3,Big Score,natural,"Niv-Mizzet, Parun",3,2,66.66666666666667
+B3,Big Score,natural,Sea Gate Restoration,3,3,100.0
+B3,Big Score,natural,Unexpected Windfall,3,2,66.66666666666667
+B3,Big Score,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Big Score,natural,loot,2,2,100.0
+B3,Big Score,natural,opening,26,16,61.53846153846154
+B3,Big Score,natural,turn,28,10,35.714285714285715
+B3,Big Score,selection,Flow State,1,1,100.0
+B3,Big Score,selection,Gleam of Death,3,3,100.0
+B3,Big Score,selection,Stock Up,2,1,50.0
+B3,Cavern of Souls,natural,Archmage Emeritus,1,1,100.0
+B3,Cavern of Souls,natural,Archmage of Runes,3,3,100.0
+B3,Cavern of Souls,natural,Azami,2,2,100.0
+B3,Cavern of Souls,natural,Big Score,1,0,0.0
+B3,Cavern of Souls,natural,Distant Melody,6,5,83.33333333333333
+B3,Cavern of Souls,natural,Flame of Anor,3,2,66.66666666666667
+B3,Cavern of Souls,natural,Harmonized Crescendo,10,6,60.0
+B3,Cavern of Souls,natural,Jori En,2,2,100.0
+B3,Cavern of Souls,natural,"Kwain, Itinerant Meddler",2,0,0.0
+B3,Cavern of Souls,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Cavern of Souls,natural,Sea Gate Restoration,5,3,60.0
+B3,Cavern of Souls,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Cavern of Souls,natural,loot,4,3,75.0
+B3,Cavern of Souls,natural,opening,19,5,26.31578947368421
+B3,Cavern of Souls,natural,turn,32,14,43.75
+B3,Cavern of Souls,selection,Expressive Iteration,1,1,100.0
+B3,Cavern of Souls,selection,Flow State,3,2,66.66666666666667
+B3,Cavern of Souls,selection,Stock Up,6,3,50.0
+B3,City of Brass,natural,Arcane Denial,1,1,100.0
+B3,City of Brass,natural,Archmage Emeritus,5,3,60.0
+B3,City of Brass,natural,Archmage of Runes,4,2,50.0
+B3,City of Brass,natural,Azami,1,1,100.0
+B3,City of Brass,natural,Big Score,3,1,33.333333333333336
+B3,City of Brass,natural,Distant Melody,5,2,40.0
+B3,City of Brass,natural,Flame of Anor,1,0,0.0
+B3,City of Brass,natural,Harmonized Crescendo,5,3,60.0
+B3,City of Brass,natural,Jori En,6,5,83.33333333333333
+B3,City of Brass,natural,"Kwain, Itinerant Meddler",3,2,66.66666666666667
+B3,City of Brass,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,City of Brass,natural,Sea Gate Restoration,5,2,40.0
+B3,City of Brass,natural,Unexpected Windfall,4,3,75.0
+B3,City of Brass,natural,Valakut Awakening,1,1,100.0
+B3,City of Brass,natural,loot,5,3,60.0
+B3,City of Brass,natural,opening,22,12,54.54545454545455
+B3,City of Brass,natural,turn,22,7,31.818181818181817
+B3,City of Brass,selection,Expressive Iteration,1,1,100.0
+B3,City of Brass,selection,Flow State,1,1,100.0
+B3,City of Brass,selection,Stock Up,3,1,33.333333333333336
+B3,Command Tower,natural,Archmage Emeritus,3,2,66.66666666666667
+B3,Command Tower,natural,Archmage of Runes,5,2,40.0
+B3,Command Tower,natural,Azami,2,1,50.0
+B3,Command Tower,natural,Big Score,1,0,0.0
+B3,Command Tower,natural,Distant Melody,1,1,100.0
+B3,Command Tower,natural,Flame of Anor,6,3,50.0
+B3,Command Tower,natural,Harmonized Crescendo,7,4,57.142857142857146
+B3,Command Tower,natural,Jori En,2,2,100.0
+B3,Command Tower,natural,Minas Tirith,1,1,100.0
+B3,Command Tower,natural,"Niv-Mizzet, Parun",1,0,0.0
+B3,Command Tower,natural,Sea Gate Restoration,7,3,42.857142857142854
+B3,Command Tower,natural,Unexpected Windfall,2,1,50.0
+B3,Command Tower,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Command Tower,natural,loot,3,1,33.333333333333336
+B3,Command Tower,natural,opening,21,9,42.857142857142854
+B3,Command Tower,natural,turn,33,15,45.45454545454545
+B3,Command Tower,selection,Expressive Iteration,1,0,0.0
+B3,Command Tower,selection,Flow State,3,2,66.66666666666667
+B3,Command Tower,selection,Stock Up,1,1,100.0
+B3,Deflecting Swat,natural,Archmage Emeritus,5,2,40.0
+B3,Deflecting Swat,natural,Archmage of Runes,4,2,50.0
+B3,Deflecting Swat,natural,Azami,1,1,100.0
+B3,Deflecting Swat,natural,Big Score,1,0,0.0
+B3,Deflecting Swat,natural,Distant Melody,8,6,75.0
+B3,Deflecting Swat,natural,Flame of Anor,1,1,100.0
+B3,Deflecting Swat,natural,Harmonized Crescendo,7,5,71.42857142857143
+B3,Deflecting Swat,natural,Jori En,2,1,50.0
+B3,Deflecting Swat,natural,"Kwain, Itinerant Meddler",2,1,50.0
+B3,Deflecting Swat,natural,"Niv-Mizzet, Parun",5,5,100.0
+B3,Deflecting Swat,natural,Sea Gate Restoration,5,3,60.0
+B3,Deflecting Swat,natural,Unexpected Windfall,1,1,100.0
+B3,Deflecting Swat,natural,Valakut Awakening,4,2,50.0
+B3,Deflecting Swat,natural,loot,3,1,33.333333333333336
+B3,Deflecting Swat,natural,opening,12,4,33.333333333333336
+B3,Deflecting Swat,natural,turn,23,8,34.78260869565217
+B3,Deflecting Swat,selection,Flow State,1,1,100.0
+B3,Deflecting Swat,selection,Gleam of Death,2,2,100.0
+B3,Deserted Beach,natural,Archmage Emeritus,4,3,75.0
+B3,Deserted Beach,natural,Archmage of Runes,8,5,62.5
+B3,Deserted Beach,natural,Azami,5,2,40.0
+B3,Deserted Beach,natural,Distant Melody,5,4,80.0
+B3,Deserted Beach,natural,Flame of Anor,1,0,0.0
+B3,Deserted Beach,natural,Harmonized Crescendo,8,7,87.5
+B3,Deserted Beach,natural,Jori En,3,3,100.0
+B3,Deserted Beach,natural,"Kwain, Itinerant Meddler",1,0,0.0
+B3,Deserted Beach,natural,"Niv-Mizzet, Parun",3,3,100.0
+B3,Deserted Beach,natural,Sea Gate Restoration,5,1,20.0
+B3,Deserted Beach,natural,Unexpected Windfall,1,1,100.0
+B3,Deserted Beach,natural,Valakut Awakening,1,0,0.0
+B3,Deserted Beach,natural,loot,4,3,75.0
+B3,Deserted Beach,natural,opening,30,17,56.666666666666664
+B3,Deserted Beach,natural,turn,36,15,41.666666666666664
+B3,Deserted Beach,selection,Flow State,3,1,33.333333333333336
+B3,Deserted Beach,selection,Stock Up,2,1,50.0
+B3,Distant Melody,natural,Arcane Denial,1,0,0.0
+B3,Distant Melody,natural,Archmage Emeritus,2,1,50.0
+B3,Distant Melody,natural,Archmage of Runes,3,2,66.66666666666667
+B3,Distant Melody,natural,Azami,6,3,50.0
+B3,Distant Melody,natural,Big Score,2,2,100.0
+B3,Distant Melody,natural,Flame of Anor,4,4,100.0
+B3,Distant Melody,natural,Harmonized Crescendo,10,5,50.0
+B3,Distant Melody,natural,"Kwain, Itinerant Meddler",2,1,50.0
+B3,Distant Melody,natural,Sea Gate Restoration,2,2,100.0
+B3,Distant Melody,natural,Unexpected Windfall,2,1,50.0
+B3,Distant Melody,natural,Valakut Awakening,10,6,60.0
+B3,Distant Melody,natural,loot,4,3,75.0
+B3,Distant Melody,natural,opening,22,7,31.818181818181817
+B3,Distant Melody,natural,turn,20,10,50.0
+B3,Distant Melody,selection,Flow State,3,3,100.0
+B3,Distant Melody,selection,Gleam of Death,3,1,33.333333333333336
+B3,"Eiganjo, Seat of the Empire",natural,Archmage Emeritus,3,2,66.66666666666667
+B3,"Eiganjo, Seat of the Empire",natural,Archmage of Runes,8,6,75.0
+B3,"Eiganjo, Seat of the Empire",natural,Azami,2,1,50.0
+B3,"Eiganjo, Seat of the Empire",natural,Big Score,3,2,66.66666666666667
+B3,"Eiganjo, Seat of the Empire",natural,Distant Melody,4,3,75.0
+B3,"Eiganjo, Seat of the Empire",natural,Flame of Anor,1,1,100.0
+B3,"Eiganjo, Seat of the Empire",natural,Harmonized Crescendo,8,5,62.5
+B3,"Eiganjo, Seat of the Empire",natural,Jori En,2,1,50.0
+B3,"Eiganjo, Seat of the Empire",natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,"Eiganjo, Seat of the Empire",natural,Minas Tirith,1,1,100.0
+B3,"Eiganjo, Seat of the Empire",natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,"Eiganjo, Seat of the Empire",natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,"Eiganjo, Seat of the Empire",natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,"Eiganjo, Seat of the Empire",natural,Unexpected Windfall,2,1,50.0
+B3,"Eiganjo, Seat of the Empire",natural,Valakut Awakening,3,1,33.333333333333336
+B3,"Eiganjo, Seat of the Empire",natural,loot,4,3,75.0
+B3,"Eiganjo, Seat of the Empire",natural,opening,25,13,52.0
+B3,"Eiganjo, Seat of the Empire",natural,turn,25,15,60.0
+B3,"Eiganjo, Seat of the Empire",selection,Expressive Iteration,2,0,0.0
+B3,"Eiganjo, Seat of the Empire",selection,Flow State,1,0,0.0
+B3,"Eiganjo, Seat of the Empire",selection,Stock Up,2,2,100.0
+B3,Exotic Orchard,natural,Archmage Emeritus,7,4,57.142857142857146
+B3,Exotic Orchard,natural,Archmage of Runes,4,2,50.0
+B3,Exotic Orchard,natural,Azami,3,3,100.0
+B3,Exotic Orchard,natural,Big Score,3,2,66.66666666666667
+B3,Exotic Orchard,natural,Distant Melody,5,4,80.0
+B3,Exotic Orchard,natural,Flame of Anor,2,1,50.0
+B3,Exotic Orchard,natural,Harmonized Crescendo,4,2,50.0
+B3,Exotic Orchard,natural,Jori En,1,1,100.0
+B3,Exotic Orchard,natural,Minas Tirith,1,1,100.0
+B3,Exotic Orchard,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Exotic Orchard,natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,Exotic Orchard,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Exotic Orchard,natural,loot,4,2,50.0
+B3,Exotic Orchard,natural,opening,27,11,40.74074074074074
+B3,Exotic Orchard,natural,turn,33,16,48.484848484848484
+B3,Exotic Orchard,selection,Flow State,5,2,40.0
+B3,Exotic Orchard,selection,Stock Up,4,3,75.0
+B3,Expressive Iteration,natural,Archmage Emeritus,7,4,57.142857142857146
+B3,Expressive Iteration,natural,Archmage of Runes,4,3,75.0
+B3,Expressive Iteration,natural,Azami,2,1,50.0
+B3,Expressive Iteration,natural,Big Score,2,1,50.0
+B3,Expressive Iteration,natural,Distant Melody,4,4,100.0
+B3,Expressive Iteration,natural,Flame of Anor,6,3,50.0
+B3,Expressive Iteration,natural,Harmonized Crescendo,7,4,57.142857142857146
+B3,Expressive Iteration,natural,Jori En,1,1,100.0
+B3,Expressive Iteration,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Expressive Iteration,natural,"Ral, Leyline Prodigy",1,0,0.0
+B3,Expressive Iteration,natural,Unexpected Windfall,1,1,100.0
+B3,Expressive Iteration,natural,Valakut Awakening,4,3,75.0
+B3,Expressive Iteration,natural,loot,1,1,100.0
+B3,Expressive Iteration,natural,opening,22,7,31.818181818181817
+B3,Expressive Iteration,natural,turn,42,23,54.76190476190476
+B3,Expressive Iteration,selection,Flow State,1,0,0.0
+B3,Expressive Iteration,selection,Gleam of Death,3,2,66.66666666666667
+B3,Expressive Iteration,selection,Stock Up,1,1,100.0
+B3,Expressive Iteration,tutor,tutor,1,0,0.0
+B3,Fellwar Stone,natural,Archmage Emeritus,5,3,60.0
+B3,Fellwar Stone,natural,Archmage of Runes,4,3,75.0
+B3,Fellwar Stone,natural,Azami,3,3,100.0
+B3,Fellwar Stone,natural,Big Score,4,2,50.0
+B3,Fellwar Stone,natural,Distant Melody,5,5,100.0
+B3,Fellwar Stone,natural,Flame of Anor,1,1,100.0
+B3,Fellwar Stone,natural,Harmonized Crescendo,10,4,40.0
+B3,Fellwar Stone,natural,"Kwain, Itinerant Meddler",3,1,33.333333333333336
+B3,Fellwar Stone,natural,Sea Gate Restoration,5,1,20.0
+B3,Fellwar Stone,natural,Unexpected Windfall,1,1,100.0
+B3,Fellwar Stone,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Fellwar Stone,natural,loot,4,3,75.0
+B3,Fellwar Stone,natural,opening,18,8,44.44444444444444
+B3,Fellwar Stone,natural,turn,39,18,46.15384615384615
+B3,Fellwar Stone,selection,Stock Up,1,1,100.0
+B3,Flame of Anor,natural,Arcane Denial,1,1,100.0
+B3,Flame of Anor,natural,Archmage Emeritus,3,2,66.66666666666667
+B3,Flame of Anor,natural,Archmage of Runes,3,1,33.333333333333336
+B3,Flame of Anor,natural,Azami,2,1,50.0
+B3,Flame of Anor,natural,Big Score,2,0,0.0
+B3,Flame of Anor,natural,Distant Melody,3,1,33.333333333333336
+B3,Flame of Anor,natural,Harmonized Crescendo,7,5,71.42857142857143
+B3,Flame of Anor,natural,Jori En,2,0,0.0
+B3,Flame of Anor,natural,"Kwain, Itinerant Meddler",1,0,0.0
+B3,Flame of Anor,natural,"Niv-Mizzet, Parun",3,3,100.0
+B3,Flame of Anor,natural,Sea Gate Restoration,4,3,75.0
+B3,Flame of Anor,natural,Unexpected Windfall,1,1,100.0
+B3,Flame of Anor,natural,Valakut Awakening,5,3,60.0
+B3,Flame of Anor,natural,loot,4,2,50.0
+B3,Flame of Anor,natural,opening,23,12,52.17391304347826
+B3,Flame of Anor,natural,turn,30,15,50.0
+B3,Flame of Anor,selection,Expressive Iteration,3,3,100.0
+B3,Flame of Anor,selection,Flow State,1,1,100.0
+B3,Flame of Anor,selection,Gleam of Death,1,1,100.0
+B3,Flame of Anor,selection,Stock Up,8,5,62.5
+B3,Flashback,natural,Archmage Emeritus,4,2,50.0
+B3,Flashback,natural,Archmage of Runes,4,2,50.0
+B3,Flashback,natural,Azami,3,1,33.333333333333336
+B3,Flashback,natural,Big Score,3,1,33.333333333333336
+B3,Flashback,natural,Distant Melody,3,1,33.333333333333336
+B3,Flashback,natural,Flame of Anor,2,2,100.0
+B3,Flashback,natural,Harmonized Crescendo,6,3,50.0
+B3,Flashback,natural,Jori En,1,0,0.0
+B3,Flashback,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Flashback,natural,"Ral, Leyline Prodigy",1,0,0.0
+B3,Flashback,natural,Sea Gate Restoration,4,2,50.0
+B3,Flashback,natural,Unexpected Windfall,2,2,100.0
+B3,Flashback,natural,Valakut Awakening,2,1,50.0
+B3,Flashback,natural,loot,5,5,100.0
+B3,Flashback,natural,opening,14,6,42.857142857142854
+B3,Flashback,natural,turn,27,13,48.148148148148145
+B3,Flashback,selection,Expressive Iteration,2,0,0.0
+B3,Flashback,selection,Flow State,1,1,100.0
+B3,Flashback,selection,Gleam of Death,1,1,100.0
+B3,Flashback,selection,Stock Up,1,0,0.0
+B3,Flashback,tutor,tutor,15,8,53.333333333333336
+B3,Flooded Strand,natural,Archmage Emeritus,2,1,50.0
+B3,Flooded Strand,natural,Archmage of Runes,4,1,25.0
+B3,Flooded Strand,natural,Azami,1,1,100.0
+B3,Flooded Strand,natural,Big Score,4,1,25.0
+B3,Flooded Strand,natural,Distant Melody,3,3,100.0
+B3,Flooded Strand,natural,Flame of Anor,3,3,100.0
+B3,Flooded Strand,natural,Harmonized Crescendo,7,3,42.857142857142854
+B3,Flooded Strand,natural,Jori En,1,1,100.0
+B3,Flooded Strand,natural,"Kwain, Itinerant Meddler",2,1,50.0
+B3,Flooded Strand,natural,Minas Tirith,2,1,50.0
+B3,Flooded Strand,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Flooded Strand,natural,Sea Gate Restoration,2,1,50.0
+B3,Flooded Strand,natural,Unexpected Windfall,1,1,100.0
+B3,Flooded Strand,natural,Valakut Awakening,6,3,50.0
+B3,Flooded Strand,natural,loot,3,2,66.66666666666667
+B3,Flooded Strand,natural,opening,15,8,53.333333333333336
+B3,Flooded Strand,natural,turn,31,21,67.74193548387096
+B3,Flooded Strand,selection,Expressive Iteration,1,0,0.0
+B3,Flooded Strand,selection,Flow State,2,1,50.0
+B3,Flooded Strand,selection,Stock Up,5,4,80.0
+B3,Flow State,natural,Arcane Denial,1,0,0.0
+B3,Flow State,natural,Archmage Emeritus,7,5,71.42857142857143
+B3,Flow State,natural,Archmage of Runes,3,2,66.66666666666667
+B3,Flow State,natural,Azami,1,0,0.0
+B3,Flow State,natural,Big Score,1,1,100.0
+B3,Flow State,natural,Distant Melody,6,5,83.33333333333333
+B3,Flow State,natural,Flame of Anor,1,1,100.0
+B3,Flow State,natural,Harmonized Crescendo,11,7,63.63636363636363
+B3,Flow State,natural,Jori En,2,2,100.0
+B3,Flow State,natural,"Kwain, Itinerant Meddler",3,1,33.333333333333336
+B3,Flow State,natural,"Niv-Mizzet, Parun",3,3,100.0
+B3,Flow State,natural,Sea Gate Restoration,4,2,50.0
+B3,Flow State,natural,Unexpected Windfall,1,0,0.0
+B3,Flow State,natural,Valakut Awakening,2,1,50.0
+B3,Flow State,natural,loot,3,2,66.66666666666667
+B3,Flow State,natural,opening,23,13,56.52173913043478
+B3,Flow State,natural,turn,24,16,66.66666666666667
+B3,Flow State,selection,Expressive Iteration,2,1,50.0
+B3,Flow State,tutor,tutor,1,1,100.0
+B3,"Gale, Waterdeep Prodigy",bounce,bounce,1,1,100.0
+B3,"Gale, Waterdeep Prodigy",natural,Arcane Denial,1,1,100.0
+B3,"Gale, Waterdeep Prodigy",natural,Archmage Emeritus,2,2,100.0
+B3,"Gale, Waterdeep Prodigy",natural,Archmage of Runes,8,3,37.5
+B3,"Gale, Waterdeep Prodigy",natural,Azami,2,1,50.0
+B3,"Gale, Waterdeep Prodigy",natural,Distant Melody,4,2,50.0
+B3,"Gale, Waterdeep Prodigy",natural,Flame of Anor,4,4,100.0
+B3,"Gale, Waterdeep Prodigy",natural,Harmonized Crescendo,4,3,75.0
+B3,"Gale, Waterdeep Prodigy",natural,Jori En,2,2,100.0
+B3,"Gale, Waterdeep Prodigy",natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,"Gale, Waterdeep Prodigy",natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,"Gale, Waterdeep Prodigy",natural,Sea Gate Restoration,6,2,33.333333333333336
+B3,"Gale, Waterdeep Prodigy",natural,Unexpected Windfall,3,2,66.66666666666667
+B3,"Gale, Waterdeep Prodigy",natural,loot,5,3,60.0
+B3,"Gale, Waterdeep Prodigy",natural,opening,20,8,40.0
+B3,"Gale, Waterdeep Prodigy",natural,turn,32,15,46.875
+B3,"Gale, Waterdeep Prodigy",selection,Expressive Iteration,2,1,50.0
+B3,"Gale, Waterdeep Prodigy",selection,Flow State,1,1,100.0
+B3,"Gale, Waterdeep Prodigy",selection,Stock Up,2,1,50.0
+B3,"Gandalf, Goblins' Bane",natural,Archmage Emeritus,6,3,50.0
+B3,"Gandalf, Goblins' Bane",natural,Archmage of Runes,6,5,83.33333333333333
+B3,"Gandalf, Goblins' Bane",natural,Azami,5,2,40.0
+B3,"Gandalf, Goblins' Bane",natural,Distant Melody,6,3,50.0
+B3,"Gandalf, Goblins' Bane",natural,Flame of Anor,4,3,75.0
+B3,"Gandalf, Goblins' Bane",natural,Harmonized Crescendo,15,12,80.0
+B3,"Gandalf, Goblins' Bane",natural,Jori En,2,2,100.0
+B3,"Gandalf, Goblins' Bane",natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,"Gandalf, Goblins' Bane",natural,Sea Gate Restoration,4,3,75.0
+B3,"Gandalf, Goblins' Bane",natural,Unexpected Windfall,1,1,100.0
+B3,"Gandalf, Goblins' Bane",natural,Valakut Awakening,1,0,0.0
+B3,"Gandalf, Goblins' Bane",natural,loot,2,1,50.0
+B3,"Gandalf, Goblins' Bane",natural,opening,15,8,53.333333333333336
+B3,"Gandalf, Goblins' Bane",natural,turn,33,20,60.60606060606061
+B3,"Gandalf, Goblins' Bane",selection,Flow State,1,1,100.0
+B3,"Gandalf, Goblins' Bane",selection,Stock Up,4,3,75.0
+B3,"Glamdring, Foe-hammer",natural,Archmage Emeritus,2,1,50.0
+B3,"Glamdring, Foe-hammer",natural,Archmage of Runes,4,0,0.0
+B3,"Glamdring, Foe-hammer",natural,Azami,3,3,100.0
+B3,"Glamdring, Foe-hammer",natural,Big Score,3,3,100.0
+B3,"Glamdring, Foe-hammer",natural,Distant Melody,5,4,80.0
+B3,"Glamdring, Foe-hammer",natural,Flame of Anor,1,1,100.0
+B3,"Glamdring, Foe-hammer",natural,Harmonized Crescendo,5,3,60.0
+B3,"Glamdring, Foe-hammer",natural,Jori En,2,1,50.0
+B3,"Glamdring, Foe-hammer",natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,"Glamdring, Foe-hammer",natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,"Glamdring, Foe-hammer",natural,"Ral, Leyline Prodigy",2,1,50.0
+B3,"Glamdring, Foe-hammer",natural,Sea Gate Restoration,7,3,42.857142857142854
+B3,"Glamdring, Foe-hammer",natural,Unexpected Windfall,2,0,0.0
+B3,"Glamdring, Foe-hammer",natural,Valakut Awakening,3,3,100.0
+B3,"Glamdring, Foe-hammer",natural,loot,2,2,100.0
+B3,"Glamdring, Foe-hammer",natural,opening,23,12,52.17391304347826
+B3,"Glamdring, Foe-hammer",natural,turn,23,6,26.08695652173913
+B3,"Glamdring, Foe-hammer",selection,Expressive Iteration,1,1,100.0
+B3,"Glamdring, Foe-hammer",selection,Flow State,2,2,100.0
+B3,"Glamdring, Foe-hammer",selection,Stock Up,3,3,100.0
+B3,"Gogo, Master of Mimicry",bounce,bounce,1,0,0.0
+B3,"Gogo, Master of Mimicry",natural,Arcane Denial,1,0,0.0
+B3,"Gogo, Master of Mimicry",natural,Archmage Emeritus,9,5,55.55555555555556
+B3,"Gogo, Master of Mimicry",natural,Archmage of Runes,3,3,100.0
+B3,"Gogo, Master of Mimicry",natural,Azami,3,2,66.66666666666667
+B3,"Gogo, Master of Mimicry",natural,Distant Melody,2,1,50.0
+B3,"Gogo, Master of Mimicry",natural,Harmonized Crescendo,4,3,75.0
+B3,"Gogo, Master of Mimicry",natural,Jori En,2,2,100.0
+B3,"Gogo, Master of Mimicry",natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,"Gogo, Master of Mimicry",natural,Minas Tirith,1,1,100.0
+B3,"Gogo, Master of Mimicry",natural,"Niv-Mizzet, Parun",1,0,0.0
+B3,"Gogo, Master of Mimicry",natural,Sea Gate Restoration,6,4,66.66666666666667
+B3,"Gogo, Master of Mimicry",natural,Valakut Awakening,2,2,100.0
+B3,"Gogo, Master of Mimicry",natural,loot,3,1,33.333333333333336
+B3,"Gogo, Master of Mimicry",natural,opening,19,4,21.05263157894737
+B3,"Gogo, Master of Mimicry",natural,turn,31,17,54.83870967741935
+B3,"Gogo, Master of Mimicry",selection,Stock Up,2,1,50.0
+B3,Hall of Echoes,natural,Archmage Emeritus,5,3,60.0
+B3,Hall of Echoes,natural,Azami,2,2,100.0
+B3,Hall of Echoes,natural,Big Score,3,3,100.0
+B3,Hall of Echoes,natural,Distant Melody,10,6,60.0
+B3,Hall of Echoes,natural,Flame of Anor,3,1,33.333333333333336
+B3,Hall of Echoes,natural,Harmonized Crescendo,8,4,50.0
+B3,Hall of Echoes,natural,Jori En,1,1,100.0
+B3,Hall of Echoes,natural,"Kwain, Itinerant Meddler",3,2,66.66666666666667
+B3,Hall of Echoes,natural,"Niv-Mizzet, Parun",5,5,100.0
+B3,Hall of Echoes,natural,Sea Gate Restoration,7,3,42.857142857142854
+B3,Hall of Echoes,natural,Valakut Awakening,1,1,100.0
+B3,Hall of Echoes,natural,loot,3,1,33.333333333333336
+B3,Hall of Echoes,natural,opening,22,12,54.54545454545455
+B3,Hall of Echoes,natural,turn,31,14,45.16129032258065
+B3,Hall of Echoes,selection,Expressive Iteration,3,1,33.333333333333336
+B3,Hall of Echoes,selection,Flow State,3,1,33.333333333333336
+B3,Hall of Echoes,selection,Stock Up,3,1,33.333333333333336
+B3,Hallowed Fountain,fetch,fetch,54,25,46.2962962962963
+B3,Hallowed Fountain,natural,Archmage Emeritus,4,3,75.0
+B3,Hallowed Fountain,natural,Archmage of Runes,3,3,100.0
+B3,Hallowed Fountain,natural,Azami,1,1,100.0
+B3,Hallowed Fountain,natural,Distant Melody,3,3,100.0
+B3,Hallowed Fountain,natural,Flame of Anor,1,1,100.0
+B3,Hallowed Fountain,natural,Harmonized Crescendo,8,6,75.0
+B3,Hallowed Fountain,natural,Jori En,1,1,100.0
+B3,Hallowed Fountain,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Hallowed Fountain,natural,Sea Gate Restoration,1,0,0.0
+B3,Hallowed Fountain,natural,Unexpected Windfall,1,0,0.0
+B3,Hallowed Fountain,natural,Valakut Awakening,2,1,50.0
+B3,Hallowed Fountain,natural,loot,2,0,0.0
+B3,Hallowed Fountain,natural,opening,17,3,17.647058823529413
+B3,Hallowed Fountain,natural,turn,38,16,42.10526315789474
+B3,Hallowed Fountain,selection,Expressive Iteration,2,1,50.0
+B3,Hallowed Fountain,selection,Stock Up,1,0,0.0
+B3,Harmonic Prodigy,bounce,bounce,3,0,0.0
+B3,Harmonic Prodigy,natural,Archmage Emeritus,2,1,50.0
+B3,Harmonic Prodigy,natural,Archmage of Runes,4,3,75.0
+B3,Harmonic Prodigy,natural,Azami,1,1,100.0
+B3,Harmonic Prodigy,natural,Distant Melody,3,1,33.333333333333336
+B3,Harmonic Prodigy,natural,Flame of Anor,3,1,33.333333333333336
+B3,Harmonic Prodigy,natural,Harmonized Crescendo,6,4,66.66666666666667
+B3,Harmonic Prodigy,natural,Jori En,6,4,66.66666666666667
+B3,Harmonic Prodigy,natural,"Kwain, Itinerant Meddler",3,1,33.333333333333336
+B3,Harmonic Prodigy,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Harmonic Prodigy,natural,Sea Gate Restoration,2,2,100.0
+B3,Harmonic Prodigy,natural,Unexpected Windfall,2,0,0.0
+B3,Harmonic Prodigy,natural,loot,2,2,100.0
+B3,Harmonic Prodigy,natural,opening,24,12,50.0
+B3,Harmonic Prodigy,natural,turn,20,9,45.0
+B3,Harmonic Prodigy,selection,Expressive Iteration,3,0,0.0
+B3,Harmonic Prodigy,selection,Flow State,2,0,0.0
+B3,Harmonic Prodigy,selection,Stock Up,1,0,0.0
+B3,Harmonized Crescendo,natural,Archmage Emeritus,5,4,80.0
+B3,Harmonized Crescendo,natural,Archmage of Runes,8,6,75.0
+B3,Harmonized Crescendo,natural,Azami,5,4,80.0
+B3,Harmonized Crescendo,natural,Big Score,2,2,100.0
+B3,Harmonized Crescendo,natural,Distant Melody,4,2,50.0
+B3,Harmonized Crescendo,natural,Flame of Anor,3,1,33.333333333333336
+B3,Harmonized Crescendo,natural,Jori En,3,2,66.66666666666667
+B3,Harmonized Crescendo,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Harmonized Crescendo,natural,Sea Gate Restoration,5,1,20.0
+B3,Harmonized Crescendo,natural,Unexpected Windfall,4,4,100.0
+B3,Harmonized Crescendo,natural,Valakut Awakening,3,3,100.0
+B3,Harmonized Crescendo,natural,loot,3,2,66.66666666666667
+B3,Harmonized Crescendo,natural,opening,18,6,33.333333333333336
+B3,Harmonized Crescendo,natural,turn,28,15,53.57142857142857
+B3,Harmonized Crescendo,selection,Gleam of Death,3,3,100.0
+B3,Harmonized Crescendo,selection,Stock Up,3,1,33.333333333333336
+B3,"Hermes, Overseer of Elpis",bounce,bounce,4,1,25.0
+B3,"Hermes, Overseer of Elpis",natural,Archmage Emeritus,6,5,83.33333333333333
+B3,"Hermes, Overseer of Elpis",natural,Archmage of Runes,7,4,57.142857142857146
+B3,"Hermes, Overseer of Elpis",natural,Azami,1,0,0.0
+B3,"Hermes, Overseer of Elpis",natural,Distant Melody,7,4,57.142857142857146
+B3,"Hermes, Overseer of Elpis",natural,Harmonized Crescendo,8,3,37.5
+B3,"Hermes, Overseer of Elpis",natural,Jori En,3,3,100.0
+B3,"Hermes, Overseer of Elpis",natural,"Kwain, Itinerant Meddler",2,1,50.0
+B3,"Hermes, Overseer of Elpis",natural,"Niv-Mizzet, Parun",3,3,100.0
+B3,"Hermes, Overseer of Elpis",natural,Sea Gate Restoration,1,1,100.0
+B3,"Hermes, Overseer of Elpis",natural,Unexpected Windfall,3,0,0.0
+B3,"Hermes, Overseer of Elpis",natural,Valakut Awakening,5,4,80.0
+B3,"Hermes, Overseer of Elpis",natural,loot,2,0,0.0
+B3,"Hermes, Overseer of Elpis",natural,opening,23,12,52.17391304347826
+B3,"Hermes, Overseer of Elpis",natural,turn,29,17,58.62068965517241
+B3,"Hermes, Overseer of Elpis",selection,Flow State,1,0,0.0
+B3,"Hermes, Overseer of Elpis",selection,Stock Up,3,1,33.333333333333336
+B3,Improvisation Capstone,natural,Arcane Denial,1,1,100.0
+B3,Improvisation Capstone,natural,Archmage Emeritus,4,2,50.0
+B3,Improvisation Capstone,natural,Archmage of Runes,6,4,66.66666666666667
+B3,Improvisation Capstone,natural,Azami,1,1,100.0
+B3,Improvisation Capstone,natural,Big Score,1,0,0.0
+B3,Improvisation Capstone,natural,Distant Melody,5,5,100.0
+B3,Improvisation Capstone,natural,Flame of Anor,2,0,0.0
+B3,Improvisation Capstone,natural,Harmonized Crescendo,6,4,66.66666666666667
+B3,Improvisation Capstone,natural,Jori En,1,1,100.0
+B3,Improvisation Capstone,natural,"Kwain, Itinerant Meddler",3,3,100.0
+B3,Improvisation Capstone,natural,Minas Tirith,1,1,100.0
+B3,Improvisation Capstone,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Improvisation Capstone,natural,Sea Gate Restoration,3,1,33.333333333333336
+B3,Improvisation Capstone,natural,Valakut Awakening,1,1,100.0
+B3,Improvisation Capstone,natural,loot,4,3,75.0
+B3,Improvisation Capstone,natural,opening,18,13,72.22222222222223
+B3,Improvisation Capstone,natural,turn,32,15,46.875
+B3,Improvisation Capstone,selection,Gleam of Death,1,0,0.0
+B3,Irenicus's Vile Duplication,natural,Archmage Emeritus,10,6,60.0
+B3,Irenicus's Vile Duplication,natural,Azami,2,1,50.0
+B3,Irenicus's Vile Duplication,natural,Big Score,2,2,100.0
+B3,Irenicus's Vile Duplication,natural,Distant Melody,3,3,100.0
+B3,Irenicus's Vile Duplication,natural,Flame of Anor,2,1,50.0
+B3,Irenicus's Vile Duplication,natural,Harmonized Crescendo,12,7,58.333333333333336
+B3,Irenicus's Vile Duplication,natural,Jori En,2,1,50.0
+B3,Irenicus's Vile Duplication,natural,Sea Gate Restoration,4,2,50.0
+B3,Irenicus's Vile Duplication,natural,Unexpected Windfall,3,2,66.66666666666667
+B3,Irenicus's Vile Duplication,natural,Valakut Awakening,3,3,100.0
+B3,Irenicus's Vile Duplication,natural,loot,5,5,100.0
+B3,Irenicus's Vile Duplication,natural,opening,13,10,76.92307692307692
+B3,Irenicus's Vile Duplication,natural,turn,28,19,67.85714285714286
+B3,Island,fetch,fetch,10,6,60.0
+B3,Island,natural,Archmage Emeritus,5,4,80.0
+B3,Island,natural,Archmage of Runes,3,2,66.66666666666667
+B3,Island,natural,Azami,3,2,66.66666666666667
+B3,Island,natural,Big Score,4,1,25.0
+B3,Island,natural,Distant Melody,8,6,75.0
+B3,Island,natural,Flame of Anor,1,0,0.0
+B3,Island,natural,Harmonized Crescendo,10,6,60.0
+B3,Island,natural,Jori En,3,2,66.66666666666667
+B3,Island,natural,Sea Gate Restoration,5,3,60.0
+B3,Island,natural,Valakut Awakening,2,0,0.0
+B3,Island,natural,loot,3,2,66.66666666666667
+B3,Island,natural,opening,16,7,43.75
+B3,Island,natural,turn,33,13,39.39393939393939
+B3,Island,selection,Expressive Iteration,1,1,100.0
+B3,Island,selection,Flow State,3,2,66.66666666666667
+B3,Island,selection,Stock Up,3,3,100.0
+B3,Izzet Signet,natural,Archmage Emeritus,3,1,33.333333333333336
+B3,Izzet Signet,natural,Archmage of Runes,7,3,42.857142857142854
+B3,Izzet Signet,natural,Azami,3,2,66.66666666666667
+B3,Izzet Signet,natural,Big Score,2,1,50.0
+B3,Izzet Signet,natural,Distant Melody,6,4,66.66666666666667
+B3,Izzet Signet,natural,Flame of Anor,3,1,33.333333333333336
+B3,Izzet Signet,natural,Harmonized Crescendo,10,8,80.0
+B3,Izzet Signet,natural,Jori En,4,4,100.0
+B3,Izzet Signet,natural,"Kwain, Itinerant Meddler",2,1,50.0
+B3,Izzet Signet,natural,"Niv-Mizzet, Parun",1,0,0.0
+B3,Izzet Signet,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Izzet Signet,natural,Sea Gate Restoration,4,2,50.0
+B3,Izzet Signet,natural,Valakut Awakening,4,0,0.0
+B3,Izzet Signet,natural,loot,4,1,25.0
+B3,Izzet Signet,natural,opening,15,5,33.333333333333336
+B3,Izzet Signet,natural,turn,36,19,52.77777777777778
+B3,Izzet Signet,selection,Stock Up,1,1,100.0
+B3,Jeskai Ascendancy,natural,Archmage Emeritus,6,5,83.33333333333333
+B3,Jeskai Ascendancy,natural,Archmage of Runes,6,3,50.0
+B3,Jeskai Ascendancy,natural,Azami,2,0,0.0
+B3,Jeskai Ascendancy,natural,Big Score,1,0,0.0
+B3,Jeskai Ascendancy,natural,Distant Melody,6,6,100.0
+B3,Jeskai Ascendancy,natural,Harmonized Crescendo,8,6,75.0
+B3,Jeskai Ascendancy,natural,Jori En,1,0,0.0
+B3,Jeskai Ascendancy,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Jeskai Ascendancy,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Jeskai Ascendancy,natural,Sea Gate Restoration,3,1,33.333333333333336
+B3,Jeskai Ascendancy,natural,Unexpected Windfall,3,1,33.333333333333336
+B3,Jeskai Ascendancy,natural,Valakut Awakening,3,2,66.66666666666667
+B3,Jeskai Ascendancy,natural,opening,17,9,52.94117647058823
+B3,Jeskai Ascendancy,natural,turn,22,13,59.09090909090909
+B3,Jeskai Ascendancy,selection,Expressive Iteration,1,1,100.0
+B3,Jeskai Ascendancy,selection,Flow State,1,1,100.0
+B3,"Jori En, Ruin Diver",bounce,bounce,2,1,50.0
+B3,"Jori En, Ruin Diver",natural,Archmage Emeritus,5,5,100.0
+B3,"Jori En, Ruin Diver",natural,Archmage of Runes,2,0,0.0
+B3,"Jori En, Ruin Diver",natural,Azami,1,0,0.0
+B3,"Jori En, Ruin Diver",natural,Big Score,2,0,0.0
+B3,"Jori En, Ruin Diver",natural,Distant Melody,5,4,80.0
+B3,"Jori En, Ruin Diver",natural,Flame of Anor,1,1,100.0
+B3,"Jori En, Ruin Diver",natural,Harmonized Crescendo,10,5,50.0
+B3,"Jori En, Ruin Diver",natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,"Jori En, Ruin Diver",natural,Minas Tirith,1,1,100.0
+B3,"Jori En, Ruin Diver",natural,"Niv-Mizzet, Parun",3,2,66.66666666666667
+B3,"Jori En, Ruin Diver",natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,"Jori En, Ruin Diver",natural,Sea Gate Restoration,4,2,50.0
+B3,"Jori En, Ruin Diver",natural,Unexpected Windfall,1,0,0.0
+B3,"Jori En, Ruin Diver",natural,Valakut Awakening,2,0,0.0
+B3,"Jori En, Ruin Diver",natural,loot,4,2,50.0
+B3,"Jori En, Ruin Diver",natural,opening,21,9,42.857142857142854
+B3,"Jori En, Ruin Diver",natural,turn,32,19,59.375
+B3,"Jori En, Ruin Diver",selection,Flow State,1,1,100.0
+B3,"Jori En, Ruin Diver",selection,Stock Up,4,1,25.0
+B3,"Kitsa, Otterball Elite",bounce,bounce,2,0,0.0
+B3,"Kitsa, Otterball Elite",natural,Arcane Denial,1,1,100.0
+B3,"Kitsa, Otterball Elite",natural,Archmage Emeritus,6,3,50.0
+B3,"Kitsa, Otterball Elite",natural,Archmage of Runes,1,1,100.0
+B3,"Kitsa, Otterball Elite",natural,Azami,4,1,25.0
+B3,"Kitsa, Otterball Elite",natural,Big Score,2,2,100.0
+B3,"Kitsa, Otterball Elite",natural,Distant Melody,5,4,80.0
+B3,"Kitsa, Otterball Elite",natural,Harmonized Crescendo,6,5,83.33333333333333
+B3,"Kitsa, Otterball Elite",natural,Jori En,1,0,0.0
+B3,"Kitsa, Otterball Elite",natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,"Kitsa, Otterball Elite",natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,"Kitsa, Otterball Elite",natural,"Ral, Leyline Prodigy",2,1,50.0
+B3,"Kitsa, Otterball Elite",natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,"Kitsa, Otterball Elite",natural,Unexpected Windfall,1,0,0.0
+B3,"Kitsa, Otterball Elite",natural,Valakut Awakening,1,1,100.0
+B3,"Kitsa, Otterball Elite",natural,loot,5,3,60.0
+B3,"Kitsa, Otterball Elite",natural,opening,28,14,50.0
+B3,"Kitsa, Otterball Elite",natural,turn,33,15,45.45454545454545
+B3,"Kitsa, Otterball Elite",selection,Flow State,3,3,100.0
+B3,"Kitsa, Otterball Elite",selection,Stock Up,1,0,0.0
+B3,"Kwain, Itinerant Meddler",natural,Archmage Emeritus,5,4,80.0
+B3,"Kwain, Itinerant Meddler",natural,Archmage of Runes,7,3,42.857142857142854
+B3,"Kwain, Itinerant Meddler",natural,Azami,3,2,66.66666666666667
+B3,"Kwain, Itinerant Meddler",natural,Big Score,2,0,0.0
+B3,"Kwain, Itinerant Meddler",natural,Flame of Anor,1,1,100.0
+B3,"Kwain, Itinerant Meddler",natural,Harmonized Crescendo,10,5,50.0
+B3,"Kwain, Itinerant Meddler",natural,Jori En,2,1,50.0
+B3,"Kwain, Itinerant Meddler",natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,"Kwain, Itinerant Meddler",natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,"Kwain, Itinerant Meddler",natural,Sea Gate Restoration,4,2,50.0
+B3,"Kwain, Itinerant Meddler",natural,loot,3,2,66.66666666666667
+B3,"Kwain, Itinerant Meddler",natural,opening,23,10,43.47826086956522
+B3,"Kwain, Itinerant Meddler",natural,turn,31,17,54.83870967741935
+B3,"Kwain, Itinerant Meddler",selection,Expressive Iteration,2,1,50.0
+B3,"Kwain, Itinerant Meddler",selection,Flow State,4,2,50.0
+B3,"Kwain, Itinerant Meddler",selection,Stock Up,2,1,50.0
+B3,Mana Confluence,natural,Arcane Denial,1,1,100.0
+B3,Mana Confluence,natural,Archmage Emeritus,6,4,66.66666666666667
+B3,Mana Confluence,natural,Archmage of Runes,5,3,60.0
+B3,Mana Confluence,natural,Azami,2,2,100.0
+B3,Mana Confluence,natural,Big Score,3,1,33.333333333333336
+B3,Mana Confluence,natural,Distant Melody,5,4,80.0
+B3,Mana Confluence,natural,Flame of Anor,2,1,50.0
+B3,Mana Confluence,natural,Harmonized Crescendo,10,7,70.0
+B3,Mana Confluence,natural,Jori En,1,0,0.0
+B3,Mana Confluence,natural,"Kwain, Itinerant Meddler",1,0,0.0
+B3,Mana Confluence,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Mana Confluence,natural,Sea Gate Restoration,2,0,0.0
+B3,Mana Confluence,natural,Unexpected Windfall,2,0,0.0
+B3,Mana Confluence,natural,Valakut Awakening,5,4,80.0
+B3,Mana Confluence,natural,loot,4,2,50.0
+B3,Mana Confluence,natural,opening,15,4,26.666666666666668
+B3,Mana Confluence,natural,turn,29,13,44.827586206896555
+B3,Mana Confluence,selection,Expressive Iteration,3,3,100.0
+B3,Mana Confluence,selection,Flow State,1,1,100.0
+B3,Mana Confluence,selection,Stock Up,1,0,0.0
+B3,Mana Sculpt,natural,Archmage Emeritus,5,3,60.0
+B3,Mana Sculpt,natural,Archmage of Runes,5,3,60.0
+B3,Mana Sculpt,natural,Azami,3,0,0.0
+B3,Mana Sculpt,natural,Big Score,1,0,0.0
+B3,Mana Sculpt,natural,Distant Melody,5,4,80.0
+B3,Mana Sculpt,natural,Flame of Anor,1,0,0.0
+B3,Mana Sculpt,natural,Harmonized Crescendo,10,8,80.0
+B3,Mana Sculpt,natural,Jori En,2,1,50.0
+B3,Mana Sculpt,natural,"Kwain, Itinerant Meddler",1,0,0.0
+B3,Mana Sculpt,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Mana Sculpt,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Mana Sculpt,natural,Sea Gate Restoration,4,1,25.0
+B3,Mana Sculpt,natural,Unexpected Windfall,2,1,50.0
+B3,Mana Sculpt,natural,Valakut Awakening,7,4,57.142857142857146
+B3,Mana Sculpt,natural,loot,6,5,83.33333333333333
+B3,Mana Sculpt,natural,opening,14,8,57.142857142857146
+B3,Mana Sculpt,natural,turn,31,12,38.70967741935484
+B3,Mana Sculpt,selection,Flow State,1,1,100.0
+B3,Mana Sculpt,selection,Gleam of Death,1,0,0.0
+B3,Mana Sculpt,selection,Stock Up,1,0,0.0
+B3,Minas Tirith,natural,Archmage Emeritus,6,3,50.0
+B3,Minas Tirith,natural,Archmage of Runes,4,3,75.0
+B3,Minas Tirith,natural,Azami,2,2,100.0
+B3,Minas Tirith,natural,Big Score,4,2,50.0
+B3,Minas Tirith,natural,Distant Melody,3,1,33.333333333333336
+B3,Minas Tirith,natural,Flame of Anor,3,1,33.333333333333336
+B3,Minas Tirith,natural,Harmonized Crescendo,5,3,60.0
+B3,Minas Tirith,natural,Jori En,1,0,0.0
+B3,Minas Tirith,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Minas Tirith,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Minas Tirith,natural,Sea Gate Restoration,3,3,100.0
+B3,Minas Tirith,natural,Unexpected Windfall,2,2,100.0
+B3,Minas Tirith,natural,Valakut Awakening,5,1,20.0
+B3,Minas Tirith,natural,loot,6,5,83.33333333333333
+B3,Minas Tirith,natural,opening,25,14,56.0
+B3,Minas Tirith,natural,turn,26,13,50.0
+B3,Minas Tirith,selection,Expressive Iteration,1,1,100.0
+B3,Mizzix's Mastery,natural,Archmage Emeritus,10,7,70.0
+B3,Mizzix's Mastery,natural,Archmage of Runes,3,1,33.333333333333336
+B3,Mizzix's Mastery,natural,Azami,2,1,50.0
+B3,Mizzix's Mastery,natural,Big Score,1,1,100.0
+B3,Mizzix's Mastery,natural,Distant Melody,7,6,85.71428571428571
+B3,Mizzix's Mastery,natural,Flame of Anor,4,3,75.0
+B3,Mizzix's Mastery,natural,Harmonized Crescendo,8,3,37.5
+B3,Mizzix's Mastery,natural,Jori En,2,2,100.0
+B3,Mizzix's Mastery,natural,Minas Tirith,1,1,100.0
+B3,Mizzix's Mastery,natural,"Niv-Mizzet, Parun",2,1,50.0
+B3,Mizzix's Mastery,natural,Sea Gate Restoration,1,0,0.0
+B3,Mizzix's Mastery,natural,Unexpected Windfall,2,1,50.0
+B3,Mizzix's Mastery,natural,Valakut Awakening,3,2,66.66666666666667
+B3,Mizzix's Mastery,natural,loot,2,2,100.0
+B3,Mizzix's Mastery,natural,opening,27,17,62.96296296296296
+B3,Mizzix's Mastery,natural,turn,27,15,55.55555555555556
+B3,Mizzix's Mastery,selection,Gleam of Death,1,0,0.0
+B3,Monastery Mentor,bounce,bounce,8,3,37.5
+B3,Monastery Mentor,natural,Archmage Emeritus,8,6,75.0
+B3,Monastery Mentor,natural,Archmage of Runes,4,2,50.0
+B3,Monastery Mentor,natural,Big Score,1,1,100.0
+B3,Monastery Mentor,natural,Distant Melody,7,4,57.142857142857146
+B3,Monastery Mentor,natural,Flame of Anor,1,1,100.0
+B3,Monastery Mentor,natural,Harmonized Crescendo,6,6,100.0
+B3,Monastery Mentor,natural,Jori En,2,1,50.0
+B3,Monastery Mentor,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Monastery Mentor,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Monastery Mentor,natural,Sea Gate Restoration,5,3,60.0
+B3,Monastery Mentor,natural,Valakut Awakening,8,5,62.5
+B3,Monastery Mentor,natural,loot,2,0,0.0
+B3,Monastery Mentor,natural,opening,15,6,40.0
+B3,Monastery Mentor,natural,turn,28,18,64.28571428571429
+B3,Monastery Mentor,selection,Expressive Iteration,1,0,0.0
+B3,Monastery Mentor,selection,Flow State,1,1,100.0
+B3,Mountain,fetch,fetch,1,1,100.0
+B3,Mountain,natural,Archmage Emeritus,6,5,83.33333333333333
+B3,Mountain,natural,Archmage of Runes,4,2,50.0
+B3,Mountain,natural,Azami,4,4,100.0
+B3,Mountain,natural,Big Score,5,2,40.0
+B3,Mountain,natural,Distant Melody,5,4,80.0
+B3,Mountain,natural,Flame of Anor,1,0,0.0
+B3,Mountain,natural,Harmonized Crescendo,8,6,75.0
+B3,Mountain,natural,Jori En,1,0,0.0
+B3,Mountain,natural,"Kwain, Itinerant Meddler",2,0,0.0
+B3,Mountain,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Mountain,natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,Mountain,natural,Unexpected Windfall,1,1,100.0
+B3,Mountain,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Mountain,natural,loot,4,2,50.0
+B3,Mountain,natural,opening,24,9,37.5
+B3,Mountain,natural,turn,28,13,46.42857142857143
+B3,Mountain,selection,Expressive Iteration,6,5,83.33333333333333
+B3,Mountain,selection,Flow State,2,2,100.0
+B3,Mountain,selection,Stock Up,4,3,75.0
+B3,Mystic Monastery,natural,Archmage Emeritus,5,2,40.0
+B3,Mystic Monastery,natural,Archmage of Runes,7,4,57.142857142857146
+B3,Mystic Monastery,natural,Big Score,2,2,100.0
+B3,Mystic Monastery,natural,Distant Melody,9,7,77.77777777777777
+B3,Mystic Monastery,natural,Flame of Anor,4,3,75.0
+B3,Mystic Monastery,natural,Harmonized Crescendo,5,3,60.0
+B3,Mystic Monastery,natural,Jori En,2,2,100.0
+B3,Mystic Monastery,natural,"Niv-Mizzet, Parun",2,1,50.0
+B3,Mystic Monastery,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Mystic Monastery,natural,Sea Gate Restoration,1,0,0.0
+B3,Mystic Monastery,natural,Unexpected Windfall,1,1,100.0
+B3,Mystic Monastery,natural,Valakut Awakening,4,3,75.0
+B3,Mystic Monastery,natural,loot,4,3,75.0
+B3,Mystic Monastery,natural,opening,27,12,44.44444444444444
+B3,Mystic Monastery,natural,turn,27,12,44.44444444444444
+B3,Mystic Monastery,selection,Expressive Iteration,2,2,100.0
+B3,Mystic Monastery,selection,Flow State,2,1,50.0
+B3,Mystic Sanctuary,fetch,fetch,3,1,33.333333333333336
+B3,Mystic Sanctuary,natural,Archmage Emeritus,11,7,63.63636363636363
+B3,Mystic Sanctuary,natural,Archmage of Runes,5,5,100.0
+B3,Mystic Sanctuary,natural,Azami,2,1,50.0
+B3,Mystic Sanctuary,natural,Distant Melody,2,1,50.0
+B3,Mystic Sanctuary,natural,Harmonized Crescendo,11,7,63.63636363636363
+B3,Mystic Sanctuary,natural,Jori En,1,0,0.0
+B3,Mystic Sanctuary,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Mystic Sanctuary,natural,"Niv-Mizzet, Parun",4,4,100.0
+B3,Mystic Sanctuary,natural,Sea Gate Restoration,4,2,50.0
+B3,Mystic Sanctuary,natural,Unexpected Windfall,1,1,100.0
+B3,Mystic Sanctuary,natural,Valakut Awakening,4,1,25.0
+B3,Mystic Sanctuary,natural,loot,3,3,100.0
+B3,Mystic Sanctuary,natural,opening,20,7,35.0
+B3,Mystic Sanctuary,natural,turn,23,10,43.47826086956522
+B3,Mystic Sanctuary,selection,Expressive Iteration,2,1,50.0
+B3,Mystic Sanctuary,selection,Flow State,1,1,100.0
+B3,Mystic Sanctuary,selection,Stock Up,3,2,66.66666666666667
+B3,"Naru Meha, Master Wizard",bounce,bounce,1,1,100.0
+B3,"Naru Meha, Master Wizard",natural,Archmage Emeritus,6,3,50.0
+B3,"Naru Meha, Master Wizard",natural,Archmage of Runes,3,3,100.0
+B3,"Naru Meha, Master Wizard",natural,Azami,3,2,66.66666666666667
+B3,"Naru Meha, Master Wizard",natural,Big Score,2,1,50.0
+B3,"Naru Meha, Master Wizard",natural,Distant Melody,5,4,80.0
+B3,"Naru Meha, Master Wizard",natural,Flame of Anor,1,1,100.0
+B3,"Naru Meha, Master Wizard",natural,Harmonized Crescendo,11,8,72.72727272727273
+B3,"Naru Meha, Master Wizard",natural,Jori En,3,2,66.66666666666667
+B3,"Naru Meha, Master Wizard",natural,"Niv-Mizzet, Parun",6,4,66.66666666666667
+B3,"Naru Meha, Master Wizard",natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,"Naru Meha, Master Wizard",natural,Sea Gate Restoration,5,3,60.0
+B3,"Naru Meha, Master Wizard",natural,Unexpected Windfall,1,1,100.0
+B3,"Naru Meha, Master Wizard",natural,Valakut Awakening,5,3,60.0
+B3,"Naru Meha, Master Wizard",natural,loot,3,2,66.66666666666667
+B3,"Naru Meha, Master Wizard",natural,opening,22,8,36.36363636363637
+B3,"Naru Meha, Master Wizard",natural,turn,38,19,50.0
+B3,"Naru Meha, Master Wizard",selection,Expressive Iteration,1,1,100.0
+B3,"Naru Meha, Master Wizard",selection,Flow State,1,1,100.0
+B3,"Niv-Mizzet, Parun",bounce,bounce,1,0,0.0
+B3,"Niv-Mizzet, Parun",natural,Archmage Emeritus,10,6,60.0
+B3,"Niv-Mizzet, Parun",natural,Archmage of Runes,2,2,100.0
+B3,"Niv-Mizzet, Parun",natural,Azami,2,2,100.0
+B3,"Niv-Mizzet, Parun",natural,Big Score,4,1,25.0
+B3,"Niv-Mizzet, Parun",natural,Distant Melody,4,3,75.0
+B3,"Niv-Mizzet, Parun",natural,Flame of Anor,2,2,100.0
+B3,"Niv-Mizzet, Parun",natural,Harmonized Crescendo,9,5,55.55555555555556
+B3,"Niv-Mizzet, Parun",natural,Sea Gate Restoration,6,3,50.0
+B3,"Niv-Mizzet, Parun",natural,Valakut Awakening,4,1,25.0
+B3,"Niv-Mizzet, Parun",natural,loot,1,1,100.0
+B3,"Niv-Mizzet, Parun",natural,opening,24,14,58.333333333333336
+B3,"Niv-Mizzet, Parun",natural,turn,26,12,46.15384615384615
+B3,"Niv-Mizzet, Parun",selection,Flow State,2,2,100.0
+B3,"Niv-Mizzet, Parun",selection,Stock Up,1,0,0.0
+B3,Olórin's Searing Light,natural,Archmage Emeritus,6,5,83.33333333333333
+B3,Olórin's Searing Light,natural,Archmage of Runes,6,2,33.333333333333336
+B3,Olórin's Searing Light,natural,Azami,4,3,75.0
+B3,Olórin's Searing Light,natural,Big Score,1,1,100.0
+B3,Olórin's Searing Light,natural,Distant Melody,4,3,75.0
+B3,Olórin's Searing Light,natural,Flame of Anor,2,2,100.0
+B3,Olórin's Searing Light,natural,Harmonized Crescendo,3,2,66.66666666666667
+B3,Olórin's Searing Light,natural,"Kwain, Itinerant Meddler",2,2,100.0
+B3,Olórin's Searing Light,natural,"Niv-Mizzet, Parun",3,3,100.0
+B3,Olórin's Searing Light,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Olórin's Searing Light,natural,Sea Gate Restoration,2,0,0.0
+B3,Olórin's Searing Light,natural,Unexpected Windfall,1,0,0.0
+B3,Olórin's Searing Light,natural,Valakut Awakening,4,2,50.0
+B3,Olórin's Searing Light,natural,loot,7,4,57.142857142857146
+B3,Olórin's Searing Light,natural,opening,20,10,50.0
+B3,Olórin's Searing Light,natural,turn,24,12,50.0
+B3,Olórin's Searing Light,selection,Flow State,1,1,100.0
+B3,Olórin's Searing Light,selection,Gleam of Death,1,1,100.0
+B3,"Otawara, Soaring City",natural,Arcane Denial,1,1,100.0
+B3,"Otawara, Soaring City",natural,Archmage Emeritus,3,1,33.333333333333336
+B3,"Otawara, Soaring City",natural,Archmage of Runes,5,3,60.0
+B3,"Otawara, Soaring City",natural,Azami,2,2,100.0
+B3,"Otawara, Soaring City",natural,Big Score,1,1,100.0
+B3,"Otawara, Soaring City",natural,Distant Melody,8,5,62.5
+B3,"Otawara, Soaring City",natural,Flame of Anor,2,2,100.0
+B3,"Otawara, Soaring City",natural,Harmonized Crescendo,5,3,60.0
+B3,"Otawara, Soaring City",natural,Jori En,1,1,100.0
+B3,"Otawara, Soaring City",natural,"Kwain, Itinerant Meddler",3,1,33.333333333333336
+B3,"Otawara, Soaring City",natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,"Otawara, Soaring City",natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,"Otawara, Soaring City",natural,Sea Gate Restoration,6,4,66.66666666666667
+B3,"Otawara, Soaring City",natural,Unexpected Windfall,1,0,0.0
+B3,"Otawara, Soaring City",natural,Valakut Awakening,3,1,33.333333333333336
+B3,"Otawara, Soaring City",natural,loot,7,5,71.42857142857143
+B3,"Otawara, Soaring City",natural,opening,23,8,34.78260869565217
+B3,"Otawara, Soaring City",natural,turn,24,12,50.0
+B3,"Otawara, Soaring City",selection,Expressive Iteration,2,2,100.0
+B3,"Otawara, Soaring City",selection,Flow State,4,4,100.0
+B3,"Otawara, Soaring City",selection,Stock Up,5,2,40.0
+B3,Path of Ancestry,natural,Arcane Denial,1,1,100.0
+B3,Path of Ancestry,natural,Archmage Emeritus,4,3,75.0
+B3,Path of Ancestry,natural,Archmage of Runes,4,2,50.0
+B3,Path of Ancestry,natural,Azami,3,3,100.0
+B3,Path of Ancestry,natural,Big Score,1,0,0.0
+B3,Path of Ancestry,natural,Distant Melody,6,5,83.33333333333333
+B3,Path of Ancestry,natural,Flame of Anor,2,1,50.0
+B3,Path of Ancestry,natural,Harmonized Crescendo,3,1,33.333333333333336
+B3,Path of Ancestry,natural,Jori En,4,3,75.0
+B3,Path of Ancestry,natural,Minas Tirith,1,0,0.0
+B3,Path of Ancestry,natural,"Niv-Mizzet, Parun",3,2,66.66666666666667
+B3,Path of Ancestry,natural,"Ral, Leyline Prodigy",1,0,0.0
+B3,Path of Ancestry,natural,Sea Gate Restoration,5,3,60.0
+B3,Path of Ancestry,natural,Unexpected Windfall,2,1,50.0
+B3,Path of Ancestry,natural,Valakut Awakening,1,1,100.0
+B3,Path of Ancestry,natural,loot,5,3,60.0
+B3,Path of Ancestry,natural,opening,26,16,61.53846153846154
+B3,Path of Ancestry,natural,turn,26,12,46.15384615384615
+B3,Path of Ancestry,selection,Expressive Iteration,1,1,100.0
+B3,Path of Ancestry,selection,Stock Up,2,2,100.0
+B3,Path to Exile,natural,Archmage Emeritus,3,2,66.66666666666667
+B3,Path to Exile,natural,Archmage of Runes,6,4,66.66666666666667
+B3,Path to Exile,natural,Azami,2,2,100.0
+B3,Path to Exile,natural,Big Score,4,3,75.0
+B3,Path to Exile,natural,Distant Melody,5,3,60.0
+B3,Path to Exile,natural,Flame of Anor,4,3,75.0
+B3,Path to Exile,natural,Harmonized Crescendo,5,4,80.0
+B3,Path to Exile,natural,Jori En,1,0,0.0
+B3,Path to Exile,natural,Minas Tirith,1,1,100.0
+B3,Path to Exile,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Path to Exile,natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,Path to Exile,natural,Unexpected Windfall,1,0,0.0
+B3,Path to Exile,natural,loot,2,1,50.0
+B3,Path to Exile,natural,opening,22,8,36.36363636363637
+B3,Path to Exile,natural,turn,27,17,62.96296296296296
+B3,Path to Exile,selection,Gleam of Death,3,1,33.333333333333336
+B3,Path to Exile,selection,Stock Up,3,2,66.66666666666667
+B3,Path to Exile,tutor,tutor,57,24,42.10526315789474
+B3,Plains,fetch,fetch,2,1,50.0
+B3,Plains,natural,Arcane Denial,1,1,100.0
+B3,Plains,natural,Archmage Emeritus,2,2,100.0
+B3,Plains,natural,Archmage of Runes,1,0,0.0
+B3,Plains,natural,Azami,2,2,100.0
+B3,Plains,natural,Big Score,4,2,50.0
+B3,Plains,natural,Distant Melody,9,7,77.77777777777777
+B3,Plains,natural,Harmonized Crescendo,10,7,70.0
+B3,Plains,natural,Jori En,1,0,0.0
+B3,Plains,natural,"Niv-Mizzet, Parun",5,4,80.0
+B3,Plains,natural,Sea Gate Restoration,3,1,33.333333333333336
+B3,Plains,natural,Unexpected Windfall,3,1,33.333333333333336
+B3,Plains,natural,Valakut Awakening,3,2,66.66666666666667
+B3,Plains,natural,loot,5,3,60.0
+B3,Plains,natural,opening,17,10,58.8235294117647
+B3,Plains,natural,turn,27,13,48.148148148148145
+B3,Plains,selection,Expressive Iteration,1,0,0.0
+B3,Plains,selection,Flow State,1,1,100.0
+B3,Plains,selection,Stock Up,2,1,50.0
+B3,Plaza of Heroes,natural,Arcane Denial,1,1,100.0
+B3,Plaza of Heroes,natural,Archmage Emeritus,4,2,50.0
+B3,Plaza of Heroes,natural,Archmage of Runes,6,3,50.0
+B3,Plaza of Heroes,natural,Big Score,3,0,0.0
+B3,Plaza of Heroes,natural,Distant Melody,5,4,80.0
+B3,Plaza of Heroes,natural,Flame of Anor,4,3,75.0
+B3,Plaza of Heroes,natural,Harmonized Crescendo,9,4,44.44444444444444
+B3,Plaza of Heroes,natural,Jori En,2,2,100.0
+B3,Plaza of Heroes,natural,"Kwain, Itinerant Meddler",4,3,75.0
+B3,Plaza of Heroes,natural,Minas Tirith,1,0,0.0
+B3,Plaza of Heroes,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Plaza of Heroes,natural,Sea Gate Restoration,4,2,50.0
+B3,Plaza of Heroes,natural,Unexpected Windfall,2,1,50.0
+B3,Plaza of Heroes,natural,Valakut Awakening,3,2,66.66666666666667
+B3,Plaza of Heroes,natural,loot,4,2,50.0
+B3,Plaza of Heroes,natural,opening,23,11,47.82608695652174
+B3,Plaza of Heroes,natural,turn,29,16,55.172413793103445
+B3,Plaza of Heroes,selection,Expressive Iteration,1,1,100.0
+B3,Plaza of Heroes,selection,Flow State,4,3,75.0
+B3,Plaza of Heroes,selection,Stock Up,3,1,33.333333333333336
+B3,Quantum Misalignment,natural,Arcane Denial,1,1,100.0
+B3,Quantum Misalignment,natural,Archmage Emeritus,3,3,100.0
+B3,Quantum Misalignment,natural,Archmage of Runes,8,4,50.0
+B3,Quantum Misalignment,natural,Azami,3,2,66.66666666666667
+B3,Quantum Misalignment,natural,Big Score,1,1,100.0
+B3,Quantum Misalignment,natural,Distant Melody,2,2,100.0
+B3,Quantum Misalignment,natural,Flame of Anor,1,0,0.0
+B3,Quantum Misalignment,natural,Harmonized Crescendo,15,8,53.333333333333336
+B3,Quantum Misalignment,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Quantum Misalignment,natural,Sea Gate Restoration,1,0,0.0
+B3,Quantum Misalignment,natural,Unexpected Windfall,4,3,75.0
+B3,Quantum Misalignment,natural,Valakut Awakening,4,3,75.0
+B3,Quantum Misalignment,natural,loot,2,0,0.0
+B3,Quantum Misalignment,natural,opening,19,9,47.36842105263158
+B3,Quantum Misalignment,natural,turn,43,21,48.83720930232558
+B3,Quantum Misalignment,selection,Flow State,1,1,100.0
+B3,Quantum Misalignment,selection,Gleam of Death,1,1,100.0
+B3,Raise the Palisade,natural,Archmage Emeritus,4,4,100.0
+B3,Raise the Palisade,natural,Archmage of Runes,5,1,20.0
+B3,Raise the Palisade,natural,Azami,3,3,100.0
+B3,Raise the Palisade,natural,Big Score,1,0,0.0
+B3,Raise the Palisade,natural,Distant Melody,4,4,100.0
+B3,Raise the Palisade,natural,Flame of Anor,2,0,0.0
+B3,Raise the Palisade,natural,Harmonized Crescendo,10,7,70.0
+B3,Raise the Palisade,natural,Jori En,2,2,100.0
+B3,Raise the Palisade,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Raise the Palisade,natural,"Niv-Mizzet, Parun",3,2,66.66666666666667
+B3,Raise the Palisade,natural,Sea Gate Restoration,2,1,50.0
+B3,Raise the Palisade,natural,Unexpected Windfall,4,3,75.0
+B3,Raise the Palisade,natural,Valakut Awakening,4,2,50.0
+B3,Raise the Palisade,natural,loot,2,2,100.0
+B3,Raise the Palisade,natural,opening,15,7,46.666666666666664
+B3,Raise the Palisade,natural,turn,27,10,37.03703703703704
+B3,Raise the Palisade,selection,Gleam of Death,4,4,100.0
+B3,"Ral, Monsoon Mage",natural,Archmage Emeritus,6,2,33.333333333333336
+B3,"Ral, Monsoon Mage",natural,Archmage of Runes,4,3,75.0
+B3,"Ral, Monsoon Mage",natural,Azami,1,0,0.0
+B3,"Ral, Monsoon Mage",natural,Big Score,2,2,100.0
+B3,"Ral, Monsoon Mage",natural,Distant Melody,5,4,80.0
+B3,"Ral, Monsoon Mage",natural,Flame of Anor,3,2,66.66666666666667
+B3,"Ral, Monsoon Mage",natural,Harmonized Crescendo,12,6,50.0
+B3,"Ral, Monsoon Mage",natural,Jori En,1,0,0.0
+B3,"Ral, Monsoon Mage",natural,"Kwain, Itinerant Meddler",3,3,100.0
+B3,"Ral, Monsoon Mage",natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,"Ral, Monsoon Mage",natural,Sea Gate Restoration,4,1,25.0
+B3,"Ral, Monsoon Mage",natural,Unexpected Windfall,1,1,100.0
+B3,"Ral, Monsoon Mage",natural,Valakut Awakening,2,0,0.0
+B3,"Ral, Monsoon Mage",natural,loot,2,2,100.0
+B3,"Ral, Monsoon Mage",natural,opening,21,10,47.61904761904762
+B3,"Ral, Monsoon Mage",natural,turn,23,7,30.434782608695652
+B3,"Ral, Monsoon Mage",selection,Expressive Iteration,2,1,50.0
+B3,"Ral, Monsoon Mage",selection,Flow State,2,1,50.0
+B3,"Ral, Monsoon Mage",selection,Stock Up,4,3,75.0
+B3,Raugrin Triome,fetch,fetch,117,65,55.55555555555556
+B3,Raugrin Triome,natural,Archmage Emeritus,2,2,100.0
+B3,Raugrin Triome,natural,Archmage of Runes,3,3,100.0
+B3,Raugrin Triome,natural,Azami,1,0,0.0
+B3,Raugrin Triome,natural,Big Score,1,1,100.0
+B3,Raugrin Triome,natural,Distant Melody,1,0,0.0
+B3,Raugrin Triome,natural,Harmonized Crescendo,6,3,50.0
+B3,Raugrin Triome,natural,Jori En,1,1,100.0
+B3,Raugrin Triome,natural,Minas Tirith,1,1,100.0
+B3,Raugrin Triome,natural,Sea Gate Restoration,1,0,0.0
+B3,Raugrin Triome,natural,Valakut Awakening,5,2,40.0
+B3,Raugrin Triome,natural,loot,2,0,0.0
+B3,Raugrin Triome,natural,opening,15,6,40.0
+B3,Raugrin Triome,natural,turn,25,13,52.0
+B3,Raugrin Triome,selection,Expressive Iteration,1,1,100.0
+B3,Raugrin Triome,selection,Flow State,2,1,50.0
+B3,Raugrin Triome,selection,Stock Up,2,1,50.0
+B3,Reflecting Pool,natural,Archmage Emeritus,5,2,40.0
+B3,Reflecting Pool,natural,Archmage of Runes,4,3,75.0
+B3,Reflecting Pool,natural,Azami,2,1,50.0
+B3,Reflecting Pool,natural,Big Score,3,1,33.333333333333336
+B3,Reflecting Pool,natural,Distant Melody,3,3,100.0
+B3,Reflecting Pool,natural,Flame of Anor,1,1,100.0
+B3,Reflecting Pool,natural,Harmonized Crescendo,11,7,63.63636363636363
+B3,Reflecting Pool,natural,Jori En,3,3,100.0
+B3,Reflecting Pool,natural,"Kwain, Itinerant Meddler",4,0,0.0
+B3,Reflecting Pool,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Reflecting Pool,natural,Sea Gate Restoration,4,2,50.0
+B3,Reflecting Pool,natural,Unexpected Windfall,4,3,75.0
+B3,Reflecting Pool,natural,Valakut Awakening,3,2,66.66666666666667
+B3,Reflecting Pool,natural,loot,1,0,0.0
+B3,Reflecting Pool,natural,opening,24,13,54.166666666666664
+B3,Reflecting Pool,natural,turn,40,18,45.0
+B3,Reflecting Pool,selection,Expressive Iteration,1,1,100.0
+B3,Reflecting Pool,selection,Flow State,2,2,100.0
+B3,Reflecting Pool,selection,Stock Up,2,1,50.0
+B3,Relic of Legends,natural,Archmage Emeritus,4,3,75.0
+B3,Relic of Legends,natural,Archmage of Runes,2,2,100.0
+B3,Relic of Legends,natural,Azami,2,1,50.0
+B3,Relic of Legends,natural,Distant Melody,6,4,66.66666666666667
+B3,Relic of Legends,natural,Flame of Anor,4,3,75.0
+B3,Relic of Legends,natural,Harmonized Crescendo,7,5,71.42857142857143
+B3,Relic of Legends,natural,"Kwain, Itinerant Meddler",1,0,0.0
+B3,Relic of Legends,natural,Sea Gate Restoration,4,0,0.0
+B3,Relic of Legends,natural,Unexpected Windfall,2,1,50.0
+B3,Relic of Legends,natural,Valakut Awakening,5,5,100.0
+B3,Relic of Legends,natural,loot,3,2,66.66666666666667
+B3,Relic of Legends,natural,opening,19,6,31.57894736842105
+B3,Relic of Legends,natural,turn,29,12,41.37931034482759
+B3,Relic of Legends,selection,Flow State,1,0,0.0
+B3,Riptide Laboratory,natural,Arcane Denial,1,0,0.0
+B3,Riptide Laboratory,natural,Archmage Emeritus,5,2,40.0
+B3,Riptide Laboratory,natural,Archmage of Runes,4,4,100.0
+B3,Riptide Laboratory,natural,Azami,2,1,50.0
+B3,Riptide Laboratory,natural,Big Score,1,1,100.0
+B3,Riptide Laboratory,natural,Distant Melody,3,1,33.333333333333336
+B3,Riptide Laboratory,natural,Flame of Anor,2,2,100.0
+B3,Riptide Laboratory,natural,Harmonized Crescendo,9,6,66.66666666666667
+B3,Riptide Laboratory,natural,Jori En,1,1,100.0
+B3,Riptide Laboratory,natural,"Kwain, Itinerant Meddler",2,2,100.0
+B3,Riptide Laboratory,natural,"Niv-Mizzet, Parun",1,0,0.0
+B3,Riptide Laboratory,natural,"Ral, Leyline Prodigy",1,0,0.0
+B3,Riptide Laboratory,natural,Sea Gate Restoration,1,0,0.0
+B3,Riptide Laboratory,natural,Unexpected Windfall,2,2,100.0
+B3,Riptide Laboratory,natural,Valakut Awakening,3,2,66.66666666666667
+B3,Riptide Laboratory,natural,loot,4,2,50.0
+B3,Riptide Laboratory,natural,opening,24,16,66.66666666666667
+B3,Riptide Laboratory,natural,turn,25,12,48.0
+B3,Riptide Laboratory,selection,Expressive Iteration,1,0,0.0
+B3,Riptide Laboratory,selection,Flow State,1,0,0.0
+B3,Riptide Laboratory,selection,Stock Up,3,2,66.66666666666667
+B3,Riverpyre Verge,natural,Archmage Emeritus,8,6,75.0
+B3,Riverpyre Verge,natural,Archmage of Runes,6,3,50.0
+B3,Riverpyre Verge,natural,Azami,2,2,100.0
+B3,Riverpyre Verge,natural,Big Score,2,1,50.0
+B3,Riverpyre Verge,natural,Distant Melody,6,4,66.66666666666667
+B3,Riverpyre Verge,natural,Harmonized Crescendo,11,5,45.45454545454545
+B3,Riverpyre Verge,natural,Jori En,2,2,100.0
+B3,Riverpyre Verge,natural,"Kwain, Itinerant Meddler",1,0,0.0
+B3,Riverpyre Verge,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Riverpyre Verge,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Riverpyre Verge,natural,Sea Gate Restoration,4,3,75.0
+B3,Riverpyre Verge,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Riverpyre Verge,natural,loot,2,2,100.0
+B3,Riverpyre Verge,natural,opening,20,7,35.0
+B3,Riverpyre Verge,natural,turn,30,16,53.333333333333336
+B3,Riverpyre Verge,selection,Expressive Iteration,1,1,100.0
+B3,Riverpyre Verge,selection,Flow State,2,2,100.0
+B3,Riverpyre Verge,selection,Stock Up,3,1,33.333333333333336
+B3,Roaming Throne,bounce,bounce,1,1,100.0
+B3,Roaming Throne,natural,Archmage Emeritus,6,5,83.33333333333333
+B3,Roaming Throne,natural,Archmage of Runes,7,4,57.142857142857146
+B3,Roaming Throne,natural,Azami,2,1,50.0
+B3,Roaming Throne,natural,Big Score,3,1,33.333333333333336
+B3,Roaming Throne,natural,Distant Melody,4,3,75.0
+B3,Roaming Throne,natural,Flame of Anor,2,2,100.0
+B3,Roaming Throne,natural,Harmonized Crescendo,6,4,66.66666666666667
+B3,Roaming Throne,natural,Jori En,1,1,100.0
+B3,Roaming Throne,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Roaming Throne,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Roaming Throne,natural,Sea Gate Restoration,7,2,28.571428571428573
+B3,Roaming Throne,natural,Unexpected Windfall,2,2,100.0
+B3,Roaming Throne,natural,Valakut Awakening,2,1,50.0
+B3,Roaming Throne,natural,loot,4,2,50.0
+B3,Roaming Throne,natural,opening,23,10,43.47826086956522
+B3,Roaming Throne,natural,turn,36,21,58.333333333333336
+B3,Sacred Foundry,fetch,fetch,5,4,80.0
+B3,Sacred Foundry,natural,Archmage Emeritus,7,4,57.142857142857146
+B3,Sacred Foundry,natural,Archmage of Runes,1,1,100.0
+B3,Sacred Foundry,natural,Azami,3,3,100.0
+B3,Sacred Foundry,natural,Big Score,2,1,50.0
+B3,Sacred Foundry,natural,Distant Melody,3,3,100.0
+B3,Sacred Foundry,natural,Flame of Anor,1,1,100.0
+B3,Sacred Foundry,natural,Harmonized Crescendo,3,1,33.333333333333336
+B3,Sacred Foundry,natural,Jori En,3,3,100.0
+B3,Sacred Foundry,natural,"Niv-Mizzet, Parun",3,2,66.66666666666667
+B3,Sacred Foundry,natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,Sacred Foundry,natural,Sea Gate Restoration,4,0,0.0
+B3,Sacred Foundry,natural,Unexpected Windfall,1,1,100.0
+B3,Sacred Foundry,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Sacred Foundry,natural,loot,2,2,100.0
+B3,Sacred Foundry,natural,opening,23,8,34.78260869565217
+B3,Sacred Foundry,natural,turn,30,16,53.333333333333336
+B3,Sacred Foundry,selection,Expressive Iteration,1,1,100.0
+B3,Sacred Foundry,selection,Flow State,1,0,0.0
+B3,Sacred Foundry,selection,Stock Up,3,3,100.0
+B3,"Samut, Tyrant of Naktamun",bounce,bounce,1,1,100.0
+B3,"Samut, Tyrant of Naktamun",natural,Archmage Emeritus,4,3,75.0
+B3,"Samut, Tyrant of Naktamun",natural,Archmage of Runes,3,1,33.333333333333336
+B3,"Samut, Tyrant of Naktamun",natural,Azami,7,5,71.42857142857143
+B3,"Samut, Tyrant of Naktamun",natural,Big Score,2,1,50.0
+B3,"Samut, Tyrant of Naktamun",natural,Distant Melody,6,4,66.66666666666667
+B3,"Samut, Tyrant of Naktamun",natural,Flame of Anor,3,3,100.0
+B3,"Samut, Tyrant of Naktamun",natural,Harmonized Crescendo,7,5,71.42857142857143
+B3,"Samut, Tyrant of Naktamun",natural,Jori En,2,2,100.0
+B3,"Samut, Tyrant of Naktamun",natural,"Kwain, Itinerant Meddler",3,2,66.66666666666667
+B3,"Samut, Tyrant of Naktamun",natural,Sea Gate Restoration,1,1,100.0
+B3,"Samut, Tyrant of Naktamun",natural,Unexpected Windfall,1,0,0.0
+B3,"Samut, Tyrant of Naktamun",natural,Valakut Awakening,1,0,0.0
+B3,"Samut, Tyrant of Naktamun",natural,loot,2,0,0.0
+B3,"Samut, Tyrant of Naktamun",natural,opening,19,12,63.1578947368421
+B3,"Samut, Tyrant of Naktamun",natural,turn,38,17,44.73684210526316
+B3,"Samut, Tyrant of Naktamun",selection,Expressive Iteration,3,1,33.333333333333336
+B3,"Samut, Tyrant of Naktamun",selection,Flow State,2,1,50.0
+B3,Scalding Tarn,natural,Archmage Emeritus,5,4,80.0
+B3,Scalding Tarn,natural,Archmage of Runes,4,3,75.0
+B3,Scalding Tarn,natural,Azami,1,1,100.0
+B3,Scalding Tarn,natural,Big Score,4,0,0.0
+B3,Scalding Tarn,natural,Distant Melody,5,4,80.0
+B3,Scalding Tarn,natural,Flame of Anor,3,3,100.0
+B3,Scalding Tarn,natural,Harmonized Crescendo,7,4,57.142857142857146
+B3,Scalding Tarn,natural,Jori En,1,0,0.0
+B3,Scalding Tarn,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Scalding Tarn,natural,"Niv-Mizzet, Parun",4,4,100.0
+B3,Scalding Tarn,natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,Scalding Tarn,natural,Unexpected Windfall,2,0,0.0
+B3,Scalding Tarn,natural,Valakut Awakening,4,2,50.0
+B3,Scalding Tarn,natural,opening,27,12,44.44444444444444
+B3,Scalding Tarn,natural,turn,27,11,40.74074074074074
+B3,Scalding Tarn,selection,Flow State,2,1,50.0
+B3,Scalding Tarn,selection,Stock Up,4,2,50.0
+B3,Sea Gate Restoration,natural,Archmage Emeritus,2,1,50.0
+B3,Sea Gate Restoration,natural,Archmage of Runes,5,2,40.0
+B3,Sea Gate Restoration,natural,Azami,1,0,0.0
+B3,Sea Gate Restoration,natural,Big Score,3,0,0.0
+B3,Sea Gate Restoration,natural,Distant Melody,8,7,87.5
+B3,Sea Gate Restoration,natural,Flame of Anor,1,1,100.0
+B3,Sea Gate Restoration,natural,Harmonized Crescendo,5,3,60.0
+B3,Sea Gate Restoration,natural,Jori En,3,2,66.66666666666667
+B3,Sea Gate Restoration,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Sea Gate Restoration,natural,"Niv-Mizzet, Parun",4,4,100.0
+B3,Sea Gate Restoration,natural,Unexpected Windfall,2,1,50.0
+B3,Sea Gate Restoration,natural,Valakut Awakening,2,2,100.0
+B3,Sea Gate Restoration,natural,loot,5,2,40.0
+B3,Sea Gate Restoration,natural,opening,17,6,35.294117647058826
+B3,Sea Gate Restoration,natural,turn,31,12,38.70967741935484
+B3,Sea Gate Restoration,selection,Flow State,1,0,0.0
+B3,Sea Gate Restoration,selection,Gleam of Death,2,2,100.0
+B3,Sea Gate Restoration,selection,Stock Up,2,2,100.0
+B3,Sea of Clouds,natural,Archmage Emeritus,5,3,60.0
+B3,Sea of Clouds,natural,Archmage of Runes,3,2,66.66666666666667
+B3,Sea of Clouds,natural,Azami,3,2,66.66666666666667
+B3,Sea of Clouds,natural,Big Score,2,2,100.0
+B3,Sea of Clouds,natural,Distant Melody,3,3,100.0
+B3,Sea of Clouds,natural,Flame of Anor,3,2,66.66666666666667
+B3,Sea of Clouds,natural,Harmonized Crescendo,13,8,61.53846153846154
+B3,Sea of Clouds,natural,Jori En,2,2,100.0
+B3,Sea of Clouds,natural,"Kwain, Itinerant Meddler",2,1,50.0
+B3,Sea of Clouds,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Sea of Clouds,natural,Sea Gate Restoration,4,1,25.0
+B3,Sea of Clouds,natural,loot,1,1,100.0
+B3,Sea of Clouds,natural,opening,19,9,47.36842105263158
+B3,Sea of Clouds,natural,turn,37,19,51.351351351351354
+B3,Sea of Clouds,selection,Stock Up,3,1,33.333333333333336
+B3,Sink into Stupor,natural,Archmage Emeritus,6,3,50.0
+B3,Sink into Stupor,natural,Archmage of Runes,3,0,0.0
+B3,Sink into Stupor,natural,Azami,4,2,50.0
+B3,Sink into Stupor,natural,Big Score,1,1,100.0
+B3,Sink into Stupor,natural,Distant Melody,7,6,85.71428571428571
+B3,Sink into Stupor,natural,Flame of Anor,2,2,100.0
+B3,Sink into Stupor,natural,Harmonized Crescendo,5,3,60.0
+B3,Sink into Stupor,natural,"Kwain, Itinerant Meddler",1,0,0.0
+B3,Sink into Stupor,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Sink into Stupor,natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,Sink into Stupor,natural,Unexpected Windfall,2,0,0.0
+B3,Sink into Stupor,natural,Valakut Awakening,6,3,50.0
+B3,Sink into Stupor,natural,loot,7,3,42.857142857142854
+B3,Sink into Stupor,natural,opening,20,7,35.0
+B3,Sink into Stupor,natural,turn,25,11,44.0
+B3,Sink into Stupor,selection,Gleam of Death,3,3,100.0
+B3,Spark Double,natural,Archmage Emeritus,8,8,100.0
+B3,Spark Double,natural,Archmage of Runes,5,3,60.0
+B3,Spark Double,natural,Azami,1,1,100.0
+B3,Spark Double,natural,Big Score,2,2,100.0
+B3,Spark Double,natural,Distant Melody,4,2,50.0
+B3,Spark Double,natural,Flame of Anor,2,1,50.0
+B3,Spark Double,natural,Harmonized Crescendo,10,6,60.0
+B3,Spark Double,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Spark Double,natural,Sea Gate Restoration,2,0,0.0
+B3,Spark Double,natural,Unexpected Windfall,1,1,100.0
+B3,Spark Double,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Spark Double,natural,loot,4,3,75.0
+B3,Spark Double,natural,opening,19,6,31.57894736842105
+B3,Spark Double,natural,turn,35,14,40.0
+B3,Spark Double,selection,Expressive Iteration,1,0,0.0
+B3,Spectator Seating,natural,Arcane Denial,1,1,100.0
+B3,Spectator Seating,natural,Archmage Emeritus,4,2,50.0
+B3,Spectator Seating,natural,Azami,4,2,50.0
+B3,Spectator Seating,natural,Big Score,3,2,66.66666666666667
+B3,Spectator Seating,natural,Distant Melody,4,2,50.0
+B3,Spectator Seating,natural,Flame of Anor,1,1,100.0
+B3,Spectator Seating,natural,Harmonized Crescendo,11,6,54.54545454545455
+B3,Spectator Seating,natural,Jori En,2,2,100.0
+B3,Spectator Seating,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Spectator Seating,natural,Minas Tirith,1,0,0.0
+B3,Spectator Seating,natural,"Niv-Mizzet, Parun",5,5,100.0
+B3,Spectator Seating,natural,Sea Gate Restoration,3,1,33.333333333333336
+B3,Spectator Seating,natural,Unexpected Windfall,2,1,50.0
+B3,Spectator Seating,natural,loot,4,1,25.0
+B3,Spectator Seating,natural,opening,24,9,37.5
+B3,Spectator Seating,natural,turn,23,12,52.17391304347826
+B3,Spectator Seating,selection,Expressive Iteration,1,1,100.0
+B3,Spectator Seating,selection,Flow State,1,0,0.0
+B3,Spectator Seating,selection,Stock Up,3,3,100.0
+B3,Spellseeker,bounce,bounce,1,1,100.0
+B3,Spellseeker,natural,Arcane Denial,3,1,33.333333333333336
+B3,Spellseeker,natural,Archmage Emeritus,2,2,100.0
+B3,Spellseeker,natural,Archmage of Runes,7,3,42.857142857142854
+B3,Spellseeker,natural,Azami,5,3,60.0
+B3,Spellseeker,natural,Big Score,1,1,100.0
+B3,Spellseeker,natural,Distant Melody,2,2,100.0
+B3,Spellseeker,natural,Flame of Anor,2,2,100.0
+B3,Spellseeker,natural,Harmonized Crescendo,8,6,75.0
+B3,Spellseeker,natural,"Kwain, Itinerant Meddler",1,0,0.0
+B3,Spellseeker,natural,Sea Gate Restoration,3,1,33.333333333333336
+B3,Spellseeker,natural,Unexpected Windfall,1,1,100.0
+B3,Spellseeker,natural,Valakut Awakening,5,1,20.0
+B3,Spellseeker,natural,opening,32,14,43.75
+B3,Spellseeker,natural,turn,35,15,42.857142857142854
+B3,Spellseeker,selection,Flow State,3,1,33.333333333333336
+B3,Spellseeker,selection,Stock Up,2,1,50.0
+B3,Steam Vents,fetch,fetch,18,11,61.111111111111114
+B3,Steam Vents,natural,Archmage Emeritus,7,5,71.42857142857143
+B3,Steam Vents,natural,Archmage of Runes,3,1,33.333333333333336
+B3,Steam Vents,natural,Big Score,1,1,100.0
+B3,Steam Vents,natural,Distant Melody,2,0,0.0
+B3,Steam Vents,natural,Flame of Anor,3,1,33.333333333333336
+B3,Steam Vents,natural,Harmonized Crescendo,8,5,62.5
+B3,Steam Vents,natural,Jori En,1,1,100.0
+B3,Steam Vents,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Steam Vents,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Steam Vents,natural,Sea Gate Restoration,3,3,100.0
+B3,Steam Vents,natural,Unexpected Windfall,1,1,100.0
+B3,Steam Vents,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Steam Vents,natural,loot,4,3,75.0
+B3,Steam Vents,natural,opening,33,15,45.45454545454545
+B3,Steam Vents,natural,turn,23,10,43.47826086956522
+B3,Steam Vents,selection,Flow State,2,1,50.0
+B3,Steam Vents,selection,Stock Up,4,1,25.0
+B3,Stock Up,natural,Archmage Emeritus,3,3,100.0
+B3,Stock Up,natural,Archmage of Runes,5,2,40.0
+B3,Stock Up,natural,Azami,4,1,25.0
+B3,Stock Up,natural,Big Score,1,0,0.0
+B3,Stock Up,natural,Distant Melody,6,4,66.66666666666667
+B3,Stock Up,natural,Flame of Anor,4,4,100.0
+B3,Stock Up,natural,Harmonized Crescendo,11,7,63.63636363636363
+B3,Stock Up,natural,Jori En,2,1,50.0
+B3,Stock Up,natural,"Niv-Mizzet, Parun",3,3,100.0
+B3,Stock Up,natural,Sea Gate Restoration,7,5,71.42857142857143
+B3,Stock Up,natural,Valakut Awakening,2,2,100.0
+B3,Stock Up,natural,loot,1,1,100.0
+B3,Stock Up,natural,opening,18,7,38.888888888888886
+B3,Stock Up,natural,turn,36,18,50.0
+B3,Stock Up,selection,Expressive Iteration,2,1,50.0
+B3,Stock Up,selection,Flow State,2,2,100.0
+B3,Stock Up,selection,Gleam of Death,3,3,100.0
+B3,Storm of Souls,natural,Archmage Emeritus,2,2,100.0
+B3,Storm of Souls,natural,Archmage of Runes,5,2,40.0
+B3,Storm of Souls,natural,Azami,3,3,100.0
+B3,Storm of Souls,natural,Big Score,3,2,66.66666666666667
+B3,Storm of Souls,natural,Distant Melody,4,2,50.0
+B3,Storm of Souls,natural,Flame of Anor,2,2,100.0
+B3,Storm of Souls,natural,Harmonized Crescendo,7,1,14.285714285714286
+B3,Storm of Souls,natural,Jori En,1,1,100.0
+B3,Storm of Souls,natural,"Kwain, Itinerant Meddler",2,2,100.0
+B3,Storm of Souls,natural,Minas Tirith,1,1,100.0
+B3,Storm of Souls,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Storm of Souls,natural,Sea Gate Restoration,4,2,50.0
+B3,Storm of Souls,natural,Valakut Awakening,3,3,100.0
+B3,Storm of Souls,natural,loot,4,1,25.0
+B3,Storm of Souls,natural,opening,28,12,42.857142857142854
+B3,Storm of Souls,natural,turn,23,15,65.21739130434783
+B3,Storm of Souls,selection,Gleam of Death,3,3,100.0
+B3,Stormcarved Coast,natural,Arcane Denial,2,1,50.0
+B3,Stormcarved Coast,natural,Archmage Emeritus,3,1,33.333333333333336
+B3,Stormcarved Coast,natural,Archmage of Runes,3,2,66.66666666666667
+B3,Stormcarved Coast,natural,Azami,1,1,100.0
+B3,Stormcarved Coast,natural,Big Score,2,1,50.0
+B3,Stormcarved Coast,natural,Distant Melody,4,3,75.0
+B3,Stormcarved Coast,natural,Flame of Anor,2,1,50.0
+B3,Stormcarved Coast,natural,Harmonized Crescendo,12,7,58.333333333333336
+B3,Stormcarved Coast,natural,Minas Tirith,1,0,0.0
+B3,Stormcarved Coast,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Stormcarved Coast,natural,Sea Gate Restoration,4,0,0.0
+B3,Stormcarved Coast,natural,Unexpected Windfall,1,1,100.0
+B3,Stormcarved Coast,natural,Valakut Awakening,1,0,0.0
+B3,Stormcarved Coast,natural,loot,7,3,42.857142857142854
+B3,Stormcarved Coast,natural,opening,20,15,75.0
+B3,Stormcarved Coast,natural,turn,21,12,57.142857142857146
+B3,Stormcarved Coast,selection,Expressive Iteration,1,0,0.0
+B3,Stormcarved Coast,selection,Flow State,2,2,100.0
+B3,Stormcarved Coast,selection,Stock Up,3,2,66.66666666666667
+B3,Sunbillow Verge,natural,Archmage Emeritus,6,3,50.0
+B3,Sunbillow Verge,natural,Archmage of Runes,6,4,66.66666666666667
+B3,Sunbillow Verge,natural,Big Score,1,0,0.0
+B3,Sunbillow Verge,natural,Distant Melody,7,6,85.71428571428571
+B3,Sunbillow Verge,natural,Flame of Anor,1,1,100.0
+B3,Sunbillow Verge,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Sunbillow Verge,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Sunbillow Verge,natural,Sea Gate Restoration,5,4,80.0
+B3,Sunbillow Verge,natural,Valakut Awakening,2,0,0.0
+B3,Sunbillow Verge,natural,loot,3,3,100.0
+B3,Sunbillow Verge,natural,opening,24,7,29.166666666666668
+B3,Sunbillow Verge,natural,turn,33,16,48.484848484848484
+B3,Sunbillow Verge,selection,Expressive Iteration,1,1,100.0
+B3,Sunbillow Verge,selection,Flow State,3,3,100.0
+B3,Sunbillow Verge,selection,Stock Up,3,2,66.66666666666667
+B3,Sundown Pass,natural,Arcane Denial,1,0,0.0
+B3,Sundown Pass,natural,Archmage Emeritus,4,4,100.0
+B3,Sundown Pass,natural,Archmage of Runes,3,1,33.333333333333336
+B3,Sundown Pass,natural,Azami,1,1,100.0
+B3,Sundown Pass,natural,Big Score,1,1,100.0
+B3,Sundown Pass,natural,Distant Melody,5,4,80.0
+B3,Sundown Pass,natural,Flame of Anor,1,1,100.0
+B3,Sundown Pass,natural,Harmonized Crescendo,6,3,50.0
+B3,Sundown Pass,natural,Jori En,2,2,100.0
+B3,Sundown Pass,natural,"Kwain, Itinerant Meddler",2,1,50.0
+B3,Sundown Pass,natural,"Niv-Mizzet, Parun",2,1,50.0
+B3,Sundown Pass,natural,Sea Gate Restoration,3,1,33.333333333333336
+B3,Sundown Pass,natural,Unexpected Windfall,1,0,0.0
+B3,Sundown Pass,natural,Valakut Awakening,3,2,66.66666666666667
+B3,Sundown Pass,natural,loot,7,3,42.857142857142854
+B3,Sundown Pass,natural,opening,28,14,50.0
+B3,Sundown Pass,natural,turn,25,10,40.0
+B3,Sundown Pass,selection,Expressive Iteration,2,1,50.0
+B3,Sundown Pass,selection,Flow State,4,3,75.0
+B3,Sundown Pass,selection,Stock Up,2,1,50.0
+B3,Swan Song,natural,Archmage Emeritus,3,1,33.333333333333336
+B3,Swan Song,natural,Archmage of Runes,5,3,60.0
+B3,Swan Song,natural,Azami,3,3,100.0
+B3,Swan Song,natural,Big Score,3,1,33.333333333333336
+B3,Swan Song,natural,Distant Melody,4,4,100.0
+B3,Swan Song,natural,Harmonized Crescendo,8,3,37.5
+B3,Swan Song,natural,Jori En,1,0,0.0
+B3,Swan Song,natural,"Kwain, Itinerant Meddler",2,2,100.0
+B3,Swan Song,natural,Minas Tirith,2,1,50.0
+B3,Swan Song,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Swan Song,natural,Unexpected Windfall,4,4,100.0
+B3,Swan Song,natural,Valakut Awakening,2,2,100.0
+B3,Swan Song,natural,loot,2,1,50.0
+B3,Swan Song,natural,opening,30,14,46.666666666666664
+B3,Swan Song,natural,turn,36,22,61.111111111111114
+B3,Swan Song,selection,Expressive Iteration,1,1,100.0
+B3,Swan Song,selection,Flow State,3,1,33.333333333333336
+B3,Swan Song,selection,Gleam of Death,3,2,66.66666666666667
+B3,Swan Song,selection,Stock Up,2,1,50.0
+B3,Swan Song,tutor,tutor,20,13,65.0
+B3,Talisman of Creativity,natural,Arcane Denial,1,1,100.0
+B3,Talisman of Creativity,natural,Archmage Emeritus,3,3,100.0
+B3,Talisman of Creativity,natural,Archmage of Runes,8,5,62.5
+B3,Talisman of Creativity,natural,Azami,1,1,100.0
+B3,Talisman of Creativity,natural,Big Score,4,1,25.0
+B3,Talisman of Creativity,natural,Distant Melody,6,4,66.66666666666667
+B3,Talisman of Creativity,natural,Flame of Anor,3,2,66.66666666666667
+B3,Talisman of Creativity,natural,Harmonized Crescendo,8,2,25.0
+B3,Talisman of Creativity,natural,Jori En,2,0,0.0
+B3,Talisman of Creativity,natural,"Kwain, Itinerant Meddler",1,1,100.0
+B3,Talisman of Creativity,natural,Minas Tirith,1,1,100.0
+B3,Talisman of Creativity,natural,Sea Gate Restoration,4,4,100.0
+B3,Talisman of Creativity,natural,Unexpected Windfall,2,0,0.0
+B3,Talisman of Creativity,natural,Valakut Awakening,4,1,25.0
+B3,Talisman of Creativity,natural,loot,4,3,75.0
+B3,Talisman of Creativity,natural,opening,15,5,33.333333333333336
+B3,Talisman of Creativity,natural,turn,40,20,50.0
+B3,Talisman of Creativity,selection,Stock Up,2,2,100.0
+B3,Talisman of Progress,natural,Archmage Emeritus,4,2,50.0
+B3,Talisman of Progress,natural,Archmage of Runes,4,3,75.0
+B3,Talisman of Progress,natural,Azami,6,5,83.33333333333333
+B3,Talisman of Progress,natural,Big Score,2,2,100.0
+B3,Talisman of Progress,natural,Distant Melody,5,4,80.0
+B3,Talisman of Progress,natural,Flame of Anor,1,1,100.0
+B3,Talisman of Progress,natural,Harmonized Crescendo,11,5,45.45454545454545
+B3,Talisman of Progress,natural,Jori En,2,2,100.0
+B3,Talisman of Progress,natural,"Niv-Mizzet, Parun",2,1,50.0
+B3,Talisman of Progress,natural,Sea Gate Restoration,2,1,50.0
+B3,Talisman of Progress,natural,Valakut Awakening,1,1,100.0
+B3,Talisman of Progress,natural,loot,2,2,100.0
+B3,Talisman of Progress,natural,opening,20,7,35.0
+B3,Talisman of Progress,natural,turn,34,13,38.23529411764706
+B3,Talisman of Progress,selection,Expressive Iteration,1,1,100.0
+B3,Talisman of Progress,selection,Flow State,2,2,100.0
+B3,Talisman of Progress,selection,Stock Up,2,2,100.0
+B3,"Talrand, Sky Summoner",bounce,bounce,2,1,50.0
+B3,"Talrand, Sky Summoner",natural,Archmage Emeritus,5,2,40.0
+B3,"Talrand, Sky Summoner",natural,Archmage of Runes,9,5,55.55555555555556
+B3,"Talrand, Sky Summoner",natural,Azami,4,3,75.0
+B3,"Talrand, Sky Summoner",natural,Big Score,3,1,33.333333333333336
+B3,"Talrand, Sky Summoner",natural,Distant Melody,5,4,80.0
+B3,"Talrand, Sky Summoner",natural,Flame of Anor,2,1,50.0
+B3,"Talrand, Sky Summoner",natural,Harmonized Crescendo,9,5,55.55555555555556
+B3,"Talrand, Sky Summoner",natural,Jori En,2,2,100.0
+B3,"Talrand, Sky Summoner",natural,"Kwain, Itinerant Meddler",5,3,60.0
+B3,"Talrand, Sky Summoner",natural,Minas Tirith,1,1,100.0
+B3,"Talrand, Sky Summoner",natural,"Niv-Mizzet, Parun",3,3,100.0
+B3,"Talrand, Sky Summoner",natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,"Talrand, Sky Summoner",natural,Unexpected Windfall,3,3,100.0
+B3,"Talrand, Sky Summoner",natural,Valakut Awakening,4,3,75.0
+B3,"Talrand, Sky Summoner",natural,loot,1,1,100.0
+B3,"Talrand, Sky Summoner",natural,opening,19,6,31.57894736842105
+B3,"Talrand, Sky Summoner",natural,turn,34,16,47.05882352941177
+B3,"Talrand, Sky Summoner",selection,Expressive Iteration,1,0,0.0
+B3,"Talrand, Sky Summoner",selection,Flow State,2,1,50.0
+B3,"Talrand, Sky Summoner",selection,Stock Up,1,1,100.0
+B3,Three Tree City,natural,Archmage Emeritus,3,3,100.0
+B3,Three Tree City,natural,Archmage of Runes,6,2,33.333333333333336
+B3,Three Tree City,natural,Azami,4,1,25.0
+B3,Three Tree City,natural,Big Score,1,1,100.0
+B3,Three Tree City,natural,Distant Melody,7,3,42.857142857142854
+B3,Three Tree City,natural,Flame of Anor,2,1,50.0
+B3,Three Tree City,natural,Harmonized Crescendo,8,4,50.0
+B3,Three Tree City,natural,Jori En,4,3,75.0
+B3,Three Tree City,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Three Tree City,natural,Sea Gate Restoration,4,3,75.0
+B3,Three Tree City,natural,Valakut Awakening,4,1,25.0
+B3,Three Tree City,natural,loot,5,4,80.0
+B3,Three Tree City,natural,opening,24,9,37.5
+B3,Three Tree City,natural,turn,28,19,67.85714285714286
+B3,Three Tree City,selection,Expressive Iteration,2,2,100.0
+B3,Three Tree City,selection,Flow State,2,2,100.0
+B3,Three Tree City,selection,Stock Up,2,2,100.0
+B3,Thundering Falls,fetch,fetch,5,4,80.0
+B3,Thundering Falls,natural,Archmage Emeritus,7,4,57.142857142857146
+B3,Thundering Falls,natural,Archmage of Runes,5,1,20.0
+B3,Thundering Falls,natural,Azami,1,0,0.0
+B3,Thundering Falls,natural,Big Score,3,2,66.66666666666667
+B3,Thundering Falls,natural,Distant Melody,4,4,100.0
+B3,Thundering Falls,natural,Flame of Anor,1,1,100.0
+B3,Thundering Falls,natural,Harmonized Crescendo,8,6,75.0
+B3,Thundering Falls,natural,Jori En,2,2,100.0
+B3,Thundering Falls,natural,"Kwain, Itinerant Meddler",2,1,50.0
+B3,Thundering Falls,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Thundering Falls,natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,Thundering Falls,natural,Valakut Awakening,5,2,40.0
+B3,Thundering Falls,natural,loot,3,3,100.0
+B3,Thundering Falls,natural,opening,16,7,43.75
+B3,Thundering Falls,natural,turn,39,19,48.717948717948715
+B3,Thundering Falls,selection,Expressive Iteration,2,2,100.0
+B3,Thundering Falls,selection,Flow State,2,1,50.0
+B3,Thundering Falls,selection,Stock Up,6,1,16.666666666666668
+B3,Training Center,natural,Archmage Emeritus,4,3,75.0
+B3,Training Center,natural,Archmage of Runes,3,1,33.333333333333336
+B3,Training Center,natural,Azami,3,1,33.333333333333336
+B3,Training Center,natural,Big Score,2,1,50.0
+B3,Training Center,natural,Distant Melody,1,0,0.0
+B3,Training Center,natural,Flame of Anor,3,1,33.333333333333336
+B3,Training Center,natural,Harmonized Crescendo,9,5,55.55555555555556
+B3,Training Center,natural,Jori En,3,3,100.0
+B3,Training Center,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Training Center,natural,Sea Gate Restoration,5,3,60.0
+B3,Training Center,natural,Unexpected Windfall,2,2,100.0
+B3,Training Center,natural,Valakut Awakening,3,2,66.66666666666667
+B3,Training Center,natural,loot,3,1,33.333333333333336
+B3,Training Center,natural,opening,26,12,46.15384615384615
+B3,Training Center,natural,turn,29,16,55.172413793103445
+B3,Training Center,selection,Expressive Iteration,2,1,50.0
+B3,Training Center,selection,Flow State,1,1,100.0
+B3,Training Center,selection,Stock Up,7,4,57.142857142857146
+B3,Turbulent Springs,fetch,fetch,1,1,100.0
+B3,Turbulent Springs,natural,Arcane Denial,1,0,0.0
+B3,Turbulent Springs,natural,Archmage Emeritus,3,2,66.66666666666667
+B3,Turbulent Springs,natural,Archmage of Runes,6,4,66.66666666666667
+B3,Turbulent Springs,natural,Azami,2,0,0.0
+B3,Turbulent Springs,natural,Big Score,2,1,50.0
+B3,Turbulent Springs,natural,Distant Melody,5,4,80.0
+B3,Turbulent Springs,natural,Flame of Anor,2,2,100.0
+B3,Turbulent Springs,natural,Harmonized Crescendo,4,2,50.0
+B3,Turbulent Springs,natural,Jori En,3,2,66.66666666666667
+B3,Turbulent Springs,natural,Minas Tirith,2,1,50.0
+B3,Turbulent Springs,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Turbulent Springs,natural,"Ral, Leyline Prodigy",2,1,50.0
+B3,Turbulent Springs,natural,Sea Gate Restoration,6,2,33.333333333333336
+B3,Turbulent Springs,natural,Unexpected Windfall,1,1,100.0
+B3,Turbulent Springs,natural,Valakut Awakening,3,2,66.66666666666667
+B3,Turbulent Springs,natural,loot,3,3,100.0
+B3,Turbulent Springs,natural,opening,20,8,40.0
+B3,Turbulent Springs,natural,turn,28,12,42.857142857142854
+B3,Turbulent Springs,selection,Expressive Iteration,1,1,100.0
+B3,Turbulent Springs,selection,Flow State,1,1,100.0
+B3,Turbulent Springs,selection,Stock Up,5,2,40.0
+B3,Unexpected Windfall,natural,Archmage Emeritus,8,4,50.0
+B3,Unexpected Windfall,natural,Archmage of Runes,4,1,25.0
+B3,Unexpected Windfall,natural,Azami,1,0,0.0
+B3,Unexpected Windfall,natural,Big Score,5,3,60.0
+B3,Unexpected Windfall,natural,Distant Melody,3,1,33.333333333333336
+B3,Unexpected Windfall,natural,Flame of Anor,1,1,100.0
+B3,Unexpected Windfall,natural,Harmonized Crescendo,7,6,85.71428571428571
+B3,Unexpected Windfall,natural,Jori En,2,1,50.0
+B3,Unexpected Windfall,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Unexpected Windfall,natural,Sea Gate Restoration,4,2,50.0
+B3,Unexpected Windfall,natural,Valakut Awakening,4,3,75.0
+B3,Unexpected Windfall,natural,loot,4,2,50.0
+B3,Unexpected Windfall,natural,opening,16,5,31.25
+B3,Unexpected Windfall,natural,turn,28,15,53.57142857142857
+B3,Unexpected Windfall,selection,Expressive Iteration,1,0,0.0
+B3,Unexpected Windfall,selection,Flow State,1,0,0.0
+B3,Unexpected Windfall,selection,Gleam of Death,2,2,100.0
+B3,Unexpected Windfall,selection,Stock Up,1,1,100.0
+B3,Urza's Ruinous Blast,natural,Arcane Denial,1,0,0.0
+B3,Urza's Ruinous Blast,natural,Archmage Emeritus,8,3,37.5
+B3,Urza's Ruinous Blast,natural,Archmage of Runes,6,4,66.66666666666667
+B3,Urza's Ruinous Blast,natural,Azami,3,1,33.333333333333336
+B3,Urza's Ruinous Blast,natural,Big Score,1,1,100.0
+B3,Urza's Ruinous Blast,natural,Distant Melody,5,4,80.0
+B3,Urza's Ruinous Blast,natural,Flame of Anor,1,0,0.0
+B3,Urza's Ruinous Blast,natural,Harmonized Crescendo,8,6,75.0
+B3,Urza's Ruinous Blast,natural,Jori En,2,1,50.0
+B3,Urza's Ruinous Blast,natural,Minas Tirith,1,1,100.0
+B3,Urza's Ruinous Blast,natural,"Niv-Mizzet, Parun",1,1,100.0
+B3,Urza's Ruinous Blast,natural,Sea Gate Restoration,2,1,50.0
+B3,Urza's Ruinous Blast,natural,Valakut Awakening,2,1,50.0
+B3,Urza's Ruinous Blast,natural,loot,4,3,75.0
+B3,Urza's Ruinous Blast,natural,opening,32,18,56.25
+B3,Urza's Ruinous Blast,natural,turn,34,18,52.94117647058823
+B3,Urza's Ruinous Blast,selection,Gleam of Death,4,2,50.0
+B3,Valakut Awakening,natural,Archmage Emeritus,4,2,50.0
+B3,Valakut Awakening,natural,Archmage of Runes,3,2,66.66666666666667
+B3,Valakut Awakening,natural,Azami,4,2,50.0
+B3,Valakut Awakening,natural,Big Score,2,1,50.0
+B3,Valakut Awakening,natural,Distant Melody,4,4,100.0
+B3,Valakut Awakening,natural,Flame of Anor,5,2,40.0
+B3,Valakut Awakening,natural,Harmonized Crescendo,6,3,50.0
+B3,Valakut Awakening,natural,Jori En,3,2,66.66666666666667
+B3,Valakut Awakening,natural,Minas Tirith,1,0,0.0
+B3,Valakut Awakening,natural,"Niv-Mizzet, Parun",5,5,100.0
+B3,Valakut Awakening,natural,Sea Gate Restoration,5,4,80.0
+B3,Valakut Awakening,natural,Unexpected Windfall,1,1,100.0
+B3,Valakut Awakening,natural,loot,3,3,100.0
+B3,Valakut Awakening,natural,opening,25,13,52.0
+B3,Valakut Awakening,natural,turn,27,11,40.74074074074074
+B3,Valakut Awakening,selection,Gleam of Death,1,0,0.0
+B3,Valakut Awakening,selection,Stock Up,2,0,0.0
+B3,"Veyran, Voice of Duality",natural,Archmage Emeritus,5,3,60.0
+B3,"Veyran, Voice of Duality",natural,Archmage of Runes,12,8,66.66666666666667
+B3,"Veyran, Voice of Duality",natural,Azami,3,2,66.66666666666667
+B3,"Veyran, Voice of Duality",natural,Big Score,1,1,100.0
+B3,"Veyran, Voice of Duality",natural,Distant Melody,5,2,40.0
+B3,"Veyran, Voice of Duality",natural,Flame of Anor,1,0,0.0
+B3,"Veyran, Voice of Duality",natural,Harmonized Crescendo,2,2,100.0
+B3,"Veyran, Voice of Duality",natural,Jori En,3,2,66.66666666666667
+B3,"Veyran, Voice of Duality",natural,"Kwain, Itinerant Meddler",4,3,75.0
+B3,"Veyran, Voice of Duality",natural,"Niv-Mizzet, Parun",5,3,60.0
+B3,"Veyran, Voice of Duality",natural,Sea Gate Restoration,3,2,66.66666666666667
+B3,"Veyran, Voice of Duality",natural,Unexpected Windfall,4,2,50.0
+B3,"Veyran, Voice of Duality",natural,Valakut Awakening,4,3,75.0
+B3,"Veyran, Voice of Duality",natural,loot,3,2,66.66666666666667
+B3,"Veyran, Voice of Duality",natural,opening,14,8,57.142857142857146
+B3,"Veyran, Voice of Duality",natural,turn,30,17,56.666666666666664
+B3,"Veyran, Voice of Duality",selection,Expressive Iteration,2,1,50.0
+B3,"Veyran, Voice of Duality",selection,Stock Up,3,1,33.333333333333336
+B3,Vivi Ornitier,bounce,bounce,2,1,50.0
+B3,Vivi Ornitier,natural,Archmage Emeritus,8,6,75.0
+B3,Vivi Ornitier,natural,Archmage of Runes,2,2,100.0
+B3,Vivi Ornitier,natural,Azami,2,1,50.0
+B3,Vivi Ornitier,natural,Big Score,2,0,0.0
+B3,Vivi Ornitier,natural,Distant Melody,3,1,33.333333333333336
+B3,Vivi Ornitier,natural,Flame of Anor,3,2,66.66666666666667
+B3,Vivi Ornitier,natural,Harmonized Crescendo,7,6,85.71428571428571
+B3,Vivi Ornitier,natural,Jori En,1,1,100.0
+B3,Vivi Ornitier,natural,"Kwain, Itinerant Meddler",3,2,66.66666666666667
+B3,Vivi Ornitier,natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,Vivi Ornitier,natural,Sea Gate Restoration,4,1,25.0
+B3,Vivi Ornitier,natural,Unexpected Windfall,1,1,100.0
+B3,Vivi Ornitier,natural,Valakut Awakening,5,2,40.0
+B3,Vivi Ornitier,natural,loot,6,4,66.66666666666667
+B3,Vivi Ornitier,natural,opening,13,8,61.53846153846154
+B3,Vivi Ornitier,natural,turn,35,21,60.0
+B3,Vivi Ornitier,selection,Expressive Iteration,2,1,50.0
+B3,Vivi Ornitier,selection,Flow State,2,2,100.0
+B3,Vivi Ornitier,selection,Stock Up,5,2,40.0
+B3,"Vraska, Soul of Stone",natural,Arcane Denial,1,1,100.0
+B3,"Vraska, Soul of Stone",natural,Archmage Emeritus,5,3,60.0
+B3,"Vraska, Soul of Stone",natural,Archmage of Runes,5,2,40.0
+B3,"Vraska, Soul of Stone",natural,Azami,5,3,60.0
+B3,"Vraska, Soul of Stone",natural,Big Score,2,2,100.0
+B3,"Vraska, Soul of Stone",natural,Distant Melody,5,1,20.0
+B3,"Vraska, Soul of Stone",natural,Flame of Anor,3,0,0.0
+B3,"Vraska, Soul of Stone",natural,Harmonized Crescendo,13,8,61.53846153846154
+B3,"Vraska, Soul of Stone",natural,"Niv-Mizzet, Parun",2,2,100.0
+B3,"Vraska, Soul of Stone",natural,"Ral, Leyline Prodigy",1,1,100.0
+B3,"Vraska, Soul of Stone",natural,Sea Gate Restoration,8,6,75.0
+B3,"Vraska, Soul of Stone",natural,Unexpected Windfall,1,1,100.0
+B3,"Vraska, Soul of Stone",natural,Valakut Awakening,4,3,75.0
+B3,"Vraska, Soul of Stone",natural,loot,4,3,75.0
+B3,"Vraska, Soul of Stone",natural,opening,23,13,56.52173913043478
+B3,"Vraska, Soul of Stone",natural,turn,34,18,52.94117647058823
+B3,"Vraska, Soul of Stone",selection,Expressive Iteration,1,0,0.0
+B3,"Vraska, Soul of Stone",selection,Flow State,1,1,100.0
+B3,"Vraska, Soul of Stone",selection,Stock Up,1,0,0.0
+B3,World at War,natural,Arcane Denial,1,0,0.0
+B3,World at War,natural,Archmage Emeritus,7,6,85.71428571428571
+B3,World at War,natural,Archmage of Runes,4,3,75.0
+B3,World at War,natural,Azami,2,2,100.0
+B3,World at War,natural,Big Score,1,1,100.0
+B3,World at War,natural,Distant Melody,3,3,100.0
+B3,World at War,natural,Flame of Anor,4,3,75.0
+B3,World at War,natural,Harmonized Crescendo,9,5,55.55555555555556
+B3,World at War,natural,Jori En,3,3,100.0
+B3,World at War,natural,"Kwain, Itinerant Meddler",4,2,50.0
+B3,World at War,natural,Sea Gate Restoration,3,0,0.0
+B3,World at War,natural,Unexpected Windfall,2,1,50.0
+B3,World at War,natural,Valakut Awakening,2,1,50.0
+B3,World at War,natural,loot,5,3,60.0
+B3,World at War,natural,opening,21,9,42.857142857142854
+B3,World at War,natural,turn,28,11,39.285714285714285
+B3,World at War,selection,Gleam of Death,6,4,66.66666666666667

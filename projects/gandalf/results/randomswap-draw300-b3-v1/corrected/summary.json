@@ -1,0 +1,21 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Gandalf B3 \u00b7 Random swaps (corrected)",
+  "description": "One random protected cut per game. All 12 candidates reached 300 valid natural/fetch draws. Tutor access is separate. Limits are excluded from all rates. The independent baseline is separate.",
+  "outcomes": {
+    "B3": {
+      "loss": 6124,
+      "win": 5089,
+      "limit": 44
+    }
+  },
+  "technical_limits": 44,
+  "baseline_outcomes": {
+    "loss": 162,
+    "win": 138
+  },
+  "baseline_excluded": 0,
+  "draw_definition": "Natural and fetch access; fetch also counts as played. Tutor and selection tracked separately.",
+  "rank_definition": "Competition ranks, minimum N=20; rank sum within this cohort.",
+  "limitations": "Conditional rates do not identify causal swap effects. No new independent sample in replay."
+}
