@@ -59,19 +59,58 @@ class ThroughputPilot(MentorPilot):
         original = self.labels.get(p.uid)
         if original in CLONES and not getattr(p, "copy_name", None):
             options = self.copy_options(exclude=p)
+            if original == "Sakashima the Impostor":
+                options += [q for q in self.units() if self.owner(q) != 0]
             if options:
                 target = max(options, key=self.copy_value)
-                p.copy_name = self.permanent_name(target)
+                target_name = self.permanent_name(target)
+                if target_name not in self.data:
+                    # Opponent profiles expose characteristics, not full card text.
+                    target_name = "@opponent-copy-" + str(target.uid)
+                    types = " ".join(getattr(target, "extra_types", ()))
+                    self.data[target_name] = dict(name=target_name, type_line="Creature" +
+                        (" — " + types if types else ""), power=str(target.base_power or target.power),
+                        toughness=str(target.base_tough or target.tough), keywords=list(target.traits),
+                        mana_cost="", cmc=0)
+                p.copy_name = target_name
                 p.copy_nonlegendary = original == "Spark Double"
-                d = self.permanent_data(target)
+                d = self.data[target_name] if target_name.startswith("@opponent-copy-") else self.permanent_data(target)
                 p.base_power = int(d.get("power", 0))
                 p.base_tough = int(d.get("toughness", 0))
-                p.base_traits = target.base_traits
+                p.base_traits = target.base_traits or target.traits
                 p.card_types = set(target.card_types)
                 if original == "Spark Double":
                     p.plus_counters = 1
                 self.refresh_stats()
         super().on_enter(p)
+
+    def activate_sakashima(self, p):
+        if (self.owner(p) != 0 or self.labels.get(p.uid) != "Sakashima the Impostor"
+                or not getattr(p, "copy_name", None) or not self.can_pay("{2}{U}{U}")):
+            return False
+        if not self.pay_cost("{2}{U}{U}"):
+            return False
+        if not hasattr(self, "sakashima_returns"):
+            self.sakashima_returns = []
+        self.sakashima_returns.append(p)
+        self.note("activate", card="Sakashima the Impostor", ability="return at next end step")
+        return True
+
+    def use_utility(self):
+        super().use_utility()
+        # Reuse an ETB copy only when it provides value and mana is available.
+        for p in list(self.pieces(0)):
+            if (self.labels.get(p.uid) == "Sakashima the Impostor"
+                    and self.permanent_name(p) == "Spellseeker"
+                    and len(self.hand) < 4 and self.can_pay("{2}{U}{U}")):
+                self.activate_sakashima(p)
+
+    def end_copy_effects(self):
+        super().end_copy_effects()
+        for p in getattr(self, "sakashima_returns", []):
+            if self.owner(p) == 0:
+                self.remove(p, "bounce", "Sakashima return", 0)
+        self.sakashima_returns = []
 
     def permanent_data(self, p):
         d = super().permanent_data(p)

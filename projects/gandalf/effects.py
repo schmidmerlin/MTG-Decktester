@@ -310,7 +310,11 @@ class GandalfEffects:
             if instant and n == "Ral, Monsoon Mage" and not getattr(p, "face", 0) and self.active == 0:
                 def ral(p=p):
                     if self.r.randrange(2):
-                        self.transform(p)
+                        if self.owner(p) == 0 and not getattr(p, "face", 0):
+                            # Ral returns as a new transformed permanent.
+                            self.players[0].board.remove(p)
+                            q = self.put("Ral, Monsoon Mage")
+                            self.transform(q)
                     else:
                         self.players[0].life -= 1
                 effects.append(ral)
@@ -728,6 +732,8 @@ class GandalfEffects:
         self.turn_flags.clear()
         self.spells_in_grave_exile.clear()
         self.flashback_until_end = None
+        if hasattr(self, "ral_free_exile"):
+            self.ral_free_exile.clear()
         self.playable_exile = []
         for p, owner in getattr(self, "stolen", []):
             if self.owner(p) == 0:

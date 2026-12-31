@@ -186,6 +186,8 @@ class GandalfPilotBase(ActivatedAbilities, GandalfEffects, DiagnosticTable):
                 self.exile.remove(key)
             else:
                 self.playable_exile.remove(key)
+                if key in self.exile:
+                    self.exile.remove(key)
         self.cast_log.append(key)
         self.note("cast", card=key, free=free, cost=cost)
         uncounterable = getattr(self, "last_uncounterable", False)
@@ -210,7 +212,7 @@ class GandalfPilotBase(ActivatedAbilities, GandalfEffects, DiagnosticTable):
     def cast_from_hand(self, key, *, free=False, x=0, origin=None):
         origin = origin or ("hand" if key in self.hand else "exile" if key in self.playable_exile
                             else "persistent_exile" if key in self.adventure_exile or key in self.flameshape_exile else "")
-        zone = (self.hand if origin in ("hand", "copy", "grave", "adventure")
+        zone = (self.hand if origin in ("hand", "copy", "rebound", "grave", "adventure")
                 else self.adventure_exile if origin == "persistent_exile" and key in self.adventure_exile
                 else self.flameshape_exile if origin == "persistent_exile" else self.playable_exile)
         if not origin or key not in zone:
@@ -239,6 +241,8 @@ class GandalfPilotBase(ActivatedAbilities, GandalfEffects, DiagnosticTable):
             return False
         self.next_spell_reduction = 0
         zone.remove(key)
+        if origin == "exile" and key in self.exile:
+            self.exile.remove(key)
         if origin == "persistent_exile":
             self.exile.remove(key)
         if origin in ("hand", "adventure"):
@@ -365,7 +369,7 @@ class GandalfPilotBase(ActivatedAbilities, GandalfEffects, DiagnosticTable):
                 cost = spell_face(self.data[k]).get("mana_cost", "")
                 # Probe without changing the battlefield.
                 reduction = self.spell_reduction(k) + (len(self.units()) if k == "Blasphemous Act" else 0)
-                if not self.can_pay(cost, card=k, tax=2*self.command_casts if k == GANDALF else 0,
+                if not (k in getattr(self, "ral_free_exile", set()) and k in self.playable_exile) and not self.can_pay(cost, card=k, tax=2*self.command_casts if k == GANDALF else 0,
                                     reduction=reduction):
                     continue
                 choices.append((score, k))
@@ -377,7 +381,10 @@ class GandalfPilotBase(ActivatedAbilities, GandalfEffects, DiagnosticTable):
             if hasattr(self, "record_main_choice"):
                 self.record_main_choice(choices, k)
             typ = spell_type(self.data[k])
-            ok = self.cast_from_hand(k) if {"Instant", "Sorcery"} & set(typ.split()) else self.cast_permanent(k, command=k == GANDALF)
+            free_exile = k in getattr(self, "ral_free_exile", set()) and k in self.playable_exile
+            ok = self.cast_from_hand(k, free=free_exile) if {"Instant", "Sorcery"} & set(typ.split()) else self.cast_permanent(k, command=k == GANDALF)
+            if ok and free_exile:
+                self.ral_free_exile.discard(k)
             if not ok:
                 break
             self.resolve_gandalf_triggers()
@@ -468,8 +475,13 @@ class GandalfPilotBase(ActivatedAbilities, GandalfEffects, DiagnosticTable):
         self.resolve_gandalf_triggers()
         for key in list(self.rebound):
             self.rebound.remove(key)
+            if key not in self.exile:
+                continue
+            self.exile.remove(key)
             self.hand.append(key)
-            self.cast_from_hand(key, free=True, origin="copy")
+            if not self.cast_from_hand(key, free=True, origin="rebound"):
+                self.hand.remove(key)
+                self.exile.append(key)
         for item in list(self.suspended):
             item[1] -= 1
             if item[1] == 0:
@@ -613,8 +625,13 @@ class GandalfPilotBase(ActivatedAbilities, GandalfEffects, DiagnosticTable):
             self.delayed_draws = getattr(self, "delayed_draws", 0) + 1
         if k in ("Mana Drain", "Mana Sculpt"):
             ctx = getattr(self, "counter_context", None)
-            if ctx and ctx[0] and ctx[1] == "commander":
-                amount = self.commander_cost(ctx[0])
+            if ctx and ctx[0] is not None:
+                if ctx[1] == "commander":
+                    amount = self.commander_cost(ctx[0])
+                else:
+                    amount = next((e.get("cost", 0) for e in reversed(self.log)
+                                   if e.get("event") == "mana" and e.get("player") == ctx[0]
+                                   and e.get("reason") in ("unit", "engine", "spell", "ramp", "part", "stax")), 0)
                 if k == "Mana Drain" or self.wizard_count():
                     self.delayed_mana = getattr(self, "delayed_mana", 0) + amount
         if k == "Swan Song":

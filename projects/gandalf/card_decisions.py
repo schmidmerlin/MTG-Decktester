@@ -9,6 +9,45 @@ RECOVERY = {"Mizzix's Mastery", "Flashback", "Mnemonic Deluge", "Surge to Victor
 
 
 class CardDecisionPolicy:
+    def flashback_target(self):
+        options = [k for k in self.graveyard
+                   if {"Instant", "Sorcery"} & set(spell_type(self.data[k]).split())
+                   and k not in COUNTERS]
+        def score(k):
+            cost = self.data[k].get("mana_cost", "")
+            payable = self.can_pay(cost, card=k, reduction=self.spell_reduction(k))
+            plan = self.plan_spell(k) if k != "Flashback" else None
+            return (bool(payable and plan and plan.score > 0),
+                    self.tutor_score(k) + (plan.score if plan else -10) - self.data[k]["cmc"] / 2, k)
+        return max(options, key=score) if options else None
+
+    def intuition_pile(self):
+        ranked = sorted(set(self.library), key=lambda k: (-self.gift_hand_value(k), k))
+        shortlist = list(dict.fromkeys(ranked[:9] + [k for k in ranked if k in RECOVERY]))
+        if not shortlist:
+            return ()
+        def worst(pile):
+            return min(self.gift_hand_value(hand) +
+                       sum(self.gift_grave_value(k, (hand,), pile) for k in pile if k != hand)
+                       for hand in pile)
+        return max(combinations(shortlist, min(3, len(shortlist))),
+                   key=lambda pile: (worst(pile), tuple(sorted(pile))))
+
+    def jeska_plan(self):
+        opponents = [i for i in self.live() if i]
+        if not opponents:
+            return Plan("Jeska's Will", modes=("exile",), score=4)
+        target = max(opponents, key=lambda i: self.players[i].stock)
+        mana = self.players[target].stock
+        commander = any(p.commander for p in self.pieces(0))
+        if commander:
+            modes = ("mana", "exile")
+        else:
+            expensive = any(3 <= self.data[k]["cmc"] <= mana + 2
+                            and not self.is_land_option(k) for k in self.hand if k != "Jeska's Will")
+            modes = ("mana",) if mana >= 3 and expensive else ("exile",)
+        return Plan("Jeska's Will", modes=modes, targets=(target,) if "mana" in modes else (), score=6)
+
     def step_through_plan(self):
         targets = [p for p in self.units() if self.legal(p, "bounce", 0)]
         if len(targets) < 2:
@@ -24,6 +63,11 @@ class CardDecisionPolicy:
         return Plan("Step Through", targets=selected, score=score) if score > 0 else None
 
     def plan_spell(self, key, stack_spell=None):
+        if key == "Flashback":
+            target = self.flashback_target()
+            return Plan(key, targets=(target,), score=6) if target else None
+        if key == "Jeska's Will":
+            return self.jeska_plan()
         if key == "Step Through":
             return self.step_through_plan()
         return super().plan_spell(key, stack_spell)
@@ -113,6 +157,32 @@ class CardDecisionPolicy:
         return max(piles, key=lambda p: (self.gift_split(p)[0], len(p), tuple(sorted(p))))
 
     def resolve_spell(self, key, plan):
+        if key == "Intuition":
+            pile = self.intuition_pile()
+            if not pile:
+                return
+            hand = min(pile, key=lambda k: (
+                self.gift_hand_value(k) + sum(self.gift_grave_value(q, (k,), pile)
+                                             for q in pile if q != k), k))
+            for k in pile:
+                self.library.remove(k)
+                if k == hand:
+                    self.hand.append(k)
+                    self.note("access", card=k, source=key, source_kind="tutor")
+                else:
+                    self.graveyard.append(k)
+            self.r.shuffle(self.library)
+            self.note("intuition_pile", pile=list(pile), hand=hand)
+            return
+        if key == "Jeska's Will":
+            if "mana" in plan.modes and plan.targets and plan.targets[0] in self.live():
+                self.mana_pool.extend("R" * self.players[plan.targets[0]].stock)
+            if "exile" in plan.modes:
+                for _ in range(min(3, len(self.library))):
+                    k = self.library.pop()
+                    self.exile.append(k)
+                    self.playable_exile.append(k)
+            return
         if key == "Step Through":
             for p in plan.targets:
                 if p.kind == "unit" and self.legal(p, "bounce", 0):

@@ -20,6 +20,7 @@ class V1Cards:
         self.no_nonflying_blocks = False
         self.restricted_mana = []
         self.ral_discount = 0
+        self.ral_free_exile = set()
 
     def land_sources(self):
         from .mana import Source, TYPES
@@ -73,18 +74,33 @@ class V1Cards:
             if extra:
                 del self.mana_pool[-len(extra):]
 
+    def ashling_mana_color(self):
+        # Evaluate only visible cards and legally spendable mana.
+        old = list(self.restricted_mana)
+        scores = []
+        for color in "WUR":
+            self.restricted_mana[:] = old + [(color, "large")] * 2
+            playable = [k for k in self.hand if self.data[k]["cmc"] >= 4
+                        and {"Instant", "Sorcery", "Creature", "Artifact", "Enchantment"} & set(spell_type(self.data[k]).split())]
+            score = sum(1 + self.data[k]["cmc"] / 10 for k in playable
+                        if self.can_pay(self.data[k].get("mana_cost", ""), card=k,
+                                        reduction=self.spell_reduction(k)))
+            scores.append((score, color == "R", color))
+        self.restricted_mana[:] = old
+        return max(scores)[2]
+
     def ashling_start(self):
         for p in list(self.pieces(0)):
             if self.permanent_name(p) != "Ashling, Rekindled":
                 continue
             if getattr(p, "face", 0):
-                self.restricted_mana.extend([("R", "large")] * 2)
+                self.restricted_mana.extend([(self.ashling_mana_color(), "large")] * 2)
                 if self.can_pay("{R}") and self.pay_cost("{R}"):
                     self.transform(p)
                     self.queue_ability(p, "Ashling loot", self.loot_one)
             elif self.can_pay("{U}") and self.pay_cost("{U}"):
                 self.transform(p)
-                self.restricted_mana.extend([("R", "large")] * 2)
+                self.restricted_mana.extend([(self.ashling_mana_color(), "large")] * 2)
 
     def try_accelerate(self):
         if super().try_accelerate():
@@ -108,12 +124,18 @@ class V1Cards:
         super().before_combat(active)
         if active != 0 or self.winner is not None:
             return
-        for key in ("Savage Beating", "Great Train Heist"):
+        for key in ("Great Train Heist",):
             if key not in self.hand or len(self.units(0)) < 2:
                 continue
             plan = self.plan_spell(key)
             if plan and self.cast_from_hand(key):
                 self.resolve_gandalf_triggers()
+
+    def after_attackers(self, active, attacks):
+        super().after_attackers(active, attacks)
+        if (active == 0 and attacks and self.winner is None and "Savage Beating" in self.hand
+                and self.cast_from_hand("Savage Beating")):
+            self.resolve_gandalf_triggers()
 
     def hold_spell(self, key):
         if key in ("Savage Beating", "Great Train Heist") and self.phase == "main":
@@ -126,7 +148,13 @@ class V1Cards:
         if key == "Savage Beating":
             if self.phase != "combat" or self.active != 0:
                 return None
-            return Plan(key, modes=("double", "combat") if self.can_pay("{1}{R}") else ("double",), score=9)
+            if self.can_pay("{1}{R}"):
+                modes = ("double", "combat")
+            else:
+                tapped = sum(p.power for p in self.units(0) if p.tapped)
+                untapped = sum(p.power for p in self.units(0) if not p.tapped)
+                modes = ("combat",) if tapped > untapped else ("double",)
+            return Plan(key, modes=modes, score=9)
         if key == "Great Train Heist":
             if self.phase == "combat" and self.active == 0 and self.can_pay("{2}{R}"):
                 return Plan(key, modes=("combat",), score=9)
@@ -155,7 +183,7 @@ class V1Cards:
             if len(spells) >= 3 and self.can_pay("{5}{R}{R}{R}", card=key, reduction=reduction):
                 return Plan(key, modes=("overload",), targets=tuple(spells), score=12)
         if key == "Savage Beating":
-            modes = ("double", "combat") if self.can_pay(base + "{1}{R}", reduction=reduction, card=key) else ("double",)
+            modes = ("double", "combat") if self.can_pay(base + "{1}{R}", reduction=reduction, card=key) else plan.modes
             return Plan(key, modes=modes, score=plan.score)
         if key != "Great Train Heist":
             return plan
@@ -338,11 +366,26 @@ class V1Cards:
                             self.exile.append(k)
                             if {"Instant", "Sorcery"} & set(spell_type(self.data[k]).split()):
                                 self.playable_exile.append(k)
-                    elif p.loyalty >= 2 and len(self.hand) < 3 and any(
-                            "U" in self.permanent_data(q).get("colors", ()) for q in self.pieces(0) if q is not p):
+                                self.ral_free_exile.add(k)
+                    elif p.loyalty >= 2 and (
+                            (len(self.hand) < 3 and any(
+                                "U" in self.permanent_data(q).get("colors", ()) for q in self.pieces(0) if q is not p))
+                            or any(self.owner(q) and q.tough - q.damage <= 2
+                                   and self.legal(q, "damage", 0) for q in self.units())):
                         p.loyalty -= 2
-                        self.damage_opponent(2, "Ral, Leyline Prodigy")
-                        self.draw("Ral, Leyline Prodigy")
+                        targets = [q for q in self.units() if self.owner(q)
+                                   and q.tough - q.damage <= 2 and self.legal(q, "damage", 0)]
+                        if targets:
+                            q = max(targets, key=self.value)
+                            amount = max(1, q.tough - q.damage)
+                            self.deal_to_piece(q, amount, "Ral, Leyline Prodigy")
+                            if amount < 2:
+                                self.damage_opponent(2 - amount, "Ral, Leyline Prodigy")
+                        else:
+                            self.damage_opponent(2, "Ral, Leyline Prodigy")
+                        if any("U" in self.permanent_data(q).get("colors", ())
+                               for q in self.pieces(0) if q is not p):
+                            self.draw("Ral, Leyline Prodigy")
                     else:
                         p.loyalty += 1
                         self.ral_discount += 1
