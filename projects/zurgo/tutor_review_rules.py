@@ -31,6 +31,14 @@ def played_priors():
                 for r in csv.DictReader(f) if r['played_n'] and int(r['played_n']) >= 20}
 
 
+@lru_cache(maxsize=1)
+def target_played_priors():
+    # Frozen review snapshot used to select the current whitelist.
+    with Path(__file__).with_name('tutor_target_review.csv').open() as f:
+        return {r['card']: (int(r['played_wins']), int(r['played_n']))
+                for r in csv.DictReader(f) if int(r['played_n']) >= 20}
+
+
 def intent_data():
     return dict(name=INTENT, mana_cost='{1}{B}', cmc=2, type_line='Sorcery',
                 oracle_text='As an additional cost to cast this spell, sacrifice a creature. Search your library for a card, put that card into your hand, then shuffle.',
@@ -62,118 +70,78 @@ class TutorPilot(TutorPlanning, GcPilot):
                     zurgo=zurgo, lands=len(self.lands()), budget=budget)
 
     def tutor_score(self, key, tutor):
+        """Score the next useful play using visible state, with WR as a tie-breaker."""
         name = self.cards[key]['name']
+        if name not in targets.TUTOR_TARGETS:
+            return -100
         ctx = self.tutor_context(tutor)
         board, hand, units = ctx['board'], ctx['hand'], ctx['units']
-        tokens, lands, budget = ctx['tokens'], ctx['lands'], ctx['budget']
-        top = tutor in ('Vampiric Tutor', 'Enlightened Tutor')
-        # Played WR is conditional on deployment. Shrink it and keep it a
-        # secondary signal behind immediate legal and strategic needs.
-        wins, n = played_priors().get(name, (0, 0))
-        rate = (wins + 50 * .40) / (n + 50)
-        score = 12 * (rate - .40)
+        count = len(units)
+        small = sum(1 for u in units if u.power <= 2)
+        zurgo = ctx['zurgo']
+        # Current board is visible. Do not inspect library order or hidden hands.
+        attack_power = sum(max(0, u.power) for u in units)
+        wins, n = target_played_priors().get(name, (0, 0))
+        # Conditional Played WR is a small, shrunk tie-breaker.
+        score = 8 * ((wins + 20) / (n + 50) - .40)
         if name in hand or name in board:
-            score -= 12
-        if self.cards[key]['kind'] == 'land':
-            missing_land = not any(self.cards[k]['kind'] == 'land' for k in self.hand)
-            return score + (7 if lands < 3 and missing_land else -7) - (4 if top else 0)
-
-        cost = self.cards[key]['cost']
-        free = name == 'Flawless Maneuver' and ctx['zurgo']
-        affordable = free or self.tutor_affordable(name)
-        if not top:
-            score += 2 if affordable and (free or cost <= budget) else -3
-        elif cost > max(lands + 1, budget):
-            score -= 3
-        # A topdeck usually needs another draw and is less useful for an
-        # immediate response. Never assume the library's unknown next card.
-        if top:
-            score -= 1
-
-        finishers = targets.FINISHERS
-        proactive = targets.PROACTIVE
-        tokens_engines = targets.TOKEN_ENGINES
-        outlets = targets.OUTLETS
-        protection = targets.PROTECTION
-        ramp = targets.RAMP
-        death = targets.DEATH
-        interaction = targets.INTERACTION
-        # Count pieces already available in hand or on the battlefield.
-        available = board | hand
-        board_engines = board & tokens_engines
-        hand_engines = hand & tokens_engines
-        # Infer the next useful play from visible resources and cards in hand.
-        # Prefer a complementary piece when the intended play is already held.
-        playable_hand = {self.cards[k]['name'] for k in self.hand
-                         if self.cards[k]['kind'] != 'land'
-                         and self.cards[k]['name'] not in TUTORS
-                         and self.cards[k]['cost'] <= budget}
-        if lands < 3 and not any(self.cards[k]['kind'] == 'land' for k in self.hand):
-            goal = 'mana'
-        elif ctx['zurgo'] and (tokens or board_engines) and not available & outlets:
-            goal = 'sac_draw'
-        elif len(units) >= 3 and not available & protection:
-            goal = 'protect'
-        elif len(units) >= 2 and (board_engines or playable_hand & proactive):
-            goal = 'finish'
-        else:
-            goal = 'develop'
-        goal_roles = {'mana': ramp, 'sac_draw': outlets, 'protect': protection,
-                      'finish': finishers, 'develop': proactive}
-        if name in goal_roles[goal]:
-            score += 3
-        # If the hand already executes this goal, favour a complementary card.
-        if playable_hand & goal_roles[goal] and name in goal_roles[goal]:
-            score -= 4
-        if goal == 'develop' and name in finishers and len(units) < 2:
-            score -= 2
-        if goal == 'finish' and name in proactive:
-            score -= 2
-        if name in finishers:
-            score += min(6, len(units) + tokens) if len(units) >= 2 else -1
-            if available & finishers:
+            return score - 20
+        if name == 'Arabella, Abandoned Doll':
+            # Develop only when a proactive play is missing. Her attack
+            # trigger scales with other small creatures already in play.
+            has_development = bool((board | hand) & targets.PROACTIVE)
+            score += (5 if count < 2 else 2) + min(3, small)
+            if has_development:
+                score -= 5
+            if ctx['lands'] < 3 and ctx['budget'] < 2:
                 score -= 3
-        if name in proactive:
-            score += 5 if not board_engines and not hand_engines else 1
-            if len(units) < 2:
+        elif name == 'Battle Angels of Tyr':
+            # A second threat with evasion is useful on a sparse board,
+            # provided the next turn can support its four-mana cost.
+            score += 4 if count < 2 else 1
+            if (board | hand) & targets.PROACTIVE:
+                score -= 3
+        elif name in targets.FINISHERS:
+            # Combat payoffs require an attack base. A single small creature
+            # does not justify spending a tutor on an expensive finisher.
+            score += -6 if count < 2 else min(7, count + attack_power // 3)
+            if (board | hand) & targets.FINISHERS:
+                score -= 4
+            if name == 'Blade Historian' and count >= 3:
                 score += 2
-        if name in ramp:
-            score += 5 if lands < 4 and not available & ramp else -1
-        if name in outlets:
-            # Zurgo draws only when an attacking token leaves. An outlet
-            # enables that timing when an attack/token source is available.
-            engine_ready = tokens > 0 or bool(board_engines)
-            if not available & outlets and ctx['zurgo'] and engine_ready:
-                score += 6
-            elif not available & outlets and (engine_ready or hand_engines):
-                score += 2
+            if name in ('Aurelia, the Warleader', 'Karlach, Fury of Avernus') and count >= 2:
+                score += 1
+        elif name in targets.PROTECTION:
+            # Reserve a shield for a valuable board with no protection
+            # already held. Three expendable tokens alone do not justify it.
+            valuable = sum(1 for u in units if u.commander or
+                           (not u.token and self.value(u) >= 5))
+            if not valuable or (board | hand) & targets.PROTECTION:
+                score -= 5
             else:
-                score -= 2
-        if name in death:
-            score += min(4, tokens + len(units) // 2)
-            score += 2 if not available & death else -2
-        if name in protection:
-            wide = len(units) >= 3
-            score += (min(6, len(units)) + (2 if ctx['zurgo'] else 0)) if wide else -3
-            if available & protection:
-                score -= 3
-            if name == 'Flawless Maneuver' and ctx['zurgo']:
-                score += 2
-            if name == "Teferi's Protection" and not wide:
-                score -= 1
-            if top:
-                score -= 2
-        if name in interaction:
-            score += 3 if self.spell_candidates(name) else -3
-            if available & interaction:
-                score -= 2
-        if name in TUTORS:
-            score -= 5
+                score += min(4, valuable * 2) + (1 if count >= 3 else 0)
+            if name == 'Flawless Maneuver':
+                score += 1 if zurgo else -2
+            if name == 'Flare of Fortitude':
+                # Free only if a non-token white creature can be sacrificed.
+                white = [u for u in units if not u.token and 'white' in u.traits]
+                score += 1 if any(not u.commander and self.value(u) < 5 for u in white) else -1
+        elif name == 'Anguished Unmaking':
+            # Removal should answer an actual significant legal permanent.
+            threats = self.spell_candidates(name)
+            threat = max((self.value(u) for u in threats), default=0)
+            score += min(6, threat) - 4 if threat else -6
+        elif name == 'Untimely Malfunction':
+            # Artifact removal or a relevant combat opening needs a board.
+            artifacts = [u for u in self.pieces() if self.owner(u) != 0
+                         and 'artifact' in u.card_types and self.legal(u, 'destroy', 0)]
+            blockers = [u for u in self.pieces() if self.owner(u) != 0 and u.kind == 'unit']
+            score += min(5, max((self.value(u) for u in artifacts), default=0)) - 3 if artifacts else -3
+            if count >= 2 and blockers:
+                score += 1
         return score
 
     def allow_main_cast(self, name):
-        if name == INTENT:
-            return bool(self.units(0)) and bool(self.tutor_candidates(name))
         if name in PLANNED_TUTORS:
             return self.should_tutor(name)
         return super().allow_main_cast(name)

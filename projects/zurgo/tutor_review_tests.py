@@ -130,12 +130,14 @@ class TutorGameStateTests(unittest.TestCase):
     def test_wide_zurgo_board_values_free_protection(self):
         t = table_t('Demonic Tutor', 'Flawless Maneuver', 'Blade Historian')
         mana(t)
+        before = t.tutor_score('Flawless Maneuver#1', 'Demonic Tutor')
         self.assertTrue(t.cast_action(t.cmd))
         for _ in range(3):
             t.token('Warrior', 1, 1)
         t.library = ['Flawless Maneuver#1', 'Blade Historian#1']
-        # An outlet is absent, but no token-engine card beyond Zurgo is
-        # required to justify protecting an already wide board.
+        # Protection improves with a valuable commander, while a finisher
+        # remains the stronger default on a wide board without a threat.
         t.token('Warrior', 1, 1)
-        self.assertGreater(t.tutor_score('Flawless Maneuver#1', 'Demonic Tutor'),
-                           t.tutor_score('Blade Historian#1', 'Demonic Tutor'))
+        self.assertGreater(t.tutor_score('Flawless Maneuver#1', 'Demonic Tutor'), before)
+        self.assertGreater(t.tutor_score('Blade Historian#1', 'Demonic Tutor'),
+                           t.tutor_score('Flawless Maneuver#1', 'Demonic Tutor'))

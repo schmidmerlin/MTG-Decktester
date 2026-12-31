@@ -68,6 +68,8 @@ class TutorPlanning:
                 name = self.cards[key]['name']
                 land = self.cards[key]['kind'] == 'land'
                 mana_cost = self.card_cost(name).replace('{X}', '{0}') if not land else ''
+                if name == 'Flawless Maneuver' and any(u.commander for u in self.units(0)):
+                    mana_cost = ''
                 ready = not land and not top and self.mana_plan(mana_cost) is not None
                 if ready and name in RESPONSES:
                     horizon = 'reserve'
@@ -86,7 +88,7 @@ class TutorPlanning:
 
     def should_tutor(self, tutor):
         plan = self.planned_tutor(tutor)
-        if not plan or plan['horizon'] == 'unavailable':
+        if not plan or plan['horizon'] == 'unavailable' or plan['value'] < 3:
             return False
         if tutor == 'Gamble' and len(self.hand) <= 1:
             return False

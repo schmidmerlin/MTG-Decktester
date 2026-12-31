@@ -105,3 +105,13 @@ mana-producing sacrifice outlets, and removes targets below 40% with
 at least 20 plays. Dawn’s Truce and Goblin Bombardment were subsequently excluded by user instruction. See
 `tutor_target_review.csv` for all decisions and counts. Earlier target
 examples and results are historical. The existing scoring priors are unchanged.
+
+## Priority revision
+
+The active policy in `tutor_review_rules.py` now scores the nine targets by
+visible board, hand, mana, combat base and protection already held. The
+previous unconditional development bonus for Arabella and the wide-board
+protection bonus were replaced. The planner recognises free Flawless with
+Zurgo and declines low-value tutor plans. The whitelist is unchanged.
+Deterministic scenario checks are in `tutor_priority_tests.py`. Earlier
+statistical results predate this revision.

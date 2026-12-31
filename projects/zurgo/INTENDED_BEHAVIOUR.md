@@ -64,3 +64,16 @@ The 40% cutoff is a practical selection threshold, not a significance test.
 Dawn’s Truce and Goblin Bombardment were subsequently excluded by user instruction. The review and counts are recorded in
 `tutor_target_review.csv`. The older bounded scoring priors remain unchanged.
 Deck construction and ordinary plays are unaffected.
+
+## Scenario priorities
+
+The whitelist remains unchanged. The active tutor policy values development
+when the board is sparse, combat finishers when an attack base exists,
+and protection when a valuable board lacks an existing shield. Arabella
+loses priority when development is already in hand or on the battlefield.
+Flawless Maneuver gains value with Zurgo and can be reserved without mana.
+Removal requires a visible legal target. The latest B4 Played WR is a
+bounded tie-breaker, using the frozen review snapshot. A tutor is held
+when the planned target has insufficient value. No hidden hand or library
+order is used for scoring. These are heuristics and require a new
+statistical run to measure their effect.
