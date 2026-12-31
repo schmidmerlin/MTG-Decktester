@@ -28,7 +28,19 @@ INTERACTION = frozenset({
     'Swords to Plowshares', 'Anguished Unmaking', 'Dire Tactics',
     'Untimely Malfunction',
 })
-# Skullclamp remains available for situational use with a token board.
-# Zurgo is in the command zone and cannot be found in the library.
-TUTOR_TARGETS = (FINISHERS | PROACTIVE | TOKEN_ENGINES | OUTLETS | PROTECTION
-                 | RAMP | DEATH | INTERACTION | {'Skullclamp'}) - {'Zurgo Stormrender'}
+# Selection uses the latest B4 played WR (at least 20 plays, >=40%).
+# Unmeasured protection/outlet targets remain provisional. Ramp and mana
+# outlets are excluded even when they have another useful role.
+TUTOR_TARGETS = frozenset({
+    'Anguished Unmaking',
+    'Arabella, Abandoned Doll',
+    'Aurelia, the Warleader',
+    'Battle Angels of Tyr',
+    'Blade Historian',
+    "Dawn's Truce",
+    'Flare of Fortitude',
+    'Flawless Maneuver',
+    'Goblin Bombardment',
+    'Karlach, Fury of Avernus',
+    'Untimely Malfunction',
+})

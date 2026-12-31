@@ -167,8 +167,6 @@ class TutorPilot(TutorPlanning, GcPilot):
             score += 3 if self.spell_candidates(name) else -3
             if available & interaction:
                 score -= 2
-        if name == 'Skullclamp':
-            score += min(2, tokens) - 4
         if name in TUTORS:
             score -= 5
         return score

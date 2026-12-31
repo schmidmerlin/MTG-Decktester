@@ -16,12 +16,13 @@ class BlackTutorTests(unittest.TestCase):
         data['Imperial Seal'] = imperial_data()
         main = list(zones['Maindeck'])
         main[0] = 'Imperial Seal'
+        main[1] = 'Blade Historian'
         t = BlackTutorPilot(['pilot','board','control','board'], 710, b4.High.default_config())
         t.setup()
         t.prepare_sideboard(data, zones['Commander'] + main)
         t.active, t.phase = 0, 'main'
         t.hand = ['Imperial Seal#1']
-        t.library = ['Skullclamp#1', 'Hero of Bladehold#1']
+        t.library = ['Skullclamp#1', 'Blade Historian#1']
         for p in t.players[1:]:
             p.answers.clear()
         mana(t)

@@ -1,0 +1,38 @@
+card,played_wins,played_n,played_wr_pct,decision
+"Adeline, Resplendent Cathar",72,213,33.8,remove_low_played_wr
+Ainok Strike Leader,92,362,25.41,remove_low_played_wr
+Anguished Unmaking,101,197,51.27,keep
+"Arabella, Abandoned Doll",109,254,42.91,keep
+Arcane Signet,86,409,21.03,remove_ramp
+Ashnod's Altar,0,0,,remove_ramp
+"Aurelia, the Warleader",49,56,87.5,keep
+Battle Angels of Tyr,72,133,54.14,keep
+Blade Historian,48,106,45.28,keep
+Blood Artist,142,428,33.18,remove_low_played_wr
+"Caesar, Legion's Emperor",85,225,37.78,remove_low_played_wr
+Dawn's Truce,0,0,,keep_unmeasured
+Deflecting Swat,61,173,35.26,remove_low_played_wr
+Dire Tactics,77,222,34.68,remove_low_played_wr
+"Elas il-Kor, Sadistic Pilgrim",132,367,35.97,remove_low_played_wr
+Flare of Fortitude,68,155,43.87,keep
+Flawless Maneuver,78,173,45.09,keep
+"General Kreat, the Boltbringer",102,297,34.34,remove_low_played_wr
+Goblin Bombardment,0,0,,keep_unmeasured
+Hero of Bladehold,64,271,23.62,remove_low_played_wr
+Jeska's Will,0,0,,remove_ramp
+"Karlach, Fury of Avernus",95,190,50.0,keep
+Marionette Apprentice,111,380,29.21,remove_low_played_wr
+Ocelot Pride,161,498,32.33,remove_low_played_wr
+Phyrexian Altar,94,455,20.66,remove_ramp
+Phyrexian Tower,126,490,25.71,remove_ramp
+Skullclamp,150,528,28.41,remove_low_played_wr
+Sol Ring,179,592,30.24,remove_ramp
+Stadium Headliner,121,514,23.54,remove_low_played_wr
+Swords to Plowshares,76,326,23.31,remove_low_played_wr
+Talisman of Conviction,109,443,24.6,remove_ramp
+Talisman of Hierarchy,127,465,27.31,remove_ramp
+Teferi's Protection,32,144,22.22,remove_low_played_wr
+Untimely Malfunction,104,205,50.73,keep
+Viscera Seer,118,480,24.58,remove_low_played_wr
+Voice of Victory,125,417,29.98,remove_low_played_wr
+Warren Soultrader,193,613,31.48,remove_low_played_wr

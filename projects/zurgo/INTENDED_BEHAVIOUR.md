@@ -52,4 +52,15 @@ Arabella, Abandoned Doll is a proactive target and Phyrexian Altar is a
 sacrifice outlet. Anim Pakal, Thousandth Moon is excluded from tutor
 selection. This does not change the decklist or normal casting of Anim Pakal.
 Skullclamp remains a situational target with its existing penalty.
-The shared role sets in `tutor_targets.py` define the complete whitelist.
+The explicit `TUTOR_TARGETS` set in `tutor_targets.py` defines the whitelist.
+
+
+## High-played-WR target review
+
+The current whitelist excludes ramp and mana-producing sacrifice outlets.
+For other targets, the latest B4 whitelist retest's Played WR is the
+selection snapshot. Cards below 40% with at least 20 plays were removed.
+The 40% cutoff is a practical selection threshold, not a significance test.
+Unmeasured cards remain provisional. The review and counts are recorded in
+`tutor_target_review.csv`. The older bounded scoring priors remain unchanged.
+Deck construction and ordinary plays are unaffected.

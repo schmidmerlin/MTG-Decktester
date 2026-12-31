@@ -29,103 +29,103 @@ def table_t(*names):
 
 class TutorReviewTests(unittest.TestCase):
     def test_intent_requires_creature_and_pays_before_resolution(self):
-        t = table_t(INTENT, "Blood Artist")
+        t = table_t(INTENT, "Arabella, Abandoned Doll")
         mana(t)
         t.hand = [INTENT+'#1']
         self.assertFalse(t.cast_action(INTENT+'#1'))
         victim = t.token('Soldier', 1, 1)[0]
-        t.library = ['Blood Artist#1']
+        t.library = ['Arabella, Abandoned Doll#1']
         self.assertTrue(t.cast_action(INTENT+'#1'))
-        self.assertIn('Blood Artist#1', t.hand)
+        self.assertIn('Arabella, Abandoned Doll#1', t.hand)
         self.assertNotIn(victim, t.units(0))
         events = [e['event'] for e in t.log]
         self.assertLess(events.index('cast'), events.index('search'))
 
     def test_intent_no_mana_does_not_sacrifice(self):
-        t = table_t(INTENT, "Blood Artist")
+        t = table_t(INTENT, "Arabella, Abandoned Doll")
         victim = t.token('Soldier', 1, 1)[0]
         t.hand = [INTENT+'#1']
         self.assertFalse(t.cast_action(INTENT+'#1'))
         self.assertIn(victim, t.units(0))
 
     def test_clamp_not_default_and_context_changes_choice(self):
-        t = table_t('Demonic Tutor', 'Skullclamp', 'Blood Artist', 'Karlach, Fury of Avernus')
+        t = table_t('Demonic Tutor', 'Skullclamp', 'Arabella, Abandoned Doll', 'Karlach, Fury of Avernus')
         mana(t)
-        t.library = ['Skullclamp#1','Blood Artist#1','Karlach, Fury of Avernus#1']
+        t.library = ['Skullclamp#1','Arabella, Abandoned Doll#1','Karlach, Fury of Avernus#1']
         self.assertNotEqual(t.tutor_choice('Demonic Tutor'), 'Skullclamp#1')
         for _ in range(4):
             t.token('Soldier', 1, 1)
         self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Karlach, Fury of Avernus#1')
 
     def test_enlightened_only_legal_types_and_vampiric_top(self):
-        t = table_t('Vampiric Tutor', 'Blood Artist', 'Skullclamp')
-        t.library = ['Blood Artist#1','Skullclamp#1']
-        self.assertEqual(t.tutor_candidates('Enlightened Tutor'), ['Skullclamp#1'])
+        t = table_t('Vampiric Tutor', 'Arabella, Abandoned Doll', 'Skullclamp')
+        t.library = ['Arabella, Abandoned Doll#1','Skullclamp#1']
+        self.assertEqual(t.tutor_candidates('Enlightened Tutor'), ['Arabella, Abandoned Doll#1'])
         mana(t)
         t.hand = ['Vampiric Tutor#1']
         life = t.players[0].life
         self.assertTrue(t.cast_action('Vampiric Tutor#1'))
         self.assertEqual(t.players[0].life, life-2)
-        self.assertIn(t.library[-1], ['Blood Artist#1','Skullclamp#1'])
+        self.assertIn(t.library[-1], ['Arabella, Abandoned Doll#1','Skullclamp#1'])
 
     def test_gamble_discards_after_search(self):
-        t = table_t('Gamble', 'Blood Artist')
+        t = table_t('Gamble', 'Arabella, Abandoned Doll')
         mana(t)
-        t.library = ['Blood Artist#1']
+        t.library = ['Arabella, Abandoned Doll#1']
         t.hand = ['Gamble#1']
         self.assertTrue(t.cast_action('Gamble#1'))
-        self.assertNotIn('Blood Artist#1', t.hand)
+        self.assertNotIn('Arabella, Abandoned Doll#1', t.hand)
 
     def test_top_search_counts_only_as_tutor_draw(self):
         from projects.zurgo.run_b3_presence import summarize
-        t = table_t('Vampiric Tutor', 'Blood Artist')
+        t = table_t('Vampiric Tutor', 'Arabella, Abandoned Doll')
         mana(t)
-        t.library = ['Blood Artist#1']
+        t.library = ['Arabella, Abandoned Doll#1']
         t.hand = ['Vampiric Tutor#1']
         self.assertTrue(t.cast_action('Vampiric Tutor#1'))
         t.draw('turn')
         result = summarize(dict(events=t.log, seat=0, outcome='win'))
-        self.assertIn('Blood Artist', result['tutored'])
-        self.assertNotIn('Blood Artist', result['drawn'])
-        self.assertNotIn('Blood Artist', result['drawn_natural'])
+        self.assertIn('Arabella, Abandoned Doll', result['tutored'])
+        self.assertNotIn('Arabella, Abandoned Doll', result['drawn'])
+        self.assertNotIn('Arabella, Abandoned Doll', result['drawn_natural'])
 
 class TutorBoardMetricTests(unittest.TestCase):
     def test_direct_board_tutor_is_played_without_draw(self):
         from projects.zurgo.run_b3_presence import summarize
-        t = table_t('Blood Artist')
-        t.library = ['Blood Artist#1']
-        permanent = t.put_tutored_on_battlefield('Blood Artist#1', 'Board tutor')
+        t = table_t('Arabella, Abandoned Doll')
+        t.library = ['Arabella, Abandoned Doll#1']
+        permanent = t.put_tutored_on_battlefield('Arabella, Abandoned Doll#1', 'Board tutor')
         self.assertIsNotNone(permanent)
         result = summarize(dict(events=list(t.log), seat=0, outcome='win'))
-        self.assertIn('Blood Artist', result['played'])
-        self.assertNotIn('Blood Artist', result['drawn'])
-        self.assertNotIn('Blood Artist', result['tutored'])
+        self.assertIn('Arabella, Abandoned Doll', result['played'])
+        self.assertNotIn('Arabella, Abandoned Doll', result['drawn'])
+        self.assertNotIn('Arabella, Abandoned Doll', result['tutored'])
         self.assertEqual(result['tutor_board_access'][0]['source'], 'Board tutor')
 
 class TutorGameStateTests(unittest.TestCase):
     def test_develop_before_finisher(self):
-        t = table_t('Demonic Tutor', 'Adeline, Resplendent Cathar', 'Blade Historian')
+        t = table_t('Demonic Tutor', 'Arabella, Abandoned Doll', 'Blade Historian')
         mana(t)
-        t.library = ['Adeline, Resplendent Cathar#1', 'Blade Historian#1']
-        self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Adeline, Resplendent Cathar#1')
+        t.library = ['Arabella, Abandoned Doll#1', 'Blade Historian#1']
+        self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Arabella, Abandoned Doll#1')
 
     def test_hand_proactive_enables_finisher(self):
-        t = table_t('Demonic Tutor', 'Adeline, Resplendent Cathar',
+        t = table_t('Demonic Tutor', 'Arabella, Abandoned Doll',
                     'Blade Historian', 'Anim Pakal, Thousandth Moon')
         mana(t)
         for _ in range(3):
             t.token('Soldier', 1, 1)
-        t.hand = ['Adeline, Resplendent Cathar#1']
+        t.hand = ['Arabella, Abandoned Doll#1']
         t.library = ['Blade Historian#1', 'Anim Pakal, Thousandth Moon#1']
         self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Blade Historian#1')
 
-    def test_zurgo_tokens_prefer_sacrifice_outlet(self):
+    def test_zurgo_does_not_override_whitelist_for_sacrifice_outlet(self):
         t = table_t('Demonic Tutor', 'Viscera Seer', 'Blade Historian')
         mana(t)
         self.assertTrue(t.cast_action(t.cmd))
         t.token('Warrior', 1, 1)
         t.library = ['Viscera Seer#1', 'Blade Historian#1']
-        self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Viscera Seer#1')
+        self.assertEqual(t.tutor_choice('Demonic Tutor'), 'Blade Historian#1')
 
     def test_wide_zurgo_board_values_free_protection(self):
         t = table_t('Demonic Tutor', 'Flawless Maneuver', 'Blade Historian')

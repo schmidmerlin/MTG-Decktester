@@ -95,3 +95,13 @@ proactive plays, Phyrexian Altar with sacrifice outlets, and Anim Pakal
 is excluded. Older examples mentioning Anim Pakal as a tutor target are
 historical. Ordinary casting remains unchanged. No statistical rerun was
 requested or performed.
+
+
+## High-played-WR whitelist
+
+The current list is in `tutor_targets.TUTOR_TARGETS`. The review uses
+the Played WR from the 2026-12-31 B4 whitelist retest, excludes ramp and
+mana-producing sacrifice outlets, and removes targets below 40% with
+at least 20 plays. Unmeasured targets remain provisional. See
+`tutor_target_review.csv` for all decisions and counts. Earlier target
+examples and results are historical. The existing scoring priors are unchanged.
