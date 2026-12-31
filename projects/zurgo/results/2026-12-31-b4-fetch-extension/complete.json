@@ -1,0 +1,53 @@
+{
+  "attempts": 3000,
+  "elapsed_seconds": 121.78767313600002,
+  "outcomes": {
+    "pair-05": {
+      "loss": 228,
+      "win": 70,
+      "limit": 2
+    },
+    "pair-02": {
+      "loss": 229,
+      "win": 69,
+      "limit": 2
+    },
+    "pair-01": {
+      "loss": 233,
+      "win": 66,
+      "limit": 1
+    },
+    "pair-04": {
+      "loss": 235,
+      "win": 65
+    },
+    "pair-03": {
+      "loss": 230,
+      "win": 67,
+      "limit": 2,
+      "technical_limit": 1
+    },
+    "pair-06": {
+      "loss": 232,
+      "win": 64,
+      "limit": 2,
+      "technical_limit": 2
+    },
+    "pair-08": {
+      "loss": 227,
+      "win": 71,
+      "limit": 2
+    },
+    "pair-07": {
+      "loss": 233,
+      "win": 66,
+      "limit": 1
+    },
+    "pair-09": {
+      "loss": 228,
+      "win": 68,
+      "limit": 2,
+      "technical_limit": 2
+    }
+  }
+}

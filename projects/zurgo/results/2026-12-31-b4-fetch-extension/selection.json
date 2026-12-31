@@ -1,0 +1,17 @@
+{
+  "reference": "b4-36-land-revert",
+  "in_cards": [
+    "Windswept Heath",
+    "Polluted Delta",
+    "Scalding Tarn"
+  ],
+  "out_cards": [
+    "Savai Triome",
+    "Mountain",
+    "Mana Confluence"
+  ],
+  "prior_arms": 6,
+  "new_arms": 9,
+  "prior_reference_once": true,
+  "new_reference_once": true
+}

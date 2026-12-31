@@ -1,0 +1,13 @@
+{
+  "report_title": "Zurgo B4 · Fetch-Erweiterung 3 × 3",
+  "description": "Sechs Wechsel mit zwei Kohorten, drei mit neuer Kohorte. Kartenwerte aus allen 30 alten und neun neuen Varianten sowie beiden Referenzen. Played für Fetchländer nutzt nur neue Partien. cards_focused.csv beschränkt sich auf die neun Wechsel.",
+  "completed": 12212,
+  "wins": 2617,
+  "technical_limits": 88,
+  "outcomes": {
+    "B4 loss": 9595,
+    "B4 win": 2617,
+    "B4 limit": 79,
+    "B4 technical_limit": 9
+  }
+}
