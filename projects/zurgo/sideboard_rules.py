@@ -716,6 +716,20 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
         self.players[0].lands += 1
         self.sync_mana()
 
+    def put_tutored_on_battlefield(self, key, source):
+        """Resolve a legal direct library-to-board tutor target.
+
+        The calling effect chooses a legal target and handles any shuffle or
+        other instructions. Effects requiring special entry handling must
+        implement that handling in their own game path.
+        """
+        if key not in self.library:
+            return None
+        self.library.remove(key)
+        permanent = self.create_card(key)
+        self.note('tutor_to_board', card=key, source=source)
+        return permanent
+
     def create_card(self, key):
         name = self.cards[key]['name']
         if name == 'Ojer Axonil, Deepest Might':
