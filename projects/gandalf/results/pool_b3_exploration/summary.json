@@ -1,0 +1,10 @@
+{
+  "outcomes": {
+    "loss": 2958,
+    "win": 854,
+    "limit": 23
+  },
+  "technical_limits": 23,
+  "games": 3835,
+  "wr": 22.402938090241342
+}

@@ -1,0 +1,96 @@
+{
+  "start": 961000,
+  "games": 100,
+  "pilot": "strategic except original_combat",
+  "profiles": "balanced",
+  "variants": {
+    "original": {
+      "outcomes": {
+        "loss": 81,
+        "win": 19
+      },
+      "decided": 100,
+      "wr": 19.0,
+      "mean_gandalf_resolves": 5.44,
+      "mean_gandalf_casts": 2.1
+    },
+    "original_combat": {
+      "outcomes": {
+        "loss": 86,
+        "win": 14
+      },
+      "decided": 100,
+      "wr": 14.0,
+      "mean_gandalf_resolves": 5.38,
+      "mean_gandalf_casts": 2.04
+    }
+  },
+  "swaps": [
+    [
+      "Kwain, Itinerant Meddler",
+      "Jori En, Ruin Diver"
+    ],
+    [
+      "Sygg, River Guide",
+      "Gale, Waterdeep Prodigy"
+    ],
+    [
+      "Sygg, Wanderwine Wisdom",
+      "Wizard's Staff"
+    ],
+    [
+      "Savage Beating",
+      "Roaming Throne"
+    ],
+    [
+      "Insurrection",
+      "Boros Charm"
+    ],
+    [
+      "Wheel of Fortune",
+      "Swan Song"
+    ],
+    [
+      "Tolarian Winds",
+      "Talisman of Conviction"
+    ],
+    [
+      "High Tide",
+      "Talisman of Creativity"
+    ]
+  ],
+  "hybrid_swaps": [
+    [
+      "Alania, Divergent Storm",
+      "Kykar, Wind's Fury"
+    ],
+    [
+      "Azami, Lady of Scrolls",
+      "Raff, Weatherlight Stalwart"
+    ],
+    [
+      "Mana Drain",
+      "Smothering Tithe"
+    ],
+    [
+      "Improvisation Capstone",
+      "Path of the Pyromancer"
+    ],
+    [
+      "Double Vision",
+      "Great Train Heist"
+    ],
+    [
+      "Thousand-Year Storm",
+      "Surge to Victory"
+    ],
+    [
+      "Urza's Ruinous Blast",
+      "Akroma's Will"
+    ],
+    [
+      "Mana Sculpt",
+      "Boros Charm"
+    ]
+  ]
+}

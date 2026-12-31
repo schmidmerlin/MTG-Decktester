@@ -1,0 +1,9 @@
+{
+  "ready": true,
+  "missing_pilot": [],
+  "shared": {
+    "ready": true,
+    "missing": [],
+    "test_error": null
+  }
+}

@@ -1,0 +1,106 @@
+[Commander]
+1 Gandalf, Party Guest
+
+[Maindeck]
+1 Adeliz, the Cinder Wind
+1 Ashling, Rekindled
+1 Balmor, Battlemage Captain
+1 Baral, Chief of Compliance
+1 Gandalf, Goblins' Bane
+1 Kaza, Roil Chaser
+1 Kitsa, Otterball Elite
+1 Raff, Weatherlight Stalwart
+1 Ral, Monsoon Mage
+1 Samut, Tyrant of Naktamun
+1 Stenn, Paranoid Partisan
+1 The Emperor of Palamecia
+1 Vivi Ornitier
+1 Veyran, Voice of Duality
+1 Harmonic Prodigy
+1 Sygg, River Guide
+1 Kykar, Wind's Fury
+1 Massimo, the Magician
+1 Kwain, Itinerant Meddler
+1 Sygg, Wanderwine Wisdom
+1 Jeskai Ascendancy
+1 Glamdring, Foe-hammer
+1 Emry, Lurker of the Loch
+1 Vraska, Soul of Stone
+1 Niv-Mizzet, Parun
+1 Smothering Tithe
+1 Storm-Kiln Artist
+1 Spellseeker
+1 Archmage Emeritus
+1 Frantic Search
+1 Jeska's Will
+1 Path of the Pyromancer
+1 Surge to Victory
+1 Great Train Heist
+1 Savage Beating
+1 Insurrection
+1 Windfall
+1 Wheel of Fortune
+1 Tolarian Winds
+1 Mizzix's Mastery
+1 Solve the Equation
+1 Mystical Tutor
+1 Deflecting Swat
+1 Silence
+1 Sink into Stupor
+1 Sea Gate Restoration
+1 Brainstorm
+1 Arcane Denial
+1 Swords to Plowshares
+1 Path to Exile
+1 Stock Up
+1 Distant Melody
+1 Flame of Anor
+1 Akroma's Will
+1 An Offer You Can't Refuse
+1 Big Score
+1 Blasphemous Act
+1 High Tide
+1 Chart a Course
+1 Personal Tutor
+1 Sol Ring
+1 Arcane Signet
+1 Izzet Signet
+1 Talisman of Progress
+1 Arid Mesa
+1 Bloodstained Mire
+1 Cavern of Souls
+1 City of Brass
+1 Command Tower
+1 Flooded Strand
+1 Hallowed Fountain
+1 Mana Confluence
+1 Minamo, School at Water's Edge
+1 Misty Rainforest
+1 Mystic Sanctuary
+1 Otawara, Soaring City
+1 Plaza of Heroes
+1 Polluted Delta
+1 Raugrin Triome
+1 Reflecting Pool
+1 Sacred Foundry
+1 Scalding Tarn
+1 Sea of Clouds
+1 Shivan Reef
+1 Spectator Seating
+1 Steam Vents
+1 Training Center
+1 Turbulent Springs
+1 Windswept Heath
+1 Wooded Foothills
+1 Plateau
+1 Tundra
+1 Volcanic Island
+1 Sundering Eruption
+2 Island
+1 Mountain
+1 Plains
+1 Turbulent Shore
+
+[Testboard]
+
+[Excluded]

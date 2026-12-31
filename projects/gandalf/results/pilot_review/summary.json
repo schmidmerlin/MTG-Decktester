@@ -1,0 +1,11 @@
+{
+  "games_per_pilot": 24,
+  "pairs": {
+    "loss/loss": 11,
+    "loss/win": 5,
+    "win/win": 2,
+    "win/loss": 5,
+    "limit/limit": 1
+  },
+  "selection": "12 historical outcome-stratified replays and 12 fresh consecutive seeds"
+}

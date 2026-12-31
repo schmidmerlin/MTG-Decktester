@@ -1,0 +1,195 @@
+card,original_main,original_side,foreign,gc,type_line,eligible,exclusion,status
+"Adeliz, the Cinder Wind",True,False,True,False,Legendary Creature — Human Wizard,True,,baseline
+Akroma's Will,False,True,False,False,Instant,True,,unverified
+"Alandra, Sky Dreamer",False,True,False,False,Legendary Creature — Merfolk Wizard,True,,unverified
+"Alania, Divergent Storm",True,False,False,False,Legendary Creature — Otter Wizard,True,,baseline
+Alisaie Leveilleur,False,True,False,False,Legendary Creature — Elf Wizard,True,,unverified
+An Offer You Can't Refuse,True,False,False,False,Instant,True,,baseline
+Approach of the Second Sun,False,True,False,False,Sorcery,True,,unverified
+Arcane Denial,True,False,False,False,Instant,True,,baseline
+Arcane Signet,True,False,False,False,Artifact,True,,baseline
+Archmage Emeritus,True,False,False,False,Creature — Human Wizard,True,,baseline
+Archmage of Runes,True,False,False,False,Creature — Giant Wizard,True,,baseline
+Arid Mesa,True,False,True,False,Land,True,,baseline
+"Ashling, Rekindled",True,False,True,False,Legendary Creature — Elemental Sorcerer // Legendary Creature — Elemental Wizard,True,,baseline
+"Azami, Lady of Scrolls",True,False,False,False,Legendary Creature — Human Wizard,True,,baseline
+"Balmor, Battlemage Captain",True,False,True,False,Legendary Creature — Bird Wizard,True,,baseline
+"Baral, Chief of Compliance",False,True,True,False,Legendary Creature — Human Wizard,True,,unverified
+Big Score,True,False,False,False,Instant,True,,baseline
+Blasphemous Act,True,False,False,False,Sorcery,True,,baseline
+Bloodstained Mire,False,False,True,False,Land,True,,unverified
+Boros Charm,False,True,False,False,Instant,True,,unverified
+Brain Freeze,False,False,True,False,Instant,True,,unverified
+Brainstorm,False,True,False,False,Instant,True,,unverified
+"Cadric, Soul Kindler",False,True,False,False,Legendary Creature — Dwarf Wizard,True,,unverified
+Capture of Jingzhou,False,True,False,False,Sorcery,True,,unverified
+Cavern of Souls,True,False,True,False,Land,True,,baseline
+Chrome Mox,False,False,True,True,Artifact,False,B3 Permanent Fast Mana,unverified
+City of Brass,True,False,True,False,Land,True,,baseline
+Command Tower,True,False,True,False,Land,True,,baseline
+Complete the Circuit,False,False,True,False,Instant,True,,unverified
+Counterspell,False,True,False,False,Instant,True,,unverified
+Curiosity,False,False,True,False,Enchantment — Aura,True,,unverified
+Deflecting Swat,True,False,True,False,Instant,True,,baseline
+Deserted Beach,True,False,False,False,Land,True,,baseline
+Distant Melody,True,False,False,False,Sorcery,True,,baseline
+Double Vision,True,False,False,False,Enchantment,True,,baseline
+Dovin's Veto,False,True,False,False,Instant,True,,unverified
+Dragonstorm,False,False,True,False,Sorcery,True,,unverified
+Dream Halls,False,False,True,False,Enchantment,True,,unverified
+"Eiganjo, Seat of the Empire",True,False,False,False,Legendary Land,True,,baseline
+"Emry, Lurker of the Loch",False,False,True,False,Legendary Creature — Merfolk Wizard,True,,unverified
+Enlightened Tutor,False,False,True,True,Instant,True,,unverified
+Exotic Orchard,True,False,False,False,Land,True,,baseline
+Fellwar Stone,True,False,False,False,Artifact,True,,baseline
+Fierce Guardianship,False,False,True,True,Instant,True,,unverified
+Flame of Anor,True,False,False,False,Instant,True,,baseline
+Flashback,False,True,False,False,Instant,True,,unverified
+Flooded Strand,True,False,True,False,Land,True,,baseline
+Force of Will,False,False,True,True,Instant,True,,unverified
+Frantic Search,True,False,True,False,Instant,True,,baseline
+Full Throttle,False,True,False,False,Sorcery,True,,unverified
+"Gale, Waterdeep Prodigy",True,False,False,False,Legendary Creature — Human Wizard,True,,baseline
+Gamble,False,False,True,True,Sorcery,True,,unverified
+Gandalf of the Secret Fire,False,True,False,False,Legendary Creature — Avatar Wizard,True,,unverified
+Gandalf the Grey,False,True,False,False,Legendary Creature — Avatar Wizard,True,,unverified
+"Gandalf, Goblins' Bane",True,False,True,False,Legendary Creature — Avatar Wizard // Sorcery — Adventure,True,,baseline
+"Gandalf, Party Guest",True,False,True,False,Legendary Creature — Avatar Wizard,True,,baseline
+Gifts Ungiven,False,False,True,True,Instant,True,,unverified
+"Glamdring, Foe-hammer",True,False,True,False,Legendary Artifact — Equipment // Sorcery — Adventure,True,,baseline
+Glen Elendra Archmage,False,True,False,False,Creature — Faerie Wizard,True,,unverified
+"Gogo, Master of Mimicry",True,False,False,False,Legendary Creature — Wizard,True,,baseline
+Great Train Heist,False,False,True,False,Instant,True,,unverified
+Hall of Echoes,True,False,False,False,Land,True,,baseline
+Hallowed Fountain,True,False,True,False,Land — Plains Island,True,,baseline
+Harmonic Prodigy,True,False,False,False,Creature — Human Wizard,True,,baseline
+Harmonized Crescendo,True,False,False,False,Instant,True,,baseline
+Helping Hand,False,False,True,False,Sorcery,True,,unverified
+"Hermes, Overseer of Elpis",False,True,False,False,Legendary Creature — Elder Wizard,True,,unverified
+High Tide,False,False,True,False,Instant,True,,unverified
+Improvisation Capstone,True,False,False,False,Sorcery — Lesson,True,,baseline
+Inspired Ultimatum,False,True,False,False,Sorcery,True,,unverified
+Insurrection,False,True,True,False,Sorcery,True,,unverified
+Intuition,False,False,True,True,Instant,True,,unverified
+Island,True,False,False,False,Basic Land — Island,True,,baseline
+Izzet Signet,True,False,False,False,Artifact,True,,baseline
+Jeska's Will,True,False,True,True,Sorcery,True,,baseline
+Jeskai Ascendancy,True,False,True,False,Enchantment,True,,baseline
+"Jori En, Ruin Diver",True,False,False,False,Legendary Creature — Merfolk Wizard,True,,baseline
+Karn's Temporal Sundering,False,True,False,False,Legendary Sorcery,True,,unverified
+"Kaza, Roil Chaser",True,False,True,False,Legendary Creature — Human Wizard,True,,baseline
+"Kitsa, Otterball Elite",True,False,True,False,Legendary Creature — Otter Wizard,True,,baseline
+Krile Baldesion,False,True,False,False,Legendary Creature — Dwarf Wizard,True,,unverified
+"Kwain, Itinerant Meddler",False,False,True,False,Legendary Creature — Rabbit Wizard,True,,unverified
+"Kykar, Wind's Fury",False,True,False,False,Legendary Creature — Bird Wizard,True,,unverified
+"Kykar, Zephyr Awakener",False,True,False,False,Legendary Creature — Bird Wizard,True,,unverified
+Lion's Eye Diamond,False,False,True,True,Artifact,False,B3 Permanent Fast Mana,unverified
+Lotus Petal,False,False,True,False,Artifact,True,,unverified
+Mana Confluence,True,False,True,False,Land,True,,baseline
+Mana Drain,True,False,True,True,Instant,True,,baseline
+Mana Sculpt,True,False,False,False,Instant,True,,baseline
+Marsh Flats,False,False,True,False,Land,True,,unverified
+"Massimo, the Magician",False,False,True,False,Legendary Creature — Cat Wizard,True,,unverified
+"Minamo, School at Water's Edge",False,False,True,False,Legendary Land,True,,unverified
+Minas Tirith,True,False,False,False,Legendary Land,True,,baseline
+"Minn, Wily Illusionist",False,True,False,False,Legendary Creature — Gnome Wizard,True,,unverified
+Misty Rainforest,False,False,True,False,Land,True,,unverified
+Mizzix's Mastery,True,False,True,False,Sorcery,True,,baseline
+Mnemonic Deluge,False,True,False,False,Sorcery,True,,unverified
+Mountain,True,False,False,False,Basic Land — Mountain,True,,baseline
+Mox Amber,False,False,True,True,Legendary Artifact,False,B3 Permanent Fast Mana,unverified
+Multiversal Incursion,False,True,False,False,Sorcery,True,,unverified
+Mystic Monastery,True,False,False,False,Land,True,,baseline
+Mystic Sanctuary,True,False,True,False,Land — Island,True,,baseline
+Mystical Tutor,True,False,True,True,Instant,True,,baseline
+"Narset, Parter of Veils",False,False,True,True,Legendary Planeswalker — Narset,True,,unverified
+"Naru Meha, Master Wizard",False,True,False,False,Legendary Creature — Human Wizard,True,,unverified
+Nexus of Fate,False,True,False,False,Instant,True,,unverified
+"Niv-Mizzet, Parun",True,False,True,False,Legendary Creature — Dragon Wizard,True,,baseline
+"Niv-Mizzet, Visionary",False,False,True,False,Legendary Creature — Dragon Wizard,True,,unverified
+"Niv-Mizzet, the Firemind",False,False,True,False,Legendary Creature — Dragon Wizard,True,,unverified
+Olórin's Searing Light,True,False,False,False,Instant,True,,baseline
+"Otawara, Soaring City",True,False,True,False,Legendary Land,True,,baseline
+Path of Ancestry,True,False,False,False,Land,True,,baseline
+Path of the Pyromancer,False,False,True,False,Sorcery,True,,unverified
+Path to Exile,True,False,False,False,Instant,True,,baseline
+Personal Tutor,False,False,True,False,Sorcery,True,,unverified
+Plains,True,False,False,False,Basic Land — Plains,True,,baseline
+Plateau,False,False,True,False,Land — Mountain Plains,True,,unverified
+Plaza of Heroes,True,False,True,False,Land,True,,baseline
+Polluted Delta,False,False,True,False,Land,True,,unverified
+"Raff, Weatherlight Stalwart",False,True,True,False,Legendary Creature — Human Wizard,True,,unverified
+Raise the Palisade,True,False,False,False,Sorcery,True,,baseline
+"Ral, Monsoon Mage",True,False,True,False,Legendary Creature — Human Wizard // Legendary Planeswalker — Ral,True,,baseline
+Raugrin Triome,True,False,False,False,Land — Island Mountain Plains,True,,baseline
+Recurring Insight,False,True,False,False,Sorcery,True,,unverified
+Reflecting Pool,True,False,True,False,Land,True,,baseline
+Relic of Legends,True,False,False,False,Artifact,True,,baseline
+Riptide Laboratory,True,False,False,False,Land,True,,baseline
+Riverpyre Verge,True,False,False,False,Land,True,,baseline
+Roaming Throne,True,False,False,False,Artifact Creature — Golem,True,,baseline
+Sacred Foundry,True,False,True,False,Land — Mountain Plains,True,,baseline
+"Samut, Tyrant of Naktamun",True,False,True,False,Legendary Creature — Human Wizard,True,,baseline
+Savage Beating,False,False,True,False,Instant,True,,unverified
+Scalding Tarn,True,False,True,False,Land,True,,baseline
+Sea Gate Restoration,True,False,True,False,Sorcery // Land,True,,baseline
+Sea of Clouds,True,False,True,False,Land,True,,baseline
+Shivan Reef,False,False,True,False,Land,True,,unverified
+Silence,False,False,True,False,Instant,True,,unverified
+Sink into Stupor,True,False,True,False,Instant // Land,True,,baseline
+Smothering Tithe,False,False,True,True,Enchantment,True,,unverified
+Sol Ring,True,False,True,False,Artifact,True,,baseline
+Solve the Equation,False,True,True,False,Sorcery,True,,unverified
+Spectator Seating,True,False,True,False,Land,True,,baseline
+Spellseeker,True,False,False,False,Creature — Human Wizard,True,,baseline
+Steam Vents,True,False,True,False,Land — Island Mountain,True,,baseline
+"Stenn, Paranoid Partisan",False,True,True,False,Legendary Creature — Human Wizard,True,,unverified
+Step Through,False,True,False,False,Sorcery,True,,unverified
+Stock Up,True,False,False,False,Sorcery,True,,baseline
+Storm of Souls,False,False,True,False,Sorcery,True,,unverified
+Storm-Kiln Artist,True,False,False,False,Creature — Dwarf Shaman,True,,baseline
+Stormcarved Coast,True,False,False,False,Land,True,,baseline
+Sunbillow Verge,True,False,False,False,Land,True,,baseline
+Sundering Eruption,False,False,True,False,Sorcery // Land,True,,unverified
+Sundown Pass,True,False,False,False,Land,True,,baseline
+Surge to Victory,False,True,True,False,Sorcery,True,,unverified
+Swan Song,True,False,False,False,Instant,True,,baseline
+Swords to Plowshares,True,False,False,False,Instant,True,,baseline
+"Sygg, River Guide",False,False,True,False,Legendary Creature — Merfolk Wizard,True,,unverified
+"Sygg, Wanderwine Wisdom",False,False,True,False,Legendary Creature — Merfolk Wizard // Legendary Creature — Merfolk Rogue,True,,unverified
+Talisman of Conviction,True,False,False,False,Artifact,True,,baseline
+Talisman of Creativity,True,False,False,False,Artifact,True,,baseline
+Talisman of Progress,True,False,False,False,Artifact,True,,baseline
+"Talrand, Sky Summoner",False,True,False,False,Legendary Creature — Merfolk Wizard,True,,unverified
+Taunt from the Rampart,False,True,False,False,Sorcery,True,,unverified
+Teferi's Protection,False,True,False,True,Instant,True,,unverified
+Temporal Manipulation,False,True,False,False,Sorcery,True,,unverified
+The Emperor of Palamecia,True,False,True,False,Legendary Creature — Human Noble Wizard // Legendary Creature — Demon Noble Wizard,True,,baseline
+Thousand-Year Storm,True,False,False,False,Enchantment,True,,baseline
+Three Tree City,True,False,False,False,Legendary Land,True,,baseline
+Thundering Falls,True,False,False,False,Land — Island Mountain,True,,baseline
+Time Stretch,False,True,False,False,Sorcery,True,,unverified
+Time Warp,False,True,True,False,Sorcery,True,,unverified
+Timetwister,False,False,True,False,Sorcery,True,,unverified
+Tolarian Winds,False,False,True,False,Instant,True,,unverified
+Training Center,True,False,True,False,Land,True,,baseline
+Tundra,False,False,True,False,Land — Plains Island,True,,unverified
+Turbulent Shore,False,False,True,False,Land — Plains Island,True,,unverified
+Turbulent Springs,True,False,True,False,Land — Island Mountain,True,,baseline
+Underworld Breach,False,False,True,True,Enchantment,True,,unverified
+Unexpected Windfall,True,False,False,False,Instant,True,,baseline
+Urza's Ruinous Blast,True,False,False,False,Legendary Sorcery,True,,baseline
+Valakut Awakening,True,False,False,False,Instant // Land,True,,baseline
+"Venat, Heart of Hydaelyn",False,True,False,False,Legendary Creature — Elder Wizard // Legendary Creature — God,True,,unverified
+"Veyran, Voice of Duality",True,False,False,False,Legendary Creature — Efreet Wizard,True,,baseline
+Vivi Ornitier,True,False,True,False,Legendary Creature — Wizard,True,,baseline
+Volcanic Island,False,False,True,False,Land — Island Mountain,True,,unverified
+"Vraska, Soul of Stone",True,False,True,False,Legendary Creature — Gorgon Wizard,True,,baseline
+Wheel of Fortune,False,False,True,False,Sorcery,True,,unverified
+Wheel of Misfortune,False,False,True,False,Sorcery,True,,unverified
+Whirlwind of Thought,False,True,False,False,Enchantment,True,,unverified
+Windfall,False,True,True,False,Sorcery,True,,unverified
+Windswept Heath,False,False,True,False,Land,True,,unverified
+Wizard's Staff,True,False,False,False,Artifact — Equipment,True,,baseline
+Wooded Foothills,False,False,True,False,Land,True,,unverified
+World at War,False,True,False,False,Sorcery,True,,unverified

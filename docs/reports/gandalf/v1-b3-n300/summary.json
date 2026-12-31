@@ -1,0 +1,11 @@
+{
+  "outcomes": {
+    "loss": 264,
+    "win": 33,
+    "limit": 3
+  },
+  "technical_limits": 3,
+  "decided": 297,
+  "wins": 33,
+  "wr": 11.11111111111111
+}

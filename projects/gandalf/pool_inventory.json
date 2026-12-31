@@ -1,0 +1,21 @@
+{
+  "total": 194,
+  "baseline": 100,
+  "side": 44,
+  "foreign": 100,
+  "eligible_candidates": 91,
+  "excluded": [
+    {
+      "card": "Chrome Mox",
+      "reason": "B3 Permanent Fast Mana"
+    },
+    {
+      "card": "Lion's Eye Diamond",
+      "reason": "B3 Permanent Fast Mana"
+    },
+    {
+      "card": "Mox Amber",
+      "reason": "B3 Permanent Fast Mana"
+    }
+  ]
+}

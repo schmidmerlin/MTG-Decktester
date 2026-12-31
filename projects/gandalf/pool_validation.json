@@ -1,0 +1,915 @@
+{
+  "status": "Partial focused behavior evidence",
+  "cards": {
+    "Enlightened Tutor": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_enlightened_tutor_top_not_hand"
+      ]
+    },
+    "Gamble": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_gamble_discards_at_random_after_search"
+      ]
+    },
+    "Intuition": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_intuition_and_gifts_split_distinct_names"
+      ]
+    },
+    "Gifts Ungiven": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_intuition_and_gifts_split_distinct_names"
+      ]
+    },
+    "Helping Hand": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_helping_hand_tapped_and_illegal_target"
+      ]
+    },
+    "Storm of Souls": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_storm_of_souls_returns_spirits_and_exiles"
+      ]
+    },
+    "Timetwister": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_timetwister_shuffles_before_drawing"
+      ]
+    },
+    "Dragonstorm": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_dragonstorm_puts_dragon_without_cast"
+      ]
+    },
+    "Fierce Guardianship": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_fierce_requires_commander_for_free"
+      ]
+    },
+    "Force of Will": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_force_pitches_other_blue_card"
+      ]
+    },
+    "Lotus Petal": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_lotus_petal_sacrificed_only_when_used"
+      ]
+    },
+    "Niv-Mizzet, the Firemind": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_firemind_draw_triggers_damage"
+      ]
+    },
+    "Curiosity": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_curiosity_attaches_and_draws_on_damage"
+      ]
+    },
+    "Brain Freeze": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_storm_copies_do_not_count_as_casts"
+      ]
+    },
+    "Complete the Circuit": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_circuit_convoke_taps_creature"
+      ]
+    },
+    "Dream Halls": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_dream_halls_requires_shared_color_and_preserves_tax"
+      ]
+    },
+    "Underworld Breach": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_breach_escapes_and_sacrifices"
+      ]
+    },
+    "Wheel of Misfortune": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_cards.py::PoolCardPaths.test_wheel_misfortune_lowest_does_not_draw"
+      ]
+    },
+    "Path of the Pyromancer": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_pyromancer"
+      ]
+    },
+    "Wheel of Fortune": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_wheels"
+      ]
+    },
+    "Tolarian Winds": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_wheels"
+      ]
+    },
+    "Personal Tutor": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_chart_and_tutors"
+      ]
+    },
+    "High Tide": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_high_tide_and_silence"
+      ]
+    },
+    "Silence": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_high_tide_and_silence"
+      ]
+    },
+    "Great Train Heist": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_great_train_additional_cost_and_timing"
+      ]
+    },
+    "Savage Beating": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_savage_beating_requires_combat_and_entwine_payment"
+      ]
+    },
+    "Emry, Lurker of the Loch": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_emry_mill_and_affinity"
+      ]
+    },
+    "Kwain, Itinerant Meddler": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_kwain_tithe_and_sculpture"
+      ]
+    },
+    "Smothering Tithe": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_kwain_tithe_and_sculpture"
+      ]
+    },
+    "Sygg, Wanderwine Wisdom": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_sygg_enter_and_transform"
+      ]
+    },
+    "Sygg, River Guide": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_sygg_protection_and_stenn_blink"
+      ]
+    },
+    "Massimo, the Magician": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_massimo_links_and_casts_copy_on_hit"
+      ]
+    },
+    "Surge to Victory": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_surge_and_sundering"
+      ]
+    },
+    "Sundering Eruption": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_v1.py::V1Paths.test_surge_and_sundering"
+      ]
+    },
+    "Flashback": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_flashback_permission_moves_card_to_exile"
+      ]
+    },
+    "Alandra, Sky Dreamer": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_second_draw_tokens"
+      ]
+    },
+    "Minn, Wily Illusionist": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_second_draw_tokens"
+      ]
+    },
+    "Time Warp": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_extra_turns_are_queued"
+      ]
+    },
+    "Time Stretch": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_extra_turns_are_queued"
+      ]
+    },
+    "Nexus of Fate": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_extra_turns_are_queued"
+      ]
+    },
+    "Raff, Weatherlight Stalwart": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_raff_anthem_and_stenn_discount"
+      ]
+    },
+    "Stenn, Paranoid Partisan": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_extended.py::ExtendedPaths.test_raff_anthem_and_stenn_discount"
+      ]
+    },
+    "Bloodstained Mire": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_fetch_land_targets"
+      ]
+    },
+    "Marsh Flats": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_fetch_land_targets"
+      ]
+    },
+    "Misty Rainforest": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_fetch_land_targets"
+      ]
+    },
+    "Polluted Delta": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_fetch_land_targets"
+      ]
+    },
+    "Windswept Heath": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_fetch_land_targets"
+      ]
+    },
+    "Wooded Foothills": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_fetch_land_targets"
+      ]
+    },
+    "Plateau": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_duals_produce_expected_colors"
+      ]
+    },
+    "Tundra": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_duals_produce_expected_colors"
+      ]
+    },
+    "Volcanic Island": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_duals_produce_expected_colors"
+      ]
+    },
+    "Turbulent Shore": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_duals_produce_expected_colors"
+      ]
+    },
+    "Shivan Reef": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_shivan_reef_life_and_colorless"
+      ]
+    },
+    "Minamo, School at Water's Edge": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_minamo_untaps_legend"
+      ]
+    },
+    "Brainstorm": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_brainstorm_draws_three_puts_two_back"
+      ]
+    },
+    "Windfall": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_windfall_draw_size"
+      ]
+    },
+    "Capture of Jingzhou": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_extra_turn_spells"
+      ]
+    },
+    "Temporal Manipulation": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_extra_turn_spells"
+      ]
+    },
+    "Full Throttle": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_full_throttle_and_world_at_war"
+      ]
+    },
+    "World at War": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_full_throttle_and_world_at_war"
+      ]
+    },
+    "Approach of the Second Sun": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_approach_second_from_hand_wins"
+      ]
+    },
+    "Boros Charm": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_boros_modes"
+      ]
+    },
+    "Inspired Ultimatum": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_inspired_ultimatum"
+      ]
+    },
+    "Insurrection": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_insurrection_takes_and_returns_creatures"
+      ]
+    },
+    "Mnemonic Deluge": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_mnemonic_deluge_copies"
+      ]
+    },
+    "Whirlwind of Thought": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_whirlwind_draws_on_noncreature_cast"
+      ]
+    },
+    "Kykar, Wind's Fury": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_kykar_and_hermes_create_flying_tokens"
+      ]
+    },
+    "Hermes, Overseer of Elpis": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_kykar_and_hermes_create_flying_tokens"
+      ]
+    },
+    "Talrand, Sky Summoner": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_talrand_cast_trigger"
+      ]
+    },
+    "Dovin's Veto": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_counters_reject_creature_where_required"
+      ]
+    },
+    "Counterspell": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_counterspell_and_baral"
+      ]
+    },
+    "Baral, Chief of Compliance": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_counterspell_and_baral"
+      ]
+    },
+    "Akroma's Will": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_akroma_and_protection"
+      ]
+    },
+    "Teferi's Protection": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_akroma_and_protection"
+      ]
+    },
+    "Karn's Temporal Sundering": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_karn_bounces_and_grants_turn"
+      ]
+    },
+    "Multiversal Incursion": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_multiversal_copies_nonlegendary"
+      ]
+    },
+    "Recurring Insight": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_recurring_insight_uses_largest_opponent_hand"
+      ]
+    },
+    "Solve the Equation": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_solve_and_step_through"
+      ]
+    },
+    "Step Through": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_solve_and_step_through"
+      ]
+    },
+    "Taunt from the Rampart": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_taunt_prevents_blocking"
+      ]
+    },
+    "Cadric, Soul Kindler": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_cadric_copies_another_legend"
+      ]
+    },
+    "Gandalf of the Secret Fire": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_gandalf_secret_fire_suspends_only_opponent_turn"
+      ]
+    },
+    "Gandalf the Grey": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_gandalf_grey_cannot_repeat_modes"
+      ]
+    },
+    "Glen Elendra Archmage": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_glen_persist_returns_with_minus_counter"
+      ]
+    },
+    "Krile Baldesion": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_krile_returns_matching_creature_once"
+      ]
+    },
+    "Naru Meha, Master Wizard": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_naru_copies_spell_on_stack"
+      ]
+    },
+    "Alisaie Leveilleur": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_alisaie_second_spell_discount"
+      ]
+    },
+    "Kykar, Zephyr Awakener": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_kykar_blinks_spellseeker"
+      ]
+    },
+    "Narset, Parter of Veils": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_narset_limits_explicit_opponent_draw_triggers"
+      ]
+    },
+    "Niv-Mizzet, Visionary": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_visionary_hand_limit_restored_on_departure"
+      ]
+    },
+    "Venat, Heart of Hydaelyn": {
+      "rules": [
+        "projects/gandalf/pool_cards.py",
+        "projects/gandalf/v1_cards.py",
+        "projects/gandalf/effects.py"
+      ],
+      "tests": [
+        "projects/gandalf/tests/test_pool_behaviour.py::PoolBehaviour.test_hydaelyn_blesses_other_legend"
+      ]
+    }
+  }
+}

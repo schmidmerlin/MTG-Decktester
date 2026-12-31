@@ -1,0 +1,75 @@
+{
+  "start": 950000,
+  "games": 80,
+  "pilot": "strategic",
+  "profiles": "balanced",
+  "variants": {
+    "v1": {
+      "outcomes": {
+        "win": 9,
+        "loss": 70,
+        "limit": 1
+      },
+      "decided": 79,
+      "wr": 11.39240506329114,
+      "mean_gandalf_resolves": 5.55,
+      "mean_gandalf_casts": 2.5375
+    },
+    "candidate": {
+      "outcomes": {
+        "loss": 63,
+        "win": 16,
+        "limit": 1
+      },
+      "decided": 79,
+      "wr": 20.253164556962027,
+      "mean_gandalf_resolves": 5.725,
+      "mean_gandalf_casts": 2.175
+    },
+    "original": {
+      "outcomes": {
+        "loss": 59,
+        "win": 20,
+        "limit": 1
+      },
+      "decided": 79,
+      "wr": 25.31645569620253,
+      "mean_gandalf_resolves": 5.9875,
+      "mean_gandalf_casts": 2.2875
+    }
+  },
+  "swaps": [
+    [
+      "Kwain, Itinerant Meddler",
+      "Jori En, Ruin Diver"
+    ],
+    [
+      "Sygg, River Guide",
+      "Gale, Waterdeep Prodigy"
+    ],
+    [
+      "Sygg, Wanderwine Wisdom",
+      "Wizard's Staff"
+    ],
+    [
+      "Savage Beating",
+      "Roaming Throne"
+    ],
+    [
+      "Insurrection",
+      "Boros Charm"
+    ],
+    [
+      "Wheel of Fortune",
+      "Swan Song"
+    ],
+    [
+      "Tolarian Winds",
+      "Talisman of Conviction"
+    ],
+    [
+      "High Tide",
+      "Talisman of Creativity"
+    ]
+  ]
+}
