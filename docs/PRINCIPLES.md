@@ -51,7 +51,7 @@ Vergleiche halten Engine, Gegnerprofile, Tischzusammensetzungen, Sitzverteilung 
 
 ## Messung
 
-Maximal 300 Partien pro Variante. Tatsächliche Siege zählen; Remis, Rundenlimits/unvollständige Partien und technische Abbrüche getrennt ausweisen. Keine Verlustgewichtung. Under-pressure ausschliesslich anhand der im Entscheidungszeitpunkt verfügbaren Informationen.
+Standardmässig maximal 300 Partien pro Variante. Mehr nur auf direkten Nutzerbefehl. Autonom maximal 5'000 Partien pro Auftrag, bei ausdrücklich genehmigten grossen Projekten höchstens 20'000 insgesamt. Beide Grenzen gelten unabhängig. Tatsächliche Siege zählen; Remis, Rundenlimits/unvollständige Partien und technische Abbrüche getrennt ausweisen. Keine Verlustgewichtung. Under-pressure ausschliesslich anhand der im Entscheidungszeitpunkt verfügbaren Informationen.
 
 Berichte gemäss [REPORTING.md](REPORTING.md): vollständige gemeinsame Kartenliste zuerst, Stichproben und Drawn-/Played-/T4-Winrates samt Rangsumme, Tutorzugriff separat, fehlende Werte leer. Bedingte Winrates sind keine kausalen Karteneffekte. Inkompatible Versionen nicht zusammenrechnen. Kartenhistorie und begründete OUT-Einträge bewahren.
 
