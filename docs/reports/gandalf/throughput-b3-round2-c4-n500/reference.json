@@ -1,0 +1,256 @@
+{
+  "source": "throughput-b3-n500",
+  "ranking": "Drawn wins / Drawn N",
+  "promoted": [
+    {
+      "card": "Kwain, Itinerant Meddler",
+      "drawn_n": 462,
+      "drawn_wr": 44.15584415584416
+    },
+    {
+      "card": "Akroma's Will",
+      "drawn_n": 434,
+      "drawn_wr": 41.244239631336406
+    },
+    {
+      "card": "Hermes, Overseer of Elpis",
+      "drawn_n": 452,
+      "drawn_wr": 40.48672566371681
+    },
+    {
+      "card": "World at War",
+      "drawn_n": 456,
+      "drawn_wr": 40.35087719298246
+    },
+    {
+      "card": "Irenicus's Vile Duplication",
+      "drawn_n": 463,
+      "drawn_wr": 40.172786177105834
+    },
+    {
+      "card": "Flow State",
+      "drawn_n": 448,
+      "drawn_wr": 38.839285714285715
+    },
+    {
+      "card": "Alisaie Leveilleur",
+      "drawn_n": 484,
+      "drawn_wr": 38.63636363636363
+    },
+    {
+      "card": "Spark Double",
+      "drawn_n": 474,
+      "drawn_wr": 38.607594936708864
+    },
+    {
+      "card": "Expressive Iteration",
+      "drawn_n": 465,
+      "drawn_wr": 38.494623655913976
+    },
+    {
+      "card": "Naru Meha, Master Wizard",
+      "drawn_n": 453,
+      "drawn_wr": 37.52759381898455
+    }
+  ],
+  "removed": [
+    {
+      "card": "Swords to Plowshares",
+      "drawn_n": 3277,
+      "drawn_wr": 32.31614281354898
+    },
+    {
+      "card": "Jeska's Will",
+      "drawn_n": 5204,
+      "drawn_wr": 32.70561106840891
+    },
+    {
+      "card": "Mystical Tutor",
+      "drawn_n": 3701,
+      "drawn_wr": 33.045122939746015
+    },
+    {
+      "card": "Wizard's Staff",
+      "drawn_n": 3988,
+      "drawn_wr": 33.17452357071214
+    },
+    {
+      "card": "Mana Drain",
+      "drawn_n": 3617,
+      "drawn_wr": 33.31490185236384
+    },
+    {
+      "card": "Blasphemous Act",
+      "drawn_n": 3670,
+      "drawn_wr": 33.32425068119891
+    },
+    {
+      "card": "Talisman of Conviction",
+      "drawn_n": 3938,
+      "drawn_wr": 33.367191467750125
+    },
+    {
+      "card": "Kaza, Roil Chaser",
+      "drawn_n": 3784,
+      "drawn_wr": 33.9323467230444
+    },
+    {
+      "card": "Double Vision",
+      "drawn_n": 3839,
+      "drawn_wr": 34.12346965355562
+    },
+    {
+      "card": "Sol Ring",
+      "drawn_n": 3915,
+      "drawn_wr": 34.15070242656449
+    }
+  ],
+  "cut_candidates": [
+    {
+      "card": "Baral, Chief of Compliance",
+      "drawn_n": 448,
+      "drawn_wr": 31.25
+    },
+    {
+      "card": "Stenn, Paranoid Partisan",
+      "drawn_n": 423,
+      "drawn_wr": 34.04255319148936
+    },
+    {
+      "card": "Counterspell",
+      "drawn_n": 466,
+      "drawn_wr": 34.33476394849785
+    },
+    {
+      "card": "Whirlwind of Thought",
+      "drawn_n": 422,
+      "drawn_wr": 35.07109004739336
+    }
+  ],
+  "main": [
+    "Adeliz, the Cinder Wind",
+    "Alania, Divergent Storm",
+    "An Offer You Can't Refuse",
+    "Arcane Denial",
+    "Arcane Signet",
+    "Archmage Emeritus",
+    "Archmage of Runes",
+    "Arid Mesa",
+    "Ashling, Rekindled",
+    "Azami, Lady of Scrolls",
+    "Balmor, Battlemage Captain",
+    "Big Score",
+    "Cavern of Souls",
+    "City of Brass",
+    "Command Tower",
+    "Deflecting Swat",
+    "Deserted Beach",
+    "Distant Melody",
+    "Eiganjo, Seat of the Empire",
+    "Exotic Orchard",
+    "Fellwar Stone",
+    "Flame of Anor",
+    "Flooded Strand",
+    "Frantic Search",
+    "Gale, Waterdeep Prodigy",
+    "Gandalf, Goblins' Bane",
+    "Glamdring, Foe-hammer",
+    "Gogo, Master of Mimicry",
+    "Hall of Echoes",
+    "Hallowed Fountain",
+    "Harmonic Prodigy",
+    "Harmonized Crescendo",
+    "Improvisation Capstone",
+    "Island",
+    "Izzet Signet",
+    "Jeskai Ascendancy",
+    "Jori En, Ruin Diver",
+    "Kitsa, Otterball Elite",
+    "Mana Confluence",
+    "Mana Sculpt",
+    "Minas Tirith",
+    "Mizzix's Mastery",
+    "Mountain",
+    "Mystic Monastery",
+    "Mystic Sanctuary",
+    "Niv-Mizzet, Parun",
+    "Olórin's Searing Light",
+    "Otawara, Soaring City",
+    "Path of Ancestry",
+    "Path to Exile",
+    "Plains",
+    "Plaza of Heroes",
+    "Raise the Palisade",
+    "Ral, Monsoon Mage",
+    "Raugrin Triome",
+    "Reflecting Pool",
+    "Relic of Legends",
+    "Riptide Laboratory",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Sacred Foundry",
+    "Samut, Tyrant of Naktamun",
+    "Scalding Tarn",
+    "Sea Gate Restoration",
+    "Sea of Clouds",
+    "Sink into Stupor",
+    "Spectator Seating",
+    "Spellseeker",
+    "Steam Vents",
+    "Stock Up",
+    "Storm-Kiln Artist",
+    "Stormcarved Coast",
+    "Sunbillow Verge",
+    "Sundown Pass",
+    "Swan Song",
+    "Talisman of Creativity",
+    "Talisman of Progress",
+    "The Emperor of Palamecia",
+    "Thousand-Year Storm",
+    "Three Tree City",
+    "Thundering Falls",
+    "Training Center",
+    "Turbulent Springs",
+    "Unexpected Windfall",
+    "Urza's Ruinous Blast",
+    "Valakut Awakening",
+    "Veyran, Voice of Duality",
+    "Vivi Ornitier",
+    "Vraska, Soul of Stone",
+    "Kwain, Itinerant Meddler",
+    "Akroma's Will",
+    "Hermes, Overseer of Elpis",
+    "World at War",
+    "Irenicus's Vile Duplication",
+    "Flow State",
+    "Alisaie Leveilleur",
+    "Spark Double",
+    "Expressive Iteration",
+    "Naru Meha, Master Wizard"
+  ],
+  "pool": [
+    "Inspired Ultimatum",
+    "Savage Beating",
+    "Fierce Guardianship",
+    "Mnemonic Deluge",
+    "Storm of Souls",
+    "Intuition",
+    "Flashback",
+    "Talrand, Sky Summoner",
+    "Monastery Mentor",
+    "Third Path Iconoclast",
+    "Sakashima the Impostor",
+    "Quantum Misalignment",
+    "Swords to Plowshares",
+    "Jeska's Will",
+    "Mystical Tutor",
+    "Wizard's Staff",
+    "Mana Drain",
+    "Blasphemous Act",
+    "Talisman of Conviction",
+    "Kaza, Roil Chaser",
+    "Double Vision",
+    "Sol Ring"
+  ],
+  "note": "Nonlands only, including exclusion of modal lands. Active deck file unchanged."
+}

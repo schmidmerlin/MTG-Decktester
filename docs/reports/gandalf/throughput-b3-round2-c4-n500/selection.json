@@ -1,0 +1,310 @@
+[
+  {
+    "id": 0,
+    "added": [
+      "Intuition",
+      "Mystical Tutor",
+      "Mana Drain"
+    ],
+    "removed": [
+      "Alania, Divergent Storm",
+      "Mizzix's Mastery",
+      "Samut, Tyrant of Naktamun"
+    ],
+    "sha256": "9323706edf84ff22d45aeb327043c5478272379e65c0aebbb854504d0580b3f6"
+  },
+  {
+    "id": 1,
+    "added": [
+      "Mystical Tutor",
+      "Monastery Mentor",
+      "Sakashima the Impostor"
+    ],
+    "removed": [
+      "Relic of Legends",
+      "Kwain, Itinerant Meddler",
+      "Unexpected Windfall"
+    ],
+    "sha256": "b025cb9bf22e2637dce22a2a2772d80d2a7920790af740a450626bfd0988c6aa"
+  },
+  {
+    "id": 2,
+    "added": [
+      "Monastery Mentor",
+      "Fierce Guardianship",
+      "Third Path Iconoclast"
+    ],
+    "removed": [
+      "Jori En, Ruin Diver",
+      "Urza's Ruinous Blast",
+      "Talisman of Creativity"
+    ],
+    "sha256": "c79584d8d419045f8d0ffaa5f024b6e056836b612df6612eaf04c3dec8a25619"
+  },
+  {
+    "id": 3,
+    "added": [
+      "Fierce Guardianship",
+      "Talisman of Conviction",
+      "Swords to Plowshares"
+    ],
+    "removed": [
+      "Thousand-Year Storm",
+      "Harmonized Crescendo",
+      "Gandalf, Goblins' Bane"
+    ],
+    "sha256": "0474400e0d57549ca77f4d99f02476d4eaa136e9b7433c5d6cc6fc6eabcf90fc"
+  },
+  {
+    "id": 4,
+    "added": [
+      "Talisman of Conviction",
+      "Flashback",
+      "Kaza, Roil Chaser"
+    ],
+    "removed": [
+      "Jeskai Ascendancy",
+      "Gogo, Master of Mimicry",
+      "Roaming Throne"
+    ],
+    "sha256": "9c6f39fe2ef8ca650b4a9f8a35352988d1eb72384cf49678f3f0b8489b32da76"
+  },
+  {
+    "id": 5,
+    "added": [
+      "Flashback",
+      "Savage Beating",
+      "Jeska's Will"
+    ],
+    "removed": [
+      "Glamdring, Foe-hammer",
+      "Talisman of Progress",
+      "World at War"
+    ],
+    "sha256": "b70b5f27d3581d3c16ac3f27f4e67394997b20a2714ddfaba5b3748c23167c3e"
+  },
+  {
+    "id": 6,
+    "added": [
+      "Savage Beating",
+      "Mana Drain",
+      "Sol Ring"
+    ],
+    "removed": [
+      "Fellwar Stone",
+      "Vivi Ornitier",
+      "Storm-Kiln Artist"
+    ],
+    "sha256": "d1c4181aeb4fa9d6cbf9df7453d316e36ab69d862ebf370bfaf4ec7305c926c1"
+  },
+  {
+    "id": 7,
+    "added": [
+      "Mana Drain",
+      "Sakashima the Impostor",
+      "Storm of Souls"
+    ],
+    "removed": [
+      "The Emperor of Palamecia",
+      "Distant Melody",
+      "Archmage of Runes"
+    ],
+    "sha256": "a21867f76b0edb3a82ceb7ee772ea030136188e633d3f04b5ed32e0b995e2a3d"
+  },
+  {
+    "id": 8,
+    "added": [
+      "Sakashima the Impostor",
+      "Third Path Iconoclast",
+      "Mnemonic Deluge"
+    ],
+    "removed": [
+      "Adeliz, the Cinder Wind",
+      "Akroma's Will",
+      "Harmonic Prodigy"
+    ],
+    "sha256": "09243bea17fb89abc1ab3e47b1e31f541452c88631c757e807f8471204b754af"
+  },
+  {
+    "id": 9,
+    "added": [
+      "Third Path Iconoclast",
+      "Swords to Plowshares",
+      "Quantum Misalignment"
+    ],
+    "removed": [
+      "Kitsa, Otterball Elite",
+      "Raise the Palisade",
+      "Spark Double"
+    ],
+    "sha256": "b0b0796837c1144efcf2b4c623e47015e88371ad4b7c530651190803bdd0b382"
+  },
+  {
+    "id": 10,
+    "added": [
+      "Swords to Plowshares",
+      "Kaza, Roil Chaser",
+      "Double Vision"
+    ],
+    "removed": [
+      "Archmage Emeritus",
+      "Irenicus's Vile Duplication",
+      "Hermes, Overseer of Elpis"
+    ],
+    "sha256": "939e0fa212074beafa4b1d9467a185245c09ed5912d737a451424140339474a1"
+  },
+  {
+    "id": 11,
+    "added": [
+      "Kaza, Roil Chaser",
+      "Jeska's Will",
+      "Inspired Ultimatum"
+    ],
+    "removed": [
+      "Path to Exile",
+      "Deflecting Swat",
+      "Frantic Search"
+    ],
+    "sha256": "7ca2ac2cee8e079ec0daa87db5a41524e11d6eacc56985096b1a50cef3e36a83"
+  },
+  {
+    "id": 12,
+    "added": [
+      "Jeska's Will",
+      "Sol Ring",
+      "Wizard's Staff"
+    ],
+    "removed": [
+      "Flame of Anor",
+      "Ol\u00f3rin's Searing Light",
+      "Alisaie Leveilleur"
+    ],
+    "sha256": "3b862b240413565c49b140a76440f583cf350cf61cd21adedff1210f6ae3d98c"
+  },
+  {
+    "id": 13,
+    "added": [
+      "Sol Ring",
+      "Storm of Souls",
+      "Talrand, Sky Summoner"
+    ],
+    "removed": [
+      "An Offer You Can't Refuse",
+      "Swan Song",
+      "Vraska, Soul of Stone"
+    ],
+    "sha256": "7869e42034b5e2a450b3f4081726d6c0b7129842d97a2b934d45bb1aafe946bc"
+  },
+  {
+    "id": 14,
+    "added": [
+      "Storm of Souls",
+      "Mnemonic Deluge",
+      "Blasphemous Act"
+    ],
+    "removed": [
+      "Veyran, Voice of Duality",
+      "Naru Meha, Master Wizard",
+      "Balmor, Battlemage Captain"
+    ],
+    "sha256": "796764c0d4566b809f098977c9e27d6182849366ab1ac357794a4eaaf5513cb5"
+  },
+  {
+    "id": 15,
+    "added": [
+      "Mnemonic Deluge",
+      "Quantum Misalignment",
+      "Intuition"
+    ],
+    "removed": [
+      "Spellseeker",
+      "Ral, Monsoon Mage",
+      "Stock Up"
+    ],
+    "sha256": "a6f0886de59be0c9439934f01be52248abf80cb4cd886bb49f1b04128a59e088"
+  },
+  {
+    "id": 16,
+    "added": [
+      "Quantum Misalignment",
+      "Double Vision",
+      "Mystical Tutor"
+    ],
+    "removed": [
+      "Arcane Signet",
+      "Gale, Waterdeep Prodigy",
+      "Flow State"
+    ],
+    "sha256": "9252a4073285489b8687df3038ea9db7db4070239da3a9ce4913a929021694e0"
+  },
+  {
+    "id": 17,
+    "added": [
+      "Double Vision",
+      "Inspired Ultimatum",
+      "Monastery Mentor"
+    ],
+    "removed": [
+      "Mana Sculpt",
+      "Big Score",
+      "Ashling, Rekindled"
+    ],
+    "sha256": "da56c40e1788137696a3a4dd24feb998ca757b706c01991dce9c9ecaaa892982"
+  },
+  {
+    "id": 18,
+    "added": [
+      "Inspired Ultimatum",
+      "Wizard's Staff",
+      "Fierce Guardianship"
+    ],
+    "removed": [
+      "Expressive Iteration",
+      "Arcane Denial",
+      "Niv-Mizzet, Parun"
+    ],
+    "sha256": "a387ed05f11baf214ef321c7174872687b75aab8af828f45f44fd143be90a15b"
+  },
+  {
+    "id": 19,
+    "added": [
+      "Wizard's Staff",
+      "Talrand, Sky Summoner",
+      "Talisman of Conviction"
+    ],
+    "removed": [
+      "Izzet Signet",
+      "Improvisation Capstone",
+      "Azami, Lady of Scrolls"
+    ],
+    "sha256": "368ac7d97355efa8a0b6d08f5906a09096e0226afdd1f3f2847d1726b18a8dd6"
+  },
+  {
+    "id": 20,
+    "added": [
+      "Talrand, Sky Summoner",
+      "Blasphemous Act",
+      "Flashback"
+    ],
+    "removed": [
+      "Arcane Signet",
+      "Deflecting Swat",
+      "Storm-Kiln Artist"
+    ],
+    "sha256": "ca384e22f76df2bb1f912114e100af3940823e883c917e2bb59636d0ab963752"
+  },
+  {
+    "id": 21,
+    "added": [
+      "Blasphemous Act",
+      "Intuition",
+      "Savage Beating"
+    ],
+    "removed": [
+      "Harmonized Crescendo",
+      "Niv-Mizzet, Parun",
+      "Raise the Palisade"
+    ],
+    "sha256": "c4bb42338900cec54ce63dce8973ab3a4342ea79eb70a1ca5474ea8dab6e4402"
+  }
+]

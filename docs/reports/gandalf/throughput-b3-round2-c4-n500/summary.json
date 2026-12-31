@@ -1,0 +1,10 @@
+{
+  "outcomes": {
+    "win": 4122,
+    "loss": 6836,
+    "limit": 42
+  },
+  "technical_limits": 42,
+  "tutor_access": "not recorded",
+  "composition_breakdown": "not computed"
+}
