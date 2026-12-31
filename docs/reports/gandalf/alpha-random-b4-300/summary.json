@@ -56,5 +56,12 @@
     "Tutor access was not collected in this run; tutor columns are unmeasured."
   ],
   "technical_limits": 94,
-  "win_ratio": 12.716
+  "win_ratio": 12.716,
+  "report_title": "Gandalf Alpha \u00b7 B4 \u00b7 2+1 random swaps",
+  "description": "Frozen Alpha \u00b7 2 nonland and 1 land swap per game \u00b7 17600 games, 17506 valid, WR 12.716%, 94 limits. 300 incoming Drawn minimum. Tutor access was not collected. Rank minimum N=20.",
+  "metric_schema": "alpha-natural-fetch-tutor-unmeasured-v1",
+  "report_correction": "Canonical shell, reference origin and category, N>=20 competition ranks, composition by valid outcome. No new games.",
+  "unmeasured_metrics": [
+    "tutored"
+  ]
 }

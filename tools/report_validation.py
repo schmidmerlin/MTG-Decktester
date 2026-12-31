@@ -9,6 +9,8 @@ def validate_report(folder, expected_cards, coverage_cards=(), bracket="B4", req
     folder = Path(folder)
     with (folder / "cards.csv").open(encoding="utf8", newline="") as f:
         rows = [r for r in csv.DictReader(f) if r["bracket"] == bracket]
+    summary = json.loads((folder / "summary.json").read_text(encoding="utf8"))
+    unmeasured = set(summary.get("unmeasured_metrics", []))
     required = {"card", "origin", "category", "rank_sum"}
     for metric in ("overall", "drawn", "played", "t4", "tutored"):
         required.update(metric + "_" + k for k in ("n", "wins", "wr", "lo", "hi"))
@@ -20,6 +22,10 @@ def validate_report(folder, expected_cards, coverage_cards=(), bracket="B4", req
         raise ValueError("Report card list differs from the test pool")
     for r in rows:
         for metric in ("overall", "drawn", "played", "t4", "tutored"):
+            if metric == "tutored" and metric in unmeasured:
+                if any(r[metric+"_"+k] != "" for k in ("n", "wins", "wr", "lo", "hi")):
+                    raise ValueError("Unmeasured tutor metric must be blank")
+                continue
             n, wins = int(r[metric+"_n"]), int(r[metric+"_wins"])
             if not 0 <= wins <= n: raise ValueError("Invalid counts: " + r["card"])
             if n:

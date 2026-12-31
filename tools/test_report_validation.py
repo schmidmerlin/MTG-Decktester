@@ -24,6 +24,16 @@ class ReportValidationTests(unittest.TestCase):
             p=Path(d);self.make_report(p)
             self.assertEqual(validate_report(p, ["Example"], ["Example"], require_coverage=True)["status"], "passed")
 
+    def test_unmeasured_tutor_is_blank(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d); self.make_report(p)
+            with (p/"cards.csv").open() as f: rows=list(csv.DictReader(f))
+            for k in ("n","wins","wr","lo","hi"): rows[0]["tutored_"+k]=""
+            with (p/"cards.csv").open("w",newline="") as f:
+                w=csv.DictWriter(f,fieldnames=rows[0]);w.writeheader();w.writerows(rows)
+            (p/"summary.json").write_text(json.dumps(dict(technical_limits=[],outcomes={},unmeasured_metrics=["tutored"])))
+            self.assertEqual(validate_report(p,["Example"])["status"],"passed")
+
     def test_rejects_missing_cards_and_columns(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d);self.make_report(p)
