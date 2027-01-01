@@ -23,7 +23,7 @@ All 18 remaining topic branches were compared against main. Their heads and open
 - `docs/jetmir-aragorn-comparison-20261230`
 - `docs/zurgo-play-plausibility-20261229`
 
-The differing files from each branch's changes since its merge base are preserved as content-addressed blobs on main. [Manifest](/archive/branch-cleanup-2027-01-01/manifest.json) maps original paths, blob hashes, branch tips and main hashes. These snapshots preserve file contents, including older code, but do not preserve every historical commit. The original Git commit history may become unavailable after deletion and garbage collection.
+The differing files from each branch's changes since its merge base are preserved as content-addressed blobs on main. [Manifest](../archive/branch-cleanup-2027-01-01/manifest.json) maps original paths, blob hashes, branch tips and main hashes. These snapshots preserve file contents, including older code, but do not preserve every historical commit. The original Git commit history may become unavailable after deletion and garbage collection.
 
 ## Reconciliation
 
