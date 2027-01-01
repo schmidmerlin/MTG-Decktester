@@ -1,0 +1,28 @@
+{
+  "deck": "Sarkhan, Soul Aflame",
+  "bracket": "B3",
+  "run_id": "b3-n1000-corrected",
+  "attempts": 1000,
+  "valid": 991,
+  "wins": 314,
+  "losses": 670,
+  "draws": 7,
+  "round_limits": 9,
+  "technical_aborts": 0,
+  "win_rate": 0.3168516649848638,
+  "wilson_95": [
+    0.2886396512688955,
+    0.34647808856644674
+  ],
+  "seed_start": 970000,
+  "seed_end": 970999,
+  "seat": "index modulo 4",
+  "pilot_code_commit": "e43b6851b3559f4774e81fa0fc9ab48ccab64fd6",
+  "mana_model_source_commit": "cda70aec8a52ccf1676a5e62b29a52edb28385eb",
+  "opponents": "shared Lab B3 calibrated, balanced pod schedule",
+  "metric_definition": "tutor-draw-separate-board-played-v2",
+  "tests_sarkhan": 92,
+  "command": "python -m projects.sarkhan.run_b3 --games 1000 --allow-extended --out /tmp/sarkhan_b3_n1000_corrected.jsonl",
+  "raw_logs": "Local; reproducible with recorded code and seeds.",
+  "cohort_note": "N300 uses an earlier pilot. N1000 includes overlapping seeds and is not pooled with N300."
+}
