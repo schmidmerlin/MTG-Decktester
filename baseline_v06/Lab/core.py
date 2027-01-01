@@ -11,6 +11,15 @@ from copy import deepcopy
 class Rules:
  limit:int=30
 
+def modeled_mana_value(kind, traits=(), commander=False, token=False):
+ """Printed mana value estimate for an abstract permanent, independent of cost paid."""
+ if token:return 0  # ordinary tokens; copies must explicitly retain the copied value
+ if 'ghalta' in traits:return 12
+ if 'jetmir' in traits:return 4
+ if commander:return 4
+ return {'land':0,'mana_rock':2,'unit':2,'engine':3,'stax':3,
+         'fort':3,'part':3,'gear':2}.get(kind,3)
+
 @dataclass
 class Piece:
  uid:int
@@ -30,6 +39,8 @@ class Piece:
  base_traits:tuple=()
  token:bool=False
  card_types:set=field(default_factory=set)
+ mana_value:int=0
+ mana_value_source:str='estimated'
 @dataclass
 class State:
  seat:int
@@ -93,6 +104,8 @@ class Table:
   x.card_types=set({'unit':('creature',),'gear':('artifact',),'mana_rock':('artifact',),
                     'part':('artifact',),'engine':('enchantment',),'stax':('enchantment',),
                     'fort':('enchantment',)}.get(kind,()))
+  x.mana_value=modeled_mana_value(kind,traits,commander,token)
+  x.mana_value_source='estimated'
   x.base_power=power;x.base_tough=tough;x.base_traits=tuple(traits)
   self.players[i].board.append(x)
   if commander:self.players[i].commander_id=x.uid
