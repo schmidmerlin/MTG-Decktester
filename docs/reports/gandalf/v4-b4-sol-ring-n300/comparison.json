@@ -1,0 +1,28 @@
+{
+  "bracket": "B4",
+  "n": 300,
+  "seed": 34000000,
+  "cut": "Raugrin Triome",
+  "incoming": "Sol Ring",
+  "comparison": {
+    "n": 298,
+    "delta_pp": -0.6711409395973155,
+    "lo_pp": -3.7603587284275144,
+    "hi_pp": 2.418076849232884,
+    "gained": 10,
+    "lost": 12
+  },
+  "outcomes": {
+    "baseline": {
+      "loss": 251,
+      "win": 47,
+      "limit": 2
+    },
+    "sol-ring": {
+      "loss": 254,
+      "win": 46
+    }
+  },
+  "selection": "Lowest Drawn WR among V4 B4 land cards, including modal lands; N>=100.",
+  "status": "Exploratory; locked V4 unchanged"
+}
