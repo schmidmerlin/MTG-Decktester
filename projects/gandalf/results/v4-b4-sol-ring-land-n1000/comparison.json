@@ -1,0 +1,41 @@
+{
+  "bracket": "B4",
+  "n": 1000,
+  "new_games": 2100,
+  "comparisons": {
+    "triome": {
+      "n": 994,
+      "delta_pp": -0.5030181086519114,
+      "lo_pp": -2.165054366468456,
+      "hi_pp": 1.1590181491646332,
+      "gained": 33,
+      "lost": 38
+    },
+    "three-tree": {
+      "n": 994,
+      "delta_pp": -0.4024144869215292,
+      "lo_pp": -1.3274121991948156,
+      "hi_pp": 0.5225832253517572,
+      "gained": 9,
+      "lost": 13
+    }
+  },
+  "outcomes": {
+    "baseline": {
+      "loss": 840,
+      "win": 155,
+      "limit": 5
+    },
+    "triome": {
+      "loss": 845,
+      "win": 151,
+      "limit": 4
+    },
+    "three-tree": {
+      "loss": 844,
+      "win": 152,
+      "limit": 4
+    }
+  },
+  "status": "Exploratory; locked V4 unchanged"
+}
