@@ -8,13 +8,16 @@ from .preflight import check
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--games", type=int, default=300)
+    parser.add_argument("--diagnostic", action="store_true")
     parser.add_argument("--seed", type=int, default=970000)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     if not 1 <= args.games <= 300:
         parser.error("Use 1–300 games")
     readiness = check()
-    if not readiness["ready"]:
+    if args.diagnostic and args.games > 12:
+        parser.error("Diagnostics are limited to 12 games")
+    if not args.diagnostic and not readiness["ready"]:
         parser.exit(2, "B3 blocked: full-deck validation is incomplete.\n")
     # This module must implement game(seed, seat) on the real Lab path.
     from .pilot import game
