@@ -1,17 +1,16 @@
-# Steel Hellkite – Schnittstelle
+# Steel Hellkite – gemeinsame Schnittstelle
 
-Der Pilot liest für zerstörbare Nichtland-Permanente des betroffenen Spielers
-`piece.model_mana_value`. Der Wert muss die modellierte Manavertzahl des
-Permanents abbilden, einschliesslich 0 für gewöhnliche Spielsteine. Fehlende
-Werte dürfen nicht stillschweigend als 0 interpretiert werden. Die Erzeugung
-gegnerischer Werte wird separat gepflegt.
+Der Pilot liest `Piece.mana_value` aus dem gemeinsamen Lab-Modell. Die
+Erzeugung und die Schätzwerte sind in `baseline_v06/Lab/MANA_VALUES.md`
+dokumentiert. Normale Spielsteine haben Wert 0, Länder werden ausgeschlossen.
+Die Schätzwerte ersetzen bei anonymen Permanents keine gedruckten Kosten.
 
-Der vorhandene Test `test_card_interactions.CardInteractions.test_steel_hellkite_uses_modeled_mana_values`
-prüft mit explizit gesetzten Werten die Auswahl und Zerstörung gleichwertiger
-Permanente. Er prüft die Schnittstelle, noch nicht die unabhängige Erzeugung
-der Werte. Vor N300 müssen Produktion und Übergabe der Werte separat
-nachgewiesen werden. Eine fehlende Integration bleibt im Preflight offen.
+Der Pilot sammelt die Spieler, denen diese Steel-Hellkite-Permanente in diesem
+Zug Kampfschaden zugefügt hat. Er wählt ein bezahlbares X und zerstört passende
+Nichtland-Permanente aller dieser Spieler. Aktivierung erfolgt höchstens einmal
+pro Zug. Der Pilot aktiviert bei der ersten geeigneten Gelegenheit, spätere
+Aktivierungsfenster werden vereinfacht behandelt.
 
-Die derzeitige Pilotentscheidung aktiviert unmittelbar nach beobachtetem
-Kampfschaden und bezahlt höchstens einmal pro Zug. Sie bildet spätere
-Aktivierungsfenster nicht vollständig ab.
+Deterministische Prüfung der gemeinsamen Werte und der Übergabe
+`test_mana_values.py` und
+`test_review_paths.ReviewPaths.test_steel_uses_shared_values_for_all_damaged_players`.
