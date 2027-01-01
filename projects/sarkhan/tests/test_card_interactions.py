@@ -280,7 +280,12 @@ class CardInteractions(unittest.TestCase):
         dragon = self.enter("Ancient Copper Dragon")
         attacks = [(dragon, 1)]
         t.siege_attacks(attacks)
+        t.before_blockers(0, attacks)
         self.assertFalse(attacks)
+        self.assertEqual(battle.defense, 5)
+        t.after_damage_step(0, [], 0, None)
+        self.assertEqual(battle.defense, 5)
+        t.after_damage_step(0, [], 1, None)
         self.assertTrue(any(t.labels.get(p.uid) == "Defiant Thundermaw" for p in t.pieces(0)))
 
     def test_dragon_only_mana_cannot_cast_non_dragon(self):
