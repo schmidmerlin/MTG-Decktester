@@ -7,8 +7,9 @@ legality checks passed. Snapshot refresh uses the project User-Agent.
 ## Implemented
 
 - Initial copy, cost, dragon event and token replacement helpers
+- Stacked generic cost reduction helpers
 - Land and fetch rules and conditional mana helpers
-- 14 focused unit tests passing locally
+- 17 focused unit tests passing locally
 - B3 command entry and fail-closed preflight
 
 ## Remaining before N300
