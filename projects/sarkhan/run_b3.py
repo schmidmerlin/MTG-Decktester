@@ -11,11 +11,14 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--games", type=int, default=300)
     parser.add_argument("--diagnostic", action="store_true")
+    parser.add_argument("--allow-extended", action="store_true",
+                        help="Explicitly authorized sample above the standard N300")
     parser.add_argument("--seed", type=int, default=970000)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    if not 1 <= args.games <= 300:
-        parser.error("Use 1–300 games")
+    limit = 1000 if args.allow_extended else 300
+    if not 1 <= args.games <= limit:
+        parser.error(f"Use 1–{limit} games")
     readiness = check()
     if args.diagnostic and args.games > 12:
         parser.error("Diagnostics are limited to 12 games")
