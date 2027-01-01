@@ -33,5 +33,4 @@ unvollständige Spiele.
 
 Die per Karte dokumentierten Testreferenzen belegen einzelne Pfade.
 Sie sind kein Nachweis vollständiger Regelabdeckung. Siehe
-pilot_validation.json und STEEL_INTERFACE.md. Die separate Erzeugung der
-gegnerischen Manawerte muss vor N300 integriert und geprüft sein.
+pilot_validation.json und STEEL_INTERFACE.md. Die gemeinsame Erzeugung gegnerischer Manawerte wurde aus main integriert und mit den Lab- und Sarkhan-Tests geprüft. Der N300-Lauf ist unter results/b3-n300-mana-v1 dokumentiert.
