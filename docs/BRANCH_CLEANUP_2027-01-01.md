@@ -1,5 +1,7 @@
 # Branch cleanup inventory – 2027-01-01
 
+Historical inventory. The current validation and deletion recommendations are in [Branch cleanup validation](BRANCH_CLEANUP_VALIDATION_2027-01-01.md).
+
 Main at review: `8c35b132e91d5ce90d056234208072ec85f1e5a3`. Branch tips are retained here so deleted branches can be recreated from their commit SHA. A contained branch is reachable from at least one other retained branch. Unmerged branches marked review need content reconciliation before deletion.
 
 | Branch | Tip | Decision |
