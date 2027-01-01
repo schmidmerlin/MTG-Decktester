@@ -49,6 +49,7 @@ class CombatBlueprint:
   self.plans[i]['combat_used'].add(name)
   if self.contest_blueprint(i,name,'spell'):return False
   x=self.add(i,kind,2 if name=='Sword' else 0,2 if name=='Sword' else 0,('protection_bg',) if name=='Sword' else ());x.name=name;x.card_types={'artifact' if name=='Sword' else 'enchantment'}
+  x.mana_value=cost  # printed model cost, excluding tax
   self.note('combat_engine',player=i,name=name,id=x.uid)
   return True
  def background(self,i):
@@ -63,13 +64,14 @@ class CombatBlueprint:
    if self.spend(i,self.commander_price(i,6),'Aurelia'):
     p.cmd_casts+=1
     if not self.contest_blueprint(i,'Aurelia','commander'):
-     x=self.add(i,'unit',3,4,('flying','haste','vigilance','red','white'),True);x.name='Aurelia'
+     x=self.add(i,'unit',3,4,('flying','haste','vigilance','red','white'),True);x.name='Aurelia';x.mana_value=6
   reserve=4+self.tax() if self.combat_card(i,'Will') and sum(x.power for x in self.units(i) if self.ready(x))>=10 else 0
   if p.pending_body and p.mana-p.pending_body[0]>=reserve:
    size,traits=p.pending_body
    if self.spend(i,size,'unit'):
     p.pending_body=None
-    if not self.counter_development(i,'unit'):self.add(i,'unit',size,size,traits)
+    if not self.counter_development(i,'unit'):
+     x=self.add(i,'unit',size,size,traits);x.mana_value=size
   if len(self.units(i))>=2:
    for name,kind in [('Sword','gear'),('Assault','engine')]:
     if not self.named(i,name):self.cast_engine(i,name,3,kind)
