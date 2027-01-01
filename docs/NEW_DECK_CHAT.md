@@ -16,12 +16,12 @@ approval. Register successful tests and repeat preflight.
 
 ## 0. Understand the project
 
-Read the current branch, assignment and relevant project files. Inspect the
+Read the current assignment and relevant project files on `main`. Do not create a branch. Inspect the
 existing Python game loop, shared rules, opponent profiles and
 [Aragorn adapter](../projects/aragorn/reference_adapter.py). Check the
 [selected deck](../projects/README.md) and existing tests. Preserve useful
 work and record what is implemented, partial or missing. Historical results
-and other branches do not establish current readiness.
+and other branches do not establish current readiness. Work directly on `main`.
 
 ## 1. Connect a playable test path
 
