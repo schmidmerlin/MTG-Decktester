@@ -1,0 +1,23 @@
+{
+  "deck": "Sarkhan, Soul Aflame",
+  "bracket": "B3",
+  "run_id": "b3-n500-pilot-v3",
+  "attempts": 500,
+  "valid": 497,
+  "seed_start": 972000,
+  "seed_end": 972499,
+  "seat": "index modulo 4",
+  "pilot_code_commit": "0a083607438dd9ecadb46463ee727d405fd20328",
+  "opponents": "Lab B3 calibrated, balanced pod schedule",
+  "metric_definition": "tutor-draw-separate-board-played-v2",
+  "outcomes": {
+    "win": 173,
+    "loss": 319,
+    "draw": 5,
+    "limit": 3
+  },
+  "technical_aborts": 0,
+  "round_limits": 3,
+  "retry_note": "Initial run stopped after 229 completed games at an empty-opponent Invasion of Tarkir error. Fixed and reran the same seeds; only the final run is counted.",
+  "raw_logs": "Local JSONL, not published"
+}

@@ -1,0 +1,21 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Sarkhan · B3 N500 · Pilot v3",
+  "description": "Aktualisierter Pilot. 500 Versuche, Limits ausgeschlossen.",
+  "outcomes": {
+    "B3 win": 173,
+    "B3 loss": 319,
+    "B3 draw": 5,
+    "B3 limit": 3
+  },
+  "valid": 497,
+  "win_rate": 34.80885311871227,
+  "technical_limits": {
+    "technical_aborts_final": 0,
+    "round_limits": 3
+  },
+  "wilson_95": [
+    30.751811552410345,
+    39.0989271712664
+  ]
+}
