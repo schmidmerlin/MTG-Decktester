@@ -142,9 +142,9 @@ class CardInteractions(unittest.TestCase):
         t = self.t
         steel = self.enter("Steel Hellkite")
         target = t.add(1, "unit", 2, 2)
-        target.model_mana_value = 2
+        target.mana_value = 2
         other = t.add(1, "engine")
-        other.model_mana_value = 2
+        other.mana_value = 2
         t.play_land("Mountain")
         t.play_land("Mountain")
         t.after_damage_step(0, [(steel, 1, 5)], 1, None)
