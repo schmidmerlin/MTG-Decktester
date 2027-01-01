@@ -500,7 +500,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         if name == "Invasion of Tarkir":
             p.kind = "battle"
             p.defense = 5
-            p.protector = max((i for i in self.live() if i), key=self.danger)
+            p.protector = max((i for i in self.live() if i), key=self.danger, default=None)
             revealed = sum("Dragon" in self.data[n]["type_line"].split() for n in self.hand)
             self.dragon_damage(p, revealed + 2)
         if p.kind == "unit":

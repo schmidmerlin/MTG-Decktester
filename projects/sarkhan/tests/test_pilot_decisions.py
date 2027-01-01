@@ -113,6 +113,13 @@ class PilotDecisionsTest(unittest.TestCase):
         self.assertTrue(any(e["event"] == "access" and e.get("source") == "Frostcliff Siege"
                             for e in self.t.log))
 
+    def test_invasion_with_no_remaining_opponent(self):
+        for player in self.t.players[1:]:
+            player.alive = False
+        battle = self.t.put("Invasion of Tarkir")
+        self.t.permanent_effects(battle, "Invasion of Tarkir")
+        self.assertIsNone(battle.protector)
+
 
 if __name__ == "__main__":
     unittest.main()
