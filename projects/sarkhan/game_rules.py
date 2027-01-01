@@ -74,8 +74,21 @@ class SarkhanEvents:
         return True
 
     def resolve_dragon_events(self):
-        while self.dragon_pending:
+        processed = 0
+        while self.dragon_pending and self.winner is None and self.players[0].alive:
+            # Ganax plus Visitor makes each mandatory Treasure trigger create
+            # another Dragon. Without a damage or draw payoff the loop is mandatory.
+            names = self.names() if hasattr(self, "names") else []
+            if (processed >= 32 and "Ganax, Astral Hunter" in names
+                    and "Draconic Visitor" in names
+                    and not {"Dragon Tempest", "Scourge of Valkas", "Terror of the Peaks",
+                             "Kindred Discovery"} & set(names)):
+                self.winner, self.reason = -1, "mandatory_loop"
+                self.note("draw", reason="mandatory_loop")
+                self.dragon_pending.clear()
+                return
             self.dragon_pending.pop(0)()
+            processed += 1
 
     def cleanup_sarkhan(self):
         for source in self.pieces(0):
