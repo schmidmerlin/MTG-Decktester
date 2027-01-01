@@ -1,0 +1,14 @@
+{
+  "version": "confirmed_v4",
+  "parent": "confirmed_v3",
+  "status": "first_final_candidate",
+  "confirmed_swaps": {
+    "Spark Double": "Sakashima the Impostor",
+    "Distant Melody": "Intuition"
+  },
+  "protected": [
+    "Arcane Signet"
+  ],
+  "deck_sha256": "15530c9525c70f02ecde1d6e1cf24d50c4518d6933f2f23ef0c163e6e5b6ad5b",
+  "statistical_validation": "Not run for the combined V4 list"
+}

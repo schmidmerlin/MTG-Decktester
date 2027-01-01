@@ -1,0 +1,16 @@
+{
+  "cards": {
+    "Intuition": {
+      "rules": ["projects/gandalf/pool_cards.py"],
+      "tests": ["projects/gandalf/tests/test_pool_corrections.py::PoolCorrectionTests.test_intuition_uses_distinct_cards_and_accounts_for_recovery"]
+    },
+    "Sakashima the Impostor": {
+      "rules": ["projects/gandalf/throughput_pilot.py"],
+      "tests": [
+        "projects/gandalf/tests/test_pool_corrections.py::PoolCorrectionTests.test_sakashima_return_is_delayed",
+        "projects/gandalf/tests/test_pool_corrections.py::PoolCorrectionTests.test_sakashima_can_copy_observable_opponent",
+        "projects/gandalf/tests/test_throughput_pilot.py::ThroughputTests.test_clones_and_iconoclast"
+      ]
+    }
+  }
+}
