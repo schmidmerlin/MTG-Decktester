@@ -1,19 +1,47 @@
-"""Fail closed until the full submitted deck has executable game-path evidence."""
+"""Check recorded evidence without treating a generic entry test as approval."""
+import importlib
 import json
+import unittest
 from .audit import HERE, audit
+
+
+def resolve_test(reference):
+    parts = reference.split(".")
+    if len(parts) not in (2, 3) or not parts[0].startswith("test_"):
+        return None
+    try:
+        obj = importlib.import_module("projects.sarkhan.tests." + parts[0])
+        for part in parts[1:]:
+            obj = getattr(obj, part)
+        return obj if callable(obj) else None
+    except (ImportError, AttributeError):
+        return None
 
 
 def check():
     result = audit()
     errors = list(result["errors"])
-    manifest_path = HERE / "pilot_validation.json"
-    manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
+    path = HERE / "pilot_validation.json"
+    manifest = json.loads(path.read_text()) if path.exists() else {}
     cards = json.loads((HERE / "oracle.json").read_text())
     evidence = manifest.get("cards", {})
-    missing = [name for name in cards if not evidence.get(name, {}).get("tests")
-               or not evidence.get(name, {}).get("game_path")]
+    missing = []
+    invalid = []
+    for name in cards:
+        entry = evidence.get(name, {})
+        refs = entry.get("tests", [])
+        if not refs or not entry.get("game_path") or not entry.get("approved"):
+            missing.append(name)
+        for ref in refs:
+            if resolve_test(ref) is None:
+                invalid.append(name + ": " + ref)
+    if invalid:
+        errors.append("Unresolvable test references: " + "; ".join(invalid))
     if not manifest.get("full_deck_game_path"):
         errors.append("Full-deck pilot game path is not validated")
+    steel = manifest.get("steel_model", {})
+    if not steel.get("verified") or not resolve_test(steel.get("integration_test", "")):
+        errors.append("Independent Steel Hellkite mana-value integration is not verified")
     return {"ready": not errors and not missing, "errors": errors,
             "unvalidated_cards": missing, "cards": result["cards"]}
 
