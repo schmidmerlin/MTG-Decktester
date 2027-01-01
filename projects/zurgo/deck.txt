@@ -108,6 +108,7 @@
 1 Blade Historian
 1 Blood Artist
 1 Bloodghast
+1 Braids, Arisen Nightmare
 1 Bolas's Citadel
 1 Braids, Cabal Minion
 1 Carrion Feeder
