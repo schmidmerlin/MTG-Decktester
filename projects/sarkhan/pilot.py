@@ -24,6 +24,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.command_casts = 0
         self.overload_cast = False
         self.mana_pool = []
+        self.dragon_mana = []
         self.extra_combats = 0
         self.land_dropped = False
         self.pending_end = []
@@ -114,12 +115,16 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             if p.tapped:
                 continue
             n = self.labels.get(p.uid, "")
+            if p.kind == "unit" and n != "@Spawn" and p.entered >= self.players[0].turns and "haste" not in p.traits:
+                continue
             if p.kind == "land":
                 result.extend(mana.restricted_sources(n, p.uid, chosen=getattr(p, "chosen_type", "Dragon") or "Dragon"))
-                colors = mana.land_colors(n, [v for v in land_names if v != n])
+                colors = getattr(p, "land_side", None) or mana.land_colors(n, [v for v in land_names if v != n])
                 if n not in ("Cavern of Souls", "Haven of the Spirit Dragon", "Maelstrom of the Spirit Dragon"):
                     if colors:
                         result.append(Source(p.uid, tuple(colors), life=int(n in ("Shivan Reef", "Fiery Islet"))))
+            elif n == "@Spawn":
+                result.append(Source(p.uid, ("C",)))
             elif n == "@Treasure":
                 outputs = ("UU", "RR") if "Goldspan Dragon" in self.names() else ("U", "R")
                 result.append(Source(p.uid, outputs))
@@ -164,7 +169,10 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 filters.append((p.uid, ("R",), ("UU", "UR", "RR")))
             elif name == "Three Tree City" and dragons:
                 filters.append((p.uid, ("2",), ("U"*dragons, "R"*dragons)))
-        return mana.filtered_payment(symbols, self.sources(), self.mana_pool, filters,
+        pool = list(self.mana_pool)
+        if "Dragon" in d["type_line"].split() and "Creature" in typ:
+            pool = list(self.dragon_mana) + pool
+        return mana.filtered_payment(symbols, self.sources(), pool, filters,
                                      legendary="Legendary" in typ, creature="Creature" in typ,
                                      noncreature="Creature" not in typ,
                                      subtype="Dragon" if "Dragon" in d["type_line"].split() else "")
@@ -184,12 +192,28 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             p = pieces[source.key]
             if self.labels.get(p.uid) == "Arena of Glory" and output == "RR":
                 p.exerted = True
-            if self.labels.get(p.uid) == "@Treasure":
+            if self.labels.get(p.uid) in ("@Treasure", "@Spawn"):
                 self.remove(p, "sacrifice", "mana", 0)
             else:
                 p.tapped = True
             self.players[0].life -= source.life
-        self.mana_pool = list(remaining)
+        if "Dragon" in self.data[n]["type_line"].split() and self.dragon_mana:
+            # Keep restricted mana separate from the ordinary pool.
+            available = Counter(remaining)
+            general = Counter(self.mana_pool)
+            for src, output in used:
+                if self.labels.get(src.key) not in ("Izzet Signet", "Cascade Bluffs", "Three Tree City", "Arena of Glory"):
+                    general.update(output)
+            restricted = []
+            for color, count in Counter(self.dragon_mana).items():
+                left = min(count, max(0, available[color] - general[color]))
+                restricted.extend([color] * left)
+            for color in restricted:
+                available[color] -= 1
+            self.dragon_mana = restricted
+            self.mana_pool = list(available.elements())
+        else:
+            self.mana_pool = list(remaining)
         return True
 
     def make_treasure(self):
@@ -209,10 +233,13 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         if "Dragon Tempest" in self.names():
             p.traits = tuple(set(p.traits) | {"haste"})
         self.dragon_entered(p)
+        for _ in range(self.names().count("Kindred Discovery")):
+            self.draw("Kindred Discovery")
         return p
 
     def combat_damage_amount(self, source, target, amount):
-        if self.owner(source) == 0 and target in self.players[1:]:
+        enemy = target in self.players[1:] or hasattr(target, "uid") and self.owner(target) not in (None, 0)
+        if self.owner(source) == 0 and enemy:
             return amount * 2 ** self.names().count("Twinflame Tyrant")
         return super().combat_damage_amount(source, target, amount)
 
@@ -446,7 +473,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         pieces = {p.uid: p for p in self.pieces(0)}
         for source, _ in used:
             p = pieces[source.key]
-            if self.labels.get(p.uid) == "@Treasure":
+            if self.labels.get(p.uid) in ("@Treasure", "@Spawn"):
                 self.remove(p, "sacrifice", "mana", 0)
             else:
                 p.tapped = True
@@ -524,7 +551,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         pieces = {p.uid: p for p in self.pieces(0)}
         for source, _ in used:
             p = pieces[source.key]
-            if self.labels.get(p.uid) == "@Treasure":
+            if self.labels.get(p.uid) in ("@Treasure", "@Spawn"):
                 self.remove(p, "sacrifice", "mana", 0)
             else:
                 p.tapped = True
@@ -551,6 +578,17 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         p = self.put(n)
         p.kind, p.tapped = "land", tapped
         p.chosen_type = "Dragon"
+        if n == "Riverglide Pathway":
+            blue_need = sum(self.data[k].get("mana_cost", "").count("{U}") for k in self.hand)
+            red_need = sum(self.data[k].get("mana_cost", "").count("{R}") for k in self.hand)
+            p.land_side = "R" if red_need > blue_need else "U"
+        if n == "Thundering Falls" and self.library:
+            top = self.library[-1]
+            if self.data[top]["cmc"] >= 6 and sum(q.kind == "land" for q in self.pieces(0)) < 5:
+                self.graveyard.append(self.library.pop())
+                self.note("surveil", card=top, destination="graveyard")
+            else:
+                self.note("surveil", card=top, destination="top")
         self.players[0].lands += 1
         self.players[0].life -= life
         self.note("land", card=n, fetched=fetched)
@@ -613,8 +651,10 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         for _ in range(self.names().count("Kozilek's Unsealing")):
             if "Creature" in d["type_line"].split():
                 if 4 <= d["cmc"] <= 6:
-                    self.add(0, "unit", 0, 1, token=True)
-                    self.add(0, "unit", 0, 1, token=True)
+                    for _ in range(2):
+                        spawn = self.add(0, "unit", 0, 1, token=True)
+                        self.labels[spawn.uid] = "@Spawn"
+                        spawn.subtypes = frozenset({"Eldrazi", "Spawn"})
                 elif d["cmc"] >= 7:
                     for _ in range(3):
                         self.draw(n)
@@ -640,16 +680,16 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
     def resolve_spell(self, n, x=0):
         if n == "Blasphemous Act":
             for p in list(self.units()):
-                p.damage += 13
+                p.damage += 13 * (2 ** self.names().count("Twinflame Tyrant") if self.owner(p) != 0 else 1)
             self.remove_many([(p, "destroy", n, 0) for p in self.units()
                               if p.damage >= p.tough and "indestructible" not in p.traits])
         elif n == "Desolation of Smaug":
             for p in list(self.units()):
                 if not self.is_dragon(p):
-                    p.damage += 3
+                    p.damage += 3 * (2 ** self.names().count("Twinflame Tyrant") if self.owner(p) != 0 else 1)
             self.remove_many([(p, "destroy", n, 0) for p in self.units()
                               if p.damage >= p.tough and "indestructible" not in p.traits])
-            self.mana_pool.extend("RRUU")
+            self.dragon_mana.extend("RRUU")
         elif n == "Valakut Awakening":
             put = [k for k in self.hand if not self.land_option(k) and self.data[k]["cmc"] >= 5]
             for k in put:
@@ -687,12 +727,13 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             targets = [p for p in self.units() if self.owner(p) != 0]
             if targets:
                 targets.sort(key=self.value, reverse=True)
-                budget = (2*x if x >= 6 else x)
+                budget = 2*x if x >= 6 else x
                 for p in targets[:2]:
                     if budget <= 0:
                         break
-                    amount = min(budget, max(1, p.tough - p.damage))
-                    p.damage += amount
+                    multiplier = 2 ** self.names().count("Twinflame Tyrant")
+                    amount = min(budget, max(1, (p.tough - p.damage + multiplier - 1) // multiplier))
+                    p.damage += amount * multiplier
                     budget -= amount
                     if p.damage >= p.tough:
                         self.remove(p, "destroy", n, 0)
@@ -836,6 +877,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
     def targeted(self, i, x, mode="exile"):
         if not self.legal(x, mode, i):
             return False
+        if self.owner(x) == 0 and self.dragon_name(x) == "Goldspan Dragon":
+            for _ in range(self.trigger_count(x)):
+                self.make_treasure()
         if i != 0 and self.owner(x) == 0 and self.value(x) >= 5 and "Deflecting Swat" in self.hand:
             alternatives = [p for p in self.pieces() if p is not x and self.removal_legal(i, p)]
             if alternatives and self.answer(0, "protect", "targeted"):
@@ -986,6 +1030,46 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 self.graveyard.append("Invasion of Tarkir" if name == "Defiant Thundermaw" else name)
         return ok
 
+    def land_priority(self, name):
+        lands = [self.labels[p.uid] for p in self.pieces(0) if p.kind == "land"]
+        wanted = Counter(c for n in self.hand for c in self.data[n].get("mana_cost", "") if c in "UR")
+        have = set().union(*(set(mana.land_colors(n, [x for x in lands if x != n])) for n in lands))
+        if name in mana.FETCH:
+            targets = mana.fetch_targets(name, self.library)
+            colors = set().union(*(set(mana.land_colors(t, lands)) for t in targets))
+            tapped = False
+        else:
+            colors = set(mana.land_colors(name, lands))
+            tapped, _ = mana.enters_tapped(name, lands, opponents=len(self.live())-1,
+                opponent_lands=sum(self.players[i].lands for i in self.live() if i),
+                pay_life=self.players[0].life > 15)
+        missing = sum(wanted[c] for c in colors - have)
+        return (not tapped, missing, len(colors), name not in mana.MODAL, name)
+
+    def card_priority(self, n):
+        turn = self.players[0].turns
+        ramp = {"Sol Ring", "Arcane Signet", "Izzet Signet", "Talisman of Creativity", "Fellwar Stone",
+                "Carnelian Orb of Dragonkind", "Urza's Incubator", "Dragonlord's Servant",
+                "Dragonspeaker Shaman", "Ruby Medallion", "Herald's Horn"}
+        engines = {"Rhystic Study", "Mystic Remora", "Kindred Discovery", "Kozilek's Unsealing",
+                   "Reflections of Littjara", "Molten Echoes", "Dragon Tempest"}
+        if n in ramp:
+            return 12 if turn <= 4 else 6
+        if n in engines:
+            return 10 if turn <= 5 else 8
+        if n == COMMANDER:
+            return 11 if any("Dragon" in self.data[k]["type_line"].split() for k in self.hand) else 6
+        if n in {"Blasphemous Act", "Desolation of Smaug", "Cyclonic Rift", "Vandalblast"}:
+            return 11 if self.wipe_value(0) >= 4 else 5
+        if n in {"Rapid Hybridization", "Reality Shift", "Resculpt", "Sink into Stupor", "Shatterskull Smashing"}:
+            targets = [q for q in self.units() if self.owner(q) != 0]
+            return 9 if targets and max(self.value(q) for q in targets) >= 7 else 2
+        if n in {"Jeska's Will", "Sea Gate Restoration", "Valakut Awakening"}:
+            return 8 if len(self.hand) <= 4 else 5
+        if "Creature" in self.data[n]["type_line"].split():
+            return 7 + self.data[n]["cmc"] / 10
+        return 4
+
     def own_turn(self):
         self.active = 0
         self.phase = "main"
@@ -1024,7 +1108,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     self.remove(q, "sacrifice", "upkeep", 0)
         lands = [n for n in self.hand if self.land_option(n)]
         if lands:
-            n = min(lands, key=lambda k: (k in mana.MODAL, k not in mana.FETCH, k))
+            n = max(lands, key=self.land_priority)
             self.hand.remove(n)
             if not self.play_land(n):
                 self.hand.append(n)
@@ -1043,6 +1127,10 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     continue
                 typ = self.data[n]["type_line"].split(" // ")[0].split(" — ")[0].split()
                 if "Instant" in typ or "Sorcery" in typ:
+                    if n == "Vandalblast" and not any(self.owner(q) != 0 and "artifact" in q.card_types for q in self.pieces()):
+                        continue
+                    if n == "Desolation of Smaug" and not any(self.owner(q) != 0 and not self.is_dragon(q) for q in self.units()):
+                        continue
                     if n in {"Rapid Hybridization", "Reality Shift", "Resculpt", "Cyclonic Rift", "Sink into Stupor", "Shatterskull Smashing"}:
                         if not any(self.owner(q) != 0 and q.kind == "unit" for q in self.pieces()):
                             continue
@@ -1053,7 +1141,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 tax = 2*self.command_casts if n == COMMANDER else 0
                 if self.payment(n, tax) is None:
                     continue
-                score = 10 if n in ("Sol Ring", "Arcane Signet", "Izzet Signet", "Talisman of Creativity", "Urza's Incubator", "Dragonlord's Servant", "Dragonspeaker Shaman") else 7 if n in ("Rhystic Study", "Kindred Discovery", "Mystic Remora") else 3 + self.data[n]["cmc"] if "Creature" in typ else 4
+                score = self.card_priority(n)
                 options.append((score, n))
             if not options:
                 break
@@ -1082,6 +1170,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 self.extra_combats -= 1
                 self.combat(0)
         self.mana_pool.clear()
+        self.dragon_mana.clear()
         for effect, source, exiled in self.pending_end:
             if effect == "Dragonhawk":
                 amount = 2 * sum(n in self.exile for n in exiled)
