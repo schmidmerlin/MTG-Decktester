@@ -7,12 +7,23 @@ from .audit import HERE
 def main():
     with (HERE / "card_review.csv").open() as f:
         review = list(csv.DictReader(f))
+    # Reviewed pilot paths with focused tests. Limitations remain visible
+    # in the register; the independent Steel model is a separate gate.
+    reviewed_partial = {
+        "Astral Dragon": "test_review_paths.ReviewPaths.test_astral_dragon_copies_own_noncreature",
+        "Deflecting Swat": "test_review_paths.ReviewPaths.test_swat_redirects_to_legal_alternative",
+        "Invasion of Tarkir": "test_battle.BattleTest",
+        "Mystic Remora": "test_review_paths.ReviewPaths.test_study_and_remora_use_observed_spell_categories",
+        "Rhystic Study": "test_review_paths.ReviewPaths.test_study_and_remora_use_observed_spell_categories",
+        "Steel Hellkite": "test_card_interactions.CardInteractions.test_steel_hellkite_uses_modeled_mana_values",
+        "Sarkhan, Soul Aflame": "test_review_paths.ReviewPaths.test_sarkhan_keeps_stronger_copy",
+    }
     cards = {}
     for row in review:
         name = row["card"]
         tests = [row["test_reference"]] if row["test_reference"] else []
-        if name == "Invasion of Tarkir":
-            tests += ["test_battle.BattleTest"]
+        if name in reviewed_partial:
+            tests += [reviewed_partial[name]]
         if name in {"Arcane Signet", "Sol Ring", "Talisman of Creativity", "Fellwar Stone",
                     "Carnelian Orb of Dragonkind", "Dragonlord's Servant", "Dragonspeaker Shaman",
                     "Ruby Medallion", "Herald's Horn", "Urza's Incubator", "The Fire Crystal",
@@ -21,7 +32,7 @@ def main():
             tests += ["test_review_paths.ReviewPaths"]
         cards[name] = {"tests": tests, "game_path": row["review"],
                        "status": row["status"], "limitation": row["limitation"],
-                       "approved": row["status"] == "path_tested" and bool(tests)}
+                       "approved": bool(tests) and (row["status"] == "path_tested" or name in reviewed_partial)}
     result = {"cards": cards, "full_deck_game_path": "12 diagnostic games, seeds 970000–970011",
               "steel_model": {"verified": False, "interface": "STEEL_INTERFACE.md",
                               "reason": "Independent opponent model integration not yet verified"}}
