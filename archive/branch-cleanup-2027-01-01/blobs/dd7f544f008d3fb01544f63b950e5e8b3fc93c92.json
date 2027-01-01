@@ -1,0 +1,6802 @@
+[
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "3fd41cfb07bf1bac46c7e71def4df7798c7fee1bd30bf3ca282af36f66d5aec0",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.5161168144475465,
+    "hi_pp": 1.182783481114213,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "23131298cbf986f94de37af3f321ee1f9463c662ff44f5b8a05889ed6e8082a1",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "3dc3d846163468d4ab59ba4c6a9975f6b70b1dbb0f3bc0c3b609e47e62fd34cc",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "292506a33b0d1d86c4a34d3b813aea6c6426fd95dec8b13356f95273955f1178",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "ecd8281b413a21912c8fa96d8d367e260786eb3d095fbe7de7239f4f3cf23126",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "0e08595fbf9c794be4eabe9efde143351b4b7451888179d0a13189c6147575f0",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.633428290274667,
+    "hi_pp": -0.033238376391999704,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "e0d449134fe1e2ad4e4b4153f750fa547ce133d9cd2a1295c715fcdef138eb56",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.32,
+    "hi_pp": 0.9866666666666668,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "8c7c1de20040ac08d06fa30128e01859c6226289e3153b868b6726567da884c6",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "0aa37b2247d80ca8e90c45a04f542e2fadd2c4dd07aaf73b3b140a233b0433ac",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "92be450cacba1e21d2d4ae57e7588df22449e203eae9dcdfae438e3ab176aaa0",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 74,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "5f04a2e7e7f0f087a4c152c0aee1c595014cf181ebe57ff02552041b9f41e039",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "4c4165ea645a96e1d5071304ed1f8bf9ddbab85a85be51312d51bb24e69dd585",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 74,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "1014c22a51e64761464dbe8b4b51fc53aadf8d1818a070b96051322475eaa6ca",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "4e722423c83c6d80a8a9bee74cc1b5fd3bdda83e1e67ded7a18d79fb5d6e0f10",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "a422799f7703f87d9cc94e4ac37ffabaffd3812f25799c45396562cc1175c8a5",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "f3269a0e5b6a4f5017738e8265981e38277242812bc9f8fefd852e0abe093760",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "368f6b13095a1df32b125480e371fc998bd7fd8dc18678651b28e6469f408d66",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "bcc12452d8b875a65c7114113f822f0c185b8d561acf80df84722848055f36c0",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -3.3972807658246986,
+    "hi_pp": 0.7306140991580319,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "836622136d4dd890410c2bcfaef9be0f7acb18198580b391b5a181290dc0c1cc",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "579398a5c3bc078e4d7729ec023dc6611a5afcd51c0b1fd17ca772428fa1f5f6",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 74,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "503ba9581dfe4aa05310419b21ae662140c27c031ded1f1d9da948b73086c992",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 74,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "88171db22cdc012c2b5075f5901975d6be138a7c8a66e9431e02c99fcc821b3e",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "95a3b74fb0d25ce56c30ba9ddd6b68af6cfde50e15c51ba65078010d0bc5fbdb",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "bfbe2ab2237e7b7d109c32f64bb8297ce4cb6fd7f3b57c1b62e396f0f55afc7e",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "28e56efe95ca30092a8f9e042f2514ebf17f435e21c29a9b62538af7f45f74c1",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "ce9677f730dd94df5ec653082b83fe48a97dd0b5716b15e2de7ae11a31a83e9a",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.727731450291257,
+    "hi_pp": 0.7277314502912567,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "58583aa5bc57df51acee9681e1062552fdcbdf8ff36b38e1199e667a87f8ca9e",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 2
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "d1ef8179acaf5b93b2180443a791812351371e3a2e5a5deab46575b8f4dfb2ef",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "01846161e3cace053a7b213d1f49615f80a564729b41f81016fe5813c921b0cd",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "9af182b8eefdb561e2206de3e020a9563a2bd88f868ac198123554c7306f61b0",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.1295174846906322,
+    "hi_pp": 1.796184151357299,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "cea8b48c38748c479ddd19dcd8d66f8cf6de249e5503aa43262ffd6281768d1a",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "062823136b24d56900b397fffb22325456ed785494645313157c3bd5109e4074",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "37ebc49bc70caa7fbe4c319068ea80c669f7407cdd461a50019181d0a39b7721",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "466d60cf9540962576aadc05fb6084aa63827c084ab80ff7c9c7998af34a4150",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "3794e2a4f5ebb99ced610382e1a4b3881d1664451ec5a376760be6a65cbeb5a9",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 74,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "3f1fc2531275a01a96bf0286cb6806a60c868d7faa18b3edea3cab31f39284d5",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "c0a881be8e19338ee6f0bd34df412b64792b4485d52e601bb2a7d602d7f9f5c2",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 74,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "f380d4b1b55fee2cede77bbd7e3416caf0b52ca4b14f46304506e90a6fd2f168",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "cfddbebf3ba66758088e09929b2666d9df398ef5e41b0f4422cead264f5ae2fb",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "f05bdb400731c0b66772754f76c12b3e62eedce29610f3dcc18de53d3b392544",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "4292f92f5c78f900082c71acefbf1a851a9bd85589e06c719b1aca863b921aa6",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "400583df65cba94c11e3cef0356dd31cd8d531890f307845e1fac926226d4985",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "ca04a0dc0d7658830f75aa4a2b9e9092bf79edfccb2a111d210a9c5b96188fc8",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -2.5034864668280177,
+    "hi_pp": 1.836819800161351,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "fbbe29b8406ed4ddef565cbc087f288d7b3ebecc962e5ac72362aa04f34b5e45",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "3ea93c43bada4d41cd0248cc8da3ea9488c8649db47f0d001daaee1d466caec5",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "003f4a83a8569876eff80d1296f84a1648d77fd182c00632cd2aa37f8a792677",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "6490fb7c871c438fb4a8179246349341ec1c0ac0934165347e991c6d6d4d5011",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "12c8149f9f96222132a571f3da50e3d5f1c090d8bd00250578d581066ff211f1",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "3d7cd33379b8cb1df7a948fa0f09d80e33d340732606e7d247e1d11913f85e07",
+    "n": 300,
+    "wins": 67,
+    "reference_wins": 73,
+    "delta_pp": -2.0,
+    "lo_pp": -4.057019089904585,
+    "hi_pp": 0.057019089904583944,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Bojuka Bog",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "91ddcd35cd5a53a39e699a2dcb4348b08447f07b01333819a27a3ac3c4f102f9",
+    "n": 300,
+    "wins": 66,
+    "reference_wins": 73,
+    "delta_pp": -2.3333333333333335,
+    "lo_pp": -4.044459579001343,
+    "hi_pp": -0.6222070876653236,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "0d46b6001d83b60dae72cf7881897cd88554ed1ca3364e57a46cbd86488b843e",
+    "n": 300,
+    "wins": 66,
+    "reference_wins": 73,
+    "delta_pp": -2.3333333333333335,
+    "lo_pp": -4.854073139682212,
+    "hi_pp": 0.1874064730155448,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "d6742ff0d49f64e882a1c758b714a78e2f8807cbcbb9564a81e3036919240c62",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "5682381ab3c46235367b62b1c3c7fab5befe876ec8a1bcd9cb5342099cf4b30a",
+    "n": 300,
+    "wins": 67,
+    "reference_wins": 73,
+    "delta_pp": -2.0,
+    "lo_pp": -3.5868961733153633,
+    "hi_pp": -0.4131038266846368,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "eb5359fff80dfdb03b676b2f735ee27f053ea8a1667b81fea09c813c7f5d1802",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.727731450291257,
+    "hi_pp": 0.7277314502912567,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "0c2b6b67d2a0426447b3662dbb0e7fddaedaa19dcec8d471ab8172f52117dc51",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "5970bb5f0d735e4519a64b8fd44e5d11c126b3955837fe46985fdfc80de79403",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "74de51906ca3c237fa7ea92856da8295e6c36f280982ae44779e68beb02cf823",
+    "n": 300,
+    "wins": 68,
+    "reference_wins": 73,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.1177596183297935,
+    "hi_pp": -0.2155737150035397,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "7733b21e3c1eacf0e96f46166e6ea162d550378960b96c93b51e60872168e9f0",
+    "n": 300,
+    "wins": 67,
+    "reference_wins": 73,
+    "delta_pp": -2.0,
+    "lo_pp": -4.057019089904585,
+    "hi_pp": 0.057019089904583944,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "e6c99af316371167754e6452f830617eadb6ea1d3d336620a5870a124754e286",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.9292001613420995,
+    "hi_pp": 0.26253349467543224,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "681da03e02ed04a80786a744480a8a31c1ccbf5460cb14e6fbb5ddb43727a44e",
+    "n": 300,
+    "wins": 68,
+    "reference_wins": 73,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.387775259998556,
+    "hi_pp": 0.05444192666522289,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "2e8001ce57527c3735b99104be65ff9918d7ffd3f6e299ca096662cfe0c640e1",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.727731450291257,
+    "hi_pp": 0.7277314502912567,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "cb99c771103d593a65c27c05877ae616c414c25e9d1ee6606b141400d6f44b87",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "b997945ba70168e0d4e0eea74ed97a8f4287d9f39f0c90a84abbcaeb3aa2be9e",
+    "n": 300,
+    "wins": 68,
+    "reference_wins": 73,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.387775259998556,
+    "hi_pp": 0.05444192666522289,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "c22dbd0152946c36d7feeaecedade60742f2dc3ae7458e6f1f2955275d3c3607",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.727731450291257,
+    "hi_pp": 0.7277314502912567,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "acc0b0692aadea9c73f2ccd379eb3ad1aa3aab3b840e5163234c388322d5b461",
+    "n": 300,
+    "wins": 68,
+    "reference_wins": 73,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.6208311494355425,
+    "hi_pp": 0.2874978161022088,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "fd60f2a6bf95616fa7bcac84f0979d94bbbe9d4c87026344b023844bb8ccc992",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "9cbbf6e79ccd165a86c6891ab133be20b344839a3c16a810f90ff6df06b22e9f",
+    "n": 300,
+    "wins": 68,
+    "reference_wins": 73,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.6208311494355425,
+    "hi_pp": 0.2874978161022088,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "9f5d627eb8c312541d5543076a68bb13972c65db9ea6c01547cb1e3310df4cd6",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -3.595284491020468,
+    "hi_pp": 0.9286178243538014,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "f5fdf700c1bc9aa2b26d40189f1818e5619d5c9978eaf0776f204c33cbfe50cd",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "89b548c6b5e73e325e36406dfb00e1fb2f859ad10fd0f8eac750671622ed1188",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "002546b8bc9e191b982c6c2e580b30a946c97d9f7b8a07b14a67a550080a08e3",
+    "n": 300,
+    "wins": 67,
+    "reference_wins": 73,
+    "delta_pp": -2.0,
+    "lo_pp": -3.5868961733153633,
+    "hi_pp": -0.4131038266846368,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "77496a15675452c8426566b1bb25a23f0eca01b1f3d9fa03bbf7de102cee7be8",
+    "n": 300,
+    "wins": 68,
+    "reference_wins": 73,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.6208311494355425,
+    "hi_pp": 0.2874978161022088,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "1a583ef8b4a48f1e17b794b1b2ab3013c166f53b283daf80cdc9589a560b7fc6",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "7815d5fe332cba134acefd5665b5e57cfb5e5c9e5a77c790311761cb54530478",
+    "n": 300,
+    "wins": 59,
+    "reference_wins": 73,
+    "delta_pp": -4.666666666666667,
+    "lo_pp": -7.23036475739591,
+    "hi_pp": -2.102968575937423,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Dalkovan Encampment",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "bbba87adedf4753f9a3890786dce1f4bb1837632c0e48996438e738b1c465bcf",
+    "n": 300,
+    "wins": 67,
+    "reference_wins": 73,
+    "delta_pp": -2.0,
+    "lo_pp": -3.837058382457513,
+    "hi_pp": -0.16294161754248707,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "290888a5f42c57fbab89f8a00789bcf18de502948e178ddb2359e1905da40eb0",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.397700043429765,
+    "hi_pp": 2.0643667100964316,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "5f82d6384280bcaf4c241cd791b0b95330940946606ce544819acc900acf47b2",
+    "n": 300,
+    "wins": 77,
+    "reference_wins": 73,
+    "delta_pp": 1.3333333333333335,
+    "lo_pp": -0.7306140991580319,
+    "hi_pp": 3.3972807658246986,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "cc4956bb26f09d691780ca3bf2556b9a24f0c1868804043b3fde752def0a52fe",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.96,
+    "hi_pp": 2.96,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "c7c9a1851cbcbc52ca8ede09dab59ed7a4db15271946dd432d11f7143988298a",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.8509932854275515,
+    "hi_pp": 1.8509932854275515,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "117653c26bc37710cc6c16c866ff35ab52f993a0e620bed92dfbe00344190110",
+    "n": 300,
+    "wins": 77,
+    "reference_wins": 73,
+    "delta_pp": 1.3333333333333335,
+    "lo_pp": -0.7306140991580319,
+    "hi_pp": 3.3972807658246986,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "d63b150dd79cdf777ff32a43e93b15982075f255e0c78f1d327834762475e862",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -2.2669945333076615,
+    "hi_pp": 2.2669945333076615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "bdad5e8b952f5386fcc7b6a19cf5c9d97b4fb525ee42661dec1eb8064674d6e6",
+    "n": 300,
+    "wins": 77,
+    "reference_wins": 73,
+    "delta_pp": 1.3333333333333335,
+    "lo_pp": -0.26253349467543224,
+    "hi_pp": 2.9292001613420995,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "75623ba11bcf829867463f5c908cf0c76e6c92819baf919747b3a5388b693f0f",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "0a0d01a9298ef535cc0bc6493b87c6bdd75e283a1e145c7f624f84d124215c87",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.7277314502912567,
+    "hi_pp": 2.727731450291257,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "d9abe810e1f03b98ca4feb3b7ec21bf6bd5d7faebeaa0eaccc015f844b9b88fc",
+    "n": 300,
+    "wins": 77,
+    "reference_wins": 74,
+    "delta_pp": 1.0,
+    "lo_pp": -0.7277314502912567,
+    "hi_pp": 2.727731450291257,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "50d7db528a7402041a6901a78ab49dea7b587994d7250f0bcd96ef80734cc048",
+    "n": 300,
+    "wins": 79,
+    "reference_wins": 73,
+    "delta_pp": 2.0,
+    "lo_pp": 0.16294161754248707,
+    "hi_pp": 3.837058382457513,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "8d6bd0566781f4b656256a3e9c25b0419e838a64152490021a6504b57e7f9002",
+    "n": 300,
+    "wins": 77,
+    "reference_wins": 74,
+    "delta_pp": 1.0,
+    "lo_pp": -0.96,
+    "hi_pp": 2.96,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "effcf547bb522185a77cd0d4cbd24cabe05a28702f2212eb9817c89341ea325d",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "3612b2a178d339f42e5dc63694c275ea61fea4e361f8f6ac433f172a1facad92",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.934558431017056,
+    "hi_pp": 2.2678917643503897,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "00056ad07ffc581649b15cae0c83a89e7fe117ddf22135d7985b39bf4d5c5446",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -2.0643667100964316,
+    "hi_pp": 1.397700043429765,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "55de1b9acb1e50893448808a078726cad5fabf6d72a3245dfcdbb79e346fc3e5",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.96,
+    "hi_pp": 2.96,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "52323dd812a3dd5a91e949b88e5410d0bf5a46060a5fd032f0dbe122791aea21",
+    "n": 300,
+    "wins": 77,
+    "reference_wins": 73,
+    "delta_pp": 1.3333333333333335,
+    "lo_pp": -0.9286178243538014,
+    "hi_pp": 3.595284491020468,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "855923b856888ec38bdcc16573b35d55bcf49f2e9de2a38d9a67b8ac57dcca83",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -2.296244586330352,
+    "hi_pp": 1.6295779196636853,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "5dc7a814a9195a41440778288a676ac4463bf4dce10c486c8c09d4d4caf0f92e",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.7277314502912567,
+    "hi_pp": 2.727731450291257,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "77c59fea97c49c3d9cdf1e1bb2e0c605d7411285505b245f514ff01326ca7f01",
+    "n": 300,
+    "wins": 77,
+    "reference_wins": 73,
+    "delta_pp": 1.3333333333333335,
+    "lo_pp": -0.26253349467543224,
+    "hi_pp": 2.9292001613420995,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "94d4af03c85a164d59d5df7654ac832efbdaca1d69bc7b369d23ad69667953bf",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "d8588c405364939690e86fa1446f1d47d8f62b8768075e102c947490505fa6ba",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.836819800161351,
+    "hi_pp": 2.5034864668280177,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "e2607109437f2e288c3111ed851e0d6ada1ddef63054210c8f64fbe00c587090",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "f17ee4ac388d551c1180d1d6af306c2f72c185f2a85437b4a97b1ffaa1fd701f",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -3.3972807658246986,
+    "hi_pp": 0.7306140991580319,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "b7f41638d7d9e90b7e5cbb590dd8d5cc04b536a2cbf73a9dbc9f33d67caa0e0e",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "5ca468a0fafa1dd21a1994945998ea7ab9c6a75ffcdb0585308a8080e10abc0c",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.727731450291257,
+    "hi_pp": 0.7277314502912567,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "0a9afa164fa1ae63ca7e21a598ba206494d879a9a8ff5a0bd4a118c2b1c213c1",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "93e43be611d2df5a0d8a686e802221ab1429e2e7928edc595033be809fa47522",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "e15570971e75c8bd4eef3547d0920ed320bfa84418abb87e8ee5f5fb3e3ab3dd",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "4c5776f86131958f2fdd9e5b18ec185c3c7524d627193d30be861e260de9e58f",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -1.182783481114213,
+    "hi_pp": 2.5161168144475465,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "4d043782c241ee193647bf92e2b892b86f4192e3390e73867c89c9251459ff7b",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.633428290274667,
+    "hi_pp": -0.033238376391999704,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "ce41e40e771e10f5a660d3e2db570c179d888f029867071d0c5345bdee2e2fff",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "26c8d357895decdd40c0af16d0648812a59465cdd8da7e549a14ad4e7c430ad5",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "1b4814045ea3d634baab2cd5b75a7c59a9257dcab17d65bceeede5c8bf19d3b1",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "37748413089ec1b85ec2d61174b4ac2962ac5fb71f00cd77e6de992388a738f3",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 74,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "c44828fee0d053aa292fa8acc74b9ac30db52727f07cf2d47d4b37b6e1b000f9",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "ad5e932cb0fc5c25a03659673cc2244c7c9f0b16f433354ceb111fa143291878",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 74,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.934558431017056,
+    "hi_pp": 2.2678917643503897,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "9bd63a2f4dc077fea0bc34cb8811b47f6cbdfbeb1280cf4fce4a1dc19f921ccb",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "4f027fcd487cded5fdacd0c4dd707e6b19ad6d19a14a21ceeee188644b81f83b",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "33613d578cc668c4bcdf35d85d8126fa100bbb47e1807690ff3ab827a9c880dc",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "1a481e04cddc417f3c7be7dbc026399616e447330a1eb9222be7c1531dc2a55e",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "8062bc8320bad512bc75459cb6d1bb96fc6a37c6a840797e850f01ec791b0253",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.397700043429765,
+    "hi_pp": 2.0643667100964316,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "952ac434bbf39cdb66856f557dd879fd4d001f45b387f56cfd2e377ab09fa214",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.5161168144475465,
+    "hi_pp": 1.182783481114213,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "626dc181cb0f1eb0af8557c99e31a6f555d565be6b76b3a13990d00828ea5e74",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "e8995b6ac7b760fd03a70f686d86a8a3b79865d11af5a2943ec7b1d2bec81c02",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "a571521def2d865c87f410ed188f1d78ad0346f725ab04f6926ccdeec404233c",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.633428290274667,
+    "hi_pp": -0.033238376391999704,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "666cd2d3b19c9cf01728c1ed1b65d72d847002a3b3a91ebde16bfd51425da643",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -3.1781463234256164,
+    "hi_pp": 0.5114796567589496,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "5de53335fb5cbaeaef17bbdeed7d34ad64d3710583dcb1848fc0feb3e9926af1",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "ea281970f401beb2b9fadaffeb3df605d8dd470697f931cddf4140f8aff85be5",
+    "n": 300,
+    "wins": 68,
+    "reference_wins": 73,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.387775259998556,
+    "hi_pp": 0.05444192666522289,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Nomad Outpost",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "cdb1ec9c59881350718527883174e7448f1e8c638ccea3f22a009f1cc14996d7",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "32f9503e92cd39681c873c3e6260e86e5231e844c674da299113d4caa5b39d34",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "91199efcbc839a97c08e97fe265d93b714a5fa06d13c342b72fa33bce8a1d427",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 2
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "7a79982f411e82835c6814705b951855dcb75285fcf7b7fbc6f417d659bd9960",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "4a9188431e0eaada15fc307adeacd6fd3ee6101e69a3f48ca33b01c9fba33344",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 74,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "d8b51b758b97a16bc694d169643ec9b77c8f9f41f6e9bf0baa1dad480f0431a5",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.7277314502912567,
+    "hi_pp": 2.727731450291257,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "35dfb4cb4c6218cc6c625bce4acedf35f3866f7f88f36fcd0f00fe6e94613e11",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -2.0643667100964316,
+    "hi_pp": 1.397700043429765,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "b1a73fea9815d3d9611963cc1ec3ed233f1492c0c7b9c9752e14b36f6779bb95",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "fce34843626af8cac91822e1e4bc30a8ec00583b4583ccbd5e091d20c0d23149",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "de99f87cda680903b9ca79504b0dd85bf6cd7b4e0fda69d6126676c0b0a4acfa",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "37ccc9a800aa41f7250d28d057a80fe8456e7c1389734e3a691da0d43d7afd58",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 74,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "4d740a1acad30effcd55a926c912c44906f607da7f60a073ae4cc7ab9b5d414f",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.12781554031525405,
+    "hi_pp": 2.127815540315254,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "63cb293ab931b8eab23425c62e76099f1d867d63b2fdb1d812175b6d3a430666",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 74,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "b094f363442ba015d25b64d5cfba8fae0791c85b8c306704bd24902319ac349e",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "aec5612a4067db19cd0ea5ba2ba7cac887b6321eb8b3b7b3a41378bb69888ec3",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "eca29130f337c7eb71e8060f1c6b3793c8e7a083827585d559498c508c1309b8",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "eae55c40da64cec83b874b4b22b5c70e2050296e1b12af0056d09f236e1d4c27",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "e8b26eddfe8eee22f2eb169f54f135179ec974a7ab85fbd2857c3530508d991b",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.8509932854275515,
+    "hi_pp": 1.8509932854275515,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "13b8ea1c3ed4fda13e5f42ccb65bfd13db1e7244c09634a9408a9a38a2b74f43",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.96,
+    "hi_pp": 0.96,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "9fb6f262c0663d1400ba17e70045e12c2df72bc58307d0cbb4b3818a2fde3431",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "a68347d6179c72a498b7a574147ca7b1b44825bb0ec147762610549575d767d0",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 74,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "7ef4bb850d65d8595513d33a1b01fe232edeaddfb444755ceaed6e9ba31bea14",
+    "n": 300,
+    "wins": 68,
+    "reference_wins": 73,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.1177596183297935,
+    "hi_pp": -0.2155737150035397,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "6059e61f0b9bc539d97c69a59ef36c403b5c44707b12f73ba0157d27842a591b",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "801495f311489ca6bedfac8ad7d934e4d246b251fa1445e2d5fe195db60a0d9c",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "0c792d053058d3da7741ad84f877a2aa4f2ee40afad244262c0174ed61d0ec34",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.9292001613420995,
+    "hi_pp": 0.26253349467543224,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Raucous Theater",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "e0645ec76d08bdf6c7494990d20bae1c04c5cfbfe7c331a0da9ceef553f96525",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.9292001613420995,
+    "hi_pp": 0.26253349467543224,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "c9ad191f363a0e9ff56616752701083e88ba1656991db39f6e082ac34dfe5d95",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.727731450291257,
+    "hi_pp": 0.7277314502912567,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "0385862014f201b996b85254b56d5df04980f39605cf9e333adcaab77bacc237",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "91f2a8f8dce7a95485c238e5623f869a8c4fb07925ab8a64c288d999e0597c16",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "42ddad5e8913d32274af6a463ad2b51d6790b8d47304ab78efd413f7c5cade93",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "5cd8784dc94445bcc17174416642eb05e0d295d96e22d0f535cef092b653bbf1",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "1c8c5be128c923a0a547d666148a67fa3f5b7da5ef15bee160a2fdda4b33e03a",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "62e0a56853cd6e914dc196795c6169a73c2725f4ab76974067a89f351395a0fe",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "6e338fdb7e5521bd25ef0441b4f231a2f241e748c9de7b45f9d9439ffec6cce6",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "a518f3c09539be2a284af94408822356f1ae4ec7e5e8821bad9b8c30331dcfaa",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "da80a6182e86966470b990ca546032d58ef52c443a5720d53e3dfffcbfec9e84",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 74,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "14a927ff8caa9057dc53a11ccd3f0e1c397c9250ba4aa4c3d2463f6445b40a51",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.32,
+    "hi_pp": 0.9866666666666668,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "407d687a2d99ce0e338dfa196fa60b2730734310e6fa486b7c8f066e56317f5b",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.1295174846906322,
+    "hi_pp": 1.796184151357299,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "29cc898a6d8831ff08e9c8c29a3a7562c81380395096d391efa6c7bd9ede7421",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.32,
+    "hi_pp": 0.9866666666666668,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "aaf2e545d10c1e05922fa746222a9494ccbeae743304345373bf936c5205dd25",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "d5d6cf6c60dde1413a09f35f4d68de9a48135417885613e59e953f2f3e646262",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.32,
+    "hi_pp": 0.9866666666666668,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "9b31b42120fed5b96d1b03bef5421449a939bfd9d6f4ecc1934de1f0cac15d09",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.32,
+    "hi_pp": 0.9866666666666668,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "6f632205aa02de9c688767af45b87e5b7e7136953d7e7b841a430836deb76862",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "dc601dcd00b1fe606a2d5b6a1ef05e24131c38830d3d53b9e19b0cbff283f447",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.5161168144475465,
+    "hi_pp": 1.182783481114213,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "67b6918a82836264897a5c1c6b78f12e8e84e609fe377bec8a3b1932d614e72d",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "012ec68248b3b67546f6d4102ebfea45aa7fd050a10e1a17d23d83ce120d7c03",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "f340ea7bf2ea4ae12cf26c22292868eb0e6f6102ff235797ae8e6de8edc19a1d",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 74,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "7adda4789b9ce90fc8ef3f7ef567793cc19eb5a4fee34f956494de246c9245af",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "2c43d26ab96d6f73a0763a389465e244b7a88eb8a6f742093dcd357555b11809",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "abce3c3ccfd4e715f4f9137bba6360787c8c6a5e600a9e491e0344dfc8d1de0d",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "666827711470efabf846db2d7549364eadcb81e38c8c34f7a25ba24212d521eb",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "f3bae96802affe816a2112e19969d9f6de6567c1998a6836bd40cf96fb37ff56",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "9f76a08367ecde81920019433ba49ef4dedf76f6319a986bdab9b688f1d53fb5",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "4b9359e9b44d54fdfe3c1d57c8e7616b0a887e9c976e0f0cca6e1351bca28020",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "cc447631558408e1d1742fb195ab3d462be20b707910fe5041a3929b2812c2a8",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "54ced4a4ac422cc0ed879990d328ab1eef5715aba01fffb71bed98e5b1489494",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.12781554031525405,
+    "hi_pp": 2.127815540315254,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "2b21ffb20e2d2abea423bfb007691522286f1b7eb9f394b7db104bd0c02a4b36",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "ddb6026c7e51db9b1ff1aaef44ecaed8537795360d7aeec9fec299c78896e26b",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.32,
+    "hi_pp": 0.9866666666666668,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "b21c3fef43e0ce909b180ec6ef23ac8ab27b94129e2c5e303038e2223a4c7bdf",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "88a1b0dd19e8cd0c393803e14f6d2305d0a5c66db33e09e717b600f7ffd81d87",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.12781554031525405,
+    "hi_pp": 2.127815540315254,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "d0ae0a76011965561966382e56c4ad871a29e45b55c38aeb888f6d4d7548315f",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 74,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "eec82f54a981be89e158ee04325f121935c9a53b5092d5d5157f184e911afe35",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "ccbf681be6ad0bd0d17e69fab74e5cc3301e2d014b43dc295869c04a76ea8e16",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "754eeaf9159e7fc64def1b038bca5af2291e42dea2d17991dab073df4ecffa96",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "e893c5f043bb95fcc7ec5e72c36adff20539c6f3641f0d7767af3f933ce7c56a",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "f752ddfd0958fe81c885333e0738edc5bb1c19e3276a65e4d5e63d967c30b6ab",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "d297023a95e201eccd9efbb26bd863da4be4d6cbee472f3e3cc05631f250e8d9",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "f87eec5d44e2fae515d555be772f12955d662fed4ca72c7a03ca0f897473a402",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -1.182783481114213,
+    "hi_pp": 2.5161168144475465,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "d85e17ba5b43056937b728f185487dd7454658c10337500d2090982179137828",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.5161168144475465,
+    "hi_pp": 1.182783481114213,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "96b9493bd6839bd15e11752069485d4b11fa7b6d738a8153879020063d391b4f",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "f967ebaea4628391a95b0d21dbe2c1d1225c12cab8baf750cd0109d2433fe243",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "358cac4f8c7094f3feeff70a7b658e9978f9307068407d3111fc7a97cf9bf506",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "4c6301279fb76aacffa51a37853fa9a36ced1d3412d583d45564f97213ec04be",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "098e217bd03ee447897f82213cca2834e7e8becfbfe999e5b99bdd1c45b279a1",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "b6a82e0dc83cf53f09f0316ffcfad672c6367848aecb7cb040e7da11898cfc84",
+    "n": 300,
+    "wins": 68,
+    "reference_wins": 73,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.387775259998556,
+    "hi_pp": 0.05444192666522289,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "16dbe019292823bdaf09ed69f1787a0c436f5c2fc447d616c37b690df5554bf0",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "4d8b94961fbae953f8b240dcd5ed6a3ab6e41cae3bdf792ac7f3d9d9da184f2a",
+    "n": 300,
+    "wins": 68,
+    "reference_wins": 73,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.387775259998556,
+    "hi_pp": 0.05444192666522289,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "d370447991b83fd2a6615ac56bd59abf11fd8b1c1401d0f74c6ea81f42118c3b",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "5525ad1ba98f925206622efe06a5fda55227483fef0d646202a2dd0b20f35697",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "5977dddc7f32950d3a244ffb5557d3ddf9326f983dae93f66b3994792cfb5aaf",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "505a9290109d2d537ccac52c816ea58f0f6ac05d30028f7daa75f2bae93ad24b",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "349ff7742a89d1253b2b0f3edd9dfde58c7253be378a7967f04c051e893b200d",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "08c853a7c72788b0d9bd13d6836cde8aa313966e4390565b7605195014dda044",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "a2ed98a8a2e6c2d0d925117574683c9c91d4f44d57f22f966e88d64b1600ac98",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "1bfd348288682a7bcdc7bde61ad56d08c6dd70b1f29531b2f9763a40db36d0ea",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.12781554031525405,
+    "hi_pp": 2.127815540315254,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "76733fcce0d5a85687176d1a7f1dec427f3dd483c7ab85fbec5da05536ab4023",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 74,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "3411e3244448a3e1776c52c9a4cc3d11bac2b7bd77c0901290270614d9a64109",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "3c43ab44c1eb9ba46af210c1e56fd73466cfa130fe61d53706aa0fae57dab3f7",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "5e3a9042690cb9d6036d396ceabfdc2a4c1e3382e015ea2116c32ea725d215ff",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.32,
+    "hi_pp": 0.9866666666666668,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "ecd1d59f750b380c2a17963d8df1fdb90cfa4aa518c7c1a17a14b85bf67c6f46",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "abe5797722d1405f5605fe710f578c45532543192863090bad3def3e723447d2",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "8188ca5777fb57c325bb08c838fdee2bdb076fd6a824eeea770fa181b8ba6568",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.32,
+    "hi_pp": 0.9866666666666668,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "9f92496c8af40f4da82761cbefa24872bc681d6de4fc28bf50a701dcf3ebea14",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "48132a99ad03a9effc664bbcf18cc2fc89bbd26f5ecdfe1583ea0951c5307589",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.96,
+    "hi_pp": 0.96,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "7b78758324327cf5f6e07fed75093056571c1c970ab986548369cc6eded4a77e",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "5a5bccdbabe98f3b07427e82597ef10863822e846041fdde18f6d2b0570f6171",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "557268311460c18b84120b206d9b3079f6450798d96777eb1a3ba7d36edf0113",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 74,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.633428290274667,
+    "hi_pp": -0.033238376391999704,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "0de6f1797d653ede723bac4c518cf8f1c5c63f9c219aa4c1f9dbea8421ff5963",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "a01e0ac07c33feded7df15bcc237233a18f7640bf777387d80ade2e0fd0ae078",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "93b128c0b2a7cd59acb0db6c202a30b44d476c251a9500341e6eba5a0d703318",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "536c81d17856a608dc50fa8dc38df190ec9fbae46baf8946a55bdb6cc7d6aa18",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "4230b41b57aa9a0b8c3bb21b0494f162963ff26723688fcdc294c17fbd32740f",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.727731450291257,
+    "hi_pp": 0.7277314502912567,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "fbcd7e5fc47aca4a269146fa18befbb12d4f4069f1a313398d5946e570dcf0a4",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "96e95ba4041b950e37a4c8968905b9847dd88ae0d12d70305730769e98f37dd9",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "687f9d63cb013a7d387a2fe3d82f5a9746568e6beeda0b19a170e1a97584967f",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "61216937600a0a91f56ec4593c7cfb44d2773f12ec03d6806a51ac92b3d4ed00",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "105aff03dafc832777ffb199234d866d02dc93eb252acdbe1bcdfa3583e6376f",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "ae8ccf6e1269cf2405b1b723206148968566655a54797c039519b5f097d9a811",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.32,
+    "hi_pp": 0.9866666666666668,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "35b2729e76960b75666b130ee8d0e09447edb839ddb2b0a01a1bcfab868669c4",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "04305a4bfe6af7c4acea31919075331016405b67a77151dfc85a0d0851a28e11",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "aaaecf73e0136beca76cbb6c77b85179702898d1310ab0c0fd4b69941edec3bc",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 74,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "7ce9141124f32fb7453c42a1a4968e4f232f0ae84dc51ef7d293137163e85eed",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "0b3f020ef186e3c1b265c490ddfeb3957c059aff7ccdc2f4ccf4d5eec7acb21d",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "3501cc0e025c8f63b2c1f53a63f5d70ec43765fd7f41b47614fc0d93fdb1784d",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "59cb26e5fdec2613565915055afa45b888b3f1288591d14b0456e56f873df35f",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "e37b79f99151a53501e4e53283f737bb8506d33d6db2737e7ffe28dfa296ff68",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "76ec4cd0e1b14763ce7dc89979234868ea02995d8fd180e60741d57d049d7308",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "a69ff8ed8439f5b8a9520cd4394f087b11346f55d9c4f3d3a30d0ba481168ef8",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -1.182783481114213,
+    "hi_pp": 2.5161168144475465,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "28bb1b7a992d511f92be32b200487573436a0a3528c2728cf3b25ce555f5fe5b",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.5161168144475465,
+    "hi_pp": 1.182783481114213,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "ae824fcd154e91a82f13e878d07cc023da2970d2921faa0beacff058d1f90efe",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "1fc7fdeefcd577d896955905fc7ee393a2adf7630910c37e3d59060ba695f8eb",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "9df94d30faa77abdc35f82c5374f4378ca4b6e1d613521432691a9ef12b4e301",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "58f8562b09964f1c44b98e669f561f2cc553baf9bacb212909bd95a6670faf88",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "f49ee11884afd53d83f1b0371d6d125c4c5245d3ad81ac67f2a266590928b9f0",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "2aad73fa734ccfac46f400fa95af17a440dc4c1fd7cc0aee4d188279746b179a",
+    "n": 300,
+    "wins": 67,
+    "reference_wins": 73,
+    "delta_pp": -2.0,
+    "lo_pp": -3.5868961733153633,
+    "hi_pp": -0.4131038266846368,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "9ed0c510c4ca83ee8015a7c9863bbff6a46401a1720a9de7942881ea96847ebb",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "300bb33568b062f03202facbb4201b070d3c8571ddafa4fd3e9af1c4c69856ed",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.727731450291257,
+    "hi_pp": 0.7277314502912567,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "908df382987514ecf906adc820fd3c5da16c07bf916a0d46085cab216aba5ef9",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "a0ff2b64ec4d425b5ce917081cc2cf53e4f1bf6183ac64ee847adb590a23ca49",
+    "n": 300,
+    "wins": 66,
+    "reference_wins": 73,
+    "delta_pp": -2.3333333333333335,
+    "lo_pp": -4.044459579001343,
+    "hi_pp": -0.6222070876653236,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "c28470fd7fe897f20bd3a9e0794458bfc5c5a54a1cae648b0ff7142383861075",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.9292001613420995,
+    "hi_pp": 0.26253349467543224,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "42bcc356607405b071a7c0faad39cd2274cd3a949426d56c970f57a2cca7db49",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 74,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "a85558e116408ff66a88dc6a212e01d838a024503a13c741b7c75559fef23dcc",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.9292001613420995,
+    "hi_pp": 0.26253349467543224,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "702f29187d8d6b7736029bf102bd845956aceb501b7461d8dc1d86ed669ba125",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "21c59e6dc1a7bdc8d1b4538e31eb0807a48b2c14a292dcb904c0bb94ec19baa3",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.96,
+    "hi_pp": 0.96,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "9b205f980338106cbb9a4862312746f441d4c0476f895b9efb65d5644fc63907",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "3459c0a9d339d5470409714ff28ac1a9cbf8dde9f9ec4972a0b1ddecd0dcedc2",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "76165772539d37cef27633f46678184f3ea7fbb7bb814d14a543e17b1511cc53",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "3a3c2e1f9208bfc93beb4cb580296e6a997812d100c3457f8e45d750aeaaaf12",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "cf47c97e17660eefac0f7165066818c7b3808a6afad08bbaed514e7c597af61f",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "5eea3ecf48b2b3322a6c65d0b543709f9d1fb2cb44a4921acc4d350df3a4e87c",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.5161168144475465,
+    "hi_pp": 1.182783481114213,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "e0719d31234f240319c94445a28fdc9923d0aba18075d0bc5cef3a8c5527b186",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "5cdc235f898e387a85dab723c6b4fdd1b72278501b6b54d26a12112a26d8fa42",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "c80cfce1d302da1a2e2384efa48f12abc2d248196d2a57b3b4158d79deab223c",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "66781aa4a473bc6cfa3f1748f00ab4b8a1ed765792d37c826d95dd01b4badd3c",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -2.5034864668280177,
+    "hi_pp": 1.836819800161351,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "62b1927c141531aa4d6c7fee584686ba64c7bc88d81113d087d987d698f1386c",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "615250f34b52a7c47859f569aa632fb52289e1a6350f0bb2cd1ef6a1a9df054e",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "885eaf2de31f71450c7282e14fd0a9d9bd010b2d46b9c5c4d9750601ea3d11a2",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "393fb0d051ebaf9e47d92cb6f0858c308eed3999ab43c02d2586b4dc73b84aac",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.1295174846906322,
+    "hi_pp": 1.796184151357299,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "3b0e494185a1b49d95a19134a3deb1f4572dd8f11117ad9ee67a2f7fb7f4918a",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "70b6221add1b80c8ad1b32a5cda9bd9208f4f77f91ea56fd1f564140c0498f78",
+    "n": 300,
+    "wins": 60,
+    "reference_wins": 73,
+    "delta_pp": -4.333333333333334,
+    "lo_pp": -6.641206017972245,
+    "hi_pp": -2.0254606486944224,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Vault of the Archangel",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "9a14cfb7effdaf6583d146e412fb122aff11a05ba7391e8b496fb4e7dee69d06",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.9292001613420995,
+    "hi_pp": 0.26253349467543224,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "9d0eb27ba9881778ad680ee1eccec1fc03c143cc42267d492943519611db834c",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 74,
+    "delta_pp": -1.0,
+    "lo_pp": -3.1675202503493414,
+    "hi_pp": 1.1675202503493411,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "6e4154e88735002a6dcceeea720922c0e4cc875433b881ba90fb6e98522ffbdf",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "4fce72811a7cc28d1bbc213dfbe25532db7720e828abebc44f1e1e59de3778e9",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 74,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.1295174846906322,
+    "hi_pp": 1.796184151357299,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "e779af4704d78e4c5cd0b377e58d4fc42651eab2288d5a1b5a34c8a2ab43f94a",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.1295174846906322,
+    "hi_pp": 1.796184151357299,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "cf5768868e77a12cbe4a52e4d46907292f545f6a57c1ac67780cf79cd11103f5",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.4589420580170615,
+    "hi_pp": 2.4589420580170613,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "7b1b1bfb5ff925ca5a9cb11f9a10bc795cdcbc3644162f16610432645e8d3c48",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "a4c9ed078f7a73f8e65c5b18fe773eefb13fb20d4d1e8d6646e46f09e88b792c",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "9766f0972f7ee20ff7d4d478f2a97d7e6a974c73af47f2f9f2b8367c5b5d2e14",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "3308873cbe44ab4e48e618f4c89a879a23f0ab5a411be63391045adab3aa8b0c",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.4589420580170615,
+    "hi_pp": 2.4589420580170613,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "f76797d3a6805a23e603d917e4a83a826d36b1097bdfa0a6012e6a68fb33ff40",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 74,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "4543407cf4ffa7f40a1be8596a6f645aa2a7e3cff68cf4d2d3c47440fe38cb07",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 3
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "c9c105aa28d14ed4348f1e314443ed3c2c9bc05a6f7fcf7e24f1fded41b30c94",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.397700043429765,
+    "hi_pp": 2.0643667100964316,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "752ab31cc791e5628b29640e89ebd22d0763ec0d0ca5a0cc83aaf5c52f016991",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "6ecefad835c04ed97c846fe884ab2ea862fc05f9f6e7dfc02f980dc37827968f",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -1.182783481114213,
+    "hi_pp": 2.5161168144475465,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "c5856b8dcc919a974a369b3ca480147261d78f123c658abfeb89f5c4dbf8cdf2",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 74,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "d722f85f73599908c1493e829e4681a561187bfcf923e59ddbc86f6271fcd594",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "ea4fc52afba6ff8b1bb93d3c263a4c6bc38598fb67c1faa9be4f7c21b10be24f",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "4f4e1915996be1a193a006691e6dd5cc9792b75314e57fb18c3a86341c4d300a",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 74,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -3.595284491020468,
+    "hi_pp": 0.9286178243538014,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "bcaf734450458459729fec29e130aa1bf34bc8eff7b80ecc793a55e538482b5e",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "2081a9d28266405aa7bffc84cfc6e1d0178c82af7dcf68ba015e1f8d986cfff7",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.397700043429765,
+    "hi_pp": 2.0643667100964316,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "6237f63f94022699ec474e8555b02cf7307e4fb086b2907d1384c0df2d6310f1",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.9292001613420995,
+    "hi_pp": 0.26253349467543224,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "7617998f662c6a72d6a297615324fdf342feb4e7a330350e677552640e226e27",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "5c63606b8fd4a5d7fe90bb88fcad2788f9637b45e2fcc64eaa1f346c3445b747",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "5f07891b3e70fef8d6c3331b7d6d7e3ebd9ac2a77f5b22d2b3316239977ac99b",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 74,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.828911532862403,
+    "hi_pp": 0.4955781995290697,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "7b01a0d0021bf502be18cc0a0a611dbc82df24dbad0f2231f84fad84931e3e6a",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.96,
+    "hi_pp": 0.96,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "8874016c0d4f6b4f11643f28f0ac0da08b74a7005010fdd16425621e0a73ba67",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 74,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -3.3972807658246986,
+    "hi_pp": 0.7306140991580319,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "f5d8fc894d3f699bb6351915f07641ed60c12c916f9d3afa7c831665aa08382a",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "251bde276d5bc9a63d500c4d2a3ee8696706d31fd28ee3da41909934c5475864",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 74,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -2.0643667100964316,
+    "hi_pp": 1.397700043429765,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "3d7c95f68503703e60cd6e49da2b1977bf2f574ed6311a8bf90107bc77e72907",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.1295174846906322,
+    "hi_pp": 1.796184151357299,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "aa8cf32be62be4a7379b1af686175bb065d2ad24bc70672f18ac6bb5753d5c26",
+    "n": 300,
+    "wins": 77,
+    "reference_wins": 73,
+    "delta_pp": 1.3333333333333335,
+    "lo_pp": 0.033238376391999704,
+    "hi_pp": 2.633428290274667,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "f7ce723edfd660c465d0947e68c0a8d849456305f59aa86c5f624637e57cdaac",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "b1398772402bb773d81c99a9fee6a430a2cef9edf8065aceee0bb094c3056d0d",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "5e93722a3fd5f146177f383fc1777dc15affd952d0606fab1e3c9cafcab1189f",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "a49e08c25c0c9f4cb49bfe9af21ea5b4481f58ea8a8c663a9914bd0384d6ea94",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.4589420580170615,
+    "hi_pp": 2.4589420580170613,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "469d7edad09922c658b9a73bd5f3a318cb486548a6fd3383594c3f0b572d3318",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 74,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "966ca9edbef52b34585d9c1b3088a53c694bdcba5b735e3fdd799c8944728928",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 3
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "5ef8e56b7af8848744f27160ffdfe1d1b7e804356f6f26c05b476197004afeed",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.397700043429765,
+    "hi_pp": 2.0643667100964316,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "1be7152ba141ef3dbb5a3d830c12ad37a76befbf80fe71a457b280d416f37d3b",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "88f9ab4c7b86e25062f3b4cdd06c8dc9f3d5308b306e77baacc984f20101b2ba",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.6295779196636853,
+    "hi_pp": 2.296244586330352,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "112c4908ab7721231b4615ce4bbcc0b531fbc8004c4ff49faf777abae876cab7",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 74,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "8ae128594f465aa7fdbc3bbf3a5b4711f715b0eaa49f5a1dcffc4331c8884d24",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.589073161712808,
+    "hi_pp": 0.2557398283794746,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "a3823d92d10f1c5663d836b293152a9b7bbd0bf5cd39f021b2e772e14a45386c",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "3be0489a1c10c59805d8b765ad21e918538e7ae7533b5ebbe982e527c076f8e0",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 74,
+    "delta_pp": -1.0,
+    "lo_pp": -3.35683857558148,
+    "hi_pp": 1.35683857558148,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "6e17bd537d953c3e0e4a369a87411ee4fd693a9bec0a83af6a92aaab6bdda3e1",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "608b4a7792ec7a4dfc58e45b6d4386687c425913d898419eb8067795f1fc90c5",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.397700043429765,
+    "hi_pp": 2.0643667100964316,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "77378f27dc589b3cb1c5891189a774ada53fae872e63d9354d9730fda242dfa2",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.727731450291257,
+    "hi_pp": 0.7277314502912567,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "5b41ba5383accbe7de71d70bc034baa98a5f4fdb794b939331585dafbcf01dca",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.633428290274667,
+    "hi_pp": -0.033238376391999704,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "7c462b69d888db9dc1a2675ef770242396f6c0c82fc2620deacb6ebe80ac977e",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "e4cf0c192f5df7700f0af8f603b0aede532f08e8c57e750cbac3b7976a3f7aa3",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 74,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.828911532862403,
+    "hi_pp": 0.4955781995290697,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "6a00a7c027954a55573d22aca58cac6a8eab7d3189c444c11d014dfc56e3cee4",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.727731450291257,
+    "hi_pp": 0.7277314502912567,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "a8486edc482eb9879b7ec8676a7847a1dcd7fec8928c3d3ca1ca0895a0b81700",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 74,
+    "delta_pp": -1.0,
+    "lo_pp": -3.1675202503493414,
+    "hi_pp": 1.1675202503493411,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "f520a0b3b7d42f99d1e367b184ca539713b34e204ab9b03f1b6186f8f62c972f",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.12781554031525405,
+    "hi_pp": 2.127815540315254,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "bca74b750c0cbb6d13c27863b81da6defc2f08171883e77c6e13ae2f069d1d54",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 74,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "e86247a9cd3d0bc47d68bacfaebf7fa8ae0cff04c84c1628edcee621465ab4d7",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "7351f0a6300266be4d45453f55d5d4f56e625b8f8f868c059af831675b717700",
+    "n": 300,
+    "wins": 78,
+    "reference_wins": 73,
+    "delta_pp": 1.6666666666666667,
+    "lo_pp": -0.05444192666522289,
+    "hi_pp": 3.387775259998556,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "2224c446ec145ea437b0158fca28dc4146f6690a72ae49bd26ee26d325f2a3bd",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "05725641253b6aad31f7698084c6db159c29beb11511319789a9b8e3d9548557",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "af5e1d68ff49a17f9d7cac8721ceed39192afdab1fb66f4b982abc940d362ef4",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "ccbc2be1690eec5abb9e60fc0d2163e8f40f13fd4097fd0cf9eb980a783ce9d0",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.12781554031525405,
+    "hi_pp": 2.127815540315254,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "090d87b779687a5667b4a2a15ac4ac90bd26468ce89a73d390b1664f9df902f1",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.397700043429765,
+    "hi_pp": 2.0643667100964316,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "61d17307496a9a0370a6ef28a1efe3d92cb1b0527899442881c1890794d47d92",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 3
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "79f3334e28f32abb97e44cc2376225f0308bc8a91adbbf8a35be8447a7f2951b",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 74,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "f375a45aff3d1faa051529dc2b28126291fa98762607d64e4a214e6905509ee0",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "071876e1c8f793ea4d1da0eacdacc490ff017617d2b905231fb246a6dd41f576",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "ea4fd806db185f86bb47a005c1d9623366b6e653038d0df34b5de8c48590b8d7",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 74,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "6bc6201ee886143c25bd28ab20779272fb77f8e2362f367033604b3a8ef377ea",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "ba95bf869b15998efe5bf7731a2bfcef9b1a1ec4e22cc6dcb9a0e3a6a12490da",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "29b7668b0b2128f4f9282ffa3b453abb447a89a300c2f9f1ceee0159977b791c",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.836819800161351,
+    "hi_pp": 2.5034864668280177,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "0a608b77b971bb5748f1bdc104f53fd65749234e019efa9fecf4b2edd86ca3fb",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "c0c6777832932a3611f0a64299d9523a40d7823aefcccd9359077400748f6ee4",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.934558431017056,
+    "hi_pp": 2.2678917643503897,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "b043b222c14057025124ad0d40da5b221f2ce2d9ee1c3dbc0fe937af7f6f0902",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "d7d72c71448d0522f5efbb4965dcc62c4ea74ae3aae51753dcbc628d76db0b54",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "c0e282f7f6e4b685ac1f685db9a4eb8239ea6a54e4f3e76baee8759a2245dc7e",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "7979eb80b8c1d067500a826cc61ea7100416e12a53fabe5d01ebcaeae730a394",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 74,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -3.3972807658246986,
+    "hi_pp": 0.7306140991580319,
+    "limits": 2
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "efa82a38c29b2488daee2f6ca33e9bfee0642272cd93a42602f7d99862156f88",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.5161168144475465,
+    "hi_pp": 1.182783481114213,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "203e568b1210ae46c358385565232a5b5ddbb4182c57c02ba2d8af85d9af45a0",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 74,
+    "delta_pp": -1.0,
+    "lo_pp": -3.1675202503493414,
+    "hi_pp": 1.1675202503493411,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "5c4f869b9c5b2d048bbb10f6e89dcf00756efd5955ee75c5bf7cc6a871e39514",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.12781554031525405,
+    "hi_pp": 2.127815540315254,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "1e1932af679173029b066460a8afc75563839e268c1454b1607e54555ad4d900",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 74,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "d82007d2b8a08782e059597d4cab76182d9eb7b18c52490f847debd81bccb933",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "a52d0785aee2a4fc184ab9c0e342bded007214826a1ac03cf00c40d375aeb464",
+    "n": 300,
+    "wins": 78,
+    "reference_wins": 73,
+    "delta_pp": 1.6666666666666667,
+    "lo_pp": -0.05444192666522289,
+    "hi_pp": 3.387775259998556,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "720f018c9a55f9134be859bdd671d8a2092dbed36cb8b30719d420df6cf25aa8",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "c71c5215b7b87ff3d0e2210d7560578e0146e15be6f8a3a07821608885471de3",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "66ee685522ff1dc7b4d82a39eb4c15acdf3f79c082ef534a0a28514925e16400",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "087b53fb55e0137a23964df4afa683a6fb9c8301c83334d2ae57213768f877a5",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.12781554031525405,
+    "hi_pp": 2.127815540315254,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "2ffc1a22a1080cf5733a329080d60ee59e162b23081f002a4ed7c25feaff92e4",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.397700043429765,
+    "hi_pp": 2.0643667100964316,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "540d0725a5d5102e9c8805505d9a4e9a8da130ae7e79ba9b0c5f54c87882f58c",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 3
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "9d8ce728a0f9dc3b08e700daeddf2a515e3b6019c45375c0f8f53358bea1e34a",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 74,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "6dbcefdfc881d56bed7ea55f7d6b0d7809a13a4cd69e0a888103a33fef463ec4",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "1e60a6a49e874ed2879de1199747472ffe874edeaa38853b20cf48b56e658499",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "0b412755bafa21dead61e77bb7eec4b255099633772132aac3d1133cbd3d532f",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 74,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "b854f3a592c1b3dc9e3ce44fa4e501c74dbe36d21be3074e4db4bedd2a8fad9f",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "5bf10fcaf52f5e57a0b25fe2d6450b7d1e1f831bb9f3a8dc4f3e4d8d3f8edbec",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.796184151357299,
+    "hi_pp": 1.1295174846906322,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "7189cbb5258f077608bdf930890ffdfcd768a88b53a9030938b3549b2dcd6d9b",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.836819800161351,
+    "hi_pp": 2.5034864668280177,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "da83457ccdbddc9b76a721dd9b7103b824ba088a03d08273b91d90fff5f70cab",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "cb79e3eff776ec6809c43f21bf443ebfccb8ec52b551708b432e6435693bb317",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.934558431017056,
+    "hi_pp": 2.2678917643503897,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "f7dc10d4b3c1375b618f60b8fc679f14e4e00948b6adeabf95aeba7c2f2550e2",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "c8f633ca2d1523b72afaae3d5bee61f287a680fa2e93cdb648442e291aed8352",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.127815540315254,
+    "hi_pp": 0.12781554031525405,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "e1791454e685af63cee775b45dfa38ea12ae812f961114934f36a0f71f3c51c9",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -0.9866666666666668,
+    "hi_pp": 0.32,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "65b0388d33b4af5b317473c542a3f2e8764fa927eb6fd1fab1c527ccb839061a",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 74,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -3.3972807658246986,
+    "hi_pp": 0.7306140991580319,
+    "limits": 2
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "41a0f82c906d1176d1011ac852dccd3314c84d69d4842a378063cf69e5f80c54",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.5161168144475465,
+    "hi_pp": 1.182783481114213,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "f70f089c7c8f5e8c0abb055e185430a581551a98feccc905d1520e25b5762a31",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 74,
+    "delta_pp": -1.0,
+    "lo_pp": -3.1675202503493414,
+    "hi_pp": 1.1675202503493411,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "18e675f82350c2e25e2e38ffc141a7f895a1eb1b73835ab68b6772f2a7cd42aa",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.2557398283794746,
+    "hi_pp": 1.589073161712808,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "9bc1a9720c2be3dbc8d7d62c2e0857d4792d08f0f9493e8bc17eb7b9aa6367ba",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 74,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.1295174846906322,
+    "hi_pp": 1.796184151357299,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "41f782e02fbe4e9237f4a14c3a0e1bd6c7ee92258af3403ada0515640dba8e77",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.1295174846906322,
+    "hi_pp": 1.796184151357299,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "bf3318786883a5f6a9a2266cbc4da16179140cff1128093c4388e8275913aae9",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.4589420580170615,
+    "hi_pp": 2.4589420580170613,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "120a7864b96b9655c34774cbbf8fd342b0dc4ca3b4d913b9316adc3bf5721520",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "53acf00ce6fec60f52998f59f6ef6f28634b5076974fb5f42358c4f922230ff1",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "1610a467b2e36d533ed7430a1359e6176f843d70fcf5c82635f5ba80445b8b67",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.2678917643503897,
+    "hi_pp": 0.934558431017056,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "39480a5c92b5ac4a6b58ecb572fd47eab7353d2e1080e3e9145789150e49461f",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.4589420580170615,
+    "hi_pp": 2.4589420580170613,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "d98cc86849ec268cce0ffb26f88a30aaa625daf0e20a44934ad662320995647f",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 74,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.6399999999999999,
+    "hi_pp": 1.9733333333333332,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "3c0220375c7e1f0bfbd2765316a0a2754b668b1250e83fc5b08114d31f653869",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 3
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "62c99d27cf2f429db435680d9b4903b50f1c2bda6e7eeddd0dce5da9d8086b35",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.397700043429765,
+    "hi_pp": 2.0643667100964316,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "16100ef7703dc64112a31d60bbaa18ae53d622deff925e12190cbcf69d492984",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "6f95cd23f8cf7c17e24c2a2da80ff755e0f6073da0812b2d1569db2df2e6b54d",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -1.182783481114213,
+    "hi_pp": 2.5161168144475465,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "573aa2a9f8a0daca4979b0aa7f2deb04b772b053153a89fa3170ecfc609a8c46",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 74,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "71e54dc2d3dcca1592437a1b2b6c7487fdb0c5a76b33799c57dc8ca3d1eae345",
+    "n": 300,
+    "wins": 72,
+    "reference_wins": 73,
+    "delta_pp": -0.33333333333333337,
+    "lo_pp": -1.4662007042638034,
+    "hi_pp": 0.7995340375971367,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "f825a492bad4398b09c8be594a076aac8ce199797c54f609ae4fc4d87324d1b8",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "ff1ffe5454af425d949c6daf4fe5f6045ee500b9d4e74c4a3d3fbe437456afdb",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 74,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -3.595284491020468,
+    "hi_pp": 0.9286178243538014,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "8881a5ba52b00814ff0f01ba39ab4bbb44d4a0b65d3cb62cbe198b36f59914ba",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "085242a1ab86b665d82a9dc29cb220048742c579be9f3bfd9690e7b03d08f67a",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.397700043429765,
+    "hi_pp": 2.0643667100964316,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "ec6d440d37cfb29ace767f3a76f27f6e71bcb9cd670f4602c0bd4f84093ea5d8",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.9292001613420995,
+    "hi_pp": 0.26253349467543224,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "bdbf87ca4dd11b2f72a496704bbd1e7815f37c44020c723eb400a5e8d9d0600e",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "f1e8de4ac92a2d526a37e24bff861f2623eec3fba8250599dbd36fdf2695cbfd",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "f3d53134366d4b5221eee2b492e60b66e0a6dc224e636872a45b0f4533e4e9c1",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 74,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.828911532862403,
+    "hi_pp": 0.4955781995290697,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "2d021ae4b504c1702b1a6c231a6e1d87c428f07448cdeb1dcd3b8a91837554a2",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.96,
+    "hi_pp": 0.96,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "2988909eb0bba209c600a70b14ee214d13561b9341430cde5ed95da22a53094e",
+    "n": 300,
+    "wins": 67,
+    "reference_wins": 73,
+    "delta_pp": -2.0,
+    "lo_pp": -4.057019089904585,
+    "hi_pp": 0.057019089904583944,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Battlefield Forge"
+      }
+    ],
+    "hash": "440d586bd7db6fd80bd8cb20d5a2813d76ca93ae0cad905f05fabd3fe02f498c",
+    "n": 300,
+    "wins": 77,
+    "reference_wins": 73,
+    "delta_pp": 1.3333333333333335,
+    "lo_pp": 0.033238376391999704,
+    "hi_pp": 2.633428290274667,
+    "limits": 2
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "73a8158bc8a5c810d9bb35ef54384d141dbb5bd7ccea1b3dc6743a89ae241760",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Bleachbone Verge"
+      }
+    ],
+    "hash": "5e495a35e5880632d9a1a09f5316f552089be1289c4ba5b55f03eebce16fa1ce",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Caves of Koilos"
+      }
+    ],
+    "hash": "7739c279bebf5c30c7afb5d794a63bd422f952f65f3cffdfdb1aae7b67a796b4",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 73,
+    "delta_pp": 0.6666666666666667,
+    "lo_pp": -0.934558431017056,
+    "hi_pp": 2.2678917643503897,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "4dcd82057c5dd96b538c276968ff38a4568f6152c7d187d3f8ff79918ce937fe",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -1.9733333333333332,
+    "hi_pp": 0.6399999999999999,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Command Tower"
+      }
+    ],
+    "hash": "130b3e72481f0d6cedec346a4a7e9fb1f37bc8aa58efba33de2cbee2c0137cbf",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Eiganjo, Seat of the Empire"
+      }
+    ],
+    "hash": "b7534cdf1161e5e81bb3459377750d0b111bbb6f1423cad1c2435928cdfb0d35",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Exotic Orchard"
+      }
+    ],
+    "hash": "d0f15124c28f5c9bc91916da3394d5e6a349c08d33da259645a1131d381cef0e",
+    "n": 300,
+    "wins": 76,
+    "reference_wins": 73,
+    "delta_pp": 1.0,
+    "lo_pp": -0.12781554031525405,
+    "hi_pp": 2.127815540315254,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "f765acb9a9b0e9a5e7a7beaa7b99a007786dd2ae9a32578207178687884633cf",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.6030072074146802,
+    "hi_pp": 1.6030072074146802,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Luxury Suite"
+      }
+    ],
+    "hash": "abdd975cd385973acc6aceeee08a1af8fa923985af8abe42ad29bd859d13da07",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.1295174846906322,
+    "hi_pp": 1.796184151357299,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Ancient Tomb"
+      }
+    ],
+    "hash": "2311af4de2d84d102b84bbfab5f9f79331e42f52ce1e8e6959aa97519b8cd23d",
+    "n": 300,
+    "wins": 78,
+    "reference_wins": 74,
+    "delta_pp": 1.3333333333333335,
+    "lo_pp": -0.26253349467543224,
+    "hi_pp": 2.9292001613420995,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Minas Tirith"
+      }
+    ],
+    "hash": "7f2d244e5b800333549a2e70e41f0b21a3dd5bf7297efe26a6cfa08453241738",
+    "n": 300,
+    "wins": 75,
+    "reference_wins": 74,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.32,
+    "hi_pp": 0.9866666666666668,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Mountain"
+      }
+    ],
+    "hash": "8ced2272c832af26495d9cb3c45b551192b6b0f08db79add6b680ae0a5d37363",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Phyrexian Tower"
+      }
+    ],
+    "hash": "73aaf0d2f3ad0cae7acc78c0c636c4b7ae0a3b88b11b3efa6d94e7bee4f990b9",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.4589420580170613,
+    "hi_pp": 0.4589420580170615,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Plains"
+      }
+    ],
+    "hash": "8d4c25ca34c4c533f9fcfc0b3388b87c16a74a0a49514b3f6380cbf5e45bca64",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "e947f068f6e4d624c3423ffa01e45fc3ac777de160cc02c8c54307ff2b2d937a",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -1.397700043429765,
+    "hi_pp": 2.0643667100964316,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Savai Triome"
+      }
+    ],
+    "hash": "6808e223982795b48960c89f4550965a334cdc223c3d1085beab27d050e03729",
+    "n": 300,
+    "wins": 71,
+    "reference_wins": 73,
+    "delta_pp": -0.6666666666666667,
+    "lo_pp": -2.7347599635953106,
+    "hi_pp": 1.4014266302619771,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "71ae138cad08a04976a08fd63f526420d4f0c656ad7205d0919e91102c51498f",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -1.3088499040565886,
+    "hi_pp": 1.3088499040565886,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "238d2f421e6857eb947d92058556897c15bccfed554f5b67323a747a2ccb442f",
+    "n": 300,
+    "wins": 73,
+    "reference_wins": 73,
+    "delta_pp": 0.0,
+    "lo_pp": -0.9254966427137757,
+    "hi_pp": 0.9254966427137757,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "d38f5292c216b73a57633752e59022b57b1977f4908bc14c8475b61a01de3b95",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -2.727731450291257,
+    "hi_pp": 0.7277314502912567,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "b19cb33d2caac770ca4bcffe7754f3132a876bf4cb36af650d8b51839bcd8689",
+    "n": 300,
+    "wins": 69,
+    "reference_wins": 73,
+    "delta_pp": -1.3333333333333335,
+    "lo_pp": -2.9292001613420995,
+    "hi_pp": 0.26253349467543224,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Sunbillow Verge"
+      }
+    ],
+    "hash": "666529ba66aa81c07011dce2434f63547ba183159f8f29aa4018471e7381f29e",
+    "n": 300,
+    "wins": 74,
+    "reference_wins": 73,
+    "delta_pp": 0.33333333333333337,
+    "lo_pp": -0.7995340375971367,
+    "hi_pp": 1.4662007042638034,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "e1d92ad295997e3fe627493b56f10b7e2bf09fffbbdfaea97dc6ce11594a28f8",
+    "n": 300,
+    "wins": 70,
+    "reference_wins": 73,
+    "delta_pp": -1.0,
+    "lo_pp": -3.35683857558148,
+    "hi_pp": 1.35683857558148,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Vault of Champions"
+      }
+    ],
+    "hash": "a7ca6cac10acd20e525f082c72bf1c4af6733d0489d740b000aef3cb8e937fcc",
+    "n": 300,
+    "wins": 68,
+    "reference_wins": 73,
+    "delta_pp": -1.6666666666666667,
+    "lo_pp": -3.387775259998556,
+    "hi_pp": 0.05444192666522289,
+    "limits": 1
+  }
+]

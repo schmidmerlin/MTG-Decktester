@@ -1,0 +1,1651 @@
+{
+  "main": "8bcceb73c26ffe31b3cff73514f8838808729c2d",
+  "note": "Snapshots of branch changes since merge base, not full Git histories. Active code on main is unchanged except explicitly listed imports.",
+  "branches": {
+    "codex/zurgo-full-integration-20261229": {
+      "tip": "ca132ddd4e1a371b91ead5364f117c6d595ed958",
+      "differences": [
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "e60d43c812fda8088dbced08b7af103fb04b1a29",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e60d43c812fda8088dbced08b7af103fb04b1a29.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/START_HERE.md",
+          "branch_blob": "e1940beb25c1e9a77e6df4be1f9655577df1222c",
+          "main_blob": "96a66049d2d9238804f2188a3831130fab6a574f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e1940beb25c1e9a77e6df4be1f9655577df1222c.md",
+          "status": "modified"
+        },
+        {
+          "path": "projects/zurgo/full_adapter.py",
+          "branch_blob": "b98daaafd07aa055067d23bffc9f22e2fa9d1532",
+          "main_blob": "4d24c132cf5492acf12105d2100f774474dd115f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b98daaafd07aa055067d23bffc9f22e2fa9d1532.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_card_review.csv",
+          "branch_blob": "152fb104cee047bfe8e0ca16268444ca32043810",
+          "main_blob": "864e6bea3a6c50ddb498bb02010afc462788d2be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/152fb104cee047bfe8e0ca16268444ca32043810.csv",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_diagnostic_evidence.json",
+          "branch_blob": "fe6aa67ed9251d50c52a3b574b852feb290d3e52",
+          "main_blob": "e4ff04caf0ccddfab94f6b99e28e402a5ff9b18c",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/fe6aa67ed9251d50c52a3b574b852feb290d3e52.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_preflight.py",
+          "branch_blob": "b7e31cb347e6aaa93df4779bb161a70676f107a9",
+          "main_blob": "7d5d359a54531c62b53e32290c262b9a37b8f30d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b7e31cb347e6aaa93df4779bb161a70676f107a9.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_abilities.py",
+          "branch_blob": "b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c",
+          "main_blob": "f948833a93415fc37c80b810be08d2e799103f17",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_cards.py",
+          "branch_blob": "d1045dd3544bf793892d1dae3ba247f20333e8d9",
+          "main_blob": "d6fd819cd860d598b2a1fac77b04fb06b966c0b5",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/d1045dd3544bf793892d1dae3ba247f20333e8d9.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_combat.py",
+          "branch_blob": "4ef4ecee644c39ca27e2956c4907b12c50fccc76",
+          "main_blob": "0905182095771d8a36b069cd31f7dd369fae5aae",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4ef4ecee644c39ca27e2956c4907b12c50fccc76.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_lands.py",
+          "branch_blob": "80d2200a0de565daa15dc8ef84b2bf9e101da8d2",
+          "main_blob": "c0d14344960992d0b3f0b248c46f541a811c3c0e",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/80d2200a0de565daa15dc8ef84b2bf9e101da8d2.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_rules.py",
+          "branch_blob": "7c2e450da40a3cb594252dd125e7793a591cd043",
+          "main_blob": "ced4d24aadc166d023e6a9aca06f36146147d1be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/7c2e450da40a3cb594252dd125e7793a591cd043.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_spells.py",
+          "branch_blob": "8965406b59a0dba0c06662ac6eb4c6911296b034",
+          "main_blob": "afe8f8805f06c8910f5db6d3a90d6ea6d055ab94",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/8965406b59a0dba0c06662ac6eb4c6911296b034.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_tests.py",
+          "branch_blob": "79d1e0e34915efee09d19b295a0b61aedd039fdc",
+          "main_blob": "eeaaab29e0e9aa7fc7210c8303e2dca2308e7416",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/79d1e0e34915efee09d19b295a0b61aedd039fdc.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-integration": {
+      "tip": "2d408474b0c2b945dcd8c1bce1d61b2a6cae8430",
+      "differences": [
+        {
+          "path": "baseline_v06/engine/attack_token_rules.py",
+          "branch_blob": "addec04e927b1c77bc12dab06e5f0a8952e9a82d",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/addec04e927b1c77bc12dab06e5f0a8952e9a82d.py",
+          "status": "added"
+        },
+        {
+          "path": "baseline_v06/engine/mardu_land_rules.py",
+          "branch_blob": "08ac47c60e11fd999be2920bf3d4ae60e2875fe9",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/08ac47c60e11fd999be2920bf3d4ae60e2875fe9.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/combat_policy.py",
+          "branch_blob": "f8378086b29bb9d411478393fc85a8a07c6c2894",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/f8378086b29bb9d411478393fc85a8a07c6c2894.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/corrections.md",
+          "branch_blob": "f45e0fc75b46859fe8542c8e9de4737ba7357bb1",
+          "main_blob": "be4f36a751a885c240990433e2a8a748859237e3",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/f45e0fc75b46859fe8542c8e9de4737ba7357bb1.md",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/deck.txt",
+          "branch_blob": "b19cc622023db9172a8c5fdfd35cc97dea6fec4b",
+          "main_blob": "ea35bc15c15737d63e41586a03fb8b0e211418ba",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b19cc622023db9172a8c5fdfd35cc97dea6fec4b.txt",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/legend_sequence.py",
+          "branch_blob": "9015d67dcaf6482d5d5d32c16ba7a11c94e032a5",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/9015d67dcaf6482d5d5d32c16ba7a11c94e032a5.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/preflight.py",
+          "branch_blob": "b85b614f07c1af9c98772bb2202541d00066cb4b",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b85b614f07c1af9c98772bb2202541d00066cb4b.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/tests/test_attack_tokens.py",
+          "branch_blob": "5d9436def9f34696f23c49c4c1478ae59c7d3ed6",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/5d9436def9f34696f23c49c4c1478ae59c7d3ed6.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/tests/test_combat_policy.py",
+          "branch_blob": "e4db2559cb2f548fed3b2b82a9d405a541944e47",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e4db2559cb2f548fed3b2b82a9d405a541944e47.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/tests/test_land_rules.py",
+          "branch_blob": "40804d6272e145fdc7c22667797a014f4f19588d",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/40804d6272e145fdc7c22667797a014f4f19588d.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/tests/test_legend_sequence.py",
+          "branch_blob": "dd805b1ade4237e76473b76a20864bc0994dd287",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/dd805b1ade4237e76473b76a20864bc0994dd287.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/tests/test_token_combat_kernel.py",
+          "branch_blob": "4337e410c22744768f1b123c05b26d9590583b80",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4337e410c22744768f1b123c05b26d9590583b80.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/token_combat_kernel.py",
+          "branch_blob": "07a32516c3e7526f2cc1f09fb15a83344ae7124c",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/07a32516c3e7526f2cc1f09fb15a83344ae7124c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/validate_deck.py",
+          "branch_blob": "fed0512b0729eb4490181b0d18e92334278281fb",
+          "main_blob": "677f5bee1b7ace57cfb42d035a3c45ca8b1b938a",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/fed0512b0729eb4490181b0d18e92334278281fb.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-land-sequential-20261231": {
+      "tip": "a7b11f38471556d37062201fc5b92c6bc39f70d8",
+      "differences": [
+        {
+          "path": ".github/workflows/zurgo-land-sequential.yml",
+          "branch_blob": "9c2172607faccc6a00215f5c16891fc71da7d0b9",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/9c2172607faccc6a00215f5c16891fc71da7d0b9.yml",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/complete.json",
+          "branch_blob": "2d53eb7191d0d89bdecc7dd5be5e8e0fb6095988",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/2d53eb7191d0d89bdecc7dd5be5e8e0fb6095988.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/manifest.json",
+          "branch_blob": "4e7895c468c7b3a14d232521dcfdd5a90cc7ee78",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4e7895c468c7b3a14d232521dcfdd5a90cc7ee78.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/multi.json",
+          "branch_blob": "ccc658eeda2bb1ffb13d870d7a6fcb5f8c86b97c",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/ccc658eeda2bb1ffb13d870d7a6fcb5f8c86b97c.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-00/confirm.json",
+          "branch_blob": "0571f48a5f0b41a4f412368626fc5e18cd4d1970",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/0571f48a5f0b41a4f412368626fc5e18cd4d1970.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-00/confirm_reference.json",
+          "branch_blob": "c1f8e2808733a6e2fa24ed0008d1c8f85c8fbd0a",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/c1f8e2808733a6e2fa24ed0008d1c8f85c8fbd0a.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-00/decision.json",
+          "branch_blob": "816bbfa1a9f0437f596919a6e8375baa071c3bde",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/816bbfa1a9f0437f596919a6e8375baa071c3bde.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-00/screen.json",
+          "branch_blob": "5059cf5b4d7961f7c262bff67df23b6e0c784dad",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/5059cf5b4d7961f7c262bff67df23b6e0c784dad.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-01/confirm.json",
+          "branch_blob": "33ed06b4a407127d0ff2a83d047c421593310d6c",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/33ed06b4a407127d0ff2a83d047c421593310d6c.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-01/confirm_reference.json",
+          "branch_blob": "94b7e3780ef662a75377d60ea3418969db54c66d",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/94b7e3780ef662a75377d60ea3418969db54c66d.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-01/decision.json",
+          "branch_blob": "46213c5206709e59c1e7961d06c767f25f19e225",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/46213c5206709e59c1e7961d06c767f25f19e225.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-01/screen.json",
+          "branch_blob": "9e7b2f1678b4033e2f9564c8836b6c94fe73147e",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/9e7b2f1678b4033e2f9564c8836b6c94fe73147e.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-01/screen_reference.json",
+          "branch_blob": "34602059f844f32d46ba4752e388ad70709fe4be",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/34602059f844f32d46ba4752e388ad70709fe4be.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-02/confirm.json",
+          "branch_blob": "997329e37da3b8642f676109fbeb082dbcc5fdaf",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/997329e37da3b8642f676109fbeb082dbcc5fdaf.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-02/confirm_reference.json",
+          "branch_blob": "5454c4778520a72ce6fd83b1431d192e1ef8c11d",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/5454c4778520a72ce6fd83b1431d192e1ef8c11d.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-02/decision.json",
+          "branch_blob": "b48ca1680d892a303f92444d20d011bfc0e31e8e",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b48ca1680d892a303f92444d20d011bfc0e31e8e.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-02/screen.json",
+          "branch_blob": "64b442f794638979c334fe6c797c724ddf7c8f2a",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/64b442f794638979c334fe6c797c724ddf7c8f2a.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-02/screen_reference.json",
+          "branch_blob": "7a1a80d78f401fd1e29ffb17413cbac97368a55e",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/7a1a80d78f401fd1e29ffb17413cbac97368a55e.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-03/confirm.json",
+          "branch_blob": "f6030e1de93cfc862b88f6613a7d1316e37f0ce1",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/f6030e1de93cfc862b88f6613a7d1316e37f0ce1.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-03/confirm_reference.json",
+          "branch_blob": "dac5a818fd03c04b033d5d4a11669741654fb34b",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/dac5a818fd03c04b033d5d4a11669741654fb34b.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-03/decision.json",
+          "branch_blob": "b1fe3e9f0129c3747596a8c1611420c304ad0f1f",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b1fe3e9f0129c3747596a8c1611420c304ad0f1f.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-03/screen.json",
+          "branch_blob": "dd7f544f008d3fb01544f63b950e5e8b3fc93c92",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/dd7f544f008d3fb01544f63b950e5e8b3fc93c92.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-03/screen_reference.json",
+          "branch_blob": "418bbaa6249556807dc23325a8c563694e6c43ef",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/418bbaa6249556807dc23325a8c563694e6c43ef.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/2026-12-31-b4-land-sequential/state.json",
+          "branch_blob": "86f64c5a5b7b5a01e78183747fcc162aad38c91f",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/86f64c5a5b7b5a01e78183747fcc162aad38c91f.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/run_land_combinations.py",
+          "branch_blob": "1da9bee9cf76647edf91f43cdb636d58f6939a89",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/1da9bee9cf76647edf91f43cdb636d58f6939a89.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/run_land_sequential.py",
+          "branch_blob": "6e139e2a9f228eada6e257d2fff142ac311f1299",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/6e139e2a9f228eada6e257d2fff142ac311f1299.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-n300-20261229": {
+      "tip": "9adb83aec526c232923578dc7bdf018ee33266c6",
+      "differences": [
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "e60d43c812fda8088dbced08b7af103fb04b1a29",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e60d43c812fda8088dbced08b7af103fb04b1a29.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_adapter.py",
+          "branch_blob": "78a3d352b2f16f9d4710c38cdfd5b062a097cc33",
+          "main_blob": "4d24c132cf5492acf12105d2100f774474dd115f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/78a3d352b2f16f9d4710c38cdfd5b062a097cc33.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_preflight.py",
+          "branch_blob": "ad23a47db259409ed4af5e0d2e547ff2bfa7b14b",
+          "main_blob": "7d5d359a54531c62b53e32290c262b9a37b8f30d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/ad23a47db259409ed4af5e0d2e547ff2bfa7b14b.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_abilities.py",
+          "branch_blob": "b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c",
+          "main_blob": "f948833a93415fc37c80b810be08d2e799103f17",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_cards.py",
+          "branch_blob": "56ce372dee789666700aedac37fa50293e5af336",
+          "main_blob": "d6fd819cd860d598b2a1fac77b04fb06b966c0b5",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/56ce372dee789666700aedac37fa50293e5af336.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_combat.py",
+          "branch_blob": "4ef4ecee644c39ca27e2956c4907b12c50fccc76",
+          "main_blob": "0905182095771d8a36b069cd31f7dd369fae5aae",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4ef4ecee644c39ca27e2956c4907b12c50fccc76.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_rules.py",
+          "branch_blob": "cda940a359f56ba7976030652ca3d179fd832436",
+          "main_blob": "ced4d24aadc166d023e6a9aca06f36146147d1be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/cda940a359f56ba7976030652ca3d179fd832436.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_spells.py",
+          "branch_blob": "52cb5e134c97dfef623acea6b9620a682ad196bb",
+          "main_blob": "afe8f8805f06c8910f5db6d3a90d6ea6d055ab94",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/52cb5e134c97dfef623acea6b9620a682ad196bb.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_tests.py",
+          "branch_blob": "79d1e0e34915efee09d19b295a0b61aedd039fdc",
+          "main_blob": "eeaaab29e0e9aa7fc7210c8303e2dca2308e7416",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/79d1e0e34915efee09d19b295a0b61aedd039fdc.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-n300-reports-20261229": {
+      "tip": "bfe101931453d135bcb778f34332adce286946a1",
+      "differences": [
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "e60d43c812fda8088dbced08b7af103fb04b1a29",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e60d43c812fda8088dbced08b7af103fb04b1a29.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_adapter.py",
+          "branch_blob": "78a3d352b2f16f9d4710c38cdfd5b062a097cc33",
+          "main_blob": "4d24c132cf5492acf12105d2100f774474dd115f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/78a3d352b2f16f9d4710c38cdfd5b062a097cc33.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_preflight.py",
+          "branch_blob": "ad23a47db259409ed4af5e0d2e547ff2bfa7b14b",
+          "main_blob": "7d5d359a54531c62b53e32290c262b9a37b8f30d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/ad23a47db259409ed4af5e0d2e547ff2bfa7b14b.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_abilities.py",
+          "branch_blob": "b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c",
+          "main_blob": "f948833a93415fc37c80b810be08d2e799103f17",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_cards.py",
+          "branch_blob": "56ce372dee789666700aedac37fa50293e5af336",
+          "main_blob": "d6fd819cd860d598b2a1fac77b04fb06b966c0b5",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/56ce372dee789666700aedac37fa50293e5af336.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_combat.py",
+          "branch_blob": "4ef4ecee644c39ca27e2956c4907b12c50fccc76",
+          "main_blob": "0905182095771d8a36b069cd31f7dd369fae5aae",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4ef4ecee644c39ca27e2956c4907b12c50fccc76.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_rules.py",
+          "branch_blob": "cda940a359f56ba7976030652ca3d179fd832436",
+          "main_blob": "ced4d24aadc166d023e6a9aca06f36146147d1be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/cda940a359f56ba7976030652ca3d179fd832436.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_spells.py",
+          "branch_blob": "52cb5e134c97dfef623acea6b9620a682ad196bb",
+          "main_blob": "afe8f8805f06c8910f5db6d3a90d6ea6d055ab94",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/52cb5e134c97dfef623acea6b9620a682ad196bb.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_tests.py",
+          "branch_blob": "79d1e0e34915efee09d19b295a0b61aedd039fdc",
+          "main_blob": "eeaaab29e0e9aa7fc7210c8303e2dca2308e7416",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/79d1e0e34915efee09d19b295a0b61aedd039fdc.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-pilot-review-20261229": {
+      "tip": "f49232c5d642e1b3ea4720d64c03e8ed0a0fdf12",
+      "differences": [
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "e60d43c812fda8088dbced08b7af103fb04b1a29",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e60d43c812fda8088dbced08b7af103fb04b1a29.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_adapter.py",
+          "branch_blob": "d387701553ad98879af9204842a3c5f16af7e69a",
+          "main_blob": "4d24c132cf5492acf12105d2100f774474dd115f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/d387701553ad98879af9204842a3c5f16af7e69a.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_preflight.py",
+          "branch_blob": "ad23a47db259409ed4af5e0d2e547ff2bfa7b14b",
+          "main_blob": "7d5d359a54531c62b53e32290c262b9a37b8f30d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/ad23a47db259409ed4af5e0d2e547ff2bfa7b14b.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_abilities.py",
+          "branch_blob": "b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c",
+          "main_blob": "f948833a93415fc37c80b810be08d2e799103f17",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_cards.py",
+          "branch_blob": "56ce372dee789666700aedac37fa50293e5af336",
+          "main_blob": "d6fd819cd860d598b2a1fac77b04fb06b966c0b5",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/56ce372dee789666700aedac37fa50293e5af336.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_combat.py",
+          "branch_blob": "4ef4ecee644c39ca27e2956c4907b12c50fccc76",
+          "main_blob": "0905182095771d8a36b069cd31f7dd369fae5aae",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4ef4ecee644c39ca27e2956c4907b12c50fccc76.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_rules.py",
+          "branch_blob": "0681c6cf6c1ebd90aaf3f1b42dffd4bae15c0b34",
+          "main_blob": "ced4d24aadc166d023e6a9aca06f36146147d1be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/0681c6cf6c1ebd90aaf3f1b42dffd4bae15c0b34.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_spells.py",
+          "branch_blob": "52cb5e134c97dfef623acea6b9620a682ad196bb",
+          "main_blob": "afe8f8805f06c8910f5db6d3a90d6ea6d055ab94",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/52cb5e134c97dfef623acea6b9620a682ad196bb.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_tests.py",
+          "branch_blob": "79d1e0e34915efee09d19b295a0b61aedd039fdc",
+          "main_blob": "eeaaab29e0e9aa7fc7210c8303e2dca2308e7416",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/79d1e0e34915efee09d19b295a0b61aedd039fdc.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-plausibility-review-20261229": {
+      "tip": "36f1668abb2e22c8d442e7bbffa12d02b4995c76",
+      "differences": [
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "e60d43c812fda8088dbced08b7af103fb04b1a29",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e60d43c812fda8088dbced08b7af103fb04b1a29.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "docs/reports/zurgo/n300-plausibility-b3/analysis.md",
+          "branch_blob": "8cdda726388716347f2ac2bb7663b4e561a51576",
+          "main_blob": "4302b4e996e75f4868b2816844be58103e914913",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/8cdda726388716347f2ac2bb7663b4e561a51576.md",
+          "status": "added"
+        },
+        {
+          "path": "docs/reports/zurgo/n300-plausibility-b3/cards.csv",
+          "branch_blob": "afed99934c379fe545a1d8581f2d149ec8c38c0a",
+          "main_blob": "38325b7bdc946d383af718f83dd17eac68947bed",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/afed99934c379fe545a1d8581f2d149ec8c38c0a.csv",
+          "status": "added"
+        },
+        {
+          "path": "docs/reports/zurgo/n300-plausibility-b3/report.html",
+          "branch_blob": "359785f783c25720e7e55e05e42d7508be1d3ea2",
+          "main_blob": "407b39bcedd63595ca7f4e465acfd92c44503aa6",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/359785f783c25720e7e55e05e42d7508be1d3ea2.html",
+          "status": "added"
+        },
+        {
+          "path": "docs/reports/zurgo/n300-plausibility-b3/summary.json",
+          "branch_blob": "bcee8d44f9c24e0a9b2e869bd699f92e0da07624",
+          "main_blob": "c4cf780434a708ae9a22b9f2388edfefdaee60b4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/bcee8d44f9c24e0a9b2e869bd699f92e0da07624.json",
+          "status": "added"
+        },
+        {
+          "path": "docs/reports/zurgo/n300-plausibility-b4/analysis.md",
+          "branch_blob": "f6d0c517c8191a6ba5de8bb6622d52f194a82ce5",
+          "main_blob": "6bba494c6fa8c6e3668848cfbc8a62a6fd57bf6b",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/f6d0c517c8191a6ba5de8bb6622d52f194a82ce5.md",
+          "status": "added"
+        },
+        {
+          "path": "docs/reports/zurgo/n300-plausibility-b4/cards.csv",
+          "branch_blob": "6399caeb0ca740de08a3b17bede236acb9d6d726",
+          "main_blob": "98f44ac08150a2b15b99502b5e31ec7f21334b80",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/6399caeb0ca740de08a3b17bede236acb9d6d726.csv",
+          "status": "added"
+        },
+        {
+          "path": "docs/reports/zurgo/n300-plausibility-b4/report.html",
+          "branch_blob": "6fc26bdaf2e150a6f5a2a88e51ce6a5275b003f1",
+          "main_blob": "7f2c274721b4d78df46d1a589703faeb517a0d29",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/6fc26bdaf2e150a6f5a2a88e51ce6a5275b003f1.html",
+          "status": "added"
+        },
+        {
+          "path": "docs/reports/zurgo/n300-plausibility-b4/summary.json",
+          "branch_blob": "87df33cd9a559cbeb8d6aac3204f9005dfb17e09",
+          "main_blob": "071cff0e24d688ea56724d04614d1ea80f3f7d6c",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/87df33cd9a559cbeb8d6aac3204f9005dfb17e09.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/PLAUSIBILITY_REVIEW.md",
+          "branch_blob": "a5194cfee02af695b0ab17335efb0e13bda2aa96",
+          "main_blob": "db42266d8c5fcdd594f8a04f224be0640067f5aa",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/a5194cfee02af695b0ab17335efb0e13bda2aa96.md",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/build_plausibility_review.py",
+          "branch_blob": "612ac896db06c201ce2f11c8e32db0cafd2f74b6",
+          "main_blob": "c850cf52287cd4b1c11920cc6d6e1f1cb7fa812c",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/612ac896db06c201ce2f11c8e32db0cafd2f74b6.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_adapter.py",
+          "branch_blob": "78a3d352b2f16f9d4710c38cdfd5b062a097cc33",
+          "main_blob": "4d24c132cf5492acf12105d2100f774474dd115f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/78a3d352b2f16f9d4710c38cdfd5b062a097cc33.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_preflight.py",
+          "branch_blob": "ad23a47db259409ed4af5e0d2e547ff2bfa7b14b",
+          "main_blob": "7d5d359a54531c62b53e32290c262b9a37b8f30d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/ad23a47db259409ed4af5e0d2e547ff2bfa7b14b.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_abilities.py",
+          "branch_blob": "b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c",
+          "main_blob": "f948833a93415fc37c80b810be08d2e799103f17",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_cards.py",
+          "branch_blob": "56ce372dee789666700aedac37fa50293e5af336",
+          "main_blob": "d6fd819cd860d598b2a1fac77b04fb06b966c0b5",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/56ce372dee789666700aedac37fa50293e5af336.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_combat.py",
+          "branch_blob": "4ef4ecee644c39ca27e2956c4907b12c50fccc76",
+          "main_blob": "0905182095771d8a36b069cd31f7dd369fae5aae",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4ef4ecee644c39ca27e2956c4907b12c50fccc76.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_rules.py",
+          "branch_blob": "cda940a359f56ba7976030652ca3d179fd832436",
+          "main_blob": "ced4d24aadc166d023e6a9aca06f36146147d1be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/cda940a359f56ba7976030652ca3d179fd832436.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_spells.py",
+          "branch_blob": "52cb5e134c97dfef623acea6b9620a682ad196bb",
+          "main_blob": "afe8f8805f06c8910f5db6d3a90d6ea6d055ab94",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/52cb5e134c97dfef623acea6b9620a682ad196bb.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_tests.py",
+          "branch_blob": "79d1e0e34915efee09d19b295a0b61aedd039fdc",
+          "main_blob": "eeaaab29e0e9aa7fc7210c8303e2dca2308e7416",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/79d1e0e34915efee09d19b295a0b61aedd039fdc.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/plausibility_notes.txt",
+          "branch_blob": "fbf612bf18b263cd22d118f93a274e06460f80b0",
+          "main_blob": "0ab0d706bfb44895b3e57a0585708fcc6625a4fd",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/fbf612bf18b263cd22d118f93a274e06460f80b0.txt",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/plausibility_review_tests.py",
+          "branch_blob": "308185b5a163131f216b6e91ba29368fea7b0877",
+          "main_blob": "69807c477b6675624536aeb9201acdaf16d59899",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/308185b5a163131f216b6e91ba29368fea7b0877.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/n300-plausibility/b3/analysis.md",
+          "branch_blob": "8cdda726388716347f2ac2bb7663b4e561a51576",
+          "main_blob": "4302b4e996e75f4868b2816844be58103e914913",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/8cdda726388716347f2ac2bb7663b4e561a51576.md",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/n300-plausibility/b3/cards.csv",
+          "branch_blob": "afed99934c379fe545a1d8581f2d149ec8c38c0a",
+          "main_blob": "38325b7bdc946d383af718f83dd17eac68947bed",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/afed99934c379fe545a1d8581f2d149ec8c38c0a.csv",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/n300-plausibility/b3/report.html",
+          "branch_blob": "359785f783c25720e7e55e05e42d7508be1d3ea2",
+          "main_blob": "407b39bcedd63595ca7f4e465acfd92c44503aa6",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/359785f783c25720e7e55e05e42d7508be1d3ea2.html",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/n300-plausibility/b3/summary.json",
+          "branch_blob": "bcee8d44f9c24e0a9b2e869bd699f92e0da07624",
+          "main_blob": "c4cf780434a708ae9a22b9f2388edfefdaee60b4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/bcee8d44f9c24e0a9b2e869bd699f92e0da07624.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/n300-plausibility/b4/analysis.md",
+          "branch_blob": "f6d0c517c8191a6ba5de8bb6622d52f194a82ce5",
+          "main_blob": "6bba494c6fa8c6e3668848cfbc8a62a6fd57bf6b",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/f6d0c517c8191a6ba5de8bb6622d52f194a82ce5.md",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/n300-plausibility/b4/cards.csv",
+          "branch_blob": "6399caeb0ca740de08a3b17bede236acb9d6d726",
+          "main_blob": "98f44ac08150a2b15b99502b5e31ec7f21334b80",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/6399caeb0ca740de08a3b17bede236acb9d6d726.csv",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/n300-plausibility/b4/report.html",
+          "branch_blob": "6fc26bdaf2e150a6f5a2a88e51ce6a5275b003f1",
+          "main_blob": "7f2c274721b4d78df46d1a589703faeb517a0d29",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/6fc26bdaf2e150a6f5a2a88e51ce6a5275b003f1.html",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/n300-plausibility/b4/summary.json",
+          "branch_blob": "87df33cd9a559cbeb8d6aac3204f9005dfb17e09",
+          "main_blob": "071cff0e24d688ea56724d04614d1ea80f3f7d6c",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/87df33cd9a559cbeb8d6aac3204f9005dfb17e09.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/results/n300-plausibility/combined.csv",
+          "branch_blob": "e7ff8dee8454cb74df052e0a534df7d3d255b64f",
+          "main_blob": "7ca9249b0b347b698f6b61896afd7115d487f8e3",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e7ff8dee8454cb74df052e0a534df7d3d255b64f.csv",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-playable-path": {
+      "tip": "2ab6ab9783b9e710d1dd206112cb0cc4ce46e25e",
+      "differences": [
+        {
+          "path": "projects/zurgo/playable_adapter.py",
+          "branch_blob": "1db539b8db43316eb0816c3a0a15c72acf65e11c",
+          "main_blob": "14c1333062e8f8be085cc5a65b4c729a63d8bf7c",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/1db539b8db43316eb0816c3a0a15c72acf65e11c.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-retest-20261229": {
+      "tip": "17e71f90fe3dff2d9adfab62a9c0ba1a667b3cd0",
+      "differences": [
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "e60d43c812fda8088dbced08b7af103fb04b1a29",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e60d43c812fda8088dbced08b7af103fb04b1a29.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_adapter.py",
+          "branch_blob": "78a3d352b2f16f9d4710c38cdfd5b062a097cc33",
+          "main_blob": "4d24c132cf5492acf12105d2100f774474dd115f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/78a3d352b2f16f9d4710c38cdfd5b062a097cc33.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_preflight.py",
+          "branch_blob": "ad23a47db259409ed4af5e0d2e547ff2bfa7b14b",
+          "main_blob": "7d5d359a54531c62b53e32290c262b9a37b8f30d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/ad23a47db259409ed4af5e0d2e547ff2bfa7b14b.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_abilities.py",
+          "branch_blob": "b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c",
+          "main_blob": "f948833a93415fc37c80b810be08d2e799103f17",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_cards.py",
+          "branch_blob": "56ce372dee789666700aedac37fa50293e5af336",
+          "main_blob": "d6fd819cd860d598b2a1fac77b04fb06b966c0b5",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/56ce372dee789666700aedac37fa50293e5af336.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_combat.py",
+          "branch_blob": "4ef4ecee644c39ca27e2956c4907b12c50fccc76",
+          "main_blob": "0905182095771d8a36b069cd31f7dd369fae5aae",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4ef4ecee644c39ca27e2956c4907b12c50fccc76.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_rules.py",
+          "branch_blob": "cda940a359f56ba7976030652ca3d179fd832436",
+          "main_blob": "ced4d24aadc166d023e6a9aca06f36146147d1be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/cda940a359f56ba7976030652ca3d179fd832436.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_spells.py",
+          "branch_blob": "52cb5e134c97dfef623acea6b9620a682ad196bb",
+          "main_blob": "afe8f8805f06c8910f5db6d3a90d6ea6d055ab94",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/52cb5e134c97dfef623acea6b9620a682ad196bb.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_tests.py",
+          "branch_blob": "79d1e0e34915efee09d19b295a0b61aedd039fdc",
+          "main_blob": "eeaaab29e0e9aa7fc7210c8303e2dca2308e7416",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/79d1e0e34915efee09d19b295a0b61aedd039fdc.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-rules-audit-20261229": {
+      "tip": "c173c9cf1fd39b82c38aac9c6209a5e5c69c7511",
+      "differences": [
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "e60d43c812fda8088dbced08b7af103fb04b1a29",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e60d43c812fda8088dbced08b7af103fb04b1a29.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_adapter.py",
+          "branch_blob": "6ad473275a7259984e2efe84b524e09694f7f08f",
+          "main_blob": "4d24c132cf5492acf12105d2100f774474dd115f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/6ad473275a7259984e2efe84b524e09694f7f08f.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_card_review.csv",
+          "branch_blob": "152fb104cee047bfe8e0ca16268444ca32043810",
+          "main_blob": "864e6bea3a6c50ddb498bb02010afc462788d2be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/152fb104cee047bfe8e0ca16268444ca32043810.csv",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_diagnostic_evidence.json",
+          "branch_blob": "fe6aa67ed9251d50c52a3b574b852feb290d3e52",
+          "main_blob": "e4ff04caf0ccddfab94f6b99e28e402a5ff9b18c",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/fe6aa67ed9251d50c52a3b574b852feb290d3e52.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_preflight.py",
+          "branch_blob": "9410c92bb4859c0da970b9b20a88677616ef6958",
+          "main_blob": "7d5d359a54531c62b53e32290c262b9a37b8f30d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/9410c92bb4859c0da970b9b20a88677616ef6958.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_abilities.py",
+          "branch_blob": "b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c",
+          "main_blob": "f948833a93415fc37c80b810be08d2e799103f17",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_cards.py",
+          "branch_blob": "56ce372dee789666700aedac37fa50293e5af336",
+          "main_blob": "d6fd819cd860d598b2a1fac77b04fb06b966c0b5",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/56ce372dee789666700aedac37fa50293e5af336.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_combat.py",
+          "branch_blob": "4ef4ecee644c39ca27e2956c4907b12c50fccc76",
+          "main_blob": "0905182095771d8a36b069cd31f7dd369fae5aae",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4ef4ecee644c39ca27e2956c4907b12c50fccc76.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_rules.py",
+          "branch_blob": "0681c6cf6c1ebd90aaf3f1b42dffd4bae15c0b34",
+          "main_blob": "ced4d24aadc166d023e6a9aca06f36146147d1be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/0681c6cf6c1ebd90aaf3f1b42dffd4bae15c0b34.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_spells.py",
+          "branch_blob": "52cb5e134c97dfef623acea6b9620a682ad196bb",
+          "main_blob": "afe8f8805f06c8910f5db6d3a90d6ea6d055ab94",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/52cb5e134c97dfef623acea6b9620a682ad196bb.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_tests.py",
+          "branch_blob": "79d1e0e34915efee09d19b295a0b61aedd039fdc",
+          "main_blob": "eeaaab29e0e9aa7fc7210c8303e2dca2308e7416",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/79d1e0e34915efee09d19b295a0b61aedd039fdc.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-rules-release-20261229": {
+      "tip": "f58d739ad91967bad71254d6f5f10e9400601f6a",
+      "differences": [
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "e60d43c812fda8088dbced08b7af103fb04b1a29",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e60d43c812fda8088dbced08b7af103fb04b1a29.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/RULES_RELEASE_STATUS.md",
+          "branch_blob": "ae926b9cab09118c8f40f3b1daea366532b9402c",
+          "main_blob": "23ed5c46220f4d38079577acfd41b3903069c6c4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/ae926b9cab09118c8f40f3b1daea366532b9402c.md",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_adapter.py",
+          "branch_blob": "6ad473275a7259984e2efe84b524e09694f7f08f",
+          "main_blob": "4d24c132cf5492acf12105d2100f774474dd115f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/6ad473275a7259984e2efe84b524e09694f7f08f.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_card_review.csv",
+          "branch_blob": "152fb104cee047bfe8e0ca16268444ca32043810",
+          "main_blob": "864e6bea3a6c50ddb498bb02010afc462788d2be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/152fb104cee047bfe8e0ca16268444ca32043810.csv",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_diagnostic_evidence.json",
+          "branch_blob": "fe6aa67ed9251d50c52a3b574b852feb290d3e52",
+          "main_blob": "e4ff04caf0ccddfab94f6b99e28e402a5ff9b18c",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/fe6aa67ed9251d50c52a3b574b852feb290d3e52.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_preflight.py",
+          "branch_blob": "9410c92bb4859c0da970b9b20a88677616ef6958",
+          "main_blob": "7d5d359a54531c62b53e32290c262b9a37b8f30d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/9410c92bb4859c0da970b9b20a88677616ef6958.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_abilities.py",
+          "branch_blob": "b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c",
+          "main_blob": "f948833a93415fc37c80b810be08d2e799103f17",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_cards.py",
+          "branch_blob": "56ce372dee789666700aedac37fa50293e5af336",
+          "main_blob": "d6fd819cd860d598b2a1fac77b04fb06b966c0b5",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/56ce372dee789666700aedac37fa50293e5af336.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_combat.py",
+          "branch_blob": "4ef4ecee644c39ca27e2956c4907b12c50fccc76",
+          "main_blob": "0905182095771d8a36b069cd31f7dd369fae5aae",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4ef4ecee644c39ca27e2956c4907b12c50fccc76.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_rules.py",
+          "branch_blob": "0681c6cf6c1ebd90aaf3f1b42dffd4bae15c0b34",
+          "main_blob": "ced4d24aadc166d023e6a9aca06f36146147d1be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/0681c6cf6c1ebd90aaf3f1b42dffd4bae15c0b34.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_spells.py",
+          "branch_blob": "fa8478e1c78e4664ea7bd652f6cd478a22945e24",
+          "main_blob": "afe8f8805f06c8910f5db6d3a90d6ea6d055ab94",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/fa8478e1c78e4664ea7bd652f6cd478a22945e24.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_tests.py",
+          "branch_blob": "79d1e0e34915efee09d19b295a0b61aedd039fdc",
+          "main_blob": "eeaaab29e0e9aa7fc7210c8303e2dca2308e7416",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/79d1e0e34915efee09d19b295a0b61aedd039fdc.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/resolution_tests.py",
+          "branch_blob": "1094106bd01d7d1084a79e092dfb1761d911819a",
+          "main_blob": "091c2121697fc3eb8b4e1fbc29a079f4f03866d3",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/1094106bd01d7d1084a79e092dfb1761d911819a.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-scope-alignment-20261229": {
+      "tip": "22bebdcf1b06a28a71129a71684e89a8eababe46",
+      "differences": [
+        {
+          "path": "AGENTS.md",
+          "branch_blob": "94aea233547a60d9a54f6bbb9542410157fa0f5b",
+          "main_blob": "54a5b7c5ca2dac5675c3abdbf0b1dedd4f2be759",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/94aea233547a60d9a54f6bbb9542410157fa0f5b.md",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "e60d43c812fda8088dbced08b7af103fb04b1a29",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e60d43c812fda8088dbced08b7af103fb04b1a29.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "docs/DECK_SWITCH.md",
+          "branch_blob": "1bfcfe2060fa91d80a70ab97106caffb789378f1",
+          "main_blob": "2ed5172639c23b8d2cedb695b1c73ccb82136d8d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/1bfcfe2060fa91d80a70ab97106caffb789378f1.md",
+          "status": "modified"
+        },
+        {
+          "path": "docs/NEW_DECK_CHAT.md",
+          "branch_blob": "2c745f1c71a267c132331bc2193a3989de7b2bbb",
+          "main_blob": "f2102186dc66b41b0c3ace28b054df0523cf34bf",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/2c745f1c71a267c132331bc2193a3989de7b2bbb.md",
+          "status": "modified"
+        },
+        {
+          "path": "docs/POOL_WORKFLOW.md",
+          "branch_blob": "9346117b4f9d315b1604027bd65570c026242ab5",
+          "main_blob": "aa32bc44a094ddb334a5e1687cd5ec3c3ae8363e",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/9346117b4f9d315b1604027bd65570c026242ab5.md",
+          "status": "modified"
+        },
+        {
+          "path": "docs/PRINCIPLES.md",
+          "branch_blob": "da372f498408c6cf1c1f02d79a081b3938edd572",
+          "main_blob": "121b6b57be5e97ade2a581f85651a3b6c9e1e240",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/da372f498408c6cf1c1f02d79a081b3938edd572.md",
+          "status": "modified"
+        },
+        {
+          "path": "projects/zurgo/FOLLOW_UP.md",
+          "branch_blob": "d83e010c80f4a5baf8df14640552036889815c92",
+          "main_blob": "b70ef35dc5a876ebb69a0da3b78f6d939686566c",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/d83e010c80f4a5baf8df14640552036889815c92.md",
+          "status": "modified"
+        },
+        {
+          "path": "projects/zurgo/FULL_INTEGRATION.md",
+          "branch_blob": "f4d53273711ca822868709563bdb2cf77f54b3c4",
+          "main_blob": "1905163cd2b4124778a7366db6b0cf4e0f72ddef",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/f4d53273711ca822868709563bdb2cf77f54b3c4.md",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/RULES_RELEASE_STATUS.md",
+          "branch_blob": "cdab7d1e9bad37890be0f1619cb7579c66c6e5a7",
+          "main_blob": "23ed5c46220f4d38079577acfd41b3903069c6c4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/cdab7d1e9bad37890be0f1619cb7579c66c6e5a7.md",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/START_HERE.md",
+          "branch_blob": "1d25e3606ce1ff4a7569b6a4a38028c6ffed8212",
+          "main_blob": "96a66049d2d9238804f2188a3831130fab6a574f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/1d25e3606ce1ff4a7569b6a4a38028c6ffed8212.md",
+          "status": "modified"
+        },
+        {
+          "path": "projects/zurgo/corrections.md",
+          "branch_blob": "cafacc515c017ebde00cfec53f2b9abfef99ff4a",
+          "main_blob": "be4f36a751a885c240990433e2a8a748859237e3",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/cafacc515c017ebde00cfec53f2b9abfef99ff4a.md",
+          "status": "modified"
+        },
+        {
+          "path": "projects/zurgo/full_adapter.py",
+          "branch_blob": "6ad473275a7259984e2efe84b524e09694f7f08f",
+          "main_blob": "4d24c132cf5492acf12105d2100f774474dd115f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/6ad473275a7259984e2efe84b524e09694f7f08f.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_card_review.csv",
+          "branch_blob": "152fb104cee047bfe8e0ca16268444ca32043810",
+          "main_blob": "864e6bea3a6c50ddb498bb02010afc462788d2be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/152fb104cee047bfe8e0ca16268444ca32043810.csv",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_diagnostic_evidence.json",
+          "branch_blob": "fe6aa67ed9251d50c52a3b574b852feb290d3e52",
+          "main_blob": "e4ff04caf0ccddfab94f6b99e28e402a5ff9b18c",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/fe6aa67ed9251d50c52a3b574b852feb290d3e52.json",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_preflight.py",
+          "branch_blob": "9410c92bb4859c0da970b9b20a88677616ef6958",
+          "main_blob": "7d5d359a54531c62b53e32290c262b9a37b8f30d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/9410c92bb4859c0da970b9b20a88677616ef6958.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_abilities.py",
+          "branch_blob": "b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c",
+          "main_blob": "f948833a93415fc37c80b810be08d2e799103f17",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_cards.py",
+          "branch_blob": "56ce372dee789666700aedac37fa50293e5af336",
+          "main_blob": "d6fd819cd860d598b2a1fac77b04fb06b966c0b5",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/56ce372dee789666700aedac37fa50293e5af336.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_combat.py",
+          "branch_blob": "4ef4ecee644c39ca27e2956c4907b12c50fccc76",
+          "main_blob": "0905182095771d8a36b069cd31f7dd369fae5aae",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4ef4ecee644c39ca27e2956c4907b12c50fccc76.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_rules.py",
+          "branch_blob": "0681c6cf6c1ebd90aaf3f1b42dffd4bae15c0b34",
+          "main_blob": "ced4d24aadc166d023e6a9aca06f36146147d1be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/0681c6cf6c1ebd90aaf3f1b42dffd4bae15c0b34.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_spells.py",
+          "branch_blob": "52cb5e134c97dfef623acea6b9620a682ad196bb",
+          "main_blob": "afe8f8805f06c8910f5db6d3a90d6ea6d055ab94",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/52cb5e134c97dfef623acea6b9620a682ad196bb.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_tests.py",
+          "branch_blob": "79d1e0e34915efee09d19b295a0b61aedd039fdc",
+          "main_blob": "eeaaab29e0e9aa7fc7210c8303e2dca2308e7416",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/79d1e0e34915efee09d19b295a0b61aedd039fdc.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-validated-plausibility-20261229": {
+      "tip": "2205f2abcebbfc0c882ba4606cfab9581bfc4365",
+      "differences": [
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "e60d43c812fda8088dbced08b7af103fb04b1a29",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e60d43c812fda8088dbced08b7af103fb04b1a29.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_adapter.py",
+          "branch_blob": "78a3d352b2f16f9d4710c38cdfd5b062a097cc33",
+          "main_blob": "4d24c132cf5492acf12105d2100f774474dd115f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/78a3d352b2f16f9d4710c38cdfd5b062a097cc33.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_preflight.py",
+          "branch_blob": "ad23a47db259409ed4af5e0d2e547ff2bfa7b14b",
+          "main_blob": "7d5d359a54531c62b53e32290c262b9a37b8f30d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/ad23a47db259409ed4af5e0d2e547ff2bfa7b14b.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_abilities.py",
+          "branch_blob": "b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c",
+          "main_blob": "f948833a93415fc37c80b810be08d2e799103f17",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_cards.py",
+          "branch_blob": "56ce372dee789666700aedac37fa50293e5af336",
+          "main_blob": "d6fd819cd860d598b2a1fac77b04fb06b966c0b5",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/56ce372dee789666700aedac37fa50293e5af336.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_combat.py",
+          "branch_blob": "4ef4ecee644c39ca27e2956c4907b12c50fccc76",
+          "main_blob": "0905182095771d8a36b069cd31f7dd369fae5aae",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4ef4ecee644c39ca27e2956c4907b12c50fccc76.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_rules.py",
+          "branch_blob": "cda940a359f56ba7976030652ca3d179fd832436",
+          "main_blob": "ced4d24aadc166d023e6a9aca06f36146147d1be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/cda940a359f56ba7976030652ca3d179fd832436.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_spells.py",
+          "branch_blob": "52cb5e134c97dfef623acea6b9620a682ad196bb",
+          "main_blob": "afe8f8805f06c8910f5db6d3a90d6ea6d055ab94",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/52cb5e134c97dfef623acea6b9620a682ad196bb.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_tests.py",
+          "branch_blob": "79d1e0e34915efee09d19b295a0b61aedd039fdc",
+          "main_blob": "eeaaab29e0e9aa7fc7210c8303e2dca2308e7416",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/79d1e0e34915efee09d19b295a0b61aedd039fdc.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-validation-20261229": {
+      "tip": "d38dd97685324a8e8a0bcb718accabec126ae2a7",
+      "differences": [
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/attack_events.py",
+          "branch_blob": "ca5bd48ab4f8a07aeca7c095abef026e794ce220",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/ca5bd48ab4f8a07aeca7c095abef026e794ce220.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/audit_inputs.py",
+          "branch_blob": "0facbd4b5f5afa7c4e5377d3df3807153fe375a7",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/0facbd4b5f5afa7c4e5377d3df3807153fe375a7.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/corrections.md",
+          "branch_blob": "962d4d3a72d59bbdbd434f8c9d61109a903408f0",
+          "main_blob": "be4f36a751a885c240990433e2a8a748859237e3",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/962d4d3a72d59bbdbd434f8c9d61109a903408f0.md",
+          "status": "modified"
+        },
+        {
+          "path": "projects/zurgo/engine_support.py",
+          "branch_blob": "2762e510e7feddb8608608281d6f42fe238e60d3",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/2762e510e7feddb8608608281d6f42fe238e60d3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/game_path.py",
+          "branch_blob": "f2cbe06bc5457e6585bc4f32b04f4e3753683f53",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/f2cbe06bc5457e6585bc4f32b04f4e3753683f53.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/pilot_validation.json",
+          "branch_blob": "8bc77b5d48898a6c984aec3694fa30a27ddc55c1",
+          "main_blob": "162d0c1f1179da59bdff1513310b5d1f83b34e23",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/8bc77b5d48898a6c984aec3694fa30a27ddc55c1.json",
+          "status": "modified"
+        },
+        {
+          "path": "projects/zurgo/policy.py",
+          "branch_blob": "47cb81c63a10e9510ae21f2f4a4b0e4a74e06185",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/47cb81c63a10e9510ae21f2f4a4b0e4a74e06185.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/reference_adapter.py",
+          "branch_blob": "02b4e0ad28bb961dd1aedb73db03e3b74bd7cb25",
+          "main_blob": "67b6918f7345e967f51170f483b64cda17adc94d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/02b4e0ad28bb961dd1aedb73db03e3b74bd7cb25.py",
+          "status": "modified"
+        },
+        {
+          "path": "projects/zurgo/tests/test_attack_events.py",
+          "branch_blob": "3eb4abc7aecae7a161dd7f162174e7f80bff1364",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3eb4abc7aecae7a161dd7f162174e7f80bff1364.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/tests/test_engine_pieces.py",
+          "branch_blob": "2faf2bb1bda662bb4fa9f27a1bdf6ba2adce5cf2",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/2faf2bb1bda662bb4fa9f27a1bdf6ba2adce5cf2.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/tests/test_game_path.py",
+          "branch_blob": "42d436ab26cfe8685b619136d3ed67f5e54a351e",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/42d436ab26cfe8685b619136d3ed67f5e54a351e.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/tests/test_land_integration.py",
+          "branch_blob": "e97988c81358ed2d22c1b2ebee40a5ad97cbc92f",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e97988c81358ed2d22c1b2ebee40a5ad97cbc92f.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/tests/test_setup_cards.py",
+          "branch_blob": "e4c89e1aab708074d9e09c7b7eb7ded187d9d26a",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e4c89e1aab708074d9e09c7b7eb7ded187d9d26a.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/tests/test_token_events.py",
+          "branch_blob": "7b6ec42f5a5c02c6f9f18f4281c0ba7529078173",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/7b6ec42f5a5c02c6f9f18f4281c0ba7529078173.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/token_events.py",
+          "branch_blob": "56218adf44b96c85a3177c84bc85ceec0c049007",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/56218adf44b96c85a3177c84bc85ceec0c049007.py",
+          "status": "added"
+        }
+      ]
+    },
+    "codex/zurgo-validation-review-20261229": {
+      "tip": "ccc99fba3f2ab710ff88bc5926fbac7f6607c0f6",
+      "differences": [
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "1b732c86e66533c5d8fcd2b31f2337ab09b94229",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/1b732c86e66533c5d8fcd2b31f2337ab09b94229.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/START_HERE.md",
+          "branch_blob": "22088d30821aa4d68a3885883f891d0d52396ec5",
+          "main_blob": "96a66049d2d9238804f2188a3831130fab6a574f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/22088d30821aa4d68a3885883f891d0d52396ec5.md",
+          "status": "modified"
+        }
+      ]
+    },
+    "docs/aragorn-reset-inventory-20261230": {
+      "tip": "2fdf052dd66ed49c4c90ca192ef1d292ffb48893",
+      "differences": [
+        {
+          "path": "projects/aragorn/RESET_INVENTORY_2026-12-30.md",
+          "branch_blob": "7277d29289e253ae82b436068d813e85a6dc65f5",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/7277d29289e253ae82b436068d813e85a6dc65f5.md",
+          "status": "added"
+        }
+      ]
+    },
+    "docs/jetmir-aragorn-comparison-20261230": {
+      "tip": "6d3e7cea51b043f7275b0413196d4ec908d32b93",
+      "differences": [
+        {
+          "path": "projects/aragorn/reviews/jetmir_comparison_2026-12-30.md",
+          "branch_blob": "4bb3207a9319a12e23aea5791fbb8173f60fc60a",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4bb3207a9319a12e23aea5791fbb8173f60fc60a.md",
+          "status": "added"
+        },
+        {
+          "path": "projects/aragorn/tests/test_aragorn_base_cast_fixture.py",
+          "branch_blob": "02de048cadfeab280d4b321cefa77b679a36211f",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/02de048cadfeab280d4b321cefa77b679a36211f.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/aragorn/tests/test_jetmir_base_fixture.py",
+          "branch_blob": "76bd3c1f0ac405ff11101bbd6d13486e7dd44eb4",
+          "main_blob": null,
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/76bd3c1f0ac405ff11101bbd6d13486e7dd44eb4.py",
+          "status": "added"
+        }
+      ]
+    },
+    "docs/zurgo-play-plausibility-20261229": {
+      "tip": "83dff9804529519c18404b594acab5571b2df1cd",
+      "differences": [
+        {
+          "path": "baseline_v06/Lab/core.py",
+          "branch_blob": "e60d43c812fda8088dbced08b7af103fb04b1a29",
+          "main_blob": "37de3f6b34accd6de8ed0c8351e2d88b88f81658",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/e60d43c812fda8088dbced08b7af103fb04b1a29.py",
+          "status": "modified"
+        },
+        {
+          "path": "baseline_v06/engine/conditional_land_rules.py",
+          "branch_blob": "3929ccac647113b6c423202eea5ebd22dddcbcc3",
+          "main_blob": "1cf95d78005aeb0bdf35f3a4341509ee170b91d4",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/3929ccac647113b6c423202eea5ebd22dddcbcc3.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/PLAY_AND_EDGE_CASES.md",
+          "branch_blob": "336f9650a09cb2ec5cf2b0c55e4aa70279a8c2ba",
+          "main_blob": "8f81c41b41d32e06a6b5671123f3fffbd14d7452",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/336f9650a09cb2ec5cf2b0c55e4aa70279a8c2ba.md",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_adapter.py",
+          "branch_blob": "78a3d352b2f16f9d4710c38cdfd5b062a097cc33",
+          "main_blob": "4d24c132cf5492acf12105d2100f774474dd115f",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/78a3d352b2f16f9d4710c38cdfd5b062a097cc33.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/full_preflight.py",
+          "branch_blob": "ad23a47db259409ed4af5e0d2e547ff2bfa7b14b",
+          "main_blob": "7d5d359a54531c62b53e32290c262b9a37b8f30d",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/ad23a47db259409ed4af5e0d2e547ff2bfa7b14b.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_abilities.py",
+          "branch_blob": "b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c",
+          "main_blob": "f948833a93415fc37c80b810be08d2e799103f17",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/b4177fd6c70ed0a13f1a8e578c33fcc040b46d5c.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_cards.py",
+          "branch_blob": "56ce372dee789666700aedac37fa50293e5af336",
+          "main_blob": "d6fd819cd860d598b2a1fac77b04fb06b966c0b5",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/56ce372dee789666700aedac37fa50293e5af336.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_combat.py",
+          "branch_blob": "4ef4ecee644c39ca27e2956c4907b12c50fccc76",
+          "main_blob": "0905182095771d8a36b069cd31f7dd369fae5aae",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/4ef4ecee644c39ca27e2956c4907b12c50fccc76.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_rules.py",
+          "branch_blob": "cda940a359f56ba7976030652ca3d179fd832436",
+          "main_blob": "ced4d24aadc166d023e6a9aca06f36146147d1be",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/cda940a359f56ba7976030652ca3d179fd832436.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_spells.py",
+          "branch_blob": "52cb5e134c97dfef623acea6b9620a682ad196bb",
+          "main_blob": "afe8f8805f06c8910f5db6d3a90d6ea6d055ab94",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/52cb5e134c97dfef623acea6b9620a682ad196bb.py",
+          "status": "added"
+        },
+        {
+          "path": "projects/zurgo/integration_tests.py",
+          "branch_blob": "79d1e0e34915efee09d19b295a0b61aedd039fdc",
+          "main_blob": "eeaaab29e0e9aa7fc7210c8303e2dca2308e7416",
+          "archive": "archive/branch-cleanup-2027-01-01/blobs/79d1e0e34915efee09d19b295a0b61aedd039fdc.py",
+          "status": "added"
+        }
+      ]
+    }
+  },
+  "imported_to_original_paths": [
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/complete.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/manifest.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/multi.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-00/confirm.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-00/confirm_reference.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-00/decision.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-00/screen.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-01/confirm.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-01/confirm_reference.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-01/decision.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-01/screen.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-01/screen_reference.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-02/confirm.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-02/confirm_reference.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-02/decision.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-02/screen.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-02/screen_reference.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-03/confirm.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-03/confirm_reference.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-03/decision.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-03/screen.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/stage-03/screen_reference.json",
+    "projects/zurgo/results/2026-12-31-b4-land-sequential/state.json",
+    "projects/aragorn/RESET_INVENTORY_2026-12-30.md",
+    "projects/aragorn/reviews/jetmir_comparison_2026-12-30.md",
+    "projects/aragorn/tests/test_jetmir_base_fixture.py",
+    "projects/aragorn/tests/test_aragorn_base_cast_fixture.py"
+  ]
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "changes": [
+      {
+        "incoming": "Flooded Strand",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "eea778ab8b7664c6d17a07a5503d533fad59c2d35ba646afd2134c79de2f4365",
+    "n": 1000,
+    "wins": 249,
+    "reference_wins": 244,
+    "delta_pp": 0.5,
+    "lo_pp": -0.39809920508938323,
+    "hi_pp": 1.3980992050893832,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Windswept Heath",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "f5e5034d1d711d9ee7e1d0fafae7a6d4b5c3fa1594d778945733a5a9b0f7b91d",
+    "n": 1000,
+    "wins": 249,
+    "reference_wins": 244,
+    "delta_pp": 0.5,
+    "lo_pp": -0.39809920508938323,
+    "hi_pp": 1.3980992050893832,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Polluted Delta",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "307f37e0fe999042109fd2e47666f4b5470074d8a1cf519bcc22607e5f6b6529",
+    "n": 1000,
+    "wins": 247,
+    "reference_wins": 244,
+    "delta_pp": 0.3,
+    "lo_pp": -0.6402693031054255,
+    "hi_pp": 1.2402693031054255,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "492d428b31fa9d0628f2fcb6157f0881f800551dea73d3562cc3fb5e5e9b9a9b",
+    "n": 1000,
+    "wins": 247,
+    "reference_wins": 244,
+    "delta_pp": 0.3,
+    "lo_pp": -0.5984416806078473,
+    "hi_pp": 1.1984416806078473,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "ca9fab770b2dc25dcef9f7095378d71073ae795924292183479d1677e3f6037a",
+    "n": 1000,
+    "wins": 247,
+    "reference_wins": 244,
+    "delta_pp": 0.3,
+    "lo_pp": -0.6402693031054255,
+    "hi_pp": 1.2402693031054255,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "8395e5c283a9fcd412a2c181cc24db38b1b5458893fd70f741767c7bc955d334",
+    "n": 1000,
+    "wins": 247,
+    "reference_wins": 244,
+    "delta_pp": 0.3,
+    "lo_pp": -0.5984416806078473,
+    "hi_pp": 1.1984416806078473,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "2b452bc41192d7200cdc12c8d8f037d6bc36ca014e9b7b5dea3e6b34a26a680a",
+    "n": 1000,
+    "wins": 253,
+    "reference_wins": 244,
+    "delta_pp": 0.8999999999999999,
+    "lo_pp": -0.15454462606774888,
+    "hi_pp": 1.9545446260677488,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "ec9f1afaf1f47cd26a127560d873347c149ce0e6138f2fb02537c66445b8b111",
+    "n": 1000,
+    "wins": 253,
+    "reference_wins": 244,
+    "delta_pp": 0.8999999999999999,
+    "lo_pp": -0.15454462606774888,
+    "hi_pp": 1.9545446260677488,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Gemstone Caverns",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "4ac62b504a73c26f8ad80cd72465b51ee8c24fc2e2a31abc915c91623d3d5ecb",
+    "n": 1000,
+    "wins": 249,
+    "reference_wins": 244,
+    "delta_pp": 0.5,
+    "lo_pp": -0.14964423928611695,
+    "hi_pp": 1.149644239286117,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Malakir Rebirth // Malakir Mire"
+      }
+    ],
+    "hash": "0f4c7bff186531eee8afff6d580b30f2d5014548ba1dc393d4c00fbc734eb67e",
+    "n": 1000,
+    "wins": 254,
+    "reference_wins": 244,
+    "delta_pp": 1.0,
+    "lo_pp": -0.035798860435402695,
+    "hi_pp": 2.0357988604354027,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Shadowy Backstreet"
+      }
+    ],
+    "hash": "3f35f776ed83857751e4f66a8e150ae4d4f87f15704467a2fef7432552b72727",
+    "n": 1000,
+    "wins": 247,
+    "reference_wins": 244,
+    "delta_pp": 0.3,
+    "lo_pp": -0.4067968716808371,
+    "hi_pp": 1.006796871680837,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Sundown Pass",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "0e3b046cefed139258f8d4a610d4fcb7acb85af886d378d3f91050c65c1724c9",
+    "n": 1000,
+    "wins": 241,
+    "reference_wins": 244,
+    "delta_pp": -0.3,
+    "lo_pp": -0.8879999999999999,
+    "hi_pp": 0.28799999999999987,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "59abe39ac63fade440becf800279dca8bf379d613e282c8270ac8277427e84c1",
+    "n": 1000,
+    "wins": 247,
+    "reference_wins": 244,
+    "delta_pp": 0.3,
+    "lo_pp": -0.6402693031054255,
+    "hi_pp": 1.2402693031054255,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "2c700548b16f71ac848efa2b46f8ca2963bc95892849d878946716f8bedc7c5a",
+    "n": 1000,
+    "wins": 245,
+    "reference_wins": 244,
+    "delta_pp": 0.1,
+    "lo_pp": -0.840432877986514,
+    "hi_pp": 1.0404328779865142,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "5d02ca3d928bd7ab6832be14fdd8507616b1ca46e1fc541789a5f3797bb015c3",
+    "n": 1000,
+    "wins": 249,
+    "reference_wins": 244,
+    "delta_pp": 0.5,
+    "lo_pp": -0.14964423928611695,
+    "hi_pp": 1.149644239286117,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Elegant Parlor",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "3eefbecae2841780282519083c47238693392cb72f6f4e41baf1e293d5d10497",
+    "n": 1000,
+    "wins": 243,
+    "reference_wins": 244,
+    "delta_pp": -0.1,
+    "lo_pp": -0.954749191389018,
+    "hi_pp": 0.754749191389018,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Polluted Delta",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "af37f422f82202e2fd6f89a55a1b5b5d683c57e50ed97affbd66f87588f5fcbe",
+    "n": 1000,
+    "wins": 245,
+    "reference_wins": 244,
+    "delta_pp": 0.1,
+    "lo_pp": -0.7986128694210254,
+    "hi_pp": 0.9986128694210256,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "1e3b86b2e3b70c62e34bf003433939bd6592b94b44f867e7ba407b147bd0e610",
+    "n": 1000,
+    "wins": 241,
+    "reference_wins": 244,
+    "delta_pp": -0.3,
+    "lo_pp": -0.950117611597247,
+    "hi_pp": 0.35011761159724697,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "7e5fbe796ee07e9b3e8448f09fabf9debdf3d6d6f81f59798e66e570744b8de4",
+    "n": 1000,
+    "wins": 245,
+    "reference_wins": 244,
+    "delta_pp": 0.1,
+    "lo_pp": -0.7986128694210254,
+    "hi_pp": 0.9986128694210256,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Polluted Delta",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "a4b05780d2c8be25ef99d8d757d9eaeb45cbe188708f5ecb2279dcd5b64f46ea",
+    "n": 1000,
+    "wins": 250,
+    "reference_wins": 244,
+    "delta_pp": 0.6,
+    "lo_pp": -0.3992154199447961,
+    "hi_pp": 1.5992154199447959,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Malakir Rebirth // Malakir Mire"
+      }
+    ],
+    "hash": "f9c37c0e5d14ec6dbed8cf815d31bc8e41ca027ea3c39ec6db6ab543c3851d77",
+    "n": 1000,
+    "wins": 257,
+    "reference_wins": 245,
+    "delta_pp": 1.2,
+    "lo_pp": 0.37136091165167767,
+    "hi_pp": 2.0286390883483225,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Reflecting Pool"
+      }
+    ],
+    "hash": "d69cf3c80059368fc7e25e72b7eee3cf117087bf9e4c9b7070396d10c8161ae6",
+    "n": 1000,
+    "wins": 250,
+    "reference_wins": 244,
+    "delta_pp": 0.6,
+    "lo_pp": -0.3992154199447961,
+    "hi_pp": 1.5992154199447959,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Ancient Tomb",
+        "outgoing": "Blazemire Verge"
+      }
+    ],
+    "hash": "6d5f00e0543453f2972cbceaece7a09528362a68b3da22e7a0ebae3f0414fc33",
+    "n": 1000,
+    "wins": 248,
+    "reference_wins": 244,
+    "delta_pp": 0.4,
+    "lo_pp": -0.2788506331897925,
+    "hi_pp": 1.0788506331897925,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Fell the Profane // Fell Mire"
+      }
+    ],
+    "hash": "745d5fa099ed3631043cd4647d8e2e088d0940536854b3294c8ff5978f4027b4",
+    "n": 1000,
+    "wins": 243,
+    "reference_wins": 244,
+    "delta_pp": -0.1,
+    "lo_pp": -0.6882615367637388,
+    "hi_pp": 0.48826153676373873,
+    "limits": 0
+  }
+]

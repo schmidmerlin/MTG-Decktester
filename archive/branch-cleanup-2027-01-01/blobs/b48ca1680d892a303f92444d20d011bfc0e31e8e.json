@@ -1,0 +1,22 @@
+{
+  "stage": 2,
+  "screened": 450,
+  "positive": 214,
+  "confirmed": 16,
+  "accepted": {
+    "changes": [
+      {
+        "incoming": "Ancient Tomb",
+        "outgoing": "Mana Confluence"
+      }
+    ],
+    "hash": "a1577becdd6a63a73a7d8b7dc530912ef59285320485aaa7362f0ad4e52b1d6d",
+    "n": 1000,
+    "wins": 258,
+    "reference_wins": 249,
+    "delta_pp": 0.8999999999999999,
+    "lo_pp": 0.0031004890553611164,
+    "hi_pp": 1.7968995109446388,
+    "limits": 1
+  }
+}

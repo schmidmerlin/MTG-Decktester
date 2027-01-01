@@ -1,0 +1,46 @@
+{
+  "original_hash": "d1bcdb4fe833bce6959e8e029d1b6f657eff952619f76dff11d5cbfaf2e7e2ed",
+  "candidates": [
+    "Starting Town",
+    "Ancient Tomb",
+    "Bojuka Bog",
+    "Dalkovan Encampment",
+    "Elegant Parlor",
+    "Nomad Outpost",
+    "Raucous Theater",
+    "Shattered Sanctum",
+    "Sundown Pass",
+    "Turbulent Moor",
+    "Turbulent Steppe",
+    "Vault of the Archangel",
+    "Wooded Foothills",
+    "Verdant Catacombs",
+    "Windswept Heath",
+    "Flooded Strand",
+    "Scalding Tarn",
+    "Polluted Delta",
+    "Gemstone Caverns"
+  ],
+  "protected": [
+    "Arid Mesa",
+    "Blood Crypt",
+    "Bloodstained Mire",
+    "Flooded Strand",
+    "Godless Shrine",
+    "Marsh Flats",
+    "Polluted Delta",
+    "Sacred Foundry",
+    "Scalding Tarn",
+    "Verdant Catacombs",
+    "Windswept Heath",
+    "Wooded Foothills"
+  ],
+  "excluded": [
+    "Badlands",
+    "Plateau",
+    "Scrubland"
+  ],
+  "screen_n": 300,
+  "confirm_n": 1000,
+  "rule": "Independent paired 95% lower bound above zero; first confirmed in screen order"
+}

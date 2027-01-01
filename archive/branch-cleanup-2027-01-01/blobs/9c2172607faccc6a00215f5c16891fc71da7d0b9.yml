@@ -1,0 +1,36 @@
+name: Zurgo sequential land tests
+on:
+  push:
+    branches: [codex/zurgo-land-sequential-20261231]
+    paths:
+      - '.github/workflows/zurgo-land-sequential.yml'
+      - 'projects/zurgo/run_land_sequential.py'
+      - 'projects/zurgo/run_land_combinations.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codex/zurgo-land-sequential-20261231
+      - name: Run sequential simulations
+        run: python3 -m projects.zurgo.run_land_sequential --out projects/zurgo/results/2026-12-31-b4-land-sequential --workers 2 --minutes 265
+      - name: Confirm combinations
+        run: |
+          if test -f projects/zurgo/results/2026-12-31-b4-land-sequential/complete.json; then
+            python3 -m projects.zurgo.run_land_combinations --out projects/zurgo/results/2026-12-31-b4-land-sequential
+          fi
+      - name: Save checkpoints
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add projects/zurgo/results/2026-12-31-b4-land-sequential
+          if ! git diff --cached --quiet; then
+            git commit -m "Save Zurgo land simulation checkpoints"
+            git push origin HEAD:codex/zurgo-land-sequential-20261231
+          fi

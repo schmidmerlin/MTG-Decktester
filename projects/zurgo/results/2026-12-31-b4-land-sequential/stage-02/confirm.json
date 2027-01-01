@@ -1,0 +1,258 @@
+[
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Mana Confluence"
+      }
+    ],
+    "hash": "4c4165ea645a96e1d5071304ed1f8bf9ddbab85a85be51312d51bb24e69dd585",
+    "n": 1000,
+    "wins": 248,
+    "reference_wins": 249,
+    "delta_pp": -0.1,
+    "lo_pp": -1.08047075780306,
+    "hi_pp": 0.8804707578030601,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Shattered Sanctum",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "dfebc7bdb624cbbd018a98a8ae3a46c82b18347874d9d17893bc2d6e05332ad1",
+    "n": 1000,
+    "wins": 252,
+    "reference_wins": 249,
+    "delta_pp": 0.3,
+    "lo_pp": -0.28799999999999987,
+    "hi_pp": 0.8879999999999999,
+    "limits": 2
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Starting Town",
+        "outgoing": "Spectator Seating"
+      }
+    ],
+    "hash": "2ea9c9ccb82ae652ab692165c21a8c2bf0a7afa801c710dee690515536f38266",
+    "n": 1000,
+    "wins": 247,
+    "reference_wins": 249,
+    "delta_pp": -0.2,
+    "lo_pp": -0.8199925215087087,
+    "hi_pp": 0.4199925215087088,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "560d5af3416229e7db62468c53f3b78f39f840fa474c398aaece3eb77e055c72",
+    "n": 1000,
+    "wins": 253,
+    "reference_wins": 249,
+    "delta_pp": 0.4,
+    "lo_pp": -0.21962026538297894,
+    "hi_pp": 1.0196202653829791,
+    "limits": 2
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Mana Confluence"
+      }
+    ],
+    "hash": "5ef8e56b7af8848744f27160ffdfe1d1b7e804356f6f26c05b476197004afeed",
+    "n": 1000,
+    "wins": 247,
+    "reference_wins": 249,
+    "delta_pp": -0.2,
+    "lo_pp": -1.1606003794966402,
+    "hi_pp": 0.7606003794966402,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Mana Confluence"
+      }
+    ],
+    "hash": "62c99d27cf2f429db435680d9b4903b50f1c2bda6e7eeddd0dce5da9d8086b35",
+    "n": 1000,
+    "wins": 245,
+    "reference_wins": 249,
+    "delta_pp": -0.4,
+    "lo_pp": -1.3194469678707559,
+    "hi_pp": 0.519446967870756,
+    "limits": 3
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "Mana Confluence"
+      }
+    ],
+    "hash": "c9c105aa28d14ed4348f1e314443ed3c2c9bc05a6f7fcf7e24f1fded41b30c94",
+    "n": 1000,
+    "wins": 245,
+    "reference_wins": 249,
+    "delta_pp": -0.4,
+    "lo_pp": -1.3194469678707559,
+    "hi_pp": 0.519446967870756,
+    "limits": 3
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Shizo, Death's Storehouse"
+      }
+    ],
+    "hash": "23468c5a08b924d682caae20ed2106589c8ebe459cbf018691a3443c8f1b8b9f",
+    "n": 1000,
+    "wins": 253,
+    "reference_wins": 249,
+    "delta_pp": 0.4,
+    "lo_pp": -0.4316038172765376,
+    "hi_pp": 1.2316038172765376,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Ancient Tomb",
+        "outgoing": "Mana Confluence"
+      }
+    ],
+    "hash": "a1577becdd6a63a73a7d8b7dc530912ef59285320485aaa7362f0ad4e52b1d6d",
+    "n": 1000,
+    "wins": 258,
+    "reference_wins": 249,
+    "delta_pp": 0.8999999999999999,
+    "lo_pp": 0.0031004890553611164,
+    "hi_pp": 1.7968995109446388,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "928b9106e4879149b9519b5fb1bc8bd3516f22d5c24840d171a89d11a3bc1b9b",
+    "n": 1000,
+    "wins": 249,
+    "reference_wins": 249,
+    "delta_pp": 0.0,
+    "lo_pp": -1.0740733837283343,
+    "hi_pp": 1.0740733837283343,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Turbulent Steppe",
+        "outgoing": "Swamp"
+      }
+    ],
+    "hash": "9089b0ef2d8206b25d11ea5b7fa28fb1b1abb6979276983a86e8ff3b95b207cd",
+    "n": 1000,
+    "wins": 251,
+    "reference_wins": 249,
+    "delta_pp": 0.2,
+    "lo_pp": -0.4791904266372102,
+    "hi_pp": 0.8791904266372101,
+    "limits": 2
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "72e67a75106a94a8eb0ea1d7f1b5fd2d041f085403fb78a6e2a3fc447e8e5969",
+    "n": 1000,
+    "wins": 247,
+    "reference_wins": 249,
+    "delta_pp": -0.2,
+    "lo_pp": -1.1998309847159159,
+    "hi_pp": 0.799830984715916,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Wooded Foothills",
+        "outgoing": "City of Brass"
+      }
+    ],
+    "hash": "f4e510a7748ced24fba45ee208b319d4e1f10ff0425f9d9178e4751edd96ffee",
+    "n": 1000,
+    "wins": 249,
+    "reference_wins": 249,
+    "delta_pp": 0.0,
+    "lo_pp": -1.0740733837283343,
+    "hi_pp": 1.0740733837283343,
+    "limits": 0
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Scalding Tarn",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "247f336b8b230ca08d2962a12e787bd22c2b1b5e418347f90bda590af35e4d69",
+    "n": 1000,
+    "wins": 250,
+    "reference_wins": 249,
+    "delta_pp": 0.1,
+    "lo_pp": -0.8804707578030601,
+    "hi_pp": 1.08047075780306,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Arena of Glory"
+      }
+    ],
+    "hash": "18513b1ddd266371e57e3a9fab72c69e84bc93da5766373779f01b930458135e",
+    "n": 1000,
+    "wins": 251,
+    "reference_wins": 249,
+    "delta_pp": 0.2,
+    "lo_pp": -0.8375793496918231,
+    "hi_pp": 1.2375793496918233,
+    "limits": 1
+  },
+  {
+    "changes": [
+      {
+        "incoming": "Verdant Catacombs",
+        "outgoing": "Sokenzan, Crucible of Defiance"
+      }
+    ],
+    "hash": "e1d70ca273d04620000a055683c4ae405fe7055fed8dfb3bcf4c3590c79b4861",
+    "n": 1000,
+    "wins": 240,
+    "reference_wins": 248,
+    "delta_pp": -0.8,
+    "lo_pp": -1.9755421197367944,
+    "hi_pp": 0.37554211973679413,
+    "limits": 3
+  }
+]

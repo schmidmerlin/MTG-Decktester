@@ -1,0 +1,267 @@
+{
+  "reference_hash": "a1577becdd6a63a73a7d8b7dc530912ef59285320485aaa7362f0ad4e52b1d6d",
+  "seed": 6500000000,
+  "n": 1000,
+  "note": "Exploratory combinations selected from final screen. Original baseline is compared to final deck.",
+  "results": [
+    {
+      "changes": [
+        {
+          "incoming": "Elegant Parlor",
+          "outgoing": "Luxury Suite"
+        },
+        {
+          "incoming": "Windswept Heath",
+          "outgoing": "Caves of Koilos"
+        }
+      ],
+      "hash": "4b946a9d7848dd91133b58e057a6ab3ca2333ca37b97958b1b19e083efbff5eb",
+      "n": 1000,
+      "wins": 244,
+      "reference_wins": 250,
+      "delta_pp": -0.6,
+      "lo_pp": -1.900235223194494,
+      "hi_pp": 0.7002352231944939,
+      "limits": 1
+    },
+    {
+      "changes": [
+        {
+          "incoming": "Elegant Parlor",
+          "outgoing": "Luxury Suite"
+        },
+        {
+          "incoming": "Gemstone Caverns",
+          "outgoing": "Battlefield Forge"
+        }
+      ],
+      "hash": "ee8d52a3a183cd8781868577b54356e507b924e1e25aa6e9d6f1a05a5206f314",
+      "n": 1000,
+      "wins": 242,
+      "reference_wins": 250,
+      "delta_pp": -0.8,
+      "lo_pp": -2.1290763032346263,
+      "hi_pp": 0.529076303234626,
+      "limits": 2
+    },
+    {
+      "changes": [
+        {
+          "incoming": "Elegant Parlor",
+          "outgoing": "Luxury Suite"
+        },
+        {
+          "incoming": "Sundown Pass",
+          "outgoing": "Exotic Orchard"
+        }
+      ],
+      "hash": "c4d3379136b1af9b10dd0cf5955805ef175341915f533779aac77eddf47e6c2a",
+      "n": 1000,
+      "wins": 244,
+      "reference_wins": 249,
+      "delta_pp": -0.5,
+      "lo_pp": -1.8151004102687707,
+      "hi_pp": 0.8151004102687706,
+      "limits": 2
+    },
+    {
+      "changes": [
+        {
+          "incoming": "Windswept Heath",
+          "outgoing": "Caves of Koilos"
+        },
+        {
+          "incoming": "Gemstone Caverns",
+          "outgoing": "Battlefield Forge"
+        }
+      ],
+      "hash": "7401cf2feeb46a5b9076f407b10058f7f3f3a7fcac9b2af7f1a010e29522f17a",
+      "n": 1000,
+      "wins": 255,
+      "reference_wins": 251,
+      "delta_pp": 0.4,
+      "lo_pp": -0.776326948211716,
+      "hi_pp": 1.5763269482117162,
+      "limits": 3
+    },
+    {
+      "changes": [
+        {
+          "incoming": "Windswept Heath",
+          "outgoing": "Caves of Koilos"
+        },
+        {
+          "incoming": "Sundown Pass",
+          "outgoing": "Exotic Orchard"
+        }
+      ],
+      "hash": "0c60122a64ed7d8dde6d11a5de6ef45601312dee2e87d37c49b0689fd97169f2",
+      "n": 1000,
+      "wins": 249,
+      "reference_wins": 250,
+      "delta_pp": -0.1,
+      "lo_pp": -1.292801894851094,
+      "hi_pp": 1.0928018948510938,
+      "limits": 1
+    },
+    {
+      "changes": [
+        {
+          "incoming": "Gemstone Caverns",
+          "outgoing": "Battlefield Forge"
+        },
+        {
+          "incoming": "Sundown Pass",
+          "outgoing": "Exotic Orchard"
+        }
+      ],
+      "hash": "6921704f2ca4288076b4220534de49bcb93e80c9fc1eae7449da76d4e1a203a4",
+      "n": 1000,
+      "wins": 256,
+      "reference_wins": 250,
+      "delta_pp": 0.6,
+      "lo_pp": -0.47342874624880116,
+      "hi_pp": 1.6734287462488013,
+      "limits": 2
+    },
+    {
+      "changes": [
+        {
+          "incoming": "Elegant Parlor",
+          "outgoing": "Luxury Suite"
+        },
+        {
+          "incoming": "Windswept Heath",
+          "outgoing": "Caves of Koilos"
+        },
+        {
+          "incoming": "Gemstone Caverns",
+          "outgoing": "Battlefield Forge"
+        }
+      ],
+      "hash": "a7f8a4f091548c5561f8ee48655f589926729590b724cc79e468c3467278303f",
+      "n": 1000,
+      "wins": 244,
+      "reference_wins": 250,
+      "delta_pp": -0.6,
+      "lo_pp": -2.0929748819045813,
+      "hi_pp": 0.8929748819045812,
+      "limits": 2
+    },
+    {
+      "changes": [
+        {
+          "incoming": "Elegant Parlor",
+          "outgoing": "Luxury Suite"
+        },
+        {
+          "incoming": "Windswept Heath",
+          "outgoing": "Caves of Koilos"
+        },
+        {
+          "incoming": "Sundown Pass",
+          "outgoing": "Exotic Orchard"
+        }
+      ],
+      "hash": "3f77b8ad1733f1e8fa9b180c60ae2caa2e5760b857de4ca58370477f996437a0",
+      "n": 1000,
+      "wins": 244,
+      "reference_wins": 249,
+      "delta_pp": -0.5,
+      "lo_pp": -1.9801832800510017,
+      "hi_pp": 0.980183280051002,
+      "limits": 2
+    },
+    {
+      "changes": [
+        {
+          "incoming": "Elegant Parlor",
+          "outgoing": "Luxury Suite"
+        },
+        {
+          "incoming": "Gemstone Caverns",
+          "outgoing": "Battlefield Forge"
+        },
+        {
+          "incoming": "Sundown Pass",
+          "outgoing": "Exotic Orchard"
+        }
+      ],
+      "hash": "0443a25e79349707bf6b2d3ad2b03ca65c8d14432a833c756558009083757770",
+      "n": 1000,
+      "wins": 246,
+      "reference_wins": 250,
+      "delta_pp": -0.4,
+      "lo_pp": -1.893232429023388,
+      "hi_pp": 1.093232429023388,
+      "limits": 3
+    },
+    {
+      "changes": [
+        {
+          "incoming": "Windswept Heath",
+          "outgoing": "Caves of Koilos"
+        },
+        {
+          "incoming": "Gemstone Caverns",
+          "outgoing": "Battlefield Forge"
+        },
+        {
+          "incoming": "Sundown Pass",
+          "outgoing": "Exotic Orchard"
+        }
+      ],
+      "hash": "82cfcdf3fe9f45863e92a8eb32b7a344cc6eaaddc219e38b828e3695223200e7",
+      "n": 1000,
+      "wins": 256,
+      "reference_wins": 251,
+      "delta_pp": 0.5,
+      "lo_pp": -0.8723362951211729,
+      "hi_pp": 1.8723362951211728,
+      "limits": 3
+    },
+    {
+      "changes": [
+        {
+          "incoming": "Elegant Parlor",
+          "outgoing": "Luxury Suite"
+        },
+        {
+          "incoming": "Windswept Heath",
+          "outgoing": "Caves of Koilos"
+        },
+        {
+          "incoming": "Gemstone Caverns",
+          "outgoing": "Battlefield Forge"
+        },
+        {
+          "incoming": "Sundown Pass",
+          "outgoing": "Exotic Orchard"
+        }
+      ],
+      "hash": "ada57e949828d3e37a2a0c3797d548e54be154bf6aeb7526c22820055c60b371",
+      "n": 1000,
+      "wins": 246,
+      "reference_wins": 250,
+      "delta_pp": -0.4,
+      "lo_pp": -2.0404866779527775,
+      "hi_pp": 1.2404866779527772,
+      "limits": 3
+    },
+    {
+      "changes": [
+        {
+          "comparison": "original baseline"
+        }
+      ],
+      "hash": "d1bcdb4fe833bce6959e8e029d1b6f657eff952619f76dff11d5cbfaf2e7e2ed",
+      "n": 1000,
+      "wins": 244,
+      "reference_wins": 251,
+      "delta_pp": -0.7000000000000001,
+      "lo_pp": -2.0436796832173547,
+      "hi_pp": 0.6436796832173548,
+      "limits": 3
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "stage": 1,
+  "screened": 468,
+  "positive": 197,
+  "confirmed": 88,
+  "accepted": {
+    "changes": [
+      {
+        "incoming": "Polluted Delta",
+        "outgoing": "Turbulent Moor"
+      }
+    ],
+    "hash": "2029da671e41c72cf327dbab34d8b89580b199cc81a9d92f4cb3970e31a3556d",
+    "n": 1000,
+    "wins": 253,
+    "reference_wins": 239,
+    "delta_pp": 1.4000000000000001,
+    "lo_pp": 0.25986212308406387,
+    "hi_pp": 2.5401378769159364,
+    "limits": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "stage": 0,
+  "screened": 494,
+  "positive": 168,
+  "confirmed": 24,
+  "accepted": {
+    "changes": [
+      {
+        "incoming": "Turbulent Moor",
+        "outgoing": "Malakir Rebirth // Malakir Mire"
+      }
+    ],
+    "hash": "f9c37c0e5d14ec6dbed8cf815d31bc8e41ca027ea3c39ec6db6ab543c3851d77",
+    "n": 1000,
+    "wins": 257,
+    "reference_wins": 245,
+    "delta_pp": 1.2,
+    "lo_pp": 0.37136091165167767,
+    "hi_pp": 2.0286390883483225,
+    "limits": 1
+  }
+}
