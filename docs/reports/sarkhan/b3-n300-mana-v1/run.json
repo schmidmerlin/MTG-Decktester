@@ -1,0 +1,23 @@
+{
+  "deck": "Sarkhan, Soul Aflame",
+  "bracket": "B3",
+  "run_id": "b3-n300-mana-v1",
+  "attempts": 300,
+  "valid": 297,
+  "wins": 90,
+  "losses": 206,
+  "draws": 1,
+  "round_limits": 3,
+  "technical_aborts": 0,
+  "win_rate": 0.30303030303030304,
+  "seed_start": 970000,
+  "seed_end": 970299,
+  "seat": "index modulo 4",
+  "opponents": "shared Lab B3 calibrated, balanced pod schedule",
+  "mana_model_source_commit": "cda70aec8a52ccf1676a5e62b29a52edb28385eb",
+  "metric_definition": "tutor-draw-separate-board-played-v2",
+  "tests_sarkhan": 87,
+  "tests_lab": 55,
+  "command": "python -m projects.sarkhan.run_b3 --games 300 --out /tmp/sarkhan_b3_n300.jsonl",
+  "raw_logs": "Locally generated; reproducible with the recorded code and seeds. Not included in public report."
+}
