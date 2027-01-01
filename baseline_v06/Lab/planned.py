@@ -81,6 +81,7 @@ class Planned(Table):
     p.cmd_casts+=1
     if not self.counter_development(i,'commander'):
      x=self.add(i,'unit',2 if kind=='control' else 3,4 if kind=='control' else 3,('vigilance','white','blue','black') if kind=='control' else (),commander=True)
+     x.mana_value=4 if kind=='control' else 3
      if kind=='control':x.name='Y’shtola, Night’s Blessed'
   rockrate=self.ramp_rates[kind]
   if p.rocks<self.rock_caps[kind] and self.roll(i,12)<rockrate and self.spend(i,2+self.tax(),'ramp'):
@@ -88,7 +89,7 @@ class Planned(Table):
   if t>=3 and not p.grave_used and self.roll(i,13)<self.grave_rates[kind] and not self.blocked('grave_target') and self.spend(i,2+self.tax(),'reanimate'):
    p.grave_used=True
    if not self.blocked('reanimate') and not self.counter_development(i,'spell'):
-    self.add(i,'unit',4,4);self.note('reanimated',player=i)
+    x=self.add(i,'unit',4,4);x.mana_value=4;self.note('reanimated',player=i)
   # One body roll per turn. Unlike native, this consumes unspent mana.
   a,b,c,_=self.profiles[kind][4];n=random.Random(self.seed*10000+t*100+19+i).randrange(100)
   if n<a+b+c and not getattr(p,'pending_body',None):
@@ -97,7 +98,8 @@ class Planned(Table):
    size,traits=p.pending_body
    if self.spend(i,size,'unit'):
     p.pending_body=None
-    if not self.counter_development(i,'unit'):self.add(i,'unit',size,size,traits)
+    if not self.counter_development(i,'unit'):
+     x=self.add(i,'unit',size,size,traits);x.mana_value=size
    else:self.note('body_unaffordable',player=i,cost=size)
   if self.roll(i,14)<self.spell_rates[kind]:
    self.spend(i,1+self.tax(),'routine')
@@ -142,6 +144,7 @@ class Planned(Table):
     q['done']=True;return
    if line in ('tap','artifact'):
     x=self.add(i,'unit',1,1,('haste',)) if line=='tap' else self.add(i,'part')
+    x.mana_value=3
     q['piece']=x.uid
     if self.contest(i,line,True):
      q['done']=True;self.remove(x,'exile','combo_response',self.log[-1]['by']);return
