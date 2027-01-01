@@ -40,4 +40,4 @@ Main at review: `8c35b132e91d5ce90d056234208072ec85f1e5a3`. Branch tips are reta
 
 ## Policy
 
-Use main as the long-term integration branch. Keep topic branches only while work remains unintegrated. Verify the current head and ancestry before deletion. Do not merge divergent historical branches blindly. Review unique reports and decisions, then integrate the relevant changes into main and retire the branch. The recorded tips can be used with the GitHub create-branch API to restore a deleted ref.
+Work directly on main. Do not create new branches unless explicitly instructed by the user for a specific task. Verify the current head and ancestry before deletion. Do not merge divergent historical branches blindly. Review unique reports and decisions, then integrate the relevant changes into main and retire the branch. The recorded tips can be used with the GitHub create-branch API to restore a deleted ref.
