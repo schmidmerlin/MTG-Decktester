@@ -1,0 +1,32 @@
+"""B3 entry point. Statistical runs require full game-path validation."""
+import argparse
+import json
+from pathlib import Path
+from .preflight import check
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--games", type=int, default=300)
+    parser.add_argument("--seed", type=int, default=970000)
+    parser.add_argument("--out", type=Path, required=True)
+    args = parser.parse_args()
+    if not 1 <= args.games <= 300:
+        parser.error("Use 1–300 games")
+    readiness = check()
+    if not readiness["ready"]:
+        parser.exit(2, "B3 blocked: full-deck validation is incomplete.\n")
+    # This module must implement game(seed, seat) on the real Lab path.
+    from .pilot import game
+    from collections import Counter
+    outcomes = Counter()
+    with args.out.open("x") as output:
+        for index in range(args.games):
+            result = game(args.seed + index, index % 4)
+            outcomes[result["outcome"]] += 1
+            output.write(json.dumps(result, ensure_ascii=False) + "\n")
+    print(json.dumps(dict(outcomes)))
+
+
+if __name__ == "__main__":
+    main()
