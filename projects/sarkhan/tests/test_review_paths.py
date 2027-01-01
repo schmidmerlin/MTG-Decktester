@@ -137,3 +137,15 @@ class ReviewPaths(unittest.TestCase):
         self.assertEqual(len(self.t.hand), before + 1)
         self.t.spend(1, 0, "engine")
         self.assertEqual(len(self.t.hand), before + 3)
+
+    def test_steel_uses_shared_values_for_all_damaged_players(self):
+        steel = self.enter("Steel Hellkite")
+        first = self.t.add(1, "unit", 3, 3)
+        second = self.t.add(2, "unit", 3, 3)
+        self.assertEqual((first.mana_value, second.mana_value), (2, 2))
+        self.t.play_land("Mountain")
+        self.t.play_land("Mountain")
+        self.t.after_damage_step(0, [(steel, 1, 5), (steel, 2, 5)], 1, None)
+        self.assertIsNone(self.t.owner(first))
+        self.assertIsNone(self.t.owner(second))
+        self.assertTrue(steel.hellkite_used)
