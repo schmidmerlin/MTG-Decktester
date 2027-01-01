@@ -1,20 +1,30 @@
-# Sarkhan B3
+# Sarkhan B3 preparation
 
-Submitted baseline: baseline.txt (100 cards including separate commander). No changes approved. B3 only.
+Baseline: 99 main cards and Sarkhan, Soul Aflame. No approved changes.
+The Scryfall snapshot contains 91 distinct names. Identity and Commander
+legality checks passed. Snapshot refresh uses the project User-Agent.
 
-## Strategy hypotheses
+## Implemented
 
-Sarkhan reduces generic mana costs of Dragon spells by one and may copy an entering Dragon until end of turn. Prioritise early mana development, then Dragons with impactful entry or attack abilities. Copy timing matters: copying does not cause an additional enters trigger. A copy retains existing counters and tapped status. See Wizards' March of the Machine: The Aftermath release notes.
+- Initial copy, cost, dragon event and token replacement helpers
+- Land and fetch rules and conditional mana helpers
+- 14 focused unit tests passing locally
+- B3 command entry and fail-closed preflight
 
-Combat with flying Dragons and damage triggers from Dragon Tempest, Scourge of Valkas and Terror of the Peaks are primary paths. Hellkite Tyrant offers a separate conditional win. Treasure production can accelerate later threats. These are hypotheses pending simulation.
+## Remaining before N300
 
-## Validation status
+The full-deck pilot and its real game-path integration are not complete.
+The helper tests do not establish readiness. Implement and validate all
+remaining spells, permanents, combat triggers, mana activations, choices
+and interactions. Register only verified game-path tests. Run logged
+diagnostics and review sequencing, mulligans, combat and protection.
+Complete preflight before running the authorised N300 B3 baseline.
 
-Full Oracle verification, game-path implementation and pilot validation remain open. No statistical games have been run. Do not mark the pool ready until executable game-path tests pass. Preserve the shared core and opponent profiles.
+## Planned budget
 
-## Planned sequence
+Up to 12 diagnostic games and 300 B3 baseline games. No swaps are
+authorised at this stage. No statistical games have been run.
 
-1. Verify all Oracle texts, legality, MDFC faces and card names.
-2. Implement missing deck-specific paths and focused tests, including copy effects, token replacement, triggers, cost reductions and legendary interactions.
-3. Run diagnostic games and review sequencing, combat and protection.
-4. After preflight, run B3 baseline N300 and report every card using docs/REPORTING.md. Further swaps require a scoped design and budget check.
+Run focused tests with `python -m unittest discover -s projects/sarkhan/tests -q`.
+The B3 entry point currently exits with status 2 while validation is incomplete.
+Read docs/REPORTING.md again before producing a report.
