@@ -61,7 +61,7 @@
     "Jeska's Will",
     "Blade Historian",
     "Minas Tirith",
-    "Mondrak, Glory Dominus",
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
     "Mountain",
     "Mountain",
     "Myrel, Shield of Argive",
@@ -94,7 +94,7 @@
     "Swamp",
     "Swords to Plowshares",
     "Karlach, Fury of Avernus",
-    "Talisman of Hierarchy",
+    "Stridehangar Automaton",
     "Teferi's Protection",
     "Untimely Malfunction",
     "Vault of Champions",
@@ -118,7 +118,8 @@
     "Yawgmoth, Thran Physician",
     "Firebender Ascension",
     "Gravecrawler",
-    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel"
+    "Talisman of Hierarchy",
+    "Mondrak, Glory Dominus"
   ],
   "land_candidates": [
     "Verdant Catacombs",
@@ -191,9 +192,17 @@
     [
       "Gamble",
       "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel"
+    ],
+    [
+      "Stridehangar Automaton",
+      "Talisman of Hierarchy"
+    ],
+    [
+      "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "Mondrak, Glory Dominus"
     ]
   ],
-  "deck_sha256": "a22d158c565929a7bae49d67129d18d6c79eacc7a27edcf85e28941a4ea2cc1c",
+  "deck_sha256": "27d4d5824d1d923150584d27d7b5e69feaa70f71e2769b399a79a1b59abeccf5",
   "testpool_sources": {
     "new_candidates": [
       "Blade Historian",
@@ -241,5 +250,5 @@
     "evidence": "projects/zurgo/results/2026-12-31-b4-land-sequential",
     "status": "Candidates only; no land changes applied."
   },
-  "reference_source": "User accepted Gamble for Sephiroth after the GC screen"
+  "reference_source": "User accepted Stridehangar for Talisman of Hierarchy and Sephiroth for Mondrak"
 }
