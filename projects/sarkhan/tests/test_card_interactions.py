@@ -93,3 +93,47 @@ class CardInteractions(unittest.TestCase):
         after = sum(t.players[i].life for i in t.live() if i)
         self.assertEqual(p.defense, 5)
         self.assertEqual(before - after, 4)
+
+    def test_ganax_visitor_mandatory_loop_is_detected(self):
+        self.enter("Draconic Visitor")
+        self.enter("Ganax, Astral Hunter")
+        self.assertEqual(self.t.winner, -1)
+        self.assertEqual(self.t.reason, "mandatory_loop")
+
+    def test_ganax_visitor_with_damage_can_win(self):
+        self.enter("Dragon Tempest")
+        self.enter("Draconic Visitor")
+        self.enter("Ganax, Astral Hunter")
+        self.assertEqual(self.t.winner, 0)
+
+    def test_siege_continuous_bonus_on_later_creature(self):
+        t = self.t
+        siege = self.enter("Frostcliff Siege")
+        dragon = self.enter("Goldspan Dragon")
+        self.assertEqual(dragon.power, dragon.base_power + 1)
+        self.assertIn("trample", dragon.traits)
+        t.remove(siege, "destroy", "test", 1)
+        self.assertEqual(dragon.power, dragon.base_power)
+
+    def test_spawn_is_mana_without_haste(self):
+        t = self.t
+        self.enter("Kozilek's Unsealing")
+        spawn = t.add(0, "unit", 0, 1, token=True)
+        t.labels[spawn.uid] = "@Spawn"
+        self.assertTrue(t.pay_symbols(("1",)))
+        self.assertIsNone(t.owner(spawn))
+
+    def test_goldspan_treasures_produce_two(self):
+        t = self.t
+        self.enter("Goldspan Dragon")
+        t.make_treasure()
+        self.assertTrue(t.pay_symbols(("R", "R")))
+
+    def test_mistrise_cannot_spend_treasure_on_failed_protection(self):
+        t = self.t
+        t.play_land("Mistrise Village")
+        t.make_treasure()
+        t.hand = ["Ancient Copper Dragon"]
+        before = t.names().count("@Treasure")
+        self.assertFalse(t.cast_card("Ancient Copper Dragon"))
+        self.assertEqual(t.names().count("@Treasure"), before)
