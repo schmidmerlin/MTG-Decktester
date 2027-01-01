@@ -16,6 +16,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.data = json.loads((HERE / "oracle.json").read_text())
+        back = self.data["Invasion of Tarkir"]["card_faces"][1]
+        self.data[back["name"]] = dict(back, cmc=2, colors=["R"], keywords=["Flying", "Trample"])
         self.init_sarkhan_events()
         self.graveyard, self.exile = [], []
         self.command = True
@@ -27,6 +29,10 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.exiled_play = {}
         self.chosen = {}
         self.combat_hits = {}
+        self.myriad_tokens = []
+        self.pending_sacrifice = []
+        self.pump_changes = []
+        self.dethrone_changes = []
         self.draw_count = 0
         self.no_max_hand = False
 
@@ -60,6 +66,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         p = super().put(name, **kwargs)
         line = self.data[name]["type_line"].split(" — ")
         p.subtypes = frozenset(line[1].split()) if len(line) > 1 else frozenset()
+        if name == "Roaming Throne" and kwargs.get("chosen_type"):
+            p.subtypes |= {kwargs["chosen_type"]}
         return p
 
     def draw(self, source):
@@ -119,7 +127,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             if p.tapped:
                 continue
             name = self.labels.get(p.uid)
-            if name == "Izzet Signet":
+            if name == "Arena of Glory" and not getattr(p, "exerted", False):
+                filters.append((p.uid, ("R",), ("RR",)))
+            elif name == "Izzet Signet":
                 filters.append((p.uid, ("1",), ("UR",)))
             elif name == "Cascade Bluffs":
                 filters.append((p.uid, ("U",), ("UU", "UR", "RR")))
@@ -139,9 +149,13 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         used, remaining = plan
         pieces = {p.uid: p for p in self.pieces(0)}
         self.uncounterable_cast = any(self.labels.get(source.key) == "Cavern of Souls" and source.restriction.startswith("creature:") for source, _ in used)
-        self.haste_cast = any(self.labels.get(source.key) in ("Carnelian Orb of Dragonkind", "Arena of Glory") for source, _ in used)
+        self.haste_cast = any(self.labels.get(source.key) == "Carnelian Orb of Dragonkind" or
+                              self.labels.get(source.key) == "Arena of Glory" and out == "RR"
+                              for source, out in used)
         for source, output in used:
             p = pieces[source.key]
+            if self.labels.get(p.uid) == "Arena of Glory" and output == "RR":
+                p.exerted = True
             if self.labels.get(p.uid) == "@Treasure":
                 self.remove(p, "sacrifice", "mana", 0)
             else:
@@ -164,8 +178,15 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         p = self.add(0, "unit", power, tough, ("flying",), token=True)
         self.labels[p.uid] = "@Dragon"
         p.subtypes = frozenset({"Dragon"})
+        if "Dragon Tempest" in self.names():
+            p.traits = tuple(set(p.traits) | {"haste"})
         self.dragon_entered(p)
         return p
+
+    def combat_damage_amount(self, source, target, amount):
+        if self.owner(source) == 0 and target in self.players[1:]:
+            return amount * 2 ** self.names().count("Twinflame Tyrant")
+        return super().combat_damage_amount(source, target, amount)
 
     def dragon_damage(self, source, amount):
         foes = [i for i in self.live() if i]
@@ -181,6 +202,11 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.note("ability_damage", source=source.uid, player=target, amount=amount)
         self.check()
 
+    def trigger_count(self, source):
+        return 1 + sum(self.dragon_name(p) == "Roaming Throne" and p is not source
+                       and getattr(p, "chosen_type", None) in getattr(source, "subtypes", ())
+                       and source.kind == "unit" for p in self.pieces(0))
+
     def resolve_entry(self, p, name):
         self.dragon_entered(p)
         if "Dragon Tempest" in self.names() and "flying" in p.traits:
@@ -192,16 +218,23 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             if any(self.is_dragon(q) for q in self.pieces(0)) or any("Dragon" in self.data[n]["type_line"].split() for n in self.hand):
                 self.make_treasure()
         if name == "Dragonhawk, Fate's Tempest":
-            self.dragonhawk_trigger(p)
+            for _ in range(self.trigger_count(p)):
+                self.dragonhawk_trigger(p)
         if name == "Astral Dragon":
             targets = [q for q in self.pieces(0) if q.uid != p.uid and q.kind != "unit" and q.kind != "land"]
             if targets:
                 target = max(targets, key=lambda q: self.data.get(self.labels.get(q.uid), {}).get("cmc", 0))
-                for _ in range(2):
-                    q = self.add(0, "unit", 3, 3, ("flying",), token=True)
-                    self.labels[q.uid] = "@Astral copy"
-                    q.subtypes = frozenset({"Dragon"})
-                    self.dragon_entered(q)
+                name = self.labels.get(target.uid)
+                if name in self.data:
+                    for _ in range(2):
+                        q = self.put(name, token=True, chosen_type=getattr(target, "chosen_type", None))
+                        q.kind = "unit"
+                        q.card_types.add("creature")
+                        q.power = q.base_power = 3
+                        q.tough = q.base_tough = 3
+                        q.traits = q.base_traits = tuple(set(q.traits) | {"flying"})
+                        q.subtypes = frozenset(set(getattr(q, "subtypes", ())) | {"Dragon"})
+                        self.dragon_entered(q)
         self.resolve_dragon_events()
 
     def dragonhawk_trigger(self, source):
@@ -239,6 +272,12 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 self.draw(name)
                 while len(self.hand) < 3:
                     self.draw(name)
+            elif name == "Steel Hellkite" and not getattr(source, "hellkite_used", False):
+                tokens = [p for p in self.pieces(target) if p.token and p.kind != "land"]
+                if tokens:
+                    source.hellkite_used = True
+                    for p in tokens:
+                        self.remove(p, "destroy", name, 0)
             elif name == "Cavern-Hoard Dragon":
                 for _ in range(sum("artifact" in p.card_types for p in self.pieces(target))):
                     self.make_treasure()
@@ -264,6 +303,11 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                         if artifacts:
                             self.remove(max(artifacts, key=self.value), "destroy", "Parapet", 0)
         self.resolve_dragon_events()
+        if step == 1:
+            for token in list(self.myriad_tokens):
+                if self.owner(token) == 0:
+                    self.remove(token, "exile", "myriad", 0)
+            self.myriad_tokens.clear()
 
     def token_copy(self, original, *, haste=False):
         name = self.labels.get(original.uid)
@@ -326,6 +370,13 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.resolve_dragon_events()
 
     def permanent_effects(self, p, name):
+        # Entering triggers still occur before the legend rule removes a duplicate.
+        if name == "Invasion of Tarkir":
+            p.kind = "battle"
+            p.defense = 5
+            p.protector = max((i for i in self.live() if i), key=self.danger)
+            revealed = sum("Dragon" in self.data[n]["type_line"].split() for n in self.hand)
+            self.dragon_damage(p, revealed + 2)
         if p.kind == "unit":
             self.resolve_entry(p, name)
             if self.is_dragon(p):
@@ -345,13 +396,99 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 q.power += 1
                 q.traits = tuple(set(q.traits) | {"haste", "trample"})
         if name == "Shadowspear":
-            candidates = self.units(0)
-            if candidates:
-                target = max(candidates, key=lambda q: q.power)
+            p.kind = "gear"
+            p.power, p.traits = 1, ("trample", "lifelink")
+        self.enforce_legend_rule(p, name)
+
+    def enforce_legend_rule(self, entering, name):
+        if "Legendary" not in self.data[name]["type_line"].split():
+            return
+        same = [p for p in self.pieces(0)
+                if getattr(p, "copy_name", self.labels.get(p.uid)) == name]
+        if len(same) < 2:
+            return
+        keep = next((p for p in same if p.commander), next((p for p in same if not p.token), same[0]))
+        for p in same:
+            if p is not keep and self.owner(p) == 0:
+                self.remove(p, "legend", "legend_rule", 0)
+
+    def pay_symbols(self, symbols):
+        plan = payment_plan(symbols, self.sources(), self.mana_pool)
+        if plan is None:
+            return False
+        used, remaining = plan
+        pieces = {p.uid: p for p in self.pieces(0)}
+        for source, _ in used:
+            p = pieces[source.key]
+            if self.labels.get(p.uid) == "@Treasure":
+                self.remove(p, "sacrifice", "mana", 0)
+            else:
+                p.tapped = True
+            self.players[0].life -= source.life
+        self.mana_pool = list(remaining)
+        return True
+
+    def utility_actions(self):
+        """Use activated abilities after land plays and between main-phase spells."""
+        for p in list(self.pieces(0)):
+            if self.owner(p) != 0:
+                continue
+            n = self.dragon_name(p)
+            if n == "Shadowspear" and not p.attached_to and self.units(0):
                 if self.pay_generic(2):
-                    p.kind = "gear"
-                    p.power, p.traits = 1, ("trample", "lifelink")
-                    self.equip(0, p, target)
+                    self.equip(0, p, max(self.units(0), key=lambda q: q.power))
+            if p.tapped:
+                continue
+            if n == "The Fire Crystal":
+                targets = [q for q in self.units(0) if not q.token]
+                if targets:
+                    target = max(targets, key=lambda q: self.data.get(self.labels.get(q.uid), {}).get("cmc", 0))
+                    p.tapped = True
+                    if self.pay_symbols(("4", "R", "R")):
+                        token = self.token_copy(target)
+                        if token:
+                            self.pending_sacrifice.append(token)
+                    else:
+                        p.tapped = False
+                continue
+            cost = {"Fiery Islet": 1, "Cori Mountain Monastery": 4,
+                    "Haven of the Spirit Dragon": 2, "Maelstrom of the Spirit Dragon": 4}.get(n)
+            if cost is None:
+                continue
+            dragons = [k for k in self.graveyard if k in self.data and "Dragon" in self.data[k]["type_line"].split()]
+            if n == "Haven of the Spirit Dragon" and not dragons:
+                continue
+            if n == "Maelstrom of the Spirit Dragon" and not any(
+                    "Dragon" in self.data[k]["type_line"].split() for k in self.library):
+                continue
+            if n == "Fiery Islet" and len(self.library) < 2:
+                continue
+            if n == "Cori Mountain Monastery" and not self.library:
+                continue
+            p.tapped = True
+            if not self.pay_generic(cost):
+                p.tapped = False
+                continue
+            if n in ("Fiery Islet", "Haven of the Spirit Dragon", "Maelstrom of the Spirit Dragon"):
+                self.remove(p, "sacrifice", n, 0)
+            if n == "Fiery Islet":
+                self.draw(n)
+            elif n == "Haven of the Spirit Dragon":
+                k = max(dragons, key=lambda x: self.data[x]["cmc"])
+                self.graveyard.remove(k)
+                self.hand.append(k)
+                self.note("return_hand", card=k, source=n)
+            elif n == "Maelstrom of the Spirit Dragon":
+                options = [k for k in self.library if "Dragon" in self.data[k]["type_line"].split()]
+                k = max(options, key=lambda x: self.data[x]["cmc"])
+                self.library.remove(k)
+                self.r.shuffle(self.library)
+                self.hand.append(k)
+                self.note("tutor_draw", card=k, tutor=n)
+            else:
+                k = self.library.pop()
+                self.exile.append(k)
+                self.exiled_play[k] = self.players[0].turns + 1
 
     def pay_generic(self, amount):
         plan = payment_plan((str(amount),) if amount else (), self.sources(), self.mana_pool)
@@ -393,14 +530,21 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.note("land", card=n, fetched=fetched)
         return True
 
-    def cast_card(self, n, command=False, x=0):
+    def cast_card(self, n, command=False, x=0, overload=False):
         if command:
             if n != COMMANDER or not self.command:
                 return False
         elif n not in self.hand and n not in self.exiled_play:
             return False
-        if not self.pay_card(n, 2*self.command_casts if command else 0, x):
+        self.uncounterable_cast = False
+        self.haste_cast = False
+        if overload:
+            costs = {"Cyclonic Rift": ("6", "U"), "Vandalblast": ("4", "R")}
+            if n not in costs or not self.pay_symbols(costs[n]):
+                return False
+        elif not self.pay_card(n, 2*self.command_casts if command else 0, x):
             return False
+        self.overload_cast = overload
         if command:
             self.command = False
             self.command_casts += 1
@@ -466,60 +610,132 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             self.no_max_hand = True
         elif n == "Jeska's Will":
             foes = [i for i in self.live() if i]
-            if foes:
+            has_commander = any(p.commander for p in self.pieces(0))
+            use_mana = has_commander or len(self.hand) >= 4
+            use_exile = has_commander or not use_mana
+            if foes and use_mana:
                 self.mana_pool.extend("R" * max(self.players[i].stock for i in foes))
-            for _ in range(3):
+            for _ in range(3 if use_exile else 0):
                 if self.library:
                     k = self.library.pop()
                     self.exile.append(k)
                     self.exiled_play[k] = self.players[0].turns
         elif n == "Vandalblast":
-            # Abstract opponents expose artifact permanents on the Lab board.
             candidates = [p for p in self.pieces() if self.owner(p) != 0 and "artifact" in p.card_types]
-            if candidates:
-                self.remove(max(candidates, key=self.value), "destroy", n, 0)
+            if candidates and not self.overload_cast:
+                candidates = [max(candidates, key=self.value)]
+            for p in candidates:
+                self.remove(p, "destroy", n, 0)
+        elif n == "Cyclonic Rift" and self.overload_cast:
+            for p in list(self.pieces()):
+                if self.owner(p) != 0 and p.kind != "land":
+                    self.remove(p, "bounce", n, 0)
         elif n == "Shatterskull Smashing":
             targets = [p for p in self.units() if self.owner(p) != 0]
             if targets:
-                p = max(targets, key=self.value)
-                p.damage += x*2 if x >= 6 else x
-                if p.damage >= p.tough:
-                    self.remove(p, "destroy", n, 0)
+                targets.sort(key=self.value, reverse=True)
+                budget = (2*x if x >= 6 else x)
+                for p in targets[:2]:
+                    if budget <= 0:
+                        break
+                    amount = min(budget, max(1, p.tough - p.damage))
+                    p.damage += amount
+                    budget -= amount
+                    if p.damage >= p.tough:
+                        self.remove(p, "destroy", n, 0)
         elif self.resolve_target_spell(n, x):
             pass
         else:
             raise NotImplementedError("Unimplemented spell resolution: " + n)
 
     def before_combat(self, active):
-        pass
+        if active:
+            return
+        for p in list(self.units(0)):
+            n = self.dragon_name(p)
+            if n not in ("Steel Hellkite", "Scourge of Valkas"):
+                continue
+            cost = ("2",) if n == "Steel Hellkite" else ("R",)
+            while self.pay_symbols(cost):
+                p.power += 1
+                self.pump_changes.append(p)
+
+
+    def siege_attacks(self, attacks):
+        battles = [p for p in self.pieces(0) if self.labels.get(p.uid) == "Invasion of Tarkir"]
+        for battle in battles:
+            defender = battle.protector
+            if defender not in self.live():
+                defender = max((i for i in self.live() if i), key=self.danger, default=None)
+            if defender is None:
+                continue
+            # Only divert an attack when no eligible blocker is present.
+            candidates = [(p, target) for p, target in attacks
+                          if target == defender and not any(
+                              not b.tapped and self.can_block(p, b) for b in self.units(defender))]
+            if not candidates:
+                continue
+            for p, target in candidates:
+                attacks.remove((p, target))
+                battle.defense -= p.power * (2 if "double" in p.traits else 1)
+                self.note("battle_damage", card="Invasion of Tarkir", amount=p.power)
+            if battle.defense <= 0:
+                self.remove(battle, "exile", "siege_defeated", 0)
+                q = self.put("Defiant Thundermaw")
+                self.permanent_effects(q, "Defiant Thundermaw")
 
     def after_attackers(self, active, attacks):
         if active:
             return
-        for p, target in attacks:
+        declared = list(attacks)
+        self.siege_attacks(attacks)
+        for p, target in declared:
             n = self.dragon_name(p)
+            for q in self.pieces(0):
+                if self.dragon_name(q) == "Defiant Thundermaw" and self.is_dragon(p):
+                    for _ in range(self.trigger_count(q)):
+                        self.dragon_damage(q, 2)
+            repeats = self.trigger_count(p)
             if n == "Goldspan Dragon":
-                self.make_treasure()
+                for _ in range(repeats):
+                    self.make_treasure()
             if self.is_dragon(p):
                 for _ in range(self.names().count("Kindred Discovery")):
                     self.draw("Kindred Discovery")
             if n == "Dragonhawk, Fate's Tempest":
-                self.dragonhawk_trigger(p)
+                for _ in range(repeats):
+                    self.dragonhawk_trigger(p)
+            if n == "Goldlust Triad":
+                for _ in range(repeats):
+                    for foe in self.live():
+                        if foe and foe != target:
+                            token = self.token_copy(p)
+                            if token:
+                                token.tapped = True
+                                attacks.append((token, foe))
+                                self.myriad_tokens.append(token)
             if n == "Scourge of the Throne":
                 highest = max(self.players[i].life for i in self.live())
                 if self.players[target].life == highest:
-                    p.power += 1
-                    p.tough += 1
+                    for _ in range(repeats):
+                        p.power += 1
+                        p.tough += 1
+                        self.dethrone_changes.append(p)
                     if not getattr(p, "throne_attacked", False):
-                        p.throne_attacked = True
                         for q, _ in attacks:
                             q.tapped = False
-                        self.extra_combats += 1
+                        self.extra_combats += repeats
+                p.throne_attacked = True
+            if n == "Magda, Brazen Outlaw":
+                for _ in range(repeats):
+                    self.make_treasure()
             if n == "Smaug the Magnificent":
-                self.dragon_damage(p, self.names().count("@Treasure"))
+                for _ in range(repeats):
+                    self.dragon_damage(p, self.names().count("@Treasure"))
             for source in list(self.pieces(0)):
                 if self.dragon_name(source) == "Utvara Hellkite" and self.is_dragon(p):
-                    self.dragon_token(6, 6)
+                    for _ in range(self.trigger_count(source)):
+                        self.dragon_token(6, 6)
         self.resolve_dragon_events()
 
     def sync_responses(self):
@@ -561,6 +777,25 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 elif n == "Resculpt":
                     self.add(owner, "unit", 4, 4, token=True)
         return True
+
+    def spend(self, i, cost, why):
+        ok = super().spend(i, cost, why)
+        if not ok or i == 0 or not hasattr(self, "data") or not hasattr(self, "library"):
+            return ok
+        cast_kinds = {"unit", "commander", "engine", "spell", "ramp", "stax", "fort",
+                      "part", "gear", "draw", "wipe", "counter", "remove"}
+        if why not in cast_kinds:
+            return ok
+        for n in list(self.names()):
+            tax = 1 if n == "Rhystic Study" else 4 if n == "Mystic Remora" and why not in {"unit", "commander"} else 0
+            if not tax:
+                continue
+            if self.players[i].mana >= tax:
+                self.players[i].mana -= tax
+                self.note("unless_pay", player=i, card=n, amount=tax)
+            else:
+                self.draw(n)
+        return ok
 
     def can_spend(self, i, cost):
         if i:
@@ -609,6 +844,10 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         owner = self.owner(p)
         name = self.labels.get(p.uid) if owner == 0 else None
         ok = super().remove(p, mode, cause, actor)
+        if ok and owner == 0:
+            self.sarkhan_originals.pop(p.uid, None)
+            if p.kind == "land":
+                self.players[0].lands = max(0, self.players[0].lands - 1)
         if ok and owner == 0 and name and not p.token and p.kind != "land":
             if p.commander:
                 self.command = True
@@ -624,7 +863,10 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         player = self.players[0]
         player.turns += 1
         for p in self.pieces(0):
-            p.tapped = False
+            if getattr(p, "exerted", False):
+                p.exerted = False
+            else:
+                p.tapped = False
         self.mana_pool.clear()
         self.sync_responses()
         self.parapet_used = set()
@@ -664,6 +906,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 self.hand.append(n)
             else:
                 self.land_dropped = True
+        self.utility_actions()
         self.sync_responses()
         for _ in range(30):
             if self.magda_tutor():
@@ -696,8 +939,16 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 x = next((v for v in range(10, 0, -1) if self.payment(n, x=v) is not None), 0)
                 if not x:
                     break
-            if not self.cast_card(n, command=n == COMMANDER, x=x):
+            overload = False
+            if n in ("Cyclonic Rift", "Vandalblast"):
+                targets = [p for p in self.pieces() if self.owner(p) != 0 and
+                           (p.kind != "land" if n == "Cyclonic Rift" else "artifact" in p.card_types)]
+                cost = ("6", "U") if n == "Cyclonic Rift" else ("4", "R")
+                if len(targets) >= 2 and payment_plan(cost, self.sources(), self.mana_pool) is not None:
+                    overload = True
+            if not self.cast_card(n, command=n == COMMANDER, x=x, overload=overload):
                 break
+            self.utility_actions()
             self.sync_responses()
         self.sync_responses()
         if self.winner is None:
@@ -714,6 +965,18 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     if foe:
                         self.deal(source, foe, amount)
         self.pending_end.clear()
+        for p in self.pending_sacrifice:
+            if self.owner(p) == 0:
+                self.remove(p, "sacrifice", "The Fire Crystal", 0)
+        self.pending_sacrifice.clear()
+        for p in self.dethrone_changes:
+            if self.owner(p) == 0:
+                p.power += 0  # +1/+1 counters remain on the permanent.
+        self.dethrone_changes.clear()
+        for p in self.pump_changes:
+            if self.owner(p) == 0:
+                p.power -= 1
+        self.pump_changes.clear()
         self.cleanup_sarkhan()
         for n, expiry in list(self.exiled_play.items()):
             if expiry <= player.turns:
@@ -723,8 +986,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 p.power -= 1
             p.traits = p.base_traits
             p.throne_attacked = False
+            p.hellkite_used = False
             if getattr(p, "ascended", False):
-                p.subtypes = frozenset({"Human", "Warrior"})
+                p.subtypes = frozenset({"Human", "Druid"})
                 p.ascended = False
         self.mana_pool.clear()
         while len(self.hand) > 7 and not self.no_max_hand:
@@ -733,3 +997,41 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             self.graveyard.append(n)
         self.phase = "end"
         self.check()
+
+
+def game(seed, seat=0):
+    """Run one game on the unchanged B3 opponents with rotated turn order."""
+    from projects.gandalf.diagnostic import b3
+    import schedule
+    names = [line.split(" ", 1)[1] for line in (HERE / "baseline.txt").read_text().splitlines()
+             if line.strip() for _ in range(int(line.split(" ", 1)[0]))]
+    profiles = schedule.pod_for_game(seed, 0, "balanced")[1:]
+    cfg = b3.calibrated()
+    table = SarkhanPilot(["pilot", *profiles], seed=seed, config=cfg)
+    table.load_deck(names[:-1])
+    for rnd in range(1, cfg.limit + 1):
+        table.round = rnd
+        for i in [(j - seat) % 4 for j in range(4)]:
+            if i not in table.live():
+                continue
+            if i == 0:
+                table.own_turn()
+            else:
+                table.phase = "main"
+                table.start(i)
+                table.develop(i)
+                table.check()
+                if table.winner is None:
+                    table.combat(i)
+                if table.postcombat and table.winner is None and i in table.live():
+                    table.phase = "post"
+                    table.develop(i)
+            table.check()
+            table.finish()
+            if table.winner is not None:
+                break
+        if table.winner is not None:
+            break
+    outcome = {None: "limit", -1: "draw", 0: "win"}.get(table.winner, "loss")
+    return dict(seed=seed, seat=seat, outcome=outcome, round=table.round,
+                winner=table.winner, reason=table.reason, events=table.log)
