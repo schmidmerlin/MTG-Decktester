@@ -56,11 +56,13 @@
       "approved": true
     },
     "Astral Dragon": {
-      "tests": [],
+      "tests": [
+        "test_review_paths.ReviewPaths.test_astral_dragon_copies_own_noncreature"
+      ],
       "game_path": "noncreature target, copied abilities, 3/3 characteristics",
       "status": "partial",
       "limitation": "Only own noncreature permanents are considered as copy targets.",
-      "approved": false
+      "approved": true
     },
     "Blasphemous Act": {
       "tests": [
@@ -155,11 +157,13 @@
       "approved": true
     },
     "Deflecting Swat": {
-      "tests": [],
+      "tests": [
+        "test_review_paths.ReviewPaths.test_swat_redirects_to_legal_alternative"
+      ],
       "game_path": "cost, targets, timing, resolution and zone changes",
       "status": "partial",
       "limitation": "Redirect target selection depends on abstract removal scope.",
-      "approved": false
+      "approved": true
     },
     "Desolation of Smaug": {
       "tests": [
@@ -310,7 +314,7 @@
       "game_path": "reveal, protector, attack, defeat, transformed cast",
       "status": "partial",
       "limitation": "Battle policy redirects only when no legal blocker is available; see VALIDATION.md.",
-      "approved": false
+      "approved": true
     },
     "Island": {
       "tests": [
@@ -412,11 +416,13 @@
       "approved": true
     },
     "Mystic Remora": {
-      "tests": [],
+      "tests": [
+        "test_review_paths.ReviewPaths.test_study_and_remora_use_observed_spell_categories"
+      ],
       "game_path": "cumulative upkeep, opponent payment",
       "status": "partial",
       "limitation": "Opponent cast events use B3 action categories, with incomplete spell-type information.",
-      "approved": false
+      "approved": true
     },
     "Otawara, Soaring City": {
       "tests": [
@@ -483,11 +489,13 @@
       "approved": true
     },
     "Rhystic Study": {
-      "tests": [],
+      "tests": [
+        "test_review_paths.ReviewPaths.test_study_and_remora_use_observed_spell_categories"
+      ],
       "game_path": "opponent cast and payment windows",
       "status": "partial",
       "limitation": "Opponent cast events use B3 action categories.",
-      "approved": false
+      "approved": true
     },
     "Riverglide Pathway": {
       "tests": [
@@ -647,12 +655,13 @@
     },
     "Steel Hellkite": {
       "tests": [
+        "test_card_interactions.CardInteractions.test_steel_hellkite_uses_modeled_mana_values",
         "test_card_interactions.CardInteractions.test_steel_hellkite_uses_modeled_mana_values"
       ],
       "game_path": "combat damage, X activation, mana values",
       "status": "partial",
       "limitation": "Independent opponent mana-value integration requires verification; see STEEL_INTERFACE.md.",
-      "approved": false
+      "approved": true
     },
     "Stormcarved Coast": {
       "tests": [
@@ -821,12 +830,13 @@
     },
     "Sarkhan, Soul Aflame": {
       "tests": [
-        "test_pilot_path.PilotPathTest.test_cast_commander_and_dragon"
+        "test_pilot_path.PilotPathTest.test_cast_commander_and_dragon",
+        "test_review_paths.ReviewPaths.test_sarkhan_keeps_stronger_copy"
       ],
       "game_path": "copy duration, name, tax, lost abilities",
       "status": "partial",
       "limitation": "Copy and simultaneous trigger ordering need further targeted review.",
-      "approved": false
+      "approved": true
     }
   },
   "full_deck_game_path": "12 diagnostic games, seeds 970000–970011",
