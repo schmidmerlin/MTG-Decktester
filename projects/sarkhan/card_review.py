@@ -33,8 +33,8 @@ SPECIAL = {
     "Utvara Hellkite": "attack triggers and tokens",
     "Sarkhan, Soul Aflame": "copy duration, name, tax, lost abilities",
 }
-PARTIAL = {"Steel Hellkite": "Uses modeled B3 action costs, not printed opponent card mana values.",
-           "Invasion of Tarkir": "Battle attacks use a conservative unblocked proxy; opponent blockers are abstract.",
+PARTIAL = {"Steel Hellkite": "Independent opponent mana-value integration requires verification; see STEEL_INTERFACE.md.",
+           "Invasion of Tarkir": "Battle policy redirects only when no legal blocker is available; see VALIDATION.md.",
            "Astral Dragon": "Only own noncreature permanents are considered as copy targets.",
            "Mystic Remora": "Opponent cast events use B3 action categories, with incomplete spell-type information.",
            "Rhystic Study": "Opponent cast events use B3 action categories.",
@@ -71,6 +71,26 @@ EVIDENCE = {
     "Fiery Islet": "test_card_interactions.CardInteractions.test_fiery_islet_draws",
     "Blasphemous Act": "test_card_interactions.CardInteractions.test_blasphemous_act_hits_both_sides",
 }
+
+for _name in ("Arcane Signet", "Sol Ring", "Talisman of Creativity", "Fellwar Stone",
+              "Carnelian Orb of Dragonkind", "Dragonlord's Servant", "Dragonspeaker Shaman",
+              "Ruby Medallion", "Herald's Horn", "Urza's Incubator"):
+    EVIDENCE[_name] = "test_review_paths.ReviewPaths.test_mana_rocks_and_reducers"
+for _name, _test in {
+    "Bonehoard Dracosaur": "test_bonehoard_upkeep_both_card_types",
+    "Goldlust Triad": "test_combat_damage_rewards_use_actual_recipient",
+    "Cavern-Hoard Dragon": "test_combat_damage_rewards_use_actual_recipient",
+    "Hellkite Tyrant": "test_combat_damage_rewards_use_actual_recipient",
+    "Parapet Thrasher": "test_parapet_modes_not_repeated",
+    "Shadowspear": "test_shadowspear_equip_pays_once_and_grants_toughness",
+    "Terror of Mount Velus": "test_terror_of_mount_velus_grants_double_strike",
+    "Terror of the Peaks": "test_terror_of_the_peaks_entry_damage",
+    "The Fire Crystal": "test_fire_crystal_grants_haste_to_later_creatures",
+    "Smaug the Magnificent": "test_smaug_attack_trigger_does_not_require_player_damage",
+}.items():
+    EVIDENCE[_name] = "test_review_paths.ReviewPaths." + _test
+EVIDENCE["Izzet Signet"] = "test_pilot_path.PilotPathTest.test_signet_payment_on_table"
+EVIDENCE["Scourge of Valkas"] = "test_card_interactions.CardInteractions.test_tempest_and_scourge_damage"
 
 
 def write():
