@@ -35,9 +35,22 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.parapet_used = set()
         self.pending_sacrifice = []
         self.pump_changes = []
+        self.enemy_cast_values = {}
         self.dethrone_changes = []
         self.draw_count = 0
         self.no_max_hand = False
+
+    def add(self, i, kind, *args, **kwargs):
+        p = super().add(i, kind, *args, **kwargs)
+        if i:
+            pending = getattr(self, "enemy_cast_values", {})
+            expected = pending.get(i)
+            if p.token:
+                p.model_mana_value = 0
+            elif expected and kind in expected[0]:
+                p.model_mana_value = expected[1]
+                del pending[i]
+        return p
 
     def note(self, event, **kw):
         if hasattr(self, "players"):
@@ -147,6 +160,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         d = self.data[n]
         return reduction(n, d["type_line"].split(" // ")[0], d.get("colors", []), self.names(),
                          creature_count=len(self.units()),
+                         opponent_artifacts=[sum("artifact" in p.card_types for p in self.pieces(i))
+                                             for i in self.live() if i],
                          chosen_types={"Herald's Horn": "Dragon", "Urza's Incubator": "Dragon"})
 
     def payment(self, n, tax=0, x=0):
@@ -298,7 +313,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         for _ in range(min(count, len(self.library))):
             n = self.library.pop()
             self.exile.append(n)
-            self.exiled_play[n] = self.players[0].turns + 1
+            self.exiled_play[n] = self.players[0].turns
             exiled.append(n)
         self.pending_end.append(("Dragonhawk", source, exiled))
 
@@ -335,11 +350,18 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     for _ in range(sum("artifact" in p.card_types for p in self.pieces(target))):
                         self.make_treasure()
             if name == "Steel Hellkite" and not getattr(source, "hellkite_used", False):
-                tokens = [p for p in self.pieces(target) if p.token and p.kind != "land"]
-                if tokens:
-                    source.hellkite_used = True
-                    for p in tokens:
-                        self.remove(p, "destroy", name, 0)
+                permanents = [p for p in self.pieces(target) if p.kind != "land"
+                              and hasattr(p, "model_mana_value")]
+                values = {p.model_mana_value for p in permanents}
+                options = [v for v in values if self.payable_generic(v)]
+                if options:
+                    value = max(options, key=lambda v: sum(self.value(p) for p in permanents
+                                                            if p.model_mana_value == v) - v)
+                    if self.pay_generic(value):
+                        source.hellkite_used = True
+                        for p in permanents:
+                            if p.model_mana_value == value:
+                                self.remove(p, "destroy", name, 0)
         for source in list(self.pieces(0)):
             if self.dragon_name(source) != "Parapet Thrasher":
                 continue
@@ -543,6 +565,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 self.exile.append(k)
                 self.exiled_play[k] = self.players[0].turns + 1
 
+    def payable_generic(self, amount):
+        return payment_plan((str(amount),) if amount else (), self.sources(), self.mana_pool) is not None
+
     def pay_generic(self, amount):
         plan = payment_plan((str(amount),) if amount else (), self.sources(), self.mana_pool)
         if plan is None:
@@ -642,9 +667,10 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         elif n in self.hand:
             self.hand.remove(n)
         else:
-            del self.exiled_play[n]
             if n in self.exile:
                 self.exile.remove(n)
+            if n not in self.exile:
+                self.exiled_play.pop(n, None)
         self.note("cast", card=n, source_kind="command" if command else "spell")
         d = self.data[n]
         self.cast_copies(n)
@@ -837,7 +863,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
     def sync_responses(self):
         counters = {"Counterspell", "Arcane Denial", "An Offer You Can't Refuse",
                     "Stubborn Denial", "Strix Serenade", "Wash Away"}
-        removal = {"Rapid Hybridization", "Reality Shift", "Resculpt", "Cyclonic Rift", "Sink into Stupor"}
+        removal = {"Rapid Hybridization", "Reality Shift", "Resculpt", "Cyclonic Rift", "Sink into Stupor", "Otawara, Soaring City"}
         a = self.players[0].answers
         a.clear()
         a["counter"] = sum(n in counters for n in self.hand)
@@ -909,6 +935,14 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
 
     def spend(self, i, cost, why):
         ok = super().spend(i, cost, why)
+        if ok and i and hasattr(self, "enemy_cast_values"):
+            kinds = {"unit": {"unit"}, "commander": {"unit", "engine", "gear"},
+                     "ramp": {"mana_rock"}, "engine": {"engine"}, "stax": {"stax"},
+                     "fort": {"fort"}, "part": {"part"}, "gear": {"gear"}}
+            if why in kinds:
+                tax = sum(p.kind == "stax" for p in self.pieces() if self.owner(p) != i) if why in {"ramp", "engine", "stax", "fort", "part"} else 0
+                commander_tax = 2 * self.players[i].cmd_casts if why == "commander" else 0
+                self.enemy_cast_values[i] = (kinds[why], max(0, cost - tax - commander_tax))
         if not ok or i == 0 or not hasattr(self, "data") or not hasattr(self, "library"):
             return ok
         cast_kinds = {"unit", "commander", "engine", "spell", "ramp", "stax", "fort",
@@ -940,6 +974,18 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         removal = {"Rapid Hybridization", "Reality Shift", "Resculpt", "Cyclonic Rift", "Sink into Stupor"}
         protection = {"Deflecting Swat"}
         pool = {"counter": counters, "remove": removal, "protect": protection}.get(kind, set())
+        target = getattr(self, "response_target", None)
+        if kind == "remove" and target is not None and "Otawara, Soaring City" in self.hand:
+            if {"artifact", "creature", "enchantment", "planeswalker"} & target.card_types:
+                legends = sum("Legendary" in self.data.get(self.labels.get(p.uid), {}).get("type_line", "").split()
+                              for p in self.units(0))
+                cost = (str(max(0, 3 - legends)), "U")
+                if self.pay_symbols(cost):
+                    self.hand.remove("Otawara, Soaring City")
+                    self.graveyard.append("Otawara, Soaring City")
+                    self.last_answer = "Otawara, Soaring City"
+                    self.note("activate", card=self.last_answer, reason="channel")
+                    return True
         options = []
         for n in self.hand:
             if n not in pool:
@@ -1106,14 +1152,17 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 if not self.pay_generic(age):
                     q = next(p for p in self.pieces(0) if self.dragon_name(p) == n)
                     self.remove(q, "sacrifice", "upkeep", 0)
-        lands = [n for n in self.hand if self.land_option(n)]
+        lands = [n for n in self.hand + list(self.exiled_play) if self.land_option(n)]
         if lands:
             n = max(lands, key=self.land_priority)
-            self.hand.remove(n)
+            zone = self.hand if n in self.hand else self.exile
+            zone.remove(n)
             if not self.play_land(n):
-                self.hand.append(n)
+                zone.append(n)
             else:
                 self.land_dropped = True
+                if zone is self.exile and n not in self.exile:
+                    self.exiled_play.pop(n, None)
         self.utility_actions()
         self.sync_responses()
         for _ in range(30):
