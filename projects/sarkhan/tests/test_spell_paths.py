@@ -61,3 +61,16 @@ class SpellPaths(unittest.TestCase):
         t.sync_responses()
         t.targeted(1, p, "exile")
         self.assertIn("Deflecting Swat", t.hand)
+
+    def test_otawara_channel_is_not_played_or_cast(self):
+        t = self.table()
+        t.hand = ["Otawara, Soaring City"]
+        for _ in range(3):
+            t.play_land("Island")
+        t.put("Sarkhan, Soul Aflame", commander=True)
+        target = t.add(1, "unit", 5, 5)
+        self.assertTrue(t.respond_remove(0, target, "test"))
+        self.assertIsNone(t.owner(target))
+        self.assertIn("Otawara, Soaring City", t.graveyard)
+        self.assertFalse(any(e["event"] in ("cast", "land") and e.get("card") == "Otawara, Soaring City"
+                             for e in t.log))
