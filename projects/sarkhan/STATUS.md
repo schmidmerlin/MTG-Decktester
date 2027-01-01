@@ -38,3 +38,7 @@ Read docs/REPORTING.md before producing a report.
 ## Cyclonic Rift pilot policy
 
 Single-target use is limited to a live combo attempt, lethal combat or a high-impact permanent. Otherwise the pilot holds Rift and reserves overload mana when the opposing board warrants a reset. It overloads before combat to prevent projected lethal or at the end of an opponent turn when the modeled board value reaches 8. Low-impact rocks alone do not trigger overload. The board score is a heuristic. Mana payment includes filtered sources such as Izzet Signet. Focused tests are in tests/test_cyclonic_rift.py. No statistical results were recalculated for this change.
+
+## Pilot decisions: resource development and combat
+
+Fiery Islet is retained during early development and cycled after combat with surplus lands. Mystic Remora upkeep weighs development and recent opposing spell activity; age counters belong to each permanent. Shadowspear is equipped after development and may move to a substantially better attacker. Frostcliff Siege chooses Temur for immediate combat development or Jeskai for likely combat-damage card draw; Jeskai triggers once per damaged player per damage step. These are heuristics. See tests/test_pilot_decisions.py. 109 deterministic tests and 12 game-path diagnostics completed. No statistical cohort was run.

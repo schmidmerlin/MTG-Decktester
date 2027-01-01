@@ -81,12 +81,32 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         p.subtypes = frozenset(line[1].split()) if len(line) > 1 else frozenset()
         if name == "Roaming Throne" and kwargs.get("chosen_type"):
             p.subtypes |= {kwargs["chosen_type"]}
+        if name == "Frostcliff Siege":
+            p.siege_mode = self.choose_frostcliff_mode()
+            self.note("siege_mode", card=name, mode=p.siege_mode)
         self.refresh_continuous()
         return p
 
+    def choose_frostcliff_mode(self):
+        """Choose between immediate combat pressure and repeatable cards."""
+        units = self.units(0)
+        ready = [p for p in units if self.ready(p) and p.power > 0]
+        new = [p for p in units if not self.ready(p) and p.power > 0
+               and p.entered == self.players[0].turns and not p.tapped]
+        def connects(p):
+            return any(not any(not b.tapped and self.can_block(p, b)
+                               for b in self.units(i)) for i in self.live() if i)
+        likely_hits = sum(connects(p) for p in ready)
+        if new or (len(ready) >= 3 and likely_hits == 0):
+            return "Temur"
+        if likely_hits and len(self.hand) <= 4:
+            return "Jeskai"
+        return "Temur"
+
     def refresh_continuous(self):
         names = self.names()
-        siege = names.count("Frostcliff Siege")
+        siege = sum(self.dragon_name(p) == "Frostcliff Siege"
+                    and getattr(p, "siege_mode", "Temur") == "Temur" for p in self.pieces(0))
         haste = bool(siege or "The Fire Crystal" in names)
         for p in self.units(0):
             previous = getattr(p, "siege_bonus", 0)
@@ -329,6 +349,14 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
     def after_damage_step(self, active, hits, step, snapshot):
         if active != 0:
             return
+        jeskai = sum(self.dragon_name(p) == "Frostcliff Siege"
+                     and getattr(p, "siege_mode", "Temur") == "Jeskai"
+                     for p in self.pieces(0))
+        if jeskai:
+            damaged_players = {target for _, target, amount in hits
+                               if amount > 0 and not self.damage_prevented(target)}
+            for _ in range(jeskai * len(damaged_players)):
+                self.draw("Frostcliff Siege")
         siege_combat.resolve_damage(self, self.siege_committed, step)
         if step == 1:
             self.siege_committed = []
@@ -529,12 +557,6 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             if self.owner(p) != 0:
                 continue
             n = self.dragon_name(p)
-            if n == "Shadowspear" and not p.attached_to and self.units(0):
-                if self.pay_generic(2):
-                    target = max(self.units(0), key=lambda q: q.power)
-                    p.attached_to = target.uid
-                    self.refresh_equipped(target)
-                    self.note("equip", player=0, gear=p.uid, target=target.uid)
             if p.tapped:
                 continue
             if n == "The Fire Crystal":
@@ -549,7 +571,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     else:
                         p.tapped = False
                 continue
-            cost = {"Fiery Islet": 1, "Haven of the Spirit Dragon": 2,
+            cost = {"Haven of the Spirit Dragon": 2,
                     "Maelstrom of the Spirit Dragon": 4}.get(n)
             if cost is None:
                 continue
@@ -559,17 +581,13 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             if n == "Maelstrom of the Spirit Dragon" and not any(
                     "Dragon" in self.data[k]["type_line"].split() for k in self.library):
                 continue
-            if n == "Fiery Islet" and len(self.library) < 2:
-                continue
             p.tapped = True
             if not self.pay_generic(cost):
                 p.tapped = False
                 continue
-            if n in ("Fiery Islet", "Haven of the Spirit Dragon", "Maelstrom of the Spirit Dragon"):
+            if n in ("Haven of the Spirit Dragon", "Maelstrom of the Spirit Dragon"):
                 self.remove(p, "sacrifice", n, 0)
-            if n == "Fiery Islet":
-                self.draw(n)
-            elif n == "Haven of the Spirit Dragon":
+            if n == "Haven of the Spirit Dragon":
                 k = max(dragons, key=lambda x: self.data[x]["cmc"])
                 self.graveyard.remove(k)
                 self.hand.append(k)
@@ -585,6 +603,89 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 k = self.library.pop()
                 self.exile.append(k)
                 self.exiled_play[k] = self.players[0].turns + 1
+
+    def equip_shadowspear(self):
+        """Equip in the main phase after development, including useful moves."""
+        if self.phase != "main":
+            return False
+        if ("Cyclonic Rift" in self.hand and self.rift_board_value() >= 8
+                and self.payment("Cyclonic Rift", alternate="{6}{U}") is not None):
+            return False
+        spear = next((p for p in self.pieces(0) if self.dragon_name(p) == "Shadowspear"), None)
+        units = self.units(0)
+        if spear is None or not units or not self.payable_generic(2):
+            return False
+        old = next((p for p in units if p.uid == spear.attached_to), None)
+        def score(p):
+            if not self.ready(p):
+                return -10
+            connects = any(not any(not b.tapped and self.can_block(p, b)
+                                   for b in self.units(i)) for i in self.live() if i)
+            evasion = "flying" in p.traits or "menace" in p.traits
+            return (p.power - int(p is old) + 4 * connects + 2 * evasion
+                    + (2 if self.players[0].life <= 15 else 0))
+        target = max(units, key=score)
+        if target is old or (old and score(target) < score(old) + 3):
+            return False
+        if not self.pay_generic(2):
+            return False
+        spear.attached_to = target.uid
+        if old:
+            self.refresh_equipped(old)
+        self.refresh_equipped(target)
+        self.note("equip", player=0, gear=spear.uid, target=target.uid)
+        return True
+
+    def use_fiery_islet_late(self):
+        """Exchange a land for a card only after development with surplus mana."""
+        lands = self.pieces(0, "land")
+        if len(lands) < 5 and not (len(lands) >= 4 and any(self.land_option(n) for n in self.hand)):
+            return False
+        if len(self.library) < 2 or ("Cyclonic Rift" in self.hand and
+                self.payment("Cyclonic Rift", alternate="{6}{U}") is not None):
+            return False
+        p = next((p for p in lands if self.dragon_name(p) == "Fiery Islet" and not p.tapped), None)
+        if p is None:
+            return False
+        p.tapped = True
+        if not self.pay_generic(1):
+            p.tapped = False
+            return False
+        self.remove(p, "sacrifice", "Fiery Islet", 0)
+        self.draw("Fiery Islet")
+        return True
+
+    def keep_remora(self, age):
+        """Evaluate cumulative upkeep before paying from untapped mana."""
+        plan = payment_plan((str(age),), self.sources(), self.mana_pool)
+        if plan is None:
+            return False
+        recent = sum(e["event"] == "opponent_spell" and e.get("kind") not in
+                     {"unit", "commander", "land"} and e.get("round", -1) >= self.round - 1
+                     for e in self.log)
+        key_cards = {"Sol Ring", "Arcane Signet", "Izzet Signet", "Talisman of Creativity",
+                     "Dragonlord's Servant", "Dragonspeaker Shaman", "Rhystic Study",
+                     "Kindred Discovery", COMMANDER}
+        candidates = [n for n in self.hand + ([COMMANDER] if self.command else [])
+                      if n in key_cards and self.payment(n, 2*self.command_casts if n == COMMANDER else 0)
+                      is not None]
+        used, remaining = plan
+        by_id = {p.uid: p for p in self.pieces(0)}
+        tapped = [by_id[s.key] for s, _ in used]
+        old_pool = self.mana_pool
+        try:
+            for p in tapped:
+                p.tapped = True
+            self.mana_pool = list(remaining)
+            blocked = any(self.payment(n, 2*self.command_casts if n == COMMANDER else 0) is None
+                          for n in candidates)
+        finally:
+            self.mana_pool = old_pool
+            for p in tapped:
+                p.tapped = False
+        if blocked and (age >= 2 or recent == 0):
+            return False
+        return age <= 2 or recent >= age - 1
 
     def activate_cori_after_main(self):
         """Use spare mana after playing available main-phase spells."""
@@ -1322,10 +1423,12 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     self.hand.append(k)
                     self.note("tutor_draw", card=k, tutor=n)
             elif n == "Mystic Remora":
-                age = getattr(self, "remora_age", 0) + 1
-                self.remora_age = age
-                if not self.pay_generic(age):
-                    q = next(p for p in self.pieces(0) if self.dragon_name(p) == n)
+                q = next(p for p in self.pieces(0) if self.dragon_name(p) == n)
+                age = getattr(q, "age_counters", 0) + 1
+                q.age_counters = age
+                keep = self.keep_remora(age)
+                self.note("remora_upkeep", age=age, paid=keep)
+                if not keep or not self.pay_generic(age):
                     self.remove(q, "sacrifice", "upkeep", 0)
         lands = [n for n in self.hand + list(self.exiled_play) if self.land_option(n)]
         if lands:
@@ -1393,11 +1496,14 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             self.sync_responses()
         self.sync_responses()
         if self.winner is None:
+            self.equip_shadowspear()
             self.phase = "combat"
             self.combat(0)
             while self.extra_combats and self.winner is None:
                 self.extra_combats -= 1
                 self.combat(0)
+        if self.winner is None:
+            self.use_fiery_islet_late()
         self.mana_pool.clear()
         self.dragon_mana.clear()
         for effect, source, exiled in self.pending_end:

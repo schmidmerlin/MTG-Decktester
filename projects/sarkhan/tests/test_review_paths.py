@@ -19,7 +19,8 @@ class ReviewPaths(unittest.TestCase):
         before = (d.power, d.tough)
         self.t.play_land("Mountain")
         self.t.play_land("Island")
-        self.t.utility_actions()
+        self.t.phase = "main"
+        self.t.equip_shadowspear()
         self.assertEqual(spear.attached_to, d.uid)
         self.assertEqual((d.power, d.tough), (before[0]+1, before[1]+1))
         self.assertEqual(sum(p.tapped for p in self.t.pieces(0) if p.kind == "land"), 2)

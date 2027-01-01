@@ -239,7 +239,9 @@
     },
     "Fiery Islet": {
       "tests": [
-        "test_card_interactions.CardInteractions.test_fiery_islet_draws"
+        "test_card_interactions.CardInteractions.test_fiery_islet_draws",
+        "test_pilot_decisions.PilotDecisionsTest.test_islet_keeps_early_mana_then_cycles_with_surplus",
+        "test_pilot_decisions.PilotDecisionsTest.test_islet_can_keep_four_with_replacement_land"
       ],
       "game_path": "land face, mana, entry and activation",
       "status": "path_tested",
@@ -248,7 +250,11 @@
     },
     "Frostcliff Siege": {
       "tests": [
-        "test_card_interactions.CardInteractions.test_siege_continuous_bonus_on_later_creature"
+        "test_card_interactions.CardInteractions.test_siege_continuous_bonus_on_later_creature",
+        "test_pilot_decisions.PilotDecisionsTest.test_siege_chooses_temur_for_new_creatures",
+        "test_pilot_decisions.PilotDecisionsTest.test_siege_jeskai_draws_per_damaged_player_per_step",
+        "test_pilot_decisions.PilotDecisionsTest.test_siege_does_not_draw_from_prevented_damage",
+        "test_pilot_decisions.PilotDecisionsTest.test_jeskai_trigger_runs_on_real_combat_path"
       ],
       "game_path": "cost, targets, timing, resolution and zone changes",
       "status": "path_tested",
@@ -423,7 +429,10 @@
     },
     "Mystic Remora": {
       "tests": [
-        "test_review_paths.ReviewPaths.test_study_and_remora_use_observed_spell_categories"
+        "test_review_paths.ReviewPaths.test_study_and_remora_use_observed_spell_categories",
+        "test_pilot_decisions.PilotDecisionsTest.test_remora_preserves_development_and_rejects_expensive_upkeep",
+        "test_pilot_decisions.PilotDecisionsTest.test_remora_age_belongs_to_permanent",
+        "test_pilot_decisions.PilotDecisionsTest.test_upkeep_sacrifices_remora_when_development_is_blocked"
       ],
       "game_path": "cumulative upkeep, opponent payment",
       "status": "partial",
@@ -597,7 +606,9 @@
     "Shadowspear": {
       "tests": [
         "test_review_paths.ReviewPaths.test_shadowspear_equip_pays_once_and_grants_toughness",
-        "test_review_paths.ReviewPaths"
+        "test_review_paths.ReviewPaths",
+        "test_pilot_decisions.PilotDecisionsTest.test_spear_moves_to_better_ready_attacker",
+        "test_pilot_decisions.PilotDecisionsTest.test_spear_cannot_equip_in_combat"
       ],
       "game_path": "cost, targets, timing, resolution and zone changes",
       "status": "path_tested",
