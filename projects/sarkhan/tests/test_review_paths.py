@@ -149,3 +149,56 @@ class ReviewPaths(unittest.TestCase):
         self.assertIsNone(self.t.owner(first))
         self.assertIsNone(self.t.owner(second))
         self.assertTrue(steel.hellkite_used)
+
+    def test_strix_only_counters_legal_spell_categories(self):
+        for kind in ("removal", "stax", "engine", "spell", "wipe", "fort"):
+            with self.subTest(kind=kind):
+                t = SarkhanPilot(seed=3)
+                t.hand = ["Strix Serenade"]
+                t.play_land("Island")
+                self.assertFalse(t.answer(0, "counter", kind))
+                self.assertIn("Strix Serenade", t.hand)
+        t = SarkhanPilot(seed=3)
+        t.hand = ["Strix Serenade"]
+        t.play_land("Island")
+        self.assertTrue(t.answer(0, "counter", "unit"))
+
+    def test_rift_can_target_noncreature_permanents(self):
+        t = self.t
+        engine = t.add(1, "engine")
+        self.assertFalse(t.rift_main_worthy())
+        engine.priority = 6
+        self.assertTrue(t.rift_main_worthy())
+        self.assertTrue(t.resolve_target_spell("Cyclonic Rift"))
+        self.assertIsNone(t.owner(engine))
+
+    def test_cori_does_not_spend_before_main_spells(self):
+        t = self.t
+        t.play_land("Island")
+        t.play_land("Cori Mountain Monastery")
+        for _ in range(3):
+            t.play_land("Mountain")
+        cori = next(p for p in t.pieces(0) if t.labels.get(p.uid) == "Cori Mountain Monastery")
+        t.library = ["Goldspan Dragon"]
+        t.utility_actions()
+        self.assertFalse(cori.tapped)
+        self.assertTrue(t.activate_cori_after_main())
+        self.assertTrue(cori.tapped)
+        self.assertIn("Goldspan Dragon", t.exiled_play)
+
+    def test_any_target_damage_can_remove_a_threat(self):
+        enemy = self.t.add(1, "unit", 4, 3, commander=True)
+        enemy.priority = 5
+        before = self.t.players[1].life
+        self.t.hand = ["Goldspan Dragon"]
+        self.enter("Invasion of Tarkir")
+        self.assertIsNone(self.t.owner(enemy))
+        self.assertEqual(self.t.players[1].life, before)
+
+    def test_any_target_damage_prefers_lethal_player(self):
+        enemy = self.t.add(1, "unit", 4, 2, commander=True)
+        enemy.priority = 5
+        self.t.players[1].life = 2
+        self.enter("Invasion of Tarkir")
+        self.assertFalse(self.t.players[1].alive)
+        self.assertEqual(self.t.owner(enemy), 1)
