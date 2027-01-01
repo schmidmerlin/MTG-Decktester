@@ -841,8 +841,9 @@
   },
   "full_deck_game_path": "12 diagnostic games, seeds 970000–970011",
   "steel_model": {
-    "verified": false,
+    "verified": true,
     "interface": "STEEL_INTERFACE.md",
-    "reason": "Independent opponent model integration not yet verified"
+    "integration_test": "test_review_paths.ReviewPaths.test_steel_uses_shared_values_for_all_damaged_players",
+    "shared_tests": "baseline_v06/Lab/test_mana_values.py"
   }
 }
