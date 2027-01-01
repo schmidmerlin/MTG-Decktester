@@ -105,23 +105,51 @@ def write(path, dest):
         writer.writeheader()
         writer.writerows(rows)
     (dest/"summary.json").write_text(json.dumps(dict(outcomes), indent=2))
-    def cell(row, metric):
-        wr, n = row[metric+"_wr"], row[metric+"_n"]
-        return "–" if wr is None else f"{wr:.1f}% ({n})"
     colors = {"Land": "#E5E7EB", "Mana/Ramp": "#D5EAD6", "Interaktion/Schutz": "#E7DDF3",
               "Kreaturen": "#FFF1D6", "Utility": "#DCE9F4", "Commander": "#FFE3AC"}
-    body = "".join('<tr style="background:' + colors[r["category"]] + '"><td>' + escape(r["card"]) + "</td><td>" +
-                   "</td><td>".join(cell(r, m) for m in ("drawn", "played", "t4", "tutored")) +
-                   "</td><td>" + str(r["rank_sum"] or "–") + "</td></tr>" for r in rows)
-    (dest/"report.html").write_text("""<!doctype html><meta charset="utf-8"><title>Sarkhan B3</title>
-<style>body{font:15px system-ui;margin:2rem}table{border-collapse:collapse}th,td{padding:.5rem;border-bottom:1px solid #ccc;text-align:left}th{cursor:pointer}</style>
+    metrics = ("drawn", "played", "t4", "tutored", "overall")
+    def cell(row, metric):
+        wr, n = row[metric+"_wr"], row[metric+"_n"]
+        if wr is None:
+            return '<td data-sort="">–</td>'
+        lo, hi = row[metric+"_lo"], row[metric+"_hi"]
+        return (f'<td data-sort="{wr}">{wr:.1f}% ({n})'
+                f'<small>{row[metric+"_wins"]} Siege · 95% {lo:.1f}–{hi:.1f}%</small></td>')
+    body = "".join(
+        f'<tr style="background:{colors[r["category"]]}"><td>{escape(r["card"])}</td>'
+        f'<td>{escape(r["zone"])}</td>' + "".join(cell(r, m) for m in metrics) +
+        f'<td data-sort="{r["tutor_draw_events"]}">{r["tutor_draw_events"]}</td>'
+        f'<td data-sort="{r["rank_sum"] or ""}">{r["rank_sum"] or "–"}</td></tr>'
+        for r in rows)
+    headers = "".join("<th>" + h + "</th>" for h in
+                      ("Karte", "Zone", "Drawn", "Played", "T4", "Tutor Draw", "Overall",
+                       "Tutor-Zugriffe", "Rangsumme"))
+    (dest/"report.html").write_text("""<!doctype html><html lang="de"><meta charset="utf-8">
+<title>Sarkhan B3</title>
+<style>html{-webkit-text-size-adjust:none;text-size-adjust:none}body{font:15px system-ui;margin:2rem}
+table{border-collapse:collapse}th,td{padding:.5rem;border-bottom:1px solid #ccc;text-align:left;white-space:nowrap}
+th{cursor:pointer}small{display:block;font-size:11px;color:#444}input{padding:.5rem}</style>
 <h1>Sarkhan B3</h1><p>""" + escape(str(dict(outcomes))) + """</p>
-<table><thead><tr><th>Karte</th><th>Drawn</th><th>Played</th><th>T4</th><th>Tutor Draw</th><th>Rangsumme</th></tr></thead><tbody>""" +
-        body + """</tbody></table><script>document.querySelectorAll('th').forEach((h,i)=>h.onclick=()=>{
-let b=document.querySelector('tbody'),d=h.dataset.d==='1'?-1:1;h.dataset.d=d;
-[...b.rows].sort((a,c)=>d*(i===0?a.cells[i].textContent.localeCompare(c.cells[i].textContent):
-(parseFloat(a.cells[i].textContent)||0)-(parseFloat(c.cells[i].textContent)||0))).forEach(r=>b.appendChild(r))
-})</script>""")
+<p>Limits und technische Abbrüche sind von den Winrates ausgeschlossen. Jede Karte zählt je Partie höchstens einmal pro Index. Die Details zeigen Wilson-Intervalle. Rangsumme nur bei mindestens 20 Beobachtungen je Hauptindex.</p>
+<label>Suche <input id="search"></label>
+<table><thead><tr>""" + headers + """</tr></thead><tbody>""" + body + """</tbody></table>
+<script>
+const body=document.querySelector('tbody');
+document.querySelectorAll('th').forEach((h,i)=>h.onclick=()=>{
+ let d=h.dataset.d==='1'?-1:1;h.dataset.d=d;
+ [...body.rows].sort((a,b)=>{
+  let x=a.cells[i],y=b.cells[i],u=x.dataset.sort,v=y.dataset.sort;
+  if(u!==undefined && v!==undefined){
+   if(u==='')return v===''?0:1;if(v==='')return -1;
+   return d*(Number(u)-Number(v));
+  }
+  return d*x.textContent.localeCompare(y.textContent);
+ }).forEach(r=>body.appendChild(r));
+});
+document.querySelector('#search').oninput=e=>[...body.rows].forEach(r=>{
+ r.hidden=!r.cells[0].textContent.toLowerCase().includes(e.target.value.toLowerCase());
+});
+</script></html>""")
 
 
 if __name__ == "__main__":
