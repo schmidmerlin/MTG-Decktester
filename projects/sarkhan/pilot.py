@@ -156,9 +156,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                                              for i in self.live() if i],
                          chosen_types={"Herald's Horn": "Dragon", "Urza's Incubator": "Dragon"})
 
-    def payment(self, n, tax=0, x=0):
+    def payment(self, n, tax=0, x=0, alternate=None):
         d = self.data[n]
-        symbols, _ = casting_cost(d.get("mana_cost", d.get("card_faces", [{}])[0].get("mana_cost", "")), tax=tax, x=x,
+        symbols, _ = casting_cost(alternate or d.get("mana_cost", d.get("card_faces", [{}])[0].get("mana_cost", "")), tax=tax, x=x,
                                   reduction=self.cost_reduction(n))
         typ = d["type_line"].split(" — ")[0].split()
         filters = []
@@ -185,8 +185,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                                      subtype="Dragon" if "Dragon" in d["type_line"].split() else "")
 
 
-    def pay_card(self, n, tax=0, x=0):
-        plan = self.payment(n, tax, x)
+    def pay_card(self, n, tax=0, x=0, alternate=None):
+        plan = self.payment(n, tax, x, alternate=alternate)
         if plan is None:
             return False
         used, remaining = plan
@@ -522,6 +522,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
 
     def utility_actions(self):
         """Use activated abilities after land plays and between main-phase spells."""
+        if ("Cyclonic Rift" in self.hand and self.rift_board_value() >= 8
+                and self.payment("Cyclonic Rift", alternate="{6}{U}") is not None):
+            return
         for p in list(self.pieces(0)):
             if self.owner(p) != 0:
                 continue
@@ -601,11 +604,92 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             return True
         return False
 
+    def rift_targets(self, targeted=False):
+        return [p for p in self.pieces() if self.owner(p) != 0 and p.kind != "land"
+                and (not targeted or self.legal(p, "bounce", 0))]
+
+    def rift_single_worthy(self, target, reason="main"):
+        if target not in self.rift_targets(targeted=True):
+            return False
+        owner = self.owner(target)
+        # A live combo payoff/attempt or a lethal attacker warrants immediate interaction.
+        if reason == "combo":
+            return target.kind == "part" and self.combo_ready(owner)
+        if reason == "combat" and target.kind == "unit":
+            lethal_damage = target.power >= self.players[0].life
+            lethal_command = target.commander and (
+                self.players[0].cmd_damage[target.uid] + target.power >= 21)
+            if lethal_damage or lethal_command:
+                return True
+        value = self.value(target) + getattr(target, "priority", 0)
+        return (target.kind == "stax" or value >= 9 or
+                (target.kind == "unit" and target.power >= 7))
+
+    def rift_board_value(self):
+        # Mana rocks and low-impact permanents contribute little to a temporary reset.
+        def impact(p):
+            if p.kind == "mana_rock":
+                return 1
+            if p.kind == "gear":
+                return 2 + max(0, p.power) * .5
+            return max(1, self.value(p) + getattr(p, "priority", 0)
+                       + (.35 * max(0, p.power) if p.kind == "unit" else 0))
+        return sum(impact(p) for p in self.rift_targets())
+
     def rift_main_worthy(self):
-        targets = [p for p in self.pieces() if self.owner(p) != 0 and p.kind != "land"]
-        if len(targets) >= 2 and payment_plan(("6", "U"), self.sources(), self.mana_pool) is not None:
-            return True
-        return any(self.value(p) + getattr(p, "priority", 0) >= 6 for p in targets)
+        return any(self.rift_single_worthy(p) for p in self.rift_targets(targeted=True))
+
+    def rift_reserve_blocks(self, card, tax=0):
+        """Keep overload mana when a worthwhile reset is already available."""
+        if ("Cyclonic Rift" not in self.hand or card == "Cyclonic Rift"
+                or self.rift_board_value() < 8):
+            return False
+        sources = self.sources()
+        if self.payment("Cyclonic Rift", alternate="{6}{U}") is None:
+            return False
+        payment = self.payment(card, tax)
+        if payment is None:
+            return False
+        used, remaining = payment
+        spent = {source.key for source, _ in used}
+        return payment_plan(("6", "U"), [s for s in sources if s.key not in spent],
+                            remaining) is None
+
+    def rift_overload_window(self, active, window):
+        if active == 0 or active not in self.live() or "Cyclonic Rift" not in self.hand:
+            return False
+        if self.payment("Cyclonic Rift", alternate="{6}{U}") is None:
+            return False
+        targets = self.rift_targets()
+        if not targets:
+            return False
+        if window == "before_combat":
+            # Spend the reset early only to prevent an imminent combat loss.
+            attackers = [p for p in self.units(active) if not p.tapped and p.power > 0
+                         and (p.entered < self.players[active].turns or "haste" in p.traits)]
+            blockers = [p for p in self.units(0) if not p.tapped]
+            blocks = {}
+            for a in sorted(attackers, key=lambda p: -p.power):
+                legal = [b for b in blockers if self.can_block(a, b)]
+                if legal:
+                    b = max(legal, key=lambda p: p.tough)
+                    blockers.remove(b)
+                    blocks[a.uid] = [b]
+            worthy = self.projected_kill(0, attackers, blocks)
+        elif window == "end_step":
+            worthy = self.rift_board_value() >= 8
+        else:
+            return False
+        if not worthy:
+            return False
+        self.note("rift_decision", mode="overload", window=window,
+                  board_value=round(self.rift_board_value(), 2))
+        return self.cast_card("Cyclonic Rift", overload=True)
+
+    def combat(self, i):
+        if i:
+            self.rift_overload_window(i, "before_combat")
+        return super().combat(i)
 
     def payable_generic(self, amount):
         return payment_plan((str(amount),) if amount else (), self.sources(), self.mana_pool) is not None
@@ -697,8 +781,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.uncounterable_cast = False
         self.haste_cast = False
         if overload:
-            costs = {"Cyclonic Rift": ("6", "U"), "Vandalblast": ("4", "R")}
-            if n not in costs or not self.pay_symbols(costs[n]):
+            costs = {"Cyclonic Rift": "{6}{U}", "Vandalblast": "{4}{R}"}
+            if n not in costs or not self.pay_card(n, alternate=costs[n]):
                 return False
         elif not self.pay_card(n, 2*self.command_casts if command else 0, x):
             return False
@@ -815,6 +899,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
     def before_combat(self, active):
         if active:
             return
+        if ("Cyclonic Rift" in self.hand and self.rift_board_value() >= 8
+                and self.payment("Cyclonic Rift", alternate="{6}{U}") is not None):
+            return
         for p in list(self.units(0)):
             n = self.dragon_name(p)
             if n not in ("Steel Hellkite", "Scourge of Valkas"):
@@ -836,6 +923,19 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
 
     def after_attackers(self, active, attacks):
         if active:
+            # The abstract combat response has no target context.
+            threats = [p for p, defender in attacks if defender == 0
+                       and self.rift_single_worthy(p, "combat")]
+            if threats and "Cyclonic Rift" in self.hand and self.payment("Cyclonic Rift") is not None:
+                target = max(threats, key=self.value)
+                self.response_target = target
+                try:
+                    if self.answer(0, "remove", "combat"):
+                        card = self.last_answer
+                        self.targeted(0, target, "bounce" if card in ("Cyclonic Rift", "Sink into Stupor") else
+                                      "destroy" if card == "Rapid Hybridization" else "exile")
+                finally:
+                    self.response_target = None
             return
         declared = list(attacks)
         self.siege_attacks(attacks)
@@ -934,12 +1034,18 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         else:
             return False
         if not foes:
-            return False
+            return n == "Cyclonic Rift"
         if n != "Shatterskull Smashing":
             self.activate_shadowspear(foes)
-            foes = [p for p in foes if self.legal(p, "destroy" if n == "Rapid Hybridization" else "exile", 0)]
+            mode = ("destroy" if n == "Rapid Hybridization" else
+                    "bounce" if n in ("Cyclonic Rift", "Sink into Stupor") else "exile")
+            foes = [p for p in foes if self.legal(p, mode, 0)]
             if not foes:
-                return False
+                return n == "Cyclonic Rift"
+            if n == "Cyclonic Rift":
+                worthy = [p for p in foes if self.rift_single_worthy(p)]
+                if worthy:
+                    foes = worthy
         p = max(foes, key=self.value)
         if n == "Shatterskull Smashing":
             p.damage += x * (2 if x >= 6 else 1)
@@ -1049,6 +1155,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         for n in self.hand:
             if n not in pool:
                 continue
+            if n == "Cyclonic Rift" and target is None:
+                continue
             target = getattr(self, "response_target", None)
             if kind == "remove" and target is not None:
                 if n in ("Rapid Hybridization", "Reality Shift") and target.kind != "unit":
@@ -1056,6 +1164,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 if n == "Resculpt" and not ({"artifact", "creature"} & target.card_types):
                     continue
                 if n in ("Cyclonic Rift", "Sink into Stupor") and target.kind == "land":
+                    continue
+                if n == "Cyclonic Rift" and not self.rift_single_worthy(target, why):
                     continue
             if n == "An Offer You Can't Refuse" and why in ("unit", "commander"):
                 continue
@@ -1258,6 +1368,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 tax = 2*self.command_casts if n == COMMANDER else 0
                 if self.payment(n, tax) is None:
                     continue
+                if self.rift_reserve_blocks(n, tax):
+                    continue
                 score = self.card_priority(n)
                 options.append((score, n))
             if not options:
@@ -1271,11 +1383,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 if not x:
                     break
             overload = False
-            if n in ("Cyclonic Rift", "Vandalblast"):
-                targets = [p for p in self.pieces() if self.owner(p) != 0 and
-                           (p.kind != "land" if n == "Cyclonic Rift" else "artifact" in p.card_types)]
-                cost = ("6", "U") if n == "Cyclonic Rift" else ("4", "R")
-                if len(targets) >= 2 and payment_plan(cost, self.sources(), self.mana_pool) is not None:
+            if n == "Vandalblast":
+                targets = [p for p in self.pieces() if self.owner(p) != 0 and "artifact" in p.card_types]
+                if len(targets) >= 2 and self.payment(n, alternate="{4}{R}") is not None:
                     overload = True
             if not self.cast_card(n, command=n == COMMANDER, x=x, overload=overload):
                 break
@@ -1365,6 +1475,10 @@ def game(seed, seat=0):
                 if table.postcombat and table.winner is None and i in table.live():
                     table.phase = "post"
                     table.develop(i)
+                if table.winner is None and i in table.live():
+                    table.phase = "end"
+                    table.rift_overload_window(i, "end_step")
+                    table.mana_pool.clear()
             table.check()
             table.finish()
             if table.winner is not None:

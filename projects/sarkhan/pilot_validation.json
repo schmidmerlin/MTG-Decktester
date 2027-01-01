@@ -149,11 +149,17 @@
     },
     "Cyclonic Rift": {
       "tests": [
-        "test_spell_paths.SpellPaths.test_main_spells_resolve"
+        "test_cyclonic_rift.CyclonicRiftTest.test_small_targets_held_on_own_turn_and_end_step",
+        "test_cyclonic_rift.CyclonicRiftTest.test_end_step_overload_bounces_all_opposing_nonlands",
+        "test_cyclonic_rift.CyclonicRiftTest.test_no_overload_without_mana_or_blue",
+        "test_cyclonic_rift.CyclonicRiftTest.test_normal_response_requires_important_legal_target",
+        "test_cyclonic_rift.CyclonicRiftTest.test_combo_attempt_and_lethal_attacker_allow_single",
+        "test_cyclonic_rift.CyclonicRiftTest.test_reserve_mana_and_early_combat_window",
+        "test_cyclonic_rift.CyclonicRiftTest.test_signet_can_help_pay_overload"
       ],
-      "game_path": "cost, targets, timing, resolution and zone changes",
+      "game_path": "Normal target, combo and lethal responses; opponent-turn overload, board value, mana reservation and payment",
       "status": "path_tested",
-      "limitation": "",
+      "limitation": "Board value and imminent lethal use the abstract B3 battlefield.",
       "approved": true
     },
     "Deflecting Swat": {

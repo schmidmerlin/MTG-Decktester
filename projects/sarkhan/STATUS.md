@@ -34,3 +34,7 @@ the model assumptions before deciding whether the pilot is valid for N300.
 
 The statistical runner remains blocked by preflight. No N300 games were run.
 Read docs/REPORTING.md before producing a report.
+
+## Cyclonic Rift pilot policy
+
+Single-target use is limited to a live combo attempt, lethal combat or a high-impact permanent. Otherwise the pilot holds Rift and reserves overload mana when the opposing board warrants a reset. It overloads before combat to prevent projected lethal or at the end of an opponent turn when the modeled board value reaches 8. Low-impact rocks alone do not trigger overload. The board score is a heuristic. Mana payment includes filtered sources such as Izzet Signet. Focused tests are in tests/test_cyclonic_rift.py. No statistical results were recalculated for this change.
