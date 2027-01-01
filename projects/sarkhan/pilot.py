@@ -32,29 +32,17 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.exiled_play = {}
         self.chosen = {}
         self.combat_hits = {}
+        self.steel_damaged = {}
         self.myriad_tokens = []
         self.parapet_used = set()
         self.pending_sacrifice = []
         self.pump_changes = []
-        self.enemy_cast_values = {}
         self.dethrone_changes = []
         self.draw_count = 0
         self.no_max_hand = False
         self.siege_selected = []
         self.siege_committed = []
         self.spear_suppressed = []
-
-    def add(self, i, kind, *args, **kwargs):
-        p = super().add(i, kind, *args, **kwargs)
-        if i:
-            pending = getattr(self, "enemy_cast_values", {})
-            expected = pending.get(i)
-            if p.token:
-                p.model_mana_value = 0
-            elif expected and kind in expected[0]:
-                p.model_mana_value = expected[1]
-                del pending[i]
-        return p
 
     def note(self, event, **kw):
         if hasattr(self, "players"):
@@ -328,6 +316,10 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         if step == 1:
             self.siege_committed = []
         dragon_hits = {}
+        # Collect all recipients in this damage step before choosing X.
+        for source, target, amount in hits:
+            if amount > 0 and self.dragon_name(source) == "Steel Hellkite":
+                self.steel_damaged.setdefault(source.uid, set()).add(target)
         for source, target, amount in hits:
             if amount <= 0:
                 continue
@@ -357,17 +349,18 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     for _ in range(sum("artifact" in p.card_types for p in self.pieces(target))):
                         self.make_treasure()
             if name == "Steel Hellkite" and not getattr(source, "hellkite_used", False):
-                permanents = [p for p in self.pieces(target) if p.kind != "land"
-                              and hasattr(p, "model_mana_value")]
-                values = {p.model_mana_value for p in permanents}
+                recipients = self.steel_damaged.get(source.uid, set())
+                permanents = [p for j in recipients for p in self.pieces(j)
+                              if p.kind != "land" and hasattr(p, "mana_value")]
+                values = {p.mana_value for p in permanents}
                 options = [v for v in values if self.payable_generic(v)]
                 if options:
                     value = max(options, key=lambda v: sum(self.value(p) for p in permanents
-                                                            if p.model_mana_value == v) - v)
+                                                            if p.mana_value == v) - v)
                     if self.pay_generic(value):
                         source.hellkite_used = True
                         for p in permanents:
-                            if p.model_mana_value == value:
+                            if p.mana_value == value:
                                 self.remove(p, "destroy", name, 0)
         for source in list(self.pieces(0)):
             if self.dragon_name(source) != "Parapet Thrasher":
@@ -970,14 +963,6 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
 
     def spend(self, i, cost, why):
         ok = super().spend(i, cost, why)
-        if ok and i and hasattr(self, "enemy_cast_values"):
-            kinds = {"unit": {"unit"}, "commander": {"unit", "engine", "gear"},
-                     "ramp": {"mana_rock"}, "engine": {"engine"}, "stax": {"stax"},
-                     "fort": {"fort"}, "part": {"part"}, "gear": {"gear"}}
-            if why in kinds:
-                tax = sum(p.kind == "stax" for p in self.pieces() if self.owner(p) != i) if why in {"ramp", "engine", "stax", "fort", "part"} else 0
-                commander_tax = 2 * self.players[i].cmd_casts if why == "commander" else 0
-                self.enemy_cast_values[i] = (kinds[why], max(0, cost - tax - commander_tax))
         if not ok or i == 0 or not hasattr(self, "data") or not hasattr(self, "library"):
             return ok
         cast_kinds = {"unit", "commander", "engine", "spell", "ramp", "stax", "fort",
@@ -1164,6 +1149,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.mana_pool.clear()
         self.sync_responses()
         self.parapet_used = set()
+        self.steel_damaged.clear()
         self.refresh_continuous()
         self.land_dropped = False
         for _ in range(getattr(self, "delayed_draws", 0)):
@@ -1275,6 +1261,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 p.power -= 1
         self.pump_changes.clear()
         self.cleanup_sarkhan()
+        self.steel_damaged.clear()
         for p, removed, shield in self.spear_suppressed:
             if self.owner(p) is not None:
                 p.traits = tuple(set(p.traits) | removed)
