@@ -1,0 +1,59 @@
+{
+  "bracket": "B4",
+  "n": 300,
+  "total_games": 1200,
+  "cuts": [
+    "Gogo, Master of Mimicry",
+    "Flame of Anor",
+    "Hermes, Overseer of Elpis"
+  ],
+  "outcomes": {
+    "baseline": {
+      "loss": 251,
+      "win": 45,
+      "limit": 4
+    },
+    "swap-1": {
+      "loss": 250,
+      "win": 46,
+      "limit": 4
+    },
+    "swap-2": {
+      "loss": 249,
+      "win": 48,
+      "limit": 3
+    },
+    "swap-3": {
+      "loss": 257,
+      "win": 40,
+      "limit": 3
+    }
+  },
+  "paired": {
+    "swap-1": {
+      "n": 295,
+      "delta_pp": 0.6779661016949152,
+      "lo_pp": -1.2028573583532283,
+      "hi_pp": 2.5587895617430587,
+      "gained": 5,
+      "lost": 3
+    },
+    "swap-2": {
+      "n": 296,
+      "delta_pp": 0.6756756756756757,
+      "lo_pp": -1.4203932866083204,
+      "hi_pp": 2.7717446379596717,
+      "gained": 6,
+      "lost": 4
+    },
+    "swap-3": {
+      "n": 296,
+      "delta_pp": -2.027027027027027,
+      "lo_pp": -4.111719682986104,
+      "hi_pp": 0.05766562893204964,
+      "gained": 2,
+      "lost": 8
+    }
+  },
+  "status": "Exploratory; locked V4 unchanged"
+}
