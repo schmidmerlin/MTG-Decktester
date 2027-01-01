@@ -19,6 +19,12 @@ class SarkhanEvents:
     def is_dragon(self, piece):
         return DRAGON in getattr(piece, "subtypes", ())
 
+    def queue_dragon_trigger(self, source, callback):
+        extra = sum(self.dragon_name(p) == "Roaming Throne" and p is not source
+                    and getattr(p, "chosen_type", None) in getattr(source, "subtypes", ())
+                    and source.kind == "unit" for p in self.pieces(0))
+        self.dragon_pending.extend([callback] * (1 + extra))
+
     def dragon_entered(self, entering):
         if self.owner(entering) != 0 or not self.is_dragon(entering):
             return
@@ -36,22 +42,31 @@ class SarkhanEvents:
                     apply_sarkhan_copy(source, target)
                     source.subtypes = getattr(target, "subtypes", frozenset({DRAGON}))
                     self.note("sarkhan_copy", source=source.uid, copied=target.name)
-                self.dragon_pending.append(copy)
+                self.queue_dragon_trigger(source, copy)
             if source_name == "Ganax, Astral Hunter":
-                self.dragon_pending.append(lambda: self.make_treasure())
+                self.queue_dragon_trigger(source, lambda: self.make_treasure())
+            if source_name == "Sarkhan, Dragon Ascendant":
+                def ascend(source=source):
+                    if self.owner(source) == 0:
+                        source.power += 1
+                        source.tough += 1
+                        source.subtypes = frozenset(set(source.subtypes) | {"Dragon"})
+                        source.traits = tuple(set(source.traits) | {"flying"})
+                        source.ascended = True
+                self.queue_dragon_trigger(source, ascend)
             if source_name == "Scourge of Valkas":
                 def scourge(source=source):
                     count = sum(self.is_dragon(p) for p in self.pieces(0))
                     self.dragon_damage(source, count)
-                self.dragon_pending.append(scourge)
+                self.queue_dragon_trigger(source, scourge)
             if source_name == "Dragon Tempest":
                 def tempest(entering=entering):
                     count = sum(self.is_dragon(p) for p in self.pieces(0))
                     self.dragon_damage(entering, count)
-                self.dragon_pending.append(tempest)
+                self.queue_dragon_trigger(source, tempest)
         for source in list(self.pieces(0)):
             if self.dragon_name(source) == "Terror of the Peaks" and source.uid != entering.uid:
-                self.dragon_pending.append(
+                self.queue_dragon_trigger(source,
                     lambda source=source, entering=entering:
                     self.dragon_damage(source, entering.power))
 
