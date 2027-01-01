@@ -251,11 +251,28 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         return super().combat_damage_amount(source, target, amount)
 
     def dragon_damage(self, source, amount):
+        """Choose an opponent or a legal opposing permanent for any-target damage."""
         foes = [i for i in self.live() if i]
         if not foes or amount <= 0:
             return
-        target = max(foes, key=lambda i: (self.players[i].life <= amount, self.danger(i)))
-        self.deal(source, target, amount)
+        damage = amount * 2 ** self.names().count("Twinflame Tyrant")
+        lethal_players = [i for i in foes if self.players[i].life <= damage]
+        if lethal_players:
+            self.deal(source, max(lethal_players, key=self.danger), amount)
+            return
+        targets = [p for p in self.pieces() if self.owner(p) != 0 and p.kind == "unit"
+                   and self.legal(p, "damage", 0) and not self.protection_from(p, source)
+                   and "indestructible" not in p.traits and p.shield != "indestructible"
+                   and p.tough - p.damage <= damage
+                   and self.value(p) + getattr(p, "priority", 0) >= 5]
+        if targets:
+            target = max(targets, key=lambda p: self.value(p) + getattr(p, "priority", 0))
+            target.damage += damage
+            self.note("ability_damage", source=source.uid, target=target.uid, amount=damage)
+            if target.damage >= target.tough:
+                self.remove(target, "destroy", "ability_damage", 0)
+            return
+        self.deal(source, max(foes, key=self.danger), amount)
 
     def deal(self, source, target, amount):
         if "Twinflame Tyrant" in self.names():
@@ -529,8 +546,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     else:
                         p.tapped = False
                 continue
-            cost = {"Fiery Islet": 1, "Cori Mountain Monastery": 4,
-                    "Haven of the Spirit Dragon": 2, "Maelstrom of the Spirit Dragon": 4}.get(n)
+            cost = {"Fiery Islet": 1, "Haven of the Spirit Dragon": 2,
+                    "Maelstrom of the Spirit Dragon": 4}.get(n)
             if cost is None:
                 continue
             dragons = [k for k in self.graveyard if k in self.data and "Dragon" in self.data[k]["type_line"].split()]
@@ -540,8 +557,6 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     "Dragon" in self.data[k]["type_line"].split() for k in self.library):
                 continue
             if n == "Fiery Islet" and len(self.library) < 2:
-                continue
-            if n == "Cori Mountain Monastery" and not self.library:
                 continue
             p.tapped = True
             if not self.pay_generic(cost):
@@ -567,6 +582,30 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 k = self.library.pop()
                 self.exile.append(k)
                 self.exiled_play[k] = self.players[0].turns + 1
+
+    def activate_cori_after_main(self):
+        """Use spare mana after playing available main-phase spells."""
+        if not self.library:
+            return False
+        for p in self.pieces(0):
+            if self.labels.get(p.uid) != "Cori Mountain Monastery" or p.tapped:
+                continue
+            p.tapped = True
+            if not self.pay_symbols(("3", "R")):
+                p.tapped = False
+                continue
+            card = self.library.pop()
+            self.exile.append(card)
+            self.exiled_play[card] = self.players[0].turns + 1
+            self.note("activate", card="Cori Mountain Monastery", ability="exile_top")
+            return True
+        return False
+
+    def rift_main_worthy(self):
+        targets = [p for p in self.pieces() if self.owner(p) != 0 and p.kind != "land"]
+        if len(targets) >= 2 and payment_plan(("6", "U"), self.sources(), self.mana_pool) is not None:
+            return True
+        return any(self.value(p) + getattr(p, "priority", 0) >= 6 for p in targets)
 
     def payable_generic(self, amount):
         return payment_plan((str(amount),) if amount else (), self.sources(), self.mana_pool) is not None
@@ -1020,7 +1059,10 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     continue
             if n == "An Offer You Can't Refuse" and why in ("unit", "commander"):
                 continue
-            if n == "Strix Serenade" and why in ("engine", "spell", "wipe"):
+            # The Lab represents ramp rocks, gear and combo parts as
+            # artifacts, and units/commanders as creatures. Other action
+            # categories do not establish a legal Strix target.
+            if n == "Strix Serenade" and why not in ("unit", "commander", "ramp", "gear", "part"):
                 continue
             if n == "Stubborn Denial" and (why in ("unit", "commander") or not any(p.power >= 4 for p in self.units(0))):
                 continue
@@ -1125,7 +1167,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             return 10 if turn <= 5 else 8
         if n == COMMANDER:
             return 11 if any("Dragon" in self.data[k]["type_line"].split() for k in self.hand) else 6
-        if n in {"Blasphemous Act", "Desolation of Smaug", "Cyclonic Rift", "Vandalblast"}:
+        if n == "Cyclonic Rift":
+            return 9
+        if n in {"Blasphemous Act", "Desolation of Smaug", "Vandalblast"}:
             return 11 if self.wipe_value(0) >= 4 else 5
         if n in {"Rapid Hybridization", "Reality Shift", "Resculpt", "Sink into Stupor", "Shatterskull Smashing"}:
             targets = [q for q in self.units() if self.owner(q) != 0]
@@ -1201,7 +1245,10 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                         continue
                     if n == "Desolation of Smaug" and not any(self.owner(q) != 0 and not self.is_dragon(q) for q in self.units()):
                         continue
-                    if n in {"Rapid Hybridization", "Reality Shift", "Resculpt", "Cyclonic Rift", "Sink into Stupor", "Shatterskull Smashing"}:
+                    if n == "Cyclonic Rift":
+                        if not self.rift_main_worthy():
+                            continue
+                    elif n in {"Rapid Hybridization", "Reality Shift", "Resculpt", "Sink into Stupor", "Shatterskull Smashing"}:
                         if not any(self.owner(q) != 0 and q.kind == "unit" for q in self.pieces()):
                             continue
                     elif n not in {"Blasphemous Act", "Desolation of Smaug", "Valakut Awakening", "Sea Gate Restoration", "Jeska's Will", "Vandalblast"}:
@@ -1214,6 +1261,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 score = self.card_priority(n)
                 options.append((score, n))
             if not options:
+                if self.activate_cori_after_main():
+                    continue
                 break
             _, n = max(options)
             x = 0
