@@ -56,7 +56,8 @@ class SpellPaths(unittest.TestCase):
     def test_swat_requires_alternative_target(self):
         t = self.table()
         p = t.put("Goldspan Dragon")
-        t.put("Sarkhan, Soul Aflame", commander=True)
+        for _ in range(3):
+            t.play_land("Mountain")
         t.hand = ["Deflecting Swat"]
         t.sync_responses()
         t.targeted(1, p, "exile")
