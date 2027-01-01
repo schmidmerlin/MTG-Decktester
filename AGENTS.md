@@ -1,5 +1,17 @@
 # MTG Decktester
 
+## Branch policy
+
+- Work directly on `main`. Do not create branches, including temporary,
+  feature, documentation, test or publication branches. Do not create a
+  pull request that requires a new branch.
+- Check the current ref before writing. If an existing topic branch contains
+  relevant work, inspect it and apply the required changes to `main` after
+  checking for conflicts. Leave unrelated work intact.
+- If writing to `main` is blocked, report the blocker. Do not create a branch
+  as a workaround. Follow an explicit user instruction if the user changes
+  this policy for a specific task.
+
 Read [project principles](docs/PRINCIPLES.md) and the
 [testing workflow](docs/WORKFLOW.md). For a new deck or development assignment
 read [development and onboarding](docs/NEW_DECK_CHAT.md). Follow the user's
