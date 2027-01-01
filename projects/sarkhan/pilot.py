@@ -22,6 +22,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.graveyard, self.exile = [], []
         self.command = True
         self.command_casts = 0
+        self.overload_cast = False
         self.mana_pool = []
         self.extra_combats = 0
         self.land_dropped = False
@@ -30,11 +31,17 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.chosen = {}
         self.combat_hits = {}
         self.myriad_tokens = []
+        self.parapet_used = set()
         self.pending_sacrifice = []
         self.pump_changes = []
         self.dethrone_changes = []
         self.draw_count = 0
         self.no_max_hand = False
+
+    def note(self, event, **kw):
+        if hasattr(self, "players"):
+            kw.setdefault("own_turn", self.players[0].turns)
+        return super().note(event, **kw)
 
     def load_deck(self, main):
         if len(main) != 99:
@@ -68,7 +75,23 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         p.subtypes = frozenset(line[1].split()) if len(line) > 1 else frozenset()
         if name == "Roaming Throne" and kwargs.get("chosen_type"):
             p.subtypes |= {kwargs["chosen_type"]}
+        self.refresh_continuous()
         return p
+
+    def refresh_continuous(self):
+        names = self.names()
+        siege = names.count("Frostcliff Siege")
+        haste = bool(siege or "The Fire Crystal" in names)
+        for p in self.units(0):
+            previous = getattr(p, "siege_bonus", 0)
+            p.power += siege - previous
+            p.siege_bonus = siege
+            old = set(getattr(p, "continuous_traits", ()))
+            traits = set(p.traits) - old
+            wanted = ({"haste"} if haste else set()) | ({"trample"} if siege else set())
+            added = wanted - traits
+            p.traits = tuple(traits | wanted)
+            p.continuous_traits = added
 
     def draw(self, source):
         if not self.library:
@@ -98,11 +121,16 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     if colors:
                         result.append(Source(p.uid, tuple(colors), life=int(n in ("Shivan Reef", "Fiery Islet"))))
             elif n == "@Treasure":
-                result.append(Source(p.uid, tuple("UR")))
+                outputs = ("UU", "RR") if "Goldspan Dragon" in self.names() else ("U", "R")
+                result.append(Source(p.uid, outputs))
             elif n == "Sol Ring":
                 result.append(Source(p.uid, ("CC",)))
-            elif n in ("Arcane Signet", "Fellwar Stone"):
+            elif n == "Arcane Signet":
                 result.append(Source(p.uid, tuple("UR")))
+            elif n == "Fellwar Stone":
+                colors = set().union(*(set(getattr(self.players[i], "profile_colors", "")) for i in self.live() if i)) & set("UR")
+                if colors:
+                    result.append(Source(p.uid, tuple(sorted(colors))))
             elif n == "Talisman of Creativity":
                 result.append(Source(p.uid, ("C",)))
                 result.append(Source(p.uid, tuple("UR"), life=1))
@@ -250,52 +278,56 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
     def after_damage_step(self, active, hits, step, snapshot):
         if active != 0:
             return
+        dragon_hits = {}
         for source, target, amount in hits:
             if amount <= 0:
                 continue
             name = self.dragon_name(source)
-            if name == "Ancient Copper Dragon":
-                for _ in range(self.r.randint(1, 20)):
+            if self.is_dragon(source):
+                dragon_hits.setdefault(target, source)
+            for _ in range(self.trigger_count(source)):
+                if name == "Ancient Copper Dragon":
+                    for _ in range(self.r.randint(1, 20)):
+                        self.make_treasure()
+                elif name == "Ancient Silver Dragon":
+                    for _ in range(self.r.randint(1, 20)):
+                        self.draw(name)
+                    self.no_max_hand = True
+                elif name == "Goldlust Triad":
                     self.make_treasure()
-            elif name == "Ancient Silver Dragon":
-                for _ in range(self.r.randint(1, 20)):
+                elif name == "Hellkite Tyrant":
+                    for p in list(self.pieces(target)):
+                        if "artifact" in p.card_types:
+                            self.players[target].board.remove(p)
+                            self.players[0].board.append(p)
+                elif name == "Iymrith, Desert Doom":
                     self.draw(name)
-                self.no_max_hand = True
-            elif name == "Goldlust Triad":
-                self.make_treasure()
-            elif name == "Hellkite Tyrant":
-                for p in list(self.pieces(target)):
-                    if "artifact" in p.card_types:
-                        self.players[target].board.remove(p)
-                        self.players[0].board.append(p)
-            elif name == "Iymrith, Desert Doom":
-                self.draw(name)
-                while len(self.hand) < 3:
-                    self.draw(name)
-            elif name == "Steel Hellkite" and not getattr(source, "hellkite_used", False):
+                    while len(self.hand) < 3:
+                        self.draw(name)
+                elif name == "Cavern-Hoard Dragon":
+                    for _ in range(sum("artifact" in p.card_types for p in self.pieces(target))):
+                        self.make_treasure()
+            if name == "Steel Hellkite" and not getattr(source, "hellkite_used", False):
                 tokens = [p for p in self.pieces(target) if p.token and p.kind != "land"]
                 if tokens:
                     source.hellkite_used = True
                     for p in tokens:
                         self.remove(p, "destroy", name, 0)
-            elif name == "Cavern-Hoard Dragon":
-                for _ in range(sum("artifact" in p.card_types for p in self.pieces(target))):
-                    self.make_treasure()
-            for n in list(self.names()):
-                if n == "Frostcliff Siege" or n == "Kindred Discovery" and self.is_dragon(source):
-                    self.draw(n)
-            if self.is_dragon(source) and "Parapet Thrasher" in self.names():
-                used = getattr(self, "parapet_used", set())
-                mode = next((m for m in ("exile", "damage", "artifact") if m not in used), None)
-                self.parapet_used = used
-                if mode:
-                    used.add(mode)
+        for source in list(self.pieces(0)):
+            if self.dragon_name(source) != "Parapet Thrasher":
+                continue
+            for target in dragon_hits:
+                for _ in range(self.trigger_count(source)):
+                    mode = next((m for m in ("exile", "damage", "artifact") if m not in self.parapet_used), None)
+                    if not mode:
+                        break
+                    self.parapet_used.add(mode)
                     if mode == "exile" and self.library:
                         n = self.library.pop()
                         self.exile.append(n)
                         self.exiled_play[n] = self.players[0].turns
                     elif mode == "damage":
-                        for foe in self.live():
+                        for foe in list(self.live()):
                             if foe and foe != target:
                                 self.deal(source, foe, 4)
                     elif mode == "artifact":
@@ -387,14 +419,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                         self.token_copy(p, haste=True)
         if name == "Dragon Tempest":
             pass
-        if name == "The Fire Crystal":
-            for q in self.units(0):
-                q.traits = tuple(set(q.traits) | {"haste"})
-        if name == "Frostcliff Siege":
-            p.siege_mode = "Temur"
-            for q in self.units(0):
-                q.power += 1
-                q.traits = tuple(set(q.traits) | {"haste", "trample"})
+        if name in ("The Fire Crystal", "Frostcliff Siege"):
+            self.refresh_continuous()
         if name == "Shadowspear":
             p.kind = "gear"
             p.power, p.traits = 1, ("trample", "lifelink")
@@ -536,6 +562,33 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 return False
         elif n not in self.hand and n not in self.exiled_play:
             return False
+        protected = False
+        if self.data[n]["cmc"] >= 4:
+            for land in self.pieces(0):
+                if self.labels.get(land.uid) != "Mistrise Village" or land.tapped:
+                    continue
+                if not any(self.players[i].archetype == "control_combo" and self.players[i].mana >= 2
+                           for i in self.live() if i):
+                    continue
+                land.tapped = True
+                activation = payment_plan(("U",), self.sources(), self.mana_pool)
+                possible = False
+                if activation is not None:
+                    used, rest = activation
+                    by_id = {p.uid: p for p in self.pieces(0)}
+                    for src, _ in used:
+                        by_id[src.key].tapped = True
+                    old_pool = self.mana_pool
+                    self.mana_pool = list(rest)
+                    possible = self.payment(n, 2*self.command_casts if command else 0, x) is not None
+                    self.mana_pool = old_pool
+                    for src, _ in used:
+                        by_id[src.key].tapped = False
+                if possible and self.pay_symbols(("U",)):
+                    protected = True
+                    self.note("uncounterable", source="Mistrise Village", card=n)
+                    break
+                land.tapped = False
         self.uncounterable_cast = False
         self.haste_cast = False
         if overload:
@@ -566,7 +619,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     for _ in range(3):
                         self.draw(n)
         typ = d["type_line"].split(" // ")[0].split(" — ")[0].split()
-        uncounterable = getattr(self, "uncounterable_cast", False)
+        uncounterable = protected or getattr(self, "uncounterable_cast", False)
         if not uncounterable and self.counter_development(0, "commander" if command else "unit" if "Creature" in typ else "spell"):
             if command:
                 self.command = True
@@ -681,6 +734,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 self.note("battle_damage", card="Invasion of Tarkir", amount=p.power)
             if battle.defense <= 0:
                 self.remove(battle, "exile", "siege_defeated", 0)
+                if "Invasion of Tarkir" in self.exile:
+                    self.exile.remove("Invasion of Tarkir")
                 q = self.put("Defiant Thundermaw")
                 self.permanent_effects(q, "Defiant Thundermaw")
 
@@ -778,6 +833,36 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     self.add(owner, "unit", 4, 4, token=True)
         return True
 
+    def targeted(self, i, x, mode="exile"):
+        if not self.legal(x, mode, i):
+            return False
+        if i != 0 and self.owner(x) == 0 and self.value(x) >= 5 and "Deflecting Swat" in self.hand:
+            alternatives = [p for p in self.pieces() if p is not x and self.removal_legal(i, p)]
+            if alternatives and self.answer(0, "protect", "targeted"):
+                redirected = max(alternatives, key=lambda p: (self.owner(p) != 0, self.value(p)))
+                self.note("redirect", original=x.uid, target=redirected.uid)
+                self.remove(redirected, mode, "redirect", i)
+                return False
+        if i and self.owner(x) == 0:
+            name = self.dragon_name(x)
+            ward = 2 if name == "Roaming Throne" else 4 if name == "Iymrith, Desert Doom" and not x.tapped else 0
+            if ward:
+                if self.players[i].mana < ward:
+                    self.note("ward_counter", card=name, player=i, cost=ward)
+                    return False
+                self.players[i].mana -= ward
+            if name == "Terror of the Peaks":
+                if self.players[i].life <= 3:
+                    return False
+                self.players[i].life -= 3
+        # Avoid the Lab's abstract protection shortcut for this pilot.
+        count = self.players[0].answers["protect"]
+        self.players[0].answers["protect"] = 0
+        try:
+            return super().targeted(i, x, mode)
+        finally:
+            self.players[0].answers["protect"] = count
+
     def spend(self, i, cost, why):
         ok = super().spend(i, cost, why)
         if not ok or i == 0 or not hasattr(self, "data") or not hasattr(self, "library"):
@@ -808,18 +893,26 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             return super().answer(i, kind, why)
         counters = {"Counterspell", "Arcane Denial", "An Offer You Can't Refuse",
                     "Stubborn Denial", "Strix Serenade", "Wash Away"}
-        removal = {"Rapid Hybridization", "Reality Shift", "Resculpt", "Cyclonic Rift"}
+        removal = {"Rapid Hybridization", "Reality Shift", "Resculpt", "Cyclonic Rift", "Sink into Stupor"}
         protection = {"Deflecting Swat"}
         pool = {"counter": counters, "remove": removal, "protect": protection}.get(kind, set())
         options = []
         for n in self.hand:
             if n not in pool:
                 continue
+            target = getattr(self, "response_target", None)
+            if kind == "remove" and target is not None:
+                if n in ("Rapid Hybridization", "Reality Shift") and target.kind != "unit":
+                    continue
+                if n == "Resculpt" and not ({"artifact", "creature"} & target.card_types):
+                    continue
+                if n in ("Cyclonic Rift", "Sink into Stupor") and target.kind == "land":
+                    continue
             if n == "An Offer You Can't Refuse" and why in ("unit", "commander"):
                 continue
             if n == "Strix Serenade" and why in ("engine", "spell", "wipe"):
                 continue
-            if n == "Stubborn Denial" and not any(p.power >= 4 for p in self.units(0)):
+            if n == "Stubborn Denial" and (why in ("unit", "commander") or not any(p.power >= 4 for p in self.units(0))):
                 continue
             if n == "Wash Away" and self.payment(n) is None:
                 continue
@@ -830,14 +923,47 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         if not options:
             return False
         _, n, free = min(options)
-        if not free and not self.pay_card(n):
+        if n == "Wash Away" and why != "commander":
+            if not self.pay_symbols(("1", "U", "U")):
+                return False
+        elif not free and not self.pay_card(n):
             return False
         self.hand.remove(n)
         self.graveyard.append(n)
+        self.last_answer = n
         self.note("cast", card=n, source_kind="spell", reason="response:" + why)
         self.note("answer", player=0, kind=kind, card=n, reason=why)
         if n == "Arcane Denial":
             self.delayed_draws = getattr(self, "delayed_draws", 0) + 1
+            if self.active:
+                self.players[self.active].stock += 1
+        if n == "Strix Serenade" and self.active:
+            self.add(self.active, "unit", 2, 2, ("flying",), token=True)
+        if n == "An Offer You Can't Refuse" and self.active:
+            self.players[self.active].mana += 2
+            self.note("opponent_treasures", player=self.active, amount=2)
+        return True
+
+    def respond_remove(self, i, target, why):
+        if i:
+            return super().respond_remove(i, target, why)
+        self.response_target = target
+        try:
+            if not self.answer(0, "remove", why):
+                return False
+        finally:
+            self.response_target = None
+        card = self.last_answer
+        mode = ("destroy" if card == "Rapid Hybridization" else
+                "exile" if card in ("Reality Shift", "Resculpt") else "bounce")
+        owner = self.owner(target)
+        if self.targeted(0, target, mode):
+            if card == "Rapid Hybridization":
+                self.add(owner, "unit", 3, 3, token=True)
+            elif card == "Resculpt":
+                self.add(owner, "unit", 4, 4, token=True)
+            elif card == "Reality Shift":
+                self.add(owner, "unit", 2, 2)
         return True
 
     def remove(self, p, mode, cause, actor):
@@ -845,6 +971,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         name = self.labels.get(p.uid) if owner == 0 else None
         ok = super().remove(p, mode, cause, actor)
         if ok and owner == 0:
+            self.refresh_continuous()
             self.sarkhan_originals.pop(p.uid, None)
             if p.kind == "land":
                 self.players[0].lands = max(0, self.players[0].lands - 1)
@@ -852,9 +979,11 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             if p.commander:
                 self.command = True
             elif mode == "bounce":
-                self.hand.append(name)
+                self.hand.append("Invasion of Tarkir" if name == "Defiant Thundermaw" else name)
+            elif mode == "exile":
+                self.exile.append("Invasion of Tarkir" if name == "Defiant Thundermaw" else name)
             else:
-                self.graveyard.append(name)
+                self.graveyard.append("Invasion of Tarkir" if name == "Defiant Thundermaw" else name)
         return ok
 
     def own_turn(self):
@@ -870,12 +999,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.mana_pool.clear()
         self.sync_responses()
         self.parapet_used = set()
-        if "The Fire Crystal" in self.names() or "Frostcliff Siege" in self.names():
-            for q in self.units(0):
-                q.traits = tuple(set(q.traits) | {"haste"})
-                if "Frostcliff Siege" in self.names():
-                    q.traits = tuple(set(q.traits) | {"trample"})
-                    q.power += 1
+        self.refresh_continuous()
         self.land_dropped = False
         for _ in range(getattr(self, "delayed_draws", 0)):
             self.draw("Arcane Denial")
@@ -982,9 +1106,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             if expiry <= player.turns:
                 del self.exiled_play[n]
         for p in self.pieces(0):
-            if "Frostcliff Siege" in self.names() and p.kind == "unit":
-                p.power -= 1
             p.traits = p.base_traits
+            p.continuous_traits = ()
             p.throne_attacked = False
             p.hellkite_used = False
             if getattr(p, "ascended", False):
@@ -995,6 +1118,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             n = max(self.hand, key=lambda k: self.data[k]["cmc"])
             self.hand.remove(n)
             self.graveyard.append(n)
+        self.refresh_continuous()
         self.phase = "end"
         self.check()
 
