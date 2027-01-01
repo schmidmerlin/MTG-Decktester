@@ -33,11 +33,10 @@ and deployment permissions. Its deployment is restricted to `main`.
    Adjust the source and file list to the actual report. The helper rejects
    missing local links and does not copy unlisted files. For an existing
    report, update its public files deliberately and rerun the build check.
-3. Commit the original results and staged public files on the working branch.
-   The Pages workflow deploys on a push to `main` affecting reports or the
-   workflow. A feature-branch commit alone does not publish a Pages site.
-   After merging to `main`, or if needed, use **Actions → Publish reports to
-   GitHub Pages → Run workflow** with `main` selected.
+3. Commit the original results and staged public files directly to `main`.
+   Do not create a publication or feature branch. The Pages workflow deploys
+   on a push to `main` affecting reports or the workflow. If needed, use
+   **Actions → Publish reports to GitHub Pages → Run workflow** with `main` selected.
 4. After pushing the report to `main`, make a small empty push as the
    project’s Pages refresh step to avoid the observed 404. From a clean
    working tree on `main`, run `git commit --allow-empty -m "Refresh GitHub Pages"`
