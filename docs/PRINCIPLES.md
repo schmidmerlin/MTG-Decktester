@@ -71,3 +71,7 @@ Bracket Contrast verwendet den absoluten Unterschied der separat standardisierte
 ## Veröffentlichung
 
 Neue HTML-Berichte gemäss [GitHub-Pages-Anleitung](GITHUB_PAGES.md) veröffentlichen. Den geprüften Pages-Link im Ergebnis und im Chat angeben. Bei blockierter Veröffentlichung den Grund und den Quellenlink nennen.
+
+## Branches
+
+Alle Arbeiten erfolgen direkt auf `main`. Keine neuen Branches anlegen, auch keine temporären Test-, Dokumentations- oder Veröffentlichungsbranches. Bestehende Branches nur gezielt auf relevante Änderungen prüfen. Ist ein Schreibzugriff auf `main` blockiert, den Grund melden. Einen neuen Branch nicht als Umgehung verwenden. Eine ausdrückliche abweichende Nutzeranweisung gilt nur für den betreffenden Auftrag.
