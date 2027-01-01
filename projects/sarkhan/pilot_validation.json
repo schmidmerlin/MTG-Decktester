@@ -1,0 +1,849 @@
+{
+  "cards": {
+    "An Offer You Can't Refuse": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Ancient Copper Dragon": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_ancient_copper_combat_damage_creates_treasures"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Ancient Silver Dragon": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_ancient_silver_draws_and_removes_hand_limit"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Arcane Denial": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Arcane Signet": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_mana_rocks_and_reducers",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Arena of Glory": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Astral Dragon": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_astral_dragon_copies_own_noncreature"
+      ],
+      "game_path": "noncreature target, copied abilities, 3/3 characteristics",
+      "status": "partial",
+      "limitation": "Only own noncreature permanents are considered as copy targets.",
+      "approved": true
+    },
+    "Blasphemous Act": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_blasphemous_act_hits_both_sides"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Bonehoard Dracosaur": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_bonehoard_upkeep_both_card_types"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Carnelian Orb of Dragonkind": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_mana_rocks_and_reducers",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Cascade Bluffs": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Cavern of Souls": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Cavern-Hoard Dragon": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_combat_damage_rewards_use_actual_recipient",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Command Tower": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Cori Mountain Monastery": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Counterspell": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Cyclonic Rift": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_main_spells_resolve"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Deflecting Swat": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_swat_redirects_to_legal_alternative"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "partial",
+      "limitation": "Redirect target selection depends on abstract removal scope.",
+      "approved": true
+    },
+    "Desolation of Smaug": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_main_spells_resolve"
+      ],
+      "game_path": "non-Dragon damage, Dragon-only mana",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Draconic Visitor": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_ganax_visitor_mandatory_loop_is_detected"
+      ],
+      "game_path": "artifact replacement, mandatory loops",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Dragon Tempest": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_tempest_and_scourge_damage"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Dragonhawk, Fate's Tempest": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_dragonhawk_exile_and_end_damage_scheduled"
+      ],
+      "game_path": "exile permission, delayed damage, multiple triggers",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Dragonlord's Servant": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_mana_rocks_and_reducers",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Dragonspeaker Shaman": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_mana_rocks_and_reducers",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Fellwar Stone": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_mana_rocks_and_reducers",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Fiery Islet": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_fiery_islet_draws"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Frostcliff Siege": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_siege_continuous_bonus_on_later_creature"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Ganax, Astral Hunter": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_reflections_copies_creature_spell"
+      ],
+      "game_path": "self entry, other Dragons, Visitor loop",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Goldlust Triad": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_combat_damage_rewards_use_actual_recipient",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "myriad targets, token cleanup, combat damage",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Goldspan Dragon": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_goldspan_attack_creates_treasure"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Haven of the Spirit Dragon": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_haven_returns_dragon_from_graveyard"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Hellkite Tyrant": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_combat_damage_rewards_use_actual_recipient",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Herald's Horn": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_mana_rocks_and_reducers",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Invasion of Tarkir": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_invasion_entry_reveals_dragons",
+        "test_battle.BattleTest"
+      ],
+      "game_path": "reveal, protector, attack, defeat, transformed cast",
+      "status": "partial",
+      "limitation": "Battle policy redirects only when no legal blocker is available; see VALIDATION.md.",
+      "approved": true
+    },
+    "Island": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Iymrith, Desert Doom": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_iymrith_refills_to_three"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Izzet Signet": {
+      "tests": [
+        "test_pilot_path.PilotPathTest.test_signet_payment_on_table"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Jeska's Will": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_main_spells_resolve"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Kindred Discovery": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_kindred_draws_on_entry_and_attack"
+      ],
+      "game_path": "Dragon entry and attack only",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Kozilek's Unsealing": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_kozilek_cast_creates_mana_spawn"
+      ],
+      "game_path": "mana value on cast, Spawn, draw",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Maelstrom of the Spirit Dragon": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_maelstrom_tutors_to_hand"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Magda, Brazen Outlaw": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_magda_tutor_moves_card_to_battlefield"
+      ],
+      "game_path": "tap trigger, five Treasure tutor to battlefield",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Mistrise Village": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Molten Echoes": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_molten_echoes_only_copies_nontokens"
+      ],
+      "game_path": "nontoken entry, haste, exile next end step",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Mountain": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Mystic Remora": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_study_and_remora_use_observed_spell_categories"
+      ],
+      "game_path": "cumulative upkeep, opponent payment",
+      "status": "partial",
+      "limitation": "Opponent cast events use B3 action categories, with incomplete spell-type information.",
+      "approved": true
+    },
+    "Otawara, Soaring City": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Parapet Thrasher": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_parapet_modes_not_repeated",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Prismatic Vista": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Rapid Hybridization": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_main_spells_resolve"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Reality Shift": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_main_spells_resolve"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Reflections of Littjara": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_reflections_copies_creature_spell"
+      ],
+      "game_path": "copy spell before original, legend rule",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Resculpt": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_main_spells_resolve"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Rhystic Study": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_study_and_remora_use_observed_spell_categories"
+      ],
+      "game_path": "opponent cast and payment windows",
+      "status": "partial",
+      "limitation": "Opponent cast events use B3 action categories.",
+      "approved": true
+    },
+    "Riverglide Pathway": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Riverpyre Verge": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Roaming Throne": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_throne_adds_dragon_trigger"
+      ],
+      "game_path": "chosen type, additional triggers, ward",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Ruby Medallion": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_mana_rocks_and_reducers",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Sarkhan, Dragon Ascendant": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_sarkhan_ascendant_grows_when_dragon_enters"
+      ],
+      "game_path": "behold, repeated counters, temporary Dragon",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Scalding Tarn": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Scorched Geyser": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Scourge of the Throne": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_scourge_extra_combat_only_first_attack"
+      ],
+      "game_path": "dethrone, first attack, additional combat",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Scourge of Valkas": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_tempest_and_scourge_damage"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Sea Gate Restoration": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Shadowspear": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_shadowspear_equip_pays_once_and_grants_toughness",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Shatterskull Smashing": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Shivan Reef": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Sink into Stupor": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Smaug the Magnificent": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_smaug_attack_trigger_does_not_require_player_damage"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Sol Ring": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_mana_rocks_and_reducers",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Steam Vents": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Steel Hellkite": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_steel_hellkite_uses_modeled_mana_values",
+        "test_card_interactions.CardInteractions.test_steel_hellkite_uses_modeled_mana_values"
+      ],
+      "game_path": "combat damage, X activation, mana values",
+      "status": "partial",
+      "limitation": "Independent opponent mana-value integration requires verification; see STEEL_INTERFACE.md.",
+      "approved": true
+    },
+    "Stormcarved Coast": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Strix Serenade": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Stubborn Denial": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Sulfur Falls": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Talisman of Creativity": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_mana_rocks_and_reducers",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Terror of Mount Velus": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_terror_of_mount_velus_grants_double_strike"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Terror of the Peaks": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_terror_of_the_peaks_entry_damage"
+      ],
+      "game_path": "entry damage, target tax",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "The Fire Crystal": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_fire_crystal_grants_haste_to_later_creatures",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "continuous haste, temporary copy sacrifice",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Three Tree City": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Thundering Falls": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Training Center": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Turbulent Springs": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Twinflame Tyrant": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_twinflame_doubles_damage"
+      ],
+      "game_path": "damage replacement",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Urza's Incubator": {
+      "tests": [
+        "test_review_paths.ReviewPaths.test_mana_rocks_and_reducers",
+        "test_review_paths.ReviewPaths"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Utvara Hellkite": {
+      "tests": [
+        "test_card_interactions.CardInteractions.test_utvara_attack_creates_dragon"
+      ],
+      "game_path": "attack triggers and tokens",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Valakut Awakening": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_all_land_faces_can_enter"
+      ],
+      "game_path": "land face, mana, entry and activation",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Vandalblast": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_main_spells_resolve"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Wash Away": {
+      "tests": [
+        "test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand"
+      ],
+      "game_path": "cost, targets, timing, resolution and zone changes",
+      "status": "path_tested",
+      "limitation": "",
+      "approved": true
+    },
+    "Sarkhan, Soul Aflame": {
+      "tests": [
+        "test_pilot_path.PilotPathTest.test_cast_commander_and_dragon",
+        "test_review_paths.ReviewPaths.test_sarkhan_keeps_stronger_copy"
+      ],
+      "game_path": "copy duration, name, tax, lost abilities",
+      "status": "partial",
+      "limitation": "Copy and simultaneous trigger ordering need further targeted review.",
+      "approved": true
+    }
+  },
+  "full_deck_game_path": "12 diagnostic games, seeds 970000–970011",
+  "steel_model": {
+    "verified": true,
+    "interface": "STEEL_INTERFACE.md",
+    "integration_test": "test_review_paths.ReviewPaths.test_steel_uses_shared_values_for_all_damaged_players",
+    "shared_tests": "baseline_v06/Lab/test_mana_values.py"
+  }
+}

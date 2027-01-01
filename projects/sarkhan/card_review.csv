@@ -1,0 +1,92 @@
+card,type,review,status,limitation,test_reference
+An Offer You Can't Refuse,Instant,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand
+Ancient Copper Dragon,Creature — Elder Dragon,"cost, targets, timing, resolution and zone changes",path_tested,,test_card_interactions.CardInteractions.test_ancient_copper_combat_damage_creates_treasures
+Ancient Silver Dragon,Creature — Elder Dragon,"cost, targets, timing, resolution and zone changes",path_tested,,test_card_interactions.CardInteractions.test_ancient_silver_draws_and_removes_hand_limit
+Arcane Denial,Instant,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand
+Arcane Signet,Artifact,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_mana_rocks_and_reducers
+Arena of Glory,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Astral Dragon,Creature — Dragon,"noncreature target, copied abilities, 3/3 characteristics",partial,Only own noncreature permanents are considered as copy targets.,
+Blasphemous Act,Sorcery,"cost, targets, timing, resolution and zone changes",path_tested,,test_card_interactions.CardInteractions.test_blasphemous_act_hits_both_sides
+Bonehoard Dracosaur,Creature — Dinosaur Dragon,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_bonehoard_upkeep_both_card_types
+Carnelian Orb of Dragonkind,Artifact,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_mana_rocks_and_reducers
+Cascade Bluffs,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Cavern of Souls,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Cavern-Hoard Dragon,Creature — Dragon,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_combat_damage_rewards_use_actual_recipient
+Command Tower,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Cori Mountain Monastery,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Counterspell,Instant,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand
+Cyclonic Rift,Instant,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_main_spells_resolve
+Deflecting Swat,Instant,"cost, targets, timing, resolution and zone changes",partial,Redirect target selection depends on abstract removal scope.,
+Desolation of Smaug,Sorcery,"non-Dragon damage, Dragon-only mana",path_tested,,test_spell_paths.SpellPaths.test_main_spells_resolve
+Draconic Visitor,Creature — Dragon,"artifact replacement, mandatory loops",path_tested,,test_card_interactions.CardInteractions.test_ganax_visitor_mandatory_loop_is_detected
+Dragon Tempest,Enchantment,"cost, targets, timing, resolution and zone changes",path_tested,,test_card_interactions.CardInteractions.test_tempest_and_scourge_damage
+"Dragonhawk, Fate's Tempest",Legendary Creature — Bird Dragon,"exile permission, delayed damage, multiple triggers",path_tested,,test_card_interactions.CardInteractions.test_dragonhawk_exile_and_end_damage_scheduled
+Dragonlord's Servant,Creature — Goblin Shaman,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_mana_rocks_and_reducers
+Dragonspeaker Shaman,Creature — Human Barbarian Shaman,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_mana_rocks_and_reducers
+Fellwar Stone,Artifact,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_mana_rocks_and_reducers
+Fiery Islet,Land,"land face, mana, entry and activation",path_tested,,test_card_interactions.CardInteractions.test_fiery_islet_draws
+Frostcliff Siege,Enchantment,"cost, targets, timing, resolution and zone changes",path_tested,,test_card_interactions.CardInteractions.test_siege_continuous_bonus_on_later_creature
+"Ganax, Astral Hunter",Legendary Creature — Dragon,"self entry, other Dragons, Visitor loop",path_tested,,test_card_interactions.CardInteractions.test_reflections_copies_creature_spell
+Goldlust Triad,Creature — Dragon,"myriad targets, token cleanup, combat damage",path_tested,,test_review_paths.ReviewPaths.test_combat_damage_rewards_use_actual_recipient
+Goldspan Dragon,Creature — Dragon,"cost, targets, timing, resolution and zone changes",path_tested,,test_card_interactions.CardInteractions.test_goldspan_attack_creates_treasure
+Haven of the Spirit Dragon,Land,"land face, mana, entry and activation",path_tested,,test_card_interactions.CardInteractions.test_haven_returns_dragon_from_graveyard
+Hellkite Tyrant,Creature — Dragon,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_combat_damage_rewards_use_actual_recipient
+Herald's Horn,Artifact,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_mana_rocks_and_reducers
+Invasion of Tarkir,Battle — Siege // Creature — Dragon,"reveal, protector, attack, defeat, transformed cast",partial,Battle policy redirects only when no legal blocker is available; see VALIDATION.md.,test_card_interactions.CardInteractions.test_invasion_entry_reveals_dragons
+Island,Basic Land — Island,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+"Iymrith, Desert Doom",Legendary Creature — Dragon,"cost, targets, timing, resolution and zone changes",path_tested,,test_card_interactions.CardInteractions.test_iymrith_refills_to_three
+Izzet Signet,Artifact,"cost, targets, timing, resolution and zone changes",path_tested,,test_pilot_path.PilotPathTest.test_signet_payment_on_table
+Jeska's Will,Sorcery,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_main_spells_resolve
+Kindred Discovery,Enchantment,Dragon entry and attack only,path_tested,,test_card_interactions.CardInteractions.test_kindred_draws_on_entry_and_attack
+Kozilek's Unsealing,Enchantment,"mana value on cast, Spawn, draw",path_tested,,test_card_interactions.CardInteractions.test_kozilek_cast_creates_mana_spawn
+Maelstrom of the Spirit Dragon,Land,"land face, mana, entry and activation",path_tested,,test_card_interactions.CardInteractions.test_maelstrom_tutors_to_hand
+"Magda, Brazen Outlaw",Legendary Creature — Dwarf Berserker,"tap trigger, five Treasure tutor to battlefield",path_tested,,test_card_interactions.CardInteractions.test_magda_tutor_moves_card_to_battlefield
+Mistrise Village,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Molten Echoes,Enchantment,"nontoken entry, haste, exile next end step",path_tested,,test_card_interactions.CardInteractions.test_molten_echoes_only_copies_nontokens
+Mountain,Basic Land — Mountain,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Mystic Remora,Enchantment,"cumulative upkeep, opponent payment",partial,"Opponent cast events use B3 action categories, with incomplete spell-type information.",
+"Otawara, Soaring City",Legendary Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Parapet Thrasher,Creature — Dragon,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_parapet_modes_not_repeated
+Prismatic Vista,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Rapid Hybridization,Instant,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_main_spells_resolve
+Reality Shift,Instant,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_main_spells_resolve
+Reflections of Littjara,Enchantment,"copy spell before original, legend rule",path_tested,,test_card_interactions.CardInteractions.test_reflections_copies_creature_spell
+Resculpt,Instant,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_main_spells_resolve
+Rhystic Study,Enchantment,opponent cast and payment windows,partial,Opponent cast events use B3 action categories.,
+Riverglide Pathway,Land // Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Riverpyre Verge,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Roaming Throne,Artifact Creature — Golem,"chosen type, additional triggers, ward",path_tested,,test_card_interactions.CardInteractions.test_throne_adds_dragon_trigger
+Ruby Medallion,Artifact,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_mana_rocks_and_reducers
+"Sarkhan, Dragon Ascendant",Legendary Creature — Human Druid,"behold, repeated counters, temporary Dragon",path_tested,,test_card_interactions.CardInteractions.test_sarkhan_ascendant_grows_when_dragon_enters
+Scalding Tarn,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Scorched Geyser,Land — Island Mountain,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Scourge of the Throne,Creature — Dragon,"dethrone, first attack, additional combat",path_tested,,test_card_interactions.CardInteractions.test_scourge_extra_combat_only_first_attack
+Scourge of Valkas,Creature — Dragon,"cost, targets, timing, resolution and zone changes",path_tested,,test_card_interactions.CardInteractions.test_tempest_and_scourge_damage
+Sea Gate Restoration,Sorcery // Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Shadowspear,Legendary Artifact — Equipment,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_shadowspear_equip_pays_once_and_grants_toughness
+Shatterskull Smashing,Sorcery // Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Shivan Reef,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Sink into Stupor,Instant // Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Smaug the Magnificent,Legendary Creature — Dragon,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_smaug_attack_trigger_does_not_require_player_damage
+Sol Ring,Artifact,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_mana_rocks_and_reducers
+Steam Vents,Land — Island Mountain,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Steel Hellkite,Artifact Creature — Dragon,"combat damage, X activation, mana values",partial,Independent opponent mana-value integration requires verification; see STEEL_INTERFACE.md.,test_card_interactions.CardInteractions.test_steel_hellkite_uses_modeled_mana_values
+Stormcarved Coast,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Strix Serenade,Instant,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand
+Stubborn Denial,Instant,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand
+Sulfur Falls,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Talisman of Creativity,Artifact,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_mana_rocks_and_reducers
+Terror of Mount Velus,Creature — Dragon,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_terror_of_mount_velus_grants_double_strike
+Terror of the Peaks,Creature — Dragon,"entry damage, target tax",path_tested,,test_review_paths.ReviewPaths.test_terror_of_the_peaks_entry_damage
+The Fire Crystal,Legendary Artifact,"continuous haste, temporary copy sacrifice",path_tested,,test_review_paths.ReviewPaths.test_fire_crystal_grants_haste_to_later_creatures
+Three Tree City,Legendary Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Thundering Falls,Land — Island Mountain,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Training Center,Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Turbulent Springs,Land — Island Mountain,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Twinflame Tyrant,Creature — Dragon,damage replacement,path_tested,,test_card_interactions.CardInteractions.test_twinflame_doubles_damage
+Urza's Incubator,Artifact,"cost, targets, timing, resolution and zone changes",path_tested,,test_review_paths.ReviewPaths.test_mana_rocks_and_reducers
+Utvara Hellkite,Creature — Dragon,attack triggers and tokens,path_tested,,test_card_interactions.CardInteractions.test_utvara_attack_creates_dragon
+Valakut Awakening,Instant // Land,"land face, mana, entry and activation",path_tested,,test_spell_paths.SpellPaths.test_all_land_faces_can_enter
+Vandalblast,Sorcery,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_main_spells_resolve
+Wash Away,Instant,"cost, targets, timing, resolution and zone changes",path_tested,,test_spell_paths.SpellPaths.test_counter_cards_pay_and_leave_hand
+"Sarkhan, Soul Aflame",Legendary Creature — Human Shaman,"copy duration, name, tax, lost abilities",partial,Copy and simultaneous trigger ordering need further targeted review.,test_pilot_path.PilotPathTest.test_cast_commander_and_dragon

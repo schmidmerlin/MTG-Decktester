@@ -1,0 +1,36 @@
+# Sarkhan B3 – validation status
+
+Baseline unchanged, 100 cards / 91 distinct Oracle records.
+The existing Lab B3 table is used. Shared core and opponent policies were not modified.
+
+## Current implementation
+
+- Deck pilot, mana, spell actions, combat and entry triggers, token replacements,
+  copying, utility lands, tutor paths and reporting are implemented in the project.
+- 64 deterministic tests passed locally. The per-card review index is in
+  card_review.csv. A path test covers only its named scenario.
+- Twelve-game diagnostic runs exercised the B3 loop. Results are diagnostic only.
+- Ganax with Draconic Visitor mandatory-loop and damage-payoff cases are tested.
+- Report events distinguish natural/fetch, tutor-to-hand, tutor-to-board and cast.
+
+## Remaining validation
+
+Full N300 approval has NOT been granted. The abstract B3 opponents do not contain
+printed card identities and mana values. The project uses action-cost-derived
+model values for Steel Hellkite. Battle attacks are conservatively diverted only
+when the abstract defender has no eligible blocker. Astral Dragon selects own
+noncreature permanents. These are explicit model limitations.
+
+Review remaining card-specific timing and target scopes, simultaneous triggers,
+combat and mana interactions against Oracle. The card review index is not a
+full approval registry. Register only passing executable evidence and document
+the model assumptions before deciding whether the pilot is valid for N300.
+
+## Commands
+
+    python -m unittest discover -s projects/sarkhan/tests -q
+    python -m projects.sarkhan.run_b3 --diagnostic --games 12 --out /tmp/sarkhan_diag.jsonl
+    python -m projects.sarkhan.preflight
+
+The statistical runner remains blocked by preflight. No N300 games were run.
+Read docs/REPORTING.md before producing a report.
