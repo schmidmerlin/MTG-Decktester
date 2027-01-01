@@ -1,0 +1,701 @@
+arm,card
+baseline,"Gandalf, Party Guest"
+baseline,"Adeliz, the Cinder Wind"
+baseline,"Alania, Divergent Storm"
+baseline,An Offer You Can't Refuse
+baseline,Arcane Denial
+baseline,Arcane Signet
+baseline,Unexpected Windfall
+baseline,Archmage of Runes
+baseline,Arid Mesa
+baseline,"Azami, Lady of Scrolls"
+baseline,"Balmor, Battlemage Captain"
+baseline,Big Score
+baseline,Cavern of Souls
+baseline,City of Brass
+baseline,Command Tower
+baseline,Deflecting Swat
+baseline,Deserted Beach
+baseline,Intuition
+baseline,"Eiganjo, Seat of the Empire"
+baseline,Exotic Orchard
+baseline,Fellwar Stone
+baseline,Flame of Anor
+baseline,Flooded Strand
+baseline,"Gale, Waterdeep Prodigy"
+baseline,"Gandalf, Goblins' Bane"
+baseline,Third Path Iconoclast
+baseline,"Gogo, Master of Mimicry"
+baseline,Hall of Echoes
+baseline,Hallowed Fountain
+baseline,Harmonic Prodigy
+baseline,Harmonized Crescendo
+baseline,Improvisation Capstone
+baseline,Island
+baseline,Approach of the Second Sun
+baseline,Jeskai Ascendancy
+baseline,"Jori En, Ruin Diver"
+baseline,"Kitsa, Otterball Elite"
+baseline,Mana Confluence
+baseline,Mana Sculpt
+baseline,Minas Tirith
+baseline,Mizzix's Mastery
+baseline,Mountain
+baseline,Mystic Monastery
+baseline,Mystic Sanctuary
+baseline,"Niv-Mizzet, Parun"
+baseline,Olórin's Searing Light
+baseline,"Otawara, Soaring City"
+baseline,Path of Ancestry
+baseline,Path to Exile
+baseline,Plains
+baseline,Plaza of Heroes
+baseline,Raise the Palisade
+baseline,"Ral, Monsoon Mage"
+baseline,Raugrin Triome
+baseline,Reflecting Pool
+baseline,Relic of Legends
+baseline,Riptide Laboratory
+baseline,Riverpyre Verge
+baseline,Roaming Throne
+baseline,Sacred Foundry
+baseline,"Samut, Tyrant of Naktamun"
+baseline,Scalding Tarn
+baseline,Sea Gate Restoration
+baseline,Sea of Clouds
+baseline,Sink into Stupor
+baseline,Spectator Seating
+baseline,Spellseeker
+baseline,Steam Vents
+baseline,Stock Up
+baseline,Stormcarved Coast
+baseline,Sunbillow Verge
+baseline,Sundown Pass
+baseline,Swan Song
+baseline,Expropriate
+baseline,Inspired Ultimatum
+baseline,Three Tree City
+baseline,Thundering Falls
+baseline,Training Center
+baseline,Turbulent Springs
+baseline,Jeska's Will
+baseline,Urza's Ruinous Blast
+baseline,Valakut Awakening
+baseline,"Veyran, Voice of Duality"
+baseline,Vivi Ornitier
+baseline,"Vraska, Soul of Stone"
+baseline,"Kwain, Itinerant Meddler"
+baseline,Akroma's Will
+baseline,"Hermes, Overseer of Elpis"
+baseline,Savage Beating
+baseline,Irenicus's Vile Duplication
+baseline,Flow State
+baseline,Alisaie Leveilleur
+baseline,Sakashima the Impostor
+baseline,Frantic Search
+baseline,"Naru Meha, Master Wizard"
+baseline,Quantum Misalignment
+baseline,"Talrand, Sky Summoner"
+baseline,Flashback
+baseline,Monastery Mentor
+baseline,Storm of Souls
+assault-1,"Gandalf, Party Guest"
+assault-1,"Adeliz, the Cinder Wind"
+assault-1,"Alania, Divergent Storm"
+assault-1,An Offer You Can't Refuse
+assault-1,Arcane Denial
+assault-1,Arcane Signet
+assault-1,Unexpected Windfall
+assault-1,Archmage of Runes
+assault-1,Arid Mesa
+assault-1,"Azami, Lady of Scrolls"
+assault-1,"Balmor, Battlemage Captain"
+assault-1,Big Score
+assault-1,Cavern of Souls
+assault-1,City of Brass
+assault-1,Command Tower
+assault-1,Deflecting Swat
+assault-1,Deserted Beach
+assault-1,Intuition
+assault-1,"Eiganjo, Seat of the Empire"
+assault-1,Exotic Orchard
+assault-1,Fellwar Stone
+assault-1,Flame of Anor
+assault-1,Flooded Strand
+assault-1,"Gale, Waterdeep Prodigy"
+assault-1,"Gandalf, Goblins' Bane"
+assault-1,Third Path Iconoclast
+assault-1,"Gogo, Master of Mimicry"
+assault-1,Hall of Echoes
+assault-1,Hallowed Fountain
+assault-1,Harmonic Prodigy
+assault-1,Harmonized Crescendo
+assault-1,Improvisation Capstone
+assault-1,Island
+assault-1,Approach of the Second Sun
+assault-1,Jeskai Ascendancy
+assault-1,"Jori En, Ruin Diver"
+assault-1,Relentless Assault
+assault-1,Mana Confluence
+assault-1,Mana Sculpt
+assault-1,Minas Tirith
+assault-1,Mizzix's Mastery
+assault-1,Mountain
+assault-1,Mystic Monastery
+assault-1,Mystic Sanctuary
+assault-1,"Niv-Mizzet, Parun"
+assault-1,Olórin's Searing Light
+assault-1,"Otawara, Soaring City"
+assault-1,Path of Ancestry
+assault-1,Path to Exile
+assault-1,Plains
+assault-1,Plaza of Heroes
+assault-1,Raise the Palisade
+assault-1,"Ral, Monsoon Mage"
+assault-1,Raugrin Triome
+assault-1,Reflecting Pool
+assault-1,Relic of Legends
+assault-1,Riptide Laboratory
+assault-1,Riverpyre Verge
+assault-1,Roaming Throne
+assault-1,Sacred Foundry
+assault-1,"Samut, Tyrant of Naktamun"
+assault-1,Scalding Tarn
+assault-1,Sea Gate Restoration
+assault-1,Sea of Clouds
+assault-1,Sink into Stupor
+assault-1,Spectator Seating
+assault-1,Spellseeker
+assault-1,Steam Vents
+assault-1,Stock Up
+assault-1,Stormcarved Coast
+assault-1,Sunbillow Verge
+assault-1,Sundown Pass
+assault-1,Swan Song
+assault-1,Expropriate
+assault-1,Inspired Ultimatum
+assault-1,Three Tree City
+assault-1,Thundering Falls
+assault-1,Training Center
+assault-1,Turbulent Springs
+assault-1,Jeska's Will
+assault-1,Urza's Ruinous Blast
+assault-1,Valakut Awakening
+assault-1,"Veyran, Voice of Duality"
+assault-1,Vivi Ornitier
+assault-1,"Vraska, Soul of Stone"
+assault-1,"Kwain, Itinerant Meddler"
+assault-1,Akroma's Will
+assault-1,"Hermes, Overseer of Elpis"
+assault-1,Savage Beating
+assault-1,Irenicus's Vile Duplication
+assault-1,Flow State
+assault-1,Alisaie Leveilleur
+assault-1,Sakashima the Impostor
+assault-1,Frantic Search
+assault-1,"Naru Meha, Master Wizard"
+assault-1,Quantum Misalignment
+assault-1,"Talrand, Sky Summoner"
+assault-1,Flashback
+assault-1,Monastery Mentor
+assault-1,Storm of Souls
+assault-2,"Gandalf, Party Guest"
+assault-2,"Adeliz, the Cinder Wind"
+assault-2,"Alania, Divergent Storm"
+assault-2,An Offer You Can't Refuse
+assault-2,Arcane Denial
+assault-2,Arcane Signet
+assault-2,Unexpected Windfall
+assault-2,Archmage of Runes
+assault-2,Arid Mesa
+assault-2,"Azami, Lady of Scrolls"
+assault-2,"Balmor, Battlemage Captain"
+assault-2,Big Score
+assault-2,Cavern of Souls
+assault-2,City of Brass
+assault-2,Command Tower
+assault-2,Deflecting Swat
+assault-2,Deserted Beach
+assault-2,Intuition
+assault-2,"Eiganjo, Seat of the Empire"
+assault-2,Exotic Orchard
+assault-2,Fellwar Stone
+assault-2,Flame of Anor
+assault-2,Flooded Strand
+assault-2,"Gale, Waterdeep Prodigy"
+assault-2,"Gandalf, Goblins' Bane"
+assault-2,Third Path Iconoclast
+assault-2,"Gogo, Master of Mimicry"
+assault-2,Hall of Echoes
+assault-2,Hallowed Fountain
+assault-2,Harmonic Prodigy
+assault-2,Harmonized Crescendo
+assault-2,Improvisation Capstone
+assault-2,Island
+assault-2,Approach of the Second Sun
+assault-2,Jeskai Ascendancy
+assault-2,"Jori En, Ruin Diver"
+assault-2,"Kitsa, Otterball Elite"
+assault-2,Mana Confluence
+assault-2,Relentless Assault
+assault-2,Minas Tirith
+assault-2,Mizzix's Mastery
+assault-2,Mountain
+assault-2,Mystic Monastery
+assault-2,Mystic Sanctuary
+assault-2,"Niv-Mizzet, Parun"
+assault-2,Olórin's Searing Light
+assault-2,"Otawara, Soaring City"
+assault-2,Path of Ancestry
+assault-2,Path to Exile
+assault-2,Plains
+assault-2,Plaza of Heroes
+assault-2,Raise the Palisade
+assault-2,"Ral, Monsoon Mage"
+assault-2,Raugrin Triome
+assault-2,Reflecting Pool
+assault-2,Relic of Legends
+assault-2,Riptide Laboratory
+assault-2,Riverpyre Verge
+assault-2,Roaming Throne
+assault-2,Sacred Foundry
+assault-2,"Samut, Tyrant of Naktamun"
+assault-2,Scalding Tarn
+assault-2,Sea Gate Restoration
+assault-2,Sea of Clouds
+assault-2,Sink into Stupor
+assault-2,Spectator Seating
+assault-2,Spellseeker
+assault-2,Steam Vents
+assault-2,Stock Up
+assault-2,Stormcarved Coast
+assault-2,Sunbillow Verge
+assault-2,Sundown Pass
+assault-2,Swan Song
+assault-2,Expropriate
+assault-2,Inspired Ultimatum
+assault-2,Three Tree City
+assault-2,Thundering Falls
+assault-2,Training Center
+assault-2,Turbulent Springs
+assault-2,Jeska's Will
+assault-2,Urza's Ruinous Blast
+assault-2,Valakut Awakening
+assault-2,"Veyran, Voice of Duality"
+assault-2,Vivi Ornitier
+assault-2,"Vraska, Soul of Stone"
+assault-2,"Kwain, Itinerant Meddler"
+assault-2,Akroma's Will
+assault-2,"Hermes, Overseer of Elpis"
+assault-2,Savage Beating
+assault-2,Irenicus's Vile Duplication
+assault-2,Flow State
+assault-2,Alisaie Leveilleur
+assault-2,Sakashima the Impostor
+assault-2,Frantic Search
+assault-2,"Naru Meha, Master Wizard"
+assault-2,Quantum Misalignment
+assault-2,"Talrand, Sky Summoner"
+assault-2,Flashback
+assault-2,Monastery Mentor
+assault-2,Storm of Souls
+assault-3,"Gandalf, Party Guest"
+assault-3,"Adeliz, the Cinder Wind"
+assault-3,"Alania, Divergent Storm"
+assault-3,An Offer You Can't Refuse
+assault-3,Arcane Denial
+assault-3,Arcane Signet
+assault-3,Unexpected Windfall
+assault-3,Archmage of Runes
+assault-3,Arid Mesa
+assault-3,"Azami, Lady of Scrolls"
+assault-3,"Balmor, Battlemage Captain"
+assault-3,Big Score
+assault-3,Cavern of Souls
+assault-3,City of Brass
+assault-3,Command Tower
+assault-3,Deflecting Swat
+assault-3,Deserted Beach
+assault-3,Intuition
+assault-3,"Eiganjo, Seat of the Empire"
+assault-3,Exotic Orchard
+assault-3,Fellwar Stone
+assault-3,Flame of Anor
+assault-3,Flooded Strand
+assault-3,"Gale, Waterdeep Prodigy"
+assault-3,"Gandalf, Goblins' Bane"
+assault-3,Third Path Iconoclast
+assault-3,"Gogo, Master of Mimicry"
+assault-3,Hall of Echoes
+assault-3,Hallowed Fountain
+assault-3,Harmonic Prodigy
+assault-3,Harmonized Crescendo
+assault-3,Improvisation Capstone
+assault-3,Island
+assault-3,Approach of the Second Sun
+assault-3,Jeskai Ascendancy
+assault-3,"Jori En, Ruin Diver"
+assault-3,"Kitsa, Otterball Elite"
+assault-3,Mana Confluence
+assault-3,Mana Sculpt
+assault-3,Minas Tirith
+assault-3,Mizzix's Mastery
+assault-3,Mountain
+assault-3,Mystic Monastery
+assault-3,Mystic Sanctuary
+assault-3,"Niv-Mizzet, Parun"
+assault-3,Olórin's Searing Light
+assault-3,"Otawara, Soaring City"
+assault-3,Path of Ancestry
+assault-3,Path to Exile
+assault-3,Plains
+assault-3,Plaza of Heroes
+assault-3,Raise the Palisade
+assault-3,"Ral, Monsoon Mage"
+assault-3,Raugrin Triome
+assault-3,Reflecting Pool
+assault-3,Relentless Assault
+assault-3,Riptide Laboratory
+assault-3,Riverpyre Verge
+assault-3,Roaming Throne
+assault-3,Sacred Foundry
+assault-3,"Samut, Tyrant of Naktamun"
+assault-3,Scalding Tarn
+assault-3,Sea Gate Restoration
+assault-3,Sea of Clouds
+assault-3,Sink into Stupor
+assault-3,Spectator Seating
+assault-3,Spellseeker
+assault-3,Steam Vents
+assault-3,Stock Up
+assault-3,Stormcarved Coast
+assault-3,Sunbillow Verge
+assault-3,Sundown Pass
+assault-3,Swan Song
+assault-3,Expropriate
+assault-3,Inspired Ultimatum
+assault-3,Three Tree City
+assault-3,Thundering Falls
+assault-3,Training Center
+assault-3,Turbulent Springs
+assault-3,Jeska's Will
+assault-3,Urza's Ruinous Blast
+assault-3,Valakut Awakening
+assault-3,"Veyran, Voice of Duality"
+assault-3,Vivi Ornitier
+assault-3,"Vraska, Soul of Stone"
+assault-3,"Kwain, Itinerant Meddler"
+assault-3,Akroma's Will
+assault-3,"Hermes, Overseer of Elpis"
+assault-3,Savage Beating
+assault-3,Irenicus's Vile Duplication
+assault-3,Flow State
+assault-3,Alisaie Leveilleur
+assault-3,Sakashima the Impostor
+assault-3,Frantic Search
+assault-3,"Naru Meha, Master Wizard"
+assault-3,Quantum Misalignment
+assault-3,"Talrand, Sky Summoner"
+assault-3,Flashback
+assault-3,Monastery Mentor
+assault-3,Storm of Souls
+sol-1,"Gandalf, Party Guest"
+sol-1,"Adeliz, the Cinder Wind"
+sol-1,"Alania, Divergent Storm"
+sol-1,An Offer You Can't Refuse
+sol-1,Arcane Denial
+sol-1,Arcane Signet
+sol-1,Unexpected Windfall
+sol-1,Archmage of Runes
+sol-1,Arid Mesa
+sol-1,"Azami, Lady of Scrolls"
+sol-1,"Balmor, Battlemage Captain"
+sol-1,Big Score
+sol-1,Cavern of Souls
+sol-1,City of Brass
+sol-1,Command Tower
+sol-1,Deflecting Swat
+sol-1,Deserted Beach
+sol-1,Intuition
+sol-1,"Eiganjo, Seat of the Empire"
+sol-1,Exotic Orchard
+sol-1,Fellwar Stone
+sol-1,Flame of Anor
+sol-1,Flooded Strand
+sol-1,"Gale, Waterdeep Prodigy"
+sol-1,"Gandalf, Goblins' Bane"
+sol-1,Third Path Iconoclast
+sol-1,"Gogo, Master of Mimicry"
+sol-1,Hall of Echoes
+sol-1,Hallowed Fountain
+sol-1,Harmonic Prodigy
+sol-1,Harmonized Crescendo
+sol-1,Improvisation Capstone
+sol-1,Island
+sol-1,Approach of the Second Sun
+sol-1,Jeskai Ascendancy
+sol-1,"Jori En, Ruin Diver"
+sol-1,Sol Ring
+sol-1,Mana Confluence
+sol-1,Mana Sculpt
+sol-1,Minas Tirith
+sol-1,Mizzix's Mastery
+sol-1,Mountain
+sol-1,Mystic Monastery
+sol-1,Mystic Sanctuary
+sol-1,"Niv-Mizzet, Parun"
+sol-1,Olórin's Searing Light
+sol-1,"Otawara, Soaring City"
+sol-1,Path of Ancestry
+sol-1,Path to Exile
+sol-1,Plains
+sol-1,Plaza of Heroes
+sol-1,Raise the Palisade
+sol-1,"Ral, Monsoon Mage"
+sol-1,Raugrin Triome
+sol-1,Reflecting Pool
+sol-1,Relic of Legends
+sol-1,Riptide Laboratory
+sol-1,Riverpyre Verge
+sol-1,Roaming Throne
+sol-1,Sacred Foundry
+sol-1,"Samut, Tyrant of Naktamun"
+sol-1,Scalding Tarn
+sol-1,Sea Gate Restoration
+sol-1,Sea of Clouds
+sol-1,Sink into Stupor
+sol-1,Spectator Seating
+sol-1,Spellseeker
+sol-1,Steam Vents
+sol-1,Stock Up
+sol-1,Stormcarved Coast
+sol-1,Sunbillow Verge
+sol-1,Sundown Pass
+sol-1,Swan Song
+sol-1,Expropriate
+sol-1,Inspired Ultimatum
+sol-1,Three Tree City
+sol-1,Thundering Falls
+sol-1,Training Center
+sol-1,Turbulent Springs
+sol-1,Jeska's Will
+sol-1,Urza's Ruinous Blast
+sol-1,Valakut Awakening
+sol-1,"Veyran, Voice of Duality"
+sol-1,Vivi Ornitier
+sol-1,"Vraska, Soul of Stone"
+sol-1,"Kwain, Itinerant Meddler"
+sol-1,Akroma's Will
+sol-1,"Hermes, Overseer of Elpis"
+sol-1,Savage Beating
+sol-1,Irenicus's Vile Duplication
+sol-1,Flow State
+sol-1,Alisaie Leveilleur
+sol-1,Sakashima the Impostor
+sol-1,Frantic Search
+sol-1,"Naru Meha, Master Wizard"
+sol-1,Quantum Misalignment
+sol-1,"Talrand, Sky Summoner"
+sol-1,Flashback
+sol-1,Monastery Mentor
+sol-1,Storm of Souls
+sol-2,"Gandalf, Party Guest"
+sol-2,"Adeliz, the Cinder Wind"
+sol-2,"Alania, Divergent Storm"
+sol-2,An Offer You Can't Refuse
+sol-2,Arcane Denial
+sol-2,Arcane Signet
+sol-2,Unexpected Windfall
+sol-2,Archmage of Runes
+sol-2,Arid Mesa
+sol-2,"Azami, Lady of Scrolls"
+sol-2,"Balmor, Battlemage Captain"
+sol-2,Big Score
+sol-2,Cavern of Souls
+sol-2,City of Brass
+sol-2,Command Tower
+sol-2,Deflecting Swat
+sol-2,Deserted Beach
+sol-2,Intuition
+sol-2,"Eiganjo, Seat of the Empire"
+sol-2,Exotic Orchard
+sol-2,Fellwar Stone
+sol-2,Flame of Anor
+sol-2,Flooded Strand
+sol-2,"Gale, Waterdeep Prodigy"
+sol-2,"Gandalf, Goblins' Bane"
+sol-2,Third Path Iconoclast
+sol-2,"Gogo, Master of Mimicry"
+sol-2,Hall of Echoes
+sol-2,Hallowed Fountain
+sol-2,Harmonic Prodigy
+sol-2,Harmonized Crescendo
+sol-2,Improvisation Capstone
+sol-2,Island
+sol-2,Approach of the Second Sun
+sol-2,Jeskai Ascendancy
+sol-2,"Jori En, Ruin Diver"
+sol-2,"Kitsa, Otterball Elite"
+sol-2,Mana Confluence
+sol-2,Sol Ring
+sol-2,Minas Tirith
+sol-2,Mizzix's Mastery
+sol-2,Mountain
+sol-2,Mystic Monastery
+sol-2,Mystic Sanctuary
+sol-2,"Niv-Mizzet, Parun"
+sol-2,Olórin's Searing Light
+sol-2,"Otawara, Soaring City"
+sol-2,Path of Ancestry
+sol-2,Path to Exile
+sol-2,Plains
+sol-2,Plaza of Heroes
+sol-2,Raise the Palisade
+sol-2,"Ral, Monsoon Mage"
+sol-2,Raugrin Triome
+sol-2,Reflecting Pool
+sol-2,Relic of Legends
+sol-2,Riptide Laboratory
+sol-2,Riverpyre Verge
+sol-2,Roaming Throne
+sol-2,Sacred Foundry
+sol-2,"Samut, Tyrant of Naktamun"
+sol-2,Scalding Tarn
+sol-2,Sea Gate Restoration
+sol-2,Sea of Clouds
+sol-2,Sink into Stupor
+sol-2,Spectator Seating
+sol-2,Spellseeker
+sol-2,Steam Vents
+sol-2,Stock Up
+sol-2,Stormcarved Coast
+sol-2,Sunbillow Verge
+sol-2,Sundown Pass
+sol-2,Swan Song
+sol-2,Expropriate
+sol-2,Inspired Ultimatum
+sol-2,Three Tree City
+sol-2,Thundering Falls
+sol-2,Training Center
+sol-2,Turbulent Springs
+sol-2,Jeska's Will
+sol-2,Urza's Ruinous Blast
+sol-2,Valakut Awakening
+sol-2,"Veyran, Voice of Duality"
+sol-2,Vivi Ornitier
+sol-2,"Vraska, Soul of Stone"
+sol-2,"Kwain, Itinerant Meddler"
+sol-2,Akroma's Will
+sol-2,"Hermes, Overseer of Elpis"
+sol-2,Savage Beating
+sol-2,Irenicus's Vile Duplication
+sol-2,Flow State
+sol-2,Alisaie Leveilleur
+sol-2,Sakashima the Impostor
+sol-2,Frantic Search
+sol-2,"Naru Meha, Master Wizard"
+sol-2,Quantum Misalignment
+sol-2,"Talrand, Sky Summoner"
+sol-2,Flashback
+sol-2,Monastery Mentor
+sol-2,Storm of Souls
+sol-3,"Gandalf, Party Guest"
+sol-3,"Adeliz, the Cinder Wind"
+sol-3,"Alania, Divergent Storm"
+sol-3,An Offer You Can't Refuse
+sol-3,Arcane Denial
+sol-3,Arcane Signet
+sol-3,Unexpected Windfall
+sol-3,Archmage of Runes
+sol-3,Arid Mesa
+sol-3,"Azami, Lady of Scrolls"
+sol-3,"Balmor, Battlemage Captain"
+sol-3,Big Score
+sol-3,Cavern of Souls
+sol-3,City of Brass
+sol-3,Command Tower
+sol-3,Deflecting Swat
+sol-3,Deserted Beach
+sol-3,Intuition
+sol-3,"Eiganjo, Seat of the Empire"
+sol-3,Exotic Orchard
+sol-3,Fellwar Stone
+sol-3,Flame of Anor
+sol-3,Flooded Strand
+sol-3,"Gale, Waterdeep Prodigy"
+sol-3,"Gandalf, Goblins' Bane"
+sol-3,Third Path Iconoclast
+sol-3,"Gogo, Master of Mimicry"
+sol-3,Hall of Echoes
+sol-3,Hallowed Fountain
+sol-3,Harmonic Prodigy
+sol-3,Harmonized Crescendo
+sol-3,Improvisation Capstone
+sol-3,Island
+sol-3,Approach of the Second Sun
+sol-3,Jeskai Ascendancy
+sol-3,"Jori En, Ruin Diver"
+sol-3,"Kitsa, Otterball Elite"
+sol-3,Mana Confluence
+sol-3,Mana Sculpt
+sol-3,Minas Tirith
+sol-3,Mizzix's Mastery
+sol-3,Mountain
+sol-3,Mystic Monastery
+sol-3,Mystic Sanctuary
+sol-3,"Niv-Mizzet, Parun"
+sol-3,Olórin's Searing Light
+sol-3,"Otawara, Soaring City"
+sol-3,Path of Ancestry
+sol-3,Path to Exile
+sol-3,Plains
+sol-3,Plaza of Heroes
+sol-3,Raise the Palisade
+sol-3,"Ral, Monsoon Mage"
+sol-3,Raugrin Triome
+sol-3,Reflecting Pool
+sol-3,Sol Ring
+sol-3,Riptide Laboratory
+sol-3,Riverpyre Verge
+sol-3,Roaming Throne
+sol-3,Sacred Foundry
+sol-3,"Samut, Tyrant of Naktamun"
+sol-3,Scalding Tarn
+sol-3,Sea Gate Restoration
+sol-3,Sea of Clouds
+sol-3,Sink into Stupor
+sol-3,Spectator Seating
+sol-3,Spellseeker
+sol-3,Steam Vents
+sol-3,Stock Up
+sol-3,Stormcarved Coast
+sol-3,Sunbillow Verge
+sol-3,Sundown Pass
+sol-3,Swan Song
+sol-3,Expropriate
+sol-3,Inspired Ultimatum
+sol-3,Three Tree City
+sol-3,Thundering Falls
+sol-3,Training Center
+sol-3,Turbulent Springs
+sol-3,Jeska's Will
+sol-3,Urza's Ruinous Blast
+sol-3,Valakut Awakening
+sol-3,"Veyran, Voice of Duality"
+sol-3,Vivi Ornitier
+sol-3,"Vraska, Soul of Stone"
+sol-3,"Kwain, Itinerant Meddler"
+sol-3,Akroma's Will
+sol-3,"Hermes, Overseer of Elpis"
+sol-3,Savage Beating
+sol-3,Irenicus's Vile Duplication
+sol-3,Flow State
+sol-3,Alisaie Leveilleur
+sol-3,Sakashima the Impostor
+sol-3,Frantic Search
+sol-3,"Naru Meha, Master Wizard"
+sol-3,Quantum Misalignment
+sol-3,"Talrand, Sky Summoner"
+sol-3,Flashback
+sol-3,Monastery Mentor
+sol-3,Storm of Souls

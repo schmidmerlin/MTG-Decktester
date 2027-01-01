@@ -1,0 +1,348 @@
+[
+  {
+    "arm": "assault-1",
+    "seed": 37001000,
+    "outcome": "win",
+    "events": [
+      {
+        "round": 4,
+        "active": 0,
+        "event": "access",
+        "card": "Relentless Assault",
+        "source": "turn",
+        "source_kind": "natural",
+        "own_turn": 4,
+        "step": "main"
+      },
+      {
+        "round": 11,
+        "active": 0,
+        "event": "paid",
+        "card": "Relentless Assault",
+        "sources": [
+          37,
+          43,
+          29,
+          51
+        ],
+        "pool": [],
+        "own_turn": 11,
+        "step": "main"
+      },
+      {
+        "round": 11,
+        "active": 0,
+        "event": "cast",
+        "card": "Relentless Assault",
+        "spell_name": "Relentless Assault",
+        "free": false,
+        "cost": "{2}{R}{R}",
+        "own_turn": 11,
+        "step": "main"
+      },
+      {
+        "round": 11,
+        "active": 0,
+        "event": "assault_resolved",
+        "card": "Relentless Assault",
+        "additional_phases": true,
+        "own_turn": 11,
+        "step": "main"
+      },
+      {
+        "round": 11,
+        "active": 0,
+        "event": "resolution",
+        "card": "Relentless Assault",
+        "success": true,
+        "own_turn": 11,
+        "step": "main"
+      }
+    ]
+  },
+  {
+    "arm": "assault-1",
+    "seed": 37001001,
+    "outcome": "loss",
+    "events": []
+  },
+  {
+    "arm": "assault-1",
+    "seed": 37001002,
+    "outcome": "loss",
+    "events": [
+      {
+        "round": 6,
+        "active": 0,
+        "event": "access",
+        "card": "Relentless Assault",
+        "source": "Valakut Awakening",
+        "source_kind": "natural",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 8,
+        "active": 0,
+        "event": "paid",
+        "card": "Relentless Assault",
+        "sources": [
+          4,
+          9,
+          1,
+          17
+        ],
+        "pool": [],
+        "own_turn": 8,
+        "step": "main"
+      },
+      {
+        "round": 8,
+        "active": 0,
+        "event": "cast",
+        "card": "Relentless Assault",
+        "spell_name": "Relentless Assault",
+        "free": false,
+        "cost": "{2}{R}{R}",
+        "own_turn": 8,
+        "step": "main"
+      },
+      {
+        "round": 8,
+        "active": 0,
+        "event": "assault_resolved",
+        "card": "Relentless Assault",
+        "additional_phases": true,
+        "own_turn": 8,
+        "step": "main"
+      },
+      {
+        "round": 8,
+        "active": 0,
+        "event": "resolution",
+        "card": "Relentless Assault",
+        "success": true,
+        "own_turn": 8,
+        "step": "main"
+      }
+    ]
+  },
+  {
+    "arm": "assault-1",
+    "seed": 37001003,
+    "outcome": "win",
+    "events": [
+      {
+        "round": 5,
+        "active": 0,
+        "event": "access",
+        "card": "Relentless Assault",
+        "source": "turn",
+        "source_kind": "natural",
+        "own_turn": 5,
+        "step": "main"
+      }
+    ]
+  },
+  {
+    "arm": "assault-1",
+    "seed": 37001004,
+    "outcome": "loss",
+    "events": []
+  },
+  {
+    "arm": "assault-1",
+    "seed": 37001005,
+    "outcome": "win",
+    "events": []
+  },
+  {
+    "arm": "sol-1",
+    "seed": 37001000,
+    "outcome": "loss",
+    "events": [
+      {
+        "round": 4,
+        "active": 0,
+        "event": "access",
+        "card": "Sol Ring",
+        "source": "turn",
+        "source_kind": "natural",
+        "own_turn": 4,
+        "step": "main"
+      },
+      {
+        "round": 4,
+        "active": 0,
+        "event": "paid",
+        "card": "Sol Ring",
+        "sources": [
+          12
+        ],
+        "pool": [],
+        "own_turn": 4,
+        "step": "main"
+      },
+      {
+        "round": 4,
+        "active": 0,
+        "event": "cast",
+        "card": "Sol Ring",
+        "free": false,
+        "cost": "{1}",
+        "own_turn": 4,
+        "step": "main"
+      },
+      {
+        "round": 4,
+        "active": 0,
+        "event": "permanent",
+        "card": "Sol Ring",
+        "id": 15,
+        "own_turn": 4,
+        "step": "main"
+      },
+      {
+        "round": 4,
+        "active": 0,
+        "event": "resolution",
+        "card": "Sol Ring",
+        "success": true,
+        "own_turn": 4,
+        "step": "main"
+      }
+    ]
+  },
+  {
+    "arm": "sol-1",
+    "seed": 37001001,
+    "outcome": "loss",
+    "events": []
+  },
+  {
+    "arm": "sol-1",
+    "seed": 37001002,
+    "outcome": "loss",
+    "events": [
+      {
+        "round": 6,
+        "active": 0,
+        "event": "access",
+        "card": "Sol Ring",
+        "source": "Valakut Awakening",
+        "source_kind": "natural",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "paid",
+        "card": "Sol Ring",
+        "sources": [
+          25
+        ],
+        "pool": [],
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "cast",
+        "card": "Sol Ring",
+        "free": false,
+        "cost": "{1}",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "permanent",
+        "card": "Sol Ring",
+        "id": 33,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "resolution",
+        "card": "Sol Ring",
+        "success": true,
+        "own_turn": 6,
+        "step": "main"
+      }
+    ]
+  },
+  {
+    "arm": "sol-1",
+    "seed": 37001003,
+    "outcome": "win",
+    "events": [
+      {
+        "round": 5,
+        "active": 0,
+        "event": "access",
+        "card": "Sol Ring",
+        "source": "turn",
+        "source_kind": "natural",
+        "own_turn": 5,
+        "step": "main"
+      },
+      {
+        "round": 5,
+        "active": 0,
+        "event": "paid",
+        "card": "Sol Ring",
+        "sources": [
+          1
+        ],
+        "pool": [],
+        "own_turn": 5,
+        "step": "main"
+      },
+      {
+        "round": 5,
+        "active": 0,
+        "event": "cast",
+        "card": "Sol Ring",
+        "free": false,
+        "cost": "{1}",
+        "own_turn": 5,
+        "step": "main"
+      },
+      {
+        "round": 5,
+        "active": 0,
+        "event": "permanent",
+        "card": "Sol Ring",
+        "id": 20,
+        "own_turn": 5,
+        "step": "main"
+      },
+      {
+        "round": 5,
+        "active": 0,
+        "event": "resolution",
+        "card": "Sol Ring",
+        "success": true,
+        "own_turn": 5,
+        "step": "main"
+      }
+    ]
+  },
+  {
+    "arm": "sol-1",
+    "seed": 37001004,
+    "outcome": "loss",
+    "events": []
+  },
+  {
+    "arm": "sol-1",
+    "seed": 37001005,
+    "outcome": "win",
+    "events": []
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "cards": {
+    "Relentless Assault": {
+      "rules": ["projects/gandalf/assault_pilot.py"],
+      "tests": [
+        "projects/gandalf/tests/test_assault_pilot.py::AssaultTests.test_only_attacked_untap",
+        "projects/gandalf/tests/test_assault_pilot.py::AssaultTests.test_nonmain_does_not_add_phases",
+        "projects/gandalf/tests/test_assault_pilot.py::AssaultTests.test_cast_waits_for_attack",
+        "projects/gandalf/tests/test_assault_pilot.py::AssaultTests.test_real_cast_and_sol_ring_mana"
+      ]
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "outcomes": {
+    "baseline": {
+      "loss": 145,
+      "win": 154,
+      "limit": 1
+    },
+    "assault-1": {
+      "loss": 142,
+      "win": 157,
+      "limit": 1
+    },
+    "assault-2": {
+      "loss": 144,
+      "win": 155,
+      "limit": 1
+    },
+    "assault-3": {
+      "loss": 146,
+      "win": 153,
+      "limit": 1
+    },
+    "sol-1": {
+      "loss": 151,
+      "win": 148,
+      "limit": 1
+    },
+    "sol-2": {
+      "loss": 145,
+      "win": 154,
+      "limit": 1
+    },
+    "sol-3": {
+      "loss": 140,
+      "win": 159,
+      "limit": 1
+    }
+  },
+  "paired": {
+    "assault-1": {
+      "n": 299,
+      "delta_pp": 1.0033444816053512,
+      "lo_pp": -2.2777651658181073,
+      "hi_pp": 4.28445412902881,
+      "gained": 14,
+      "lost": 11
+    },
+    "assault-2": {
+      "n": 299,
+      "delta_pp": 0.33444816053511706,
+      "lo_pp": -1.635037807725947,
+      "hi_pp": 2.3039341287961816,
+      "gained": 5,
+      "lost": 4
+    },
+    "assault-3": {
+      "n": 299,
+      "delta_pp": -0.33444816053511706,
+      "lo_pp": -2.3039341287961816,
+      "hi_pp": 1.635037807725947,
+      "gained": 4,
+      "lost": 5
+    },
+    "sol-1": {
+      "n": 299,
+      "delta_pp": -2.0066889632107023,
+      "lo_pp": -5.2153648966520745,
+      "hi_pp": 1.2019869702306694,
+      "gained": 9,
+      "lost": 15
+    },
+    "sol-2": {
+      "n": 299,
+      "delta_pp": 0.0,
+      "lo_pp": -2.6264693462723847,
+      "hi_pp": 2.6264693462723847,
+      "gained": 8,
+      "lost": 8
+    },
+    "sol-3": {
+      "n": 299,
+      "delta_pp": 1.6722408026755853,
+      "lo_pp": -0.497220091078791,
+      "hi_pp": 3.8417016964299613,
+      "gained": 8,
+      "lost": 3
+    }
+  },
+  "actual_games": 2112,
+  "seconds": 73.93882307800004,
+  "status": "complete",
+  "diagnostics_excluded": true,
+  "bracket": "B3",
+  "technical_limits": 7,
+  "valid_games": 2093,
+  "commander_played": "Not recorded by this runner; commander excluded from card observations.",
+  "tutor_scope": "Access events marked tutor, including hand tutors; tutor costs and names may be incomplete in the pilot.",
+  "cohort": "V4 B3 matched seven-arm cohort; diagnostic games excluded"
+}
