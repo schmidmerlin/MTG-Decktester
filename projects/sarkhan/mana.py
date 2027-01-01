@@ -28,7 +28,7 @@ FETCH = {"Prismatic Vista": {"Basic"}, "Scalding Tarn": {"Island", "Mountain"}}
 def land_colors(name, other_lands):
     if name in MODAL:
         return MODAL[name][1]
-    colors = DUALS.get(name, "")
+    colors = BASICS.get(name, DUALS.get(name, ""))
     types = set().union(*(TYPES.get(n, set()) for n in other_lands))
     if name == "Riverpyre Verge" and types & {"Island", "Mountain"}:
         colors += "U"
@@ -86,3 +86,38 @@ def restricted_sources(name, uid, *, dragons=0, opponents_colors="UR", chosen="D
     if name == "Fellwar Stone":
         return [Source(uid, tuple(opponents_colors))] if opponents_colors else []
     return []
+
+
+def filtered_payment(symbols, sources, pool, filters, **spell):
+    """Plan payments including one filtering activation per selected permanent.
+
+    filters are (uid, input symbols, possible outputs). Inputs are paid before
+    the filter is tapped, so a filter cannot fund its own activation.
+    """
+    from itertools import permutations
+    direct = payment_plan(symbols, sources, pool, **spell)
+    if direct is not None:
+        return direct
+
+    def search(remaining_sources, floating, available, spent):
+        result = payment_plan(symbols, remaining_sources, floating, **spell)
+        if result is not None:
+            used, rest = result
+            return spent + used, rest
+        for index, (uid, cost, outputs) in enumerate(available):
+            others = [s for s in remaining_sources if s.key != uid]
+            activation = payment_plan(cost, others, floating)
+            if activation is None:
+                continue
+            used, rest = activation
+            used_ids = {s.key for s, _ in used} | {uid}
+            rest_sources = [s for s in remaining_sources if s.key not in used_ids]
+            rest_filters = [f for f in available if f[0] not in used_ids]
+            for output in outputs:
+                result = search(rest_sources, tuple(rest) + tuple(output), rest_filters,
+                                spent + used + [(Source(uid, (output,)), output)])
+                if result is not None:
+                    return result
+        return None
+
+    return search(list(sources), tuple(pool), list(filters), [])
