@@ -1,0 +1,77 @@
+"""Sarkhan event handlers for the Lab table.
+
+The host must call dragon_entered after a permanent resolves, and cleanup_sarkhan
+at cleanup. This module does not by itself implement a complete deck pilot.
+"""
+from .rules import COMMANDER, snapshot, apply_sarkhan_copy, restore_sarkhan
+
+DRAGON = "Dragon"
+
+
+class SarkhanEvents:
+    def init_sarkhan_events(self):
+        self.dragon_pending = []
+        self.sarkhan_originals = {}
+
+    def dragon_name(self, piece):
+        return getattr(piece, "copied_from", None) or self.labels.get(piece.uid, "")
+
+    def is_dragon(self, piece):
+        return DRAGON in getattr(piece, "subtypes", ())
+
+    def dragon_entered(self, entering):
+        if self.owner(entering) != 0 or not self.is_dragon(entering):
+            return
+        name = self.dragon_name(entering)
+        for source in list(self.pieces(0)):
+            source_name = self.dragon_name(source)
+            if source_name == COMMANDER and source.uid != entering.uid:
+                # Capture the entering object. If it leaves, use its last known
+                # copiable characteristics, represented by this snapshot.
+                target = snapshot(entering, name)
+                def copy(source=source, target=target):
+                    if self.owner(source) != 0 or not self.choose_sarkhan_copy(source, target):
+                        return
+                    self.sarkhan_originals.setdefault(source.uid, snapshot(source, COMMANDER))
+                    apply_sarkhan_copy(source, target)
+                    source.subtypes = getattr(target, "subtypes", frozenset({DRAGON}))
+                    self.note("sarkhan_copy", source=source.uid, copied=target.name)
+                self.dragon_pending.append(copy)
+            if source_name == "Ganax, Astral Hunter":
+                self.dragon_pending.append(lambda: self.make_treasure())
+            if source_name == "Scourge of Valkas":
+                def scourge(source=source):
+                    count = sum(self.is_dragon(p) for p in self.pieces(0))
+                    self.dragon_damage(source, count)
+                self.dragon_pending.append(scourge)
+            if source_name == "Dragon Tempest":
+                def tempest(entering=entering):
+                    count = sum(self.is_dragon(p) for p in self.pieces(0))
+                    self.dragon_damage(entering, count)
+                self.dragon_pending.append(tempest)
+        for source in list(self.pieces(0)):
+            if self.dragon_name(source) == "Terror of the Peaks" and source.uid != entering.uid:
+                self.dragon_pending.append(
+                    lambda source=source, entering=entering:
+                    self.dragon_damage(source, entering.power))
+
+    def choose_sarkhan_copy(self, source, target):
+        return True
+
+    def resolve_dragon_events(self):
+        while self.dragon_pending:
+            self.dragon_pending.pop(0)()
+
+    def cleanup_sarkhan(self):
+        for source in self.pieces(0):
+            original = self.sarkhan_originals.get(source.uid)
+            if original:
+                restore_sarkhan(source, original)
+                source.subtypes = frozenset({"Human", "Shaman"})
+        self.sarkhan_originals.clear()
+
+    def make_treasure(self):
+        raise NotImplementedError("Host must create a Treasure token")
+
+    def dragon_damage(self, source, amount):
+        raise NotImplementedError("Host must choose a legal target and deal damage")
