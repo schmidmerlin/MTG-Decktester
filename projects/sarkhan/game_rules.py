@@ -71,7 +71,21 @@ class SarkhanEvents:
                     self.dragon_damage(source, entering.power))
 
     def choose_sarkhan_copy(self, source, target):
-        return True
+        # Preserve a stronger current copy. A flying body is valuable when
+        # Sarkhan can attack this combat; the cost reduction matters mainly
+        # while other Dragon spells remain in hand.
+        if self.dragon_name(source) == target.name:
+            return False
+        current = source.base_power + 2 * ("flying" in source.base_traits)
+        future = target.power + 2 * ("flying" in target.traits)
+        if target.name in {"Terror of the Peaks", "Scourge of the Throne",
+                           "Ancient Copper Dragon", "Ancient Silver Dragon",
+                           "Goldspan Dragon", "Utvara Hellkite", "Twinflame Tyrant"}:
+            future += 3
+        if source.uid not in self.sarkhan_originals:
+            future -= sum("Dragon" in self.data[n]["type_line"].split()
+                          for n in getattr(self, "hand", ()) if n in getattr(self, "data", {})) * .5
+        return future > current
 
     def resolve_dragon_events(self):
         processed = 0
