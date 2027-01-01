@@ -302,6 +302,6 @@ class CardInteractions(unittest.TestCase):
         t.play_land("Cori Mountain Monastery")
         for _ in range(3):
             t.play_land("Mountain")
-        t.utility_actions()
+        t.activate_cori_after_main()
         self.assertIn("Goldspan Dragon", t.exile)
         self.assertIn("Goldspan Dragon", t.exiled_play)
