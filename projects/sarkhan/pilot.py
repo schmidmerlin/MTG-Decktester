@@ -930,7 +930,19 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             for _ in range(self.trigger_count(x)):
                 self.make_treasure()
         if i != 0 and self.owner(x) == 0 and self.value(x) >= 5 and "Deflecting Swat" in self.hand:
-            alternatives = [p for p in self.pieces() if p is not x and self.removal_legal(i, p)]
+            scope, _ = self.removal_spec(i)
+            # The Lab may already have consumed the opponent's answer when
+            # targeted() is called. In that case preserve the original target's
+            # permanent type as a conservative proxy for the spell's scope.
+            def legal_redirect(p):
+                if p is x or not self.legal(p, mode, i):
+                    return False
+                if scope == "any":
+                    return True
+                if scope != "unavailable":
+                    return scope in p.card_types
+                return bool(set(p.card_types) & set(x.card_types))
+            alternatives = [p for p in self.pieces() if legal_redirect(p)]
             if alternatives and self.answer(0, "protect", "targeted"):
                 redirected = max(alternatives, key=lambda p: (self.owner(p) != 0, self.value(p)))
                 self.note("redirect", original=x.uid, target=redirected.uid)
