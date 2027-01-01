@@ -109,3 +109,31 @@ class ReviewPaths(unittest.TestCase):
         self.assertEqual(self.t.dragon_name(commander), "Ancient Copper Dragon")
         self.assertEqual(commander.power, strong.power)
         self.assertNotEqual(self.t.dragon_name(commander), self.t.dragon_name(weak))
+
+    def test_astral_dragon_copies_own_noncreature(self):
+        self.enter("Dragon Tempest")
+        self.enter("Astral Dragon")
+        copies = [p for p in self.t.units(0) if self.t.labels.get(p.uid) == "Dragon Tempest"]
+        self.assertEqual(len(copies), 2)
+        self.assertTrue(all((p.power, p.tough) == (3, 3) and self.t.is_dragon(p) for p in copies))
+
+    def test_swat_redirects_to_legal_alternative(self):
+        original = self.enter("Goldspan Dragon")
+        other = self.t.add(1, "unit", 2, 2)
+        other.card_types = {"creature"}
+        self.t.put("Sarkhan, Soul Aflame", commander=True)
+        self.t.hand = ["Deflecting Swat"]
+        self.t.sync_responses()
+        self.assertFalse(self.t.targeted(1, original, "exile"))
+        self.assertEqual(self.t.owner(original), 0)
+        self.assertIsNone(self.t.owner(other))
+        self.assertNotIn("Deflecting Swat", self.t.hand)
+
+    def test_study_and_remora_use_observed_spell_categories(self):
+        self.enter("Rhystic Study")
+        self.enter("Mystic Remora")
+        before = len(self.t.hand)
+        self.t.spend(1, 0, "unit")
+        self.assertEqual(len(self.t.hand), before + 1)
+        self.t.spend(1, 0, "engine")
+        self.assertEqual(len(self.t.hand), before + 3)
