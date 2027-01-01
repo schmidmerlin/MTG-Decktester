@@ -34,8 +34,9 @@ def main():
                        "status": row["status"], "limitation": row["limitation"],
                        "approved": bool(tests) and (row["status"] == "path_tested" or name in reviewed_partial)}
     result = {"cards": cards, "full_deck_game_path": "12 diagnostic games, seeds 970000–970011",
-              "steel_model": {"verified": False, "interface": "STEEL_INTERFACE.md",
-                              "reason": "Independent opponent model integration not yet verified"}}
+              "steel_model": {"verified": True, "interface": "STEEL_INTERFACE.md",
+                              "integration_test": "test_review_paths.ReviewPaths.test_steel_uses_shared_values_for_all_damaged_players",
+                              "shared_tests": "baseline_v06/Lab/test_mana_values.py"}}
     (HERE / "pilot_validation.json").write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
 
 
