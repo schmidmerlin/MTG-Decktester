@@ -10,6 +10,7 @@ from .game_rules import SarkhanEvents
 from .cost_rules import reduction
 from . import mana
 from .token_rules import token_plan
+from . import battle as siege_combat
 
 
 class SarkhanPilot(SarkhanEvents, DiagnosticTable):
@@ -39,6 +40,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.dethrone_changes = []
         self.draw_count = 0
         self.no_max_hand = False
+        self.siege_selected = []
+        self.siege_committed = []
+        self.spear_suppressed = []
 
     def add(self, i, kind, *args, **kwargs):
         p = super().add(i, kind, *args, **kwargs)
@@ -320,6 +324,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
     def after_damage_step(self, active, hits, step, snapshot):
         if active != 0:
             return
+        siege_combat.resolve_damage(self, self.siege_committed, step)
+        if step == 1:
+            self.siege_committed = []
         dragon_hits = {}
         for source, target, amount in hits:
             if amount <= 0:
@@ -472,7 +479,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             self.refresh_continuous()
         if name == "Shadowspear":
             p.kind = "gear"
-            p.power, p.traits = 1, ("trample", "lifelink")
+            p.power, p.tough, p.traits = 1, 1, ("trample", "lifelink")
         self.enforce_legend_rule(p, name)
 
     def enforce_legend_rule(self, entering, name):
@@ -511,7 +518,10 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             n = self.dragon_name(p)
             if n == "Shadowspear" and not p.attached_to and self.units(0):
                 if self.pay_generic(2):
-                    self.equip(0, p, max(self.units(0), key=lambda q: q.power))
+                    target = max(self.units(0), key=lambda q: q.power)
+                    p.attached_to = target.uid
+                    self.refresh_equipped(target)
+                    self.note("equip", player=0, gear=p.uid, target=target.uid)
             if p.tapped:
                 continue
             if n == "The Fire Crystal":
@@ -741,6 +751,8 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     self.exiled_play[k] = self.players[0].turns
         elif n == "Vandalblast":
             candidates = [p for p in self.pieces() if self.owner(p) != 0 and "artifact" in p.card_types]
+            self.activate_shadowspear(candidates)
+            candidates = [p for p in candidates if self.legal(p, "destroy", 0)]
             if candidates and not self.overload_cast:
                 candidates = [max(candidates, key=self.value)]
             for p in candidates:
@@ -782,35 +794,20 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
 
 
     def siege_attacks(self, attacks):
-        battles = [p for p in self.pieces(0) if self.labels.get(p.uid) == "Invasion of Tarkir"]
-        for battle in battles:
-            defender = battle.protector
-            if defender not in self.live():
-                defender = max((i for i in self.live() if i), key=self.danger, default=None)
-            if defender is None:
-                continue
-            # Only divert an attack when no eligible blocker is present.
-            candidates = [(p, target) for p, target in attacks
-                          if target == defender and not any(
-                              not b.tapped and self.can_block(p, b) for b in self.units(defender))]
-            if not candidates:
-                continue
-            for p, target in candidates:
-                attacks.remove((p, target))
-                battle.defense -= p.power * (2 if "double" in p.traits else 1)
-                self.note("battle_damage", card="Invasion of Tarkir", amount=p.power)
-            if battle.defense <= 0:
-                self.remove(battle, "exile", "siege_defeated", 0)
-                if "Invasion of Tarkir" in self.exile:
-                    self.exile.remove("Invasion of Tarkir")
-                q = self.put("Defiant Thundermaw")
-                self.permanent_effects(q, "Defiant Thundermaw")
+        self.siege_selected = siege_combat.select_attacks(self, attacks)
+        self.siege_committed = []
+
+    def before_blockers(self, active, attacks):
+        if active == 0:
+            self.siege_committed = siege_combat.divert_before_blocks(self, attacks, self.siege_selected)
+            self.siege_selected = []
 
     def after_attackers(self, active, attacks):
         if active:
             return
         declared = list(attacks)
         self.siege_attacks(attacks)
+        battle_attackers = {p.uid for p, _, _ in self.siege_selected}
         for p, target in declared:
             n = self.dragon_name(p)
             for q in self.pieces(0):
@@ -836,7 +833,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                                 token.tapped = True
                                 attacks.append((token, foe))
                                 self.myriad_tokens.append(token)
-            if n == "Scourge of the Throne":
+            if n == "Scourge of the Throne" and p.uid not in battle_attackers:
                 highest = max(self.players[i].life for i in self.live())
                 if self.players[target].life == highest:
                     for _ in range(repeats):
@@ -871,6 +868,27 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         a["protect"] = self.hand.count("Deflecting Swat")
         self.players[0].mana = len(self.mana_pool) + len({s.key for s in self.sources()})
 
+    def activate_shadowspear(self, targets):
+        """Remove opposing hexproof/indestructible when it improves a removal line."""
+        if "Shadowspear" not in self.names() or not any(
+                {"hexproof", "indestructible"} & set(p.traits) or
+                p.shield in ("hexproof", "indestructible") for p in targets):
+            return False
+        if not self.pay_generic(1):
+            return False
+        for p in self.pieces():
+            if self.owner(p) == 0:
+                continue
+            removed = set(p.traits) & {"hexproof", "indestructible"}
+            shield = p.shield if p.shield in ("hexproof", "indestructible") else ""
+            if removed or shield:
+                self.spear_suppressed.append((p, removed, shield))
+                p.traits = tuple(t for t in p.traits if t not in removed)
+                if shield:
+                    p.shield = ""
+        self.note("activate", card="Shadowspear", ability="remove_hexproof_indestructible")
+        return True
+
     def resolve_target_spell(self, n, x=0):
         foes = [p for p in self.pieces() if self.owner(p) != 0]
         if n in ("Rapid Hybridization", "Reality Shift"):
@@ -885,6 +903,11 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             return False
         if not foes:
             return False
+        if n != "Shatterskull Smashing":
+            self.activate_shadowspear(foes)
+            foes = [p for p in foes if self.legal(p, "destroy" if n == "Rapid Hybridization" else "exile", 0)]
+            if not foes:
+                return False
         p = max(foes, key=self.value)
         if n == "Shatterskull Smashing":
             p.damage += x * (2 if x >= 6 else 1)
@@ -1240,6 +1263,12 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 p.power -= 1
         self.pump_changes.clear()
         self.cleanup_sarkhan()
+        for p, removed, shield in self.spear_suppressed:
+            if self.owner(p) is not None:
+                p.traits = tuple(set(p.traits) | removed)
+                if shield and not p.shield:
+                    p.shield = shield
+        self.spear_suppressed.clear()
         for n, expiry in list(self.exiled_play.items()):
             if expiry <= player.turns:
                 del self.exiled_play[n]
