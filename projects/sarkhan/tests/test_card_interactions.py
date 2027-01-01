@@ -137,3 +137,166 @@ class CardInteractions(unittest.TestCase):
         before = t.names().count("@Treasure")
         self.assertFalse(t.cast_card("Ancient Copper Dragon"))
         self.assertEqual(t.names().count("@Treasure"), before)
+
+    def test_steel_hellkite_uses_modeled_mana_values(self):
+        t = self.t
+        steel = self.enter("Steel Hellkite")
+        target = t.add(1, "unit", 2, 2)
+        target.model_mana_value = 2
+        other = t.add(1, "engine")
+        other.model_mana_value = 2
+        t.play_land("Mountain")
+        t.play_land("Mountain")
+        t.after_damage_step(0, [(steel, 1, 5)], 1, None)
+        self.assertIsNone(t.owner(target))
+        self.assertIsNone(t.owner(other))
+        self.assertTrue(steel.hellkite_used)
+
+    def test_ancient_copper_combat_damage_creates_treasures(self):
+        t = self.t
+        dragon = self.enter("Ancient Copper Dragon")
+        t.r.seed(1)
+        t.after_damage_step(0, [(dragon, 1, 6)], 1, None)
+        self.assertGreaterEqual(t.names().count("@Treasure"), 1)
+        self.assertLessEqual(t.names().count("@Treasure"), 20)
+
+    def test_ancient_silver_draws_and_removes_hand_limit(self):
+        t = self.t
+        dragon = self.enter("Ancient Silver Dragon")
+        t.library = ["Island"] * 30
+        t.hand = []
+        t.after_damage_step(0, [(dragon, 1, 8)], 1, None)
+        self.assertGreater(len(t.hand), 0)
+        self.assertTrue(t.no_max_hand)
+
+    def test_iymrith_refills_to_three(self):
+        t = self.t
+        dragon = self.enter("Iymrith, Desert Doom")
+        t.hand = []
+        t.library = ["Island"] * 10
+        t.after_damage_step(0, [(dragon, 1, 5)], 1, None)
+        self.assertEqual(len(t.hand), 3)
+
+    def test_goldspan_attack_creates_treasure(self):
+        t = self.t
+        dragon = self.enter("Goldspan Dragon")
+        t.after_attackers(0, [(dragon, 1)])
+        self.assertEqual(t.names().count("@Treasure"), 1)
+
+    def test_utvara_attack_creates_dragon(self):
+        t = self.t
+        self.enter("Utvara Hellkite")
+        dragon = self.enter("Goldspan Dragon")
+        t.after_attackers(0, [(dragon, 1)])
+        self.assertTrue(any(t.labels.get(p.uid) == "@Dragon" for p in t.pieces(0)))
+
+    def test_scourge_extra_combat_only_first_attack(self):
+        t = self.t
+        dragon = self.enter("Scourge of the Throne")
+        t.after_attackers(0, [(dragon, 1)])
+        t.after_attackers(0, [(dragon, 1)])
+        self.assertEqual(t.extra_combats, 1)
+
+    def test_sarkhan_ascendant_grows_when_dragon_enters(self):
+        t = self.t
+        s = self.enter("Sarkhan, Dragon Ascendant")
+        power = s.power
+        self.enter("Goldspan Dragon")
+        self.assertEqual(s.power, power + 1)
+        self.assertTrue(t.is_dragon(s))
+
+    def test_kindred_draws_on_entry_and_attack(self):
+        t = self.t
+        self.enter("Kindred Discovery")
+        t.library = ["Island"] * 10
+        t.hand = []
+        dragon = self.enter("Goldspan Dragon")
+        self.assertEqual(len(t.hand), 1)
+        t.after_attackers(0, [(dragon, 1)])
+        self.assertEqual(len(t.hand), 2)
+
+    def test_kozilek_cast_creates_mana_spawn(self):
+        t = self.t
+        self.enter("Kozilek's Unsealing")
+        t.hand = ["Goldspan Dragon"]
+        for _ in range(5):
+            t.play_land("Mountain")
+        self.assertTrue(t.cast_card("Goldspan Dragon"))
+        self.assertEqual(t.names().count("@Spawn"), 2)
+
+    def test_maelstrom_tutors_to_hand(self):
+        t = self.t
+        t.library = ["Goldspan Dragon"]
+        t.play_land("Maelstrom of the Spirit Dragon")
+        for _ in range(4):
+            t.play_land("Mountain")
+        t.utility_actions()
+        self.assertIn("Goldspan Dragon", t.hand)
+        self.assertTrue(any(e["event"] == "tutor_draw" for e in t.log))
+
+    def test_haven_returns_dragon_from_graveyard(self):
+        t = self.t
+        t.graveyard = ["Goldspan Dragon"]
+        t.play_land("Haven of the Spirit Dragon")
+        t.play_land("Mountain")
+        t.play_land("Mountain")
+        t.utility_actions()
+        self.assertIn("Goldspan Dragon", t.hand)
+        self.assertFalse(t.graveyard)
+
+    def test_fiery_islet_draws(self):
+        t = self.t
+        t.library = ["Goldspan Dragon", "Island"]
+        t.play_land("Fiery Islet")
+        t.play_land("Mountain")
+        t.utility_actions()
+        self.assertIn("Island", t.hand)
+
+    def test_cavern_uncounterable_dragon(self):
+        t = self.t
+        t.play_land("Cavern of Souls")
+        for _ in range(4):
+            t.play_land("Mountain")
+        t.hand = ["Goldspan Dragon"]
+        t.counter_development = lambda *args: True
+        self.assertTrue(t.cast_card("Goldspan Dragon"))
+        self.assertIn("Goldspan Dragon", t.names())
+
+    def test_arena_exert_grants_haste_and_skips_untap(self):
+        t = self.t
+        t.play_land("Mountain")
+        t.play_land("Arena of Glory")
+        for _ in range(3):
+            t.play_land("Mountain")
+        t.hand = ["Goldspan Dragon"]
+        self.assertTrue(t.cast_card("Goldspan Dragon"))
+        arena = next(p for p in t.pieces(0) if t.labels.get(p.uid) == "Arena of Glory")
+        self.assertTrue(arena.tapped)
+
+    def test_siege_can_transform_when_unblocked(self):
+        t = self.t
+        battle = self.enter("Invasion of Tarkir")
+        battle.protector = 1
+        dragon = self.enter("Ancient Copper Dragon")
+        attacks = [(dragon, 1)]
+        t.siege_attacks(attacks)
+        self.assertFalse(attacks)
+        self.assertTrue(any(t.labels.get(p.uid) == "Defiant Thundermaw" for p in t.pieces(0)))
+
+    def test_dragon_only_mana_cannot_cast_non_dragon(self):
+        t = self.t
+        t.dragon_mana = list("RRRUU")
+        self.assertIsNone(t.payment("Counterspell"))
+        self.assertIsNone(t.payment("Sarkhan, Soul Aflame"))
+        self.assertIsNotNone(t.payment("Ganax, Astral Hunter"))
+
+    def test_cori_exiles_top_card_until_next_turn(self):
+        t = self.t
+        t.library = ["Goldspan Dragon"]
+        t.play_land("Island")
+        t.play_land("Cori Mountain Monastery")
+        for _ in range(3):
+            t.play_land("Mountain")
+        t.utility_actions()
+        self.assertIn("Goldspan Dragon", t.exile)
+        self.assertIn("Goldspan Dragon", t.exiled_play)
