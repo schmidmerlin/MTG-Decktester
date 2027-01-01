@@ -52,12 +52,6 @@ class FullPilot(ZurgoDefenseRules, ResourceRules, LandAbilities, AbilityRules, S
         if not hasattr(self, '_piece_owners'):
             self._piece_owners = {}
         self._piece_owners[id(x)] = i
-        # Lab opponents have abstract permanents. Preserve an explicit mana
-        # value for effects such as Despark, independent of current buffs.
-        if i != 0:
-            x.mana_value = (max(1, min(7, power)) if kind == 'unit' else
-                            {'mana_rock': 2, 'engine': 4, 'part': 3, 'stax': 3,
-                             'gear': 2, 'land': 0}.get(kind, 3))
         return x
 
     def owner(self, piece):
