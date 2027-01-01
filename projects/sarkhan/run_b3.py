@@ -1,6 +1,8 @@
 """B3 entry point. Statistical runs require full game-path validation."""
 import argparse
 import json
+import subprocess
+import sys
 from pathlib import Path
 from .preflight import check
 
@@ -19,6 +21,10 @@ def main():
         parser.error("Diagnostics are limited to 12 games")
     if not args.diagnostic and not readiness["ready"]:
         parser.exit(2, "B3 blocked: full-deck validation is incomplete.\n")
+    if not args.diagnostic:
+        # Evidence must still pass on the current checkout before a statistical run.
+        subprocess.run([sys.executable, "-m", "unittest", "discover", "-s",
+                        "projects/sarkhan/tests", "-q"], check=True)
     # This module must implement game(seed, seat) on the real Lab path.
     from .pilot import game
     from collections import Counter
