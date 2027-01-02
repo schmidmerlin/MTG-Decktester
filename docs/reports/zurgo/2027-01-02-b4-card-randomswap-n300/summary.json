@@ -1,0 +1,15 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Zurgo B4 \u00b7 Card randomswap N300",
+  "completed": 300,
+  "wins": 71,
+  "overall_wr": 23.666666666666668,
+  "overall_lo": 19.208870391653036,
+  "overall_hi": 28.790326092839713,
+  "outcomes": {
+    "loss": 229,
+    "win": 71
+  },
+  "technical_limits": 0,
+  "description": "Baseline card table: 300 valid games. IN and OUT effects are averaged over the opposite pool."
+}

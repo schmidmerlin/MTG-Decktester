@@ -1,0 +1,137 @@
+{
+  "description": "Focused game paths for the approved Zurgo randomswap",
+  "cards": {
+    "Welcoming Vampire": {
+      "rules": [
+        "projects/zurgo/randomswap_rules.py",
+        "projects/zurgo/randomswap_candidates.json"
+      ],
+      "tests": [
+        "projects/zurgo/randomswap_tests.py::RandomswapTests.test_vampire_once_per_turn_and_reset"
+      ]
+    },
+    "Kira Nerys, Firebrand": {
+      "rules": [
+        "projects/zurgo/randomswap_rules.py",
+        "projects/zurgo/randomswap_candidates.json"
+      ],
+      "tests": [
+        "projects/zurgo/randomswap_tests.py::RandomswapTests.test_kira_buff_and_entry_attacking"
+      ]
+    },
+    "Winota, Joiner of Forces": {
+      "rules": [
+        "projects/zurgo/randomswap_rules.py",
+        "projects/zurgo/randomswap_candidates.json"
+      ],
+      "tests": [
+        "projects/zurgo/randomswap_tests.py::RandomswapTests.test_winota_looks_six_and_enters_attacking"
+      ]
+    },
+    "Mardu Ascendancy": {
+      "rules": [
+        "projects/zurgo/randomswap_rules.py",
+        "projects/zurgo/randomswap_candidates.json"
+      ],
+      "tests": [
+        "projects/zurgo/randomswap_tests.py::RandomswapTests.test_mardu_attack_and_sacrifice"
+      ]
+    },
+    "Alesha, Who Smiles at Death": {
+      "rules": [
+        "projects/zurgo/randomswap_rules.py",
+        "projects/zurgo/randomswap_candidates.json"
+      ],
+      "tests": [
+        "projects/zurgo/randomswap_tests.py::RandomswapTests.test_alesha_returns_only_small_creatures_for_mana"
+      ]
+    },
+    "Goldnight Commander": {
+      "rules": [
+        "projects/zurgo/randomswap_rules.py",
+        "projects/zurgo/randomswap_candidates.json"
+      ],
+      "tests": [
+        "projects/zurgo/randomswap_tests.py::RandomswapTests.test_goldnight_team_pump"
+      ]
+    },
+    "Mirkwood Bats": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/mirkwood_bats_tests.py::MirkwoodBatsTests.test_cast_and_create_creature_and_treasure",
+        "projects/zurgo/mirkwood_bats_tests.py::MirkwoodBatsTests.test_sacrifice_token_only",
+        "projects/zurgo/mirkwood_bats_tests.py::MirkwoodBatsTests.test_death_and_opponent_tokens_do_not_trigger",
+        "projects/zurgo/mirkwood_bats_tests.py::MirkwoodBatsTests.test_batch_and_delney"
+      ]
+    },
+    "Impact Tremors": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_impact_tremors_triggers_for_each_token"
+      ]
+    },
+    "Warren Soultrader": {
+      "rules": [
+        "projects/zurgo/review_rules.py",
+        "projects/zurgo/integration_resources.py"
+      ],
+      "tests": [
+        "projects/zurgo/randomswap_tests.py::RandomswapTests.test_existing_candidates_have_live_cast_paths"
+      ]
+    },
+    "Ranger-Captain of Eos": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/sideboard_path_tests.py::SideboardPathTests.test_ranger_tutors_and_protects_payoff"
+      ]
+    },
+    "Mayhem Devil": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_mayhem_path"
+      ]
+    },
+    "Clever Concealment": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_clever_path"
+      ]
+    },
+    "Yawgmoth, Thran Physician": {
+      "rules": [
+        "projects/zurgo/integration_spells.py",
+        "projects/zurgo/integration_cards.py",
+        "projects/zurgo/integration_combat.py",
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/non_gc_tests.py::NonGcTests.test_yawgmoth_path"
+      ]
+    },
+    "Mondrak, Glory Dominus": {
+      "rules": [
+        "projects/zurgo/review_rules.py",
+        "projects/zurgo/integration_resources.py"
+      ],
+      "tests": [
+        "projects/zurgo/randomswap_tests.py::RandomswapTests.test_existing_candidates_have_live_cast_paths"
+      ]
+    }
+  }
+}

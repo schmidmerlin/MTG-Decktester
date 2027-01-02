@@ -1,0 +1,27 @@
+{
+  "incoming": [
+    "Welcoming Vampire",
+    "Kira Nerys, Firebrand",
+    "Mirkwood Bats",
+    "Winota, Joiner of Forces",
+    "Impact Tremors",
+    "Mardu Ascendancy",
+    "Alesha, Who Smiles at Death",
+    "Goldnight Commander",
+    "Warren Soultrader",
+    "Ranger-Captain of Eos",
+    "Mayhem Devil",
+    "Clever Concealment",
+    "Yawgmoth, Thran Physician",
+    "Mondrak, Glory Dominus"
+  ],
+  "outgoing": [
+    "Endless Foot Assault",
+    "Phyrexian Altar",
+    "Gamble",
+    "Myrel, Shield of Argive",
+    "Warleader's Call",
+    "Viscera Seer"
+  ],
+  "design": "300 per IN, 300 balanced subset per OUT; 50 per pair, exploratory"
+}

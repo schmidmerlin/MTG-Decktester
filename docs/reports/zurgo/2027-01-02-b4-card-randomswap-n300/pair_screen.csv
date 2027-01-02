@@ -1,0 +1,85 @@
+incoming,outgoing,n,unique_seeds,baseline_wr,variant_wr,delta_pp,ci_low,ci_high
+Welcoming Vampire,Endless Foot Assault,50,50,22.0,20.0,-2.0,-6.0,0.0
+Welcoming Vampire,Phyrexian Altar,50,50,24.0,24.0,0.0,0.0,0.0
+Welcoming Vampire,Gamble,50,50,20.0,20.0,0.0,0.0,0.0
+Welcoming Vampire,"Myrel, Shield of Argive",50,50,22.0,22.0,0.0,0.0,0.0
+Welcoming Vampire,Warleader's Call,50,50,24.0,22.0,-2.0,-10.0,4.0
+Welcoming Vampire,Viscera Seer,50,50,30.0,30.0,0.0,0.0,0.0
+"Kira Nerys, Firebrand",Endless Foot Assault,50,50,30.0,30.0,0.0,0.0,0.0
+"Kira Nerys, Firebrand",Phyrexian Altar,50,50,22.0,24.0,2.0,0.0,6.0
+"Kira Nerys, Firebrand",Gamble,50,50,24.0,22.0,-2.0,-6.0,0.0
+"Kira Nerys, Firebrand","Myrel, Shield of Argive",50,50,20.0,24.0,4.0,0.0,10.0
+"Kira Nerys, Firebrand",Warleader's Call,50,50,22.0,22.0,0.0,0.0,0.0
+"Kira Nerys, Firebrand",Viscera Seer,50,50,24.0,24.0,0.0,0.0,0.0
+Mirkwood Bats,Endless Foot Assault,50,50,24.0,22.0,-2.0,-6.0,0.0
+Mirkwood Bats,Phyrexian Altar,50,50,30.0,30.0,0.0,0.0,0.0
+Mirkwood Bats,Gamble,50,50,22.0,24.0,2.0,0.0,6.0
+Mirkwood Bats,"Myrel, Shield of Argive",50,50,24.0,24.0,0.0,0.0,0.0
+Mirkwood Bats,Warleader's Call,50,50,20.0,22.0,2.0,0.0,6.0
+Mirkwood Bats,Viscera Seer,50,50,22.0,24.0,2.0,0.0,6.0
+"Winota, Joiner of Forces",Endless Foot Assault,50,50,22.0,22.0,0.0,0.0,0.0
+"Winota, Joiner of Forces",Phyrexian Altar,50,50,24.0,24.0,0.0,0.0,0.0
+"Winota, Joiner of Forces",Gamble,50,50,30.0,30.0,0.0,0.0,0.0
+"Winota, Joiner of Forces","Myrel, Shield of Argive",50,50,22.0,22.0,0.0,0.0,0.0
+"Winota, Joiner of Forces",Warleader's Call,50,50,24.0,24.0,0.0,0.0,0.0
+"Winota, Joiner of Forces",Viscera Seer,50,50,20.0,16.0,-4.0,-10.0,0.0
+Impact Tremors,Endless Foot Assault,50,50,20.0,20.0,0.0,-6.0,6.0
+Impact Tremors,Phyrexian Altar,50,50,22.0,24.0,2.0,0.0,6.0
+Impact Tremors,Gamble,50,50,24.0,22.0,-2.0,-10.0,4.0
+Impact Tremors,"Myrel, Shield of Argive",50,50,30.0,30.0,0.0,0.0,0.0
+Impact Tremors,Warleader's Call,50,50,22.0,22.0,0.0,0.0,0.0
+Impact Tremors,Viscera Seer,50,50,24.0,22.0,-2.0,-6.0,0.0
+Mardu Ascendancy,Endless Foot Assault,50,50,24.0,24.0,0.0,0.0,0.0
+Mardu Ascendancy,Phyrexian Altar,50,50,20.0,20.0,0.0,0.0,0.0
+Mardu Ascendancy,Gamble,50,50,22.0,22.0,0.0,-6.0,6.0
+Mardu Ascendancy,"Myrel, Shield of Argive",50,50,24.0,26.0,2.0,0.0,6.0
+Mardu Ascendancy,Warleader's Call,50,50,30.0,28.0,-2.0,-6.0,0.0
+Mardu Ascendancy,Viscera Seer,50,50,22.0,20.0,-2.0,-6.0,0.0
+"Alesha, Who Smiles at Death",Endless Foot Assault,50,50,22.0,22.0,0.0,0.0,0.0
+"Alesha, Who Smiles at Death",Phyrexian Altar,50,50,24.0,22.0,-2.0,-6.0,0.0
+"Alesha, Who Smiles at Death",Gamble,50,50,20.0,22.0,2.0,0.0,6.0
+"Alesha, Who Smiles at Death","Myrel, Shield of Argive",50,50,22.0,22.0,0.0,0.0,0.0
+"Alesha, Who Smiles at Death",Warleader's Call,50,50,24.0,28.0,4.0,0.0,10.0
+"Alesha, Who Smiles at Death",Viscera Seer,50,50,30.0,30.0,0.0,0.0,0.0
+Goldnight Commander,Endless Foot Assault,50,50,30.0,32.0,2.0,0.0,6.0
+Goldnight Commander,Phyrexian Altar,50,50,22.0,24.0,2.0,0.0,6.0
+Goldnight Commander,Gamble,50,50,24.0,22.0,-2.0,-6.0,0.0
+Goldnight Commander,"Myrel, Shield of Argive",50,50,20.0,24.0,4.0,0.0,10.0
+Goldnight Commander,Warleader's Call,50,50,22.0,22.0,0.0,0.0,0.0
+Goldnight Commander,Viscera Seer,50,50,24.0,24.0,0.0,0.0,0.0
+Warren Soultrader,Endless Foot Assault,50,50,24.0,24.0,0.0,0.0,0.0
+Warren Soultrader,Phyrexian Altar,50,50,30.0,30.0,0.0,0.0,0.0
+Warren Soultrader,Gamble,50,50,22.0,20.0,-2.0,-6.0,0.0
+Warren Soultrader,"Myrel, Shield of Argive",50,50,24.0,22.0,-2.0,-6.0,0.0
+Warren Soultrader,Warleader's Call,50,50,20.0,22.0,2.0,0.0,6.0
+Warren Soultrader,Viscera Seer,50,50,22.0,22.0,0.0,0.0,0.0
+Ranger-Captain of Eos,Endless Foot Assault,50,50,22.0,20.0,-2.0,-6.0,0.0
+Ranger-Captain of Eos,Phyrexian Altar,50,50,24.0,22.0,-2.0,-8.0,4.0
+Ranger-Captain of Eos,Gamble,50,50,30.0,30.0,0.0,0.0,0.0
+Ranger-Captain of Eos,"Myrel, Shield of Argive",50,50,22.0,20.0,-2.0,-6.0,0.0
+Ranger-Captain of Eos,Warleader's Call,50,50,24.0,22.0,-2.0,-6.0,0.0
+Ranger-Captain of Eos,Viscera Seer,50,50,20.0,18.0,-2.0,-6.0,0.0
+Mayhem Devil,Endless Foot Assault,50,50,20.0,18.0,-2.0,-6.0,0.0
+Mayhem Devil,Phyrexian Altar,50,50,22.0,18.0,-4.0,-12.0,2.0
+Mayhem Devil,Gamble,50,50,24.0,26.0,2.0,0.0,6.0
+Mayhem Devil,"Myrel, Shield of Argive",50,50,30.0,30.0,0.0,0.0,0.0
+Mayhem Devil,Warleader's Call,50,50,22.0,22.0,0.0,0.0,0.0
+Mayhem Devil,Viscera Seer,50,50,24.0,24.0,0.0,0.0,0.0
+Clever Concealment,Endless Foot Assault,50,50,24.0,22.0,-2.0,-6.0,0.0
+Clever Concealment,Phyrexian Altar,50,50,20.0,20.0,0.0,0.0,0.0
+Clever Concealment,Gamble,50,50,22.0,22.0,0.0,-6.0,6.0
+Clever Concealment,"Myrel, Shield of Argive",50,50,24.0,26.0,2.0,-4.0,8.0
+Clever Concealment,Warleader's Call,50,50,30.0,28.0,-2.0,-8.0,4.0
+Clever Concealment,Viscera Seer,50,50,22.0,22.0,0.0,0.0,0.0
+"Yawgmoth, Thran Physician",Endless Foot Assault,50,50,22.0,20.0,-2.0,-6.0,0.0
+"Yawgmoth, Thran Physician",Phyrexian Altar,50,50,24.0,22.0,-2.0,-6.0,0.0
+"Yawgmoth, Thran Physician",Gamble,50,50,20.0,20.0,0.0,0.0,0.0
+"Yawgmoth, Thran Physician","Myrel, Shield of Argive",50,50,22.0,20.0,-2.0,-6.0,0.0
+"Yawgmoth, Thran Physician",Warleader's Call,50,50,24.0,26.0,2.0,0.0,6.0
+"Yawgmoth, Thran Physician",Viscera Seer,50,50,30.0,30.0,0.0,0.0,0.0
+"Mondrak, Glory Dominus",Endless Foot Assault,50,50,30.0,32.0,2.0,0.0,6.0
+"Mondrak, Glory Dominus",Phyrexian Altar,50,50,22.0,24.0,2.0,-4.0,8.0
+"Mondrak, Glory Dominus",Gamble,50,50,24.0,22.0,-2.0,-6.0,0.0
+"Mondrak, Glory Dominus","Myrel, Shield of Argive",50,50,20.0,22.0,2.0,0.0,6.0
+"Mondrak, Glory Dominus",Warleader's Call,50,50,22.0,22.0,0.0,0.0,0.0
+"Mondrak, Glory Dominus",Viscera Seer,50,50,24.0,26.0,2.0,0.0,6.0
