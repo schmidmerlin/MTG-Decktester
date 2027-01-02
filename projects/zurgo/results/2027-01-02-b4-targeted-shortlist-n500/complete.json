@@ -1,0 +1,11 @@
+{
+  "attempts": 3532,
+  "outcomes": {
+    "loss": 2657,
+    "win": 873,
+    "limit": 2
+  },
+  "reference_valid": 530,
+  "variant_valid": 3000,
+  "elapsed_seconds": 37.67
+}

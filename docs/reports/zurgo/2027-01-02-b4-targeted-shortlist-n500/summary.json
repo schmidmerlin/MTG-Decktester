@@ -1,0 +1,15 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Zurgo B4 \u00b7 Targeted shortlist N500",
+  "completed": 500,
+  "wins": 125,
+  "overall_wr": 25.0,
+  "overall_lo": 21.404849674782103,
+  "overall_hi": 28.97636734829552,
+  "outcomes": {
+    "loss": 375,
+    "win": 125
+  },
+  "technical_limits": 2,
+  "description": "Reference table uses 500 games. Candidate ranking uses WR Drawn."
+}

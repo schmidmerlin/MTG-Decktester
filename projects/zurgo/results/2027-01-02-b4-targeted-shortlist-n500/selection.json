@@ -1,0 +1,19 @@
+{
+  "incoming": [
+    "Mirkwood Bats",
+    "Winota, Joiner of Forces",
+    "Warren Soultrader",
+    "Ranger-Captain of Eos",
+    "Chivalric Alliance",
+    "Hexing Squelcher"
+  ],
+  "outgoing": [
+    "Path to Exile",
+    "Ragavan, Nimble Pilferer",
+    "Gamble",
+    "Hammers of Moradin",
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+    "Belladonna Took"
+  ],
+  "method": "Six IN and six OUT, 500 valid games per card. Cyclic allocation gives 83 or 84 games per pairing. Reference seeds and seats are shared. Technical failures replaced with reserve seeds. Rank by WR Drawn."
+}
