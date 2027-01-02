@@ -1,0 +1,27 @@
+{
+  "incoming": [
+    "Hexing Squelcher",
+    "Mirkwood Bats",
+    "Winota, Joiner of Forces",
+    "Warren Soultrader",
+    "Ranger-Captain of Eos"
+  ],
+  "outgoing": [
+    "Dire Tactics",
+    "Talisman of Conviction",
+    "Swords to Plowshares",
+    "Ragavan, Nimble Pilferer",
+    "Skullclamp",
+    "Phyrexian Altar",
+    "Teferi's Protection",
+    "Gamble",
+    "Battle Angels of Tyr",
+    "Aurelia, the Warleader",
+    "Anguished Unmaking",
+    "Lightning Greaves",
+    "Grim Hireling",
+    "Sol Ring",
+    "Stadium Headliner"
+  ],
+  "method": "N1000 unchanged; all 75 pairs N30, then one finalist per IN N300 on separate seeds. Drawn WR only. Screen score is incoming Drawn WR shrunk with 20 pseudo-observations at the pooled IN screen WR, minus the OUT baseline Drawn WR. Exploratory, not a causal effect."
+}

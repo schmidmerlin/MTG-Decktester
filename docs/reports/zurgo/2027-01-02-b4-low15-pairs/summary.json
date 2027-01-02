@@ -1,0 +1,15 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Zurgo B4 \u00b7 Low 15 pairs",
+  "completed": 1000,
+  "wins": 237,
+  "overall_wr": 23.7,
+  "overall_lo": 21.16813642604165,
+  "overall_hi": 26.43315107029855,
+  "outcomes": {
+    "win": 237,
+    "loss": 763
+  },
+  "technical_limits": 3,
+  "description": "Unchanged N1000 reference, 75 N30 screens and five independent N300 finalists."
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "incoming": "Hexing Squelcher",
+    "outgoing": "Skullclamp",
+    "valid_games": 300,
+    "n": 60,
+    "wins": 13,
+    "wr": 21.666666666666668,
+    "deck_sha256": "382d54a568926bd90048b14dda8a309b012c3bcb93e6be7200bd501b8a388ad4"
+  },
+  {
+    "incoming": "Mirkwood Bats",
+    "outgoing": "Teferi's Protection",
+    "valid_games": 300,
+    "n": 44,
+    "wins": 14,
+    "wr": 31.818181818181817,
+    "deck_sha256": "a81a4c86af877452dd524c42f17178699ede9da15a9fa8edfde1985d689759a4"
+  },
+  {
+    "incoming": "Winota, Joiner of Forces",
+    "outgoing": "Skullclamp",
+    "valid_games": 300,
+    "n": 60,
+    "wins": 21,
+    "wr": 35.0,
+    "deck_sha256": "d4e0ac6a5f4c182ad2ee51a4086d1cce38908da51a712e31864dd5b197a2eea2"
+  },
+  {
+    "incoming": "Warren Soultrader",
+    "outgoing": "Ragavan, Nimble Pilferer",
+    "valid_games": 300,
+    "n": 48,
+    "wins": 13,
+    "wr": 27.083333333333332,
+    "deck_sha256": "4700a61e68e0c48cf4edd6603729d5144a76df26ffd4899619e187d4a1e3adfa"
+  },
+  {
+    "incoming": "Ranger-Captain of Eos",
+    "outgoing": "Teferi's Protection",
+    "valid_games": 300,
+    "n": 45,
+    "wins": 15,
+    "wr": 33.333333333333336,
+    "deck_sha256": "df3eeadb6cf8a496f622e396c182fc1f8c4cda4b74f97390816d4ad9729b7e9c"
+  }
+]

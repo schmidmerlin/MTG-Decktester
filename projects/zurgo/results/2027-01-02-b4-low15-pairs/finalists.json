@@ -1,0 +1,57 @@
+[
+  {
+    "incoming": "Hexing Squelcher",
+    "outgoing": "Skullclamp",
+    "valid_games": 30,
+    "drawn_n": 8,
+    "drawn_wins": 5,
+    "drawn_wr": 62.5,
+    "shrunk_drawn_wr": 44.772256728778466,
+    "out_reference_wr": 23.333333333333332,
+    "score": 21.438923395445133
+  },
+  {
+    "incoming": "Mirkwood Bats",
+    "outgoing": "Teferi's Protection",
+    "valid_games": 30,
+    "drawn_n": 4,
+    "drawn_wins": 3,
+    "drawn_wr": 75.0,
+    "shrunk_drawn_wr": 46.082089552238806,
+    "out_reference_wr": 25.0,
+    "score": 21.082089552238806
+  },
+  {
+    "incoming": "Winota, Joiner of Forces",
+    "outgoing": "Skullclamp",
+    "valid_games": 30,
+    "drawn_n": 8,
+    "drawn_wins": 4,
+    "drawn_wr": 50.0,
+    "shrunk_drawn_wr": 38.805970149253724,
+    "out_reference_wr": 23.333333333333332,
+    "score": 15.472636815920392
+  },
+  {
+    "incoming": "Warren Soultrader",
+    "outgoing": "Ragavan, Nimble Pilferer",
+    "valid_games": 30,
+    "drawn_n": 6,
+    "drawn_wins": 3,
+    "drawn_wr": 50.0,
+    "shrunk_drawn_wr": 44.83352468427096,
+    "out_reference_wr": 22.22222222222222,
+    "score": 22.61130246204874
+  },
+  {
+    "incoming": "Ranger-Captain of Eos",
+    "outgoing": "Teferi's Protection",
+    "valid_games": 30,
+    "drawn_n": 4,
+    "drawn_wins": 3,
+    "drawn_wr": 75.0,
+    "shrunk_drawn_wr": 42.350746268656714,
+    "out_reference_wr": 25.0,
+    "score": 17.350746268656714
+  }
+]
