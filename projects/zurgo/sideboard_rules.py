@@ -626,6 +626,24 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
                     x.card_types.add('artifact')
             return made
 
+    def ranger_tutor_score(self, key):
+        """Prefer immediate card/tempo payoffs over redundant sacrifice outlets."""
+        name = self.cards[key]['name']
+        early = self.players[0].turns <= 4
+        if name == 'Esper Sentinel':
+            return 9 if early else 6
+        if name == 'Ocelot Pride':
+            return 9 if self.life_gained_turn or self.has_card('Warleader\'s Call') else 7
+        if name == 'Stadium Headliner':
+            return 8 if self.has_card('Zurgo Stormrender') else 7
+        if name == 'Ragavan, Nimble Pilferer':
+            return 7 if any(not self.units(i) for i in self.live() if i != 0) else 5
+        if name == 'Viscera Seer':
+            return 6 if not self.has_card('Viscera Seer') else 3
+        if name == 'Carrion Feeder':
+            return 4
+        return 2
+
     def entered(self, entering):
         with self.event_batch():
             super().entered(entering)
@@ -652,9 +670,9 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
                     choices = [k for k in self.library if self.cards[k]['cost'] <= 1 and
                                'Creature' in self.carddata[self.cards[k]['name']]['type_line'].split(' // ')[0]]
                     if choices:
-                        k = min(choices, key=lambda q: self.cards[q]['name'] not in
-                                ('Ocelot Pride', 'Viscera Seer', 'Esper Sentinel'))
+                        k = max(choices, key=self.ranger_tutor_score)
                         self.library.remove(k)
+                        self.note('reveal', card=k, source=name)
                         self.receive(k, name)
                     self.r.shuffle(self.library)
                 self.queue_ability(entering, name, search)

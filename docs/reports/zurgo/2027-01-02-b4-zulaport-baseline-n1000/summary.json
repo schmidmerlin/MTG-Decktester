@@ -1,0 +1,19 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Zurgo B4 · Zulaport N1000",
+  "completed": 1000,
+  "wins": 239,
+  "overall_wr": 23.9,
+  "overall_lo": 21.35979397357572,
+  "overall_hi": 26.63996281937026,
+  "outcomes": {
+    "win": 239,
+    "loss": 761,
+    "technical_limit": 1,
+    "limit": 1
+  },
+  "technical_limits": 2,
+  "draw_denials": 1092,
+  "games_with_draw_denial": 436,
+  "description": "Current 36-land build using the latest tested Zulaport-for-Warren list. Updated attack and Greaves pilot. Drawn/T4 include successful fetches; tutor draws are separate."
+}
