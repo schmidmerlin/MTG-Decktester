@@ -25,6 +25,12 @@ class TestboardPilot(SarkhanPilot):
         self.test_sagas = []
         self.test_board_ready = True
 
+    def put(self, name, **kwargs):
+        piece = super().put(name, **kwargs)
+        if name == "Sarkhan, Fireblood":
+            piece.loyalty = 3
+        return piece
+
     def sources(self):
         from projects.gandalf.mana import Source
         result = super().sources()

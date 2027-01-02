@@ -52,3 +52,12 @@ The separate Remora policy comparison is in results/remora-policy-b3-20270102.
 The baseline and shared Lab code remain unchanged. The opponent-land proxy,
 target selection and timing limitations are described in the report analysis.
 The local pilot gained a lifelink handler and multi-face mana-cost correction.
+
+## Adaptive sideboard exploration, 2027-01-02
+
+All 24 sideboard cards reached at least 100 Drawn and 40 T4 observations
+in the B3 land-protected multi-swap exploration. The run used 2,532 attempts,
+including 18 round limits and one technical abort. The corrected loyalty
+initialization is covered by the deterministic suite. See
+results/b3-adaptive-20270102 for the run state, composition, report and
+selection. No changes were made to the confirmed baseline.

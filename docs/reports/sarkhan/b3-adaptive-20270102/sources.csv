@@ -1,0 +1,156 @@
+bracket,card,origin,source,n,wins,wr
+B3,"Drakuseth, Maw of Flames",drawn,natural_or_fetch,100,58,57.99999999999999
+B3,"Drakuseth, Maw of Flames",tutored,tutor_to_hand,2,1,50.0
+B3,Dragonologist,drawn,natural_or_fetch,101,55,54.45544554455446
+B3,Desert Were-Worm,drawn,natural_or_fetch,100,54,54.0
+B3,Desert Were-Worm,tutored,tutor_to_hand,2,1,50.0
+B3,Twinflame Tyrant,drawn,natural_or_fetch,501,261,52.09580838323353
+B3,Twinflame Tyrant,tutored,tutor_to_hand,10,6,60.0
+B3,"Lathliss, Dragon Queen",drawn,natural_or_fetch,103,53,51.45631067961165
+B3,"Lathliss, Dragon Queen",tutored,tutor_to_hand,5,4,80.0
+B3,Utvara Hellkite,drawn,natural_or_fetch,464,237,51.077586206896555
+B3,Utvara Hellkite,tutored,tutor_to_hand,30,17,56.666666666666664
+B3,Stormscale Scion,drawn,natural_or_fetch,100,51,51.0
+B3,Stormscale Scion,tutored,tutor_to_hand,4,1,25.0
+B3,"Dragonhawk, Fate's Tempest",drawn,natural_or_fetch,546,276,50.54945054945055
+B3,"Dragonhawk, Fate's Tempest",tutored,tutor_to_hand,20,8,40.0
+B3,Goldlust Triad,drawn,natural_or_fetch,513,256,49.902534113060426
+B3,Goldlust Triad,tutored,tutor_to_hand,17,6,35.294117647058826
+B3,Astral Dragon,drawn,natural_or_fetch,429,206,48.01864801864802
+B3,Astral Dragon,tutored,tutor_to_hand,43,22,51.162790697674424
+B3,Ancient Copper Dragon,drawn,natural_or_fetch,490,234,47.755102040816325
+B3,Ancient Copper Dragon,tutored,tutor_to_hand,23,11,47.82608695652174
+B3,Call Forth the Tempest,drawn,natural_or_fetch,101,48,47.524752475247524
+B3,Parapet Thrasher,drawn,natural_or_fetch,451,214,47.45011086474501
+B3,Parapet Thrasher,tutored,tutor_to_hand,11,8,72.72727272727273
+B3,Scourge of Valkas,drawn,natural_or_fetch,472,222,47.03389830508475
+B3,Scourge of Valkas,tutored,tutor_to_hand,25,18,72.0
+B3,Hraesvelgr of the First Brood,drawn,natural_or_fetch,100,47,47.0
+B3,Hraesvelgr of the First Brood,tutored,tutor_to_hand,5,2,40.0
+B3,Dragonspeaker Shaman,drawn,natural_or_fetch,462,215,46.53679653679654
+B3,Tyrant's Familiar,drawn,natural_or_fetch,101,47,46.53465346534654
+B3,Tyrant's Familiar,tutored,tutor_to_hand,1,0,0.0
+B3,Scourge of the Throne,drawn,natural_or_fetch,447,207,46.308724832214764
+B3,Scourge of the Throne,tutored,tutor_to_hand,16,7,43.75
+B3,Terror of Mount Velus,drawn,natural_or_fetch,432,200,46.2962962962963
+B3,Terror of Mount Velus,tutored,tutor_to_hand,26,13,50.0
+B3,Dragonlord's Servant,drawn,natural_or_fetch,484,224,46.28099173553719
+B3,Riverglide Pathway,drawn,natural_or_fetch,527,243,46.110056925996204
+B3,Roaming Throne,drawn,natural_or_fetch,471,217,46.07218683651805
+B3,Raise the Palisade,drawn,natural_or_fetch,100,46,46.0
+B3,Command Tower,drawn,natural_or_fetch,485,223,45.97938144329897
+B3,Training Center,drawn,natural_or_fetch,500,228,45.6
+B3,Warstorm Surge,drawn,natural_or_fetch,101,46,45.54455445544555
+B3,Kozilek's Unsealing,drawn,natural_or_fetch,432,196,45.370370370370374
+B3,Arcane Signet,drawn,natural_or_fetch,501,227,45.309381237524946
+B3,Stormcarved Coast,drawn,natural_or_fetch,548,248,45.25547445255474
+B3,Deflecting Swat,drawn,natural_or_fetch,442,200,45.248868778280546
+B3,Bonehoard Dracosaur,drawn,natural_or_fetch,504,228,45.23809523809524
+B3,Bonehoard Dracosaur,tutored,tutor_to_hand,12,5,41.66666666666667
+B3,"Sarkhan, Dragon Ascendant",drawn,natural_or_fetch,439,198,45.10250569476082
+B3,"Firkraag, Cunning Instigator",drawn,natural_or_fetch,102,46,45.09803921568628
+B3,"Firkraag, Cunning Instigator",tutored,tutor_to_hand,4,2,50.0
+B3,Riverpyre Verge,drawn,natural_or_fetch,504,227,45.03968253968254
+B3,Draconic Visitor,drawn,natural_or_fetch,441,198,44.89795918367347
+B3,Draconic Visitor,tutored,tutor_to_hand,11,3,27.27272727272727
+B3,Terror of the Peaks,drawn,natural_or_fetch,422,189,44.78672985781991
+B3,Terror of the Peaks,tutored,tutor_to_hand,16,9,56.25
+B3,Scorched Geyser,drawn,natural_or_fetch,564,252,44.680851063829785
+B3,Will of the Temur,drawn,natural_or_fetch,103,46,44.66019417475729
+B3,"Iymrith, Desert Doom",drawn,natural_or_fetch,459,204,44.44444444444444
+B3,"Iymrith, Desert Doom",tutored,tutor_to_hand,13,7,53.84615384615385
+B3,Reflections of Littjara,drawn,natural_or_fetch,434,192,44.23963133640553
+B3,Cascade Bluffs,drawn,natural_or_fetch,475,210,44.21052631578947
+B3,Dragon Tempest,drawn,natural_or_fetch,455,201,44.175824175824175
+B3,Strix Serenade,drawn,natural_or_fetch,496,219,44.153225806451616
+B3,Strix Serenade,tutored,tutor_to_hand,1,1,100.0
+B3,"Otawara, Soaring City",drawn,natural_or_fetch,516,227,43.992248062015506
+B3,An Offer You Can't Refuse,drawn,natural_or_fetch,467,205,43.897216274089935
+B3,Arena of Glory,drawn,natural_or_fetch,515,226,43.883495145631066
+B3,Goldspan Dragon,drawn,natural_or_fetch,406,178,43.84236453201971
+B3,Goldspan Dragon,tutored,tutor_to_hand,16,7,43.75
+B3,Turbulent Springs,drawn,natural_or_fetch,585,255,43.58974358974359
+B3,Blast-Furnace Hellkite,drawn,natural_or_fetch,101,44,43.56435643564357
+B3,Blast-Furnace Hellkite,tutored,tutor_to_hand,62,25,40.32258064516129
+B3,Three Tree City,drawn,natural_or_fetch,528,230,43.56060606060606
+B3,Haven of the Spirit Dragon,drawn,natural_or_fetch,513,223,43.46978557504873
+B3,Ruby Medallion,drawn,natural_or_fetch,454,197,43.392070484581495
+B3,Rapid Hybridization,drawn,natural_or_fetch,438,190,43.37899543378995
+B3,Prismatic Vista,drawn,natural_or_fetch,517,224,43.32688588007737
+B3,Invasion of Tarkir,drawn,natural_or_fetch,416,180,43.269230769230774
+B3,Invasion of Tarkir,tutored,tutor_to_hand,14,4,28.57142857142857
+B3,Scalding Tarn,drawn,natural_or_fetch,520,225,43.269230769230774
+B3,Jeska's Will,drawn,natural_or_fetch,488,211,43.23770491803279
+B3,Jeska's Will,tutored,tutor_to_hand,2,1,50.0
+B3,Sol Ring,drawn,natural_or_fetch,502,217,43.22709163346614
+B3,"Magda, Brazen Outlaw",drawn,natural_or_fetch,457,197,43.10722100656455
+B3,Sink into Stupor,drawn,natural_or_fetch,499,215,43.08617234468938
+B3,Molten Echoes,drawn,natural_or_fetch,465,200,43.01075268817204
+B3,Fable of the Mirror-Breaker,drawn,natural_or_fetch,100,43,43.0
+B3,Desolation of Smaug,drawn,natural_or_fetch,463,199,42.98056155507559
+B3,"Sarkhan, Fireblood",drawn,natural_or_fetch,103,44,42.71844660194174
+B3,Hellkite Tyrant,drawn,natural_or_fetch,410,175,42.68292682926829
+B3,Hellkite Tyrant,tutored,tutor_to_hand,16,7,43.75
+B3,Mistrise Village,drawn,natural_or_fetch,484,206,42.561983471074385
+B3,Blasphemous Act,drawn,natural_or_fetch,461,196,42.51626898047722
+B3,Blasphemous Act,tutored,tutor_to_hand,3,2,66.66666666666666
+B3,Smaug the Magnificent,drawn,natural_or_fetch,442,186,42.081447963800905
+B3,Smaug the Magnificent,tutored,tutor_to_hand,16,9,56.25
+B3,Talisman of Creativity,drawn,natural_or_fetch,431,181,41.9953596287703
+B3,Thundering Falls,drawn,natural_or_fetch,553,231,41.77215189873418
+B3,Cavern of Souls,drawn,natural_or_fetch,534,223,41.760299625468164
+B3,Shivan Reef,drawn,natural_or_fetch,506,211,41.699604743083
+B3,Resculpt,drawn,natural_or_fetch,507,211,41.61735700197239
+B3,Magmatic Hellkite,drawn,natural_or_fetch,101,42,41.584158415841586
+B3,Steel Hellkite,drawn,natural_or_fetch,454,188,41.409691629955944
+B3,Steel Hellkite,tutored,tutor_to_hand,16,8,50.0
+B3,Shatterskull Smashing,drawn,natural_or_fetch,516,213,41.27906976744186
+B3,Shatterskull Smashing,tutored,tutor_to_hand,1,1,100.0
+B3,Sulfur Falls,drawn,natural_or_fetch,533,220,41.275797373358344
+B3,Reality Shift,drawn,natural_or_fetch,428,176,41.1214953271028
+B3,Arcane Denial,drawn,natural_or_fetch,455,187,41.098901098901095
+B3,Valakut Awakening,drawn,natural_or_fetch,534,218,40.823970037453186
+B3,Sea Gate Restoration,drawn,natural_or_fetch,540,220,40.74074074074074
+B3,Sea Gate Restoration,tutored,tutor_to_hand,1,1,100.0
+B3,Cori Mountain Monastery,drawn,natural_or_fetch,501,204,40.7185628742515
+B3,Cyclonic Rift,drawn,natural_or_fetch,503,203,40.357852882703774
+B3,Urza's Incubator,drawn,natural_or_fetch,481,193,40.12474012474013
+B3,Counterspell,drawn,natural_or_fetch,454,180,39.647577092511014
+B3,Counterspell,tutored,tutor_to_hand,1,1,100.0
+B3,Fiery Islet,drawn,natural_or_fetch,568,225,39.61267605633803
+B3,Mountain,drawn,natural_or_fetch,2053,812,39.551875304432535
+B3,Island,drawn,natural_or_fetch,1563,617,39.47536788227767
+B3,Vandalblast,drawn,natural_or_fetch,416,164,39.42307692307692
+B3,Fellwar Stone,drawn,natural_or_fetch,470,185,39.361702127659576
+B3,Balefire Dragon,drawn,natural_or_fetch,102,40,39.21568627450981
+B3,Balefire Dragon,tutored,tutor_to_hand,5,4,80.0
+B3,Rhystic Study,drawn,natural_or_fetch,444,174,39.189189189189186
+B3,Stubborn Denial,drawn,natural_or_fetch,460,180,39.130434782608695
+B3,Stubborn Denial,tutored,tutor_to_hand,1,0,0.0
+B3,Ancient Silver Dragon,drawn,natural_or_fetch,410,160,39.02439024390244
+B3,Ancient Silver Dragon,tutored,tutor_to_hand,26,13,50.0
+B3,Wash Away,drawn,natural_or_fetch,454,174,38.32599118942731
+B3,Izzet Signet,drawn,natural_or_fetch,452,173,38.27433628318584
+B3,Frostcliff Siege,drawn,natural_or_fetch,473,181,38.266384778012686
+B3,Knollspine Dragon,drawn,natural_or_fetch,102,39,38.23529411764706
+B3,Knollspine Dragon,tutored,tutor_to_hand,5,2,40.0
+B3,Maelstrom of the Spirit Dragon,drawn,natural_or_fetch,484,185,38.22314049586777
+B3,Cavern-Hoard Dragon,drawn,natural_or_fetch,387,147,37.98449612403101
+B3,Cavern-Hoard Dragon,tutored,tutor_to_hand,238,77,32.35294117647059
+B3,Steam Vents,drawn,natural_or_fetch,561,211,37.61140819964349
+B3,Carnelian Orb of Dragonkind,drawn,natural_or_fetch,459,172,37.47276688453159
+B3,Herald's Horn,drawn,natural_or_fetch,462,173,37.44588744588744
+B3,Chain Reaction,drawn,natural_or_fetch,102,38,37.254901960784316
+B3,Shadowspear,drawn,natural_or_fetch,477,176,36.897274633123686
+B3,Mystic Remora,drawn,natural_or_fetch,471,173,36.730360934182585
+B3,The Fire Crystal,drawn,natural_or_fetch,464,169,36.422413793103445
+B3,"Ganax, Astral Hunter",drawn,natural_or_fetch,448,163,36.38392857142857
+B3,"Ganax, Astral Hunter",tutored,tutor_to_hand,12,8,66.66666666666666
+B3,Kindred Discovery,drawn,natural_or_fetch,443,160,36.11738148984199
+B3,Summon: Bahamut,drawn,natural_or_fetch,100,36,36.0
+B3,Summon: Bahamut,tutored,tutor_to_hand,46,16,34.78260869565217
+B3,Lapis Orb of Dragonkind,drawn,natural_or_fetch,101,36,35.64356435643564
+B3,Crucible of Fire,drawn,natural_or_fetch,102,36,35.294117647058826
+B3,Roiling Dragonstorm,drawn,natural_or_fetch,105,37,35.23809523809524
+B3,Marang River Regent,drawn,natural_or_fetch,100,32,32.0
+B3,Marang River Regent,tutored,tutor_to_hand,4,2,50.0

@@ -1,0 +1,187 @@
+{
+  "bracket": "B3",
+  "attempts": 2532,
+  "budget": 4800,
+  "outcomes": {
+    "win": 914,
+    "loss": 1569,
+    "limit": 18,
+    "draw": 30,
+    "technical_abort": 1
+  },
+  "technical_limits": 19,
+  "blocks": 233,
+  "complete_coverage": true,
+  "coverage": [
+    {
+      "card": "Magmatic Hellkite",
+      "drawn": 101,
+      "t4": 60,
+      "blocks": 42
+    },
+    {
+      "card": "Sarkhan, Fireblood",
+      "drawn": 103,
+      "t4": 50,
+      "blocks": 44
+    },
+    {
+      "card": "Dragonologist",
+      "drawn": 101,
+      "t4": 46,
+      "blocks": 48
+    },
+    {
+      "card": "Roiling Dragonstorm",
+      "drawn": 105,
+      "t4": 66,
+      "blocks": 48
+    },
+    {
+      "card": "Lapis Orb of Dragonkind",
+      "drawn": 101,
+      "t4": 61,
+      "blocks": 44
+    },
+    {
+      "card": "Fable of the Mirror-Breaker",
+      "drawn": 100,
+      "t4": 58,
+      "blocks": 50
+    },
+    {
+      "card": "Crucible of Fire",
+      "drawn": 102,
+      "t4": 60,
+      "blocks": 49
+    },
+    {
+      "card": "Chain Reaction",
+      "drawn": 102,
+      "t4": 55,
+      "blocks": 48
+    },
+    {
+      "card": "Firkraag, Cunning Instigator",
+      "drawn": 102,
+      "t4": 51,
+      "blocks": 47
+    },
+    {
+      "card": "Desert Were-Worm",
+      "drawn": 100,
+      "t4": 55,
+      "blocks": 47
+    },
+    {
+      "card": "Hraesvelgr of the First Brood",
+      "drawn": 100,
+      "t4": 60,
+      "blocks": 54
+    },
+    {
+      "card": "Raise the Palisade",
+      "drawn": 100,
+      "t4": 58,
+      "blocks": 41
+    },
+    {
+      "card": "Lathliss, Dragon Queen",
+      "drawn": 103,
+      "t4": 65,
+      "blocks": 54
+    },
+    {
+      "card": "Marang River Regent",
+      "drawn": 100,
+      "t4": 54,
+      "blocks": 51
+    },
+    {
+      "card": "Stormscale Scion",
+      "drawn": 100,
+      "t4": 50,
+      "blocks": 53
+    },
+    {
+      "card": "Warstorm Surge",
+      "drawn": 101,
+      "t4": 64,
+      "blocks": 53
+    },
+    {
+      "card": "Will of the Temur",
+      "drawn": 103,
+      "t4": 56,
+      "blocks": 43
+    },
+    {
+      "card": "Balefire Dragon",
+      "drawn": 102,
+      "t4": 63,
+      "blocks": 46
+    },
+    {
+      "card": "Drakuseth, Maw of Flames",
+      "drawn": 100,
+      "t4": 53,
+      "blocks": 44
+    },
+    {
+      "card": "Knollspine Dragon",
+      "drawn": 102,
+      "t4": 63,
+      "blocks": 48
+    },
+    {
+      "card": "Tyrant's Familiar",
+      "drawn": 101,
+      "t4": 60,
+      "blocks": 48
+    },
+    {
+      "card": "Call Forth the Tempest",
+      "drawn": 101,
+      "t4": 42,
+      "blocks": 54
+    },
+    {
+      "card": "Blast-Furnace Hellkite",
+      "drawn": 101,
+      "t4": 65,
+      "blocks": 53
+    },
+    {
+      "card": "Summon: Bahamut",
+      "drawn": 100,
+      "t4": 60,
+      "blocks": 56
+    }
+  ],
+  "protected": [
+    "Ancient Copper Dragon",
+    "Arena of Glory",
+    "Bonehoard Dracosaur",
+    "Cascade Bluffs",
+    "Cavern of Souls",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord's Servant",
+    "Fiery Islet",
+    "Goldlust Triad",
+    "Resculpt",
+    "Roaming Throne",
+    "Scalding Tarn",
+    "Sol Ring",
+    "Strix Serenade",
+    "Sulfur Falls",
+    "Turbulent Springs",
+    "Twinflame Tyrant",
+    "Utvara Hellkite"
+  ],
+  "land_protected": true,
+  "swaps": 5,
+  "selection": "Coverage-weighted random incoming cards, random eligible nonland outgoing cards.",
+  "interpretation": "Exploratory, multiple simultaneous swaps. Conditional card WR is not a causal replacement effect."
+}

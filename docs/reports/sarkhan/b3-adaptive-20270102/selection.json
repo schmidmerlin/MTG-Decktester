@@ -1,0 +1,5128 @@
+[
+  {
+    "incoming": [
+      "Marang River Regent",
+      "Drakuseth, Maw of Flames",
+      "Tyrant's Familiar",
+      "Call Forth the Tempest",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Carnelian Orb of Dragonkind",
+      "Rapid Hybridization",
+      "Wash Away",
+      "Steel Hellkite",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "5bcba29e1925a11abeb94e869e42a5ecb9d9e11d7da96344f309060f82fdfb20",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Firkraag, Cunning Instigator",
+      "Tyrant's Familiar",
+      "Roiling Dragonstorm",
+      "Lathliss, Dragon Queen",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Ganax, Astral Hunter",
+      "Steel Hellkite",
+      "Draconic Visitor",
+      "An Offer You Can't Refuse",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "4c4751d7c59d1aa38e98da3dbd65b035d09adc11f292ad5ff16c35b09f98056f",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Marang River Regent",
+      "Fable of the Mirror-Breaker",
+      "Tyrant's Familiar",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Arcane Denial",
+      "Rapid Hybridization",
+      "Scourge of the Throne",
+      "Arcane Signet"
+    ],
+    "deck_hash": "69cc086706fa8aa596f66e17f8180625f90d1ad052183321b040c24cc09d34af",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Warstorm Surge",
+      "Call Forth the Tempest",
+      "Will of the Temur",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Invasion of Tarkir",
+      "Mystic Remora",
+      "Fellwar Stone",
+      "Ancient Silver Dragon",
+      "Vandalblast"
+    ],
+    "deck_hash": "44fb1999f40485b1eaf052e34849c0c0a0019eb57f4ea512f3888551dcd82cf0",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Summon: Bahamut",
+      "Desert Were-Worm",
+      "Stormscale Scion",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Blasphemous Act",
+      "Reality Shift",
+      "Reflections of Littjara",
+      "Counterspell"
+    ],
+    "deck_hash": "155fbdba9e286cd50a0bcd3ab27ede8d58bd99ec50f8a9701bf9359f2d1130ba",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Magmatic Hellkite",
+      "Desert Were-Worm",
+      "Roiling Dragonstorm",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Urza's Incubator",
+      "Ganax, Astral Hunter",
+      "Draconic Visitor",
+      "Shadowspear",
+      "Arcane Denial"
+    ],
+    "deck_hash": "a7f2299d9180c6fdc4473c4928aebb62dfb1b787953998f9310f11de7532cda1",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Knollspine Dragon",
+      "Roiling Dragonstorm",
+      "Desert Were-Worm",
+      "Call Forth the Tempest",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Rhystic Study",
+      "Goldspan Dragon",
+      "Frostcliff Siege",
+      "Stubborn Denial"
+    ],
+    "deck_hash": "4c0bb089508c583aaec2dce23df7ce7b3ea91e0be25b023fa06bc95debab293a",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Magmatic Hellkite",
+      "Crucible of Fire",
+      "Lapis Orb of Dragonkind",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Kozilek's Unsealing",
+      "Steel Hellkite",
+      "Astral Dragon",
+      "Frostcliff Siege",
+      "Sarkhan, Dragon Ascendant"
+    ],
+    "deck_hash": "2e9921e2c3be547e2912dc7ba38e35f0aa1b494407552f906a9f9763635eb525",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Dragonologist",
+      "Chain Reaction",
+      "Desert Were-Worm",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Fellwar Stone",
+      "An Offer You Can't Refuse",
+      "Talisman of Creativity",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "6d83dbcb84fedd03df18e1fb55222ea04dd8e439972126572ea70d4a65d27a03",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Sarkhan, Fireblood",
+      "Lathliss, Dragon Queen",
+      "Will of the Temur",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Shadowspear",
+      "Vandalblast",
+      "An Offer You Can't Refuse",
+      "Deflecting Swat",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "11457c8640edb8986d6513b55aa5bc8053291e944c06260cb9981695c23c3901",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Dragonologist",
+      "Blast-Furnace Hellkite",
+      "Magmatic Hellkite",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Dragon Tempest",
+      "Rapid Hybridization",
+      "Sarkhan, Dragon Ascendant",
+      "The Fire Crystal",
+      "Vandalblast"
+    ],
+    "deck_hash": "12e53eca79a6fde17f089ff3537350d02281191b146ddb67c8fe518e08474ab2",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Balefire Dragon",
+      "Lapis Orb of Dragonkind",
+      "Sarkhan, Fireblood",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Smaug the Magnificent",
+      "Reality Shift",
+      "Shadowspear",
+      "Rapid Hybridization",
+      "Goldspan Dragon"
+    ],
+    "deck_hash": "cf77b6417c3af6d4fdf80e9a0ba5db4526401d5987aa36649ee1e32f90cf903b",
+    "composition": {
+      "lands": 38,
+      "ramp": 15,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Knollspine Dragon",
+      "Summon: Bahamut",
+      "Sarkhan, Fireblood",
+      "Roiling Dragonstorm"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Ruby Medallion",
+      "Reflections of Littjara",
+      "Frostcliff Siege",
+      "Smaug the Magnificent"
+    ],
+    "deck_hash": "ad69b1a0c4213ad987d1fa8ae9d17b35c71a3acc45875057247fa2103c4f0c80",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Lapis Orb of Dragonkind",
+      "Marang River Regent",
+      "Tyrant's Familiar",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Kozilek's Unsealing",
+      "Iymrith, Desert Doom",
+      "Carnelian Orb of Dragonkind",
+      "Jeska's Will",
+      "Dragonspeaker Shaman"
+    ],
+    "deck_hash": "fdf3ed1264d0bac4776e3e98fbbb4bc561830ea54abbbf0d356823d8f0a758dc",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Lathliss, Dragon Queen",
+      "Crucible of Fire",
+      "Fable of the Mirror-Breaker",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Rapid Hybridization",
+      "Ganax, Astral Hunter",
+      "Jeska's Will",
+      "Dragon Tempest"
+    ],
+    "deck_hash": "f60df84abd8d88378d603a8a76049b84f78464899ed74e66b1fb15235575655f",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Marang River Regent",
+      "Lapis Orb of Dragonkind",
+      "Call Forth the Tempest",
+      "Knollspine Dragon",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Frostcliff Siege",
+      "Invasion of Tarkir",
+      "Mystic Remora",
+      "Terror of Mount Velus",
+      "Kindred Discovery"
+    ],
+    "deck_hash": "3aa1c303cad05bbdc00406c633dbd45ab114507c24627e854cee1739c00a7b94",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Magmatic Hellkite",
+      "Stormscale Scion",
+      "Sarkhan, Fireblood",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Goldspan Dragon",
+      "Arcane Signet",
+      "Molten Echoes",
+      "Shadowspear",
+      "Smaug the Magnificent"
+    ],
+    "deck_hash": "b883b37ec07d9004dd690107178b85e59fd201fc0da34543396a46611316870a",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Fable of the Mirror-Breaker",
+      "Drakuseth, Maw of Flames",
+      "Marang River Regent",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Magda, Brazen Outlaw",
+      "Urza's Incubator",
+      "Reflections of Littjara",
+      "Vandalblast"
+    ],
+    "deck_hash": "de069b1ec1be28fae6eae48ebb56c706aa5bdc56c361704b92fa761f73e9310e",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Lathliss, Dragon Queen",
+      "Knollspine Dragon",
+      "Firkraag, Cunning Instigator",
+      "Call Forth the Tempest"
+    ],
+    "outgoing": [
+      "Urza's Incubator",
+      "Smaug the Magnificent",
+      "Terror of Mount Velus",
+      "Ancient Silver Dragon",
+      "Herald's Horn"
+    ],
+    "deck_hash": "aa85d1c3574f8a37fbb39e2cecc70e56b20780024fbc8d9c36a94eeae1e69bcc",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Firkraag, Cunning Instigator",
+      "Tyrant's Familiar",
+      "Call Forth the Tempest",
+      "Stormscale Scion",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Kozilek's Unsealing",
+      "Scourge of Valkas",
+      "Sarkhan, Dragon Ascendant",
+      "Invasion of Tarkir",
+      "Arcane Denial"
+    ],
+    "deck_hash": "56313715230e4b7c2002c41fecd3deb7bd5a5fb0943079ece888791dc0c92881",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Crucible of Fire",
+      "Tyrant's Familiar",
+      "Magmatic Hellkite",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Reality Shift",
+      "Scourge of Valkas",
+      "Arcane Signet",
+      "Hellkite Tyrant",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "0638d7f75afcaf214864b27bcd301f14542b2a3ac7d2602513e93fa490ca4149",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Chain Reaction",
+      "Firkraag, Cunning Instigator",
+      "Raise the Palisade",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Dragonspeaker Shaman",
+      "Goldspan Dragon",
+      "Sarkhan, Dragon Ascendant",
+      "Magda, Brazen Outlaw",
+      "Mystic Remora"
+    ],
+    "deck_hash": "86b746e726d86f019cc212fad2cc27955fdbdb41f00d765c56b8d3c521d440b1",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Lapis Orb of Dragonkind",
+      "Sarkhan, Fireblood",
+      "Fable of the Mirror-Breaker",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Urza's Incubator",
+      "Desolation of Smaug",
+      "Molten Echoes",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "62772fbd419d350a6e55d78474a1228d01310ea90a78225b64aacb21c8c5b08f",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Lathliss, Dragon Queen",
+      "Magmatic Hellkite",
+      "Will of the Temur",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Astral Dragon",
+      "Goldspan Dragon",
+      "Hellkite Tyrant",
+      "Carnelian Orb of Dragonkind",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "5b5a55b3e3585cb66c57868a1fdb2c3c948640be9f53cdeeda37fd393ecb2cdc",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Summon: Bahamut",
+      "Drakuseth, Maw of Flames",
+      "Roiling Dragonstorm",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Izzet Signet",
+      "Terror of the Peaks",
+      "Carnelian Orb of Dragonkind",
+      "Blasphemous Act",
+      "Vandalblast"
+    ],
+    "deck_hash": "85e4bcd218e6a40170ff46f1ce7c19fa7c0a27d9b66772b62608626dc12b8107",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Balefire Dragon",
+      "Desert Were-Worm",
+      "Tyrant's Familiar",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Kozilek's Unsealing",
+      "Urza's Incubator",
+      "Desolation of Smaug",
+      "Iymrith, Desert Doom",
+      "Smaug the Magnificent"
+    ],
+    "deck_hash": "e6d3e845674ecae99b285c67e7207ef2704760ecc22288eb4dd118c60c92bc9b",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Lapis Orb of Dragonkind",
+      "Crucible of Fire",
+      "Knollspine Dragon",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Urza's Incubator",
+      "Kozilek's Unsealing",
+      "Rhystic Study",
+      "Ruby Medallion",
+      "Rapid Hybridization"
+    ],
+    "deck_hash": "91b257f00ce1c6674c731bd87ee22890e4c088bfad053386c2d619aa924e3ef4",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Marang River Regent",
+      "Crucible of Fire",
+      "Lapis Orb of Dragonkind",
+      "Fable of the Mirror-Breaker",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Reflections of Littjara",
+      "The Fire Crystal",
+      "Sarkhan, Dragon Ascendant",
+      "Wash Away",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "2e8e4f6249f73a88340791fb7a1d47973d14f66281850b7b8922646aa822c8bd",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Blast-Furnace Hellkite",
+      "Drakuseth, Maw of Flames",
+      "Roiling Dragonstorm",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Dragonspeaker Shaman",
+      "Goldspan Dragon",
+      "Mystic Remora",
+      "Urza's Incubator",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "3711dee8aaba533e61150e80d7fba18282cc4441ec66b4c097a308e45877a964",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Raise the Palisade",
+      "Knollspine Dragon",
+      "Chain Reaction",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Cavern-Hoard Dragon",
+      "Wash Away",
+      "Talisman of Creativity",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "78f14fae4713d711a13f518689662d3cd9d65c8e1612bcc6f04362e80dcc3625",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Balefire Dragon",
+      "Roiling Dragonstorm",
+      "Summon: Bahamut",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Reality Shift",
+      "Deflecting Swat",
+      "An Offer You Can't Refuse",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "3d497364fdcb396c03e592933e7bdf52892c50a13317c2c324a7c0ff6fc3cd7c",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Call Forth the Tempest",
+      "Crucible of Fire",
+      "Marang River Regent",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Reflections of Littjara",
+      "An Offer You Can't Refuse",
+      "Carnelian Orb of Dragonkind",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "2cb106f95523b3bb3fd0052dd53a08b286860850a05ec35842494ebe957ddd0a",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Crucible of Fire",
+      "Fable of the Mirror-Breaker",
+      "Call Forth the Tempest",
+      "Magmatic Hellkite"
+    ],
+    "outgoing": [
+      "Parapet Thrasher",
+      "Rapid Hybridization",
+      "Shadowspear",
+      "An Offer You Can't Refuse",
+      "Sarkhan, Dragon Ascendant"
+    ],
+    "deck_hash": "0c0f8deb083047bf6dfd5c2f12f746cc41b165e44c8f5ac9507e6b10621e3693",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Roiling Dragonstorm",
+      "Knollspine Dragon",
+      "Balefire Dragon",
+      "Marang River Regent",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Desolation of Smaug",
+      "Iymrith, Desert Doom",
+      "Invasion of Tarkir",
+      "Rapid Hybridization",
+      "Scourge of Valkas"
+    ],
+    "deck_hash": "fabc427ba914d6a8fa0670d09d5dd60989d88bb1c9218933cca3df5485bafb23",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Marang River Regent",
+      "Lapis Orb of Dragonkind",
+      "Tyrant's Familiar",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Molten Echoes",
+      "Ganax, Astral Hunter",
+      "Astral Dragon",
+      "Jeska's Will",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "6ababcf85dfe32f6e10b5ed15f0055ba416c89c3afd4cf4a2d2a3467c6d06b0f",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Balefire Dragon",
+      "Call Forth the Tempest",
+      "Lapis Orb of Dragonkind",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Stubborn Denial",
+      "Rhystic Study",
+      "Ancient Silver Dragon",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "b9430958f3750723b5e3511f3dff17734490619e489c1a5a6ddd17a519dbb7ca",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Dragonologist",
+      "Tyrant's Familiar",
+      "Warstorm Surge",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Molten Echoes",
+      "Reality Shift",
+      "Vandalblast",
+      "Izzet Signet",
+      "Counterspell"
+    ],
+    "deck_hash": "b25c83924af16334c9a2d51b67bc845a276fb36b7cad7976fe3a8b860ad29ed8",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Dragonologist",
+      "Hraesvelgr of the First Brood",
+      "Drakuseth, Maw of Flames",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Ancient Silver Dragon",
+      "Desolation of Smaug",
+      "Magda, Brazen Outlaw",
+      "Cavern-Hoard Dragon",
+      "Herald's Horn"
+    ],
+    "deck_hash": "574ccc603ecab58a577ff021a6ea3f40ef949b409b10e66d1a4a66db44ccc5b8",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Firkraag, Cunning Instigator",
+      "Hraesvelgr of the First Brood",
+      "Fable of the Mirror-Breaker",
+      "Drakuseth, Maw of Flames",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Dragon Tempest",
+      "Vandalblast",
+      "Parapet Thrasher",
+      "Carnelian Orb of Dragonkind"
+    ],
+    "deck_hash": "771c98b7e97a505e7c427b300c5393d7ddad8a87eebf9748e3ff4184ab351f06",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Summon: Bahamut",
+      "Blast-Furnace Hellkite",
+      "Knollspine Dragon",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Reality Shift",
+      "Dragon Tempest",
+      "Steel Hellkite",
+      "Kindred Discovery"
+    ],
+    "deck_hash": "530981d60d9fa701368c060a8c5c60a2e603962cda3e4b05ec9f84aaa9e32ce3",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Marang River Regent",
+      "Summon: Bahamut",
+      "Firkraag, Cunning Instigator",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Goldspan Dragon",
+      "Steel Hellkite",
+      "Cavern-Hoard Dragon",
+      "Iymrith, Desert Doom",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "ad65d5d610f1f3ee7283c02a072599eb5627cd5342e4d503464ffdeb506d659a",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Crucible of Fire",
+      "Drakuseth, Maw of Flames",
+      "Lathliss, Dragon Queen",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "An Offer You Can't Refuse",
+      "Desolation of Smaug",
+      "Arcane Signet",
+      "Invasion of Tarkir"
+    ],
+    "deck_hash": "4af1734a931117453c03f2fb25a2a2364ef0ac3cff96a98369a15e67d52c2ddc",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Dragonologist",
+      "Firkraag, Cunning Instigator",
+      "Hraesvelgr of the First Brood",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Herald's Horn",
+      "Terror of the Peaks",
+      "Desolation of Smaug",
+      "Rhystic Study",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "7f93096d6fa9f06606a6c829d7be2bdda104b26863db8e2f42ecfa82fa3795ed",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Call Forth the Tempest",
+      "Roiling Dragonstorm",
+      "Magmatic Hellkite",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Smaug the Magnificent",
+      "Ganax, Astral Hunter",
+      "Stubborn Denial",
+      "Talisman of Creativity",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "ec63290dcf9117cfbdd3ae78632144c67ee904d990d1e7ec8d67f61ad3c638c9",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Warstorm Surge",
+      "Raise the Palisade",
+      "Roiling Dragonstorm",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Rhystic Study",
+      "Reflections of Littjara",
+      "The Fire Crystal",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "c4b84bbacde496a4b22404d976568b9c49fc5628c07b84d4ff20ea9fa9ed0b40",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Crucible of Fire",
+      "Marang River Regent",
+      "Desert Were-Worm",
+      "Magmatic Hellkite",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Cavern-Hoard Dragon",
+      "Wash Away",
+      "Parapet Thrasher",
+      "Invasion of Tarkir"
+    ],
+    "deck_hash": "5f5cb71ce12bea952f2ccbcd6a26b65d5837507d7ce1cb169e2a59c47be30011",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Hraesvelgr of the First Brood",
+      "Warstorm Surge",
+      "Firkraag, Cunning Instigator",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Kindred Discovery",
+      "Goldspan Dragon",
+      "Mystic Remora",
+      "Ruby Medallion",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "a3f89f369345e9dee4a85aea62c3c8f701f0b9de5249da697385d3dd54d2124f",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Hraesvelgr of the First Brood",
+      "Marang River Regent",
+      "Roiling Dragonstorm",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Iymrith, Desert Doom",
+      "Jeska's Will",
+      "Terror of the Peaks",
+      "Frostcliff Siege",
+      "Dragonspeaker Shaman"
+    ],
+    "deck_hash": "cd8e8da679ae02b6696a6e8ceac0a069d5a66be8d45533dad2e86a8e6b152d62",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Magmatic Hellkite",
+      "Firkraag, Cunning Instigator",
+      "Summon: Bahamut",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Invasion of Tarkir",
+      "Stubborn Denial",
+      "Parapet Thrasher",
+      "Kozilek's Unsealing",
+      "Molten Echoes"
+    ],
+    "deck_hash": "69abce1248c9ed30d2cd90f4434b8538951f2292958cae515b6adcfe34a8e4ec",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Crucible of Fire",
+      "Warstorm Surge",
+      "Summon: Bahamut",
+      "Tyrant's Familiar",
+      "Magmatic Hellkite"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Steel Hellkite",
+      "Jeska's Will",
+      "Ruby Medallion",
+      "Arcane Denial"
+    ],
+    "deck_hash": "87ce89af0f8f2230d0fd37b3838ec73f3405d93064b5714f68170d9cea156d0e",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Warstorm Surge",
+      "Fable of the Mirror-Breaker",
+      "Knollspine Dragon",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Stubborn Denial",
+      "Cavern-Hoard Dragon",
+      "Invasion of Tarkir",
+      "Iymrith, Desert Doom",
+      "Jeska's Will"
+    ],
+    "deck_hash": "d5c9fc23b5ce3b4fd2870d5c4ece28c55cdb464efa24b2d1720fdd3b257e01e0",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Crucible of Fire",
+      "Desert Were-Worm",
+      "Tyrant's Familiar",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Smaug the Magnificent",
+      "Molten Echoes",
+      "Hellkite Tyrant",
+      "Blasphemous Act",
+      "Astral Dragon"
+    ],
+    "deck_hash": "827c9f6ea8a7d17826b1205e4fab47fffca997def4a8066c87ef95275202534d",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Stormscale Scion",
+      "Sarkhan, Fireblood",
+      "Lathliss, Dragon Queen",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Frostcliff Siege",
+      "Urza's Incubator",
+      "Vandalblast",
+      "Kozilek's Unsealing",
+      "Scourge of the Throne"
+    ],
+    "deck_hash": "01067bc46c107bf1be67a6ae6cf9c593d8411f1c920e9b6bc7a0c5d9e8ee5311",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Magmatic Hellkite",
+      "Chain Reaction",
+      "Call Forth the Tempest",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Astral Dragon",
+      "An Offer You Can't Refuse",
+      "Draconic Visitor",
+      "Goldspan Dragon",
+      "Frostcliff Siege"
+    ],
+    "deck_hash": "91ff13fe30a94a5d8c5149888e0ce0a6028d1eb668be1541d2f850ca4fe3e363",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Roiling Dragonstorm",
+      "Crucible of Fire",
+      "Stormscale Scion",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Scourge of Valkas",
+      "Terror of the Peaks",
+      "Arcane Denial",
+      "Jeska's Will",
+      "Dragonspeaker Shaman"
+    ],
+    "deck_hash": "cd0a6b3f857f0d807218701ccc6243da99b77a2c28f8f4fd653d344e1ee593ac",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Dragonologist",
+      "Will of the Temur",
+      "Stormscale Scion",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Terror of the Peaks",
+      "Fellwar Stone",
+      "Frostcliff Siege",
+      "Terror of Mount Velus",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "82d5d988390bbe247706d503df0e475a1f4b6bcf11aa88b94917f9201a2adaca",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Roiling Dragonstorm",
+      "Desert Were-Worm",
+      "Stormscale Scion",
+      "Warstorm Surge",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Draconic Visitor",
+      "Terror of Mount Velus",
+      "Steel Hellkite",
+      "Magda, Brazen Outlaw",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "60605be25bef8271a733f36d818a510bac6bdf7d7644e67b7a74e5338fec578d",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 24
+    }
+  },
+  {
+    "incoming": [
+      "Roiling Dragonstorm",
+      "Magmatic Hellkite",
+      "Warstorm Surge",
+      "Lapis Orb of Dragonkind",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Reflections of Littjara",
+      "Ruby Medallion",
+      "Shadowspear",
+      "Jeska's Will",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "b2723938b500466aeee866ae40b0e97dbafe6788bfd2acb578534d95aba20a86",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Crucible of Fire",
+      "Dragonologist",
+      "Lapis Orb of Dragonkind",
+      "Marang River Regent"
+    ],
+    "outgoing": [
+      "Scourge of Valkas",
+      "An Offer You Can't Refuse",
+      "Shadowspear",
+      "Invasion of Tarkir",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "26552a9c13457a22f9ad97ee0104b5b5c8028767d332c9f85579285098f047bd",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Dragonologist",
+      "Marang River Regent",
+      "Call Forth the Tempest",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Scourge of the Throne",
+      "Herald's Horn",
+      "Sarkhan, Dragon Ascendant",
+      "Iymrith, Desert Doom",
+      "Rhystic Study"
+    ],
+    "deck_hash": "d52926a959b3895890c2f4570e5e17008fa2aa61a1651785c50f236bef8626db",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Firkraag, Cunning Instigator",
+      "Lathliss, Dragon Queen",
+      "Chain Reaction",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Jeska's Will",
+      "Draconic Visitor",
+      "Terror of Mount Velus",
+      "Blasphemous Act",
+      "Herald's Horn"
+    ],
+    "deck_hash": "5403244d7226744d942411bd52d9e893719b9a53bd7acc282a76c82377717913",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Firkraag, Cunning Instigator",
+      "Marang River Regent",
+      "Balefire Dragon",
+      "Stormscale Scion",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Kindred Discovery",
+      "Izzet Signet",
+      "Parapet Thrasher",
+      "Terror of the Peaks"
+    ],
+    "deck_hash": "d08957bcaf14e5460697b3c6012411b96cf8ae59a84e3b34fe45b143019517a1",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Fable of the Mirror-Breaker",
+      "Firkraag, Cunning Instigator",
+      "Dragonologist",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Rapid Hybridization",
+      "Scourge of the Throne",
+      "Iymrith, Desert Doom",
+      "Mystic Remora",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "81dc8eebc954bfe451931da683c1f5c8c4caaf6985340c81891ad7d84ef80102",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Sarkhan, Fireblood",
+      "Lathliss, Dragon Queen",
+      "Balefire Dragon",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Astral Dragon",
+      "Scourge of Valkas",
+      "Ruby Medallion",
+      "Carnelian Orb of Dragonkind"
+    ],
+    "deck_hash": "280f3e4e456bdfdd241c47db1749e168fe093577cc323ab1195f7469c54b9fbd",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Magmatic Hellkite",
+      "Marang River Regent",
+      "Tyrant's Familiar",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Molten Echoes",
+      "Kozilek's Unsealing",
+      "Desolation of Smaug",
+      "Iymrith, Desert Doom",
+      "Astral Dragon"
+    ],
+    "deck_hash": "867a041bc8c14ca07023e8268f76a45a088a11c0159c6946fef64b479dc944ac",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Call Forth the Tempest",
+      "Warstorm Surge",
+      "Chain Reaction",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Magda, Brazen Outlaw",
+      "Stubborn Denial",
+      "Scourge of Valkas",
+      "Goldspan Dragon"
+    ],
+    "deck_hash": "5c0aa16bb0ead467c5273a454a080228f577287d5f39b8a418e10572b932445d",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 24
+    }
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Balefire Dragon",
+      "Summon: Bahamut",
+      "Blast-Furnace Hellkite",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Jeska's Will",
+      "Arcane Denial",
+      "Parapet Thrasher",
+      "Rapid Hybridization"
+    ],
+    "deck_hash": "3caff78b3ab3dba941b51d6fe49792a0800bf97de4c7c46e91bcb9b75a9f9d4c",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Stormscale Scion",
+      "Balefire Dragon",
+      "Magmatic Hellkite",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Ruby Medallion",
+      "Scourge of the Throne",
+      "Terror of Mount Velus",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "8f9d4e4c986999fe7ff031265dc269d553135bfc36d8d3480829d0eeb3c38f1b",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Blast-Furnace Hellkite",
+      "Marang River Regent",
+      "Fable of the Mirror-Breaker",
+      "Call Forth the Tempest"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Goldspan Dragon",
+      "Magda, Brazen Outlaw",
+      "Invasion of Tarkir",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "bb76d5f0568d8f2e28890ddbe6aba6bcc054ba85dde3093590a96061db0a0d5b",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Tyrant's Familiar",
+      "Blast-Furnace Hellkite",
+      "Fable of the Mirror-Breaker",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Magda, Brazen Outlaw",
+      "Iymrith, Desert Doom",
+      "Rhystic Study",
+      "Talisman of Creativity",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "0f3f0abd79d693028ec0107caa13f951581c73b298c9d1a581018867d8c94dba",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Chain Reaction",
+      "Blast-Furnace Hellkite",
+      "Hraesvelgr of the First Brood",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Scourge of Valkas",
+      "Dragonspeaker Shaman",
+      "Cavern-Hoard Dragon",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "e3fe69f3ab74bd258a8be360407b451e7d83350ce9420f984395cda206d81638",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 23
+    }
+  },
+  {
+    "incoming": [
+      "Crucible of Fire",
+      "Hraesvelgr of the First Brood",
+      "Firkraag, Cunning Instigator",
+      "Balefire Dragon",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Dragonspeaker Shaman",
+      "Blasphemous Act",
+      "Herald's Horn",
+      "Invasion of Tarkir"
+    ],
+    "deck_hash": "02b186964191d385a7f3b26553b14d4384104a968299fcce4927653a9801428d",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Summon: Bahamut",
+      "Sarkhan, Fireblood",
+      "Stormscale Scion",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Urza's Incubator",
+      "Goldspan Dragon",
+      "Ganax, Astral Hunter",
+      "Blasphemous Act"
+    ],
+    "deck_hash": "5865050c54e6533d6027972ce2101060f25b7da26ecc8b70ae9b8990c9a40c70",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Lathliss, Dragon Queen",
+      "Hraesvelgr of the First Brood",
+      "Sarkhan, Fireblood",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Dragonspeaker Shaman",
+      "Astral Dragon",
+      "Scourge of the Throne",
+      "Ruby Medallion",
+      "Reflections of Littjara"
+    ],
+    "deck_hash": "2dbd5c81ab28a0fcbcdcddac7162e490eb46cf8c1c6c83a5ba5981169333d9a8",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Knollspine Dragon",
+      "Dragonologist",
+      "Raise the Palisade",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Kozilek's Unsealing",
+      "Scourge of Valkas",
+      "Goldspan Dragon",
+      "Astral Dragon"
+    ],
+    "deck_hash": "4947737d29c76066de4180bfef94e317495335b5778cf489c8a496e532a537f6",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Blast-Furnace Hellkite",
+      "Tyrant's Familiar",
+      "Lathliss, Dragon Queen",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Rapid Hybridization",
+      "Deflecting Swat",
+      "Arcane Signet",
+      "Mystic Remora",
+      "Arcane Denial"
+    ],
+    "deck_hash": "4b1a5383c4546f7ae08e8d37030d81c51a7762306f98724460eb63b18a61f766",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 30
+    }
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Balefire Dragon",
+      "Drakuseth, Maw of Flames",
+      "Stormscale Scion",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Dragon Tempest",
+      "Molten Echoes",
+      "Ruby Medallion",
+      "Arcane Denial",
+      "Reality Shift"
+    ],
+    "deck_hash": "3722a760118a4faa2b71d5c952c16745b97d21eb03885175c4dd6bcca1a6cff1",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 30
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Knollspine Dragon",
+      "Lathliss, Dragon Queen",
+      "Magmatic Hellkite",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Dragonspeaker Shaman",
+      "Molten Echoes",
+      "Talisman of Creativity",
+      "Stubborn Denial",
+      "Frostcliff Siege"
+    ],
+    "deck_hash": "ed715d859a2c48065ef7fff5a5b2c7da50b4f073f2c4690ac2cd2b1b386fecff",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Fable of the Mirror-Breaker",
+      "Chain Reaction",
+      "Warstorm Surge",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Stubborn Denial",
+      "An Offer You Can't Refuse",
+      "Sarkhan, Dragon Ascendant",
+      "Carnelian Orb of Dragonkind",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "133b3050f037813a00c3cc813d46eebfee22ff50a4bf99f3c70ab1d0f6abf894",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Magmatic Hellkite",
+      "Warstorm Surge",
+      "Firkraag, Cunning Instigator",
+      "Marang River Regent"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Arcane Denial",
+      "Goldspan Dragon",
+      "Reality Shift",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "582650d29a9404ff34bcb95abf935326ef8b808b70d2a1f73c4a4171e1cd1c73",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Firkraag, Cunning Instigator",
+      "Balefire Dragon",
+      "Lathliss, Dragon Queen",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Smaug the Magnificent",
+      "Steel Hellkite",
+      "Hellkite Tyrant",
+      "The Fire Crystal",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "d6d7da11002c4eb995ef5df33ed7e9071bf6076756bbad48467dfa15bf00a965",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Knollspine Dragon",
+      "Sarkhan, Fireblood",
+      "Summon: Bahamut",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "Vandalblast",
+      "Stubborn Denial",
+      "Scourge of Valkas",
+      "Dragon Tempest"
+    ],
+    "deck_hash": "2192608a18023dbb2b9458de03408bd7883754afe39d606ae14bccdb7a965132",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Desert Were-Worm",
+      "Summon: Bahamut",
+      "Raise the Palisade",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Jeska's Will",
+      "Shadowspear",
+      "Kozilek's Unsealing",
+      "Dragon Tempest",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "13132fbe66e4ecebfe94fbec048adbeb389638d9a6e83b7ea029a6094d545514",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Raise the Palisade",
+      "Call Forth the Tempest",
+      "Desert Were-Worm",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Talisman of Creativity",
+      "Reality Shift",
+      "Magda, Brazen Outlaw",
+      "Arcane Signet",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "52895e6b6eb80c3eed2b79ccc58488c5412012b1f5dcedd8df3ee36b6ef93322",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Summon: Bahamut",
+      "Lapis Orb of Dragonkind",
+      "Knollspine Dragon",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Smaug the Magnificent",
+      "An Offer You Can't Refuse",
+      "Counterspell",
+      "Kindred Discovery",
+      "Astral Dragon"
+    ],
+    "deck_hash": "f5efe85635bd71d939e36190c2ca4d0502c9ba133fab072b0024be84345ecf3d",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Summon: Bahamut",
+      "Roiling Dragonstorm",
+      "Lathliss, Dragon Queen",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Magda, Brazen Outlaw",
+      "The Fire Crystal",
+      "Kozilek's Unsealing",
+      "Scourge of Valkas",
+      "Reality Shift"
+    ],
+    "deck_hash": "7505df5e4937ca6c1502c867f74344d7dd89e8aa05cfb4566c9a04017b1402fc",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Knollspine Dragon",
+      "Call Forth the Tempest",
+      "Lapis Orb of Dragonkind",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "The Fire Crystal",
+      "Smaug the Magnificent",
+      "Stubborn Denial",
+      "Ancient Silver Dragon",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "a1121299f2e11dce48d5ad83478ab00dc607c53c81468ed4b4d16f775879aa6c",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Marang River Regent",
+      "Hraesvelgr of the First Brood",
+      "Chain Reaction",
+      "Lathliss, Dragon Queen",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Goldspan Dragon",
+      "Kindred Discovery",
+      "Ganax, Astral Hunter",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "394f43db0c2cd45148e561515bee90d3ab2158aaa3699594f93403b936da0663",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Drakuseth, Maw of Flames",
+      "Marang River Regent",
+      "Balefire Dragon",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Steel Hellkite",
+      "Shadowspear",
+      "Draconic Visitor",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "cc06590b392ea67855074e8ba3606a0786d8536789c89914ca77ce8203ef75a4",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Roiling Dragonstorm",
+      "Crucible of Fire",
+      "Dragonologist",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Parapet Thrasher",
+      "Invasion of Tarkir",
+      "Draconic Visitor",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "d9a0e18f8882a39512ba440db811005954950240fb6af7713d70e3ab3535caf9",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Raise the Palisade",
+      "Roiling Dragonstorm",
+      "Blast-Furnace Hellkite",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Magda, Brazen Outlaw",
+      "Scourge of Valkas",
+      "Cavern-Hoard Dragon",
+      "Urza's Incubator",
+      "Astral Dragon"
+    ],
+    "deck_hash": "360b1a381aea95880b590bf551565210ab4468607c40f78f79c3f0fb52556c89",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Knollspine Dragon",
+      "Lapis Orb of Dragonkind",
+      "Will of the Temur",
+      "Warstorm Surge",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Steel Hellkite",
+      "Ruby Medallion",
+      "Kozilek's Unsealing",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "0b7334395f8e591799441e614ae75674efd2c24144db86231b1e6b1ad87cb045",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Blast-Furnace Hellkite",
+      "Marang River Regent",
+      "Fable of the Mirror-Breaker",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Shadowspear",
+      "Reflections of Littjara",
+      "Molten Echoes",
+      "Counterspell"
+    ],
+    "deck_hash": "9db3750330ab28da7b03f33737735557953687bf772db6e64b9694ec818d977e",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Tyrant's Familiar",
+      "Hraesvelgr of the First Brood",
+      "Desert Were-Worm",
+      "Roiling Dragonstorm"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Vandalblast",
+      "Counterspell",
+      "Herald's Horn",
+      "Terror of the Peaks"
+    ],
+    "deck_hash": "4c6ef107adac44e22b04cb7872322a0f551b3da230fcc3f6b24080a1adc627fe",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Roiling Dragonstorm",
+      "Blast-Furnace Hellkite",
+      "Will of the Temur",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Parapet Thrasher",
+      "Rhystic Study",
+      "Dragon Tempest",
+      "Desolation of Smaug"
+    ],
+    "deck_hash": "bba570842a48e8299e5d028fbfebb7f7c48e384786329de30871f66787b86ccf",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Balefire Dragon",
+      "Magmatic Hellkite",
+      "Dragonologist",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Talisman of Creativity",
+      "Iymrith, Desert Doom",
+      "Ruby Medallion",
+      "Sarkhan, Dragon Ascendant",
+      "Izzet Signet"
+    ],
+    "deck_hash": "1588853a4f29bdb338eb07f2c3bfc49a2d31cbf194bb5f90809f3e191f9a1032",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Knollspine Dragon",
+      "Magmatic Hellkite",
+      "Crucible of Fire",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Steel Hellkite",
+      "Ruby Medallion",
+      "Carnelian Orb of Dragonkind",
+      "Invasion of Tarkir"
+    ],
+    "deck_hash": "af6f3dc03e4372515148f69d29a4766e62893180511eb379064a90ca65f70641",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Crucible of Fire",
+      "Hraesvelgr of the First Brood",
+      "Lathliss, Dragon Queen",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Blasphemous Act",
+      "Mystic Remora",
+      "Desolation of Smaug",
+      "Talisman of Creativity",
+      "Scourge of Valkas"
+    ],
+    "deck_hash": "8a8d4fcaf98650f59dd6cb0ee1cefaaabc451e116c1efa7346989a8a071fec72",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Crucible of Fire",
+      "Firkraag, Cunning Instigator",
+      "Marang River Regent",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Ancient Silver Dragon",
+      "Reflections of Littjara",
+      "Goldspan Dragon",
+      "Dragon Tempest",
+      "Smaug the Magnificent"
+    ],
+    "deck_hash": "81b2ee00ff97ed2c68a23d52352a178407c1eeb0254fd6aa105bfd07c1f83d59",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Roiling Dragonstorm",
+      "Crucible of Fire",
+      "Will of the Temur",
+      "Hraesvelgr of the First Brood",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Izzet Signet",
+      "Vandalblast",
+      "Ganax, Astral Hunter",
+      "Kozilek's Unsealing",
+      "Reality Shift"
+    ],
+    "deck_hash": "d42b655bfc0abec40e33d1681d3de82811b8eeb8f5fdd83955ab4d9e88fd9adf",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Marang River Regent",
+      "Blast-Furnace Hellkite",
+      "Drakuseth, Maw of Flames",
+      "Roiling Dragonstorm",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Frostcliff Siege",
+      "Parapet Thrasher",
+      "Carnelian Orb of Dragonkind",
+      "Scourge of the Throne"
+    ],
+    "deck_hash": "d8092c22fa8795f1ae8c3261f88eb67b8f13b474efb7e45e0ba2c8dfe924898a",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Balefire Dragon",
+      "Chain Reaction",
+      "Stormscale Scion",
+      "Roiling Dragonstorm"
+    ],
+    "outgoing": [
+      "Scourge of the Throne",
+      "Hellkite Tyrant",
+      "Wash Away",
+      "Invasion of Tarkir",
+      "Reflections of Littjara"
+    ],
+    "deck_hash": "05423a1451001298a33b05626aaff4bcf7eb9f618ee534465d3a0a1329abfc50",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Lathliss, Dragon Queen",
+      "Call Forth the Tempest",
+      "Firkraag, Cunning Instigator",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Dragonspeaker Shaman",
+      "Hellkite Tyrant",
+      "Reality Shift",
+      "Smaug the Magnificent"
+    ],
+    "deck_hash": "960c8f30ef8bafdfafaad5f1a2dbeef44675b4f85462f5270f5f3dd578eeff3e",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Desert Were-Worm",
+      "Blast-Furnace Hellkite",
+      "Warstorm Surge",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "Mystic Remora",
+      "Parapet Thrasher",
+      "Scourge of the Throne",
+      "Arcane Denial"
+    ],
+    "deck_hash": "15fa798fc991c907908e03d077de5e199cd06a70d3d219bbbed14c1745c431cf",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Tyrant's Familiar",
+      "Chain Reaction",
+      "Lapis Orb of Dragonkind",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Reflections of Littjara",
+      "Arcane Denial",
+      "Rapid Hybridization",
+      "Blasphemous Act",
+      "Wash Away"
+    ],
+    "deck_hash": "ffe159d1a9574f102b78bb4954a428b56a8053c034f78e13034fd80912c880b2",
+    "composition": {
+      "lands": 38,
+      "ramp": 15,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Balefire Dragon",
+      "Desert Were-Worm",
+      "Warstorm Surge",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Dragonspeaker Shaman",
+      "Sarkhan, Dragon Ascendant",
+      "Draconic Visitor",
+      "Herald's Horn",
+      "Rhystic Study"
+    ],
+    "deck_hash": "4580e7c8d467b34893e2e8ed98945ec2b609be307644f3420b8830c54bdb6ab4",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Hraesvelgr of the First Brood",
+      "Stormscale Scion",
+      "Call Forth the Tempest",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Reality Shift",
+      "Astral Dragon",
+      "Shadowspear",
+      "Talisman of Creativity",
+      "Jeska's Will"
+    ],
+    "deck_hash": "305075bd5e274444c29689306c543929b4a686ea13877273e79d7d92317961f9",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Crucible of Fire",
+      "Marang River Regent",
+      "Desert Were-Worm",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Stubborn Denial",
+      "Izzet Signet",
+      "Urza's Incubator",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "09fdc1d5a473d41f2beab9b2a2d71ea7bb05f182375e42f3b3fd0234f6de0858",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Desert Were-Worm",
+      "Balefire Dragon",
+      "Marang River Regent",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Reality Shift",
+      "Goldspan Dragon",
+      "Hellkite Tyrant",
+      "Ruby Medallion",
+      "Rapid Hybridization"
+    ],
+    "deck_hash": "9797057d6d9ec18389abd32b39721f6ef0703a1cab3c4734b8e5e00d7d46d593",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Firkraag, Cunning Instigator",
+      "Blast-Furnace Hellkite",
+      "Lapis Orb of Dragonkind",
+      "Balefire Dragon",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Reflections of Littjara",
+      "Cavern-Hoard Dragon",
+      "Ruby Medallion",
+      "Goldspan Dragon"
+    ],
+    "deck_hash": "cd9882cb3cbae197f3fc7ba9e357937f23152cb4c52633f84528d56e33b7ebe1",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Drakuseth, Maw of Flames",
+      "Blast-Furnace Hellkite",
+      "Summon: Bahamut",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Arcane Signet",
+      "Hellkite Tyrant",
+      "Goldspan Dragon",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "8229cf7ea28521addd4bf0e71671aabd4aaa5df16fc4b45dc05a4e178021312e",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Stormscale Scion",
+      "Dragonologist",
+      "Lathliss, Dragon Queen",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Ancient Silver Dragon",
+      "Hellkite Tyrant",
+      "Kozilek's Unsealing",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "441753b0b6dd904adb9c54bd7ea81b9fd0e84404cf36371d6c8dad74c264919e",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Will of the Temur",
+      "Call Forth the Tempest",
+      "Balefire Dragon",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "The Fire Crystal",
+      "Mystic Remora",
+      "Desolation of Smaug",
+      "Vandalblast"
+    ],
+    "deck_hash": "53bba978fdedbbccb01885ec149d9d47ac75501dd574b5292b34e086dd166903",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Desert Were-Worm",
+      "Dragonologist",
+      "Stormscale Scion",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Frostcliff Siege",
+      "Fellwar Stone",
+      "Mystic Remora",
+      "Stubborn Denial",
+      "The Fire Crystal"
+    ],
+    "deck_hash": "77db668d069d1b2e39cef46ed3df0c821aa329a7cb4a3dab33bf1a79dff60b06",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 30
+    }
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Blast-Furnace Hellkite",
+      "Magmatic Hellkite",
+      "Desert Were-Worm",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Scourge of the Throne",
+      "Wash Away",
+      "Parapet Thrasher",
+      "Sarkhan, Dragon Ascendant",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "18bc4f49bcaa94b31bdfd85aa5b019201dc16a9f577f3bd3fabb64f98e1c79bc",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Knollspine Dragon",
+      "Summon: Bahamut",
+      "Balefire Dragon",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Carnelian Orb of Dragonkind",
+      "Hellkite Tyrant",
+      "Jeska's Will",
+      "Kindred Discovery"
+    ],
+    "deck_hash": "3283a698e3531978f684742ba288486aa09673103918a5a5c44e6073e6a8143e",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 30
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Fable of the Mirror-Breaker",
+      "Crucible of Fire",
+      "Stormscale Scion",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Arcane Signet",
+      "Steel Hellkite",
+      "Herald's Horn",
+      "Vandalblast"
+    ],
+    "deck_hash": "833062b02d7dea28439c558233307f3ea306ecc39e889f0c09eb25ce25e1a4ab",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Raise the Palisade",
+      "Call Forth the Tempest",
+      "Summon: Bahamut",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Terror of Mount Velus",
+      "Rhystic Study",
+      "An Offer You Can't Refuse",
+      "Shadowspear"
+    ],
+    "deck_hash": "dc40f682db7d550bdc0cf0c716cfdd9c729b581f497d60539bde57b5cbb0759f",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Call Forth the Tempest",
+      "Knollspine Dragon",
+      "Chain Reaction",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Scourge of Valkas",
+      "Astral Dragon",
+      "Reflections of Littjara",
+      "Smaug the Magnificent",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "a74229c98cfea6f106c9d64c914da5f1803160383f2d0f055d147cb7f01fa8d9",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Chain Reaction",
+      "Raise the Palisade",
+      "Marang River Regent",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Dragon Tempest",
+      "Rhystic Study",
+      "Desolation of Smaug",
+      "Reflections of Littjara"
+    ],
+    "deck_hash": "9ec695e4c20de93b443c4c61e8b309301f6cda282ac93cc69ad463ed2300a606",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Roiling Dragonstorm",
+      "Chain Reaction",
+      "Drakuseth, Maw of Flames",
+      "Blast-Furnace Hellkite",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "Arcane Signet",
+      "The Fire Crystal",
+      "Jeska's Will",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "046935cc07eaf89335895b1ac481852446cc637b46cab4c5ebbad65fa615d775",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Warstorm Surge",
+      "Lathliss, Dragon Queen",
+      "Summon: Bahamut",
+      "Call Forth the Tempest"
+    ],
+    "outgoing": [
+      "Herald's Horn",
+      "Izzet Signet",
+      "Ruby Medallion",
+      "Shadowspear",
+      "Smaug the Magnificent"
+    ],
+    "deck_hash": "b7943c252e7186dbeea104f4ccb351d1468bddab0d91cd0015ca01a7546b49c8",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Roiling Dragonstorm",
+      "Chain Reaction",
+      "Dragonologist",
+      "Firkraag, Cunning Instigator",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Hellkite Tyrant",
+      "Fellwar Stone",
+      "An Offer You Can't Refuse",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "8930945ab1cd5ea1c20f0c01e390969ea04bbb34eb15f07230a6e7e9d6496e94",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Roiling Dragonstorm",
+      "Magmatic Hellkite",
+      "Stormscale Scion",
+      "Hraesvelgr of the First Brood",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Molten Echoes",
+      "Ancient Silver Dragon",
+      "Magda, Brazen Outlaw",
+      "Rhystic Study"
+    ],
+    "deck_hash": "e0988cd7a2b321a986b9b0c0b62bcf9b6f6ef07c5b4d58a8ae80ef2b5f68a404",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Sarkhan, Fireblood",
+      "Marang River Regent",
+      "Hraesvelgr of the First Brood",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Terror of the Peaks",
+      "Kozilek's Unsealing",
+      "Terror of Mount Velus",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "2ddf24a8078a5312f1c2f8d0f5ff55f33c76224eb8236e216d564a9d9922a7fd",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Marang River Regent",
+      "Dragonologist",
+      "Lathliss, Dragon Queen",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Frostcliff Siege",
+      "Cavern-Hoard Dragon",
+      "Astral Dragon",
+      "Molten Echoes"
+    ],
+    "deck_hash": "aab70ecf6ed873fd802567e3860ede4656ae69b5b0ece33a444dace79833d298",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Summon: Bahamut",
+      "Fable of the Mirror-Breaker",
+      "Hraesvelgr of the First Brood",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Talisman of Creativity",
+      "Dragonspeaker Shaman",
+      "Ganax, Astral Hunter",
+      "Dragon Tempest",
+      "Invasion of Tarkir"
+    ],
+    "deck_hash": "5d2d5ce28f8b16a0dac3dff290df05ec93494d96ef259694fc19f41e1c83672a",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Marang River Regent",
+      "Crucible of Fire",
+      "Fable of the Mirror-Breaker",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Smaug the Magnificent",
+      "Blasphemous Act",
+      "An Offer You Can't Refuse",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "e5fd85a808cd9cf37f98f7fee4666eaadee1a028425415c8518652fb5275f786",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Crucible of Fire",
+      "Dragonologist",
+      "Roiling Dragonstorm",
+      "Warstorm Surge",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Izzet Signet",
+      "Magda, Brazen Outlaw",
+      "Talisman of Creativity",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "d12722e0fab1967358847208a83d97b5680e0deb0c5747d26fcde8f5ec83db5a",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Chain Reaction",
+      "Marang River Regent",
+      "Lapis Orb of Dragonkind",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Ganax, Astral Hunter",
+      "Ruby Medallion",
+      "Carnelian Orb of Dragonkind",
+      "Astral Dragon"
+    ],
+    "deck_hash": "492ac760b8ab203a6b1fe6527c89131ce303dad0629332a2549accffe390231a",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Raise the Palisade",
+      "Firkraag, Cunning Instigator",
+      "Warstorm Surge",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Smaug the Magnificent",
+      "Goldspan Dragon",
+      "Blasphemous Act",
+      "Rhystic Study",
+      "Sarkhan, Dragon Ascendant"
+    ],
+    "deck_hash": "829724481cde7aab8ae40886d5e643a086d9767fcd7ded00a63720c43184fc27",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 24
+    }
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Call Forth the Tempest",
+      "Hraesvelgr of the First Brood",
+      "Knollspine Dragon",
+      "Roiling Dragonstorm"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Draconic Visitor",
+      "Izzet Signet",
+      "Rhystic Study",
+      "Magda, Brazen Outlaw"
+    ],
+    "deck_hash": "6f9b84d7d88cfb1e29a429573e12748ab4cf3ec17dae9343021a6f825d6b4cf0",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Hraesvelgr of the First Brood",
+      "Tyrant's Familiar",
+      "Firkraag, Cunning Instigator",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Goldspan Dragon",
+      "Kindred Discovery",
+      "Carnelian Orb of Dragonkind",
+      "Talisman of Creativity",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "6f6a0b0a7e0ae1abd7e5a3a1adc632db028a8204fea3f865e8f8e4f535f74bc5",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Crucible of Fire",
+      "Warstorm Surge",
+      "Lapis Orb of Dragonkind",
+      "Call Forth the Tempest",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Blasphemous Act",
+      "Magda, Brazen Outlaw",
+      "Shadowspear",
+      "The Fire Crystal",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "218972f5ec11fe33a91d133b6a52146214a85b0cd38ebe61c02ed0d16cfa83c2",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 24
+    }
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Fable of the Mirror-Breaker",
+      "Lathliss, Dragon Queen",
+      "Will of the Temur",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Molten Echoes",
+      "Kindred Discovery",
+      "Scourge of the Throne",
+      "Magda, Brazen Outlaw",
+      "Wash Away"
+    ],
+    "deck_hash": "fd6a52f5d7ee071e4dbd32353008cd2cba21107f1f21a014a94c9c13a3e75d7e",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Firkraag, Cunning Instigator",
+      "Lapis Orb of Dragonkind",
+      "Raise the Palisade",
+      "Magmatic Hellkite",
+      "Marang River Regent"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Ancient Silver Dragon",
+      "Iymrith, Desert Doom",
+      "Scourge of the Throne",
+      "Wash Away"
+    ],
+    "deck_hash": "6119e4730a33015641e68cdb333657bb579268f9e986073d478e6b1ce11d3cdb",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Sarkhan, Fireblood",
+      "Dragonologist",
+      "Will of the Temur",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Draconic Visitor",
+      "Jeska's Will",
+      "Fellwar Stone",
+      "Herald's Horn",
+      "Rhystic Study"
+    ],
+    "deck_hash": "4d74e11cc0afcc1715f7be972d1d71f873316fbcc296461b5111dbb8ba91a14f",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Marang River Regent",
+      "Tyrant's Familiar",
+      "Roiling Dragonstorm",
+      "Drakuseth, Maw of Flames",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Invasion of Tarkir",
+      "Blasphemous Act",
+      "Reflections of Littjara",
+      "Wash Away",
+      "The Fire Crystal"
+    ],
+    "deck_hash": "679e3bca87debffa4127eee384a559e9e8c343cb053f2358273c501e14c58362",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 30
+    }
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Blast-Furnace Hellkite",
+      "Will of the Temur",
+      "Lapis Orb of Dragonkind",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Terror of the Peaks",
+      "Herald's Horn",
+      "Stubborn Denial",
+      "Kindred Discovery",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "e974d2ac68ad2c464f5b2826fcdbb9f8f87cd4fb5f9c277d2cbd11f9dad09a2b",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Stormscale Scion",
+      "Call Forth the Tempest",
+      "Firkraag, Cunning Instigator",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Reflections of Littjara",
+      "Stubborn Denial",
+      "Rapid Hybridization",
+      "Vandalblast",
+      "An Offer You Can't Refuse"
+    ],
+    "deck_hash": "9a31bc9adf666e5e631df645374b3df0d3f6616173e131929d33fc2d0350f6b2",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Magmatic Hellkite",
+      "Call Forth the Tempest",
+      "Fable of the Mirror-Breaker",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Scourge of Valkas",
+      "Smaug the Magnificent",
+      "Stubborn Denial",
+      "Hellkite Tyrant",
+      "Carnelian Orb of Dragonkind"
+    ],
+    "deck_hash": "337612f729adf3d5ce33d3e7571e71bff749e5d8ef7439811aa5f495a119de7d",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Tyrant's Familiar",
+      "Marang River Regent",
+      "Roiling Dragonstorm",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Blasphemous Act",
+      "Molten Echoes",
+      "Terror of Mount Velus",
+      "Izzet Signet",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "758a8c677bb19a2da1d4529c422410ada594c646d8415900eaf0145c01a722bf",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Stormscale Scion",
+      "Magmatic Hellkite",
+      "Summon: Bahamut",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Smaug the Magnificent",
+      "Cavern-Hoard Dragon",
+      "Izzet Signet",
+      "Arcane Signet"
+    ],
+    "deck_hash": "3dc3622ee87d609f81bf59cf3314b00a94599d3557ff31e0a52461f66b57a69d",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Lathliss, Dragon Queen",
+      "Crucible of Fire",
+      "Drakuseth, Maw of Flames",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Goldspan Dragon",
+      "Draconic Visitor",
+      "Iymrith, Desert Doom",
+      "Kozilek's Unsealing",
+      "Izzet Signet"
+    ],
+    "deck_hash": "cba3c1c74255637fa208d7cdc8073c84fbb539a3c592238d4bd44a97c5590265",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Summon: Bahamut",
+      "Crucible of Fire",
+      "Roiling Dragonstorm",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Cavern-Hoard Dragon",
+      "Ganax, Astral Hunter",
+      "Arcane Denial",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "a35abdd8421e843b68d45e414d9c0e39227d303ffed26cccb960765eff0e05c6",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Drakuseth, Maw of Flames",
+      "Firkraag, Cunning Instigator",
+      "Crucible of Fire",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Stubborn Denial",
+      "Vandalblast",
+      "Steel Hellkite",
+      "Arcane Denial",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "6d7164c72bc1bc07e6495ca0b78c18edc0e5d2930f49933c45f6e4518abe6f2d",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Chain Reaction",
+      "Magmatic Hellkite",
+      "Lathliss, Dragon Queen",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Kindred Discovery",
+      "Herald's Horn",
+      "Arcane Denial",
+      "Dragonspeaker Shaman",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "5c0e9868ce74e5e5995cc7d9eec08a90092da6f294a55b66318c31ecf3f641cb",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Balefire Dragon",
+      "Stormscale Scion",
+      "Roiling Dragonstorm",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Reflections of Littjara",
+      "Dragonspeaker Shaman",
+      "Goldspan Dragon",
+      "Hellkite Tyrant",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "8c1a1782b442800424350347b49510d71c3372d81a3802f88fbc8a7abae104f3",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Call Forth the Tempest",
+      "Knollspine Dragon",
+      "Roiling Dragonstorm",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Rapid Hybridization",
+      "Terror of the Peaks",
+      "Stubborn Denial",
+      "Goldspan Dragon",
+      "Vandalblast"
+    ],
+    "deck_hash": "c8eabadb1242891be25e570253cde9b9438c671c6f0bb140a0f7b66beaf3cfb8",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Crucible of Fire",
+      "Blast-Furnace Hellkite",
+      "Summon: Bahamut",
+      "Call Forth the Tempest",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Terror of the Peaks",
+      "Draconic Visitor",
+      "Astral Dragon",
+      "Hellkite Tyrant",
+      "Jeska's Will"
+    ],
+    "deck_hash": "4a20526bd1d7a5cc477625f4ec88c8be4d9435b23f2e9dce1af96af65a44b3d1",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 24
+    }
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Marang River Regent",
+      "Chain Reaction",
+      "Tyrant's Familiar",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Rapid Hybridization",
+      "Counterspell",
+      "Blasphemous Act",
+      "Goldspan Dragon",
+      "Mystic Remora"
+    ],
+    "deck_hash": "e832720e9d57f41ad48ae5f4efa5bbb0141fba4c3aa7e58c6424f36f5ef721b2",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Lathliss, Dragon Queen",
+      "Roiling Dragonstorm",
+      "Stormscale Scion",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Izzet Signet",
+      "Wash Away",
+      "Steel Hellkite",
+      "Cavern-Hoard Dragon",
+      "Sarkhan, Dragon Ascendant"
+    ],
+    "deck_hash": "e3d95dc804445d3777d9e45ada082b3856f22c6328911a81647553e19423bb96",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Knollspine Dragon",
+      "Summon: Bahamut",
+      "Will of the Temur",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Steel Hellkite",
+      "Wash Away",
+      "Goldspan Dragon",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "664b710b9ec1675b753c110ff4e2e4639ec2c9eac5dc1c3984e9387b90e86d9c",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Lapis Orb of Dragonkind",
+      "Fable of the Mirror-Breaker",
+      "Roiling Dragonstorm",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Invasion of Tarkir",
+      "Molten Echoes",
+      "Vandalblast",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "0c3efd5c08f77a99981cc9efdb4c4cc00885e9a37eaf551cc2144266c58514d9",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Fable of the Mirror-Breaker",
+      "Sarkhan, Fireblood",
+      "Knollspine Dragon",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Steel Hellkite",
+      "Desolation of Smaug",
+      "Fellwar Stone",
+      "The Fire Crystal",
+      "Scourge of the Throne"
+    ],
+    "deck_hash": "36bbd0ef1755730b74777e58876fb05bad926a7ab6c72c000f83905856982fbb",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Knollspine Dragon",
+      "Will of the Temur",
+      "Crucible of Fire",
+      "Call Forth the Tempest",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Frostcliff Siege",
+      "Carnelian Orb of Dragonkind",
+      "Parapet Thrasher",
+      "The Fire Crystal"
+    ],
+    "deck_hash": "9de5724262482c8ebdfb607ab29ec5e9d17204757f791041a13eb6aeb686c3c9",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Knollspine Dragon",
+      "Warstorm Surge",
+      "Firkraag, Cunning Instigator",
+      "Will of the Temur",
+      "Marang River Regent"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Jeska's Will",
+      "Cavern-Hoard Dragon",
+      "Scourge of the Throne",
+      "Sarkhan, Dragon Ascendant"
+    ],
+    "deck_hash": "d58d0f92b8f1aa07ce145f6e3dd46fd897daeb3120a2cba5357a92474c196f9d",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Lapis Orb of Dragonkind",
+      "Will of the Temur",
+      "Marang River Regent",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "The Fire Crystal",
+      "Kozilek's Unsealing",
+      "Magda, Brazen Outlaw",
+      "Smaug the Magnificent",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "14af51bbce63dbb6e1bec4530521cac8fef662ff1cdc2a7416dc37165e8466da",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Marang River Regent",
+      "Magmatic Hellkite",
+      "Sarkhan, Fireblood",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Izzet Signet",
+      "Terror of the Peaks",
+      "Frostcliff Siege",
+      "Cavern-Hoard Dragon",
+      "Carnelian Orb of Dragonkind"
+    ],
+    "deck_hash": "57ff2e291b098b99bed03a0eda0f1320741930864d64b5f55c10bb7a832dc9db",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Roiling Dragonstorm",
+      "Call Forth the Tempest",
+      "Drakuseth, Maw of Flames",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Desolation of Smaug",
+      "Sarkhan, Dragon Ascendant",
+      "Stubborn Denial",
+      "Wash Away"
+    ],
+    "deck_hash": "f87dc0ddf3bc7a5fda415901f5c0c81f5dc5fe9493faaa803f53d68ad7deef5d",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Dragonologist",
+      "Tyrant's Familiar",
+      "Drakuseth, Maw of Flames",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Deflecting Swat",
+      "Counterspell",
+      "Parapet Thrasher",
+      "Terror of the Peaks"
+    ],
+    "deck_hash": "d8f7f81d9a0458c7d2c81e8becc8175d1b737a263e38c282605d3a95dc6977bc",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Lathliss, Dragon Queen",
+      "Knollspine Dragon",
+      "Fable of the Mirror-Breaker",
+      "Magmatic Hellkite"
+    ],
+    "outgoing": [
+      "Dragonspeaker Shaman",
+      "Goldspan Dragon",
+      "Urza's Incubator",
+      "Reflections of Littjara",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "c227ec03261964a3c0a7060cb1d7f9e8d5245b98f4543e29dcceb2d50f29e640",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Will of the Temur",
+      "Chain Reaction",
+      "Call Forth the Tempest",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Ancient Silver Dragon",
+      "Arcane Denial",
+      "Cavern-Hoard Dragon",
+      "Stubborn Denial",
+      "Sarkhan, Dragon Ascendant"
+    ],
+    "deck_hash": "04bb4ea7b9c6e0a93058cc2475a68014f342cecab80dcd19f44ca264275358cc",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 24
+    }
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Firkraag, Cunning Instigator",
+      "Raise the Palisade",
+      "Hraesvelgr of the First Brood",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Ganax, Astral Hunter",
+      "Steel Hellkite",
+      "Arcane Denial",
+      "Scourge of the Throne",
+      "Magda, Brazen Outlaw"
+    ],
+    "deck_hash": "09775b96d4077559b73651a300466c7f28c78304a1306b94e92dcff800308a8d",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Chain Reaction",
+      "Crucible of Fire",
+      "Firkraag, Cunning Instigator",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Jeska's Will",
+      "Talisman of Creativity",
+      "Kozilek's Unsealing",
+      "Scourge of Valkas"
+    ],
+    "deck_hash": "e3fe36bd7da9d307c07badb513ae801b16ea45137375207098da85901c4b457f",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Desert Were-Worm",
+      "Fable of the Mirror-Breaker",
+      "Knollspine Dragon",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Dragon Tempest",
+      "Wash Away",
+      "Rhystic Study",
+      "Cavern-Hoard Dragon",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "54075680329f11b39e823b869d86c23e02dc46e5a51edd6dae560b8dd4c2e433",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Call Forth the Tempest",
+      "Tyrant's Familiar",
+      "Marang River Regent",
+      "Magmatic Hellkite"
+    ],
+    "outgoing": [
+      "Steel Hellkite",
+      "Terror of Mount Velus",
+      "Reality Shift",
+      "Hellkite Tyrant",
+      "Smaug the Magnificent"
+    ],
+    "deck_hash": "7575e7d20b64dd1d008d6a13061840285a050a2150893476ce8530d30e164277",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Blast-Furnace Hellkite",
+      "Warstorm Surge",
+      "Roiling Dragonstorm",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Desolation of Smaug",
+      "Arcane Denial",
+      "Sarkhan, Dragon Ascendant",
+      "Shadowspear",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "0b266b75736053e9a6e489018c05da606f1a93bc7d3332887680232ebdb0874d",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Marang River Regent",
+      "Crucible of Fire",
+      "Blast-Furnace Hellkite",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Parapet Thrasher",
+      "Jeska's Will",
+      "Cavern-Hoard Dragon",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "58dd6c504791277a5a26b4d3fef56ced35b970344b670ab7c50062072312cdbf",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Magmatic Hellkite",
+      "Sarkhan, Fireblood",
+      "Firkraag, Cunning Instigator",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Parapet Thrasher",
+      "Reality Shift",
+      "Ruby Medallion",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "02a7053705d799afae43df8306dfb1160f4c7025095910fdaaadb2232bfc448a",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Will of the Temur",
+      "Summon: Bahamut",
+      "Drakuseth, Maw of Flames",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Talisman of Creativity",
+      "Kindred Discovery",
+      "Stubborn Denial",
+      "Scourge of the Throne",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "89757e5c1bb7c9950f0b50fc7dd970797325e2b20fadfa7d0614f30c6438d9d1",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Will of the Temur",
+      "Chain Reaction",
+      "Desert Were-Worm",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Desolation of Smaug",
+      "Molten Echoes",
+      "Talisman of Creativity",
+      "Draconic Visitor",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "dff28f98530f3691ffc13bbc07be183e2ef8ba89a2eff12f7b320ddc29744055",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Chain Reaction",
+      "Marang River Regent",
+      "Knollspine Dragon",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Terror of Mount Velus",
+      "Ruby Medallion",
+      "Rapid Hybridization",
+      "Dragon Tempest",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "b7d1c33f30548b01205407a6d5f885f4d92e3a19c2a351ab50870e637c5c4002",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Knollspine Dragon",
+      "Desert Were-Worm",
+      "Firkraag, Cunning Instigator",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Arcane Signet",
+      "Smaug the Magnificent",
+      "Reflections of Littjara",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "f8cc5e2f90073dfb54ee5fc8b1084e276ba8e67ef4d6b61c150328ac241809c7",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Dragonologist",
+      "Lapis Orb of Dragonkind",
+      "Will of the Temur",
+      "Call Forth the Tempest"
+    ],
+    "outgoing": [
+      "Jeska's Will",
+      "Vandalblast",
+      "Reality Shift",
+      "Terror of Mount Velus",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "a21460d336678c8cfef5058f9e9da489fd810685967e3da937a44bf01e69c6df",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Marang River Regent",
+      "Blast-Furnace Hellkite",
+      "Tyrant's Familiar",
+      "Dragonologist",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Izzet Signet",
+      "Hellkite Tyrant",
+      "An Offer You Can't Refuse",
+      "Draconic Visitor",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "d0724e94700fdd64adebfa97363438a1af593bdda9abef79c1cb79cef8f92903",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Sarkhan, Fireblood",
+      "Marang River Regent",
+      "Chain Reaction",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Parapet Thrasher",
+      "Astral Dragon",
+      "Scourge of the Throne",
+      "Vandalblast",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "8a809a00233acc3f3f21c4e470b2b5b92d8878ba2572386c6c2bba6e4bcd4f70",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Magmatic Hellkite",
+      "Knollspine Dragon",
+      "Sarkhan, Fireblood",
+      "Marang River Regent"
+    ],
+    "outgoing": [
+      "The Fire Crystal",
+      "Invasion of Tarkir",
+      "Smaug the Magnificent",
+      "Hellkite Tyrant",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "0499cb106d641b5f4fb7cb1e109f61921c9064063a79819d86f67c98d0ae1978",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Fable of the Mirror-Breaker",
+      "Stormscale Scion",
+      "Raise the Palisade",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Dragonspeaker Shaman",
+      "Herald's Horn",
+      "Desolation of Smaug",
+      "Kozilek's Unsealing",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "892818688da523af04ce5ebb1bf6fbe35f07c601b1064f17a6c10ea3f44295a3",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Will of the Temur",
+      "Fable of the Mirror-Breaker",
+      "Stormscale Scion",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Stubborn Denial",
+      "Dragon Tempest",
+      "Izzet Signet",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "daf741d14f2f7f0bd6c24c0764d7ac2d08524558643cdcf270ecf7d517f872a3",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Tyrant's Familiar",
+      "Will of the Temur",
+      "Blast-Furnace Hellkite",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Dragonspeaker Shaman",
+      "Deflecting Swat",
+      "Frostcliff Siege",
+      "Vandalblast",
+      "Molten Echoes"
+    ],
+    "deck_hash": "2f9ca99e6f93189f54d95d1fbf88acebb607f987ab9c1d9f7cb6c01f46ef1840",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Crucible of Fire",
+      "Marang River Regent",
+      "Desert Were-Worm",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "Vandalblast",
+      "Ganax, Astral Hunter",
+      "Jeska's Will",
+      "Terror of the Peaks"
+    ],
+    "deck_hash": "8ab106fceee1b4a3c1111fbc9f27446bb81aba96a5fc3860c11efed29058ae0d",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Hraesvelgr of the First Brood",
+      "Warstorm Surge",
+      "Marang River Regent",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Iymrith, Desert Doom",
+      "Scourge of Valkas",
+      "Ancient Silver Dragon",
+      "Herald's Horn",
+      "Reality Shift"
+    ],
+    "deck_hash": "0e92ef9733fa164f15b19586e9145245fcafef66228dc615673da17cd345fe6c",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Will of the Temur",
+      "Knollspine Dragon",
+      "Roiling Dragonstorm",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Iymrith, Desert Doom",
+      "Hellkite Tyrant",
+      "Magda, Brazen Outlaw",
+      "Molten Echoes",
+      "Izzet Signet"
+    ],
+    "deck_hash": "d5a1797b0f18f46e5ae3195760d984a1c7bd6d1e70b02838e690c62f92053017",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Stormscale Scion",
+      "Call Forth the Tempest",
+      "Raise the Palisade",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Kindred Discovery",
+      "Kozilek's Unsealing",
+      "Herald's Horn",
+      "Molten Echoes",
+      "Blasphemous Act"
+    ],
+    "deck_hash": "e0b604ed31f0c508cb75ef12bead0414b58a749487e0f9f1e7795f82c7abadae",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Hraesvelgr of the First Brood",
+      "Firkraag, Cunning Instigator",
+      "Summon: Bahamut",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Dragonspeaker Shaman",
+      "An Offer You Can't Refuse",
+      "Astral Dragon",
+      "Invasion of Tarkir",
+      "Scourge of Valkas"
+    ],
+    "deck_hash": "034a27d6769304cf89793c3fd202f8ff704fede6f5f627d2b4f2158b04d98cc0",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Sarkhan, Fireblood",
+      "Balefire Dragon",
+      "Lapis Orb of Dragonkind",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Smaug the Magnificent",
+      "Steel Hellkite",
+      "Astral Dragon",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "3e03ca47bc90c9186110d0f2ddec1668d1bc05ba00f6ed47524d38f97e906568",
+    "composition": {
+      "lands": 38,
+      "ramp": 15,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Roiling Dragonstorm",
+      "Hraesvelgr of the First Brood",
+      "Chain Reaction",
+      "Marang River Regent",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Frostcliff Siege",
+      "Mystic Remora",
+      "Shadowspear",
+      "Dragonspeaker Shaman",
+      "Reflections of Littjara"
+    ],
+    "deck_hash": "1801afe50a0d6602fae049e9c339171e6093bbda1e2420cfd8743b4554bb8399",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Chain Reaction",
+      "Summon: Bahamut",
+      "Call Forth the Tempest",
+      "Roiling Dragonstorm"
+    ],
+    "outgoing": [
+      "Herald's Horn",
+      "Dragonspeaker Shaman",
+      "Terror of Mount Velus",
+      "Stubborn Denial",
+      "Invasion of Tarkir"
+    ],
+    "deck_hash": "474fd3f4e6b65a381960857015985ba45e2997581d5bf6651afca982ce097e6e",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Blast-Furnace Hellkite",
+      "Hraesvelgr of the First Brood",
+      "Sarkhan, Fireblood",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Scourge of Valkas",
+      "Terror of Mount Velus",
+      "Magda, Brazen Outlaw",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "1ad5117cde2da6f87a5a1bf5d8cae93afa7611ac0e21e1dfb98785e3ff3e2d9a",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Lathliss, Dragon Queen",
+      "Lapis Orb of Dragonkind",
+      "Stormscale Scion",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Stubborn Denial",
+      "Scourge of Valkas",
+      "Mystic Remora",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "b0939591d0c0d6a3d165878368d369633a3a6cd593ff665d4cad6de019a74b02",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Knollspine Dragon",
+      "Summon: Bahamut",
+      "Firkraag, Cunning Instigator",
+      "Chain Reaction",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Molten Echoes",
+      "Invasion of Tarkir",
+      "Rapid Hybridization",
+      "Dragonspeaker Shaman",
+      "Reflections of Littjara"
+    ],
+    "deck_hash": "460a5794f44437b171134b6419adde39149c87f788f8f82145ef5ff89b1f627e",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Sarkhan, Fireblood",
+      "Balefire Dragon",
+      "Will of the Temur",
+      "Magmatic Hellkite"
+    ],
+    "outgoing": [
+      "Terror of Mount Velus",
+      "Wash Away",
+      "The Fire Crystal",
+      "Parapet Thrasher",
+      "Dragon Tempest"
+    ],
+    "deck_hash": "03d802e3d9f8892d17584aa2512bb2b2459587a6531b3f10194f43f0c07617cb",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Balefire Dragon",
+      "Knollspine Dragon",
+      "Lapis Orb of Dragonkind",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Carnelian Orb of Dragonkind",
+      "Goldspan Dragon",
+      "Blasphemous Act",
+      "Kozilek's Unsealing",
+      "Mystic Remora"
+    ],
+    "deck_hash": "890c8671490717007058a26d6226188ef75a2b7494c2082d9a00300b288bd269",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Fable of the Mirror-Breaker",
+      "Drakuseth, Maw of Flames",
+      "Marang River Regent",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Terror of Mount Velus",
+      "Shadowspear",
+      "Reflections of Littjara",
+      "Herald's Horn"
+    ],
+    "deck_hash": "3db7c3aa939667e00a29b23b513d3cb6597e0479b6cc183ecb16529b309d456b",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Fable of the Mirror-Breaker",
+      "Stormscale Scion",
+      "Desert Were-Worm",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Iymrith, Desert Doom",
+      "Izzet Signet",
+      "Molten Echoes",
+      "Magda, Brazen Outlaw"
+    ],
+    "deck_hash": "79ae38eacef9d2075791b5f006111ab3495062c6a44ee8e2723a1f9ff7f2528b",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Firkraag, Cunning Instigator",
+      "Dragonologist",
+      "Lathliss, Dragon Queen",
+      "Raise the Palisade",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Reality Shift",
+      "Arcane Signet",
+      "Magda, Brazen Outlaw",
+      "Invasion of Tarkir",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "61acc6f03c7a35cd12eafbe40a8b283d872972a32cc33b8cc423b08d8a8052e0",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Sarkhan, Fireblood",
+      "Knollspine Dragon",
+      "Dragonologist",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Kozilek's Unsealing",
+      "Ruby Medallion",
+      "Dragonspeaker Shaman",
+      "Reality Shift",
+      "Arcane Signet"
+    ],
+    "deck_hash": "9b6cb05be69c38bfef728f61d73ac4278de486a233e80f82d3373b8eb0be7eb6",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Hraesvelgr of the First Brood",
+      "Fable of the Mirror-Breaker",
+      "Lathliss, Dragon Queen",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Reflections of Littjara",
+      "Draconic Visitor",
+      "Reality Shift",
+      "Rhystic Study"
+    ],
+    "deck_hash": "b12cb5faf9af0acef3b66e712a0c46780bcff7d0aca36a2a014d5c3bf29c8aea",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Stormscale Scion",
+      "Warstorm Surge",
+      "Balefire Dragon",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Desolation of Smaug",
+      "Cavern-Hoard Dragon",
+      "Herald's Horn",
+      "Kindred Discovery",
+      "Dragon Tempest"
+    ],
+    "deck_hash": "583b79e7cbd469dbebd0e05f31e390112e0891eb6072c2f4507580edb088bfc2",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Drakuseth, Maw of Flames",
+      "Roiling Dragonstorm",
+      "Dragonologist",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Iymrith, Desert Doom",
+      "Frostcliff Siege",
+      "Fellwar Stone",
+      "Molten Echoes"
+    ],
+    "deck_hash": "1fe08b77fafa579a49995b620898e1bcce55c8183d1743ca10bbaaa1f9ee477d",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Crucible of Fire",
+      "Knollspine Dragon",
+      "Lathliss, Dragon Queen",
+      "Marang River Regent"
+    ],
+    "outgoing": [
+      "The Fire Crystal",
+      "Molten Echoes",
+      "Deflecting Swat",
+      "Jeska's Will",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "069cfb6d3c721e326659debaa3192fc7c20c04e329ed93d6235e15ad01a7f37f",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 30
+    }
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Knollspine Dragon",
+      "Roiling Dragonstorm",
+      "Drakuseth, Maw of Flames",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Blasphemous Act",
+      "An Offer You Can't Refuse",
+      "Jeska's Will",
+      "Mystic Remora"
+    ],
+    "deck_hash": "ffeef323f38cb12d6535015a0ddce2662c0756410a878b64e2df735a71c6b9ff",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Warstorm Surge",
+      "Tyrant's Familiar",
+      "Raise the Palisade",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Scourge of Valkas",
+      "Kozilek's Unsealing",
+      "Arcane Denial",
+      "Ancient Silver Dragon",
+      "Wash Away"
+    ],
+    "deck_hash": "164ff379045f351b1f8894b1a6b24e3f5944925a0991d5b756edee3b6459a921",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Lathliss, Dragon Queen",
+      "Magmatic Hellkite",
+      "Dragonologist",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Steel Hellkite",
+      "Dragonspeaker Shaman",
+      "Astral Dragon",
+      "Reflections of Littjara",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "334e2d15c39a98f717161c964c9f535b9ee5ef8ab56bb1fd92493dead96b2abd",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Raise the Palisade",
+      "Desert Were-Worm",
+      "Call Forth the Tempest",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Invasion of Tarkir",
+      "Urza's Incubator",
+      "Ganax, Astral Hunter",
+      "Magda, Brazen Outlaw",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "55e83aeebbf282511ddc21a1e6768cd092fef03e18e5d46def6fd17bb00458d5",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Stormscale Scion",
+      "Call Forth the Tempest",
+      "Magmatic Hellkite",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Iymrith, Desert Doom",
+      "Ancient Silver Dragon",
+      "Vandalblast",
+      "Urza's Incubator",
+      "Mystic Remora"
+    ],
+    "deck_hash": "bb0e33d950d4d765b7dd368d251eba996ddebd9255ef001d2b581874324b1dd1",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Call Forth the Tempest",
+      "Hraesvelgr of the First Brood",
+      "Marang River Regent",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Terror of the Peaks",
+      "Goldspan Dragon",
+      "Izzet Signet",
+      "Fellwar Stone",
+      "Jeska's Will"
+    ],
+    "deck_hash": "f46113f6c2f35c5677bc15b2923f3c873d32d5bf2afd3136382ef0555f8e6201",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Firkraag, Cunning Instigator",
+      "Marang River Regent",
+      "Stormscale Scion",
+      "Summon: Bahamut",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Draconic Visitor",
+      "Talisman of Creativity",
+      "Molten Echoes",
+      "Carnelian Orb of Dragonkind",
+      "Goldspan Dragon"
+    ],
+    "deck_hash": "e1d279c277e26aabe113e6d78f7f14ef87c28eb1d8bddfa2877b5a971959d096",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Marang River Regent",
+      "Balefire Dragon",
+      "Will of the Temur",
+      "Roiling Dragonstorm"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Mystic Remora",
+      "Deflecting Swat",
+      "Talisman of Creativity",
+      "Scourge of Valkas"
+    ],
+    "deck_hash": "5b2f58c1e2c1bc2999406e287d1dc23401f5bb7028eb6bf94bf65ea5f5e29d39",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Desert Were-Worm",
+      "Sarkhan, Fireblood",
+      "Lathliss, Dragon Queen",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Jeska's Will",
+      "Ganax, Astral Hunter",
+      "Wash Away",
+      "Rapid Hybridization",
+      "Invasion of Tarkir"
+    ],
+    "deck_hash": "17d28086e15fbbcc59d8e5f691c8c686994c4d8d57a5258351f31c35ccd6dac5",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Hraesvelgr of the First Brood",
+      "Warstorm Surge",
+      "Chain Reaction",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Dragonspeaker Shaman",
+      "Kozilek's Unsealing",
+      "Frostcliff Siege",
+      "Astral Dragon",
+      "Scourge of Valkas"
+    ],
+    "deck_hash": "14fbb20a87b169efaedf76e1def382a249d4628fbb67cf1c5c3a66f0d4f78361",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Dragonologist",
+      "Sarkhan, Fireblood",
+      "Blast-Furnace Hellkite",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Reality Shift",
+      "Kozilek's Unsealing",
+      "Smaug the Magnificent",
+      "Deflecting Swat",
+      "Terror of the Peaks"
+    ],
+    "deck_hash": "74725c65dc03685ca243e6d71b255995ce1c907d35ac055be9cd5a0da50822b9",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Call Forth the Tempest",
+      "Stormscale Scion",
+      "Roiling Dragonstorm",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Magda, Brazen Outlaw",
+      "Talisman of Creativity",
+      "Scourge of the Throne",
+      "Dragonspeaker Shaman"
+    ],
+    "deck_hash": "4d00e4d912a250019b8e5ed51ba90e9c78e0badad86f6fe3c76a4480690cef7a",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Crucible of Fire",
+      "Warstorm Surge",
+      "Sarkhan, Fireblood",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Invasion of Tarkir",
+      "Molten Echoes",
+      "Smaug the Magnificent",
+      "Counterspell",
+      "Kindred Discovery"
+    ],
+    "deck_hash": "cc241e006f0565c2fe70c399fb1665f3e242a9bfa5641f82ea6100e19e9d42a4",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Lathliss, Dragon Queen",
+      "Dragonologist",
+      "Will of the Temur",
+      "Call Forth the Tempest"
+    ],
+    "outgoing": [
+      "Scourge of Valkas",
+      "Frostcliff Siege",
+      "Reality Shift",
+      "Iymrith, Desert Doom",
+      "Carnelian Orb of Dragonkind"
+    ],
+    "deck_hash": "9afa5cb24b87068c0f737e6fec728f9ad0704d2c06fc9ac05d0f3e6b0dfbe49f",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Fable of the Mirror-Breaker",
+      "Blast-Furnace Hellkite",
+      "Call Forth the Tempest",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Goldspan Dragon",
+      "Smaug the Magnificent",
+      "Stubborn Denial",
+      "Shadowspear"
+    ],
+    "deck_hash": "5f9951195ada33fcbbc42f2f4be196e7e760b3889f1a1946cd77be4971207627",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Dragonologist",
+      "Tyrant's Familiar",
+      "Balefire Dragon",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Smaug the Magnificent",
+      "Arcane Denial",
+      "Magda, Brazen Outlaw",
+      "Counterspell"
+    ],
+    "deck_hash": "8c084eba4f1c17f8832fe6a658ed3a5562959352545ebd975fa4287a09eeeb60",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Stormscale Scion",
+      "Crucible of Fire",
+      "Firkraag, Cunning Instigator",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Ancient Silver Dragon",
+      "Arcane Signet",
+      "Deflecting Swat",
+      "Vandalblast",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "b1fe74db80ed96015d8eb8d0d88a99c898a392946b3dc0084115282699063f61",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Hraesvelgr of the First Brood",
+      "Dragonologist",
+      "Warstorm Surge",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Stubborn Denial",
+      "Izzet Signet",
+      "Vandalblast",
+      "Deflecting Swat",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "48e77cdbdafe9291a58e412a7544a39c4568ca365c3e7596e9812571c634ff9b",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Lathliss, Dragon Queen",
+      "Knollspine Dragon",
+      "Fable of the Mirror-Breaker",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Dragon Tempest",
+      "Dragonspeaker Shaman",
+      "Herald's Horn",
+      "Kindred Discovery"
+    ],
+    "deck_hash": "8c3b7d28d7c0a92250a0ba563f252db07352ade2600991364fed535902d6f5bd",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Roiling Dragonstorm",
+      "Sarkhan, Fireblood",
+      "Lathliss, Dragon Queen",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Ganax, Astral Hunter",
+      "Sarkhan, Dragon Ascendant",
+      "Draconic Visitor",
+      "Parapet Thrasher",
+      "An Offer You Can't Refuse"
+    ],
+    "deck_hash": "413375397646152cfb42bcba3bcc6863dbd25fbd3f7fca59f40d8bb87f39f091",
+    "composition": {
+      "lands": 38,
+      "ramp": 15,
+      "creatures": 24
+    }
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Crucible of Fire",
+      "Lathliss, Dragon Queen",
+      "Blast-Furnace Hellkite",
+      "Roiling Dragonstorm"
+    ],
+    "outgoing": [
+      "Izzet Signet",
+      "Sarkhan, Dragon Ascendant",
+      "Talisman of Creativity",
+      "Blasphemous Act",
+      "Astral Dragon"
+    ],
+    "deck_hash": "c09349fa2cee4351937d825b3d237e91e97de77571c6e6c5591acb0f3b9f7c40",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Lathliss, Dragon Queen",
+      "Drakuseth, Maw of Flames",
+      "Warstorm Surge",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Fellwar Stone",
+      "Draconic Visitor",
+      "Scourge of Valkas",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "69f4807dcc482a11a96760e02017477d86af42dc7519c48e30e666643e091c1d",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Summon: Bahamut",
+      "Will of the Temur",
+      "Lathliss, Dragon Queen",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Desolation of Smaug",
+      "Dragon Tempest",
+      "An Offer You Can't Refuse",
+      "Kindred Discovery",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "8d0a0b3e89e6354c8136c8969d579601076a797c3cff75eaa561dfbdd2a9077b",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 29
+    }
+  },
+  {
+    "incoming": [
+      "Knollspine Dragon",
+      "Lapis Orb of Dragonkind",
+      "Sarkhan, Fireblood",
+      "Warstorm Surge",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Terror of Mount Velus",
+      "An Offer You Can't Refuse",
+      "Izzet Signet",
+      "Parapet Thrasher",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "fe9b9a1012e12cba6335a79e7947f3e7db2230260245026697b275b3730e34dd",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Roiling Dragonstorm",
+      "Will of the Temur",
+      "Tyrant's Familiar",
+      "Call Forth the Tempest",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Ancient Silver Dragon",
+      "Blasphemous Act",
+      "Stubborn Denial",
+      "Frostcliff Siege"
+    ],
+    "deck_hash": "da9edafb45df56aee412ce66cd0f0ef60774624c3999870aec7f5e68b2b403d8",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    }
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Blast-Furnace Hellkite",
+      "Knollspine Dragon",
+      "Hraesvelgr of the First Brood",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Ancient Silver Dragon",
+      "Herald's Horn",
+      "The Fire Crystal",
+      "Mystic Remora"
+    ],
+    "deck_hash": "fd80cc3b02120396021e3f157cea34e3efd6350f24617ad01c9c2b1095956375",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Desert Were-Worm",
+      "Tyrant's Familiar",
+      "Summon: Bahamut",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Iymrith, Desert Doom",
+      "Reflections of Littjara",
+      "Sarkhan, Dragon Ascendant",
+      "Desolation of Smaug"
+    ],
+    "deck_hash": "1a5156ea7c706ffeda29bdbfd2614846c6c9262073716040ce9aa3c6096a8428",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    }
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Roiling Dragonstorm",
+      "Fable of the Mirror-Breaker",
+      "Lapis Orb of Dragonkind",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Fellwar Stone",
+      "Reflections of Littjara",
+      "Magda, Brazen Outlaw",
+      "Dragonspeaker Shaman"
+    ],
+    "deck_hash": "edc01e978e5cb9f9038e8b63ef2a53399b82bbacfd097f74f037f1156b20ee70",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Summon: Bahamut",
+      "Chain Reaction",
+      "Call Forth the Tempest",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Ruby Medallion",
+      "Rapid Hybridization",
+      "An Offer You Can't Refuse",
+      "Mystic Remora"
+    ],
+    "deck_hash": "db86313dedc18c42eb1ede2ebf5e06c09c9d5ba4e64c5ce16e99f88f95a12d82",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Will of the Temur",
+      "Sarkhan, Fireblood",
+      "Roiling Dragonstorm",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "Reality Shift",
+      "Kindred Discovery",
+      "Terror of the Peaks",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "9393bb3af5b0eea7e010555b58ceef58b57ab77ac1a53b42488ac6cb86e5f93d",
+    "composition": {
+      "lands": 38,
+      "ramp": 14,
+      "creatures": 25
+    }
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Dragonologist",
+      "Lathliss, Dragon Queen",
+      "Hraesvelgr of the First Brood",
+      "Firkraag, Cunning Instigator"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Desolation of Smaug",
+      "Wash Away",
+      "Terror of the Peaks",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "994b61ca5b34cdc7fc68ec63c11f8e0e56455eaace92858c61ef9be44b008c13",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 28
+    }
+  }
+]

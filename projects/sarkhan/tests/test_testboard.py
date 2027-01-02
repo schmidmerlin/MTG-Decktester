@@ -121,6 +121,11 @@ class TestboardTest(unittest.TestCase):
             t.play_land(n)
         self.assertFalse(t.keep_remora(2))
 
+    def test_sarkhan_copy_has_starting_loyalty(self):
+        p = self.t.put("Sarkhan, Fireblood", token=True)
+        self.assertEqual(p.loyalty, 3)
+        self.t.utility_actions()
+
     def test_battle_lifelink(self):
         a = self.t.put("Goldspan Dragon")
         a.traits = tuple(set(a.traits) | {"lifelink"})

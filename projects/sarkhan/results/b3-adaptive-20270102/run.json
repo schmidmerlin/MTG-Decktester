@@ -1,0 +1,13 @@
+{
+  "engine_base_commit": "7463726e8bae05ef8bd80587ac7cc502ad0e70c1",
+  "testboard_pilot_sha256": "a9147634a67f34d86f076884577aa42caec580ed7bc721fdb82b4ae35c2896ea",
+  "runner_sha256": "fcd3a3896a23ea41a78462850d86d4d3ef1c3c53d25e1f489899bfd98e17d1e5",
+  "attempts": 2532,
+  "budget": 4800,
+  "baseline_changed": false,
+  "correction": "At seed 2000606 initialize Sarkhan, Fireblood loyalty on every copy; preceding successful games were unaffected by this initialization fix.",
+  "source_baseline": "projects/sarkhan/baseline.txt",
+  "protected_source": "projects/sarkhan/results/b3-n500-pilot-v3/report/cards.csv",
+  "selection": "5 incoming and 5 outgoing; land-protected; top 20 Drawn protected",
+  "count_convention": "Land-capable MDFCs count as lands; commander excluded from composition counts."
+}
