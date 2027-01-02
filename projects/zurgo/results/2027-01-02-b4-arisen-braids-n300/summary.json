@@ -1,0 +1,20 @@
+{
+  "report_title": "Zurgo B4 · Braids screening N300",
+  "completed": 300,
+  "wins": 65,
+  "overall_wr": 21.666666666666668,
+  "overall_lo": 17.378783506983208,
+  "overall_hi": 26.67098486240773,
+  "outcomes": {
+    "loss": 235,
+    "win": 65
+  },
+  "technical_limits": 0,
+  "actions": {
+    "arisen_braids_sacrifice": 57,
+    "arisen_braids_opponent_sacrifice": 115,
+    "arisen_braids_payoff": 26,
+    "arisen_braids_decline": 1
+  },
+  "description": "Single Braids inclusion with balanced random eligible nonland cuts. No fixed swap pair."
+}

@@ -1058,6 +1058,12 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
         return countered
 
     def finish(self):
+        if self.active == 0 and self.winner is None:
+            with self.event_batch():
+                for source in self.permanents_named('Braids, Arisen Nightmare'):
+                    self.queue_ability(source, 'Braids, Arisen Nightmare',
+                                       lambda: self.arisen_braids())
+            self.resolve_pending()
         if self.winner is None and self.players[0].alive:
             for key in list(self.hand):
                 if self.cards[key]['name'] != 'Archivist of Oghma':
@@ -1083,6 +1089,60 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
         self.red_noncombat = 0
         self.expire_opponent_permissions()
         return result
+
+    def permanent_types(self, piece):
+        types = set(getattr(piece, 'card_types', ()))
+        name = self.name(piece)
+        line = self.carddata.get(name, {}).get('type_line', '').split(' — ')[0]
+        types.update(t.lower() for t in ('Artifact', 'Creature', 'Enchantment',
+                                        'Land', 'Planeswalker') if t in line)
+        if piece.kind == 'land':
+            types.add('land')
+        if piece.kind == 'unit':
+            types.add('creature')
+        return types
+
+    def arisen_braids(self):
+        allowed = {'artifact', 'creature', 'enchantment', 'land', 'planeswalker'}
+        options = [p for p in self.pieces(0) if self.permanent_types(p) & allowed
+                   and self.name(p) != 'Braids, Arisen Nightmare']
+        # Prefer expendable tokens; avoid giving up mana or a valuable engine.
+        def cost(p):
+            types = self.permanent_types(p)
+            if p.token:
+                return 0 if 'creature' not in types else 1
+            if 'land' in types:
+                return 8 if len(self.lands()) <= 5 else 4
+            return max(2, self.value(p))
+        if not options:
+            return
+        victim = min(options, key=cost)
+        if cost(victim) > 4:
+            self.note('arisen_braids_decline')
+            return
+        types = self.permanent_types(victim) & allowed
+        if victim.kind == 'land':
+            self.players[0].lands = max(0, self.players[0].lands - 1)
+        if not self.remove(victim, 'sacrifice', 'Braids, Arisen Nightmare', 0):
+            return
+        self.sync_mana()
+        self.note('arisen_braids_sacrifice', types=sorted(types))
+        for seat in list(self.live()):
+            if seat == 0:
+                continue
+            choices = [p for p in self.pieces(seat) if self.permanent_types(p) & types]
+            # Opponents give up low-value permanents when available.
+            cheapest = min(choices, key=self.value) if choices else None
+            if cheapest is not None:
+                self.remove(cheapest, 'sacrifice', 'Braids, Arisen Nightmare', seat)
+                self.note('arisen_braids_opponent_sacrifice', player=seat)
+            elif 'land' in types and self.players[seat].lands:
+                self.players[seat].lands -= 1
+                self.note('arisen_braids_opponent_sacrifice', player=seat)
+            else:
+                self.change_life(seat, -2)
+                self.draw('Braids, Arisen Nightmare')
+                self.note('arisen_braids_payoff', player=seat)
 
     def activate_utility(self):
         self.activate_sideboard_artifacts()

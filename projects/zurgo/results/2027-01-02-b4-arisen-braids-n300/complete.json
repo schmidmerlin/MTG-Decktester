@@ -1,0 +1,8 @@
+{
+  "attempts": 300,
+  "outcomes": {
+    "loss": 235,
+    "win": 65
+  },
+  "seconds": 4.65221654700008
+}

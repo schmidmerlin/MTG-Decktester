@@ -605,6 +605,17 @@
       "tests": [
         "projects/zurgo/non_gc_tests.py::NonGcTests.test_sephiroth_path"
       ]
+    },
+    "Braids, Arisen Nightmare": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/arisen_braids_tests.py::ArisenBraidsTests.test_end_step_sacrifices_token_and_draws_per_refusal",
+        "projects/zurgo/arisen_braids_tests.py::ArisenBraidsTests.test_no_trigger_on_opponent_end_step",
+        "projects/zurgo/arisen_braids_tests.py::ArisenBraidsTests.test_multitype_artifact_creature_allows_either_type",
+        "projects/zurgo/arisen_braids_tests.py::ArisenBraidsTests.test_decline_without_expendable_permanent"
+      ]
     }
   }
 }
