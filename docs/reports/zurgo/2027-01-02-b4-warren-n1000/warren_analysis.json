@@ -1,0 +1,198 @@
+{
+  "groups": {
+    "warren_cast": {
+      "1–4": {
+        "wins": 4,
+        "games": 35,
+        "wr": 11.43,
+        "wilson_95": [
+          4.54,
+          25.95
+        ]
+      },
+      "5–6": {
+        "wins": 8,
+        "games": 62,
+        "wr": 12.9,
+        "wilson_95": [
+          6.69,
+          23.45
+        ]
+      },
+      "7+": {
+        "wins": 11,
+        "games": 33,
+        "wr": 33.33,
+        "wilson_95": [
+          19.75,
+          50.39
+        ]
+      }
+    },
+    "warren_entered": {
+      "1–4": {
+        "wins": 4,
+        "games": 35,
+        "wr": 11.43,
+        "wilson_95": [
+          4.54,
+          25.95
+        ]
+      },
+      "5–6": {
+        "wins": 8,
+        "games": 59,
+        "wr": 13.56,
+        "wilson_95": [
+          7.03,
+          24.54
+        ]
+      },
+      "7+": {
+        "wins": 11,
+        "games": 33,
+        "wr": 33.33,
+        "wilson_95": [
+          19.75,
+          50.39
+        ]
+      }
+    },
+    "zurgo_at_entry": {
+      "True": {
+        "wins": 14,
+        "games": 75,
+        "wr": 18.67,
+        "wilson_95": [
+          11.46,
+          28.93
+        ]
+      },
+      "False": {
+        "wins": 9,
+        "games": 52,
+        "wr": 17.31,
+        "wilson_95": [
+          9.38,
+          29.73
+        ]
+      }
+    },
+    "warren_sacrifice": {
+      "any": {
+        "wins": 14,
+        "games": 71,
+        "wr": 19.72,
+        "wilson_95": [
+          12.13,
+          30.42
+        ]
+      },
+      "none": {
+        "wins": 9,
+        "games": 56,
+        "wr": 16.07,
+        "wilson_95": [
+          8.69,
+          27.81
+        ]
+      },
+      "attacking_token_with_zurgo": {
+        "wins": 11,
+        "games": 44,
+        "wr": 25.0,
+        "wilson_95": [
+          14.57,
+          39.44
+        ]
+      }
+    },
+    "drawn": {
+      "wins": 27,
+      "games": 147,
+      "wr": 18.37,
+      "wilson_95": [
+        12.94,
+        25.4
+      ]
+    },
+    "entered": {
+      "wins": 23,
+      "games": 127,
+      "wr": 18.11,
+      "wilson_95": [
+        12.38,
+        25.71
+      ]
+    },
+    "overall": {
+      "wins": 228,
+      "games": 1000,
+      "wr": 22.8,
+      "wilson_95": [
+        20.31,
+        25.5
+      ]
+    }
+  },
+  "sacrifice_choices": [
+    {
+      "token": true,
+      "attacking": true,
+      "zurgo": true,
+      "count": 104
+    },
+    {
+      "token": true,
+      "attacking": false,
+      "zurgo": true,
+      "count": 103
+    },
+    {
+      "token": true,
+      "attacking": false,
+      "zurgo": false,
+      "count": 59
+    }
+  ],
+  "token_departures": [
+    {
+      "attacking": true,
+      "zurgo": true,
+      "delayed": true,
+      "count": 103
+    },
+    {
+      "attacking": false,
+      "zurgo": true,
+      "delayed": false,
+      "count": 103
+    },
+    {
+      "attacking": false,
+      "zurgo": false,
+      "delayed": false,
+      "count": 57
+    },
+    {
+      "attacking": false,
+      "zurgo": false,
+      "delayed": true,
+      "count": 2
+    }
+  ],
+  "end_combat_observations": {
+    "windows": 210,
+    "eligible_tokens": 123,
+    "next_departure:Warren Soultrader": 103,
+    "next_departure:Viscera Seer": 12,
+    "next_departure:Phyrexian Altar": 7,
+    "next_departure:Bolas's Citadel": 1
+  },
+  "caveats": [
+    "Observational groups are not randomized. Later casts require surviving longer.",
+    "A token departure can queue a trigger that may not resolve before game end.",
+    "Window counts may repeat tokens and do not prove an alternative play was superior.",
+    "Logs start at entry, with earlier Warren access and main choices retained."
+  ]
+}

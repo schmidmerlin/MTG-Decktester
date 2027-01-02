@@ -1,0 +1,18 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Zurgo B4 · Current main N1000",
+  "completed": 1000,
+  "wins": 228,
+  "overall_wr": 22.8,
+  "overall_lo": 20.306677294819995,
+  "overall_hi": 25.501498366794205,
+  "outcomes": {
+    "loss": 772,
+    "win": 228,
+    "technical_limit": 2
+  },
+  "technical_limits": 2,
+  "draw_denials_in_entry_games": 1,
+  "entry_games_with_draw_denial": 1,
+  "description": "Current 36-land build. Drawn/T4 include successful fetches, tutor draws are separate; Played includes tutor-to-board. No additional swaps."
+}

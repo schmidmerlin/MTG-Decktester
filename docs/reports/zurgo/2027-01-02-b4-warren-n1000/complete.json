@@ -1,0 +1,9 @@
+{
+  "attempts": 1002,
+  "outcomes": {
+    "loss": 772,
+    "win": 228,
+    "technical_limit": 2
+  },
+  "valid": 1000
+}

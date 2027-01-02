@@ -1,0 +1,85 @@
+<!doctype html><meta charset="utf-8"><title>Warren N1000</title><style>body{max-width:980px;margin:3rem auto;font:16px system-ui;padding:0 1rem}pre{white-space:pre-wrap;background:#f4f5f6;padding:1rem}</style><h1>Warren Soultrader · B4 N1000</h1><p><a href="report.html">Full deck report</a></p><pre># Warren Soultrader · B4 N1000
+
+Unchanged Zurgo list. Timing is the first cast or first battlefield entry per game.
+
+| Group | Wins / games | WR | 95% Wilson interval |
+|---|---:|---:|---:|
+| warren_cast · 1–4 | 4/35 | 11.43% | 4.54–25.95% |
+| warren_cast · 5–6 | 8/62 | 12.9% | 6.69–23.45% |
+| warren_cast · 7+ | 11/33 | 33.33% | 19.75–50.39% |
+| warren_entered · 1–4 | 4/35 | 11.43% | 4.54–25.95% |
+| warren_entered · 5–6 | 8/59 | 13.56% | 7.03–24.54% |
+| warren_entered · 7+ | 11/33 | 33.33% | 19.75–50.39% |
+| zurgo_at_entry · True | 14/75 | 18.67% | 11.46–28.93% |
+| zurgo_at_entry · False | 9/52 | 17.31% | 9.38–29.73% |
+| warren_sacrifice · any | 14/71 | 19.72% | 12.13–30.42% |
+| warren_sacrifice · none | 9/56 | 16.07% | 8.69–27.81% |
+| warren_sacrifice · attacking_token_with_zurgo | 11/44 | 25.0% | 14.57–39.44% |
+| drawn · all | 27/147 | 18.37% | 12.94–25.4% |
+| entered · all | 23/127 | 18.11% | 12.38–25.71% |
+| overall · all | 228/1000 | 22.8% | 20.31–25.5% |
+
+## Sacrifice and interaction observations
+
+{
+  &quot;sacrifice_choices&quot;: [
+    {
+      &quot;token&quot;: true,
+      &quot;attacking&quot;: true,
+      &quot;zurgo&quot;: true,
+      &quot;count&quot;: 104
+    },
+    {
+      &quot;token&quot;: true,
+      &quot;attacking&quot;: false,
+      &quot;zurgo&quot;: true,
+      &quot;count&quot;: 103
+    },
+    {
+      &quot;token&quot;: true,
+      &quot;attacking&quot;: false,
+      &quot;zurgo&quot;: false,
+      &quot;count&quot;: 59
+    }
+  ],
+  &quot;token_departures&quot;: [
+    {
+      &quot;attacking&quot;: true,
+      &quot;zurgo&quot;: true,
+      &quot;delayed&quot;: true,
+      &quot;count&quot;: 103
+    },
+    {
+      &quot;attacking&quot;: false,
+      &quot;zurgo&quot;: true,
+      &quot;delayed&quot;: false,
+      &quot;count&quot;: 103
+    },
+    {
+      &quot;attacking&quot;: false,
+      &quot;zurgo&quot;: false,
+      &quot;delayed&quot;: false,
+      &quot;count&quot;: 57
+    },
+    {
+      &quot;attacking&quot;: false,
+      &quot;zurgo&quot;: false,
+      &quot;delayed&quot;: true,
+      &quot;count&quot;: 2
+    }
+  ],
+  &quot;end_combat_observations&quot;: {
+    &quot;windows&quot;: 210,
+    &quot;eligible_tokens&quot;: 123,
+    &quot;next_departure:Warren Soultrader&quot;: 103,
+    &quot;next_departure:Viscera Seer&quot;: 12,
+    &quot;next_departure:Phyrexian Altar&quot;: 7,
+    &quot;next_departure:Bolas&#x27;s Citadel&quot;: 1
+  }
+}
+
+Observational groups are not randomized. Later casts require surviving longer.
+A token departure can queue a trigger that may not resolve before game end.
+Window counts may repeat tokens and do not prove an alternative play was superior.
+Logs start at entry, with earlier Warren access and main choices retained.
+</pre>
