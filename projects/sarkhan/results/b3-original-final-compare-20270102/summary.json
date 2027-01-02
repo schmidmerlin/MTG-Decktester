@@ -1,0 +1,50 @@
+{
+  "original": {
+    "cohort": "b3-goldspan-n500-20270102",
+    "metric_schema": "tutor-draw-separate-board-played-v2",
+    "report_title": "Sarkhan · B3 · N500",
+    "description": "Feste Liste mit überarbeiteter Goldspan-Sequenzierung. 500 Versuche gegen B3, 496 gültig.",
+    "outcomes": {
+      "B3 win": 193,
+      "B3 draw": 4,
+      "B3 loss": 299,
+      "B3 limit": 4
+    },
+    "valid": 496,
+    "win_rate": 38.91129032258065,
+    "technical_limits": {
+      "technical_aborts_final": 0,
+      "round_limits": 4
+    },
+    "wilson_95": [
+      34.72150669810337,
+      43.27151527739869
+    ]
+  },
+  "final": {
+    "cohort": "b3-final-n1000-20270102",
+    "report_title": "Sarkhan · B3 · Final N1000",
+    "description": "Vorläufige Liste nach zehn sequenziellen Swaps. Frische Seeds.",
+    "metric_schema": "tutor-draw-separate-board-played-v2",
+    "outcomes": {
+      "B3 loss": 492,
+      "B3 win": 508
+    },
+    "valid": 1000,
+    "win_rate": 50.8,
+    "wilson_95": [
+      47.70429304923653,
+      53.88958413718659
+    ],
+    "technical_limits": {
+      "round_limits": 0,
+      "technical_aborts": 3
+    }
+  },
+  "counts": {
+    "Beibehalten": 81,
+    "Entfernt": 10,
+    "Hinzugefügt": 10
+  },
+  "note": "Separate fixed-deck cohorts. Differences are descriptive and unpaired."
+}
