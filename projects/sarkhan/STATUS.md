@@ -64,9 +64,9 @@ selection. No changes were made to the confirmed baseline.
 
 ## Submitted list and testboard, 2027-01-02
 
-The submitted list is recorded verbatim in baseline.txt. It contains 101
-main-deck cards and one Sarkhan, Soul Aflame. Two cuts are still needed.
-The preflight intentionally blocks games until the list has 99 + commander.
+The corrected submitted list in baseline.txt contains 99 main-deck cards
+and one Sarkhan, Soul Aflame. Dragonspeaker Shaman and Terror of Mount
+Velus were erroneously retained in the earlier import and are on the testboard.
 Sarkhan, Dragon Ascendant is a distinct card, not a second commander.
 
 Promoted: Firkraag, Mana Drain, Marang River Regent, Roiling Dragonstorm,

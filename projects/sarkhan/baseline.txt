@@ -21,7 +21,6 @@
 1 Dragon Tempest
 1 Dragonhawk, Fate's Tempest
 1 Dragonlord's Servant
-1 Dragonspeaker Shaman
 1 Fellwar Stone
 1 Fiery Islet
 1 Firkraag, Cunning Instigator
@@ -78,7 +77,6 @@
 1 Stubborn Denial
 1 Sulfur Falls
 1 Talisman of Creativity
-1 Terror of Mount Velus
 1 Terror of the Peaks
 1 Three Tree City
 1 Thundering Falls
