@@ -1,0 +1,30 @@
+{
+  "base_commit": "71c235aa51cd89453306d31d03d7672c2c8fd832",
+  "seed_start": 5100000,
+  "seed_end": 5100999,
+  "seat": "index modulo 4",
+  "valid": 1000,
+  "attempts": 1003,
+  "outcomes": {
+    "loss": 492,
+    "win": 508
+  },
+  "technical_aborts": [
+    {
+      "seed": 5100016,
+      "error": "NotImplementedError('Unimplemented spell resolution: Mana Drain')"
+    },
+    {
+      "seed": 5100164,
+      "error": "NotImplementedError('Unimplemented spell resolution: Mana Drain')"
+    },
+    {
+      "seed": 5100628,
+      "error": "NotImplementedError('Unimplemented spell resolution: Mana Drain')"
+    }
+  ],
+  "deck_file": "results/b3-progressive-n500-20270102/report/provisional_deck.md",
+  "fix": "Cascade declines Mana Drain and Swan Song; only failed seeds rerun.",
+  "bracket": "B3",
+  "pilot": "TestboardPilot"
+}

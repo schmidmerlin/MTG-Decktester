@@ -48,10 +48,12 @@ def add_metric(row, key, n, wins):
                 key + "_hi": 100*min(1, center+margin)})
 
 
-def aggregate(games):
-    names = [line.split(" ", 1)[1] for line in (HERE/"baseline.txt").read_text().splitlines()
-             if line.strip() for _ in range(int(line.split(" ", 1)[0]))]
-    oracle = json.loads((HERE/"oracle.json").read_text())
+def aggregate(games, names=None, oracle=None):
+    if names is None:
+        names = [line.split(" ", 1)[1] for line in (HERE/"baseline.txt").read_text().splitlines()
+                 if line.strip() for _ in range(int(line.split(" ", 1)[0]))]
+    if oracle is None:
+        oracle = json.loads((HERE/"oracle.json").read_text())
     rows = {n: {"card": n, "copies": names.count(n), "zone": "Commander" if n == COMMANDER else "Main",
                 "category": category(n, oracle[n])}
             for n in dict.fromkeys(names)}

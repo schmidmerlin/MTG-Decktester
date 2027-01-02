@@ -550,7 +550,8 @@ class TestboardPilot(SarkhanPilot):
             n = self.library.pop()
             if not self.land_option(n) and self.data[n]["cmc"] < limit:
                 counters = {"An Offer You Can't Refuse", "Arcane Denial", "Counterspell",
-                            "Stubborn Denial", "Strix Serenade", "Wash Away", "Deflecting Swat"}
+                            "Stubborn Denial", "Strix Serenade", "Wash Away", "Deflecting Swat",
+                            "Mana Drain", "Swan Song"}
                 targeted = {"Rapid Hybridization", "Reality Shift", "Resculpt", "Sink into Stupor"}
                 if n in counters or (n in targeted and not any(self.owner(p) != 0 for p in self.units())):
                     exiled.append(n)
