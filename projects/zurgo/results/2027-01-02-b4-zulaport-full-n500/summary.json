@@ -1,0 +1,18 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Zurgo B4 · Zulaport N500",
+  "completed": 500,
+  "wins": 140,
+  "overall_wr": 28.000000000000004,
+  "overall_lo": 24.24360430412755,
+  "overall_hi": 32.09186667618076,
+  "outcomes": {
+    "loss": 360,
+    "win": 140,
+    "limit": 1
+  },
+  "technical_limits": 1,
+  "draw_denials": 544,
+  "games_with_draw_denial": 206,
+  "description": "Current 36-land build with Zulaport Cutthroat replacing Warren Soultrader. Updated attack and Greaves pilot. Drawn/T4 include successful fetches; tutor draws are separate."
+}

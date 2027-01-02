@@ -1,0 +1,9 @@
+{
+  "attempts": 501,
+  "outcomes": {
+    "loss": 360,
+    "win": 140,
+    "limit": 1
+  },
+  "valid": 500
+}
