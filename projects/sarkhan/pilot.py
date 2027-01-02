@@ -1056,8 +1056,11 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                         self.dragon_damage(q, 2)
             repeats = self.trigger_count(p)
             if n == "Goldspan Dragon":
+                before = self.names().count("@Treasure")
                 for _ in range(repeats):
                     self.make_treasure()
+                if self.names().count("@Treasure") > before:
+                    self.goldspan_combat_income = True
             if self.is_dragon(p):
                 for _ in range(self.names().count("Kindred Discovery")):
                     self.draw("Kindred Discovery")
@@ -1372,8 +1375,39 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         missing = sum(wanted[c] for c in colors - have)
         return (not tapped, missing, len(colors), name not in mana.MODAL, name)
 
+    def goldspan_setup(self):
+        """An untransformed Sarkhan can copy Goldspan before attackers."""
+        return (self.phase == "main" and any(i for i in self.live())
+                and any(getattr(p, "commander", False) and
+                        getattr(p, "copy_name", None) is None and
+                        self.dragon_name(p) == COMMANDER and not p.tapped
+                        for p in self.pieces(0)))
+
+    def goldspan_postcombat(self):
+        """Spend attack-generated Treasures on useful Dragons after combat."""
+        if not getattr(self, "goldspan_combat_income", False) or self.winner is not None:
+            return
+        self.phase = "post"
+        for _ in range(10):
+            if self.winner is not None:
+                break
+            options = [n for n in self.hand + list(self.exiled_play)
+                       if "Dragon" in self.data[n]["type_line"].split()
+                       and "Creature" in self.data[n]["type_line"].split()
+                       and self.payment(n) is not None]
+            if not options:
+                break
+            n = max(options, key=lambda k: (self.card_priority(k), k))
+            if not self.cast_card(n):
+                break
+            self.sync_responses()
+
     def card_priority(self, n):
         turn = self.players[0].turns
+        if n == "Goldspan Dragon" and self.goldspan_setup():
+            # Cast before other Dragons so Sarkhan can copy it and both
+            # can attack. Keep urgent interaction and board resets ahead.
+            return 10.5
         ramp = {"Sol Ring", "Arcane Signet", "Izzet Signet", "Talisman of Creativity", "Fellwar Stone",
                 "Carnelian Orb of Dragonkind", "Urza's Incubator", "Dragonlord's Servant",
                 "Dragonspeaker Shaman", "Ruby Medallion", "Herald's Horn"}
@@ -1401,6 +1435,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
     def own_turn(self):
         self.active = 0
         self.phase = "main"
+        self.goldspan_combat_income = False
         player = self.players[0]
         player.turns += 1
         for p in self.pieces(0):
@@ -1513,6 +1548,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                 self.extra_combats -= 1
                 self.combat(0)
         if self.winner is None:
+            self.goldspan_postcombat()
             self.use_fiery_islet_late()
         self.mana_pool.clear()
         self.dragon_mana.clear()

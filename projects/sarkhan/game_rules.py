@@ -78,6 +78,14 @@ class SarkhanEvents:
         # while other Dragon spells remain in hand.
         if self.dragon_name(source) == target.name:
             return False
+        # A Goldspan copy has haste and can generate its own Treasure this
+        # combat. If both can attack, each Treasure will produce two mana.
+        if (target.name == "Goldspan Dragon" and source.uid not in self.sarkhan_originals
+                and not source.tapped and any(i for i in self.live())
+                and any(self.dragon_name(p) == "Goldspan Dragon" and not p.tapped
+                        and ("haste" in p.traits or p.entered < self.players[0].turns)
+                        for p in self.pieces(0))):
+            return True
         current = source.base_power + 2 * ("flying" in source.base_traits)
         future = target.power + 2 * ("flying" in target.traits)
         if target.name in {"Terror of the Peaks", "Scourge of the Throne",

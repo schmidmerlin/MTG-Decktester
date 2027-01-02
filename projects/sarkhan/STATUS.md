@@ -89,3 +89,14 @@ The Terror of the Peaks trigger was corrected for non-Dragon creatures before
 12 diagnostic games and the N300 statistical run. The latter completed with
 116 wins, 181 losses and 3 draws. See results/b3-current-n300-20270102/report.
 The abstract opponent and trigger-order limitations remain documented there.
+
+## Goldspan sequencing
+
+With untransformed Sarkhan in play, prioritise Goldspan before other Dragons
+when a combat is available. The copy decision values the two potential attack
+Treasures. After combat the pilot can cast Dragons using Goldspan's actual
+Treasure income. Sarkhan's discount is absent while copied. This is a heuristic
+and does not guarantee both attackers survive or can attack.
+
+Focused tests: `test_goldspan_sequencing` (cost, copy, attack income, second
+main and restoration). No new statistical cohort was run for this change.
