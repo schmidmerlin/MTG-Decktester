@@ -1,0 +1,108 @@
+{
+  "bracket": "B3",
+  "technical_limits": 0,
+  "outcomes": {
+    "legacy": {
+      "loss": 90,
+      "win": 57,
+      "draw": 3
+    },
+    "corrected": {
+      "loss": 90,
+      "win": 56,
+      "draw": 4
+    }
+  },
+  "planned": 300,
+  "attempts": 300,
+  "arms": {
+    "legacy": {
+      "outcomes": {
+        "loss": 90,
+        "win": 57,
+        "draw": 3
+      },
+      "valid": 150,
+      "card": {
+        "drawn_n": 40,
+        "drawn_wins": 19,
+        "t4_n": 18,
+        "t4_wins": 7,
+        "overall_n": 150,
+        "overall_wins": 57,
+        "played_n": 22,
+        "played_wins": 12
+      },
+      "modes": {
+        "dragon": 14,
+        "omen": 8
+      },
+      "diagnostics": {},
+      "windows": {},
+      "bounce_targets": {},
+      "mode_games": {
+        "dragon": {
+          "n": 14,
+          "wins": 10
+        },
+        "omen": {
+          "n": 8,
+          "wins": 2
+        }
+      }
+    },
+    "corrected": {
+      "outcomes": {
+        "loss": 90,
+        "win": 56,
+        "draw": 4
+      },
+      "valid": 150,
+      "card": {
+        "drawn_n": 40,
+        "drawn_wins": 19,
+        "t4_n": 18,
+        "t4_wins": 9,
+        "overall_n": 150,
+        "overall_wins": 56,
+        "played_n": 22,
+        "played_wins": 11
+      },
+      "modes": {
+        "dragon": 20,
+        "omen": 2
+      },
+      "diagnostics": {
+        "marang_bounce": 26,
+        "marang_mode": 22,
+        "marang_omen_resolved": 2
+      },
+      "windows": {
+        "main": 21,
+        "end_step": 1
+      },
+      "bounce_targets": {
+        "2": 26
+      },
+      "mode_games": {
+        "dragon": {
+          "n": 20,
+          "wins": 11
+        },
+        "omen": {
+          "n": 2,
+          "wins": 0
+        }
+      }
+    }
+  },
+  "paired_n": 150,
+  "paired_delta_pp": -0.6666666666666666,
+  "paired_approx_95_pp": [
+    -3.5962954032013665,
+    2.2629620698680335
+  ],
+  "seeds": "2300000–2300149, seats i mod 4",
+  "reference": "Marang replaces Shadowspear",
+  "notes": "Paired policy comparison; conditional card WR is descriptive. Main deck unchanged."
+}

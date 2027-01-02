@@ -2,6 +2,8 @@
 import json
 from .audit import HERE
 from .pilot import SarkhanPilot
+from .rules import COMMANDER
+from projects.gandalf.mana import payment_plan
 
 EXTRA = json.loads((HERE / "testboard_oracle.json").read_text())
 FABLE = "Fable of the Mirror-Breaker"
@@ -11,6 +13,7 @@ SPELLS = {"Chain Reaction", "Raise the Palisade", "Will of the Temur", "Call For
 
 class TestboardPilot(SarkhanPilot):
     extra_spells = SPELLS
+    marang_corrected = True
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -257,6 +260,8 @@ class TestboardPilot(SarkhanPilot):
             self.spells_this_turn -= 1
             self.turn_casts.pop()
             return False
+        if n == "Marang River Regent" and self.marang_corrected:
+            self.note("marang_mode", mode="dragon", window=self.phase)
         if noncreature:
             for _ in range(shivas):
                 self.shiva()
@@ -268,6 +273,8 @@ class TestboardPilot(SarkhanPilot):
 
     def resolve_entry(self, p, n):
         super().resolve_entry(p, n)
+        if n == "Marang River Regent" and self.marang_corrected:
+            self.marang_bounce(p)
         if self.is_dragon(p):
             for q in list(self.pieces(0)):
                 name = self.dragon_name(q)
@@ -281,6 +288,72 @@ class TestboardPilot(SarkhanPilot):
         elif p.kind == "unit":
             for _ in range(self.names().count("Warstorm Surge")):
                 self.dragon_damage(p, p.power)
+
+    def marang_targets(self, source):
+        """Rank legal opposing nonlands, including abstract engines and rocks."""
+        candidates = [q for q in self.pieces() if q is not source and q.kind != "land"
+                      and self.owner(q) != 0 and self.legal(q, "bounce", 0)]
+        return sorted(candidates, key=lambda q: (self.value(q) + 3 * q.commander,
+                                                  -int(q.token), -q.uid), reverse=True)[:2]
+
+    def marang_bounce(self, source):
+        targets = self.marang_targets(source)
+        self.note("marang_bounce", targets=[q.uid for q in targets],
+                  values=[round(self.value(q), 1) for q in targets])
+        for q in targets:
+            if self.legal(q, "bounce", 0):
+                self.targeted(0, q, "bounce")
+
+    def marang_omen_wanted(self, window):
+        n = "Marang River Regent"
+        if n not in self.hand or payment_plan(("3", "U"), self.sources(), self.mana_pool) is None:
+            return False
+        if len(self.hand) > 3:
+            return False
+        if window == "end_step":
+            return True
+        if self.payment(n) is not None:
+            return False  # Prefer the body and its entry trigger when affordable.
+        for k in self.hand + ([COMMANDER] if self.command else []):
+            if k == n or self.land_option(k):
+                continue
+            typ = self.data[k]["type_line"].split(" // ")[0].split(" — ")[0].split()
+            if "Instant" in typ:
+                continue
+            if self.payment(k, 2*self.command_casts if k == COMMANDER else 0) is not None:
+                return False
+        return True
+
+    def cast_marang_omen(self, window):
+        if not self.marang_omen_wanted(window) or not self.pay_symbols(("3", "U")):
+            return False
+        n = "Marang River Regent"
+        self.hand.remove(n)
+        self.note("cast", card=n, source_kind="omen")
+        self.note("marang_mode", mode="omen", window=window, hand_after_cast=len(self.hand))
+        self.spells_this_turn += 1
+        self.turn_casts.append(n)
+        for q in list(self.pieces(0)):
+            if self.dragon_name(q) == "Hraesvelgr of the First Brood":
+                for _ in range(self.trigger_count(q)):
+                    self.shiva()
+        if self.counter_development(0, "spell"):
+            self.graveyard.append(n)
+            self.note("marang_omen_countered")
+            return True
+        for _ in range(3):
+            self.draw(n)
+        self.discard_one("Coil and Catch")
+        self.library.append(n)
+        self.r.shuffle(self.library)
+        self.note("marang_omen_resolved")
+        return True
+
+    def rift_overload_window(self, active, window):
+        result = super().rift_overload_window(active, window)
+        if self.marang_corrected and active and window == "end_step" and self.winner is None:
+            self.cast_marang_omen(window)
+        return result
 
     def extra_cast_worthy(self, n):
         if n == "Chain Reaction":
@@ -380,7 +453,9 @@ class TestboardPilot(SarkhanPilot):
                     else:
                         p.tapped = False
         # Marang's Omen is a separate spell mode.
-        if "Marang River Regent" in self.hand and len(self.hand) <= 3:
+        if self.marang_corrected:
+            self.cast_marang_omen("main")
+        elif "Marang River Regent" in self.hand and len(self.hand) <= 3:
             if self.pay_symbols(("3", "U")):
                 self.hand.remove("Marang River Regent")
                 self.note("cast", card="Marang River Regent", source_kind="omen")

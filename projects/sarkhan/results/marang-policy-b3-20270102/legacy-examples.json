@@ -1,0 +1,1119 @@
+[
+  {
+    "seed": 2300002,
+    "outcome": "win",
+    "events": [
+      {
+        "round": 6,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 30,
+        "kind": "land",
+        "power": 0,
+        "traits": [],
+        "commander": false,
+        "token": false,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "surveil",
+        "card": "Iymrith, Desert Doom",
+        "destination": "top",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "land",
+        "card": "Thundering Falls",
+        "fetched": false,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "cast",
+        "card": "Marang River Regent",
+        "source_kind": "spell",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 31,
+        "kind": "unit",
+        "power": 6,
+        "traits": [
+          "flying"
+        ],
+        "commander": false,
+        "token": false,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "permanent",
+        "card": "Marang River Regent",
+        "id": 31,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "sarkhan_copy",
+        "source": 9,
+        "copied": "Marang River Regent",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "attack",
+        "player": 0,
+        "assignments": [
+          [
+            9,
+            3
+          ],
+          [
+            26,
+            3
+          ]
+        ],
+        "own_turn": 6,
+        "step": "combat"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "blocks",
+        "player": 0,
+        "blocks": [],
+        "own_turn": 6,
+        "step": "combat"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "damage",
+        "source": 9,
+        "player": 3,
+        "amount": 12,
+        "commander": true,
+        "step": 1,
+        "own_turn": 6
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "damage",
+        "source": 26,
+        "player": 3,
+        "amount": 10,
+        "commander": false,
+        "step": 1,
+        "own_turn": 6
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "eliminated",
+        "player": 3,
+        "cause": "life",
+        "own_turn": 6,
+        "step": "combat"
+      },
+      {
+        "round": 6,
+        "active": 1,
+        "event": "start",
+        "player": 1,
+        "mana": 8,
+        "stock": 1,
+        "life": [
+          38,
+          32,
+          8,
+          -15
+        ],
+        "board": [
+          {
+            "id": 1,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 4,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 8,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 9,
+            "owner": 0,
+            "kind": "unit",
+            "power": 2,
+            "tough": 4,
+            "traits": [],
+            "tapped": true,
+            "commander": true
+          },
+          {
+            "id": 15,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 16,
+            "owner": 0,
+            "kind": "unit",
+            "power": 3,
+            "tough": 5,
+            "traits": [
+              "flying"
+            ],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 25,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 26,
+            "owner": 0,
+            "kind": "unit",
+            "power": 5,
+            "tough": 5,
+            "traits": [
+              "flying"
+            ],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 30,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 31,
+            "owner": 0,
+            "kind": "unit",
+            "power": 6,
+            "tough": 7,
+            "traits": [
+              "flying"
+            ],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 5,
+            "owner": 1,
+            "kind": "mana_rock",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 10,
+            "owner": 1,
+            "kind": "mana_rock",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 11,
+            "owner": 1,
+            "kind": "mana_rock",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 17,
+            "owner": 1,
+            "kind": "unit",
+            "power": 4,
+            "tough": 4,
+            "traits": [
+              "trample",
+              "green"
+            ],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 18,
+            "owner": 1,
+            "kind": "unit",
+            "power": 4,
+            "tough": 4,
+            "traits": [
+              "trample",
+              "green"
+            ],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 19,
+            "owner": 1,
+            "kind": "unit",
+            "power": 4,
+            "tough": 4,
+            "traits": [
+              "trample",
+              "green"
+            ],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 27,
+            "owner": 1,
+            "kind": "unit",
+            "power": 12,
+            "tough": 12,
+            "traits": [
+              "trample",
+              "ghalta",
+              "green"
+            ],
+            "tapped": false,
+            "commander": true
+          }
+        ],
+        "own_turn": 6,
+        "step": "main"
+      }
+    ]
+  },
+  {
+    "seed": 2300007,
+    "outcome": "win",
+    "events": [
+      {
+        "round": 13,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 79,
+        "kind": "unit",
+        "power": 4,
+        "traits": [
+          "flying"
+        ],
+        "commander": false,
+        "token": true,
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "sarkhan_copy",
+        "source": 12,
+        "copied": "Parapet Thrasher",
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "access",
+        "card": "Carnelian Orb of Dragonkind",
+        "source": "Kindred Discovery",
+        "source_kind": "natural",
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "cast",
+        "card": "Marang River Regent",
+        "source_kind": "spell",
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 80,
+        "kind": "unit",
+        "power": 0,
+        "traits": [],
+        "commander": false,
+        "token": true,
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 81,
+        "kind": "unit",
+        "power": 0,
+        "traits": [],
+        "commander": false,
+        "token": true,
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 82,
+        "kind": "unit",
+        "power": 6,
+        "traits": [
+          "flying"
+        ],
+        "commander": false,
+        "token": false,
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "permanent",
+        "card": "Marang River Regent",
+        "id": 82,
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "access",
+        "card": "Dragon Tempest",
+        "source": "Kindred Discovery",
+        "source_kind": "natural",
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 83,
+        "kind": "unit",
+        "power": 6,
+        "traits": [
+          "flying"
+        ],
+        "commander": false,
+        "token": true,
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "access",
+        "card": "Dragonlord's Servant",
+        "source": "Kindred Discovery",
+        "source_kind": "natural",
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "cast",
+        "card": "Dragon Tempest",
+        "source_kind": "spell",
+        "own_turn": 13,
+        "step": "main"
+      },
+      {
+        "round": 13,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 84,
+        "kind": "engine",
+        "power": 0,
+        "traits": [],
+        "commander": false,
+        "token": false,
+        "own_turn": 13,
+        "step": "main"
+      }
+    ]
+  },
+  {
+    "seed": 2300017,
+    "outcome": "loss",
+    "events": [
+      {
+        "round": 6,
+        "active": 0,
+        "event": "access",
+        "card": "Marang River Regent",
+        "source": "turn",
+        "source_kind": "natural",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 27,
+        "kind": "land",
+        "power": 0,
+        "traits": [],
+        "commander": false,
+        "token": false,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "land",
+        "card": "Scorched Geyser",
+        "fetched": false,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "cast",
+        "card": "Marang River Regent",
+        "source_kind": "omen",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "access",
+        "card": "Magda, Brazen Outlaw",
+        "source": "Marang River Regent",
+        "source_kind": "natural",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "access",
+        "card": "Ruby Medallion",
+        "source": "Marang River Regent",
+        "source_kind": "natural",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "access",
+        "card": "Steel Hellkite",
+        "source": "Marang River Regent",
+        "source_kind": "natural",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "discard",
+        "card": "Island",
+        "source": "Marang River Regent",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "loss",
+        "id": 15,
+        "owner": 0,
+        "actor": 0,
+        "kind": "mana_rock",
+        "mode": "sacrifice",
+        "cause": "mana",
+        "token": true,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "cast",
+        "card": "Magda, Brazen Outlaw",
+        "source_kind": "spell",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 28,
+        "kind": "unit",
+        "power": 2,
+        "traits": [],
+        "commander": false,
+        "token": false,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "permanent",
+        "card": "Magda, Brazen Outlaw",
+        "id": 28,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "attack",
+        "player": 0,
+        "assignments": [
+          [
+            8,
+            1
+          ],
+          [
+            14,
+            1
+          ]
+        ],
+        "own_turn": 6,
+        "step": "combat"
+      }
+    ]
+  },
+  {
+    "seed": 2300018,
+    "outcome": "win",
+    "events": [
+      {
+        "round": 6,
+        "active": 3,
+        "event": "mana",
+        "player": 3,
+        "cost": 6,
+        "reason": "commander",
+        "left": 0,
+        "own_turn": 5,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 3,
+        "event": "develop",
+        "player": 3,
+        "id": 13,
+        "kind": "unit",
+        "power": 2,
+        "traits": [
+          "trample"
+        ],
+        "commander": true,
+        "token": false,
+        "own_turn": 5,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "access",
+        "card": "Blasphemous Act",
+        "source": "turn",
+        "source_kind": "natural",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "cast",
+        "card": "Marang River Regent",
+        "source_kind": "spell",
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "develop",
+        "player": 0,
+        "id": 25,
+        "kind": "unit",
+        "power": 6,
+        "traits": [
+          "flying"
+        ],
+        "commander": false,
+        "token": false,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 0,
+        "event": "permanent",
+        "card": "Marang River Regent",
+        "id": 25,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 1,
+        "event": "start",
+        "player": 1,
+        "mana": 8,
+        "stock": 2,
+        "life": [
+          35,
+          32,
+          33,
+          31
+        ],
+        "board": [
+          {
+            "id": 1,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 4,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 8,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 9,
+            "owner": 0,
+            "kind": "engine",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 19,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 25,
+            "owner": 0,
+            "kind": "unit",
+            "power": 6,
+            "tough": 7,
+            "traits": [
+              "flying"
+            ],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 5,
+            "owner": 1,
+            "kind": "mana_rock",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 11,
+            "owner": 1,
+            "kind": "mana_rock",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 12,
+            "owner": 1,
+            "kind": "mana_rock",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 2,
+            "owner": 2,
+            "kind": "mana_rock",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 16,
+            "owner": 2,
+            "kind": "part",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 23,
+            "owner": 2,
+            "kind": "part",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 13,
+            "owner": 3,
+            "kind": "unit",
+            "power": 2,
+            "tough": 2,
+            "traits": [
+              "trample",
+              "white"
+            ],
+            "tapped": false,
+            "commander": true
+          }
+        ],
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 1,
+        "event": "resource",
+        "player": 1,
+        "spent": 1,
+        "reason": "land",
+        "left": 1,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 1,
+        "event": "mana",
+        "player": 1,
+        "cost": 2,
+        "reason": "unit",
+        "left": 7,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 1,
+        "event": "resource",
+        "player": 1,
+        "spent": 1,
+        "reason": "unit",
+        "left": 0,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 6,
+        "active": 1,
+        "event": "develop",
+        "player": 1,
+        "id": 26,
+        "kind": "unit",
+        "power": 4,
+        "traits": [
+          "trample",
+          "reach"
+        ],
+        "commander": false,
+        "token": false,
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 7,
+        "active": 2,
+        "event": "start",
+        "player": 2,
+        "mana": 7,
+        "stock": 5,
+        "life": [
+          35,
+          32,
+          33,
+          31
+        ],
+        "board": [
+          {
+            "id": 1,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 4,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 8,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 9,
+            "owner": 0,
+            "kind": "engine",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 19,
+            "owner": 0,
+            "kind": "land",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": true,
+            "commander": false
+          },
+          {
+            "id": 25,
+            "owner": 0,
+            "kind": "unit",
+            "power": 6,
+            "tough": 7,
+            "traits": [
+              "flying"
+            ],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 5,
+            "owner": 1,
+            "kind": "mana_rock",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 11,
+            "owner": 1,
+            "kind": "mana_rock",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 12,
+            "owner": 1,
+            "kind": "mana_rock",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 26,
+            "owner": 1,
+            "kind": "unit",
+            "power": 4,
+            "tough": 4,
+            "traits": [
+              "trample",
+              "reach",
+              "green"
+            ],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 2,
+            "owner": 2,
+            "kind": "mana_rock",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 16,
+            "owner": 2,
+            "kind": "part",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 23,
+            "owner": 2,
+            "kind": "part",
+            "power": 0,
+            "tough": 0,
+            "traits": [],
+            "tapped": false,
+            "commander": false
+          },
+          {
+            "id": 13,
+            "owner": 3,
+            "kind": "unit",
+            "power": 2,
+            "tough": 2,
+            "traits": [
+              "trample",
+              "white"
+            ],
+            "tapped": false,
+            "commander": true
+          }
+        ],
+        "own_turn": 6,
+        "step": "main"
+      },
+      {
+        "round": 7,
+        "active": 2,
+        "event": "resource",
+        "player": 2,
+        "spent": 1,
+        "reason": "land",
+        "left": 4,
+        "own_turn": 6,
+        "step": "main"
+      }
+    ]
+  }
+]
