@@ -1,0 +1,7563 @@
+[
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Invasion of Tarkir",
+      "The Fire Crystal",
+      "Shadowspear",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Carnelian Orb of Dragonkind",
+      "Rapid Hybridization",
+      "Wash Away",
+      "Shimmer Dragon",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "22d9f0b7e405c14f36b11c607c4758110dbfc8469f152d482933aff1e5309717",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 8
+    },
+    "valid": 8,
+    "wr": 0.0
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "The Fire Crystal",
+      "Fable of the Mirror-Breaker",
+      "Balefire Dragon",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Ganax, Astral Hunter",
+      "Shimmer Dragon",
+      "Draconic Visitor",
+      "An Offer You Can't Refuse",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "692827b95b9ab16feb4581cd870cb198bca1ad1444895c95d0dbf1a8ffceecad",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 25
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 1
+    },
+    "valid": 6,
+    "wr": 83.33333333333333
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Balefire Dragon",
+      "Chain Reaction",
+      "Shadowspear",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Arcane Denial",
+      "Rapid Hybridization",
+      "Sarkhan, Dragon Ascendant",
+      "Arcane Signet"
+    ],
+    "deck_hash": "609056d82a59501856fee61c2addf6dec2f83f67a1056da2f34a1b31e17b7785",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 6,
+      "draw": 1
+    },
+    "valid": 11,
+    "wr": 36.36363636363637
+  },
+  {
+    "incoming": [
+      "Shadowspear",
+      "Call Forth the Tempest",
+      "Swan Song",
+      "Blast-Furnace Hellkite",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Iymrith, Desert Doom",
+      "Mystic Remora",
+      "Firkraag, Cunning Instigator",
+      "Ancient Silver Dragon",
+      "Vandalblast"
+    ],
+    "deck_hash": "64c9f479d8fd021d986e4c87cf6585dea958052cca0cdb991af85295f874f956",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 7
+    },
+    "valid": 13,
+    "wr": 46.15384615384615
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Terror of Mount Velus",
+      "Stormscale Scion",
+      "Knollspine Dragon",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Blasphemous Act",
+      "Reality Shift",
+      "Reflections of Littjara",
+      "Counterspell"
+    ],
+    "deck_hash": "c6bb6b56dd4af88b2ee920f945669dc66bcb1bb6940032e8d323e172aa4e5e4b",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 31
+    },
+    "outcomes": {
+      "loss": 2,
+      "win": 5
+    },
+    "valid": 7,
+    "wr": 71.42857142857143
+  },
+  {
+    "incoming": [
+      "Swan Song",
+      "Magmatic Hellkite",
+      "Stormscale Scion",
+      "Lapis Orb of Dragonkind",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Urza's Incubator",
+      "Ganax, Astral Hunter",
+      "Draconic Visitor",
+      "Scourge of Valkas",
+      "Arcane Denial"
+    ],
+    "deck_hash": "3fd0b19514d7edf9239c7ef6f6e6284ef1b6f29666ea37aa0743569491288549",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 5
+    },
+    "valid": 8,
+    "wr": 37.5
+  },
+  {
+    "incoming": [
+      "Shadowspear",
+      "Lapis Orb of Dragonkind",
+      "Stormscale Scion",
+      "The Fire Crystal",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Rhystic Study",
+      "Goldspan Dragon",
+      "Frostcliff Siege",
+      "Smaug the Magnificent"
+    ],
+    "deck_hash": "8ebae8338b0928263f742995ee72c5687db6ab8650be941eb605403663b53151",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 7,
+      "loss": 8
+    },
+    "valid": 15,
+    "wr": 46.666666666666664
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Magmatic Hellkite",
+      "Desert Were-Worm",
+      "Crucible of Fire",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Mana Drain",
+      "Shimmer Dragon",
+      "Astral Dragon",
+      "Frostcliff Siege",
+      "Ruby Medallion"
+    ],
+    "deck_hash": "4cb5f23684589d8bf86bf26f131b58984f94cbef2fc971a5bcfbaf6cbdae3fe1",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 2,
+      "loss": 3
+    },
+    "valid": 5,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Dragonologist",
+      "Desert Were-Worm",
+      "Lathliss, Dragon Queen",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Firkraag, Cunning Instigator",
+      "An Offer You Can't Refuse",
+      "Steel Hellkite",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "e435938c2eac9168eae59af6b7ec5ac43447430cbe55ce77a2fa0d8ea9a41c11",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 6,
+      "draw": 1
+    },
+    "valid": 11,
+    "wr": 54.54545454545455
+  },
+  {
+    "incoming": [
+      "Dragonspeaker Shaman",
+      "Sarkhan, Fireblood",
+      "Balefire Dragon",
+      "Call Forth the Tempest",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Scourge of Valkas",
+      "Vandalblast",
+      "An Offer You Can't Refuse",
+      "Deflecting Swat",
+      "Shimmer Dragon"
+    ],
+    "deck_hash": "b40156ff2ab3dc1165d048651c0e517ced38ddcf19fc164bc3bc7c713d0897f9",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 4
+    },
+    "valid": 7,
+    "wr": 42.857142857142854
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Dragonologist",
+      "Swan Song",
+      "Magmatic Hellkite",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Dragon Tempest",
+      "Rapid Hybridization",
+      "Ruby Medallion",
+      "Terror of the Peaks",
+      "Vandalblast"
+    ],
+    "deck_hash": "3c34308dba21affe3d11e93203154f8af0f75943297520a17f7df6c5b09e82b0",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 1
+    },
+    "valid": 7,
+    "wr": 85.71428571428571
+  },
+  {
+    "incoming": [
+      "Swan Song",
+      "Summon: Bahamut",
+      "Crucible of Fire",
+      "Dragonologist",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Seize the Spoils",
+      "Reality Shift",
+      "Scourge of Valkas",
+      "Rapid Hybridization",
+      "Goldspan Dragon"
+    ],
+    "deck_hash": "9723aa195c355f704681d80683687070a06e93555821d714e1124b719f3c108b",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 7
+    },
+    "valid": 12,
+    "wr": 41.666666666666664
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Jeska's Will",
+      "Dragonspeaker Shaman",
+      "Sarkhan, Fireblood",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Roiling Dragonstorm",
+      "Reflections of Littjara",
+      "Frostcliff Siege",
+      "Seize the Spoils"
+    ],
+    "deck_hash": "9a8e190979761a80065fcf8dc6d56ff48376ff1b60e39796d6cadff42a3b6971",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 4
+    },
+    "valid": 8,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Crucible of Fire",
+      "Drakuseth, Maw of Flames",
+      "The Fire Crystal",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Mana Drain",
+      "Izzet Signet",
+      "Carnelian Orb of Dragonkind",
+      "Kozilek's Unsealing",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "e8e678b39da16660c2bd18fc8c7d6780cc4b44f3f0193fd52c17e57aeb577b96",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 30
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 6,
+      "draw": 1
+    },
+    "valid": 10,
+    "wr": 60.0
+  },
+  {
+    "incoming": [
+      "Terror of Mount Velus",
+      "Balefire Dragon",
+      "Desert Were-Worm",
+      "Crucible of Fire",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Rapid Hybridization",
+      "Ganax, Astral Hunter",
+      "Kozilek's Unsealing",
+      "Dragon Tempest"
+    ],
+    "deck_hash": "0b878ad93dc1a45777575f894b03501b12c6857e75f1d150b3a242b3eaf0108e",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 5
+    },
+    "valid": 11,
+    "wr": 45.45454545454545
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Crucible of Fire",
+      "The Fire Crystal",
+      "Jeska's Will",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Frostcliff Siege",
+      "Iymrith, Desert Doom",
+      "Mystic Remora",
+      "Stubborn Denial",
+      "Magda, Brazen Outlaw"
+    ],
+    "deck_hash": "42970f69eeffc40130c0d9475c6509049bbe3231e06ea82fe8b73adf44d3378a",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 4
+    },
+    "valid": 10,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Magmatic Hellkite",
+      "Tyrant's Familiar",
+      "Sarkhan, Fireblood",
+      "The Fire Crystal"
+    ],
+    "outgoing": [
+      "Goldspan Dragon",
+      "Arcane Signet",
+      "Molten Echoes",
+      "Scourge of Valkas",
+      "Seize the Spoils"
+    ],
+    "deck_hash": "3d5cc5fe4dfcf15a43a464104a3c4fae75537d2429848446d40664dc8295ddd2",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 5,
+      "limit": 1
+    },
+    "valid": 15,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Chain Reaction",
+      "Invasion of Tarkir",
+      "Drakuseth, Maw of Flames",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Marang River Regent",
+      "Urza's Incubator",
+      "Reflections of Littjara",
+      "Vandalblast"
+    ],
+    "deck_hash": "6b2b421c60500d916fc2cd63ec2380f6e3c2cf89ffc3058e6231e57d35eccb24",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 5
+    },
+    "valid": 10,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Will of the Temur",
+      "Jeska's Will",
+      "Lathliss, Dragon Queen",
+      "Swan Song"
+    ],
+    "outgoing": [
+      "Urza's Incubator",
+      "Seize the Spoils",
+      "Stubborn Denial",
+      "Ancient Silver Dragon",
+      "Herald's Horn"
+    ],
+    "deck_hash": "e826bcde53479da14f20f28271f9abf518e5da3741dbaddb084748d517933cd5",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 3
+    },
+    "valid": 9,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Shadowspear",
+      "Swan Song",
+      "Tyrant's Familiar",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Mana Drain",
+      "Scourge of the Throne",
+      "Ruby Medallion",
+      "Iymrith, Desert Doom",
+      "Arcane Denial"
+    ],
+    "deck_hash": "fd0e917a84579e68a8abbadb2f206209a9e478157cf294f6d7812b895e6b6c19",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 5,
+      "draw": 1
+    },
+    "valid": 12,
+    "wr": 41.666666666666664
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Crucible of Fire",
+      "The Fire Crystal",
+      "Magmatic Hellkite",
+      "Swan Song"
+    ],
+    "outgoing": [
+      "Reality Shift",
+      "Scourge of the Throne",
+      "Arcane Signet",
+      "Hellkite Tyrant",
+      "Mana Drain"
+    ],
+    "deck_hash": "533ecc33466c6ee921bc7698f130846215118980acf6b2deefb2f4f7d4efd6ca",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 7
+    },
+    "valid": 14,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Dragonspeaker Shaman",
+      "Hraesvelgr of the First Brood",
+      "Raise the Palisade",
+      "Will of the Temur",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Goldspan Dragon",
+      "Ruby Medallion",
+      "Marang River Regent",
+      "Mystic Remora"
+    ],
+    "deck_hash": "9631f81882baa2318ba08a4a459f393800f933d8e9d77e0d32f390cc54733474",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 5
+    },
+    "valid": 8,
+    "wr": 37.5
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Crucible of Fire",
+      "Dragonologist",
+      "Fable of the Mirror-Breaker",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Urza's Incubator",
+      "Desolation of Smaug",
+      "Molten Echoes",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "a666e2ee59b6e5e787e9a0c873eaffd68e73e44dd8b9c90d15a1c6dd9f615129",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 4
+    },
+    "valid": 10,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Balefire Dragon",
+      "Magmatic Hellkite",
+      "Blast-Furnace Hellkite",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Astral Dragon",
+      "Goldspan Dragon",
+      "Hellkite Tyrant",
+      "Carnelian Orb of Dragonkind",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "fe5c74b3372231fa0762a5b1556c7c0cc93cbdbfe23017307b12f524413abddb",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 4
+    },
+    "valid": 10,
+    "wr": 60.0
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Dragonspeaker Shaman",
+      "Invasion of Tarkir",
+      "Fable of the Mirror-Breaker",
+      "Jeska's Will"
+    ],
+    "outgoing": [
+      "Kindred Discovery",
+      "Talisman of Creativity",
+      "Carnelian Orb of Dragonkind",
+      "Blasphemous Act",
+      "Vandalblast"
+    ],
+    "deck_hash": "d88fc0ad418d0acefb7ad9d7f67373d0a3cc5114ee5e227b6f1603f533c253cf",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 4
+    },
+    "valid": 7,
+    "wr": 42.857142857142854
+  },
+  {
+    "incoming": [
+      "Crucible of Fire",
+      "Summon: Bahamut",
+      "Lathliss, Dragon Queen",
+      "Shadowspear",
+      "Dragonspeaker Shaman"
+    ],
+    "outgoing": [
+      "Mana Drain",
+      "Urza's Incubator",
+      "Desolation of Smaug",
+      "Izzet Signet",
+      "Seize the Spoils"
+    ],
+    "deck_hash": "08f687dfc483d9045e9dcd0a149015f73fa760d761a2210957017418060f7348",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 30
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 3
+    },
+    "valid": 7,
+    "wr": 57.142857142857146
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Crucible of Fire",
+      "Desert Were-Worm",
+      "Jeska's Will",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Urza's Incubator",
+      "Mana Drain",
+      "Rhystic Study",
+      "Roiling Dragonstorm",
+      "Rapid Hybridization"
+    ],
+    "deck_hash": "352e1cf73196af07bbe60f99af122fbf8d8a9818ea4bd17b156700fa4d30497b",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 4
+    },
+    "valid": 11,
+    "wr": 36.36363636363637
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Desert Were-Worm",
+      "Crucible of Fire",
+      "Chain Reaction",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Reflections of Littjara",
+      "Terror of the Peaks",
+      "Ruby Medallion",
+      "Wash Away",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "014397df12e95c21c3a9b84b7aec54d00ba08e203cdb56be6846b406d8baacbc",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 5,
+      "win": 2
+    },
+    "valid": 7,
+    "wr": 28.571428571428573
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Dragonspeaker Shaman",
+      "Invasion of Tarkir",
+      "Lapis Orb of Dragonkind",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Goldspan Dragon",
+      "Mystic Remora",
+      "Urza's Incubator",
+      "Firkraag, Cunning Instigator"
+    ],
+    "deck_hash": "577e0e59ca306fb99a7b082ff399ff407cfdf2cb284beec80847a2b7798acd12",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 8
+    },
+    "valid": 14,
+    "wr": 42.857142857142854
+  },
+  {
+    "incoming": [
+      "Swan Song",
+      "Will of the Temur",
+      "Jeska's Will",
+      "Raise the Palisade",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Roiling Dragonstorm",
+      "Cavern-Hoard Dragon",
+      "Wash Away",
+      "Steel Hellkite",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "b98dbafde8f9c30aa769e8a54fa7609a80340360def1cf56f9963a7b0f033de3",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 24
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 1
+    },
+    "valid": 7,
+    "wr": 85.71428571428571
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Summon: Bahamut",
+      "Crucible of Fire",
+      "Terror of Mount Velus",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Reality Shift",
+      "Deflecting Swat",
+      "An Offer You Can't Refuse",
+      "Mana Drain"
+    ],
+    "deck_hash": "94cace0176448791541689517968107b2ce34ff6d700b9f3b055b8de5d47fcd8",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 4
+    },
+    "valid": 10,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Swan Song",
+      "Hraesvelgr of the First Brood",
+      "Knollspine Dragon",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Reflections of Littjara",
+      "An Offer You Can't Refuse",
+      "Carnelian Orb of Dragonkind",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "914d4c208a83d2b5b64b6873f63b9a61ba1f771659f659c72e4657c5d82c9cb5",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 31
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 5
+    },
+    "valid": 10,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Desert Were-Worm",
+      "Chain Reaction",
+      "Swan Song",
+      "Magmatic Hellkite"
+    ],
+    "outgoing": [
+      "Parapet Thrasher",
+      "Rapid Hybridization",
+      "Scourge of Valkas",
+      "An Offer You Can't Refuse",
+      "Ruby Medallion"
+    ],
+    "deck_hash": "d4a1e46aeb369d35636de46bcae874f6cf74eccd53a5b687064c542b08b4331a",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 8
+    },
+    "valid": 13,
+    "wr": 38.46153846153846
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Jeska's Will",
+      "Summon: Bahamut",
+      "Drakuseth, Maw of Flames",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Desolation of Smaug",
+      "Izzet Signet",
+      "Iymrith, Desert Doom",
+      "Rapid Hybridization",
+      "Scourge of the Throne"
+    ],
+    "deck_hash": "48deb8a0ca008545d50f072e9f378c964340aafc851e30d2997eca3738e5be48",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 4
+    },
+    "valid": 9,
+    "wr": 55.55555555555556
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Drakuseth, Maw of Flames",
+      "Crucible of Fire",
+      "The Fire Crystal",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Molten Echoes",
+      "Ganax, Astral Hunter",
+      "Astral Dragon",
+      "Kozilek's Unsealing",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "072292b4c3248522e55f94b7b8cfdf68241ade2e8e35fc085e5a9e99ace9be7b",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 25
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 3
+    },
+    "valid": 7,
+    "wr": 42.857142857142854
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Summon: Bahamut",
+      "The Fire Crystal",
+      "Crucible of Fire",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Smaug the Magnificent",
+      "Rhystic Study",
+      "Ancient Silver Dragon",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "2536253687d9746eac3a1b3436662fa7abeb7d12a8712291cccbdc0353547aea",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 5
+    },
+    "valid": 11,
+    "wr": 45.45454545454545
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Dragonologist",
+      "Shadowspear",
+      "Tyrant's Familiar",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Molten Echoes",
+      "Reality Shift",
+      "Vandalblast",
+      "Kindred Discovery",
+      "Counterspell"
+    ],
+    "deck_hash": "8cffef77769592b980c07f2f80d5cbfeedab62ba69dda31c65a9dde255168fb7",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 30
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 4
+    },
+    "valid": 11,
+    "wr": 36.36363636363637
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Lapis Orb of Dragonkind",
+      "Warstorm Surge",
+      "Invasion of Tarkir",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Ancient Silver Dragon",
+      "Desolation of Smaug",
+      "Marang River Regent",
+      "Cavern-Hoard Dragon",
+      "Herald's Horn"
+    ],
+    "deck_hash": "c1512794240c4cdb95f5e29f1a7542007b75742201e9c39f4a50b76829bbad46",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 25
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 2
+    },
+    "valid": 5,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Stormscale Scion",
+      "Chain Reaction",
+      "Invasion of Tarkir",
+      "Swan Song"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Dragon Tempest",
+      "Vandalblast",
+      "Parapet Thrasher",
+      "Carnelian Orb of Dragonkind"
+    ],
+    "deck_hash": "95843f7f26850a4161e8f58915ba428c0520adaa7b8b85ac5d015a62d699574a",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 7,
+      "limit": 1,
+      "win": 4
+    },
+    "valid": 11,
+    "wr": 36.36363636363637
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Terror of Mount Velus",
+      "Dragonspeaker Shaman",
+      "Jeska's Will",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Reality Shift",
+      "Dragon Tempest",
+      "Shimmer Dragon",
+      "Magda, Brazen Outlaw"
+    ],
+    "deck_hash": "d0a32c04fecb94559059ecf7f83bff75872c4f60252661e286ea7cf6aff3984f",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 3
+    },
+    "valid": 7,
+    "wr": 42.857142857142854
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Knollspine Dragon",
+      "Terror of Mount Velus",
+      "Raise the Palisade",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Goldspan Dragon",
+      "Shimmer Dragon",
+      "Cavern-Hoard Dragon",
+      "Izzet Signet",
+      "Mana Drain"
+    ],
+    "deck_hash": "a76fbb2a22ff173eaeb3d39a2b682d19f3c29b75bc4ced815a6404098179024e",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 2,
+      "loss": 3
+    },
+    "valid": 5,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Desert Were-Worm",
+      "Invasion of Tarkir",
+      "Balefire Dragon",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "An Offer You Can't Refuse",
+      "Desolation of Smaug",
+      "Arcane Signet",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "c3ea840fbfec7bf76bc02b3b31451ed1d9c34ca405924503bcd38ab9643eada7",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 3
+    },
+    "valid": 10,
+    "wr": 30.0
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Lapis Orb of Dragonkind",
+      "Raise the Palisade",
+      "Stormscale Scion",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Herald's Horn",
+      "Talisman of Creativity",
+      "Desolation of Smaug",
+      "Rhystic Study",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "e42a1c7255b474da4a40bc37ca817925d0e5ed8db25ba047dda0c38c880c7303",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 12
+    },
+    "valid": 15,
+    "wr": 20.0
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "The Fire Crystal",
+      "Lapis Orb of Dragonkind",
+      "Magmatic Hellkite",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Seize the Spoils",
+      "Ganax, Astral Hunter",
+      "Smaug the Magnificent",
+      "Steel Hellkite",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "a0531143bcd8dc50c0daec7b67dc53b05d40f621d35eec2b7ceea29f9a71d499",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 5
+    },
+    "valid": 11,
+    "wr": 45.45454545454545
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Tyrant's Familiar",
+      "Warstorm Surge",
+      "Lapis Orb of Dragonkind",
+      "Jeska's Will"
+    ],
+    "outgoing": [
+      "Firkraag, Cunning Instigator",
+      "Rhystic Study",
+      "Reflections of Littjara",
+      "Terror of the Peaks",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "f95ce3deb437947397e04d88a142188ffe5b5a55dceff41e41c55daeaa825e67",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 2,
+      "draw": 1,
+      "win": 2
+    },
+    "valid": 5,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Balefire Dragon",
+      "Stormscale Scion",
+      "Magmatic Hellkite",
+      "Invasion of Tarkir"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Cavern-Hoard Dragon",
+      "Wash Away",
+      "Parapet Thrasher",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "aa9df86a6f33185a8338b1edabd169d14f825499cf2e6dacfe3925665be2f8c6",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 4
+    },
+    "valid": 7,
+    "wr": 57.142857142857146
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Warstorm Surge",
+      "Tyrant's Familiar",
+      "Raise the Palisade",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Magda, Brazen Outlaw",
+      "Goldspan Dragon",
+      "Mystic Remora",
+      "Roiling Dragonstorm",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "427447a509203eeb926e5dda49db88632e56c7c327ca2411362f8b5658a44068",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 2
+    },
+    "valid": 6,
+    "wr": 66.66666666666667
+  },
+  {
+    "incoming": [
+      "Dragonspeaker Shaman",
+      "Stormscale Scion",
+      "Drakuseth, Maw of Flames",
+      "Lapis Orb of Dragonkind",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Izzet Signet",
+      "Kozilek's Unsealing",
+      "Talisman of Creativity",
+      "Frostcliff Siege",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "e38d3f82fbfaed6df21f1dd4a0be27afcdd714ee8b671ee6b670509998d280da",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 31
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 5
+    },
+    "valid": 9,
+    "wr": 55.55555555555556
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Magmatic Hellkite",
+      "Hraesvelgr of the First Brood",
+      "Terror of Mount Velus",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Iymrith, Desert Doom",
+      "Smaug the Magnificent",
+      "Parapet Thrasher",
+      "Mana Drain",
+      "Molten Echoes"
+    ],
+    "deck_hash": "33f0737160df7368fa7595b4634a56039c791a656a57f2a33219e603549d0bcc",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 5,
+      "win": 2
+    },
+    "valid": 7,
+    "wr": 28.571428571428573
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Tyrant's Familiar",
+      "Terror of Mount Velus",
+      "Shadowspear",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Shimmer Dragon",
+      "Kozilek's Unsealing",
+      "Roiling Dragonstorm",
+      "Arcane Denial"
+    ],
+    "deck_hash": "ea0169109e7ed891f0c6bf0d780740acf519d08c113ad2773831785182219cfa",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 2
+    },
+    "valid": 6,
+    "wr": 66.66666666666667
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Call Forth the Tempest",
+      "Crucible of Fire",
+      "Invasion of Tarkir",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Smaug the Magnificent",
+      "Cavern-Hoard Dragon",
+      "Iymrith, Desert Doom",
+      "Izzet Signet",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "e3b68b162262079a0f7af27f11f450102ab790442fb2827c19b438d121c64c0a",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 25
+    },
+    "outcomes": {
+      "win": 2,
+      "loss": 6
+    },
+    "valid": 8,
+    "wr": 25.0
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Desert Were-Worm",
+      "Lathliss, Dragon Queen",
+      "Shadowspear",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Seize the Spoils",
+      "Molten Echoes",
+      "Hellkite Tyrant",
+      "Blasphemous Act",
+      "Astral Dragon"
+    ],
+    "deck_hash": "9cf2021080a48c75d40e66f17421d6fb11ff9f4e60406dc1570c9e0f58b4e18e",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 4
+    },
+    "valid": 10,
+    "wr": 60.0
+  },
+  {
+    "incoming": [
+      "Dragonspeaker Shaman",
+      "Knollspine Dragon",
+      "Sarkhan, Fireblood",
+      "Balefire Dragon",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Frostcliff Siege",
+      "Urza's Incubator",
+      "Vandalblast",
+      "Mana Drain",
+      "Sarkhan, Dragon Ascendant"
+    ],
+    "deck_hash": "912057b1fdc6b4ba9f055abd9276f05c83d6c7c9fca305ab91b6461a1339916e",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 30
+    },
+    "outcomes": {
+      "win": 4,
+      "draw": 1,
+      "loss": 2
+    },
+    "valid": 7,
+    "wr": 57.142857142857146
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Magmatic Hellkite",
+      "Raise the Palisade",
+      "The Fire Crystal",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Astral Dragon",
+      "An Offer You Can't Refuse",
+      "Draconic Visitor",
+      "Goldspan Dragon",
+      "Frostcliff Siege"
+    ],
+    "deck_hash": "6842b0ca7cfff075f2f28e75bae655c294364c7871688347f8a482a985184b76",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 2
+    },
+    "valid": 8,
+    "wr": 25.0
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Lapis Orb of Dragonkind",
+      "Desert Were-Worm",
+      "Knollspine Dragon",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Scourge of the Throne",
+      "Talisman of Creativity",
+      "Arcane Denial",
+      "Kozilek's Unsealing",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "4615e9d18742d60965c4bd65ef5d73eb0bc08d5fec2420398c3842afe37294d9",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 6
+    },
+    "valid": 12,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Dragonologist",
+      "Blast-Furnace Hellkite",
+      "Tyrant's Familiar",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Talisman of Creativity",
+      "Firkraag, Cunning Instigator",
+      "Frostcliff Siege",
+      "Stubborn Denial",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "3a64599a7a4866eada69f79a781508a368a2b3123da24a70ef25795b77c2280e",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 31
+    },
+    "outcomes": {
+      "draw": 1,
+      "win": 7,
+      "loss": 6
+    },
+    "valid": 14,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Stormscale Scion",
+      "Knollspine Dragon",
+      "Tyrant's Familiar",
+      "Jeska's Will"
+    ],
+    "outgoing": [
+      "Draconic Visitor",
+      "Stubborn Denial",
+      "Shimmer Dragon",
+      "Marang River Regent",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "3e9dd9a909733b3db8d34661ff14e068b91e29bfd002058471a0f4fbad3c533a",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 5
+    },
+    "valid": 14,
+    "wr": 35.714285714285715
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Magmatic Hellkite",
+      "Tyrant's Familiar",
+      "Crucible of Fire",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Reflections of Littjara",
+      "Roiling Dragonstorm",
+      "Scourge of Valkas",
+      "Kozilek's Unsealing",
+      "Mana Drain"
+    ],
+    "deck_hash": "049bd8b11c721dffcc0d110fb2cc7fffca8cc85b6d03aed9c1657990e1ce6c63",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 4
+    },
+    "valid": 14,
+    "wr": 28.571428571428573
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Desert Were-Worm",
+      "Dragonologist",
+      "Fable of the Mirror-Breaker",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Scourge of the Throne",
+      "An Offer You Can't Refuse",
+      "Scourge of Valkas",
+      "Iymrith, Desert Doom",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "b2957b90ba3cf8c1a6a7d38d2d41117bc4bc73042983f8a8c25f0133677ccdbb",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 7,
+      "loss": 5
+    },
+    "valid": 12,
+    "wr": 58.333333333333336
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Dragonologist",
+      "Drakuseth, Maw of Flames",
+      "Swan Song",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Herald's Horn",
+      "Ruby Medallion",
+      "Izzet Signet",
+      "Rhystic Study"
+    ],
+    "deck_hash": "9d91c02c4a51e3c08ac344aeb5d42fa75e184d452f70bcbd5301ddc01f3e3234",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 1,
+      "limit": 1
+    },
+    "valid": 8,
+    "wr": 12.5
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Raise the Palisade",
+      "Warstorm Surge",
+      "Hraesvelgr of the First Brood",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Kozilek's Unsealing",
+      "Draconic Visitor",
+      "Stubborn Denial",
+      "Blasphemous Act",
+      "Herald's Horn"
+    ],
+    "deck_hash": "7a06ffd481b554e06fbad2af6ccb290a7067404b5117e9df543dc248b04a5421",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 2
+    },
+    "valid": 5,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Drakuseth, Maw of Flames",
+      "Blast-Furnace Hellkite",
+      "Tyrant's Familiar",
+      "Invasion of Tarkir"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Magda, Brazen Outlaw",
+      "Kindred Discovery",
+      "Parapet Thrasher",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "63332f9db00375cf61cb7463e23df098685bb66cfa74db5e62da56f4c102c6ae",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 5
+    },
+    "valid": 13,
+    "wr": 38.46153846153846
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Chain Reaction",
+      "Raise the Palisade",
+      "Dragonologist",
+      "The Fire Crystal"
+    ],
+    "outgoing": [
+      "Rapid Hybridization",
+      "Sarkhan, Dragon Ascendant",
+      "Izzet Signet",
+      "Mystic Remora",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "43f547140db01f5e9f84e72457d584f3a4656f4f4fb5a2494bf261c776d0def6",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 5
+    },
+    "valid": 10,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Swan Song",
+      "Sarkhan, Fireblood",
+      "Balefire Dragon",
+      "Summon: Bahamut",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Astral Dragon",
+      "Scourge of the Throne",
+      "Roiling Dragonstorm",
+      "Carnelian Orb of Dragonkind"
+    ],
+    "deck_hash": "b5a116c6facdfd93d8c51b99aacb27cbf6b62beb9aef5b438ba069d5627d0dc4",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 3
+    },
+    "valid": 11,
+    "wr": 27.272727272727273
+  },
+  {
+    "incoming": [
+      "Crucible of Fire",
+      "Magmatic Hellkite",
+      "Drakuseth, Maw of Flames",
+      "Shadowspear",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Molten Echoes",
+      "Mana Drain",
+      "Desolation of Smaug",
+      "Izzet Signet",
+      "Astral Dragon"
+    ],
+    "deck_hash": "3792429aba515c1c1867995610eb3eb7fb791d4fde04f06ce7d5b896844ede66",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 4
+    },
+    "valid": 12,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Swan Song",
+      "Call Forth the Tempest",
+      "Hraesvelgr of the First Brood",
+      "Invasion of Tarkir"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Marang River Regent",
+      "Smaug the Magnificent",
+      "Scourge of the Throne",
+      "Goldspan Dragon"
+    ],
+    "deck_hash": "2cc68f17fd84f519d88de5a59e9cde6a1ed3041e991485342b7be62ad666baa1",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 24
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 4
+    },
+    "valid": 11,
+    "wr": 36.36363636363637
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Summon: Bahamut",
+      "Terror of Mount Velus",
+      "Dragonspeaker Shaman",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Roiling Dragonstorm",
+      "Kozilek's Unsealing",
+      "Arcane Denial",
+      "Parapet Thrasher",
+      "Rapid Hybridization"
+    ],
+    "deck_hash": "50a34e3cc55cf83b0ae21839f7306c0bf3c6f9910b55b0f5756e09a95c8ea2e9",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 3
+    },
+    "valid": 7,
+    "wr": 57.142857142857146
+  },
+  {
+    "incoming": [
+      "Terror of Mount Velus",
+      "Knollspine Dragon",
+      "Blast-Furnace Hellkite",
+      "Magmatic Hellkite",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Roiling Dragonstorm",
+      "Sarkhan, Dragon Ascendant",
+      "Stubborn Denial",
+      "Shimmer Dragon"
+    ],
+    "deck_hash": "5c473f43cfbda9ec2f239e1a9c4ba2a7960630aff09636741f77cb4c58f463f2",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 4
+    },
+    "valid": 8,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Dragonspeaker Shaman",
+      "Knollspine Dragon",
+      "Chain Reaction",
+      "Swan Song"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Goldspan Dragon",
+      "Marang River Regent",
+      "Iymrith, Desert Doom",
+      "Izzet Signet"
+    ],
+    "deck_hash": "7b870d4df4fe1364b1fe9fe6e12231d352afaf0d7db20795ef067b3ffce60236",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "draw": 1,
+      "win": 4,
+      "loss": 4
+    },
+    "valid": 9,
+    "wr": 44.44444444444444
+  },
+  {
+    "incoming": [
+      "Terror of Mount Velus",
+      "The Fire Crystal",
+      "Dragonspeaker Shaman",
+      "Chain Reaction",
+      "Invasion of Tarkir"
+    ],
+    "outgoing": [
+      "Marang River Regent",
+      "Izzet Signet",
+      "Rhystic Study",
+      "Steel Hellkite",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "56720d9c80bce34e9ba8ceba935f2555e8173f0ec8cb82ee828e97e8ce87a0bf",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 2
+    },
+    "valid": 5,
+    "wr": 60.0
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Hraesvelgr of the First Brood",
+      "Swan Song",
+      "Warstorm Surge",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Scourge of the Throne",
+      "Fellwar Stone",
+      "Cavern-Hoard Dragon",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "3f6e5ab571e61be6c3e0a4ccdb3483c08f6b836feeaab0134c47255cf26b3abf",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 6
+    },
+    "valid": 12,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Stormscale Scion",
+      "Lathliss, Dragon Queen",
+      "Summon: Bahamut",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Fellwar Stone",
+      "Blasphemous Act",
+      "Herald's Horn",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "b66901a177f8c5e75f82f9b71e3483b3f2b9ac08d35d71d78af67b8c4f261262",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 31
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 3
+    },
+    "valid": 10,
+    "wr": 30.0
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Terror of Mount Velus",
+      "Sarkhan, Fireblood",
+      "Knollspine Dragon",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Urza's Incubator",
+      "Goldspan Dragon",
+      "Ganax, Astral Hunter",
+      "Blasphemous Act"
+    ],
+    "deck_hash": "baaa8b3a2094330546169af6374b7477af162c2e1385caea39d63450af55fb75",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 3
+    },
+    "valid": 7,
+    "wr": 57.142857142857146
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Will of the Temur",
+      "Warstorm Surge",
+      "Sarkhan, Fireblood",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Astral Dragon",
+      "Sarkhan, Dragon Ascendant",
+      "Roiling Dragonstorm",
+      "Reflections of Littjara"
+    ],
+    "deck_hash": "a842e41de71810c67614e64f85b63eaf59443f4602bd1b6abd6d220fe3ba18e3",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 3,
+      "limit": 1
+    },
+    "valid": 13,
+    "wr": 23.076923076923077
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Jeska's Will",
+      "Dragonologist",
+      "Stormscale Scion",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Mana Drain",
+      "Scourge of the Throne",
+      "Goldspan Dragon",
+      "Astral Dragon"
+    ],
+    "deck_hash": "c187693f3e9814ae037fef6f691df0b2dbeb053739b62f861b2aff90a7f48b2c",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 3
+    },
+    "valid": 8,
+    "wr": 62.5
+  },
+  {
+    "incoming": [
+      "Invasion of Tarkir",
+      "Dragonspeaker Shaman",
+      "Shadowspear",
+      "Balefire Dragon",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Rapid Hybridization",
+      "Deflecting Swat",
+      "Arcane Signet",
+      "Mystic Remora",
+      "Arcane Denial"
+    ],
+    "deck_hash": "ab632415e29313ee8ac8126ab4fd8470bcdba49d087a2a34435b4192e28695fe",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 1,
+      "limit": 1
+    },
+    "valid": 8,
+    "wr": 12.5
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Summon: Bahamut",
+      "Invasion of Tarkir",
+      "Knollspine Dragon",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Dragon Tempest",
+      "Molten Echoes",
+      "Roiling Dragonstorm",
+      "Arcane Denial",
+      "Reality Shift"
+    ],
+    "deck_hash": "a5ec3a038c6b6048fbae77abc657f4ac37a2c4641a73e4dbb24c133303606f95",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 30
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 5
+    },
+    "valid": 15,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Jeska's Will",
+      "Balefire Dragon",
+      "Magmatic Hellkite",
+      "Invasion of Tarkir"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Molten Echoes",
+      "Steel Hellkite",
+      "Smaug the Magnificent",
+      "Frostcliff Siege"
+    ],
+    "deck_hash": "fe0d3658e9020bad461c08aff213b5ef783491f6d271f0dfe40f6eaf1bea1e42",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 3
+    },
+    "valid": 10,
+    "wr": 30.0
+  },
+  {
+    "incoming": [
+      "Dragonspeaker Shaman",
+      "Chain Reaction",
+      "Hraesvelgr of the First Brood",
+      "Call Forth the Tempest",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Smaug the Magnificent",
+      "An Offer You Can't Refuse",
+      "Ruby Medallion",
+      "Carnelian Orb of Dragonkind",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "02266eae49d39899fc10aac702853f940601952d2e1a1affe647c66b4f5727cb",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 3
+    },
+    "valid": 10,
+    "wr": 30.0
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Magmatic Hellkite",
+      "Tyrant's Familiar",
+      "Lathliss, Dragon Queen",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Arcane Denial",
+      "Goldspan Dragon",
+      "Reality Shift",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "fb36bef7f3b869fb769548c4cd1ede7faac0958128b60e40ec0d051f02b2a485",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 29
+    },
+    "outcomes": {
+      "draw": 1,
+      "loss": 2,
+      "win": 2
+    },
+    "valid": 5,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Knollspine Dragon",
+      "Lathliss, Dragon Queen",
+      "Summon: Bahamut",
+      "Balefire Dragon",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Seize the Spoils",
+      "Shimmer Dragon",
+      "Hellkite Tyrant",
+      "Terror of the Peaks",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "0e623fc3821ef871516449ff3550bdf4f5fb3f668f3a15483146bb01ac859e1c",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 2
+    },
+    "valid": 5,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Dragonspeaker Shaman",
+      "Jeska's Will",
+      "Sarkhan, Fireblood",
+      "Terror of Mount Velus",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "Vandalblast",
+      "Smaug the Magnificent",
+      "Scourge of the Throne",
+      "Dragon Tempest"
+    ],
+    "deck_hash": "aad6fbdefbebe21e0712b6801f428db69c75d8454b1f0cfae43e3ae843af504e",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 4,
+      "draw": 1,
+      "win": 5
+    },
+    "valid": 10,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Stormscale Scion",
+      "Terror of Mount Velus",
+      "Lathliss, Dragon Queen",
+      "Jeska's Will"
+    ],
+    "outgoing": [
+      "Kozilek's Unsealing",
+      "Scourge of Valkas",
+      "Mana Drain",
+      "Dragon Tempest",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "cc7b2ba35330ef2f8c112df2248532280a6814f4c5c3c35d83dca4cb25af0e8c",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 7,
+      "loss": 3
+    },
+    "valid": 10,
+    "wr": 70.0
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Will of the Temur",
+      "Swan Song",
+      "Stormscale Scion",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Steel Hellkite",
+      "Reality Shift",
+      "Marang River Regent",
+      "Arcane Signet",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "eb7d29fafa4a0e0ee6e3c7550d3c1d917a69c2a760608c975f41837a01e4d86c",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 3
+    },
+    "valid": 6,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Terror of Mount Velus",
+      "Crucible of Fire",
+      "Shadowspear",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Seize the Spoils",
+      "An Offer You Can't Refuse",
+      "Counterspell",
+      "Magda, Brazen Outlaw",
+      "Astral Dragon"
+    ],
+    "deck_hash": "2203b0fecf33f2e5c388d1d7387b0a9ea876dcfde6b48a50fabba263f39e7edb",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 8
+    },
+    "valid": 8,
+    "wr": 0.0
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Terror of Mount Velus",
+      "Lapis Orb of Dragonkind",
+      "Will of the Temur",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Marang River Regent",
+      "Terror of the Peaks",
+      "Mana Drain",
+      "Scourge of the Throne",
+      "Reality Shift"
+    ],
+    "deck_hash": "2171e1020a0aab29732e0fadef27af252d03696af79de366be9ec9601e47e054",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 4
+    },
+    "valid": 7,
+    "wr": 57.142857142857146
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Jeska's Will",
+      "Swan Song",
+      "Fable of the Mirror-Breaker",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Terror of the Peaks",
+      "Seize the Spoils",
+      "Smaug the Magnificent",
+      "Ancient Silver Dragon",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "ee3bbbed2f36b6922247671379d9ef2881dc240b46ee976b40f4900b3e4d18a3",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 25
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 6
+    },
+    "valid": 15,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Warstorm Surge",
+      "Hraesvelgr of the First Brood",
+      "Will of the Temur",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Goldspan Dragon",
+      "Magda, Brazen Outlaw",
+      "Ganax, Astral Hunter",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "34876c5e23e32871ca2372dbce95c650feb627f345c2582065092a1960e41101",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 4
+    },
+    "valid": 11,
+    "wr": 36.36363636363637
+  },
+  {
+    "incoming": [
+      "Crucible of Fire",
+      "Invasion of Tarkir",
+      "Drakuseth, Maw of Flames",
+      "Blast-Furnace Hellkite",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Shimmer Dragon",
+      "Scourge of Valkas",
+      "Draconic Visitor",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "3b60e76461f742f0ecb93b22945d263bc96a2381bb0be12d63200479d338cc5a",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 25
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 5
+    },
+    "valid": 13,
+    "wr": 38.46153846153846
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Lapis Orb of Dragonkind",
+      "Desert Were-Worm",
+      "Dragonologist",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Parapet Thrasher",
+      "Iymrith, Desert Doom",
+      "Draconic Visitor",
+      "Izzet Signet"
+    ],
+    "deck_hash": "0971016cf7fb5a539be3457bb41b47d6b1cc0c1c9fc4cd1776ae6facbacc9b16",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 1
+    },
+    "valid": 10,
+    "wr": 10.0
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Stormscale Scion",
+      "Lapis Orb of Dragonkind",
+      "Dragonspeaker Shaman",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Marang River Regent",
+      "Scourge of the Throne",
+      "Cavern-Hoard Dragon",
+      "Urza's Incubator",
+      "Astral Dragon"
+    ],
+    "deck_hash": "35f6e62cc0d2eb70804106d556d37772f49dcaa3606b89196104f1a0f8c03292",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 3
+    },
+    "valid": 9,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Jeska's Will",
+      "Crucible of Fire",
+      "Blast-Furnace Hellkite",
+      "Call Forth the Tempest",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Shimmer Dragon",
+      "Roiling Dragonstorm",
+      "Mana Drain",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "3b1b69cf2252dadc1a0c91b8b622445c2ab71db1689aa62fe2bb72b56046dbe8",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 1,
+      "loss": 7,
+      "limit": 1,
+      "draw": 1
+    },
+    "valid": 9,
+    "wr": 11.11111111111111
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Swan Song",
+      "Drakuseth, Maw of Flames",
+      "Crucible of Fire",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Roiling Dragonstorm",
+      "Scourge of Valkas",
+      "Reflections of Littjara",
+      "Molten Echoes",
+      "Counterspell"
+    ],
+    "deck_hash": "c20f529306daebf84b5010f3919f4372e0d84669d1d9001daa41dab80566dde8",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 8
+    },
+    "valid": 12,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Terror of Mount Velus",
+      "Shadowspear",
+      "Warstorm Surge",
+      "Stormscale Scion",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Firkraag, Cunning Instigator",
+      "Vandalblast",
+      "Counterspell",
+      "Herald's Horn",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "b8d35b4673577b5b700767ef998709f0f41db260da6892cd05d50a574246bb27",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 7
+    },
+    "valid": 10,
+    "wr": 30.0
+  },
+  {
+    "incoming": [
+      "Terror of Mount Velus",
+      "Lapis Orb of Dragonkind",
+      "Dragonspeaker Shaman",
+      "Call Forth the Tempest",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Parapet Thrasher",
+      "Rhystic Study",
+      "Dragon Tempest",
+      "Desolation of Smaug"
+    ],
+    "deck_hash": "436013c12e9ea3f24abdbef1f88654559ef80890f9039324dcd1b40c88fff436",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 3
+    },
+    "valid": 13,
+    "wr": 23.076923076923077
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Summon: Bahamut",
+      "Magmatic Hellkite",
+      "Lapis Orb of Dragonkind",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Steel Hellkite",
+      "Izzet Signet",
+      "Roiling Dragonstorm",
+      "Ruby Medallion",
+      "Kindred Discovery"
+    ],
+    "deck_hash": "fc3008d3234078382338906b07fab19e1a3aaa24009657b7e509f3999023d6c1",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 9,
+      "loss": 6
+    },
+    "valid": 15,
+    "wr": 60.0
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Jeska's Will",
+      "Magmatic Hellkite",
+      "Desert Were-Worm",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Shimmer Dragon",
+      "Roiling Dragonstorm",
+      "Carnelian Orb of Dragonkind",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "a13c0b3132374459d995e40bdaf349f40b07b96cfd50a1a1f63972170703aec4",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 5,
+      "win": 5,
+      "draw": 1
+    },
+    "valid": 11,
+    "wr": 45.45454545454545
+  },
+  {
+    "incoming": [
+      "Invasion of Tarkir",
+      "Chain Reaction",
+      "Warstorm Surge",
+      "Will of the Temur",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Blasphemous Act",
+      "Mystic Remora",
+      "Desolation of Smaug",
+      "Steel Hellkite",
+      "Scourge of the Throne"
+    ],
+    "deck_hash": "0a436938bd00a9fbf63521a6d9463f18dcf57fb8eb9053282ed4fd801cb083d6",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 25
+    },
+    "outcomes": {
+      "loss": 12
+    },
+    "valid": 12,
+    "wr": 0.0
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Desert Were-Worm",
+      "Lathliss, Dragon Queen",
+      "Balefire Dragon",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Ancient Silver Dragon",
+      "Reflections of Littjara",
+      "Goldspan Dragon",
+      "Dragon Tempest",
+      "Seize the Spoils"
+    ],
+    "deck_hash": "687fa78eaf19267d62426391a2ff2607790c9fa1e62d1c13e814eea951c4a4a1",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 4
+    },
+    "valid": 10,
+    "wr": 60.0
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Desert Were-Worm",
+      "Blast-Furnace Hellkite",
+      "Warstorm Surge",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Kindred Discovery",
+      "Vandalblast",
+      "Ganax, Astral Hunter",
+      "Mana Drain",
+      "Reality Shift"
+    ],
+    "deck_hash": "a06f50f64a3394ee87d31dcaceea8ffea361ab4411a9e37a7478b9197222b01e",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 8,
+      "loss": 7,
+      "limit": 1
+    },
+    "valid": 15,
+    "wr": 53.333333333333336
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Swan Song",
+      "Invasion of Tarkir",
+      "Fable of the Mirror-Breaker",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Frostcliff Siege",
+      "Parapet Thrasher",
+      "Carnelian Orb of Dragonkind",
+      "Sarkhan, Dragon Ascendant"
+    ],
+    "deck_hash": "d15e206a948574166496036ff1426bc49bcceb84400d6d9b54c7c4cf2ad9951d",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 5,
+      "win": 4
+    },
+    "valid": 9,
+    "wr": 44.44444444444444
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Blast-Furnace Hellkite",
+      "Hraesvelgr of the First Brood",
+      "Knollspine Dragon",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Hellkite Tyrant",
+      "Wash Away",
+      "Iymrith, Desert Doom",
+      "Reflections of Littjara"
+    ],
+    "deck_hash": "787e20911e2b167b885f7f6eba035ef2af0e9a4c2ce36e20f61b57fe9eaba25c",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 5
+    },
+    "valid": 8,
+    "wr": 62.5
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Balefire Dragon",
+      "The Fire Crystal",
+      "Lathliss, Dragon Queen",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Fellwar Stone",
+      "Hellkite Tyrant",
+      "Reality Shift",
+      "Seize the Spoils"
+    ],
+    "deck_hash": "5da473d72f0abe744cc43eb43e41cda1f5f72e018f3efccef010c5ed2a94f1e0",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 30
+    },
+    "outcomes": {
+      "loss": 2,
+      "win": 5,
+      "draw": 1
+    },
+    "valid": 8,
+    "wr": 62.5
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Stormscale Scion",
+      "Swan Song",
+      "Tyrant's Familiar",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "Mystic Remora",
+      "Parapet Thrasher",
+      "Sarkhan, Dragon Ascendant",
+      "Arcane Denial"
+    ],
+    "deck_hash": "6d9039dbf310471d56579260a269f82fbd8dabb964c5945f7fb8445a0f7af8bb",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 4
+    },
+    "valid": 10,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Shadowspear",
+      "Hraesvelgr of the First Brood",
+      "Crucible of Fire",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Reflections of Littjara",
+      "Arcane Denial",
+      "Rapid Hybridization",
+      "Blasphemous Act",
+      "Wash Away"
+    ],
+    "deck_hash": "6b9ad0afd1530700ad5336caf8f0aaf618a6007e231ea535d36bf7c1284563ab",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 30
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 3,
+      "limit": 1
+    },
+    "valid": 6,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Summon: Bahamut",
+      "Lathliss, Dragon Queen",
+      "Blast-Furnace Hellkite",
+      "Jeska's Will"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Ruby Medallion",
+      "Draconic Visitor",
+      "Herald's Horn",
+      "Rhystic Study"
+    ],
+    "deck_hash": "c7fdfc2bf2d94bc3f7e48c44ece4be94ba1fc4baf3d31d65cc648dbcd9078670",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 4
+    },
+    "valid": 8,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Terror of Mount Velus",
+      "Warstorm Surge",
+      "Knollspine Dragon",
+      "The Fire Crystal",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Reality Shift",
+      "Astral Dragon",
+      "Scourge of Valkas",
+      "Steel Hellkite",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "dc152bc3d0570f4905624becb9e87fb3a2f8abdee0ab2e064eceb0622be24189",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 2
+    },
+    "valid": 10,
+    "wr": 20.0
+  },
+  {
+    "incoming": [
+      "Crucible of Fire",
+      "Desert Were-Worm",
+      "Drakuseth, Maw of Flames",
+      "Lathliss, Dragon Queen",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Roiling Dragonstorm",
+      "Smaug the Magnificent",
+      "Kindred Discovery",
+      "Urza's Incubator",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "989d29159f823eb161af5e2768d16d77a4b122ef6ed8c397b91ec6f740c567e2",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 6
+    },
+    "valid": 13,
+    "wr": 46.15384615384615
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Stormscale Scion",
+      "Summon: Bahamut",
+      "Drakuseth, Maw of Flames",
+      "Invasion of Tarkir"
+    ],
+    "outgoing": [
+      "Reality Shift",
+      "Goldspan Dragon",
+      "Hellkite Tyrant",
+      "Roiling Dragonstorm",
+      "Rapid Hybridization"
+    ],
+    "deck_hash": "fbe1d0ed430117277a23b88e3053d3356dc1da3cf557bd01999a2d0409b79433",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 5
+    },
+    "valid": 14,
+    "wr": 35.714285714285715
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Dragonspeaker Shaman",
+      "Crucible of Fire",
+      "Summon: Bahamut",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Reflections of Littjara",
+      "Cavern-Hoard Dragon",
+      "Roiling Dragonstorm",
+      "Goldspan Dragon"
+    ],
+    "deck_hash": "d2bf7ae2840e0947cd00d604941a5a0ce5d39fc7a17c23a03e5f280e003b03c8",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 4
+    },
+    "valid": 7,
+    "wr": 42.857142857142854
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Invasion of Tarkir",
+      "Dragonspeaker Shaman",
+      "Terror of Mount Velus",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Arcane Signet",
+      "Hellkite Tyrant",
+      "Goldspan Dragon",
+      "Mana Drain"
+    ],
+    "deck_hash": "b50367b729fdbb5252049d2bbfabbedc7d4fd34d8ab6d56aacfe3cac48998a29",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 3
+    },
+    "valid": 12,
+    "wr": 25.0
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Knollspine Dragon",
+      "Dragonologist",
+      "Balefire Dragon",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Ancient Silver Dragon",
+      "Hellkite Tyrant",
+      "Mana Drain",
+      "Firkraag, Cunning Instigator"
+    ],
+    "deck_hash": "d748178f0dd98fbf77cec607581bcbd385bceba12fe51e765ca1b7a61bda0c86",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 5
+    },
+    "valid": 10,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Call Forth the Tempest",
+      "Swan Song",
+      "Summon: Bahamut",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "Terror of the Peaks",
+      "Mystic Remora",
+      "Desolation of Smaug",
+      "Vandalblast"
+    ],
+    "deck_hash": "bbc62244a63fd08edb72772c3a5c825f5cb202ffaff762827188e838b3cb1a25",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 3
+    },
+    "valid": 7,
+    "wr": 42.857142857142854
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Lathliss, Dragon Queen",
+      "Dragonologist",
+      "Knollspine Dragon",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Frostcliff Siege",
+      "Firkraag, Cunning Instigator",
+      "Mystic Remora",
+      "Smaug the Magnificent",
+      "Terror of the Peaks"
+    ],
+    "deck_hash": "254d38f0428215a881ba0c91a10f2bea0f34d07788bcd76e70ed5b1d39900878",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 2,
+      "loss": 5
+    },
+    "valid": 7,
+    "wr": 28.571428571428573
+  },
+  {
+    "incoming": [
+      "Swan Song",
+      "The Fire Crystal",
+      "Magmatic Hellkite",
+      "Stormscale Scion",
+      "Jeska's Will"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Wash Away",
+      "Parapet Thrasher",
+      "Ruby Medallion",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "1ae25644c82d27a3620b20c730f8816a06480de41dafdd99dd1d654f7b8b669d",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 1
+    },
+    "valid": 11,
+    "wr": 9.090909090909092
+  },
+  {
+    "incoming": [
+      "Dragonspeaker Shaman",
+      "Jeska's Will",
+      "Terror of Mount Velus",
+      "Summon: Bahamut",
+      "Invasion of Tarkir"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Carnelian Orb of Dragonkind",
+      "Hellkite Tyrant",
+      "Kozilek's Unsealing",
+      "Magda, Brazen Outlaw"
+    ],
+    "deck_hash": "8c13858eb7a2cee3cbfe4787259090f478b416f3bcad775dea747bcd3678e88c",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 4
+    },
+    "valid": 10,
+    "wr": 60.0
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Chain Reaction",
+      "Crucible of Fire",
+      "Tyrant's Familiar",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Arcane Signet",
+      "Shimmer Dragon",
+      "Herald's Horn",
+      "Vandalblast"
+    ],
+    "deck_hash": "55a62b010690895c0bf437b063ee822e1c60a89e8002e01367da0f5b63012b49",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 10
+    },
+    "valid": 13,
+    "wr": 23.076923076923077
+  },
+  {
+    "incoming": [
+      "Shadowspear",
+      "Will of the Temur",
+      "The Fire Crystal",
+      "Dragonspeaker Shaman",
+      "Jeska's Will"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Stubborn Denial",
+      "Rhystic Study",
+      "An Offer You Can't Refuse",
+      "Scourge of Valkas"
+    ],
+    "deck_hash": "74d0a78e6c56b6d6cc04bd2623fb52822f53a04f41ddaf8492f65e69c5d611ed",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 1,
+      "win": 4
+    },
+    "valid": 5,
+    "wr": 80.0
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Swan Song",
+      "Jeska's Will",
+      "Hraesvelgr of the First Brood",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Scourge of the Throne",
+      "Astral Dragon",
+      "Reflections of Littjara",
+      "Seize the Spoils",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "a16a6882fc52f7cb99ad9978092ee5cd72a20bee29c5bc287a960eb67ec5a5ed",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 5
+    },
+    "valid": 8,
+    "wr": 37.5
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Hraesvelgr of the First Brood",
+      "Will of the Temur",
+      "Drakuseth, Maw of Flames",
+      "Dragonspeaker Shaman"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Dragon Tempest",
+      "Rhystic Study",
+      "Desolation of Smaug",
+      "Reflections of Littjara"
+    ],
+    "deck_hash": "cd6fd156ef81cd6913adef66e26f5f78fd87fee52d2f4ad822d48ceec6157bd6",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 30
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 6
+    },
+    "valid": 9,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Hraesvelgr of the First Brood",
+      "Invasion of Tarkir",
+      "Dragonspeaker Shaman",
+      "Call Forth the Tempest"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "Arcane Signet",
+      "Terror of the Peaks",
+      "Kozilek's Unsealing",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "986ea2b5a6aa1003c9a666fb2197c130016c7279e9cc8a0a3d19600720716dc1",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 12,
+      "win": 6
+    },
+    "valid": 18,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Call Forth the Tempest",
+      "Balefire Dragon",
+      "Terror of Mount Velus",
+      "Swan Song"
+    ],
+    "outgoing": [
+      "Herald's Horn",
+      "Kindred Discovery",
+      "Roiling Dragonstorm",
+      "Scourge of Valkas",
+      "Seize the Spoils"
+    ],
+    "deck_hash": "f7e1e295584d421a0d9c5a29ba34026860a045a24cedcc617b3bdd6546e0d0ce",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 3
+    },
+    "valid": 9,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Hraesvelgr of the First Brood",
+      "Lapis Orb of Dragonkind",
+      "Lathliss, Dragon Queen",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Roiling Dragonstorm",
+      "Hellkite Tyrant",
+      "Firkraag, Cunning Instigator",
+      "An Offer You Can't Refuse",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "190ed7adace4ac6e9a006b03ebb1bfba008da642dc1ab6268284512362d01e99",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 4
+    },
+    "valid": 9,
+    "wr": 55.55555555555556
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Magmatic Hellkite",
+      "Knollspine Dragon",
+      "Stormscale Scion",
+      "Invasion of Tarkir"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Molten Echoes",
+      "Ancient Silver Dragon",
+      "Marang River Regent",
+      "Rhystic Study"
+    ],
+    "deck_hash": "6d3e18c78bad84407ec03f21c3b2b06bc75cc710d70606831d960c240c3cb6e3",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 3
+    },
+    "valid": 11,
+    "wr": 27.272727272727273
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Sarkhan, Fireblood",
+      "Drakuseth, Maw of Flames",
+      "Stormscale Scion",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Talisman of Creativity",
+      "Mana Drain",
+      "Stubborn Denial",
+      "Firkraag, Cunning Instigator"
+    ],
+    "deck_hash": "13f6b28a5549681c20fce68c7e81d27453ef7c7f503c560672d1da3a3e4014a2",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 3
+    },
+    "valid": 11,
+    "wr": 27.272727272727273
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Drakuseth, Maw of Flames",
+      "Dragonologist",
+      "Balefire Dragon",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Frostcliff Siege",
+      "Cavern-Hoard Dragon",
+      "Astral Dragon",
+      "Molten Echoes"
+    ],
+    "deck_hash": "4d742291e4d3b55ed02d34f5cc452c0586a26696ea17c1368b59f9bed6089633",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 4
+    },
+    "valid": 10,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Terror of Mount Velus",
+      "Chain Reaction",
+      "Stormscale Scion",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Steel Hellkite",
+      "Fellwar Stone",
+      "Ganax, Astral Hunter",
+      "Dragon Tempest",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "30d1c3ac9ec4c8d36a456be9ab545826e99ce29ff35f5cee90e1133e58379b0e",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 2,
+      "loss": 4
+    },
+    "valid": 6,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Drakuseth, Maw of Flames",
+      "Hraesvelgr of the First Brood",
+      "Chain Reaction",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Seize the Spoils",
+      "Blasphemous Act",
+      "An Offer You Can't Refuse",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "95b9974978e2e963342018acb9097a84626c120c57fc8a133ed714c6291bb860",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 31
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 10
+    },
+    "valid": 13,
+    "wr": 23.076923076923077
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Dragonologist",
+      "Lapis Orb of Dragonkind",
+      "Tyrant's Familiar",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Kindred Discovery",
+      "Marang River Regent",
+      "Steel Hellkite",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "3d3e3703eb969f921eb2222d03360a3a9c9e91d384171f7e5dd66fbb409a5291",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 7,
+      "loss": 3
+    },
+    "valid": 10,
+    "wr": 70.0
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Hraesvelgr of the First Brood",
+      "Balefire Dragon",
+      "Fable of the Mirror-Breaker",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Ganax, Astral Hunter",
+      "Roiling Dragonstorm",
+      "Carnelian Orb of Dragonkind",
+      "Astral Dragon"
+    ],
+    "deck_hash": "3bc77653962bf9dbbd0887b3e0687a7b8cbe75bc41c6685915426ff58bafca95",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 8,
+      "loss": 2
+    },
+    "valid": 10,
+    "wr": 80.0
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Will of the Temur",
+      "Lathliss, Dragon Queen",
+      "Tyrant's Familiar",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Seize the Spoils",
+      "Goldspan Dragon",
+      "Blasphemous Act",
+      "Rhystic Study",
+      "Ruby Medallion"
+    ],
+    "deck_hash": "f49da35afd771ad6e2e045a98f1d2cce12cae1b6caf3dcd97394d042608c4ddc",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "limit": 1,
+      "loss": 5,
+      "win": 1
+    },
+    "valid": 6,
+    "wr": 16.666666666666668
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "The Fire Crystal",
+      "Stormscale Scion",
+      "Jeska's Will",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Draconic Visitor",
+      "Kindred Discovery",
+      "Rhystic Study",
+      "Marang River Regent"
+    ],
+    "deck_hash": "1a19767df3e5abc0553c09d6df8f80d8beaaac5388b113c87f4b8dcf10b2b67c",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 8
+    },
+    "valid": 14,
+    "wr": 42.857142857142854
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Warstorm Surge",
+      "The Fire Crystal",
+      "Raise the Palisade",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Goldspan Dragon",
+      "Magda, Brazen Outlaw",
+      "Carnelian Orb of Dragonkind",
+      "Steel Hellkite",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "1fa082b2035e934ecff682bd756111a338a595c1ad97e86af5f7dda9232c8210",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 25
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 4
+    },
+    "valid": 8,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Call Forth the Tempest",
+      "Crucible of Fire",
+      "Swan Song",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Blasphemous Act",
+      "Marang River Regent",
+      "Scourge of Valkas",
+      "Terror of the Peaks",
+      "Parapet Thrasher"
+    ],
+    "deck_hash": "c5fb5bcc8cffccff5ebc99405fac4fbd1e02b6018dc2fb457395aeedd43d756a",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 24
+    },
+    "outcomes": {
+      "loss": 5,
+      "win": 3
+    },
+    "valid": 8,
+    "wr": 37.5
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Chain Reaction",
+      "Balefire Dragon",
+      "Call Forth the Tempest",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Molten Echoes",
+      "Magda, Brazen Outlaw",
+      "Sarkhan, Dragon Ascendant",
+      "Marang River Regent",
+      "Wash Away"
+    ],
+    "deck_hash": "e28dad2c8cdaaf2d2598bfea64f43d70467a9e15363e1fa8bced370fdd680b40",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 3,
+      "draw": 1
+    },
+    "valid": 8,
+    "wr": 37.5
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Fable of the Mirror-Breaker",
+      "Will of the Temur",
+      "Magmatic Hellkite",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Ancient Silver Dragon",
+      "Izzet Signet",
+      "Sarkhan, Dragon Ascendant",
+      "Wash Away"
+    ],
+    "deck_hash": "8ab3e98888fe7345366cc3dd71766b235a0fff0099046c458ba0be877cb67588",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 4
+    },
+    "valid": 14,
+    "wr": 28.571428571428573
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Sarkhan, Fireblood",
+      "Lapis Orb of Dragonkind",
+      "Call Forth the Tempest",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Draconic Visitor",
+      "Kozilek's Unsealing",
+      "Firkraag, Cunning Instigator",
+      "Herald's Horn",
+      "Rhystic Study"
+    ],
+    "deck_hash": "b4c6c6c5f8f55ed410af88b44c7ae93b0eb80c00a0c1c64c5198354215daa6e8",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 9
+    },
+    "valid": 13,
+    "wr": 69.23076923076923
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Shadowspear",
+      "Fable of the Mirror-Breaker",
+      "Invasion of Tarkir",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Iymrith, Desert Doom",
+      "Blasphemous Act",
+      "Reflections of Littjara",
+      "Wash Away",
+      "Terror of the Peaks"
+    ],
+    "deck_hash": "1d5a7ab02b9651cada36cdfa418262079f9415aca8b1c29c9633b6f9002a0cf8",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 7,
+      "draw": 1
+    },
+    "valid": 12,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Swan Song",
+      "Blast-Furnace Hellkite",
+      "Fable of the Mirror-Breaker",
+      "Jeska's Will"
+    ],
+    "outgoing": [
+      "Talisman of Creativity",
+      "Herald's Horn",
+      "Smaug the Magnificent",
+      "Magda, Brazen Outlaw",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "75824d47a15e78d64566b03bfa33bf95ef6c38a8bfddf17bb84b1e5280946288",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 25
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 2
+    },
+    "valid": 9,
+    "wr": 22.22222222222222
+  },
+  {
+    "incoming": [
+      "Terror of Mount Velus",
+      "Knollspine Dragon",
+      "Swan Song",
+      "Raise the Palisade",
+      "Call Forth the Tempest"
+    ],
+    "outgoing": [
+      "Reflections of Littjara",
+      "Smaug the Magnificent",
+      "Rapid Hybridization",
+      "Vandalblast",
+      "An Offer You Can't Refuse"
+    ],
+    "deck_hash": "714e66ba4a7135c8a67f4bc8d59a8d2d179cd569f9d901f6fbe012281c8d99b9",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 5
+    },
+    "valid": 12,
+    "wr": 41.666666666666664
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Magmatic Hellkite",
+      "Swan Song",
+      "Crucible of Fire",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Scourge of the Throne",
+      "Seize the Spoils",
+      "Smaug the Magnificent",
+      "Hellkite Tyrant",
+      "Carnelian Orb of Dragonkind"
+    ],
+    "deck_hash": "d8491199f6f2deaedb1788a612daaa0821919975e6beb00c251b0e18b237483b",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 25
+    },
+    "outcomes": {
+      "loss": 12,
+      "win": 6
+    },
+    "valid": 18,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Dragonspeaker Shaman",
+      "Shadowspear",
+      "Balefire Dragon",
+      "Lapis Orb of Dragonkind",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Blasphemous Act",
+      "Molten Echoes",
+      "Stubborn Denial",
+      "Kindred Discovery",
+      "Izzet Signet"
+    ],
+    "deck_hash": "06f299e4695df26336848e0ac064356153c058f2d4a1397c3805f6178a2c09ec",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 30
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 3
+    },
+    "valid": 9,
+    "wr": 66.66666666666667
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Knollspine Dragon",
+      "Magmatic Hellkite",
+      "Terror of Mount Velus",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Seize the Spoils",
+      "Cavern-Hoard Dragon",
+      "Kindred Discovery",
+      "Arcane Signet"
+    ],
+    "deck_hash": "dc2066ba32b00c953dfbf311797b2735729789f2007e1de7eac458ffaf5b59f7",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 30
+    },
+    "outcomes": {
+      "loss": 13,
+      "win": 4
+    },
+    "valid": 17,
+    "wr": 23.529411764705884
+  },
+  {
+    "incoming": [
+      "Shadowspear",
+      "Balefire Dragon",
+      "Desert Were-Worm",
+      "Invasion of Tarkir",
+      "Call Forth the Tempest"
+    ],
+    "outgoing": [
+      "Goldspan Dragon",
+      "Draconic Visitor",
+      "Izzet Signet",
+      "Mana Drain",
+      "Kindred Discovery"
+    ],
+    "deck_hash": "3f1ece9a92e618510fd7c87cf294f4daea08addeec73e6e7efa1880aedf15340",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 6
+    },
+    "valid": 6,
+    "wr": 0.0
+  },
+  {
+    "incoming": [
+      "Swan Song",
+      "Dragonspeaker Shaman",
+      "Desert Were-Worm",
+      "Lapis Orb of Dragonkind",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Cavern-Hoard Dragon",
+      "Ganax, Astral Hunter",
+      "Arcane Denial",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "9440db34cc4e532653516f26ecafa7b620f65b53f96155c700089ea8235ccecb",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 2,
+      "loss": 10
+    },
+    "valid": 12,
+    "wr": 16.666666666666668
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Summon: Bahamut",
+      "Raise the Palisade",
+      "Desert Were-Worm",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Smaug the Magnificent",
+      "Vandalblast",
+      "Shimmer Dragon",
+      "Arcane Denial",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "bf1da02fcc55e3a68962bc06a27aae06eab82f62f83de76af086b5b2cb75c81e",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 4
+    },
+    "valid": 4,
+    "wr": 100.0
+  },
+  {
+    "incoming": [
+      "Swan Song",
+      "Hraesvelgr of the First Brood",
+      "Magmatic Hellkite",
+      "Balefire Dragon",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Magda, Brazen Outlaw",
+      "Herald's Horn",
+      "Arcane Denial",
+      "Fellwar Stone",
+      "Mana Drain"
+    ],
+    "deck_hash": "fb10744ce105166a6e3a51812bc8487b4f80ba2ed4e6f9c2a46e77f65c8d293b",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 30
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 2
+    },
+    "valid": 9,
+    "wr": 22.22222222222222
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Invasion of Tarkir",
+      "Knollspine Dragon",
+      "Fable of the Mirror-Breaker",
+      "The Fire Crystal"
+    ],
+    "outgoing": [
+      "Reflections of Littjara",
+      "Fellwar Stone",
+      "Goldspan Dragon",
+      "Hellkite Tyrant",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "c76e12ff530b57423b17fa1511dafcd7a737703cce862f0053a95e15412d5cd0",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 1
+    },
+    "valid": 11,
+    "wr": 9.090909090909092
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "The Fire Crystal",
+      "Jeska's Will",
+      "Lapis Orb of Dragonkind",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Rapid Hybridization",
+      "Talisman of Creativity",
+      "Smaug the Magnificent",
+      "Goldspan Dragon",
+      "Vandalblast"
+    ],
+    "deck_hash": "03be48063281482389521215e721bc1ace12f790ee627a57e8b01016c270a98f",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 25
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 5
+    },
+    "valid": 9,
+    "wr": 55.55555555555556
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Dragonspeaker Shaman",
+      "Terror of Mount Velus",
+      "Swan Song",
+      "Magmatic Hellkite"
+    ],
+    "outgoing": [
+      "Talisman of Creativity",
+      "Draconic Visitor",
+      "Astral Dragon",
+      "Hellkite Tyrant",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "ab895cdea0967fa8e4de20f447e422b5250d82c2e5356ddd8ec38df6b43a99ce",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 2
+    },
+    "valid": 9,
+    "wr": 22.22222222222222
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Balefire Dragon",
+      "Hraesvelgr of the First Brood",
+      "Swan Song",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Rapid Hybridization",
+      "Counterspell",
+      "Blasphemous Act",
+      "Goldspan Dragon",
+      "Mystic Remora"
+    ],
+    "deck_hash": "18099f5fb8504b9b18e7ca0b0e9328163c45df72c208d710827c2edb01bd2aad",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 4
+    },
+    "valid": 7,
+    "wr": 57.142857142857146
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Will of the Temur",
+      "Lapis Orb of Dragonkind",
+      "Knollspine Dragon",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Kindred Discovery",
+      "Wash Away",
+      "Shimmer Dragon",
+      "Cavern-Hoard Dragon",
+      "Ruby Medallion"
+    ],
+    "deck_hash": "ab6dab30190795953337160bd0136ef160ea6e34960917e49e3000bfc3301157",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 3
+    },
+    "valid": 9,
+    "wr": 66.66666666666667
+  },
+  {
+    "incoming": [
+      "Invasion of Tarkir",
+      "Jeska's Will",
+      "Terror of Mount Velus",
+      "Blast-Furnace Hellkite",
+      "Dragonspeaker Shaman"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Shimmer Dragon",
+      "Wash Away",
+      "Goldspan Dragon",
+      "Izzet Signet"
+    ],
+    "deck_hash": "7419ca5abbfc51d6c7f900df5654ea2a3950a015759734f6dcdb2b98b3c1306c",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 8,
+      "limit": 1
+    },
+    "valid": 12,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Invasion of Tarkir",
+      "Fable of the Mirror-Breaker",
+      "Chain Reaction",
+      "Crucible of Fire",
+      "Dragonspeaker Shaman"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Iymrith, Desert Doom",
+      "Molten Echoes",
+      "Vandalblast",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "33c1884d9626946e7f1976b4dc076f16da07ddda0e46a1a0f85d7c9faea157ea",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 5
+    },
+    "valid": 8,
+    "wr": 62.5
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Chain Reaction",
+      "Sarkhan, Fireblood",
+      "Jeska's Will",
+      "Swan Song"
+    ],
+    "outgoing": [
+      "Shimmer Dragon",
+      "Desolation of Smaug",
+      "Firkraag, Cunning Instigator",
+      "Terror of the Peaks",
+      "Sarkhan, Dragon Ascendant"
+    ],
+    "deck_hash": "62c0f7d74be3d891504da970b8a53245818d739198e1b4b1f9faa503b79edb52",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 23
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 2
+    },
+    "valid": 9,
+    "wr": 22.22222222222222
+  },
+  {
+    "incoming": [
+      "Jeska's Will",
+      "Blast-Furnace Hellkite",
+      "Chain Reaction",
+      "The Fire Crystal",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Frostcliff Siege",
+      "Carnelian Orb of Dragonkind",
+      "Parapet Thrasher",
+      "Terror of the Peaks"
+    ],
+    "deck_hash": "6a28e7447f768d9ce98cd49ee9b3bd188fe310470b205fd66eb1a8c15378cc31",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 8,
+      "loss": 9
+    },
+    "valid": 17,
+    "wr": 47.05882352941177
+  },
+  {
+    "incoming": [
+      "Shadowspear",
+      "Call Forth the Tempest",
+      "Lathliss, Dragon Queen",
+      "Blast-Furnace Hellkite",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Kozilek's Unsealing",
+      "Cavern-Hoard Dragon",
+      "Sarkhan, Dragon Ascendant",
+      "Ruby Medallion"
+    ],
+    "deck_hash": "7b63c42e005c5fa75237414381a4643843301d3edde3719ece7de0e5bd33499a",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 9,
+      "loss": 4
+    },
+    "valid": 13,
+    "wr": 69.23076923076923
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Fable of the Mirror-Breaker",
+      "Summon: Bahamut",
+      "Knollspine Dragon",
+      "Swan Song"
+    ],
+    "outgoing": [
+      "Terror of the Peaks",
+      "Mana Drain",
+      "Marang River Regent",
+      "Seize the Spoils",
+      "Firkraag, Cunning Instigator"
+    ],
+    "deck_hash": "f1e8798dc240cae4d39febffba535cfa2bd0e39f0df8f66c02afa53c2fae7d6d",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 4
+    },
+    "valid": 14,
+    "wr": 28.571428571428573
+  },
+  {
+    "incoming": [
+      "Invasion of Tarkir",
+      "Knollspine Dragon",
+      "Sarkhan, Fireblood",
+      "Magmatic Hellkite",
+      "Swan Song"
+    ],
+    "outgoing": [
+      "Kindred Discovery",
+      "Talisman of Creativity",
+      "Frostcliff Siege",
+      "Cavern-Hoard Dragon",
+      "Carnelian Orb of Dragonkind"
+    ],
+    "deck_hash": "59273894055869cbd2617b3dace2e23c74f24a171e707178445fb1c42663146b",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 4
+    },
+    "valid": 9,
+    "wr": 55.55555555555556
+  },
+  {
+    "incoming": [
+      "Terror of Mount Velus",
+      "Lapis Orb of Dragonkind",
+      "Swan Song",
+      "Jeska's Will",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Desolation of Smaug",
+      "Ruby Medallion",
+      "Smaug the Magnificent",
+      "Wash Away"
+    ],
+    "deck_hash": "44b251e903e2ce6ee5847529aad00bc447fb7c0d28609c72e42909bff0db7518",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 3
+    },
+    "valid": 12,
+    "wr": 25.0
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Lapis Orb of Dragonkind",
+      "Shadowspear",
+      "Invasion of Tarkir",
+      "Dragonspeaker Shaman"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Deflecting Swat",
+      "Counterspell",
+      "Parapet Thrasher",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "d60fb2cf661f4f67ca2a0d072a7173e0fb35cf0fc2a4ab2c95ec9fb21ddf2c21",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 2
+    },
+    "valid": 12,
+    "wr": 16.666666666666668
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Will of the Temur",
+      "Jeska's Will",
+      "Chain Reaction",
+      "Magmatic Hellkite"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Goldspan Dragon",
+      "Urza's Incubator",
+      "Reflections of Littjara",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "af1b15e215cefa2b47d88900bd5aec9edec22f23a1b23d836100a521a8aa1061",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 12,
+      "win": 3
+    },
+    "valid": 15,
+    "wr": 20.0
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Blast-Furnace Hellkite",
+      "Hraesvelgr of the First Brood",
+      "The Fire Crystal",
+      "Dragonspeaker Shaman"
+    ],
+    "outgoing": [
+      "Ancient Silver Dragon",
+      "Arcane Denial",
+      "Cavern-Hoard Dragon",
+      "Smaug the Magnificent",
+      "Ruby Medallion"
+    ],
+    "deck_hash": "38d6783198de6a0bb4aaeb844a3ff3be9863a76d7e401dd35d1f0ac283dadafa",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 6,
+      "draw": 1
+    },
+    "valid": 13,
+    "wr": 46.15384615384615
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Raise the Palisade",
+      "Will of the Temur",
+      "Stormscale Scion",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Ganax, Astral Hunter",
+      "Shimmer Dragon",
+      "Arcane Denial",
+      "Sarkhan, Dragon Ascendant",
+      "Marang River Regent"
+    ],
+    "deck_hash": "7f754bd63794d757b3ed5f952177636099e80d8b5050b85fbee6c444278a1955",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 24
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 2
+    },
+    "valid": 12,
+    "wr": 16.666666666666668
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Hraesvelgr of the First Brood",
+      "Desert Were-Worm",
+      "Raise the Palisade",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Kozilek's Unsealing",
+      "Steel Hellkite",
+      "Mana Drain",
+      "Scourge of the Throne"
+    ],
+    "deck_hash": "2d17378e1839ccfee096b473e25b84eda815ce5d024e9ed2fe69ab6d5756ea70",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 2,
+      "win": 3
+    },
+    "valid": 5,
+    "wr": 60.0
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Raise the Palisade",
+      "Crucible of Fire",
+      "Jeska's Will",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Dragon Tempest",
+      "Wash Away",
+      "Rhystic Study",
+      "Cavern-Hoard Dragon",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "7c533071f6f319220b35cc461d9c23964669f167238ecff823deb8c6b58244e4",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 3,
+      "limit": 1
+    },
+    "valid": 10,
+    "wr": 30.0
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Swan Song",
+      "Shadowspear",
+      "Drakuseth, Maw of Flames",
+      "Magmatic Hellkite"
+    ],
+    "outgoing": [
+      "Shimmer Dragon",
+      "Stubborn Denial",
+      "Reality Shift",
+      "Hellkite Tyrant",
+      "Seize the Spoils"
+    ],
+    "deck_hash": "826e542d4a60283ef590004a3acb016bf90232e8c6eea9759bf7dbeb5eeddf04",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 1,
+      "loss": 5
+    },
+    "valid": 6,
+    "wr": 16.666666666666668
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Dragonspeaker Shaman",
+      "Tyrant's Familiar",
+      "Lapis Orb of Dragonkind",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Desolation of Smaug",
+      "Arcane Denial",
+      "Ruby Medallion",
+      "Scourge of Valkas",
+      "Firkraag, Cunning Instigator"
+    ],
+    "deck_hash": "ac67d9d971a5ab751669a243f47de3638c3d78b033495ad46e0e62033802cc0a",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 4
+    },
+    "valid": 10,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Drakuseth, Maw of Flames",
+      "Desert Were-Worm",
+      "Dragonspeaker Shaman",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Parapet Thrasher",
+      "Kozilek's Unsealing",
+      "Cavern-Hoard Dragon",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "4ad4aa786941bc412375e2976a67575dddedfd51fbb1a7fec54d74f46ddce4f6",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 3
+    },
+    "valid": 6,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Magmatic Hellkite",
+      "Sarkhan, Fireblood",
+      "Raise the Palisade",
+      "Dragonspeaker Shaman"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Parapet Thrasher",
+      "Reality Shift",
+      "Roiling Dragonstorm",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "2e2cde11a758449261afa2ea608d093f99009e0cb47d4ca10fd380349b6030b8",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 6
+    },
+    "valid": 10,
+    "wr": 60.0
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Call Forth the Tempest",
+      "Dragonspeaker Shaman",
+      "Invasion of Tarkir",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Steel Hellkite",
+      "Magda, Brazen Outlaw",
+      "Smaug the Magnificent",
+      "Sarkhan, Dragon Ascendant",
+      "Mana Drain"
+    ],
+    "deck_hash": "8db7b07504dd2742672148906e215f591c3fe32acc4d1c4563866e7c102eafd5",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 25
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 3
+    },
+    "valid": 13,
+    "wr": 23.076923076923077
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Blast-Furnace Hellkite",
+      "Hraesvelgr of the First Brood",
+      "Lathliss, Dragon Queen",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Desolation of Smaug",
+      "Molten Echoes",
+      "Steel Hellkite",
+      "Draconic Visitor",
+      "Izzet Signet"
+    ],
+    "deck_hash": "67115fc594b560fc70670745f65a4e1bca048e3c6a3c538977f4c17e872144b4",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 11,
+      "limit": 1
+    },
+    "valid": 15,
+    "wr": 26.666666666666668
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Desert Were-Worm",
+      "Drakuseth, Maw of Flames",
+      "Jeska's Will",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Stubborn Denial",
+      "Roiling Dragonstorm",
+      "Rapid Hybridization",
+      "Dragon Tempest",
+      "Mana Drain"
+    ],
+    "deck_hash": "c644eaa1f30b38c69798697c67d1be92f550212be72d57e2e2ed2f634dae1563",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 31
+    },
+    "outcomes": {
+      "loss": 5,
+      "win": 6
+    },
+    "valid": 11,
+    "wr": 54.54545454545455
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Shadowspear",
+      "Lathliss, Dragon Queen",
+      "Raise the Palisade",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Arcane Signet",
+      "Seize the Spoils",
+      "Reflections of Littjara",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "62439463f4af4632b7fb81d8dffb093d741d47e92b63fe6456f3be5802f6dcf9",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 3
+    },
+    "valid": 7,
+    "wr": 42.857142857142854
+  },
+  {
+    "incoming": [
+      "Invasion of Tarkir",
+      "Dragonologist",
+      "Fable of the Mirror-Breaker",
+      "Blast-Furnace Hellkite",
+      "Swan Song"
+    ],
+    "outgoing": [
+      "Kozilek's Unsealing",
+      "Vandalblast",
+      "Reality Shift",
+      "Stubborn Denial",
+      "Hellkite Tyrant"
+    ],
+    "deck_hash": "742cd1cf50c5fb8ace833baa54b37bbd1ac9cd7ade25119d64885efe7066d66b",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 7,
+      "loss": 6
+    },
+    "valid": 13,
+    "wr": 53.84615384615385
+  },
+  {
+    "incoming": [
+      "Knollspine Dragon",
+      "Dragonspeaker Shaman",
+      "The Fire Crystal",
+      "Dragonologist",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Kindred Discovery",
+      "Hellkite Tyrant",
+      "An Offer You Can't Refuse",
+      "Draconic Visitor",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "24686583eaed89a251905c86cfd5e1f71f6a023e53f6275a6e33c20b88c0f9f5",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 7
+    },
+    "valid": 15,
+    "wr": 46.666666666666664
+  },
+  {
+    "incoming": [
+      "Lathliss, Dragon Queen",
+      "Sarkhan, Fireblood",
+      "Drakuseth, Maw of Flames",
+      "Hraesvelgr of the First Brood",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Parapet Thrasher",
+      "Astral Dragon",
+      "Sarkhan, Dragon Ascendant",
+      "Vandalblast",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "cbc11cab368ed6f8d8fc08670bb5560156fa65e597ea9c27ce9572c0a951ea41",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 1
+    },
+    "valid": 7,
+    "wr": 14.285714285714286
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Magmatic Hellkite",
+      "Jeska's Will",
+      "Sarkhan, Fireblood",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Terror of the Peaks",
+      "Iymrith, Desert Doom",
+      "Seize the Spoils",
+      "Hellkite Tyrant",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "50421556822a879bfd7d82db0f420f252e72ec4a9819fe7ac12f2791738c8db5",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 25
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 2
+    },
+    "valid": 11,
+    "wr": 18.181818181818183
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Crucible of Fire",
+      "Tyrant's Familiar",
+      "Will of the Temur",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Herald's Horn",
+      "Desolation of Smaug",
+      "Mana Drain",
+      "Firkraag, Cunning Instigator"
+    ],
+    "deck_hash": "7d47044ba086ab7dfe50846b6ea6aa1f54984e3f47402df35cdbe9cc25e028d5",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 9
+    },
+    "valid": 15,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Magmatic Hellkite",
+      "Blast-Furnace Hellkite",
+      "Crucible of Fire",
+      "Knollspine Dragon",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Smaug the Magnificent",
+      "Dragon Tempest",
+      "Kindred Discovery",
+      "Mana Drain"
+    ],
+    "deck_hash": "0cb90861d1d9d6b322c4f06e89d4a3b4cca0a5b9bbae7445397ad9db6f005152",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 30
+    },
+    "outcomes": {
+      "loss": 6
+    },
+    "valid": 6,
+    "wr": 0.0
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Shadowspear",
+      "Summon: Bahamut",
+      "Dragonspeaker Shaman",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Deflecting Swat",
+      "Frostcliff Siege",
+      "Vandalblast",
+      "Molten Echoes"
+    ],
+    "deck_hash": "fa5512facd26079f4fc16ad8b1f8e96997658f0d0ab440c4bef59d19180a6228",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 31
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 4
+    },
+    "valid": 10,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Chain Reaction",
+      "Drakuseth, Maw of Flames",
+      "Lathliss, Dragon Queen",
+      "Desert Were-Worm"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "Vandalblast",
+      "Ganax, Astral Hunter",
+      "Kozilek's Unsealing",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "372c31e6399a7fedd26e9b7cbf042f637b217671ee767e7113fba308895f40af",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 2
+    },
+    "valid": 6,
+    "wr": 66.66666666666667
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Warstorm Surge",
+      "Call Forth the Tempest",
+      "Will of the Temur",
+      "Jeska's Will"
+    ],
+    "outgoing": [
+      "Izzet Signet",
+      "Scourge of the Throne",
+      "Ancient Silver Dragon",
+      "Herald's Horn",
+      "Reality Shift"
+    ],
+    "deck_hash": "45b810729a7c30276b2ada888086f774f19e4b4b693e431ccf238e37bc8ba551",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 1
+    },
+    "valid": 9,
+    "wr": 11.11111111111111
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Blast-Furnace Hellkite",
+      "Invasion of Tarkir",
+      "Lapis Orb of Dragonkind",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Izzet Signet",
+      "Hellkite Tyrant",
+      "Marang River Regent",
+      "Molten Echoes",
+      "Kindred Discovery"
+    ],
+    "deck_hash": "ab2880977ec3b8d11d30d9d6244ac6106df61e9a332029d7508c96b47c288de5",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 9
+    },
+    "valid": 12,
+    "wr": 25.0
+  },
+  {
+    "incoming": [
+      "Crucible of Fire",
+      "Knollspine Dragon",
+      "The Fire Crystal",
+      "Warstorm Surge",
+      "Call Forth the Tempest"
+    ],
+    "outgoing": [
+      "Magda, Brazen Outlaw",
+      "Mana Drain",
+      "Herald's Horn",
+      "Molten Echoes",
+      "Blasphemous Act"
+    ],
+    "deck_hash": "2301e74e375ea77556051ac2fe271fca3be08bddc4f88d7f92be2f7d8edf48c5",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 5
+    },
+    "valid": 8,
+    "wr": 37.5
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Stormscale Scion",
+      "Raise the Palisade",
+      "Dragonspeaker Shaman",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "An Offer You Can't Refuse",
+      "Astral Dragon",
+      "Iymrith, Desert Doom",
+      "Scourge of the Throne"
+    ],
+    "deck_hash": "a01e69ee217c793889cd7d417fa0047b399ffaf20506347f0544b2a5f60920f5",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 1,
+      "loss": 4
+    },
+    "valid": 5,
+    "wr": 20.0
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Sarkhan, Fireblood",
+      "Blast-Furnace Hellkite",
+      "Fable of the Mirror-Breaker",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Seize the Spoils",
+      "Shimmer Dragon",
+      "Astral Dragon",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "4480714bd7c81d2585351dbcd7e069692aa29598fcd96dedd9114d03cc17144a",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 1
+    },
+    "valid": 7,
+    "wr": 14.285714285714286
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Lathliss, Dragon Queen",
+      "Hraesvelgr of the First Brood",
+      "Balefire Dragon",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Frostcliff Siege",
+      "Mystic Remora",
+      "Scourge of Valkas",
+      "Fellwar Stone",
+      "Reflections of Littjara"
+    ],
+    "deck_hash": "ca66a1de57e3668b695721ac3f777adb6100f203727e8819ce613b5e10651d7d",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 3
+    },
+    "valid": 9,
+    "wr": 66.66666666666667
+  },
+  {
+    "incoming": [
+      "Tyrant's Familiar",
+      "Hraesvelgr of the First Brood",
+      "Dragonspeaker Shaman",
+      "The Fire Crystal",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Herald's Horn",
+      "Fellwar Stone",
+      "Stubborn Denial",
+      "Smaug the Magnificent",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "77725cde35329735d2b3373dad55717706a749608db4b73d0059ea789d8ba3f7",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 13
+    },
+    "valid": 17,
+    "wr": 23.529411764705884
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Swan Song",
+      "Warstorm Surge",
+      "Magmatic Hellkite",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Scourge of the Throne",
+      "Stubborn Denial",
+      "Marang River Regent",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "98bc3e0598900801806142d2bde967921926f296319d0d1d5f5f6cb30b767f7a",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 5
+    },
+    "valid": 12,
+    "wr": 41.666666666666664
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Will of the Temur",
+      "Fable of the Mirror-Breaker",
+      "Knollspine Dragon",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Smaug the Magnificent",
+      "Scourge of the Throne",
+      "Mystic Remora",
+      "Shimmer Dragon"
+    ],
+    "deck_hash": "71c7acdb7d3fdd275b91e9fa26d0d3304beb4195fbf3b062d8f7e4cc58b7cb00",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 4
+    },
+    "valid": 7,
+    "wr": 42.857142857142854
+  },
+  {
+    "incoming": [
+      "Shadowspear",
+      "Terror of Mount Velus",
+      "Raise the Palisade",
+      "Hraesvelgr of the First Brood",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Molten Echoes",
+      "Iymrith, Desert Doom",
+      "Rapid Hybridization",
+      "Fellwar Stone",
+      "Reflections of Littjara"
+    ],
+    "deck_hash": "03e9b155114ee6ce5905f82b2b20ea7568a9943e6d6b445b7993345a495e7d13",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 4,
+      "draw": 1,
+      "loss": 3
+    },
+    "valid": 8,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Sarkhan, Fireblood",
+      "Blast-Furnace Hellkite",
+      "Call Forth the Tempest",
+      "Magmatic Hellkite"
+    ],
+    "outgoing": [
+      "Stubborn Denial",
+      "Wash Away",
+      "Terror of the Peaks",
+      "Parapet Thrasher",
+      "Dragon Tempest"
+    ],
+    "deck_hash": "740b0a20e9a6192ca16fa4e956ddcd06bd3277ba2870465a39b5119f5daff485",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 5,
+      "win": 2
+    },
+    "valid": 7,
+    "wr": 28.571428571428573
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Invasion of Tarkir",
+      "Blast-Furnace Hellkite",
+      "Fable of the Mirror-Breaker",
+      "Tyrant's Familiar"
+    ],
+    "outgoing": [
+      "Carnelian Orb of Dragonkind",
+      "Goldspan Dragon",
+      "Blasphemous Act",
+      "Mana Drain",
+      "Mystic Remora"
+    ],
+    "deck_hash": "4f138778c933d26b0ff6a03aef5249c452bba530ae2c4cc37e2665dbb37c5b5e",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 1
+    },
+    "valid": 11,
+    "wr": 9.090909090909092
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Crucible of Fire",
+      "Summon: Bahamut",
+      "Drakuseth, Maw of Flames",
+      "Dragonspeaker Shaman"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Stubborn Denial",
+      "Scourge of Valkas",
+      "Reflections of Littjara",
+      "Herald's Horn"
+    ],
+    "deck_hash": "148384937ff441ec2e09de3ba901e199731210f50a005749b783051050aa7955",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 30
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 6
+    },
+    "valid": 10,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Crucible of Fire",
+      "Drakuseth, Maw of Flames",
+      "Lathliss, Dragon Queen",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Izzet Signet",
+      "Kindred Discovery",
+      "Molten Echoes",
+      "Marang River Regent"
+    ],
+    "deck_hash": "47e5aa726e6d4601ee722728bebcea0049545fca24d3cf6b127da36eb524f98c",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 2,
+      "loss": 11
+    },
+    "valid": 13,
+    "wr": 15.384615384615385
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Dragonologist",
+      "Balefire Dragon",
+      "Will of the Temur",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Reality Shift",
+      "Arcane Signet",
+      "Marang River Regent",
+      "Iymrith, Desert Doom",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "4a22a530188df261115a1152f186931020679f1eb481b095a5b66530948b3b6d",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 12,
+      "win": 1
+    },
+    "valid": 13,
+    "wr": 7.6923076923076925
+  },
+  {
+    "incoming": [
+      "Terror of Mount Velus",
+      "Sarkhan, Fireblood",
+      "Shadowspear",
+      "Dragonologist",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Mana Drain",
+      "Roiling Dragonstorm",
+      "Fellwar Stone",
+      "Reality Shift",
+      "Arcane Signet"
+    ],
+    "deck_hash": "934e7915e48d277c8ce332083fea0ceb70fd0005d45dcc314ea8315f3828555a",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 4
+    },
+    "valid": 10,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Lathliss, Dragon Queen",
+      "Chain Reaction",
+      "Will of the Temur",
+      "Dragonspeaker Shaman"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Reflections of Littjara",
+      "Draconic Visitor",
+      "Reality Shift",
+      "Rhystic Study"
+    ],
+    "deck_hash": "92ca85d54eb4416c9d06a41c1bbf2df0683839e0b7546839c7427468dc7524ba",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 1
+    },
+    "valid": 9,
+    "wr": 11.11111111111111
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Tyrant's Familiar",
+      "Blast-Furnace Hellkite",
+      "Summon: Bahamut",
+      "Invasion of Tarkir"
+    ],
+    "outgoing": [
+      "Desolation of Smaug",
+      "Cavern-Hoard Dragon",
+      "Herald's Horn",
+      "Magda, Brazen Outlaw",
+      "Dragon Tempest"
+    ],
+    "deck_hash": "3fce98190b60d9db3df2a92590bd3ea33bb6a2b53388a0dff4268bd18f1fee05",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 2
+    },
+    "valid": 11,
+    "wr": 18.181818181818183
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Summon: Bahamut",
+      "Fable of the Mirror-Breaker",
+      "Dragonologist",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Cavern-Hoard Dragon",
+      "Izzet Signet",
+      "Frostcliff Siege",
+      "Firkraag, Cunning Instigator",
+      "Molten Echoes"
+    ],
+    "deck_hash": "402d805b5a304ba70166983d3fc956c9cb8ef677d3d83eae972436b3a64b68ab",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 6
+    },
+    "valid": 9,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Dragonspeaker Shaman",
+      "Chain Reaction",
+      "Jeska's Will",
+      "Drakuseth, Maw of Flames",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Terror of the Peaks",
+      "Molten Echoes",
+      "Deflecting Swat",
+      "Kozilek's Unsealing",
+      "Firkraag, Cunning Instigator"
+    ],
+    "deck_hash": "c5f72e3e6dd7b7fa2363708ebd99ecd8be4b01b8ea04d417411776145dc32fb0",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 5
+    },
+    "valid": 9,
+    "wr": 44.44444444444444
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Jeska's Will",
+      "Lapis Orb of Dragonkind",
+      "Invasion of Tarkir",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Blasphemous Act",
+      "An Offer You Can't Refuse",
+      "Kozilek's Unsealing",
+      "Mystic Remora"
+    ],
+    "deck_hash": "940676efb012c21d2d8bdd449e387668ffb2e2d044af7f61884b342f5abc3261",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 5
+    },
+    "valid": 9,
+    "wr": 44.44444444444444
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Blast-Furnace Hellkite",
+      "Shadowspear",
+      "Drakuseth, Maw of Flames",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Scourge of the Throne",
+      "Mana Drain",
+      "Arcane Denial",
+      "Ancient Silver Dragon",
+      "Wash Away"
+    ],
+    "deck_hash": "c29ebeedb7612fed2d3c8f1711cc376bc3f8ae9b118d3681756cee4f6487c193",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 7,
+      "loss": 13,
+      "limit": 1
+    },
+    "valid": 20,
+    "wr": 35.0
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Balefire Dragon",
+      "Magmatic Hellkite",
+      "Dragonologist",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Shimmer Dragon",
+      "Fellwar Stone",
+      "Astral Dragon",
+      "Reflections of Littjara",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "ffa75bfcbb49f13e59a68b7092e1ea8d440cde5a453682236e6c9acc13f2cfa8",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 3
+    },
+    "valid": 11,
+    "wr": 27.272727272727273
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Will of the Temur",
+      "Lathliss, Dragon Queen",
+      "The Fire Crystal",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Iymrith, Desert Doom",
+      "Urza's Incubator",
+      "Ganax, Astral Hunter",
+      "Marang River Regent",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "7501ed9495e4c43077b691ec222f38b99428917e8178db7e8d34efa70f49fd0d",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 25
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 6
+    },
+    "valid": 10,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Tyrant's Familiar",
+      "The Fire Crystal",
+      "Magmatic Hellkite",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Izzet Signet",
+      "Ancient Silver Dragon",
+      "Vandalblast",
+      "Urza's Incubator",
+      "Mystic Remora"
+    ],
+    "deck_hash": "603e11ad133966df31d8e824fcf905ecf92c57ce7b9ef6264565ed7b715483e9",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 3
+    },
+    "valid": 9,
+    "wr": 66.66666666666667
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "The Fire Crystal",
+      "Warstorm Surge",
+      "Drakuseth, Maw of Flames",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Talisman of Creativity",
+      "Goldspan Dragon",
+      "Kindred Discovery",
+      "Firkraag, Cunning Instigator",
+      "Kozilek's Unsealing"
+    ],
+    "deck_hash": "feb2d5f655c87331ebe55972a160e814b5d6cde423ced27bb952885011ff2da4",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 6
+    },
+    "valid": 16,
+    "wr": 37.5
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Drakuseth, Maw of Flames",
+      "Tyrant's Familiar",
+      "Terror of Mount Velus",
+      "Jeska's Will"
+    ],
+    "outgoing": [
+      "Draconic Visitor",
+      "Steel Hellkite",
+      "Molten Echoes",
+      "Carnelian Orb of Dragonkind",
+      "Goldspan Dragon"
+    ],
+    "deck_hash": "8a0a19fe056adfbaf6a2bf2e82647dedee4d720fd53ca78cdb215975b9271319",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 3
+    },
+    "valid": 11,
+    "wr": 27.272727272727273
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Balefire Dragon",
+      "Summon: Bahamut",
+      "Call Forth the Tempest",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Mystic Remora",
+      "Deflecting Swat",
+      "Steel Hellkite",
+      "Scourge of the Throne"
+    ],
+    "deck_hash": "81e48f2ef82f71bbebc97635b0155496268e49c8cb76d1c1da2dd7a93ce1f9d5",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 9
+    },
+    "valid": 15,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Stormscale Scion",
+      "Sarkhan, Fireblood",
+      "Balefire Dragon",
+      "Crucible of Fire"
+    ],
+    "outgoing": [
+      "Kozilek's Unsealing",
+      "Ganax, Astral Hunter",
+      "Wash Away",
+      "Rapid Hybridization",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "2c8961c5e7689f833d78c62984132c380e63d84b9babeb65881e7507c7f9dd29",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 2
+    },
+    "valid": 9,
+    "wr": 22.22222222222222
+  },
+  {
+    "incoming": [
+      "Knollspine Dragon",
+      "Warstorm Surge",
+      "Drakuseth, Maw of Flames",
+      "Raise the Palisade",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Fellwar Stone",
+      "Mana Drain",
+      "Frostcliff Siege",
+      "Astral Dragon",
+      "Scourge of the Throne"
+    ],
+    "deck_hash": "23cef603cdb586d05684fab1cd3ec9acdb1faef7adc3aa3fee2f91f2ae570b9f",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 8
+    },
+    "valid": 11,
+    "wr": 72.72727272727273
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Dragonologist",
+      "Sarkhan, Fireblood",
+      "Swan Song",
+      "Dragonspeaker Shaman"
+    ],
+    "outgoing": [
+      "Reality Shift",
+      "Mana Drain",
+      "Seize the Spoils",
+      "Deflecting Swat",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "9505cefee107174754e3351ba81c8ad689cd38c48967584407ad60bdbd668f50",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 30
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 5,
+      "draw": 1
+    },
+    "valid": 12,
+    "wr": 41.666666666666664
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Swan Song",
+      "Knollspine Dragon",
+      "Lapis Orb of Dragonkind",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Firkraag, Cunning Instigator",
+      "Marang River Regent",
+      "Steel Hellkite",
+      "Sarkhan, Dragon Ascendant",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "dad7a28458f5806bd3a20b6d02cec99c24a0e25f6675c7416cead12af949ee33",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 25
+    },
+    "outcomes": {
+      "win": 7,
+      "loss": 1,
+      "draw": 1
+    },
+    "valid": 9,
+    "wr": 77.77777777777777
+  },
+  {
+    "incoming": [
+      "Shadowspear",
+      "Desert Were-Worm",
+      "Tyrant's Familiar",
+      "Sarkhan, Fireblood",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Iymrith, Desert Doom",
+      "Molten Echoes",
+      "Seize the Spoils",
+      "Counterspell",
+      "Magda, Brazen Outlaw"
+    ],
+    "deck_hash": "a132b2602838736678145f74ceb96abc0c31ed671b86c8fc2020e6ba54168da1",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 3,
+      "limit": 1
+    },
+    "valid": 12,
+    "wr": 25.0
+  },
+  {
+    "incoming": [
+      "Blast-Furnace Hellkite",
+      "Balefire Dragon",
+      "Dragonologist",
+      "Call Forth the Tempest",
+      "The Fire Crystal"
+    ],
+    "outgoing": [
+      "Scourge of the Throne",
+      "Frostcliff Siege",
+      "Reality Shift",
+      "Izzet Signet",
+      "Carnelian Orb of Dragonkind"
+    ],
+    "deck_hash": "0551b1faf06c650fd19b05f347cf06eeb9a562d0e7ec8d3017be73dccaf1bb0c",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 2
+    },
+    "valid": 8,
+    "wr": 25.0
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Chain Reaction",
+      "Swan Song",
+      "Dragonspeaker Shaman",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Goldspan Dragon",
+      "Seize the Spoils",
+      "Smaug the Magnificent",
+      "Scourge of Valkas"
+    ],
+    "deck_hash": "5f9b5420356a4f971ea4c7406c5c138262a28b2a769878a6b44e81d21621ef12",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 1
+    },
+    "valid": 10,
+    "wr": 10.0
+  },
+  {
+    "incoming": [
+      "Dragonspeaker Shaman",
+      "Dragonologist",
+      "Shadowspear",
+      "Summon: Bahamut",
+      "Hraesvelgr of the First Brood"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Seize the Spoils",
+      "Arcane Denial",
+      "Marang River Regent",
+      "Counterspell"
+    ],
+    "deck_hash": "aafdab07589818e184cb8d32fbb69cc12c992ff89a48e2d090c96e04e5308064",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 30
+    },
+    "outcomes": {
+      "loss": 3,
+      "win": 2
+    },
+    "valid": 5,
+    "wr": 40.0
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Drakuseth, Maw of Flames",
+      "Raise the Palisade",
+      "Lathliss, Dragon Queen",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Ancient Silver Dragon",
+      "Arcane Signet",
+      "Deflecting Swat",
+      "Vandalblast",
+      "Shimmer Dragon"
+    ],
+    "deck_hash": "5402642b4fb318fe9058fa1e8a539f6e431e205f0c7b75044d34d63b3b38c3c9",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 4
+    },
+    "valid": 9,
+    "wr": 55.55555555555556
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Will of the Temur",
+      "Dragonologist",
+      "Call Forth the Tempest",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Smaug the Magnificent",
+      "Kindred Discovery",
+      "Vandalblast",
+      "Deflecting Swat",
+      "Shimmer Dragon"
+    ],
+    "deck_hash": "8b987de94064b808c4778f7b6766e0398537de99d2994fc3da23efa169d32d5e",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 1,
+      "win": 8
+    },
+    "valid": 9,
+    "wr": 88.88888888888889
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Balefire Dragon",
+      "Jeska's Will",
+      "Raise the Palisade",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Deflecting Swat",
+      "Dragon Tempest",
+      "Fellwar Stone",
+      "Herald's Horn",
+      "Magda, Brazen Outlaw"
+    ],
+    "deck_hash": "0bb745eda29c33b36cb9a925c13cbdd6daa8e5de21e81ab827891447daf44321",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 3
+    },
+    "valid": 12,
+    "wr": 25.0
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Lapis Orb of Dragonkind",
+      "Magmatic Hellkite",
+      "Balefire Dragon",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Ganax, Astral Hunter",
+      "Ruby Medallion",
+      "Draconic Visitor",
+      "Parapet Thrasher",
+      "An Offer You Can't Refuse"
+    ],
+    "deck_hash": "55bab6cb0d5d1e5d8b0d8008492a9ad8844afe40c7db44a3d78110b9a093d673",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 10
+    },
+    "valid": 15,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Knollspine Dragon",
+      "Hraesvelgr of the First Brood",
+      "Tyrant's Familiar",
+      "Swan Song",
+      "Lapis Orb of Dragonkind"
+    ],
+    "outgoing": [
+      "Kindred Discovery",
+      "Ruby Medallion",
+      "Steel Hellkite",
+      "Blasphemous Act",
+      "Astral Dragon"
+    ],
+    "deck_hash": "3bd2c75665da77c01e455242de7886ec4d6197e43e70c8171731a4ba2ab1fb32",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 3,
+      "draw": 1
+    },
+    "valid": 11,
+    "wr": 27.272727272727273
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Balefire Dragon",
+      "Summon: Bahamut",
+      "Knollspine Dragon",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Firkraag, Cunning Instigator",
+      "Draconic Visitor",
+      "Scourge of the Throne",
+      "Shimmer Dragon"
+    ],
+    "deck_hash": "944087e8627b7110aba8e485b9bcb5bc1a7c42b23087c915ec4f2ef0eda6961a",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 3
+    },
+    "valid": 6,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Dragonspeaker Shaman",
+      "Invasion of Tarkir",
+      "Call Forth the Tempest",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Desolation of Smaug",
+      "Dragon Tempest",
+      "An Offer You Can't Refuse",
+      "Magda, Brazen Outlaw",
+      "Deflecting Swat"
+    ],
+    "deck_hash": "4fb3fe07048e7b38450673e111059d8eb294eb9876c7eb74699c654376062131",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 8,
+      "win": 2
+    },
+    "valid": 10,
+    "wr": 20.0
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Chain Reaction",
+      "Sarkhan, Fireblood",
+      "Call Forth the Tempest",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Stubborn Denial",
+      "An Offer You Can't Refuse",
+      "Kindred Discovery",
+      "Parapet Thrasher",
+      "Cavern-Hoard Dragon"
+    ],
+    "deck_hash": "f9222a792f274731d4f8355c238c62813cd22e28f754569acbb0cb8b7054e93f",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 7,
+      "loss": 4
+    },
+    "valid": 11,
+    "wr": 63.63636363636363
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Tyrant's Familiar",
+      "Blast-Furnace Hellkite",
+      "Invasion of Tarkir",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Roiling Dragonstorm",
+      "Ancient Silver Dragon",
+      "Blasphemous Act",
+      "Smaug the Magnificent",
+      "Frostcliff Siege"
+    ],
+    "deck_hash": "e5fb6f455c848bd06029ab8ab20c829147849424f10ad42909ac71c6513d5363",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 7,
+      "loss": 9
+    },
+    "valid": 16,
+    "wr": 43.75
+  },
+  {
+    "incoming": [
+      "Jeska's Will",
+      "Shadowspear",
+      "Blast-Furnace Hellkite",
+      "Tyrant's Familiar",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Wash Away",
+      "Ancient Silver Dragon",
+      "Herald's Horn",
+      "Terror of the Peaks",
+      "Mystic Remora"
+    ],
+    "deck_hash": "51819e9287245428625915636e1fcb91e3629c2c301a9ab46192d3223bac0a76",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 3
+    },
+    "valid": 10,
+    "wr": 30.0
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Warstorm Surge",
+      "Call Forth the Tempest",
+      "Swan Song",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Izzet Signet",
+      "Reflections of Littjara",
+      "Ruby Medallion",
+      "Desolation of Smaug"
+    ],
+    "deck_hash": "23359b9ea9e4e6379de00be24bd9219b2ffc78a1fa2e7d86a7705cd33f0b3f9a",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 3
+    },
+    "valid": 8,
+    "wr": 62.5
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Lapis Orb of Dragonkind",
+      "Desert Were-Worm",
+      "Sarkhan, Fireblood",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Firkraag, Cunning Instigator",
+      "Reflections of Littjara",
+      "Marang River Regent",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "848e8e5ff3e1ea6deb7e6764a13fd6590b8e11cd6cbd321cb9abbd054f53cbbf",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 11,
+      "win": 4
+    },
+    "valid": 15,
+    "wr": 26.666666666666668
+  },
+  {
+    "incoming": [
+      "Dragonologist",
+      "Terror of Mount Velus",
+      "Stormscale Scion",
+      "Chain Reaction",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Roiling Dragonstorm",
+      "Rapid Hybridization",
+      "An Offer You Can't Refuse",
+      "Mystic Remora",
+      "Firkraag, Cunning Instigator"
+    ],
+    "deck_hash": "6e718641144d915d8f2fc4717daf63e543dd04f488ea3f9ec94d680c21dea93f",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 5
+    },
+    "valid": 9,
+    "wr": 44.44444444444444
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Invasion of Tarkir",
+      "Jeska's Will",
+      "Sarkhan, Fireblood",
+      "Call Forth the Tempest"
+    ],
+    "outgoing": [
+      "Rhystic Study",
+      "Reality Shift",
+      "Magda, Brazen Outlaw",
+      "Talisman of Creativity",
+      "Draconic Visitor"
+    ],
+    "deck_hash": "9e3e71288b816f0a0ff2e71c9599e270cad855d042e1966429b3268777eaf1da",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 3
+    },
+    "valid": 10,
+    "wr": 30.0
+  },
+  {
+    "incoming": [
+      "Shadowspear",
+      "Dragonologist",
+      "Hraesvelgr of the First Brood",
+      "Fable of the Mirror-Breaker",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Talisman of Creativity",
+      "Deflecting Swat",
+      "Counterspell",
+      "Draconic Visitor",
+      "Rhystic Study"
+    ],
+    "deck_hash": "269624ae7191fe5e44e757000bdbf87dddd95df8ba7e6af1c4497721650bc947",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 3
+    },
+    "valid": 9,
+    "wr": 66.66666666666667
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Desert Were-Worm",
+      "Dragonspeaker Shaman",
+      "Jeska's Will",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Reflections of Littjara",
+      "Marang River Regent",
+      "Stubborn Denial",
+      "Mana Drain"
+    ],
+    "deck_hash": "486b2af2ce764c982bb71f04641520168a4b3eb83e7450cdd05653f58c568e5f",
+    "composition": {
+      "lands": 38,
+      "ramp": 12,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 3
+    },
+    "valid": 9,
+    "wr": 66.66666666666667
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Chain Reaction",
+      "Warstorm Surge",
+      "Terror of Mount Velus",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Vandalblast",
+      "Deflecting Swat",
+      "Fellwar Stone",
+      "Cavern-Hoard Dragon",
+      "Magda, Brazen Outlaw"
+    ],
+    "deck_hash": "23514dd3c55d9146130b11ead2987ffbf6c671b4c894883802645ca23950a38a",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 3
+    },
+    "valid": 7,
+    "wr": 57.142857142857146
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Tyrant's Familiar",
+      "Raise the Palisade",
+      "Blast-Furnace Hellkite",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Rapid Hybridization",
+      "Astral Dragon",
+      "Talisman of Creativity",
+      "Vandalblast",
+      "Wash Away"
+    ],
+    "deck_hash": "4781f598c2f44d5c9d106958e3542976d261a5dcc7587de0ad4013a77f1d412d",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 3
+    },
+    "valid": 9,
+    "wr": 66.66666666666667
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Dragonspeaker Shaman",
+      "Sarkhan, Fireblood",
+      "Magmatic Hellkite",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Desolation of Smaug",
+      "Blasphemous Act",
+      "Urza's Incubator",
+      "Wash Away",
+      "Mana Drain"
+    ],
+    "deck_hash": "73b2f25fe90544f0e6cd3c7a5b3d670bf75e09f109c9a8cf67e542e010692125",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 31
+    },
+    "outcomes": {
+      "loss": 15,
+      "win": 1
+    },
+    "valid": 16,
+    "wr": 6.25
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Call Forth the Tempest",
+      "Shadowspear",
+      "Fable of the Mirror-Breaker",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Talisman of Creativity",
+      "Molten Echoes",
+      "Ganax, Astral Hunter",
+      "Wash Away",
+      "Arcane Signet"
+    ],
+    "deck_hash": "dd29f1dd14a4a32956b28afc22a40a1356b04ebc1d2fa290ea295cbb5f6b2992",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 4,
+      "win": 6
+    },
+    "valid": 10,
+    "wr": 60.0
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Knollspine Dragon",
+      "Invasion of Tarkir",
+      "Will of the Temur",
+      "Dragonologist"
+    ],
+    "outgoing": [
+      "Frostcliff Siege",
+      "Wash Away",
+      "Kozilek's Unsealing",
+      "Reality Shift",
+      "An Offer You Can't Refuse"
+    ],
+    "deck_hash": "2cc6f147a2776f69943f79f58b6be194d7ede87cfa9d5a7ae6f2fc9be28a086d",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 30
+    },
+    "outcomes": {
+      "win": 2,
+      "loss": 1
+    },
+    "valid": 3,
+    "wr": 66.66666666666667
+  },
+  {
+    "incoming": [
+      "Desert Were-Worm",
+      "Warstorm Surge",
+      "Chain Reaction",
+      "Fable of the Mirror-Breaker",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Talisman of Creativity",
+      "Draconic Visitor",
+      "Urza's Incubator",
+      "Ganax, Astral Hunter",
+      "Carnelian Orb of Dragonkind"
+    ],
+    "deck_hash": "bb2bce1e26059bb841b8d44bf5468f26b7d151dbbe2ef195ddbd7ec4a7699a40",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 2
+    },
+    "valid": 2,
+    "wr": 100.0
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Raise the Palisade",
+      "Jeska's Will",
+      "Warstorm Surge",
+      "Invasion of Tarkir"
+    ],
+    "outgoing": [
+      "Stubborn Denial",
+      "Urza's Incubator",
+      "Frostcliff Siege",
+      "Rhystic Study",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "82b4024fa78a51171a60811e5b144a790574316f0c4aec24d1fef60e3f97bfbe",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 11,
+      "win": 2
+    },
+    "valid": 13,
+    "wr": 15.384615384615385
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Will of the Temur",
+      "Blast-Furnace Hellkite",
+      "Jeska's Will",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Smaug the Magnificent",
+      "Ruby Medallion",
+      "Reality Shift",
+      "Roiling Dragonstorm"
+    ],
+    "deck_hash": "12e20fa27252e00aa2260da2cbfd1395696c19f3c1004cf6566f15b959971121",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 8,
+      "loss": 9
+    },
+    "valid": 17,
+    "wr": 47.05882352941177
+  },
+  {
+    "incoming": [
+      "Terror of Mount Velus",
+      "Knollspine Dragon",
+      "Crucible of Fire",
+      "Balefire Dragon",
+      "Will of the Temur"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Molten Echoes",
+      "Roiling Dragonstorm",
+      "Iymrith, Desert Doom",
+      "Ancient Silver Dragon"
+    ],
+    "deck_hash": "3eaa61fc3cf695911d566d0990cf560e56576285ecbcd12d9963a7eb5477cc4e",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 2,
+      "loss": 6,
+      "draw": 1
+    },
+    "valid": 9,
+    "wr": 22.22222222222222
+  },
+  {
+    "incoming": [
+      "Raise the Palisade",
+      "Hraesvelgr of the First Brood",
+      "Desert Were-Worm",
+      "Swan Song",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Arcane Signet",
+      "Draconic Visitor",
+      "Deflecting Swat",
+      "Mana Drain",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "a428b1f2f7ade00f6c5314c3a8d786714c6c1c1a6ad4d85fe2959933b6085189",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 1
+    },
+    "valid": 8,
+    "wr": 12.5
+  },
+  {
+    "incoming": [
+      "Lapis Orb of Dragonkind",
+      "Hraesvelgr of the First Brood",
+      "Crucible of Fire",
+      "Terror of Mount Velus",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Iymrith, Desert Doom",
+      "Roiling Dragonstorm",
+      "Dragon Tempest",
+      "Rhystic Study",
+      "Mana Drain"
+    ],
+    "deck_hash": "a11e046d83f4c57bd223b30ae5ba42c0ad6efbdd7490d3fd129cd2fb7d46d457",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 4
+    },
+    "valid": 9,
+    "wr": 55.55555555555556
+  },
+  {
+    "incoming": [
+      "Chain Reaction",
+      "Summon: Bahamut",
+      "Shadowspear",
+      "Blast-Furnace Hellkite",
+      "Balefire Dragon"
+    ],
+    "outgoing": [
+      "Ruby Medallion",
+      "Frostcliff Siege",
+      "Seize the Spoils",
+      "Fellwar Stone",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "29ac5b5553cf309f9a6edc4fcdf01266638ee3a4c9ae74bf1289e52c63593d03",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 29
+    },
+    "outcomes": {
+      "loss": 9,
+      "win": 1
+    },
+    "valid": 10,
+    "wr": 10.0
+  },
+  {
+    "incoming": [
+      "Shadowspear",
+      "Invasion of Tarkir",
+      "Raise the Palisade",
+      "The Fire Crystal",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Draconic Visitor",
+      "Mana Drain",
+      "Wash Away",
+      "Talisman of Creativity",
+      "Astral Dragon"
+    ],
+    "deck_hash": "2fee06db10ebc7d2ac9ba7efad90150159a54aef37a50c53c2c1adc4dd11fa55",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 25
+    },
+    "outcomes": {
+      "win": 1,
+      "loss": 9
+    },
+    "valid": 10,
+    "wr": 10.0
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Tyrant's Familiar",
+      "The Fire Crystal",
+      "Will of the Temur",
+      "Chain Reaction"
+    ],
+    "outgoing": [
+      "Carnelian Orb of Dragonkind",
+      "Steel Hellkite",
+      "Seize the Spoils",
+      "Parapet Thrasher",
+      "Reality Shift"
+    ],
+    "deck_hash": "ceccb7989ca95187763f9ba5158f0d96e2618fa7f1269d5d844c7a8eed3f541b",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 2
+    },
+    "valid": 9,
+    "wr": 22.22222222222222
+  },
+  {
+    "incoming": [
+      "Will of the Temur",
+      "Summon: Bahamut",
+      "Drakuseth, Maw of Flames",
+      "Knollspine Dragon",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Draconic Visitor",
+      "Firkraag, Cunning Instigator",
+      "Deflecting Swat",
+      "Molten Echoes",
+      "Ganax, Astral Hunter"
+    ],
+    "deck_hash": "33fe78bd04940c2541a0be7b8e990251a94e3123d3be975c419f525520fd0b32",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 8
+    },
+    "valid": 11,
+    "wr": 27.272727272727273
+  },
+  {
+    "incoming": [
+      "Drakuseth, Maw of Flames",
+      "Stormscale Scion",
+      "Will of the Temur",
+      "Shadowspear",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "Magda, Brazen Outlaw",
+      "Kozilek's Unsealing",
+      "Cavern-Hoard Dragon",
+      "Frostcliff Siege",
+      "Talisman of Creativity"
+    ],
+    "deck_hash": "04b64596f67806be34bc9ffa605a5e90d9b958a6ba82707781acd6abb516902c",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 3
+    },
+    "valid": 6,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "Warstorm Surge",
+      "Dragonspeaker Shaman",
+      "The Fire Crystal",
+      "Desert Were-Worm",
+      "Fable of the Mirror-Breaker"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Sarkhan, Dragon Ascendant",
+      "Arcane Signet",
+      "Blasphemous Act",
+      "Firkraag, Cunning Instigator"
+    ],
+    "deck_hash": "c5b077b891dfa8179e4cf6f8b1a588ab2b020aed3d3bf0c6a6ec10e303cce04d",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 1
+    },
+    "valid": 8,
+    "wr": 12.5
+  },
+  {
+    "incoming": [
+      "Invasion of Tarkir",
+      "Will of the Temur",
+      "Fable of the Mirror-Breaker",
+      "Chain Reaction",
+      "Drakuseth, Maw of Flames"
+    ],
+    "outgoing": [
+      "Firkraag, Cunning Instigator",
+      "Desolation of Smaug",
+      "Hellkite Tyrant",
+      "Dragon Tempest",
+      "Frostcliff Siege"
+    ],
+    "deck_hash": "320123d094f293314d6e5a790d879ed17fe8c13da9984a463389b2f1d6c59a6e",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 5
+    },
+    "valid": 8,
+    "wr": 37.5
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Tyrant's Familiar",
+      "Magmatic Hellkite",
+      "Crucible of Fire",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Roiling Dragonstorm",
+      "Blasphemous Act",
+      "Rhystic Study",
+      "Carnelian Orb of Dragonkind",
+      "Goldspan Dragon"
+    ],
+    "deck_hash": "fd81b7038fa1f2165cb5b6a2407fe782637c47837a94546a7890a502cad28a50",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 10,
+      "win": 4
+    },
+    "valid": 14,
+    "wr": 28.571428571428573
+  },
+  {
+    "incoming": [
+      "Balefire Dragon",
+      "Will of the Temur",
+      "Warstorm Surge",
+      "Call Forth the Tempest",
+      "The Fire Crystal"
+    ],
+    "outgoing": [
+      "Goldspan Dragon",
+      "Rhystic Study",
+      "Deflecting Swat",
+      "Stubborn Denial",
+      "Desolation of Smaug"
+    ],
+    "deck_hash": "de52e4443fed79ee2c2bec165886617868bca959bdd54fd9c0840bf9967981d2",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 2,
+      "loss": 4
+    },
+    "valid": 6,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Swan Song",
+      "Hraesvelgr of the First Brood",
+      "Call Forth the Tempest",
+      "Shadowspear",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Arcane Denial",
+      "Urza's Incubator",
+      "Steel Hellkite",
+      "Ganax, Astral Hunter",
+      "Mana Drain"
+    ],
+    "deck_hash": "9bee40de8d3ac070dffcaeb5d60337eacc61e74fbd3acf4fb8c44865825e39ca",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 1
+    },
+    "valid": 8,
+    "wr": 12.5
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Hraesvelgr of the First Brood",
+      "Call Forth the Tempest",
+      "Blast-Furnace Hellkite",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Mystic Remora",
+      "Rapid Hybridization",
+      "Vandalblast",
+      "Terror of the Peaks",
+      "Herald's Horn"
+    ],
+    "deck_hash": "1e7af21ffb2e014a419e77d3f509f7f4dfce9de089a73c57c101c97688a9eaf9",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 28
+    },
+    "outcomes": {
+      "win": 7,
+      "loss": 4
+    },
+    "valid": 11,
+    "wr": 63.63636363636363
+  },
+  {
+    "incoming": [
+      "Sarkhan, Fireblood",
+      "Knollspine Dragon",
+      "Warstorm Surge",
+      "Swan Song",
+      "Terror of Mount Velus"
+    ],
+    "outgoing": [
+      "Draconic Visitor",
+      "Deflecting Swat",
+      "Goldspan Dragon",
+      "Cavern-Hoard Dragon",
+      "Fellwar Stone"
+    ],
+    "deck_hash": "0621a52dbb472e099f0017b89fe000a0dcf246e76d22322170827253664b913e",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 5,
+      "win": 3
+    },
+    "valid": 8,
+    "wr": 37.5
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Fable of the Mirror-Breaker",
+      "Shadowspear",
+      "Dragonspeaker Shaman",
+      "Blast-Furnace Hellkite"
+    ],
+    "outgoing": [
+      "Hellkite Tyrant",
+      "Smaug the Magnificent",
+      "Herald's Horn",
+      "Parapet Thrasher",
+      "Steel Hellkite"
+    ],
+    "deck_hash": "805a1295f435e40d5ae68f4e4357f7e95be6fd4c1d00315ca8d12da167233dab",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 25
+    },
+    "outcomes": {
+      "draw": 1,
+      "loss": 6,
+      "win": 2
+    },
+    "valid": 9,
+    "wr": 22.22222222222222
+  },
+  {
+    "incoming": [
+      "Call Forth the Tempest",
+      "Chain Reaction",
+      "Shadowspear",
+      "Dragonologist",
+      "Warstorm Surge"
+    ],
+    "outgoing": [
+      "Herald's Horn",
+      "Smaug the Magnificent",
+      "Seize the Spoils",
+      "Stubborn Denial",
+      "Rhystic Study"
+    ],
+    "deck_hash": "d7d790e3cb875231deba3a1ca65b773aee9f454d7283357b1cf3fd5f6addff0f",
+    "composition": {
+      "lands": 38,
+      "ramp": 9,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 4
+    },
+    "valid": 11,
+    "wr": 36.36363636363637
+  },
+  {
+    "incoming": [
+      "Terror of Mount Velus",
+      "Drakuseth, Maw of Flames",
+      "Lapis Orb of Dragonkind",
+      "Swan Song",
+      "Shadowspear"
+    ],
+    "outgoing": [
+      "Kindred Discovery",
+      "Parapet Thrasher",
+      "Firkraag, Cunning Instigator",
+      "Arcane Denial",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "d1fd830d8a37599f6b3418f16490e0cc5e15cd6ba6947b4b61cf5e8a496d2fb7",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 1
+    },
+    "valid": 8,
+    "wr": 12.5
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "Fable of the Mirror-Breaker",
+      "Call Forth the Tempest",
+      "Balefire Dragon",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Draconic Visitor",
+      "Arcane Signet",
+      "Urza's Incubator",
+      "Magda, Brazen Outlaw",
+      "Seize the Spoils"
+    ],
+    "deck_hash": "7fce0fe8357f0c5d37e297b83edc45156f975846a5d80579824a9f4fbfe2ec8d",
+    "composition": {
+      "lands": 38,
+      "ramp": 8,
+      "creatures": 27
+    },
+    "outcomes": {
+      "loss": 6,
+      "win": 3
+    },
+    "valid": 9,
+    "wr": 33.333333333333336
+  },
+  {
+    "incoming": [
+      "Invasion of Tarkir",
+      "Terror of Mount Velus",
+      "Swan Song",
+      "Stormscale Scion",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "An Offer You Can't Refuse",
+      "Ancient Silver Dragon",
+      "Parapet Thrasher",
+      "Astral Dragon",
+      "Firkraag, Cunning Instigator"
+    ],
+    "deck_hash": "a57d37d449b6fd92222254db3e2cc5e038ccd441abbffb33ec3fa06d577ba3ef",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 25
+    },
+    "outcomes": {
+      "win": 3,
+      "loss": 3
+    },
+    "valid": 6,
+    "wr": 50.0
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Lapis Orb of Dragonkind",
+      "Hraesvelgr of the First Brood",
+      "Blast-Furnace Hellkite",
+      "Summon: Bahamut"
+    ],
+    "outgoing": [
+      "Dragon Tempest",
+      "Parapet Thrasher",
+      "Urza's Incubator",
+      "Herald's Horn",
+      "Firkraag, Cunning Instigator"
+    ],
+    "deck_hash": "e7d6c548f7a9919959179faff130f43a12b9bdef11b3df6d6c682e740e63c3a7",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 7,
+      "win": 5
+    },
+    "valid": 12,
+    "wr": 41.666666666666664
+  },
+  {
+    "incoming": [
+      "Summon: Bahamut",
+      "The Fire Crystal",
+      "Dragonspeaker Shaman",
+      "Shadowspear",
+      "Knollspine Dragon"
+    ],
+    "outgoing": [
+      "Shimmer Dragon",
+      "Firkraag, Cunning Instigator",
+      "Scourge of the Throne",
+      "Marang River Regent",
+      "Urza's Incubator"
+    ],
+    "deck_hash": "c245bf9d62349f3c2cb8a0da3a94d9b8f6d921260dcfd6d4c5d6efcc6d9b3f41",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 8,
+      "draw": 1
+    },
+    "valid": 14,
+    "wr": 35.714285714285715
+  },
+  {
+    "incoming": [
+      "Hraesvelgr of the First Brood",
+      "Summon: Bahamut",
+      "Warstorm Surge",
+      "Balefire Dragon",
+      "Stormscale Scion"
+    ],
+    "outgoing": [
+      "Kindred Discovery",
+      "Deflecting Swat",
+      "Frostcliff Siege",
+      "Goldspan Dragon",
+      "Shimmer Dragon"
+    ],
+    "deck_hash": "90bc0260c791c60da29fb819353ed5ae3de07392109ee65890e1db890e132946",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 29
+    },
+    "outcomes": {
+      "win": 6,
+      "loss": 5
+    },
+    "valid": 11,
+    "wr": 54.54545454545455
+  },
+  {
+    "incoming": [
+      "Fable of the Mirror-Breaker",
+      "Knollspine Dragon",
+      "Dragonologist",
+      "Shadowspear",
+      "Raise the Palisade"
+    ],
+    "outgoing": [
+      "Draconic Visitor",
+      "Deflecting Swat",
+      "Stubborn Denial",
+      "Counterspell",
+      "Mana Drain"
+    ],
+    "deck_hash": "2dbb7e9c7512bd2573bad818577b2251169b486c3a22755a0c478250b10bb031",
+    "composition": {
+      "lands": 38,
+      "ramp": 10,
+      "creatures": 28
+    },
+    "outcomes": {
+      "loss": 8
+    },
+    "valid": 8,
+    "wr": 0.0
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Fable of the Mirror-Breaker",
+      "Stormscale Scion",
+      "Dragonologist",
+      "Sarkhan, Fireblood"
+    ],
+    "outgoing": [
+      "Seize the Spoils",
+      "Kozilek's Unsealing",
+      "Magda, Brazen Outlaw",
+      "Talisman of Creativity",
+      "Smaug the Magnificent"
+    ],
+    "deck_hash": "27bda4ddf38ebba904f578ebcd0c5d7cc3c80fc24f460f9629c09dead97ec7b5",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 27
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 11
+    },
+    "valid": 15,
+    "wr": 26.666666666666668
+  },
+  {
+    "incoming": [
+      "The Fire Crystal",
+      "Sarkhan, Fireblood",
+      "Crucible of Fire",
+      "Lathliss, Dragon Queen",
+      "Dragonspeaker Shaman"
+    ],
+    "outgoing": [
+      "Counterspell",
+      "Kozilek's Unsealing",
+      "Marang River Regent",
+      "Ganax, Astral Hunter",
+      "Iymrith, Desert Doom"
+    ],
+    "deck_hash": "1d54148659a70499100a04d947ad81a157fd739fe70cd1c2e54ff4d7db30596e",
+    "composition": {
+      "lands": 38,
+      "ramp": 13,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 5,
+      "loss": 4
+    },
+    "valid": 9,
+    "wr": 55.55555555555556
+  },
+  {
+    "incoming": [
+      "Stormscale Scion",
+      "Sarkhan, Fireblood",
+      "Swan Song",
+      "Will of the Temur",
+      "Lathliss, Dragon Queen"
+    ],
+    "outgoing": [
+      "Sarkhan, Dragon Ascendant",
+      "Terror of the Peaks",
+      "Rapid Hybridization",
+      "Ganax, Astral Hunter",
+      "Kindred Discovery"
+    ],
+    "deck_hash": "58c1c7cc9067d8b7795729ae2d55c832ea986ffed66876b5101c8ca45ca4b63c",
+    "composition": {
+      "lands": 38,
+      "ramp": 11,
+      "creatures": 26
+    },
+    "outcomes": {
+      "win": 4,
+      "loss": 10
+    },
+    "valid": 14,
+    "wr": 28.571428571428573
+  }
+]

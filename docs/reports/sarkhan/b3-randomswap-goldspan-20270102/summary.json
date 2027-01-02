@@ -1,0 +1,218 @@
+{
+  "bracket": "B3",
+  "attempts": 2705,
+  "budget": 4800,
+  "outcomes": {
+    "loss": 1632,
+    "win": 1035,
+    "draw": 23,
+    "limit": 14,
+    "technical_abort": 1
+  },
+  "technical_limits": 15,
+  "blocks": 269,
+  "complete_coverage": true,
+  "coverage": [
+    {
+      "card": "Magmatic Hellkite",
+      "drawn": 100,
+      "t4": 53,
+      "blocks": 46
+    },
+    {
+      "card": "Sarkhan, Fireblood",
+      "drawn": 100,
+      "t4": 54,
+      "blocks": 49
+    },
+    {
+      "card": "Dragonologist",
+      "drawn": 100,
+      "t4": 48,
+      "blocks": 46
+    },
+    {
+      "card": "Lapis Orb of Dragonkind",
+      "drawn": 102,
+      "t4": 56,
+      "blocks": 45
+    },
+    {
+      "card": "Fable of the Mirror-Breaker",
+      "drawn": 102,
+      "t4": 53,
+      "blocks": 47
+    },
+    {
+      "card": "Crucible of Fire",
+      "drawn": 101,
+      "t4": 57,
+      "blocks": 44
+    },
+    {
+      "card": "Chain Reaction",
+      "drawn": 100,
+      "t4": 51,
+      "blocks": 47
+    },
+    {
+      "card": "Desert Were-Worm",
+      "drawn": 100,
+      "t4": 68,
+      "blocks": 43
+    },
+    {
+      "card": "Hraesvelgr of the First Brood",
+      "drawn": 100,
+      "t4": 47,
+      "blocks": 49
+    },
+    {
+      "card": "Raise the Palisade",
+      "drawn": 101,
+      "t4": 54,
+      "blocks": 48
+    },
+    {
+      "card": "Lathliss, Dragon Queen",
+      "drawn": 106,
+      "t4": 64,
+      "blocks": 48
+    },
+    {
+      "card": "Stormscale Scion",
+      "drawn": 100,
+      "t4": 56,
+      "blocks": 51
+    },
+    {
+      "card": "Warstorm Surge",
+      "drawn": 100,
+      "t4": 51,
+      "blocks": 50
+    },
+    {
+      "card": "Will of the Temur",
+      "drawn": 101,
+      "t4": 52,
+      "blocks": 54
+    },
+    {
+      "card": "Balefire Dragon",
+      "drawn": 100,
+      "t4": 50,
+      "blocks": 47
+    },
+    {
+      "card": "Drakuseth, Maw of Flames",
+      "drawn": 101,
+      "t4": 57,
+      "blocks": 49
+    },
+    {
+      "card": "Knollspine Dragon",
+      "drawn": 100,
+      "t4": 56,
+      "blocks": 48
+    },
+    {
+      "card": "Tyrant's Familiar",
+      "drawn": 101,
+      "t4": 52,
+      "blocks": 47
+    },
+    {
+      "card": "Call Forth the Tempest",
+      "drawn": 102,
+      "t4": 65,
+      "blocks": 48
+    },
+    {
+      "card": "Blast-Furnace Hellkite",
+      "drawn": 101,
+      "t4": 49,
+      "blocks": 51
+    },
+    {
+      "card": "Summon: Bahamut",
+      "drawn": 101,
+      "t4": 58,
+      "blocks": 49
+    },
+    {
+      "card": "Invasion of Tarkir",
+      "drawn": 101,
+      "t4": 51,
+      "blocks": 44
+    },
+    {
+      "card": "Jeska's Will",
+      "drawn": 101,
+      "t4": 61,
+      "blocks": 43
+    },
+    {
+      "card": "Shadowspear",
+      "drawn": 101,
+      "t4": 43,
+      "blocks": 53
+    },
+    {
+      "card": "The Fire Crystal",
+      "drawn": 100,
+      "t4": 41,
+      "blocks": 49
+    },
+    {
+      "card": "Swan Song",
+      "drawn": 101,
+      "t4": 46,
+      "blocks": 51
+    },
+    {
+      "card": "Dragonspeaker Shaman",
+      "drawn": 101,
+      "t4": 57,
+      "blocks": 51
+    },
+    {
+      "card": "Terror of Mount Velus",
+      "drawn": 100,
+      "t4": 57,
+      "blocks": 48
+    }
+  ],
+  "protected": [
+    "Ancient Copper Dragon",
+    "Arena of Glory",
+    "Bonehoard Dracosaur",
+    "Cascade Bluffs",
+    "Cavern of Souls",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord's Servant",
+    "Fiery Islet",
+    "Goldlust Triad",
+    "Resculpt",
+    "Roaming Throne",
+    "Scalding Tarn",
+    "Sol Ring",
+    "Strix Serenade",
+    "Sulfur Falls",
+    "Turbulent Springs",
+    "Twinflame Tyrant",
+    "Utvara Hellkite"
+  ],
+  "land_protected": true,
+  "swaps": 5,
+  "selection": "Coverage-weighted random incoming cards, random eligible nonland outgoing cards.",
+  "interpretation": "Exploratory, multiple simultaneous swaps. Conditional card WR is not a causal replacement effect.",
+  "valid": 2690,
+  "win_rate": 38.47583643122677,
+  "wilson_95": [
+    36.65490125020478,
+    40.329638876688115
+  ],
+  "metric_schema": "tutor-draw-separate-board-played-v2"
+}

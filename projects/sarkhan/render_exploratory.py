@@ -64,7 +64,9 @@ def main():
                                     n=r[metric+"_n"],wins=r[metric+"_wins"],wr=r[metric+"_wr"]))
     csv_write(dest/"sources.csv",sources)
     (dest/"selection.json").write_text(json.dumps(
-        [{k:b[k] for k in ("incoming","outgoing","deck_hash","composition")} for b in state["blocks"]],
+        [{**{k:b[k] for k in ("incoming","outgoing","deck_hash","composition","outcomes")},
+          "valid":sum(b["outcomes"].get(k,0) for k in ("win","loss","draw")),
+          "wr":100*b["outcomes"].get("win",0)/max(1,sum(b["outcomes"].get(k,0) for k in ("win","loss","draw")))} for b in state["blocks"]],
         indent=2,ensure_ascii=False)+"\n")
     coverage=[dict(card=n,drawn=state["counts"][n].get("drawn_n",0),
                    t4=state["counts"][n].get("t4_n",0),blocks=ins[n])
@@ -99,7 +101,7 @@ table{border-collapse:collapse}th,td{padding:.5rem;border-bottom:1px solid #bbb;
 th,button{cursor:pointer}small{display:block;font-size:11px;color:#444}</style></head><body>
 <h1>Sarkhan B3 – Exploratory Swaps</h1>"""
     h+=f'<p>{state["attempts"]} Versuche · {escape(str(state["outcomes"]))} · {len(state["blocks"])} Blöcke.</p>'
-    h+=f'<p>Alle 24 Sideboardkarten, fünf gleichzeitige Swaps. Länder und Top-20-Drawn bleiben geschützt. Abdeckung vollständig: {state["complete_coverage"]}.</p>'
+    h+=f'<p>Alle {len(cfg["incoming"])} Testboard-Karten, fünf gleichzeitige Swaps. Länder und registrierte geschützte Karten bleiben erhalten. Abdeckung vollständig: {state["complete_coverage"]}.</p>'
     h+='<p>Drawn ist primär. Die Werte beschreiben Partien mit der Karte im Startdeck. Mehrfachswaps erlauben keine isolierte Zuschreibung.</p>'
     h+='<p><a href="cards.csv">Karten</a> · <a href="composition.csv">Deckzusammensetzung</a> · <a href="summary.json">Abdeckung</a> · <a href="sources.csv">Zugriffe</a> · <a href="selection.json">Swap-Auswahl</a> · <a href="analysis.md">Analyse</a></p>'
     h+='<label>Suche <input id="search"></label><table><thead><tr>'+''.join('<th>'+x+'</th>' for x in

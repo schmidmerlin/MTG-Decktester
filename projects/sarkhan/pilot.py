@@ -1145,14 +1145,14 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         else:
             return False
         if not foes:
-            return n == "Cyclonic Rift"
+            return True
         if n != "Shatterskull Smashing":
             self.activate_shadowspear(foes)
             mode = ("destroy" if n == "Rapid Hybridization" else
                     "bounce" if n in ("Cyclonic Rift", "Sink into Stupor") else "exile")
             foes = [p for p in foes if self.legal(p, mode, 0)]
             if not foes:
-                return n == "Cyclonic Rift"
+                return True
             if n == "Cyclonic Rift":
                 worthy = [p for p in foes if self.rift_single_worthy(p)]
                 if worthy:

@@ -1,0 +1,31 @@
+{
+  "bracket": "B3",
+  "design": "adaptive five-card random swaps",
+  "base_commit": "1b26209768cca2c8572fa1cf89e71c603ef64f5d",
+  "seed_start": 2000000,
+  "seed_end": 2002704,
+  "selection_seed": 20270102,
+  "attempts": 2705,
+  "valid": 2690,
+  "outcomes": {
+    "loss": 1632,
+    "win": 1035,
+    "draw": 23,
+    "limit": 14,
+    "technical_abort": 1
+  },
+  "win_rate": 38.47583643122677,
+  "wilson_95": [
+    36.65490125020478,
+    40.329638876688115
+  ],
+  "blocks": 269,
+  "incoming": 28,
+  "eligible_out": 49,
+  "swaps": 5,
+  "budget": 4800,
+  "complete_coverage": true,
+  "technical_note": "Seed 2002576 aborted on Reality Shift with no legal target. Fixed the fizzle return path, tested 161 tests and resumed at the next seed. Previously successful paths are unchanged.",
+  "versions": "First 2577 attempts used base_commit; remaining attempts used the target-fizzle fix in this report commit.",
+  "baseline_separate": "b3-goldspan-n500-20270102"
+}
