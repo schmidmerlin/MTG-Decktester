@@ -1,0 +1,20 @@
+{
+  "order": [
+    "Winota, Joiner of Forces",
+    "Ranger-Captain of Eos",
+    "Mirkwood Bats",
+    "Warren Soultrader",
+    "Hexing Squelcher"
+  ],
+  "changes": [
+    {
+      "incoming": "Winota, Joiner of Forces",
+      "outgoing": "Skullclamp"
+    },
+    {
+      "incoming": "Ranger-Captain of Eos",
+      "outgoing": "Teferi's Protection"
+    }
+  ],
+  "rule": "Carry provisionally when IN WR Drawn exceeds OUT WR Drawn in current reference with at least 50 drawn observations on both. No permanent deck changes. If an OUT slot was already removed, use the next available prior screen score. Deck WR below N800 is not used. First pair extends compatible N300 by 200."
+}

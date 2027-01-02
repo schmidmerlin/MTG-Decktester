@@ -1,0 +1,15 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Zurgo B4 \u00b7 Sequential N500",
+  "completed": 500,
+  "wins": 127,
+  "overall_wr": 25.4,
+  "overall_lo": 21.782025491518663,
+  "overall_hi": 29.39309205918972,
+  "outcomes": {
+    "loss": 373,
+    "win": 127
+  },
+  "technical_limits": 6,
+  "description": "Reference card table uses the independent original holdout."
+}

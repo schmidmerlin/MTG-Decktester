@@ -1,0 +1,10 @@
+{
+  "new_attempts": 3407,
+  "reused_valid": 300,
+  "outcomes": {
+    "loss": 2499,
+    "win": 902,
+    "limit": 6
+  },
+  "elapsed_seconds": 37.33
+}

@@ -1,0 +1,1070 @@
+{
+  "games": 500,
+  "changes": [
+    {
+      "incoming": "Winota, Joiner of Forces",
+      "outgoing": "Skullclamp"
+    },
+    {
+      "incoming": "Ranger-Captain of Eos",
+      "outgoing": "Teferi's Protection"
+    }
+  ],
+  "deck": [
+    "Adeline, Resplendent Cathar",
+    "Ainok Strike Leader",
+    "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+    "Anguished Unmaking",
+    "Anim Pakal, Thousandth Moon",
+    "Arabella, Abandoned Doll",
+    "Blood Artist",
+    "Arena of Glory",
+    "Arid Mesa",
+    "Marionette Apprentice",
+    "Aurelia, the Warleader",
+    "Battlefield Forge",
+    "Belladonna Took",
+    "Blazemire Verge",
+    "Bleachbone Verge",
+    "Blood Crypt",
+    "Bloodstained Mire",
+    "Battle Angels of Tyr",
+    "Caesar, Legion's Emperor",
+    "Caves of Koilos",
+    "Charismatic Conqueror",
+    "City of Brass",
+    "Flare of Fortitude",
+    "Command Tower",
+    "Deflecting Swat",
+    "Delney, Streetwise Lookout",
+    "Despark",
+    "Dire Tactics",
+    "Dollmaker's Shop // Porcelain Gallery",
+    "Arcane Signet",
+    "Eiganjo, Seat of the Empire",
+    "Elas il-Kor, Sadistic Pilgrim",
+    "Elspeth, Storm Slayer",
+    "Endless Foot Assault",
+    "Esper Sentinel",
+    "Exotic Orchard",
+    "Fell the Profane // Fell Mire",
+    "Bolas's Citadel",
+    "Flawless Maneuver",
+    "General Kreat, the Boltbringer",
+    "Carrion Feeder",
+    "Godless Shrine",
+    "Ragavan, Nimble Pilferer",
+    "Grim Hireling",
+    "Hammers of Moradin",
+    "Hero of Bladehold",
+    "Isshin, Two Heavens as One",
+    "Lightning Greaves",
+    "Luxury Suite",
+    "Malakir Rebirth // Malakir Mire",
+    "Mana Confluence",
+    "Mardu Siegebreaker",
+    "Marsh Flats",
+    "Jeska's Will",
+    "Blade Historian",
+    "Minas Tirith",
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+    "Mountain",
+    "Mountain",
+    "Myrel, Shield of Argive",
+    "Ocelot Pride",
+    "Path to Exile",
+    "Phyrexian Altar",
+    "Phyrexian Tower",
+    "Pitiless Plunderer",
+    "Plains",
+    "Plains",
+    "Professional Face-Breaker",
+    "Purphoros, God of the Forge",
+    "Dark Ritual",
+    "Redoubled Stormsinger",
+    "Reflecting Pool",
+    "Venerated Stormsinger",
+    "Sacred Foundry",
+    "Savai Triome",
+    "Gamble",
+    "Shadowy Backstreet",
+    "Shizo, Death's Storehouse",
+    "Winota, Joiner of Forces",
+    "Sokenzan, Crucible of Defiance",
+    "Sol Ring",
+    "Spectator Seating",
+    "Stadium Headliner",
+    "Sunbillow Verge",
+    "Swamp",
+    "Swamp",
+    "Swamp",
+    "Swords to Plowshares",
+    "Karlach, Fury of Avernus",
+    "Stridehangar Automaton",
+    "Ranger-Captain of Eos",
+    "Untimely Malfunction",
+    "Vault of Champions",
+    "Viscera Seer",
+    "Voice of Victory",
+    "Warleader's Call",
+    "Zulaport Cutthroat",
+    "Windcrag Siege",
+    "Talisman of Conviction"
+  ],
+  "deck_sha256": "65a4b3f69b11d061cc1e2a39122c82b4f426087dd27c3c0bacbf213b225dd200",
+  "card_drawn": {
+    "Adeline, Resplendent Cathar": {
+      "n": 78,
+      "wins": 30,
+      "wr": 38.46153846153846
+    },
+    "Ainok Strike Leader": {
+      "n": 81,
+      "wins": 29,
+      "wr": 35.80246913580247
+    },
+    "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger": {
+      "n": 76,
+      "wins": 21,
+      "wr": 27.63157894736842
+    },
+    "Anguished Unmaking": {
+      "n": 87,
+      "wins": 21,
+      "wr": 24.137931034482758
+    },
+    "Anim Pakal, Thousandth Moon": {
+      "n": 75,
+      "wins": 24,
+      "wr": 32.0
+    },
+    "Arabella, Abandoned Doll": {
+      "n": 70,
+      "wins": 18,
+      "wr": 25.714285714285715
+    },
+    "Blood Artist": {
+      "n": 90,
+      "wins": 34,
+      "wr": 37.77777777777778
+    },
+    "Arena of Glory": {
+      "n": 80,
+      "wins": 26,
+      "wr": 32.5
+    },
+    "Arid Mesa": {
+      "n": 97,
+      "wins": 40,
+      "wr": 41.23711340206186
+    },
+    "Marionette Apprentice": {
+      "n": 73,
+      "wins": 26,
+      "wr": 35.61643835616438
+    },
+    "Aurelia, the Warleader": {
+      "n": 74,
+      "wins": 27,
+      "wr": 36.486486486486484
+    },
+    "Battlefield Forge": {
+      "n": 96,
+      "wins": 42,
+      "wr": 43.75
+    },
+    "Belladonna Took": {
+      "n": 83,
+      "wins": 32,
+      "wr": 38.55421686746988
+    },
+    "Blazemire Verge": {
+      "n": 75,
+      "wins": 35,
+      "wr": 46.666666666666664
+    },
+    "Bleachbone Verge": {
+      "n": 85,
+      "wins": 24,
+      "wr": 28.235294117647058
+    },
+    "Blood Crypt": {
+      "n": 228,
+      "wins": 81,
+      "wr": 35.526315789473685
+    },
+    "Bloodstained Mire": {
+      "n": 98,
+      "wins": 36,
+      "wr": 36.734693877551024
+    },
+    "Battle Angels of Tyr": {
+      "n": 78,
+      "wins": 34,
+      "wr": 43.58974358974359
+    },
+    "Caesar, Legion's Emperor": {
+      "n": 83,
+      "wins": 24,
+      "wr": 28.91566265060241
+    },
+    "Caves of Koilos": {
+      "n": 92,
+      "wins": 36,
+      "wr": 39.130434782608695
+    },
+    "Charismatic Conqueror": {
+      "n": 88,
+      "wins": 27,
+      "wr": 30.681818181818183
+    },
+    "City of Brass": {
+      "n": 88,
+      "wins": 29,
+      "wr": 32.95454545454545
+    },
+    "Flare of Fortitude": {
+      "n": 86,
+      "wins": 29,
+      "wr": 33.72093023255814
+    },
+    "Command Tower": {
+      "n": 74,
+      "wins": 29,
+      "wr": 39.189189189189186
+    },
+    "Deflecting Swat": {
+      "n": 83,
+      "wins": 31,
+      "wr": 37.34939759036145
+    },
+    "Delney, Streetwise Lookout": {
+      "n": 85,
+      "wins": 26,
+      "wr": 30.58823529411765
+    },
+    "Despark": {
+      "n": 88,
+      "wins": 32,
+      "wr": 36.36363636363637
+    },
+    "Dire Tactics": {
+      "n": 92,
+      "wins": 35,
+      "wr": 38.04347826086956
+    },
+    "Dollmaker's Shop // Porcelain Gallery": {
+      "n": 94,
+      "wins": 32,
+      "wr": 34.04255319148936
+    },
+    "Arcane Signet": {
+      "n": 84,
+      "wins": 25,
+      "wr": 29.761904761904763
+    },
+    "Eiganjo, Seat of the Empire": {
+      "n": 93,
+      "wins": 38,
+      "wr": 40.86021505376344
+    },
+    "Elas il-Kor, Sadistic Pilgrim": {
+      "n": 83,
+      "wins": 34,
+      "wr": 40.963855421686745
+    },
+    "Elspeth, Storm Slayer": {
+      "n": 80,
+      "wins": 28,
+      "wr": 35.0
+    },
+    "Endless Foot Assault": {
+      "n": 67,
+      "wins": 18,
+      "wr": 26.865671641791046
+    },
+    "Esper Sentinel": {
+      "n": 78,
+      "wins": 23,
+      "wr": 29.487179487179485
+    },
+    "Exotic Orchard": {
+      "n": 94,
+      "wins": 35,
+      "wr": 37.234042553191486
+    },
+    "Fell the Profane // Fell Mire": {
+      "n": 88,
+      "wins": 30,
+      "wr": 34.09090909090909
+    },
+    "Bolas's Citadel": {
+      "n": 93,
+      "wins": 38,
+      "wr": 40.86021505376344
+    },
+    "Flawless Maneuver": {
+      "n": 74,
+      "wins": 30,
+      "wr": 40.54054054054054
+    },
+    "General Kreat, the Boltbringer": {
+      "n": 87,
+      "wins": 36,
+      "wr": 41.37931034482759
+    },
+    "Carrion Feeder": {
+      "n": 94,
+      "wins": 26,
+      "wr": 27.659574468085108
+    },
+    "Godless Shrine": {
+      "n": 130,
+      "wins": 55,
+      "wr": 42.30769230769231
+    },
+    "Ragavan, Nimble Pilferer": {
+      "n": 73,
+      "wins": 25,
+      "wr": 34.24657534246575
+    },
+    "Grim Hireling": {
+      "n": 86,
+      "wins": 28,
+      "wr": 32.55813953488372
+    },
+    "Hammers of Moradin": {
+      "n": 76,
+      "wins": 30,
+      "wr": 39.473684210526315
+    },
+    "Hero of Bladehold": {
+      "n": 86,
+      "wins": 29,
+      "wr": 33.72093023255814
+    },
+    "Isshin, Two Heavens as One": {
+      "n": 73,
+      "wins": 22,
+      "wr": 30.136986301369863
+    },
+    "Lightning Greaves": {
+      "n": 80,
+      "wins": 26,
+      "wr": 32.5
+    },
+    "Luxury Suite": {
+      "n": 82,
+      "wins": 30,
+      "wr": 36.58536585365854
+    },
+    "Malakir Rebirth // Malakir Mire": {
+      "n": 91,
+      "wins": 34,
+      "wr": 37.362637362637365
+    },
+    "Mana Confluence": {
+      "n": 95,
+      "wins": 30,
+      "wr": 31.57894736842105
+    },
+    "Mardu Siegebreaker": {
+      "n": 78,
+      "wins": 31,
+      "wr": 39.743589743589745
+    },
+    "Marsh Flats": {
+      "n": 96,
+      "wins": 33,
+      "wr": 34.375
+    },
+    "Jeska's Will": {
+      "n": 91,
+      "wins": 33,
+      "wr": 36.26373626373626
+    },
+    "Blade Historian": {
+      "n": 76,
+      "wins": 31,
+      "wr": 40.78947368421053
+    },
+    "Minas Tirith": {
+      "n": 96,
+      "wins": 33,
+      "wr": 34.375
+    },
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+      "n": 72,
+      "wins": 19,
+      "wr": 26.38888888888889
+    },
+    "Mountain": {
+      "n": 169,
+      "wins": 56,
+      "wr": 33.13609467455621
+    },
+    "Myrel, Shield of Argive": {
+      "n": 68,
+      "wins": 22,
+      "wr": 32.35294117647059
+    },
+    "Ocelot Pride": {
+      "n": 81,
+      "wins": 24,
+      "wr": 29.62962962962963
+    },
+    "Path to Exile": {
+      "n": 94,
+      "wins": 23,
+      "wr": 24.46808510638298
+    },
+    "Phyrexian Altar": {
+      "n": 72,
+      "wins": 21,
+      "wr": 29.166666666666668
+    },
+    "Phyrexian Tower": {
+      "n": 99,
+      "wins": 32,
+      "wr": 32.323232323232325
+    },
+    "Pitiless Plunderer": {
+      "n": 78,
+      "wins": 29,
+      "wr": 37.17948717948718
+    },
+    "Plains": {
+      "n": 146,
+      "wins": 59,
+      "wr": 40.41095890410959
+    },
+    "Professional Face-Breaker": {
+      "n": 81,
+      "wins": 28,
+      "wr": 34.5679012345679
+    },
+    "Purphoros, God of the Forge": {
+      "n": 75,
+      "wins": 32,
+      "wr": 42.666666666666664
+    },
+    "Dark Ritual": {
+      "n": 95,
+      "wins": 30,
+      "wr": 31.57894736842105
+    },
+    "Redoubled Stormsinger": {
+      "n": 79,
+      "wins": 26,
+      "wr": 32.91139240506329
+    },
+    "Reflecting Pool": {
+      "n": 71,
+      "wins": 28,
+      "wr": 39.436619718309856
+    },
+    "Venerated Stormsinger": {
+      "n": 83,
+      "wins": 32,
+      "wr": 38.55421686746988
+    },
+    "Sacred Foundry": {
+      "n": 101,
+      "wins": 31,
+      "wr": 30.693069306930692
+    },
+    "Savai Triome": {
+      "n": 136,
+      "wins": 53,
+      "wr": 38.970588235294116
+    },
+    "Gamble": {
+      "n": 89,
+      "wins": 25,
+      "wr": 28.089887640449437
+    },
+    "Shadowy Backstreet": {
+      "n": 81,
+      "wins": 23,
+      "wr": 28.395061728395063
+    },
+    "Shizo, Death's Storehouse": {
+      "n": 83,
+      "wins": 30,
+      "wr": 36.144578313253014
+    },
+    "Winota, Joiner of Forces": {
+      "n": 78,
+      "wins": 30,
+      "wr": 38.46153846153846
+    },
+    "Sokenzan, Crucible of Defiance": {
+      "n": 74,
+      "wins": 28,
+      "wr": 37.83783783783784
+    },
+    "Sol Ring": {
+      "n": 80,
+      "wins": 33,
+      "wr": 41.25
+    },
+    "Spectator Seating": {
+      "n": 95,
+      "wins": 39,
+      "wr": 41.05263157894737
+    },
+    "Stadium Headliner": {
+      "n": 79,
+      "wins": 25,
+      "wr": 31.645569620253166
+    },
+    "Sunbillow Verge": {
+      "n": 84,
+      "wins": 31,
+      "wr": 36.904761904761905
+    },
+    "Swamp": {
+      "n": 240,
+      "wins": 82,
+      "wr": 34.166666666666664
+    },
+    "Swords to Plowshares": {
+      "n": 77,
+      "wins": 23,
+      "wr": 29.87012987012987
+    },
+    "Karlach, Fury of Avernus": {
+      "n": 84,
+      "wins": 23,
+      "wr": 27.38095238095238
+    },
+    "Stridehangar Automaton": {
+      "n": 62,
+      "wins": 16,
+      "wr": 25.806451612903224
+    },
+    "Ranger-Captain of Eos": {
+      "n": 80,
+      "wins": 29,
+      "wr": 36.25
+    },
+    "Untimely Malfunction": {
+      "n": 80,
+      "wins": 31,
+      "wr": 38.75
+    },
+    "Vault of Champions": {
+      "n": 80,
+      "wins": 26,
+      "wr": 32.5
+    },
+    "Viscera Seer": {
+      "n": 77,
+      "wins": 15,
+      "wr": 19.48051948051948
+    },
+    "Voice of Victory": {
+      "n": 85,
+      "wins": 30,
+      "wr": 35.294117647058826
+    },
+    "Warleader's Call": {
+      "n": 75,
+      "wins": 33,
+      "wr": 44.0
+    },
+    "Zulaport Cutthroat": {
+      "n": 74,
+      "wins": 27,
+      "wr": 36.486486486486484
+    },
+    "Windcrag Siege": {
+      "n": 66,
+      "wins": 21,
+      "wr": 31.818181818181817
+    },
+    "Talisman of Conviction": {
+      "n": 74,
+      "wins": 22,
+      "wr": 29.72972972972973
+    }
+  },
+  "original_card_drawn": {
+    "Adeline, Resplendent Cathar": {
+      "n": 77,
+      "wins": 25,
+      "wr": 32.467532467532465
+    },
+    "Ainok Strike Leader": {
+      "n": 82,
+      "wins": 25,
+      "wr": 30.48780487804878
+    },
+    "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger": {
+      "n": 78,
+      "wins": 22,
+      "wr": 28.205128205128204
+    },
+    "Anguished Unmaking": {
+      "n": 86,
+      "wins": 19,
+      "wr": 22.093023255813954
+    },
+    "Anim Pakal, Thousandth Moon": {
+      "n": 78,
+      "wins": 21,
+      "wr": 26.923076923076923
+    },
+    "Arabella, Abandoned Doll": {
+      "n": 74,
+      "wins": 19,
+      "wr": 25.675675675675677
+    },
+    "Blood Artist": {
+      "n": 90,
+      "wins": 33,
+      "wr": 36.666666666666664
+    },
+    "Arena of Glory": {
+      "n": 84,
+      "wins": 22,
+      "wr": 26.19047619047619
+    },
+    "Arid Mesa": {
+      "n": 106,
+      "wins": 40,
+      "wr": 37.735849056603776
+    },
+    "Marionette Apprentice": {
+      "n": 80,
+      "wins": 26,
+      "wr": 32.5
+    },
+    "Aurelia, the Warleader": {
+      "n": 90,
+      "wins": 31,
+      "wr": 34.44444444444444
+    },
+    "Battlefield Forge": {
+      "n": 94,
+      "wins": 37,
+      "wr": 39.361702127659576
+    },
+    "Belladonna Took": {
+      "n": 85,
+      "wins": 29,
+      "wr": 34.11764705882353
+    },
+    "Blazemire Verge": {
+      "n": 80,
+      "wins": 34,
+      "wr": 42.5
+    },
+    "Bleachbone Verge": {
+      "n": 84,
+      "wins": 18,
+      "wr": 21.428571428571427
+    },
+    "Blood Crypt": {
+      "n": 237,
+      "wins": 70,
+      "wr": 29.535864978902953
+    },
+    "Bloodstained Mire": {
+      "n": 102,
+      "wins": 31,
+      "wr": 30.392156862745097
+    },
+    "Battle Angels of Tyr": {
+      "n": 76,
+      "wins": 32,
+      "wr": 42.10526315789474
+    },
+    "Caesar, Legion's Emperor": {
+      "n": 89,
+      "wins": 25,
+      "wr": 28.089887640449437
+    },
+    "Caves of Koilos": {
+      "n": 92,
+      "wins": 34,
+      "wr": 36.95652173913044
+    },
+    "Charismatic Conqueror": {
+      "n": 90,
+      "wins": 24,
+      "wr": 26.666666666666668
+    },
+    "City of Brass": {
+      "n": 89,
+      "wins": 26,
+      "wr": 29.213483146067414
+    },
+    "Flare of Fortitude": {
+      "n": 88,
+      "wins": 28,
+      "wr": 31.818181818181817
+    },
+    "Command Tower": {
+      "n": 75,
+      "wins": 27,
+      "wr": 36.0
+    },
+    "Deflecting Swat": {
+      "n": 83,
+      "wins": 30,
+      "wr": 36.144578313253014
+    },
+    "Delney, Streetwise Lookout": {
+      "n": 85,
+      "wins": 24,
+      "wr": 28.235294117647058
+    },
+    "Despark": {
+      "n": 94,
+      "wins": 32,
+      "wr": 34.04255319148936
+    },
+    "Dire Tactics": {
+      "n": 88,
+      "wins": 25,
+      "wr": 28.40909090909091
+    },
+    "Dollmaker's Shop // Porcelain Gallery": {
+      "n": 95,
+      "wins": 32,
+      "wr": 33.68421052631579
+    },
+    "Arcane Signet": {
+      "n": 89,
+      "wins": 23,
+      "wr": 25.84269662921348
+    },
+    "Eiganjo, Seat of the Empire": {
+      "n": 96,
+      "wins": 36,
+      "wr": 37.5
+    },
+    "Elas il-Kor, Sadistic Pilgrim": {
+      "n": 82,
+      "wins": 29,
+      "wr": 35.36585365853659
+    },
+    "Elspeth, Storm Slayer": {
+      "n": 78,
+      "wins": 24,
+      "wr": 30.76923076923077
+    },
+    "Endless Foot Assault": {
+      "n": 71,
+      "wins": 17,
+      "wr": 23.943661971830984
+    },
+    "Esper Sentinel": {
+      "n": 82,
+      "wins": 21,
+      "wr": 25.609756097560975
+    },
+    "Exotic Orchard": {
+      "n": 95,
+      "wins": 35,
+      "wr": 36.8421052631579
+    },
+    "Fell the Profane // Fell Mire": {
+      "n": 91,
+      "wins": 28,
+      "wr": 30.76923076923077
+    },
+    "Bolas's Citadel": {
+      "n": 95,
+      "wins": 35,
+      "wr": 36.8421052631579
+    },
+    "Flawless Maneuver": {
+      "n": 74,
+      "wins": 25,
+      "wr": 33.78378378378378
+    },
+    "General Kreat, the Boltbringer": {
+      "n": 92,
+      "wins": 34,
+      "wr": 36.95652173913044
+    },
+    "Carrion Feeder": {
+      "n": 99,
+      "wins": 28,
+      "wr": 28.282828282828284
+    },
+    "Godless Shrine": {
+      "n": 131,
+      "wins": 48,
+      "wr": 36.6412213740458
+    },
+    "Ragavan, Nimble Pilferer": {
+      "n": 76,
+      "wins": 25,
+      "wr": 32.89473684210526
+    },
+    "Grim Hireling": {
+      "n": 94,
+      "wins": 27,
+      "wr": 28.72340425531915
+    },
+    "Hammers of Moradin": {
+      "n": 80,
+      "wins": 25,
+      "wr": 31.25
+    },
+    "Hero of Bladehold": {
+      "n": 94,
+      "wins": 33,
+      "wr": 35.1063829787234
+    },
+    "Isshin, Two Heavens as One": {
+      "n": 79,
+      "wins": 21,
+      "wr": 26.582278481012658
+    },
+    "Lightning Greaves": {
+      "n": 83,
+      "wins": 22,
+      "wr": 26.50602409638554
+    },
+    "Luxury Suite": {
+      "n": 84,
+      "wins": 23,
+      "wr": 27.38095238095238
+    },
+    "Malakir Rebirth // Malakir Mire": {
+      "n": 89,
+      "wins": 28,
+      "wr": 31.46067415730337
+    },
+    "Mana Confluence": {
+      "n": 103,
+      "wins": 29,
+      "wr": 28.155339805825243
+    },
+    "Mardu Siegebreaker": {
+      "n": 76,
+      "wins": 32,
+      "wr": 42.10526315789474
+    },
+    "Marsh Flats": {
+      "n": 97,
+      "wins": 29,
+      "wr": 29.896907216494846
+    },
+    "Jeska's Will": {
+      "n": 93,
+      "wins": 31,
+      "wr": 33.333333333333336
+    },
+    "Blade Historian": {
+      "n": 86,
+      "wins": 32,
+      "wr": 37.2093023255814
+    },
+    "Minas Tirith": {
+      "n": 99,
+      "wins": 33,
+      "wr": 33.333333333333336
+    },
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+      "n": 74,
+      "wins": 20,
+      "wr": 27.027027027027028
+    },
+    "Mountain": {
+      "n": 171,
+      "wins": 48,
+      "wr": 28.07017543859649
+    },
+    "Myrel, Shield of Argive": {
+      "n": 66,
+      "wins": 17,
+      "wr": 25.757575757575758
+    },
+    "Ocelot Pride": {
+      "n": 85,
+      "wins": 24,
+      "wr": 28.235294117647058
+    },
+    "Path to Exile": {
+      "n": 89,
+      "wins": 18,
+      "wr": 20.224719101123597
+    },
+    "Phyrexian Altar": {
+      "n": 77,
+      "wins": 20,
+      "wr": 25.974025974025974
+    },
+    "Phyrexian Tower": {
+      "n": 103,
+      "wins": 34,
+      "wr": 33.00970873786408
+    },
+    "Pitiless Plunderer": {
+      "n": 76,
+      "wins": 22,
+      "wr": 28.94736842105263
+    },
+    "Plains": {
+      "n": 151,
+      "wins": 53,
+      "wr": 35.09933774834437
+    },
+    "Professional Face-Breaker": {
+      "n": 89,
+      "wins": 29,
+      "wr": 32.58426966292135
+    },
+    "Purphoros, God of the Forge": {
+      "n": 79,
+      "wins": 29,
+      "wr": 36.70886075949367
+    },
+    "Dark Ritual": {
+      "n": 95,
+      "wins": 26,
+      "wr": 27.36842105263158
+    },
+    "Redoubled Stormsinger": {
+      "n": 79,
+      "wins": 23,
+      "wr": 29.11392405063291
+    },
+    "Reflecting Pool": {
+      "n": 70,
+      "wins": 25,
+      "wr": 35.714285714285715
+    },
+    "Venerated Stormsinger": {
+      "n": 84,
+      "wins": 26,
+      "wr": 30.952380952380953
+    },
+    "Sacred Foundry": {
+      "n": 105,
+      "wins": 28,
+      "wr": 26.666666666666668
+    },
+    "Savai Triome": {
+      "n": 137,
+      "wins": 50,
+      "wr": 36.496350364963504
+    },
+    "Gamble": {
+      "n": 96,
+      "wins": 26,
+      "wr": 27.083333333333332
+    },
+    "Shadowy Backstreet": {
+      "n": 86,
+      "wins": 22,
+      "wr": 25.58139534883721
+    },
+    "Shizo, Death's Storehouse": {
+      "n": 83,
+      "wins": 26,
+      "wr": 31.325301204819276
+    },
+    "Skullclamp": {
+      "n": 80,
+      "wins": 23,
+      "wr": 28.75
+    },
+    "Sokenzan, Crucible of Defiance": {
+      "n": 81,
+      "wins": 26,
+      "wr": 32.098765432098766
+    },
+    "Sol Ring": {
+      "n": 82,
+      "wins": 30,
+      "wr": 36.58536585365854
+    },
+    "Spectator Seating": {
+      "n": 91,
+      "wins": 37,
+      "wr": 40.65934065934066
+    },
+    "Stadium Headliner": {
+      "n": 85,
+      "wins": 26,
+      "wr": 30.58823529411765
+    },
+    "Sunbillow Verge": {
+      "n": 87,
+      "wins": 28,
+      "wr": 32.18390804597701
+    },
+    "Swamp": {
+      "n": 243,
+      "wins": 74,
+      "wr": 30.45267489711934
+    },
+    "Swords to Plowshares": {
+      "n": 82,
+      "wins": 21,
+      "wr": 25.609756097560975
+    },
+    "Karlach, Fury of Avernus": {
+      "n": 84,
+      "wins": 25,
+      "wr": 29.761904761904763
+    },
+    "Stridehangar Automaton": {
+      "n": 68,
+      "wins": 18,
+      "wr": 26.470588235294116
+    },
+    "Teferi's Protection": {
+      "n": 89,
+      "wins": 29,
+      "wr": 32.58426966292135
+    },
+    "Untimely Malfunction": {
+      "n": 88,
+      "wins": 32,
+      "wr": 36.36363636363637
+    },
+    "Vault of Champions": {
+      "n": 80,
+      "wins": 20,
+      "wr": 25.0
+    },
+    "Viscera Seer": {
+      "n": 74,
+      "wins": 13,
+      "wr": 17.56756756756757
+    },
+    "Voice of Victory": {
+      "n": 86,
+      "wins": 29,
+      "wr": 33.72093023255814
+    },
+    "Warleader's Call": {
+      "n": 73,
+      "wins": 25,
+      "wr": 34.24657534246575
+    },
+    "Zulaport Cutthroat": {
+      "n": 77,
+      "wins": 28,
+      "wr": 36.36363636363637
+    },
+    "Windcrag Siege": {
+      "n": 69,
+      "wins": 20,
+      "wr": 28.985507246376812
+    },
+    "Talisman of Conviction": {
+      "n": 79,
+      "wins": 24,
+      "wr": 30.379746835443036
+    }
+  },
+  "note": "Fresh holdout; deck WR is not a decision metric below N800."
+}
