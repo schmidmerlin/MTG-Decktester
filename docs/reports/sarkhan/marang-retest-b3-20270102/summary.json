@@ -1,0 +1,45 @@
+{
+  "bracket": "B3",
+  "planned": 300,
+  "attempts": 300,
+  "valid": 299,
+  "outcomes": {
+    "loss": 165,
+    "win": 131,
+    "draw": 3,
+    "limit": 1
+  },
+  "technical_limits": 1,
+  "modes": {
+    "omen": 10,
+    "dragon": 37
+  },
+  "windows": {
+    "end_step": 3,
+    "main": 44
+  },
+  "draw_needs": {
+    "land_drop": 8,
+    "ramp": 1,
+    "gas": 1
+  },
+  "bounce_targets": {
+    "2": 47,
+    "1": 2
+  },
+  "card": {
+    "overall_n": 299,
+    "overall_wins": 131,
+    "drawn_n": 64,
+    "drawn_wins": 37,
+    "played_n": 47,
+    "played_wins": 30,
+    "t4_n": 31,
+    "t4_wins": 17,
+    "tutor_events": 2,
+    "tutored_n": 2,
+    "tutored_wins": 1
+  },
+  "reference": "Marang replaces Shadowspear",
+  "note": "Fresh seeds; policy and sample differ from prior studies. Main list unchanged."
+}
