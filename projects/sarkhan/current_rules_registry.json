@@ -59,6 +59,14 @@
         "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_swan_song_creates_bird_for_controller",
         "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_swan_song_rejects_creature_and_artifact"
       ]
+    },
+    "Terror of the Peaks": {
+      "rules": [
+        "projects/sarkhan/game_rules.py"
+      ],
+      "tests": [
+        "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_terror_triggers_for_non_dragon_creature"
+      ]
     }
   }
 }

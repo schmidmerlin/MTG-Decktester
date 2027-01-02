@@ -26,7 +26,15 @@ class SarkhanEvents:
         self.dragon_pending.extend([callback] * (1 + extra))
 
     def dragon_entered(self, entering):
-        if self.owner(entering) != 0 or not self.is_dragon(entering):
+        if self.owner(entering) != 0:
+            return
+        # Terror triggers for every other creature, including non-Dragons.
+        for source in list(self.pieces(0)):
+            if self.dragon_name(source) == "Terror of the Peaks" and source.uid != entering.uid:
+                self.queue_dragon_trigger(source,
+                    lambda source=source, entering=entering:
+                    self.dragon_damage(source, entering.power))
+        if not self.is_dragon(entering):
             return
         name = self.dragon_name(entering)
         for source in list(self.pieces(0)):
@@ -64,12 +72,6 @@ class SarkhanEvents:
                     count = sum(self.is_dragon(p) for p in self.pieces(0))
                     self.dragon_damage(entering, count)
                 self.queue_dragon_trigger(source, tempest)
-        for source in list(self.pieces(0)):
-            if self.dragon_name(source) == "Terror of the Peaks" and source.uid != entering.uid:
-                self.queue_dragon_trigger(source,
-                    lambda source=source, entering=entering:
-                    self.dragon_damage(source, entering.power))
-
     def choose_sarkhan_copy(self, source, target):
         # Preserve a stronger current copy. A flying body is valuable when
         # Sarkhan can attack this combat; the cost reduction matters mainly

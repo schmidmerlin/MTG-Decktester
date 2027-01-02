@@ -81,3 +81,11 @@ so Mana Drain's mana value and Swan Song's spell type use modeled action
 information where printed cards are unavailable. These are approximations.
 The focused rules tests and full deterministic suite passed. No statistical
 games were run for this update.
+
+## B3 current list N300, 2027-01-02
+
+The corrected 99 + 1 list passed preflight and 154 deterministic tests.
+The Terror of the Peaks trigger was corrected for non-Dragon creatures before
+12 diagnostic games and the N300 statistical run. The latter completed with
+116 wins, 181 losses and 3 draws. See results/b3-current-n300-20270102/report.
+The abstract opponent and trigger-order limitations remain documented there.

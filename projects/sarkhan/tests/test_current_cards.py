@@ -115,6 +115,14 @@ class CurrentCardsTest(unittest.TestCase):
         t.after_attackers(0,[(d,1)])
         self.assertFalse(hasattr(enemy,"goad_until"))
 
+    def test_terror_triggers_for_non_dragon_creature(self):
+        t=self.t
+        t.put("Terror of the Peaks")
+        t.hand=["Magda, Brazen Outlaw"]
+        before=sum(p.life for p in t.players[1:])
+        self.assertTrue(t.cast_card("Magda, Brazen Outlaw"))
+        self.assertEqual(before-sum(p.life for p in t.players[1:]),2)
+
     def test_roiling_draws_discards_and_returns_on_dragon(self):
         t=self.t
         t.hand=["Roiling Dragonstorm","Ancient Copper Dragon"]

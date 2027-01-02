@@ -494,6 +494,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     q = self.add(0, "unit", 3, 1, token=True)
                     self.labels[q.uid] = "@Dinosaur"
                     q.subtypes = frozenset({"Dinosaur"})
+                    self.dragon_entered(q)
                 if any("Land" not in self.data[k]["type_line"].split(" // ")[0] for k in cards):
                     self.make_treasure()
             elif n == "Kindred Discovery":
@@ -913,6 +914,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                         spawn = self.add(0, "unit", 0, 1, token=True)
                         self.labels[spawn.uid] = "@Spawn"
                         spawn.subtypes = frozenset({"Eldrazi", "Spawn"})
+                        self.dragon_entered(spawn)
                 elif d["cmc"] >= 7:
                     for _ in range(3):
                         self.draw(n)

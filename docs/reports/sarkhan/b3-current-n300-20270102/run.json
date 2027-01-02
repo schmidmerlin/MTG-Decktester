@@ -1,0 +1,34 @@
+{
+  "deck": "Sarkhan, Soul Aflame",
+  "bracket": "B3",
+  "run_id": "b3-current-n300-20270102",
+  "attempts": 300,
+  "valid": 300,
+  "seed_start": 2601021000,
+  "seed_end": 2601021299,
+  "seat": "index modulo 4",
+  "pilot_code_commit": "0d9fe8676e809612c445b2e6725798d4c1e6d92d + local Terror trigger fix",
+  "opponents": "Lab B3 calibrated, balanced pod schedule",
+  "metric_definition": "tutor-draw-separate-board-played-v2",
+  "outcomes": {
+    "loss": 181,
+    "win": 116,
+    "draw": 3
+  },
+  "technical_aborts": 0,
+  "round_limits": 0,
+  "retry_note": "Keine Wiederholung und keine technischen Abbrüche. Vorab 12 separate Diagnosepartien.",
+  "raw_logs": "Local JSONL, not published",
+  "diagnostic_games": 12,
+  "pilot_change": "Terror of the Peaks triggers for non-Dragon creatures as well.",
+  "pilot_source_sha256": {
+    "baseline.txt": "08ccc2abfbabdb6a0335627e5d0d1f5ed54d4dc3846878c900190b0519d62564",
+    "pilot.py": "952250e991ab577bbfa551e1775569785508e8236079b2541399a7ce61ee0fe0",
+    "game_rules.py": "11a7fc58e66963d62020aaade8559c6845387a4c6db0f98e23b2bd0f99a3fc90",
+    "testboard_pilot.py": "00097f4508f6fe81e5b556af61dbd96a2ba9120a03c9b5b7983e3b9f679f8baf",
+    "oracle.json": "ec30d1618ac3e704fb580e4f2ab7b63040f2ec88daa10cfcc095280cd08f10c6",
+    "current_cards_oracle.json": "0b71594542a83e535c3c632f8fb132d9c21516355e25af438afc12bd15b4742a",
+    "cost_rules.py": "59100cb12811630dcb8563e3a6201235d3e048e64bc11c807dace9e01de27c58",
+    "mana.py": "9bf2da44cf4ecc5f783051cd4442192649cebd4badf4093843b18e6a3070d05b"
+  }
+}

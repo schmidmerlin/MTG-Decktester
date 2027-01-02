@@ -737,7 +737,8 @@
     },
     "Terror of the Peaks": {
       "tests": [
-        "test_review_paths.ReviewPaths.test_terror_of_the_peaks_entry_damage"
+        "test_review_paths.ReviewPaths.test_terror_of_the_peaks_entry_damage",
+        "test_current_cards.CurrentCardsTest.test_terror_triggers_for_non_dragon_creature"
       ],
       "game_path": "entry damage, target tax",
       "status": "path_tested",

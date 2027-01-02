@@ -165,6 +165,8 @@ class TestboardPilot(SarkhanPilot):
                 q = self.add(0, "unit", 2, 2, token=True)
                 self.labels[q.uid] = "@GoblinShaman"
                 q.subtypes = frozenset({"Goblin", "Shaman"})
+                self.dragon_entered(q)
+                self.resolve_dragon_events()
             elif chapter == 2:
                 count = 0
                 while count < 2 and len(self.hand) > 2 and self.discard_one(n):

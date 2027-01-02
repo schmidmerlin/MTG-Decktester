@@ -1,0 +1,20 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Sarkhan · B3 · N300",
+  "description": "Korrigierte Liste mit angepasstem Terror-of-the-Peaks-Trigger. 300 Partien gegen B3.",
+  "outcomes": {
+    "B3 loss": 181,
+    "B3 win": 116,
+    "B3 draw": 3
+  },
+  "valid": 300,
+  "win_rate": 38.666666666666664,
+  "technical_limits": {
+    "technical_aborts_final": 0,
+    "round_limits": 0
+  },
+  "wilson_95": [
+    33.33235932848012,
+    44.287548019276244
+  ]
+}
