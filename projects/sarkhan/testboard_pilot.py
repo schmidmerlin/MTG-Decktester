@@ -304,23 +304,52 @@ class TestboardPilot(SarkhanPilot):
             if self.legal(q, "bounce", 0):
                 self.targeted(0, q, "bounce")
 
+    def marang_draw_need(self):
+        """Return the reason to dig, using only information available to the pilot."""
+        others = [k for k in self.hand if k != "Marang River Regent"]
+        lands = sum(p.kind == "land" for p in self.pieces(0))
+        if lands < 7 and not any(self.land_option(k) for k in others):
+            return "land_drop"
+        ramp = {"Sol Ring", "Arcane Signet", "Izzet Signet", "Talisman of Creativity",
+                "Fellwar Stone", "Carnelian Orb of Dragonkind", "Ruby Medallion",
+                "Urza's Incubator", "Herald's Horn", "Dragonlord's Servant",
+                "Dragonspeaker Shaman", "Lapis Orb of Dragonkind"}
+        if lands <= 4 and not any(k in ramp for k in others):
+            return "ramp"
+        if sum(not self.land_option(k) for k in others) <= 2:
+            return "gas"
+        answers = {"Counterspell", "Arcane Denial", "An Offer You Can't Refuse",
+                   "Stubborn Denial", "Strix Serenade", "Wash Away", "Deflecting Swat",
+                   "Rapid Hybridization", "Reality Shift", "Resculpt", "Cyclonic Rift",
+                   "Sink into Stupor", "Blasphemous Act", "Vandalblast"}
+        threats = [q for q in self.pieces() if self.owner(q) != 0 and q.kind != "land"]
+        if threats and max(self.value(q) for q in threats) >= 8 and not any(k in answers for k in others):
+            return "interaction"
+        return None
+
     def marang_omen_wanted(self, window):
         n = "Marang River Regent"
         if n not in self.hand or payment_plan(("3", "U"), self.sources(), self.mana_pool) is None:
             return False
-        if len(self.hand) > 3:
+        need = self.marang_draw_need()
+        if not need:
+            return False
+        # Prefer the body when its entry trigger can remove significant threats.
+        threats = [q for q in self.pieces() if self.owner(q) != 0 and q.kind != "land"
+                   and self.legal(q, "bounce", 0)]
+        urgent_bounce = sum(sorted((self.value(q) for q in threats), reverse=True)[:2]) >= 12
+        if self.payment(n) is not None and urgent_bounce:
             return False
         if window == "end_step":
             return True
-        if self.payment(n) is not None:
-            return False  # Prefer the body and its entry trigger when affordable.
         for k in self.hand + ([COMMANDER] if self.command else []):
             if k == n or self.land_option(k):
                 continue
             typ = self.data[k]["type_line"].split(" // ")[0].split(" — ")[0].split()
             if "Instant" in typ:
                 continue
-            if self.payment(k, 2*self.command_casts if k == COMMANDER else 0) is not None:
+            if (self.card_priority(k) >= 7 and
+                    self.payment(k, 2*self.command_casts if k == COMMANDER else 0) is not None):
                 return False
         return True
 
@@ -330,7 +359,8 @@ class TestboardPilot(SarkhanPilot):
         n = "Marang River Regent"
         self.hand.remove(n)
         self.note("cast", card=n, source_kind="omen")
-        self.note("marang_mode", mode="omen", window=window, hand_after_cast=len(self.hand))
+        self.note("marang_mode", mode="omen", window=window, need=self.marang_draw_need(),
+                  hand_after_cast=len(self.hand))
         self.spells_this_turn += 1
         self.turn_casts.append(n)
         for q in list(self.pieces(0)):

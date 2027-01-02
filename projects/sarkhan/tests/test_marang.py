@@ -69,5 +69,55 @@ class MarangTest(unittest.TestCase):
         self.t.hand=["Marang River Regent","Sol Ring"]
         self.assertFalse(self.t.marang_omen_wanted("main"))
 
+    def test_omen_digs_for_land_with_large_hand(self):
+        self.t.hand=["Marang River Regent","Ancient Copper Dragon","Ancient Silver Dragon",
+                     "Utvara Hellkite","Terror of Mount Velus"]
+        self.t.command=False
+        self.assertEqual(self.t.marang_draw_need(),"land_drop")
+        self.assertTrue(self.t.marang_omen_wanted("end_step"))
+
+    def test_main_omen_digs_when_no_better_play_is_available(self):
+        for p in self.t.pieces(0):
+            if self.t.labels.get(p.uid)=="Mountain":
+                p.tapped=True
+        mountains=[p for p in self.t.pieces(0) if self.t.labels.get(p.uid)=="Mountain"]
+        for p in mountains[:2]:
+            p.tapped=False
+        self.t.command=False
+        self.t.hand=["Marang River Regent","Ancient Copper Dragon","Ancient Silver Dragon",
+                     "Utvara Hellkite","Terror of Mount Velus"]
+        self.assertTrue(self.t.marang_omen_wanted("main"))
+        self.assertTrue(self.t.cast_marang_omen("main"))
+        self.assertTrue(any(e["event"]=="marang_mode" and e.get("need")=="land_drop"
+                            for e in self.t.log))
+
+    def test_omen_not_used_when_hand_has_resources(self):
+        self.t.hand=["Marang River Regent","Island","Sol Ring","Ancient Copper Dragon",
+                     "Ancient Silver Dragon","Utvara Hellkite"]
+        self.assertIsNone(self.t.marang_draw_need())
+        self.assertFalse(self.t.marang_omen_wanted("end_step"))
+
+    def test_body_preferred_to_omen_for_valuable_bounce(self):
+        self.t.hand=["Marang River Regent"]
+        a=self.t.add(1,"unit",9,9)
+        b=self.t.add(2,"unit",8,8)
+        self.assertFalse(self.t.marang_omen_wanted("end_step"))
+        self.assertEqual(self.t.owner(a),1)
+        self.assertEqual(self.t.owner(b),2)
+
+    def test_omen_requires_blue_mana(self):
+        self.t.hand=["Marang River Regent"]
+        for p in self.t.pieces(0):
+            if self.t.labels.get(p.uid)=="Island":
+                p.tapped=True
+        self.assertFalse(self.t.marang_omen_wanted("end_step"))
+
+    def test_omen_can_dig_for_ramp_with_land_in_hand(self):
+        for p in list(self.t.pieces(0))[:2]:
+            self.t.remove(p,"bounce","test",0)
+        self.t.hand=["Marang River Regent","Island","Ancient Copper Dragon",
+                     "Ancient Silver Dragon","Utvara Hellkite"]
+        self.assertEqual(self.t.marang_draw_need(),"ramp")
+
 if __name__=="__main__":
     unittest.main()
