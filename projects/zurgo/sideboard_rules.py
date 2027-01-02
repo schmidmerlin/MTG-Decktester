@@ -697,6 +697,8 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
                     for _ in range(count):
                         if name == 'Blood Artist' and unit:
                             self.push(name, self.drain_one)
+                        elif name == 'Zulaport Cutthroat' and owner == 0 and unit:
+                            self.push(name, lambda: (self.hit_all(1), self.gain_life(1)))
                         elif name == 'Venerated Stormsinger' and unit:
                             self.push(name, lambda: (self.hit_all(1), self.gain_life(1)))
                         elif name == 'Marionette Apprentice' and owner == 0 and source is not x and (unit or artifact):

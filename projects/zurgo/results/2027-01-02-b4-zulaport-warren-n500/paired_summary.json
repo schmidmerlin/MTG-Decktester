@@ -1,0 +1,45 @@
+{
+  "pairs": 500,
+  "attempts_per_arm": 505,
+  "baseline": {
+    "wins": 138,
+    "n": 500,
+    "wr": 27.6,
+    "wilson_95": [
+      23.863813294339813,
+      31.677757158337744
+    ],
+    "outcomes": {
+      "loss": 362,
+      "win": 138,
+      "limit": 3,
+      "technical_limit": 2
+    }
+  },
+  "zulaport": {
+    "wins": 142,
+    "n": 500,
+    "wr": 28.4,
+    "wilson_95": [
+      24.62377719556586,
+      32.505594312373205
+    ],
+    "outcomes": {
+      "loss": 358,
+      "win": 142,
+      "limit": 3,
+      "technical_limit": 2
+    }
+  },
+  "difference_pp": 0.8,
+  "paired_bootstrap_95_pp": [
+    -0.2,
+    2.0
+  ],
+  "transitions": {
+    "nonwin -> nonwin": 356,
+    "win -> win": 136,
+    "nonwin -> win": 6,
+    "win -> nonwin": 2
+  }
+}

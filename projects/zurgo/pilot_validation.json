@@ -616,6 +616,18 @@
         "projects/zurgo/arisen_braids_tests.py::ArisenBraidsTests.test_multitype_artifact_creature_allows_either_type",
         "projects/zurgo/arisen_braids_tests.py::ArisenBraidsTests.test_decline_without_expendable_permanent"
       ]
+    },
+    "Zulaport Cutthroat": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py",
+        "projects/zurgo/integration_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/zulaport_path_tests.py::ZulaportPathTests.test_cast_and_use_in_main",
+        "projects/zurgo/zulaport_path_tests.py::ZulaportPathTests.test_own_token_and_self_death",
+        "projects/zurgo/zulaport_path_tests.py::ZulaportPathTests.test_opponent_death_and_exile_do_not_trigger",
+        "projects/zurgo/zulaport_path_tests.py::ZulaportPathTests.test_sacrifice_triggers_drain_and_life_gain"
+      ]
     }
   }
 }
