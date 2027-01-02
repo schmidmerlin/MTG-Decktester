@@ -1,0 +1,18 @@
+{
+  "incoming": [
+    "Lotho, Corrupt Shirriff",
+    "Chivalric Alliance",
+    "Bitterbloom Bearer",
+    "Hexing Squelcher",
+    "Deadly Rollick"
+  ],
+  "outgoing": [
+    "Endless Foot Assault",
+    "Phyrexian Altar",
+    "Gamble",
+    "Myrel, Shield of Argive",
+    "Warleader's Call",
+    "Viscera Seer"
+  ],
+  "design": "N300 per IN and OUT; N60 per pair; shared seeds and seats"
+}

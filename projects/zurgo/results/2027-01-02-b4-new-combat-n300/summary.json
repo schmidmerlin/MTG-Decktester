@@ -1,0 +1,16 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Zurgo B4 \u00b7 Requested cards N300",
+  "completed": 300,
+  "wins": 79,
+  "overall_wr": 26.333333333333332,
+  "overall_lo": 21.671150294236003,
+  "overall_hi": 31.59395034372583,
+  "outcomes": {
+    "loss": 220,
+    "win": 79,
+    "draw": 1
+  },
+  "technical_limits": 1,
+  "description": "Reference card table uses 300 games. Candidate ranking uses WR Drawn."
+}

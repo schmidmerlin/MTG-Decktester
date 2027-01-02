@@ -1,0 +1,50 @@
+{
+  "description": "Executable B4 pilot evidence for requested candidates",
+  "cards": {
+    "Lotho, Corrupt Shirriff": {
+      "rules": [
+        "projects/zurgo/new_combat_rules.py",
+        "projects/zurgo/new_combat_candidates.json"
+      ],
+      "tests": [
+        "projects/zurgo/new_combat_tests.py::NewCombatTests.test_lotho_second_spell_including_before_entry_and_reset"
+      ]
+    },
+    "Chivalric Alliance": {
+      "rules": [
+        "projects/zurgo/new_combat_rules.py",
+        "projects/zurgo/new_combat_candidates.json"
+      ],
+      "tests": [
+        "projects/zurgo/new_combat_tests.py::NewCombatTests.test_alliance_attack_and_activation"
+      ]
+    },
+    "Bitterbloom Bearer": {
+      "rules": [
+        "projects/zurgo/new_combat_rules.py",
+        "projects/zurgo/new_combat_candidates.json"
+      ],
+      "tests": [
+        "projects/zurgo/new_combat_tests.py::NewCombatTests.test_bitterbloom_only_own_upkeep"
+      ]
+    },
+    "Hexing Squelcher": {
+      "rules": [
+        "projects/zurgo/new_combat_rules.py",
+        "projects/zurgo/new_combat_candidates.json"
+      ],
+      "tests": [
+        "projects/zurgo/new_combat_tests.py::NewCombatTests.test_hexing_uncounterable_and_ward_not_wipe"
+      ]
+    },
+    "Deadly Rollick": {
+      "rules": [
+        "projects/zurgo/new_combat_rules.py",
+        "projects/zurgo/new_combat_candidates.json"
+      ],
+      "tests": [
+        "projects/zurgo/new_combat_tests.py::NewCombatTests.test_rollick_free_only_with_commander"
+      ]
+    }
+  }
+}
