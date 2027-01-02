@@ -1,0 +1,50 @@
+{
+  "paired_games": 300,
+  "attempted_policy": 300,
+  "reused_baseline": 300,
+  "policy_outcomes": {
+    "loss": 229,
+    "win": 71
+  },
+  "baseline": {
+    "wins": 71,
+    "wr": 23.67,
+    "wilson_95": [
+      19.21,
+      28.79
+    ]
+  },
+  "policy": {
+    "wins": 71,
+    "wr": 23.67,
+    "wilson_95": [
+      19.21,
+      28.79
+    ]
+  },
+  "difference_pp": 0.0,
+  "paired_bootstrap_95_pp": [
+    -1.33,
+    1.33
+  ],
+  "transitions": {
+    "nonwin -> nonwin": 227,
+    "win -> win": 69,
+    "nonwin -> win": 2,
+    "win -> nonwin": 2
+  },
+  "policy_events": {
+    "deferred_windows": 104,
+    "only_play_windows": 13,
+    "cast_attempts": 18,
+    "resolved": 17,
+    "refund_eligible_windows": 6,
+    "refund_tokens_sacrificed": 9,
+    "full_refunds": 3
+  },
+  "outcomes": {
+    "loss": 229,
+    "win": 71
+  },
+  "technical_limits": 0
+}

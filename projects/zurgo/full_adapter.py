@@ -308,6 +308,9 @@ class FullPilot(ZurgoDefenseRules, ResourceRules, LandAbilities, AbilityRules, S
                 if adjust is not None:
                     score = adjust(k, score)
                 options.append((score, k, face, x))
+            policy = getattr(self, 'filter_main_options', None)
+            if policy is not None:
+                options = policy(options)
             observer = getattr(self, 'observe_main_choice', None)
             if observer is not None:
                 observer(options, max(options) if options else None)
