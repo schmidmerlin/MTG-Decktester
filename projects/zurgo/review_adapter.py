@@ -193,20 +193,61 @@ class ReviewedPilot(ZurgoRules, Pilot):
             if not human:
                 self.players[0].life -= toughness
 
+    # Only abilities requiring this creature to be declared as an attacker.
+    # Caesar, Adeline, Karlach and similar "you attack" sources are excluded.
+    OWN_ATTACK_PAYOFFS = {
+        'Zurgo Stormrender', 'Arabella, Abandoned Doll', 'Myrel, Shield of Argive',
+        'Aurelia, the Warleader', 'Hero of Bladehold', 'Hammers of Moradin',
+        'Mardu Siegebreaker', 'Redoubled Stormsinger', 'Stadium Headliner',
+        'Voice of Victory', 'Venerated Stormsinger', 'Battle Angels of Tyr',
+        'Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel',
+    }
+
+    def greaves_attack_priority(self, x, gear):
+        if self.active != 0 or getattr(self, 'phase', 'main') != 'main' or x.tapped:
+            return 0
+        if x.entered < self.players[0].turns:
+            return 0
+        if gear.attached_to == x.uid:
+            # Ignore haste granted by this equipment when considering a move.
+            haste = ('haste' in x.base_traits
+                     or 'haste' in self.temp_traits.get(x.uid, ())
+                     or 'haste' in self.long_traits.get(x.uid, ())
+                     or self.has_card('Rising of the Day'))
+        else:
+            haste = 'haste' in x.traits
+        if haste:
+            return 0
+        name = self.name(x)
+        if (name in self.OWN_ATTACK_PAYOFFS
+                or 'firebending' in getattr(x, 'subtypes', ())
+                or name == 'Ainok Strike Leader' and not any(
+                    u.commander and self.ready(u) for u in self.units(0))
+                or name == 'General Kreat, the Boltbringer'
+                and 'Goblin' in getattr(x, 'subtypes', ())):
+            return 2
+        # A "you attack" trigger also needs an attacker. Haste can enable it
+        # when no other creature can currently be declared.
+        if name in ("Caesar, Legion's Emperor", 'Adeline, Resplendent Cathar',
+                    'Karlach, Fury of Avernus', 'Anim Pakal, Thousandth Moon'):
+            if not any(u is not x and self.ready(u) for u in self.units(0)):
+                return 1
+        return 0
+
     def equip_greaves(self):
         for gear in self.permanents_named('Lightning Greaves'):
             targets = [x for x in self.units(0) if x.uid != gear.attached_to
                        and 'shroud' not in x.traits]
             if not targets:
                 continue
-            target = max(targets, key=lambda x: (x.commander, self.value(x)))
             current = next((x for x in self.units(0) if x.uid == gear.attached_to), None)
-            if current and (current.commander, self.value(current)) >= (target.commander, self.value(target)):
+            def score(x):
+                return (self.greaves_attack_priority(x, gear), x.commander, self.value(x))
+            target = max(targets, key=score)
+            if current and score(current) >= score(target):
                 continue
-            if gear.attached_to:
-                old = next((x for x in self.units(0) if x.uid == gear.attached_to), None)
-                if old:
-                    self.refresh_equipped(old)
+            if current:
+                self.refresh_equipped(current)
             gear.attached_to = target.uid
             self.refresh_board()
             self.note('equip', player=0, gear=gear.uid, target=target.uid)

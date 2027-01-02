@@ -187,16 +187,34 @@ class CombatRules:
                     attacks.append((x, target))
         elif name == "Caesar, Legion's Emperor":
             victims = self.sacrifice_choices(source)
-            if victims and self.sacrifice_for_cost(victims[0], name):
-                self.add_attack_tokens(attacks, 'Soldier', 1, 1, ('red', 'white'), first, 2,
-                                       types=('Soldier',), traits=('haste',), free_target=True)
-                tokens = sum(x.token and x.kind == 'unit' for x in self.units(0))
-                enemies = [j for j in self.live() if j != 0 and self.players[j].life <= tokens]
-                if enemies:
-                    self.change_life(min(enemies, key=lambda j: self.players[j].life), -tokens)
-                else:
-                    self.draw(name)
-                    self.change_life(0, -1)
+            if not victims or self.sacrifice_cost_score(victims[0]) > 6:
+                return
+            if not self.sacrifice_for_cost(victims[0], name):
+                return
+            # Choose two distinct modes. The damage mode resolves after the
+            # token mode, so count creature tokens after creating the Soldiers.
+            tokens = sum(x.token and x.kind == 'unit' for x in self.units(0))
+            foes = [j for j in self.live() if j != 0]
+            damage_amount = getattr(self, 'noncombat_amount', lambda s, j, n: n)
+            lethal = any(not self.damage_prevented(j) and
+                         damage_amount(source, j, tokens + 2) >= self.players[j].life
+                         for j in foes)
+            damage_mode = bool(foes) and (lethal or tokens + 2 >= 3)
+            self.add_attack_tokens(attacks, 'Soldier', 1, 1, ('red', 'white'), first, 2,
+                                   types=('Soldier',), traits=('haste',), free_target=True)
+            if damage_mode:
+                amount = sum(x.token and x.kind == 'unit' for x in self.units(0))
+                target = min(foes, key=lambda j: (
+                    self.damage_prevented(j),
+                    self.players[j].life - damage_amount(source, j, amount)))
+                if not self.damage_prevented(target):
+                    dealt = damage_amount(source, target, amount)
+                    if hasattr(self, 'record_red_damage'):
+                        self.record_red_damage(source, dealt)
+                    self.change_life(target, -dealt)
+            else:
+                self.draw(name)
+                self.change_life(0, -1)
         elif name == ROOM:
             if 'shop' in getattr(source, 'doors', set()):
                 for _ in {j for x, j in declared if 'Toy' not in getattr(x, 'subtypes', ())}:

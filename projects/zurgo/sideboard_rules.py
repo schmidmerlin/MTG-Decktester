@@ -895,34 +895,32 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
                 for source in self.permanents_named('Battle Angels of Tyr'):
                     defender = next((j for u, j in declared if u is source), None)
                     if defender is not None:
-                        for _ in range(self.trigger_count(source, attacking=True)):
-                            def myriad(s=source, d=defender):
-                                for seat in self.live():
-                                    if seat in (0, d):
-                                        continue
-                                    for copy in self.copy_token(s, attacking=seat):
-                                        self.delayed_exile.add(copy.uid)
-                                        attacks.append((copy, seat))
-                            self.push('Battle Angels of Tyr myriad', myriad)
+                        def myriad(s=source, d=defender):
+                            for seat in self.live():
+                                if seat in (0, d):
+                                    continue
+                                for copy in self.copy_token(s, attacking=seat):
+                                    self.delayed_exile.add(copy.uid)
+                                    attacks.append((copy, seat))
+                        self.queue_ability(source, 'Battle Angels of Tyr myriad', myriad, attack=True)
                 for source in self.permanents_named('Venerated Stormsinger'):
                     target = next((j for u, j in declared if u is source), None)
                     if target is not None:
-                        for _ in range(self.trigger_count(source, attacking=True)):
-                            self.push('Venerated Stormsinger mobilize',
-                                lambda j=target: self.add_attack_tokens(
-                                    attacks, 'Warrior', 1, 1, ('red',), j,
-                                    delayed=True, types=('Warrior',)))
+                        self.queue_ability(source, 'Venerated Stormsinger mobilize',
+                            lambda j=target: self.add_attack_tokens(
+                                attacks, 'Warrior', 1, 1, ('red',), j,
+                                delayed=True, types=('Warrior',)), attack=True)
                 for source in self.permanents_named('Karlach, Fury of Avernus'):
                     if getattr(self, 'board_combat_index', 0) == 0:
-                        for _ in range(self.trigger_count(source, attacking=True)):
-                            def extra():
-                                for u in self.units(0):
-                                    if u.uid in self.attacking:
-                                        u.tapped = False
-                                        self.grant_trait(u, 'first')
-                                self.refresh_board()
-                                self.extra_combats += 1
-                            self.push('Karlach', extra)
+                        def extra():
+                            for u in self.units(0):
+                                if u.uid in self.attacking:
+                                    u.tapped = False
+                                    self.grant_trait(u, 'first')
+                            self.refresh_board()
+                            self.extra_combats += 1
+                        self.queue_ability(source, 'Karlach', extra, attack=True,
+                                           caused_by_self=any(u is source for u, _ in declared))
                 self.board_combat_index = getattr(self, 'board_combat_index', 0) + 1
 
     def after_damage_step(self, i, hits, step, snapshot):
