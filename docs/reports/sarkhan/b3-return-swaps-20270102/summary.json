@@ -1,0 +1,18 @@
+{
+  "report_title": "Sarkhan · B3 · Return swaps",
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "valid": 4737,
+  "attempts": 4740,
+  "outcomes": {
+    "loss": 2791,
+    "win": 1946,
+    "limit": 3
+  },
+  "technical_limits": {
+    "round_limits": 3,
+    "technical_aborts": 0
+  },
+  "planned": 4740,
+  "cap": 5000,
+  "note": "Card metrics pooled over compatible arms; seeds repeat across variants. Exploratory."
+}

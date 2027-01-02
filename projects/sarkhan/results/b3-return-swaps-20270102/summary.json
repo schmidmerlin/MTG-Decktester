@@ -1,0 +1,53 @@
+{
+  "planned": 4740,
+  "attempts": 4740,
+  "outcomes": {
+    "loss": 2791,
+    "win": 1946,
+    "limit": 3
+  },
+  "elapsed_seconds": 94.60095548199979,
+  "finalists": [
+    {
+      "incoming": "Dragonspeaker Shaman",
+      "outgoing": "Dragon Tempest",
+      "pairs": 300,
+      "gains": 13,
+      "losses": 3,
+      "delta_pp": 3.3333333333333335,
+      "p_exact": 0.021270751953125,
+      "confirmed": false
+    },
+    {
+      "incoming": "Vandalblast",
+      "outgoing": "Dragon Tempest",
+      "pairs": 300,
+      "gains": 10,
+      "losses": 2,
+      "delta_pp": 2.6666666666666665,
+      "p_exact": 0.03857421875,
+      "confirmed": false
+    },
+    {
+      "incoming": "Ruby Medallion",
+      "outgoing": "Dragon Tempest",
+      "pairs": 300,
+      "gains": 12,
+      "losses": 6,
+      "delta_pp": 2.0,
+      "p_exact": 0.237884521484375,
+      "confirmed": false
+    },
+    {
+      "incoming": "Ruby Medallion",
+      "outgoing": "Call Forth the Tempest",
+      "pairs": 299,
+      "gains": 9,
+      "losses": 5,
+      "delta_pp": 1.3377926421404682,
+      "p_exact": 0.4239501953125,
+      "confirmed": false
+    }
+  ],
+  "note": "Screen-selected finalists reuse first 30 games; exploratory, no mainboard changes."
+}

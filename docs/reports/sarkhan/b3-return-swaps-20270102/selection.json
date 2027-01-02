@@ -1,0 +1,1471 @@
+[
+  {
+    "arm": "1",
+    "swap": [
+      "Vandalblast",
+      "Cavern-Hoard Dragon"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "2",
+    "swap": [
+      "Vandalblast",
+      "Terror of Mount Velus"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "loss": 18,
+      "win": 12
+    }
+  },
+  {
+    "arm": "0",
+    "swap": [
+      "Vandalblast",
+      "Reflections of Littjara"
+    ],
+    "valid": 30,
+    "wins": 9,
+    "outcomes": {
+      "loss": 21,
+      "win": 9
+    }
+  },
+  {
+    "arm": "5",
+    "swap": [
+      "Vandalblast",
+      "Balefire Dragon"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "3",
+    "swap": [
+      "Vandalblast",
+      "Dragon Tempest"
+    ],
+    "valid": 300,
+    "wins": 162,
+    "outcomes": {
+      "loss": 138,
+      "win": 162
+    }
+  },
+  {
+    "arm": "4",
+    "swap": [
+      "Vandalblast",
+      "Firkraag, Cunning Instigator"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "6",
+    "swap": [
+      "Vandalblast",
+      "Call Forth the Tempest"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "7",
+    "swap": [
+      "Vandalblast",
+      "Desert Were-Worm"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "loss": 18,
+      "win": 12
+    }
+  },
+  {
+    "arm": "8",
+    "swap": [
+      "Vandalblast",
+      "Dragonologist"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "win": 11,
+      "loss": 19
+    }
+  },
+  {
+    "arm": "9",
+    "swap": [
+      "Vandalblast",
+      "Hraesvelgr of the First Brood"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "10",
+    "swap": [
+      "Vandalblast",
+      "Lathliss, Dragon Queen"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "11",
+    "swap": [
+      "Vandalblast",
+      "Summon: Bahamut"
+    ],
+    "valid": 30,
+    "wins": 9,
+    "outcomes": {
+      "loss": 21,
+      "win": 9
+    }
+  },
+  {
+    "arm": "12",
+    "swap": [
+      "Vandalblast",
+      "Warstorm Surge"
+    ],
+    "valid": 30,
+    "wins": 9,
+    "outcomes": {
+      "loss": 21,
+      "win": 9
+    }
+  },
+  {
+    "arm": "13",
+    "swap": [
+      "Vandalblast",
+      "Will of the Temur"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "win": 12,
+      "loss": 18
+    }
+  },
+  {
+    "arm": "14",
+    "swap": [
+      "Ruby Medallion",
+      "Reflections of Littjara"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "win": 12,
+      "loss": 18
+    }
+  },
+  {
+    "arm": "15",
+    "swap": [
+      "Ruby Medallion",
+      "Cavern-Hoard Dragon"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "16",
+    "swap": [
+      "Ruby Medallion",
+      "Terror of Mount Velus"
+    ],
+    "valid": 29,
+    "wins": 12,
+    "outcomes": {
+      "loss": 17,
+      "win": 12,
+      "limit": 1
+    }
+  },
+  {
+    "arm": "17",
+    "swap": [
+      "Ruby Medallion",
+      "Dragon Tempest"
+    ],
+    "valid": 300,
+    "wins": 160,
+    "outcomes": {
+      "loss": 140,
+      "win": 160
+    }
+  },
+  {
+    "arm": "18",
+    "swap": [
+      "Ruby Medallion",
+      "Firkraag, Cunning Instigator"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "19",
+    "swap": [
+      "Ruby Medallion",
+      "Balefire Dragon"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "20",
+    "swap": [
+      "Ruby Medallion",
+      "Call Forth the Tempest"
+    ],
+    "valid": 299,
+    "wins": 158,
+    "outcomes": {
+      "loss": 141,
+      "win": 158,
+      "limit": 1
+    }
+  },
+  {
+    "arm": "21",
+    "swap": [
+      "Ruby Medallion",
+      "Desert Were-Worm"
+    ],
+    "valid": 30,
+    "wins": 9,
+    "outcomes": {
+      "loss": 21,
+      "win": 9
+    }
+  },
+  {
+    "arm": "22",
+    "swap": [
+      "Ruby Medallion",
+      "Dragonologist"
+    ],
+    "valid": 30,
+    "wins": 9,
+    "outcomes": {
+      "loss": 21,
+      "win": 9
+    }
+  },
+  {
+    "arm": "23",
+    "swap": [
+      "Ruby Medallion",
+      "Hraesvelgr of the First Brood"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "24",
+    "swap": [
+      "Ruby Medallion",
+      "Lathliss, Dragon Queen"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "25",
+    "swap": [
+      "Ruby Medallion",
+      "Summon: Bahamut"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "26",
+    "swap": [
+      "Ruby Medallion",
+      "Warstorm Surge"
+    ],
+    "valid": 30,
+    "wins": 9,
+    "outcomes": {
+      "loss": 21,
+      "win": 9
+    }
+  },
+  {
+    "arm": "28",
+    "swap": [
+      "Jeska's Will",
+      "Reflections of Littjara"
+    ],
+    "valid": 30,
+    "wins": 9,
+    "outcomes": {
+      "loss": 21,
+      "win": 9
+    }
+  },
+  {
+    "arm": "reference",
+    "swap": null,
+    "valid": 300,
+    "wins": 154,
+    "outcomes": {
+      "loss": 146,
+      "win": 154
+    }
+  },
+  {
+    "arm": "27",
+    "swap": [
+      "Ruby Medallion",
+      "Will of the Temur"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "29",
+    "swap": [
+      "Jeska's Will",
+      "Cavern-Hoard Dragon"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "32",
+    "swap": [
+      "Jeska's Will",
+      "Firkraag, Cunning Instigator"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "30",
+    "swap": [
+      "Jeska's Will",
+      "Terror of Mount Velus"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "31",
+    "swap": [
+      "Jeska's Will",
+      "Dragon Tempest"
+    ],
+    "valid": 30,
+    "wins": 13,
+    "outcomes": {
+      "loss": 17,
+      "win": 13
+    }
+  },
+  {
+    "arm": "33",
+    "swap": [
+      "Jeska's Will",
+      "Balefire Dragon"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "34",
+    "swap": [
+      "Jeska's Will",
+      "Call Forth the Tempest"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "36",
+    "swap": [
+      "Jeska's Will",
+      "Dragonologist"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "35",
+    "swap": [
+      "Jeska's Will",
+      "Desert Were-Worm"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "37",
+    "swap": [
+      "Jeska's Will",
+      "Hraesvelgr of the First Brood"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "38",
+    "swap": [
+      "Jeska's Will",
+      "Lathliss, Dragon Queen"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "39",
+    "swap": [
+      "Jeska's Will",
+      "Summon: Bahamut"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "40",
+    "swap": [
+      "Jeska's Will",
+      "Warstorm Surge"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "41",
+    "swap": [
+      "Jeska's Will",
+      "Will of the Temur"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "42",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Reflections of Littjara"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "win": 12,
+      "loss": 18
+    }
+  },
+  {
+    "arm": "43",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Cavern-Hoard Dragon"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "44",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Terror of Mount Velus"
+    ],
+    "valid": 29,
+    "wins": 11,
+    "outcomes": {
+      "loss": 18,
+      "win": 11,
+      "limit": 1
+    }
+  },
+  {
+    "arm": "45",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Dragon Tempest"
+    ],
+    "valid": 30,
+    "wins": 13,
+    "outcomes": {
+      "win": 13,
+      "loss": 17
+    }
+  },
+  {
+    "arm": "46",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Firkraag, Cunning Instigator"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "47",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Balefire Dragon"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "win": 11,
+      "loss": 19
+    }
+  },
+  {
+    "arm": "48",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Call Forth the Tempest"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "49",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Desert Were-Worm"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "50",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Dragonologist"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "win": 12,
+      "loss": 18
+    }
+  },
+  {
+    "arm": "51",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Hraesvelgr of the First Brood"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "53",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Summon: Bahamut"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "win": 11,
+      "loss": 19
+    }
+  },
+  {
+    "arm": "52",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Lathliss, Dragon Queen"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "loss": 18,
+      "win": 12
+    }
+  },
+  {
+    "arm": "54",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Warstorm Surge"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "55",
+    "swap": [
+      "Drakuseth, Maw of Flames",
+      "Will of the Temur"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "56",
+    "swap": [
+      "Stormscale Scion",
+      "Reflections of Littjara"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "57",
+    "swap": [
+      "Stormscale Scion",
+      "Cavern-Hoard Dragon"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "58",
+    "swap": [
+      "Stormscale Scion",
+      "Terror of Mount Velus"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "59",
+    "swap": [
+      "Stormscale Scion",
+      "Dragon Tempest"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "61",
+    "swap": [
+      "Stormscale Scion",
+      "Balefire Dragon"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "60",
+    "swap": [
+      "Stormscale Scion",
+      "Firkraag, Cunning Instigator"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "62",
+    "swap": [
+      "Stormscale Scion",
+      "Call Forth the Tempest"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "64",
+    "swap": [
+      "Stormscale Scion",
+      "Dragonologist"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "win": 12,
+      "loss": 18
+    }
+  },
+  {
+    "arm": "63",
+    "swap": [
+      "Stormscale Scion",
+      "Desert Were-Worm"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "65",
+    "swap": [
+      "Stormscale Scion",
+      "Hraesvelgr of the First Brood"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "win": 12,
+      "loss": 18
+    }
+  },
+  {
+    "arm": "66",
+    "swap": [
+      "Stormscale Scion",
+      "Lathliss, Dragon Queen"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "67",
+    "swap": [
+      "Stormscale Scion",
+      "Summon: Bahamut"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "68",
+    "swap": [
+      "Stormscale Scion",
+      "Warstorm Surge"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "69",
+    "swap": [
+      "Stormscale Scion",
+      "Will of the Temur"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "70",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Reflections of Littjara"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "71",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Cavern-Hoard Dragon"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "72",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Terror of Mount Velus"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "73",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Dragon Tempest"
+    ],
+    "valid": 300,
+    "wins": 164,
+    "outcomes": {
+      "win": 164,
+      "loss": 136
+    }
+  },
+  {
+    "arm": "74",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Firkraag, Cunning Instigator"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "75",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Balefire Dragon"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "76",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Call Forth the Tempest"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "loss": 18,
+      "win": 12
+    }
+  },
+  {
+    "arm": "77",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Desert Were-Worm"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "loss": 18,
+      "win": 12
+    }
+  },
+  {
+    "arm": "78",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Dragonologist"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "79",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Hraesvelgr of the First Brood"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "loss": 18,
+      "win": 12
+    }
+  },
+  {
+    "arm": "80",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Lathliss, Dragon Queen"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "loss": 18,
+      "win": 12
+    }
+  },
+  {
+    "arm": "81",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Summon: Bahamut"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "loss": 18,
+      "win": 12
+    }
+  },
+  {
+    "arm": "82",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Warstorm Surge"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "83",
+    "swap": [
+      "Dragonspeaker Shaman",
+      "Will of the Temur"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "84",
+    "swap": [
+      "Tyrant's Familiar",
+      "Reflections of Littjara"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "85",
+    "swap": [
+      "Tyrant's Familiar",
+      "Cavern-Hoard Dragon"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "86",
+    "swap": [
+      "Tyrant's Familiar",
+      "Terror of Mount Velus"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "loss": 18,
+      "win": 12
+    }
+  },
+  {
+    "arm": "87",
+    "swap": [
+      "Tyrant's Familiar",
+      "Dragon Tempest"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "loss": 18,
+      "win": 12
+    }
+  },
+  {
+    "arm": "88",
+    "swap": [
+      "Tyrant's Familiar",
+      "Firkraag, Cunning Instigator"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "89",
+    "swap": [
+      "Tyrant's Familiar",
+      "Balefire Dragon"
+    ],
+    "valid": 30,
+    "wins": 9,
+    "outcomes": {
+      "loss": 21,
+      "win": 9
+    }
+  },
+  {
+    "arm": "90",
+    "swap": [
+      "Tyrant's Familiar",
+      "Call Forth the Tempest"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "91",
+    "swap": [
+      "Tyrant's Familiar",
+      "Desert Were-Worm"
+    ],
+    "valid": 30,
+    "wins": 9,
+    "outcomes": {
+      "loss": 21,
+      "win": 9
+    }
+  },
+  {
+    "arm": "92",
+    "swap": [
+      "Tyrant's Familiar",
+      "Dragonologist"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "win": 10,
+      "loss": 20
+    }
+  },
+  {
+    "arm": "93",
+    "swap": [
+      "Tyrant's Familiar",
+      "Hraesvelgr of the First Brood"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "win": 11,
+      "loss": 19
+    }
+  },
+  {
+    "arm": "94",
+    "swap": [
+      "Tyrant's Familiar",
+      "Lathliss, Dragon Queen"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "95",
+    "swap": [
+      "Tyrant's Familiar",
+      "Summon: Bahamut"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "96",
+    "swap": [
+      "Tyrant's Familiar",
+      "Warstorm Surge"
+    ],
+    "valid": 30,
+    "wins": 9,
+    "outcomes": {
+      "loss": 21,
+      "win": 9
+    }
+  },
+  {
+    "arm": "97",
+    "swap": [
+      "Tyrant's Familiar",
+      "Will of the Temur"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "98",
+    "swap": [
+      "Knollspine Dragon",
+      "Reflections of Littjara"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "99",
+    "swap": [
+      "Knollspine Dragon",
+      "Cavern-Hoard Dragon"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "100",
+    "swap": [
+      "Knollspine Dragon",
+      "Terror of Mount Velus"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "101",
+    "swap": [
+      "Knollspine Dragon",
+      "Dragon Tempest"
+    ],
+    "valid": 30,
+    "wins": 12,
+    "outcomes": {
+      "loss": 18,
+      "win": 12
+    }
+  },
+  {
+    "arm": "102",
+    "swap": [
+      "Knollspine Dragon",
+      "Firkraag, Cunning Instigator"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "103",
+    "swap": [
+      "Knollspine Dragon",
+      "Balefire Dragon"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "104",
+    "swap": [
+      "Knollspine Dragon",
+      "Call Forth the Tempest"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "loss": 19,
+      "win": 11
+    }
+  },
+  {
+    "arm": "105",
+    "swap": [
+      "Knollspine Dragon",
+      "Desert Were-Worm"
+    ],
+    "valid": 30,
+    "wins": 9,
+    "outcomes": {
+      "loss": 21,
+      "win": 9
+    }
+  },
+  {
+    "arm": "106",
+    "swap": [
+      "Knollspine Dragon",
+      "Dragonologist"
+    ],
+    "valid": 30,
+    "wins": 11,
+    "outcomes": {
+      "win": 11,
+      "loss": 19
+    }
+  },
+  {
+    "arm": "107",
+    "swap": [
+      "Knollspine Dragon",
+      "Hraesvelgr of the First Brood"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "109",
+    "swap": [
+      "Knollspine Dragon",
+      "Summon: Bahamut"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "108",
+    "swap": [
+      "Knollspine Dragon",
+      "Lathliss, Dragon Queen"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "110",
+    "swap": [
+      "Knollspine Dragon",
+      "Warstorm Surge"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  },
+  {
+    "arm": "111",
+    "swap": [
+      "Knollspine Dragon",
+      "Will of the Temur"
+    ],
+    "valid": 30,
+    "wins": 10,
+    "outcomes": {
+      "loss": 20,
+      "win": 10
+    }
+  }
+]

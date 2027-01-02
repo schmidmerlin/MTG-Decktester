@@ -1,0 +1,633 @@
+{
+  "incoming": [
+    "Vandalblast",
+    "Ruby Medallion",
+    "Jeska's Will",
+    "Drakuseth, Maw of Flames",
+    "Stormscale Scion",
+    "Dragonspeaker Shaman",
+    "Tyrant's Familiar",
+    "Knollspine Dragon"
+  ],
+  "top5": [
+    {
+      "card": "Drakuseth, Maw of Flames",
+      "wr": 48.51485148514851,
+      "n": 101
+    },
+    {
+      "card": "Stormscale Scion",
+      "wr": 48.0,
+      "n": 100
+    },
+    {
+      "card": "Dragonspeaker Shaman",
+      "wr": 47.524752475247524,
+      "n": 101
+    },
+    {
+      "card": "Tyrant's Familiar",
+      "wr": 47.524752475247524,
+      "n": 101
+    },
+    {
+      "card": "Knollspine Dragon",
+      "wr": 47.0,
+      "n": 100
+    }
+  ],
+  "weak": [
+    "Reflections of Littjara",
+    "Cavern-Hoard Dragon",
+    "Terror of Mount Velus",
+    "Dragon Tempest",
+    "Firkraag, Cunning Instigator"
+  ],
+  "promoted": [
+    "Balefire Dragon",
+    "Call Forth the Tempest",
+    "Desert Were-Worm",
+    "Dragonologist",
+    "Hraesvelgr of the First Brood",
+    "Lathliss, Dragon Queen",
+    "Summon: Bahamut",
+    "Terror of Mount Velus",
+    "Warstorm Surge",
+    "Will of the Temur"
+  ],
+  "outgoing": [
+    "Reflections of Littjara",
+    "Cavern-Hoard Dragon",
+    "Terror of Mount Velus",
+    "Dragon Tempest",
+    "Firkraag, Cunning Instigator",
+    "Balefire Dragon",
+    "Call Forth the Tempest",
+    "Desert Were-Worm",
+    "Dragonologist",
+    "Hraesvelgr of the First Brood",
+    "Lathliss, Dragon Queen",
+    "Summon: Bahamut",
+    "Warstorm Surge",
+    "Will of the Temur"
+  ],
+  "deck": [
+    "An Offer You Can't Refuse",
+    "Ancient Copper Dragon",
+    "Ancient Silver Dragon",
+    "Arcane Denial",
+    "Arcane Signet",
+    "Arena of Glory",
+    "Astral Dragon",
+    "Blasphemous Act",
+    "Bonehoard Dracosaur",
+    "Balefire Dragon",
+    "Cascade Bluffs",
+    "Cavern of Souls",
+    "Cavern-Hoard Dragon",
+    "Command Tower",
+    "Cori Mountain Monastery",
+    "Counterspell",
+    "Cyclonic Rift",
+    "Deflecting Swat",
+    "Desolation of Smaug",
+    "Draconic Visitor",
+    "Dragon Tempest",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord's Servant",
+    "Fellwar Stone",
+    "Fiery Islet",
+    "Firkraag, Cunning Instigator",
+    "Summon: Bahamut",
+    "Dragonologist",
+    "Goldlust Triad",
+    "Goldspan Dragon",
+    "Haven of the Spirit Dragon",
+    "Desert Were-Worm",
+    "Herald's Horn",
+    "Island",
+    "Island",
+    "Island",
+    "Island",
+    "Iymrith, Desert Doom",
+    "Izzet Signet",
+    "Lathliss, Dragon Queen",
+    "Kozilek's Unsealing",
+    "Maelstrom of the Spirit Dragon",
+    "Magda, Brazen Outlaw",
+    "Mana Drain",
+    "Marang River Regent",
+    "Mistrise Village",
+    "Molten Echoes",
+    "Mountain",
+    "Mountain",
+    "Mountain",
+    "Mountain",
+    "Mountain",
+    "Mountain",
+    "Mountain",
+    "Call Forth the Tempest",
+    "Otawara, Soaring City",
+    "Parapet Thrasher",
+    "Prismatic Vista",
+    "Will of the Temur",
+    "Reality Shift",
+    "Reflections of Littjara",
+    "Resculpt",
+    "Rhystic Study",
+    "Riverglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Warstorm Surge",
+    "Hraesvelgr of the First Brood",
+    "Sarkhan, Dragon Ascendant",
+    "Scalding Tarn",
+    "Scorched Geyser",
+    "Scourge of the Throne",
+    "Scourge of Valkas",
+    "Sea Gate Restoration",
+    "Seize the Spoils",
+    "Shatterskull Smashing",
+    "Shimmer Dragon",
+    "Shivan Reef",
+    "Sink into Stupor",
+    "Smaug the Magnificent",
+    "Sol Ring",
+    "Steam Vents",
+    "Steel Hellkite",
+    "Stormcarved Coast",
+    "Strix Serenade",
+    "Stubborn Denial",
+    "Sulfur Falls",
+    "Talisman of Creativity",
+    "Terror of the Peaks",
+    "Three Tree City",
+    "Thundering Falls",
+    "Training Center",
+    "Turbulent Springs",
+    "Twinflame Tyrant",
+    "Urza's Incubator",
+    "Utvara Hellkite",
+    "Valakut Awakening",
+    "Terror of Mount Velus",
+    "Wash Away"
+  ],
+  "arms": [
+    [
+      "Vandalblast",
+      "Reflections of Littjara"
+    ],
+    [
+      "Vandalblast",
+      "Cavern-Hoard Dragon"
+    ],
+    [
+      "Vandalblast",
+      "Terror of Mount Velus"
+    ],
+    [
+      "Vandalblast",
+      "Dragon Tempest"
+    ],
+    [
+      "Vandalblast",
+      "Firkraag, Cunning Instigator"
+    ],
+    [
+      "Vandalblast",
+      "Balefire Dragon"
+    ],
+    [
+      "Vandalblast",
+      "Call Forth the Tempest"
+    ],
+    [
+      "Vandalblast",
+      "Desert Were-Worm"
+    ],
+    [
+      "Vandalblast",
+      "Dragonologist"
+    ],
+    [
+      "Vandalblast",
+      "Hraesvelgr of the First Brood"
+    ],
+    [
+      "Vandalblast",
+      "Lathliss, Dragon Queen"
+    ],
+    [
+      "Vandalblast",
+      "Summon: Bahamut"
+    ],
+    [
+      "Vandalblast",
+      "Warstorm Surge"
+    ],
+    [
+      "Vandalblast",
+      "Will of the Temur"
+    ],
+    [
+      "Ruby Medallion",
+      "Reflections of Littjara"
+    ],
+    [
+      "Ruby Medallion",
+      "Cavern-Hoard Dragon"
+    ],
+    [
+      "Ruby Medallion",
+      "Terror of Mount Velus"
+    ],
+    [
+      "Ruby Medallion",
+      "Dragon Tempest"
+    ],
+    [
+      "Ruby Medallion",
+      "Firkraag, Cunning Instigator"
+    ],
+    [
+      "Ruby Medallion",
+      "Balefire Dragon"
+    ],
+    [
+      "Ruby Medallion",
+      "Call Forth the Tempest"
+    ],
+    [
+      "Ruby Medallion",
+      "Desert Were-Worm"
+    ],
+    [
+      "Ruby Medallion",
+      "Dragonologist"
+    ],
+    [
+      "Ruby Medallion",
+      "Hraesvelgr of the First Brood"
+    ],
+    [
+      "Ruby Medallion",
+      "Lathliss, Dragon Queen"
+    ],
+    [
+      "Ruby Medallion",
+      "Summon: Bahamut"
+    ],
+    [
+      "Ruby Medallion",
+      "Warstorm Surge"
+    ],
+    [
+      "Ruby Medallion",
+      "Will of the Temur"
+    ],
+    [
+      "Jeska's Will",
+      "Reflections of Littjara"
+    ],
+    [
+      "Jeska's Will",
+      "Cavern-Hoard Dragon"
+    ],
+    [
+      "Jeska's Will",
+      "Terror of Mount Velus"
+    ],
+    [
+      "Jeska's Will",
+      "Dragon Tempest"
+    ],
+    [
+      "Jeska's Will",
+      "Firkraag, Cunning Instigator"
+    ],
+    [
+      "Jeska's Will",
+      "Balefire Dragon"
+    ],
+    [
+      "Jeska's Will",
+      "Call Forth the Tempest"
+    ],
+    [
+      "Jeska's Will",
+      "Desert Were-Worm"
+    ],
+    [
+      "Jeska's Will",
+      "Dragonologist"
+    ],
+    [
+      "Jeska's Will",
+      "Hraesvelgr of the First Brood"
+    ],
+    [
+      "Jeska's Will",
+      "Lathliss, Dragon Queen"
+    ],
+    [
+      "Jeska's Will",
+      "Summon: Bahamut"
+    ],
+    [
+      "Jeska's Will",
+      "Warstorm Surge"
+    ],
+    [
+      "Jeska's Will",
+      "Will of the Temur"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Reflections of Littjara"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Cavern-Hoard Dragon"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Terror of Mount Velus"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Dragon Tempest"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Firkraag, Cunning Instigator"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Balefire Dragon"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Call Forth the Tempest"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Desert Were-Worm"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Dragonologist"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Hraesvelgr of the First Brood"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Lathliss, Dragon Queen"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Summon: Bahamut"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Warstorm Surge"
+    ],
+    [
+      "Drakuseth, Maw of Flames",
+      "Will of the Temur"
+    ],
+    [
+      "Stormscale Scion",
+      "Reflections of Littjara"
+    ],
+    [
+      "Stormscale Scion",
+      "Cavern-Hoard Dragon"
+    ],
+    [
+      "Stormscale Scion",
+      "Terror of Mount Velus"
+    ],
+    [
+      "Stormscale Scion",
+      "Dragon Tempest"
+    ],
+    [
+      "Stormscale Scion",
+      "Firkraag, Cunning Instigator"
+    ],
+    [
+      "Stormscale Scion",
+      "Balefire Dragon"
+    ],
+    [
+      "Stormscale Scion",
+      "Call Forth the Tempest"
+    ],
+    [
+      "Stormscale Scion",
+      "Desert Were-Worm"
+    ],
+    [
+      "Stormscale Scion",
+      "Dragonologist"
+    ],
+    [
+      "Stormscale Scion",
+      "Hraesvelgr of the First Brood"
+    ],
+    [
+      "Stormscale Scion",
+      "Lathliss, Dragon Queen"
+    ],
+    [
+      "Stormscale Scion",
+      "Summon: Bahamut"
+    ],
+    [
+      "Stormscale Scion",
+      "Warstorm Surge"
+    ],
+    [
+      "Stormscale Scion",
+      "Will of the Temur"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Reflections of Littjara"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Cavern-Hoard Dragon"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Terror of Mount Velus"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Dragon Tempest"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Firkraag, Cunning Instigator"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Balefire Dragon"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Call Forth the Tempest"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Desert Were-Worm"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Dragonologist"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Hraesvelgr of the First Brood"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Lathliss, Dragon Queen"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Summon: Bahamut"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Warstorm Surge"
+    ],
+    [
+      "Dragonspeaker Shaman",
+      "Will of the Temur"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Reflections of Littjara"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Cavern-Hoard Dragon"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Terror of Mount Velus"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Dragon Tempest"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Firkraag, Cunning Instigator"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Balefire Dragon"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Call Forth the Tempest"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Desert Were-Worm"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Dragonologist"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Hraesvelgr of the First Brood"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Lathliss, Dragon Queen"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Summon: Bahamut"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Warstorm Surge"
+    ],
+    [
+      "Tyrant's Familiar",
+      "Will of the Temur"
+    ],
+    [
+      "Knollspine Dragon",
+      "Reflections of Littjara"
+    ],
+    [
+      "Knollspine Dragon",
+      "Cavern-Hoard Dragon"
+    ],
+    [
+      "Knollspine Dragon",
+      "Terror of Mount Velus"
+    ],
+    [
+      "Knollspine Dragon",
+      "Dragon Tempest"
+    ],
+    [
+      "Knollspine Dragon",
+      "Firkraag, Cunning Instigator"
+    ],
+    [
+      "Knollspine Dragon",
+      "Balefire Dragon"
+    ],
+    [
+      "Knollspine Dragon",
+      "Call Forth the Tempest"
+    ],
+    [
+      "Knollspine Dragon",
+      "Desert Were-Worm"
+    ],
+    [
+      "Knollspine Dragon",
+      "Dragonologist"
+    ],
+    [
+      "Knollspine Dragon",
+      "Hraesvelgr of the First Brood"
+    ],
+    [
+      "Knollspine Dragon",
+      "Lathliss, Dragon Queen"
+    ],
+    [
+      "Knollspine Dragon",
+      "Summon: Bahamut"
+    ],
+    [
+      "Knollspine Dragon",
+      "Warstorm Surge"
+    ],
+    [
+      "Knollspine Dragon",
+      "Will of the Temur"
+    ]
+  ],
+  "seed": 6200000,
+  "screen": 30,
+  "final": 300,
+  "finalists": 4,
+  "planned_attempts": 4740,
+  "cap": 5000,
+  "selection_source": "b3-randomswap-goldspan Drawn N>=20; fixed cards excluded",
+  "out_source": "final N1000 lowest eligible Drawn plus all promoted cards"
+}

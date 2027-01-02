@@ -100,3 +100,14 @@ and does not guarantee both attackers survive or can attack.
 
 Focused tests: `test_goldspan_sequencing` (cost, copy, attack income, second
 main and restoration). No new statistical cohort was run for this change.
+
+## Rückkehr-Swaps B3, 2027-01-02
+
+Vandalblast, Ruby Medallion und Jeska's Will bleiben für künftige Tests vorgemerkt
+(siehe future_tests.json). Gemeinsam mit den fünf höchsten Drawn-WR-Kandidaten
+aus dem Goldspan-Swap-Pool wurden 14 zulässige OUT-Slots geprüft. Die
+Referenz war die finale N1000-Liste. 112 Paare erhielten N30, vier davon wurden
+auf N300 erweitert. Insgesamt 4’740 Versuche, 4’737 gültig, drei Rundenlimits.
+Die besten explorativen Ergebnisse waren Dragonspeaker Shaman und Vandalblast
+jeweils für Dragon Tempest. Die Auswahl und Erweiterung teilen Seeds und Daten.
+Keine Hauptlistenänderung. Details stehen in results/b3-return-swaps-20270102.

@@ -1,0 +1,7 @@
+{
+  "deck": "Sarkhan, Soul Aflame",
+  "bracket": "B3",
+  "user_requested_candidates": ["Vandalblast", "Ruby Medallion", "Jeska's Will"],
+  "latest_test": "b3-return-swaps-20270102",
+  "note": "Keep these candidates available for future targeted tests. No automatic mainboard changes."
+}
