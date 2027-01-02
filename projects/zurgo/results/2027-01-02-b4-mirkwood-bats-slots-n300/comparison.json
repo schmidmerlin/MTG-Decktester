@@ -1,0 +1,513 @@
+[
+  {
+    "cut": "Windcrag Siege",
+    "n": 300,
+    "attempts": 300,
+    "baseline_wins": 71,
+    "variant_wins": 73,
+    "baseline_wr": 23.666666666666668,
+    "variant_wr": 24.333333333333332,
+    "difference_pp": 0.67,
+    "paired_95_pp": [
+      -1.0,
+      2.67
+    ],
+    "outcomes": {
+      "loss": 227,
+      "win": 73
+    },
+    "bats_triggers": 158,
+    "metrics": {
+      "cut_drawn": {
+        "n": 54,
+        "wins": 10,
+        "wr": 18.51851851851852
+      },
+      "cut_played": {
+        "n": 48,
+        "wins": 10,
+        "wr": 20.833333333333332
+      },
+      "cut_t4": {
+        "n": 38,
+        "wins": 6,
+        "wr": 15.789473684210526
+      },
+      "bats_drawn": {
+        "n": 54,
+        "wins": 12,
+        "wr": 22.22222222222222
+      },
+      "bats_played": {
+        "n": 30,
+        "wins": 9,
+        "wr": 30.0
+      },
+      "bats_t4": {
+        "n": 38,
+        "wins": 6,
+        "wr": 15.789473684210526
+      }
+    }
+  },
+  {
+    "cut": "Caesar, Legion's Emperor",
+    "n": 300,
+    "attempts": 300,
+    "baseline_wins": 71,
+    "variant_wins": 75,
+    "baseline_wr": 23.666666666666668,
+    "variant_wr": 25.0,
+    "difference_pp": 1.33,
+    "paired_95_pp": [
+      0.33,
+      2.67
+    ],
+    "outcomes": {
+      "loss": 225,
+      "win": 75
+    },
+    "bats_triggers": 179,
+    "metrics": {
+      "cut_drawn": {
+        "n": 52,
+        "wins": 8,
+        "wr": 15.384615384615385
+      },
+      "cut_played": {
+        "n": 12,
+        "wins": 2,
+        "wr": 16.666666666666668
+      },
+      "cut_t4": {
+        "n": 31,
+        "wins": 4,
+        "wr": 12.903225806451612
+      },
+      "bats_drawn": {
+        "n": 52,
+        "wins": 12,
+        "wr": 23.076923076923077
+      },
+      "bats_played": {
+        "n": 19,
+        "wins": 9,
+        "wr": 47.36842105263158
+      },
+      "bats_t4": {
+        "n": 31,
+        "wins": 7,
+        "wr": 22.580645161290324
+      }
+    }
+  },
+  {
+    "cut": "Carrion Feeder",
+    "n": 300,
+    "attempts": 300,
+    "baseline_wins": 71,
+    "variant_wins": 74,
+    "baseline_wr": 23.666666666666668,
+    "variant_wr": 24.666666666666668,
+    "difference_pp": 1.0,
+    "paired_95_pp": [
+      -0.33,
+      2.67
+    ],
+    "outcomes": {
+      "loss": 226,
+      "win": 74
+    },
+    "bats_triggers": 198,
+    "metrics": {
+      "cut_drawn": {
+        "n": 48,
+        "wins": 8,
+        "wr": 16.666666666666668
+      },
+      "cut_played": {
+        "n": 48,
+        "wins": 9,
+        "wr": 18.75
+      },
+      "cut_t4": {
+        "n": 34,
+        "wins": 5,
+        "wr": 14.705882352941176
+      },
+      "bats_drawn": {
+        "n": 47,
+        "wins": 12,
+        "wr": 25.53191489361702
+      },
+      "bats_played": {
+        "n": 28,
+        "wins": 10,
+        "wr": 35.714285714285715
+      },
+      "bats_t4": {
+        "n": 33,
+        "wins": 9,
+        "wr": 27.272727272727273
+      }
+    }
+  },
+  {
+    "cut": "Lightning Greaves",
+    "n": 300,
+    "attempts": 300,
+    "baseline_wins": 71,
+    "variant_wins": 76,
+    "baseline_wr": 23.666666666666668,
+    "variant_wr": 25.333333333333332,
+    "difference_pp": 1.67,
+    "paired_95_pp": [
+      -0.33,
+      3.67
+    ],
+    "outcomes": {
+      "loss": 224,
+      "win": 76
+    },
+    "bats_triggers": 138,
+    "metrics": {
+      "cut_drawn": {
+        "n": 55,
+        "wins": 10,
+        "wr": 18.181818181818183
+      },
+      "cut_played": {
+        "n": 53,
+        "wins": 10,
+        "wr": 18.867924528301888
+      },
+      "cut_t4": {
+        "n": 33,
+        "wins": 3,
+        "wr": 9.090909090909092
+      },
+      "bats_drawn": {
+        "n": 55,
+        "wins": 15,
+        "wr": 27.272727272727273
+      },
+      "bats_played": {
+        "n": 25,
+        "wins": 11,
+        "wr": 44.0
+      },
+      "bats_t4": {
+        "n": 33,
+        "wins": 6,
+        "wr": 18.181818181818183
+      }
+    }
+  },
+  {
+    "cut": "Dire Tactics",
+    "n": 300,
+    "attempts": 300,
+    "baseline_wins": 71,
+    "variant_wins": 71,
+    "baseline_wr": 23.666666666666668,
+    "variant_wr": 23.666666666666668,
+    "difference_pp": 0.0,
+    "paired_95_pp": [
+      -1.33,
+      1.33
+    ],
+    "outcomes": {
+      "loss": 229,
+      "win": 71
+    },
+    "bats_triggers": 238,
+    "metrics": {
+      "cut_drawn": {
+        "n": 48,
+        "wins": 8,
+        "wr": 16.666666666666668
+      },
+      "cut_played": {
+        "n": 21,
+        "wins": 6,
+        "wr": 28.571428571428573
+      },
+      "cut_t4": {
+        "n": 36,
+        "wins": 7,
+        "wr": 19.444444444444443
+      },
+      "bats_drawn": {
+        "n": 48,
+        "wins": 8,
+        "wr": 16.666666666666668
+      },
+      "bats_played": {
+        "n": 20,
+        "wins": 7,
+        "wr": 35.0
+      },
+      "bats_t4": {
+        "n": 36,
+        "wins": 7,
+        "wr": 19.444444444444443
+      }
+    }
+  },
+  {
+    "cut": "Flare of Fortitude",
+    "n": 300,
+    "attempts": 300,
+    "baseline_wins": 71,
+    "variant_wins": 74,
+    "baseline_wr": 23.666666666666668,
+    "variant_wr": 24.666666666666668,
+    "difference_pp": 1.0,
+    "paired_95_pp": [
+      0.0,
+      2.33
+    ],
+    "outcomes": {
+      "loss": 226,
+      "win": 74
+    },
+    "bats_triggers": 242,
+    "metrics": {
+      "cut_drawn": {
+        "n": 58,
+        "wins": 14,
+        "wr": 24.137931034482758
+      },
+      "cut_played": {
+        "n": 13,
+        "wins": 1,
+        "wr": 7.6923076923076925
+      },
+      "cut_t4": {
+        "n": 38,
+        "wins": 6,
+        "wr": 15.789473684210526
+      },
+      "bats_drawn": {
+        "n": 56,
+        "wins": 15,
+        "wr": 26.785714285714285
+      },
+      "bats_played": {
+        "n": 28,
+        "wins": 13,
+        "wr": 46.42857142857143
+      },
+      "bats_t4": {
+        "n": 38,
+        "wins": 7,
+        "wr": 18.42105263157895
+      }
+    }
+  },
+  {
+    "cut": "Myrel, Shield of Argive",
+    "n": 300,
+    "attempts": 300,
+    "baseline_wins": 71,
+    "variant_wins": 73,
+    "baseline_wr": 23.666666666666668,
+    "variant_wr": 24.333333333333332,
+    "difference_pp": 0.67,
+    "paired_95_pp": [
+      -1.0,
+      2.33
+    ],
+    "outcomes": {
+      "loss": 227,
+      "win": 73
+    },
+    "bats_triggers": 218,
+    "metrics": {
+      "cut_drawn": {
+        "n": 52,
+        "wins": 12,
+        "wr": 23.076923076923077
+      },
+      "cut_played": {
+        "n": 29,
+        "wins": 8,
+        "wr": 27.586206896551722
+      },
+      "cut_t4": {
+        "n": 30,
+        "wins": 4,
+        "wr": 13.333333333333334
+      },
+      "bats_drawn": {
+        "n": 52,
+        "wins": 14,
+        "wr": 26.923076923076923
+      },
+      "bats_played": {
+        "n": 30,
+        "wins": 11,
+        "wr": 36.666666666666664
+      },
+      "bats_t4": {
+        "n": 30,
+        "wins": 4,
+        "wr": 13.333333333333334
+      }
+    }
+  },
+  {
+    "cut": "Phyrexian Altar",
+    "n": 300,
+    "attempts": 301,
+    "baseline_wins": 70,
+    "variant_wins": 71,
+    "baseline_wr": 23.333333333333332,
+    "variant_wr": 23.666666666666668,
+    "difference_pp": 0.33,
+    "paired_95_pp": [
+      -1.33,
+      2.0
+    ],
+    "outcomes": {
+      "loss": 229,
+      "win": 71,
+      "limit": 1
+    },
+    "bats_triggers": 211,
+    "metrics": {
+      "cut_drawn": {
+        "n": 55,
+        "wins": 16,
+        "wr": 29.09090909090909
+      },
+      "cut_played": {
+        "n": 46,
+        "wins": 14,
+        "wr": 30.434782608695652
+      },
+      "cut_t4": {
+        "n": 36,
+        "wins": 10,
+        "wr": 27.77777777777778
+      },
+      "bats_drawn": {
+        "n": 53,
+        "wins": 17,
+        "wr": 32.075471698113205
+      },
+      "bats_played": {
+        "n": 28,
+        "wins": 12,
+        "wr": 42.857142857142854
+      },
+      "bats_t4": {
+        "n": 34,
+        "wins": 9,
+        "wr": 26.470588235294116
+      }
+    }
+  },
+  {
+    "cut": "Arcane Signet",
+    "n": 300,
+    "attempts": 300,
+    "baseline_wins": 71,
+    "variant_wins": 73,
+    "baseline_wr": 23.666666666666668,
+    "variant_wr": 24.333333333333332,
+    "difference_pp": 0.67,
+    "paired_95_pp": [
+      -1.0,
+      2.67
+    ],
+    "outcomes": {
+      "loss": 227,
+      "win": 73
+    },
+    "bats_triggers": 200,
+    "metrics": {
+      "cut_drawn": {
+        "n": 55,
+        "wins": 13,
+        "wr": 23.636363636363637
+      },
+      "cut_played": {
+        "n": 46,
+        "wins": 12,
+        "wr": 26.08695652173913
+      },
+      "cut_t4": {
+        "n": 38,
+        "wins": 8,
+        "wr": 21.05263157894737
+      },
+      "bats_drawn": {
+        "n": 54,
+        "wins": 15,
+        "wr": 27.77777777777778
+      },
+      "bats_played": {
+        "n": 28,
+        "wins": 12,
+        "wr": 42.857142857142854
+      },
+      "bats_t4": {
+        "n": 37,
+        "wins": 10,
+        "wr": 27.027027027027028
+      }
+    }
+  },
+  {
+    "cut": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+    "n": 300,
+    "attempts": 300,
+    "baseline_wins": 71,
+    "variant_wins": 73,
+    "baseline_wr": 23.666666666666668,
+    "variant_wr": 24.333333333333332,
+    "difference_pp": 0.67,
+    "paired_95_pp": [
+      -0.67,
+      2.0
+    ],
+    "outcomes": {
+      "loss": 227,
+      "win": 73
+    },
+    "bats_triggers": 137,
+    "metrics": {
+      "cut_drawn": {
+        "n": 48,
+        "wins": 9,
+        "wr": 18.75
+      },
+      "cut_played": {
+        "n": 35,
+        "wins": 9,
+        "wr": 25.714285714285715
+      },
+      "cut_t4": {
+        "n": 32,
+        "wins": 4,
+        "wr": 12.5
+      },
+      "bats_drawn": {
+        "n": 47,
+        "wins": 11,
+        "wr": 23.404255319148938
+      },
+      "bats_played": {
+        "n": 23,
+        "wins": 8,
+        "wr": 34.78260869565217
+      },
+      "bats_t4": {
+        "n": 31,
+        "wins": 5,
+        "wr": 16.129032258064516
+      }
+    }
+  }
+]

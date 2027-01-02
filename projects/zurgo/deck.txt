@@ -99,6 +99,7 @@
 1 Yawgmoth, Thran Physician
 
 [Testboard]
+1 Mirkwood Bats
 1 Zulaport Cutthroat
 1 Abrade
 1 Aggravated Assault

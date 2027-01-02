@@ -1,0 +1,17 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Zurgo B4 \u00b7 Mirkwood Bats slots N300",
+  "completed": 300,
+  "wins": 71,
+  "overall_wr": 23.666666666666668,
+  "overall_lo": 19.208870391653036,
+  "overall_hi": 28.790326092839713,
+  "outcomes": {
+    "loss": 229,
+    "win": 71
+  },
+  "technical_limits": 0,
+  "description": "Card table shows the first 300 valid baseline games. Ten matched slot tests are shown above.",
+  "variants": 10,
+  "variant_valid_games": 3000
+}

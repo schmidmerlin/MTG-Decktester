@@ -632,6 +632,8 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
             name = self.name(entering)
             for source in list(self.pieces(0)):
                 n = self.name(source)
+                if n == 'Mirkwood Bats' and entering.token and self.owner(entering) == 0:
+                    self.queue_ability(source, n, lambda: self.hit_all(1))
                 if entering.kind == 'unit' and n == 'Impact Tremors':
                     for _ in range(self.trigger_count(source)):
                         self.push(n, lambda s=source: self.hit_all(1, damage=True, source=s))
@@ -686,6 +688,11 @@ class SideboardRules(OpponentRepresentation, OpponentObjects):
         with self.event_batch():
             results = super().remove_many(events)
             for (x, mode, cause, actor), (owner, unit, artifact), ok in zip(events, before, results):
+                if ok and mode == 'sacrifice' and owner == 0 and x.token:
+                    for source, name, count in sources:
+                        if name == 'Mirkwood Bats':
+                            for _ in range(count):
+                                self.push(name, lambda: self.hit_all(1))
                 if ok and mode != 'phase':
                     external = self.foreign_keys.get(self.ids.get(x.uid)) if owner == 0 else getattr(x, 'opponent_card', None)
                     if external is not None:

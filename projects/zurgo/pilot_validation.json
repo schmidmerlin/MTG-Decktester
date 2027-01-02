@@ -628,6 +628,17 @@
         "projects/zurgo/zulaport_path_tests.py::ZulaportPathTests.test_opponent_death_and_exile_do_not_trigger",
         "projects/zurgo/zulaport_path_tests.py::ZulaportPathTests.test_sacrifice_triggers_drain_and_life_gain"
       ]
+    },
+    "Mirkwood Bats": {
+      "rules": [
+        "projects/zurgo/sideboard_rules.py"
+      ],
+      "tests": [
+        "projects/zurgo/mirkwood_bats_tests.py::MirkwoodBatsTests.test_cast_and_create_creature_and_treasure",
+        "projects/zurgo/mirkwood_bats_tests.py::MirkwoodBatsTests.test_sacrifice_token_only",
+        "projects/zurgo/mirkwood_bats_tests.py::MirkwoodBatsTests.test_death_and_opponent_tokens_do_not_trigger",
+        "projects/zurgo/mirkwood_bats_tests.py::MirkwoodBatsTests.test_batch_and_delney"
+      ]
     }
   }
 }

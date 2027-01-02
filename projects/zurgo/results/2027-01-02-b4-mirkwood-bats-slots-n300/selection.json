@@ -1,0 +1,40 @@
+{
+  "type": "matched single swaps",
+  "incoming": "Mirkwood Bats",
+  "cuts": [
+    "Windcrag Siege",
+    "Caesar, Legion's Emperor",
+    "Carrion Feeder",
+    "Lightning Greaves",
+    "Dire Tactics",
+    "Flare of Fortitude",
+    "Myrel, Shield of Argive",
+    "Phyrexian Altar",
+    "Arcane Signet",
+    "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger"
+  ],
+  "protected": [
+    "Ainok Strike Leader",
+    "Aurelia, the Warleader",
+    "Blade Historian",
+    "Blood Artist",
+    "Bolas's Citadel",
+    "Charismatic Conqueror",
+    "Dark Ritual",
+    "Dollmaker's Shop // Porcelain Gallery",
+    "Elspeth, Storm Slayer",
+    "Endless Foot Assault",
+    "Flawless Maneuver",
+    "Gamble",
+    "General Kreat, the Boltbringer",
+    "Hammers of Moradin",
+    "Karlach, Fury of Avernus",
+    "Pitiless Plunderer",
+    "Ragavan, Nimble Pilferer",
+    "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+    "Teferi's Protection",
+    "Untimely Malfunction",
+    "Warleader's Call",
+    "Warren Soultrader"
+  ]
+}
