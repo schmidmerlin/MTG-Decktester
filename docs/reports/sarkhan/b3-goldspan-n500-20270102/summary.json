@@ -1,0 +1,21 @@
+{
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "report_title": "Sarkhan · B3 · N500",
+  "description": "Feste Liste mit überarbeiteter Goldspan-Sequenzierung. 500 Versuche gegen B3, 496 gültig.",
+  "outcomes": {
+    "B3 win": 193,
+    "B3 draw": 4,
+    "B3 loss": 299,
+    "B3 limit": 4
+  },
+  "valid": 496,
+  "win_rate": 38.91129032258065,
+  "technical_limits": {
+    "technical_aborts_final": 0,
+    "round_limits": 4
+  },
+  "wilson_95": [
+    34.72150669810337,
+    43.27151527739869
+  ]
+}

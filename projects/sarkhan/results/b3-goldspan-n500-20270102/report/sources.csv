@@ -1,0 +1,1113 @@
+bracket,card,origin,source,n,wins,wr
+B3,An Offer You Can't Refuse,natural,Ancient Silver Dragon,9,8,88.88888888888889
+B3,An Offer You Can't Refuse,natural,Arcane Denial,1,0,0.0
+B3,An Offer You Can't Refuse,natural,Kindred Discovery,12,9,75.0
+B3,An Offer You Can't Refuse,natural,Rhystic Study,2,1,50.0
+B3,An Offer You Can't Refuse,natural,Roiling Dragonstorm,2,0,0.0
+B3,An Offer You Can't Refuse,natural,Shimmer Dragon,1,1,100.0
+B3,An Offer You Can't Refuse,natural,Valakut Awakening,1,1,100.0
+B3,An Offer You Can't Refuse,natural,opening,38,18,47.36842105263158
+B3,An Offer You Can't Refuse,natural,turn,46,12,26.08695652173913
+B3,Ancient Copper Dragon,Tutor Draw,Herald's Horn,3,2,66.66666666666667
+B3,Ancient Copper Dragon,natural,Ancient Silver Dragon,6,5,83.33333333333333
+B3,Ancient Copper Dragon,natural,Arcane Denial,1,0,0.0
+B3,Ancient Copper Dragon,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Ancient Copper Dragon,natural,Kindred Discovery,10,8,80.0
+B3,Ancient Copper Dragon,natural,Mystic Remora,1,1,100.0
+B3,Ancient Copper Dragon,natural,Rhystic Study,2,1,50.0
+B3,Ancient Copper Dragon,natural,Roiling Dragonstorm,2,2,100.0
+B3,Ancient Copper Dragon,natural,Seize the Spoils,1,0,0.0
+B3,Ancient Copper Dragon,natural,Shimmer Dragon,2,2,100.0
+B3,Ancient Copper Dragon,natural,opening,32,14,43.75
+B3,Ancient Copper Dragon,natural,turn,42,20,47.61904761904762
+B3,Ancient Silver Dragon,Tutor Draw,Herald's Horn,3,1,33.333333333333336
+B3,Ancient Silver Dragon,Tutor Draw,Maelstrom of the Spirit Dragon,11,3,27.272727272727273
+B3,Ancient Silver Dragon,natural,Arcane Denial,1,0,0.0
+B3,Ancient Silver Dragon,natural,"Firkraag, Cunning Instigator",1,0,0.0
+B3,Ancient Silver Dragon,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Ancient Silver Dragon,natural,Kindred Discovery,8,6,75.0
+B3,Ancient Silver Dragon,natural,Marang River Regent,2,0,0.0
+B3,Ancient Silver Dragon,natural,Mystic Remora,1,0,0.0
+B3,Ancient Silver Dragon,natural,Rhystic Study,7,5,71.42857142857143
+B3,Ancient Silver Dragon,natural,Roiling Dragonstorm,2,2,100.0
+B3,Ancient Silver Dragon,natural,Sea Gate Restoration,1,1,100.0
+B3,Ancient Silver Dragon,natural,Seize the Spoils,3,0,0.0
+B3,Ancient Silver Dragon,natural,opening,24,15,62.5
+B3,Ancient Silver Dragon,natural,turn,51,24,47.05882352941177
+B3,Arcane Denial,natural,Ancient Silver Dragon,6,6,100.0
+B3,Arcane Denial,natural,Astral Dragon,1,1,100.0
+B3,Arcane Denial,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Arcane Denial,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Arcane Denial,natural,Kindred Discovery,14,9,64.28571428571429
+B3,Arcane Denial,natural,Mystic Remora,1,1,100.0
+B3,Arcane Denial,natural,Rhystic Study,1,1,100.0
+B3,Arcane Denial,natural,Roiling Dragonstorm,1,0,0.0
+B3,Arcane Denial,natural,Shimmer Dragon,1,1,100.0
+B3,Arcane Denial,natural,Valakut Awakening,1,0,0.0
+B3,Arcane Denial,natural,opening,33,14,42.42424242424242
+B3,Arcane Denial,natural,turn,38,14,36.8421052631579
+B3,Arcane Signet,natural,Ancient Silver Dragon,9,7,77.77777777777777
+B3,Arcane Signet,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Arcane Signet,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Arcane Signet,natural,Kindred Discovery,15,10,66.66666666666667
+B3,Arcane Signet,natural,Marang River Regent,1,1,100.0
+B3,Arcane Signet,natural,Mystic Remora,2,0,0.0
+B3,Arcane Signet,natural,Rhystic Study,6,2,33.333333333333336
+B3,Arcane Signet,natural,Roiling Dragonstorm,2,0,0.0
+B3,Arcane Signet,natural,Seize the Spoils,3,2,66.66666666666667
+B3,Arcane Signet,natural,Shimmer Dragon,1,1,100.0
+B3,Arcane Signet,natural,Utvara Hellkite,1,1,100.0
+B3,Arcane Signet,natural,opening,31,10,32.25806451612903
+B3,Arcane Signet,natural,turn,33,10,30.303030303030305
+B3,Arena of Glory,natural,Ancient Silver Dragon,12,12,100.0
+B3,Arena of Glory,natural,Kindred Discovery,16,10,62.5
+B3,Arena of Glory,natural,Mystic Remora,1,0,0.0
+B3,Arena of Glory,natural,Rhystic Study,3,2,66.66666666666667
+B3,Arena of Glory,natural,Roiling Dragonstorm,3,3,100.0
+B3,Arena of Glory,natural,Shimmer Dragon,1,1,100.0
+B3,Arena of Glory,natural,opening,37,13,35.13513513513514
+B3,Arena of Glory,natural,turn,43,18,41.86046511627907
+B3,Astral Dragon,Tutor Draw,Herald's Horn,4,0,0.0
+B3,Astral Dragon,Tutor Draw,Maelstrom of the Spirit Dragon,2,2,100.0
+B3,Astral Dragon,natural,Ancient Silver Dragon,13,12,92.3076923076923
+B3,Astral Dragon,natural,Kindred Discovery,10,8,80.0
+B3,Astral Dragon,natural,Mystic Remora,3,1,33.333333333333336
+B3,Astral Dragon,natural,Rhystic Study,3,2,66.66666666666667
+B3,Astral Dragon,natural,Roiling Dragonstorm,1,1,100.0
+B3,Astral Dragon,natural,Seize the Spoils,1,1,100.0
+B3,Astral Dragon,natural,Shimmer Dragon,1,1,100.0
+B3,Astral Dragon,natural,Valakut Awakening,1,0,0.0
+B3,Astral Dragon,natural,opening,46,16,34.78260869565217
+B3,Astral Dragon,natural,turn,41,14,34.146341463414636
+B3,Blasphemous Act,natural,Ancient Silver Dragon,7,6,85.71428571428571
+B3,Blasphemous Act,natural,Arcane Denial,1,1,100.0
+B3,Blasphemous Act,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Blasphemous Act,natural,"Firkraag, Cunning Instigator",1,0,0.0
+B3,Blasphemous Act,natural,"Iymrith, Desert Doom",2,0,0.0
+B3,Blasphemous Act,natural,Kindred Discovery,8,4,50.0
+B3,Blasphemous Act,natural,Marang River Regent,1,1,100.0
+B3,Blasphemous Act,natural,Mystic Remora,2,1,50.0
+B3,Blasphemous Act,natural,Rhystic Study,4,4,100.0
+B3,Blasphemous Act,natural,Roiling Dragonstorm,3,2,66.66666666666667
+B3,Blasphemous Act,natural,Shimmer Dragon,1,1,100.0
+B3,Blasphemous Act,natural,Utvara Hellkite,1,1,100.0
+B3,Blasphemous Act,natural,Valakut Awakening,1,0,0.0
+B3,Blasphemous Act,natural,opening,30,16,53.333333333333336
+B3,Blasphemous Act,natural,turn,52,23,44.23076923076923
+B3,Bonehoard Dracosaur,Tutor Draw,Herald's Horn,4,3,75.0
+B3,Bonehoard Dracosaur,natural,Ancient Silver Dragon,11,7,63.63636363636363
+B3,Bonehoard Dracosaur,natural,Kindred Discovery,10,5,50.0
+B3,Bonehoard Dracosaur,natural,Marang River Regent,1,1,100.0
+B3,Bonehoard Dracosaur,natural,Seize the Spoils,3,2,66.66666666666667
+B3,Bonehoard Dracosaur,natural,Shimmer Dragon,1,1,100.0
+B3,Bonehoard Dracosaur,natural,Valakut Awakening,1,0,0.0
+B3,Bonehoard Dracosaur,natural,opening,36,21,58.333333333333336
+B3,Bonehoard Dracosaur,natural,turn,38,20,52.63157894736842
+B3,Carnelian Orb of Dragonkind,natural,Ancient Silver Dragon,5,3,60.0
+B3,Carnelian Orb of Dragonkind,natural,Arcane Denial,1,1,100.0
+B3,Carnelian Orb of Dragonkind,natural,Astral Dragon,2,2,100.0
+B3,Carnelian Orb of Dragonkind,natural,Frostcliff Siege,1,1,100.0
+B3,Carnelian Orb of Dragonkind,natural,Kindred Discovery,18,13,72.22222222222223
+B3,Carnelian Orb of Dragonkind,natural,Mystic Remora,1,1,100.0
+B3,Carnelian Orb of Dragonkind,natural,Rhystic Study,3,2,66.66666666666667
+B3,Carnelian Orb of Dragonkind,natural,Roiling Dragonstorm,2,0,0.0
+B3,Carnelian Orb of Dragonkind,natural,Seize the Spoils,2,0,0.0
+B3,Carnelian Orb of Dragonkind,natural,Shimmer Dragon,1,0,0.0
+B3,Carnelian Orb of Dragonkind,natural,Valakut Awakening,1,0,0.0
+B3,Carnelian Orb of Dragonkind,natural,opening,36,12,33.333333333333336
+B3,Carnelian Orb of Dragonkind,natural,turn,34,12,35.294117647058826
+B3,Cascade Bluffs,natural,Ancient Silver Dragon,9,7,77.77777777777777
+B3,Cascade Bluffs,natural,Fiery Islet,1,1,100.0
+B3,Cascade Bluffs,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Cascade Bluffs,natural,Kindred Discovery,11,8,72.72727272727273
+B3,Cascade Bluffs,natural,Mystic Remora,1,0,0.0
+B3,Cascade Bluffs,natural,Rhystic Study,5,2,40.0
+B3,Cascade Bluffs,natural,Roiling Dragonstorm,3,1,33.333333333333336
+B3,Cascade Bluffs,natural,Seize the Spoils,1,1,100.0
+B3,Cascade Bluffs,natural,Utvara Hellkite,1,1,100.0
+B3,Cascade Bluffs,natural,opening,35,18,51.42857142857143
+B3,Cascade Bluffs,natural,turn,36,17,47.22222222222222
+B3,Cavern of Souls,natural,Ancient Silver Dragon,7,7,100.0
+B3,Cavern of Souls,natural,Arcane Denial,1,1,100.0
+B3,Cavern of Souls,natural,Cavern-Hoard Dragon,4,3,75.0
+B3,Cavern of Souls,natural,Kindred Discovery,13,9,69.23076923076923
+B3,Cavern of Souls,natural,Rhystic Study,4,4,100.0
+B3,Cavern of Souls,natural,Seize the Spoils,1,1,100.0
+B3,Cavern of Souls,natural,opening,35,12,34.285714285714285
+B3,Cavern of Souls,natural,turn,48,28,58.333333333333336
+B3,Cavern-Hoard Dragon,Tutor Draw,Herald's Horn,3,2,66.66666666666667
+B3,Cavern-Hoard Dragon,Tutor Draw,Maelstrom of the Spirit Dragon,66,23,34.84848484848485
+B3,Cavern-Hoard Dragon,natural,Ancient Silver Dragon,11,9,81.81818181818181
+B3,Cavern-Hoard Dragon,natural,Frostcliff Siege,1,0,0.0
+B3,Cavern-Hoard Dragon,natural,"Iymrith, Desert Doom",1,0,0.0
+B3,Cavern-Hoard Dragon,natural,Kindred Discovery,8,5,62.5
+B3,Cavern-Hoard Dragon,natural,Mystic Remora,1,0,0.0
+B3,Cavern-Hoard Dragon,natural,Rhystic Study,1,0,0.0
+B3,Cavern-Hoard Dragon,natural,Roiling Dragonstorm,2,1,50.0
+B3,Cavern-Hoard Dragon,natural,Seize the Spoils,1,1,100.0
+B3,Cavern-Hoard Dragon,natural,Shimmer Dragon,1,1,100.0
+B3,Cavern-Hoard Dragon,natural,Utvara Hellkite,1,1,100.0
+B3,Cavern-Hoard Dragon,natural,opening,44,16,36.36363636363637
+B3,Cavern-Hoard Dragon,natural,turn,37,20,54.054054054054056
+B3,Command Tower,natural,Ancient Silver Dragon,10,8,80.0
+B3,Command Tower,natural,Fiery Islet,1,1,100.0
+B3,Command Tower,natural,Frostcliff Siege,1,0,0.0
+B3,Command Tower,natural,Kindred Discovery,7,4,57.142857142857146
+B3,Command Tower,natural,Marang River Regent,1,1,100.0
+B3,Command Tower,natural,Mystic Remora,3,1,33.333333333333336
+B3,Command Tower,natural,Rhystic Study,3,2,66.66666666666667
+B3,Command Tower,natural,Roiling Dragonstorm,6,2,33.333333333333336
+B3,Command Tower,natural,Seize the Spoils,2,0,0.0
+B3,Command Tower,natural,Shimmer Dragon,1,1,100.0
+B3,Command Tower,natural,Valakut Awakening,1,0,0.0
+B3,Command Tower,natural,opening,47,22,46.808510638297875
+B3,Command Tower,natural,turn,50,18,36.0
+B3,Cori Mountain Monastery,natural,Ancient Silver Dragon,9,8,88.88888888888889
+B3,Cori Mountain Monastery,natural,Astral Dragon,1,1,100.0
+B3,Cori Mountain Monastery,natural,Cavern-Hoard Dragon,2,1,50.0
+B3,Cori Mountain Monastery,natural,Fiery Islet,1,1,100.0
+B3,Cori Mountain Monastery,natural,"Iymrith, Desert Doom",3,1,33.333333333333336
+B3,Cori Mountain Monastery,natural,Kindred Discovery,19,12,63.1578947368421
+B3,Cori Mountain Monastery,natural,Marang River Regent,1,1,100.0
+B3,Cori Mountain Monastery,natural,Mystic Remora,1,0,0.0
+B3,Cori Mountain Monastery,natural,Rhystic Study,4,1,25.0
+B3,Cori Mountain Monastery,natural,Roiling Dragonstorm,3,3,100.0
+B3,Cori Mountain Monastery,natural,Seize the Spoils,2,1,50.0
+B3,Cori Mountain Monastery,natural,Utvara Hellkite,1,1,100.0
+B3,Cori Mountain Monastery,natural,opening,27,6,22.22222222222222
+B3,Cori Mountain Monastery,natural,turn,49,25,51.02040816326531
+B3,Counterspell,natural,Ancient Silver Dragon,8,7,87.5
+B3,Counterspell,natural,Arcane Denial,1,0,0.0
+B3,Counterspell,natural,Cavern-Hoard Dragon,3,2,66.66666666666667
+B3,Counterspell,natural,"Iymrith, Desert Doom",1,0,0.0
+B3,Counterspell,natural,Kindred Discovery,16,11,68.75
+B3,Counterspell,natural,Marang River Regent,1,0,0.0
+B3,Counterspell,natural,Mystic Remora,1,1,100.0
+B3,Counterspell,natural,Rhystic Study,3,3,100.0
+B3,Counterspell,natural,Roiling Dragonstorm,3,1,33.333333333333336
+B3,Counterspell,natural,Seize the Spoils,2,1,50.0
+B3,Counterspell,natural,Shimmer Dragon,1,1,100.0
+B3,Counterspell,natural,Utvara Hellkite,1,1,100.0
+B3,Counterspell,natural,Valakut Awakening,1,0,0.0
+B3,Counterspell,natural,opening,36,10,27.77777777777778
+B3,Counterspell,natural,turn,37,17,45.945945945945944
+B3,Cyclonic Rift,natural,Ancient Silver Dragon,10,7,70.0
+B3,Cyclonic Rift,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Cyclonic Rift,natural,Frostcliff Siege,2,2,100.0
+B3,Cyclonic Rift,natural,"Iymrith, Desert Doom",3,2,66.66666666666667
+B3,Cyclonic Rift,natural,Kindred Discovery,12,8,66.66666666666667
+B3,Cyclonic Rift,natural,Marang River Regent,1,0,0.0
+B3,Cyclonic Rift,natural,Mystic Remora,2,1,50.0
+B3,Cyclonic Rift,natural,Rhystic Study,2,2,100.0
+B3,Cyclonic Rift,natural,Roiling Dragonstorm,2,0,0.0
+B3,Cyclonic Rift,natural,Shimmer Dragon,1,1,100.0
+B3,Cyclonic Rift,natural,opening,41,13,31.70731707317073
+B3,Cyclonic Rift,natural,turn,39,23,58.97435897435897
+B3,Deflecting Swat,natural,Ancient Silver Dragon,11,7,63.63636363636363
+B3,Deflecting Swat,natural,Arcane Denial,1,0,0.0
+B3,Deflecting Swat,natural,Cavern-Hoard Dragon,2,2,100.0
+B3,Deflecting Swat,natural,"Firkraag, Cunning Instigator",1,1,100.0
+B3,Deflecting Swat,natural,Frostcliff Siege,1,0,0.0
+B3,Deflecting Swat,natural,Kindred Discovery,13,9,69.23076923076923
+B3,Deflecting Swat,natural,Mystic Remora,1,0,0.0
+B3,Deflecting Swat,natural,Rhystic Study,2,2,100.0
+B3,Deflecting Swat,natural,Roiling Dragonstorm,2,1,50.0
+B3,Deflecting Swat,natural,Seize the Spoils,1,0,0.0
+B3,Deflecting Swat,natural,opening,39,15,38.46153846153846
+B3,Deflecting Swat,natural,turn,39,18,46.15384615384615
+B3,Desolation of Smaug,natural,Ancient Silver Dragon,7,7,100.0
+B3,Desolation of Smaug,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Desolation of Smaug,natural,Frostcliff Siege,1,1,100.0
+B3,Desolation of Smaug,natural,Kindred Discovery,11,7,63.63636363636363
+B3,Desolation of Smaug,natural,Marang River Regent,1,0,0.0
+B3,Desolation of Smaug,natural,Mystic Remora,3,2,66.66666666666667
+B3,Desolation of Smaug,natural,Rhystic Study,6,3,50.0
+B3,Desolation of Smaug,natural,Roiling Dragonstorm,3,0,0.0
+B3,Desolation of Smaug,natural,Seize the Spoils,3,2,66.66666666666667
+B3,Desolation of Smaug,natural,Shimmer Dragon,1,0,0.0
+B3,Desolation of Smaug,natural,Utvara Hellkite,1,1,100.0
+B3,Desolation of Smaug,natural,opening,30,13,43.333333333333336
+B3,Desolation of Smaug,natural,turn,55,18,32.72727272727273
+B3,Draconic Visitor,Tutor Draw,Herald's Horn,2,1,50.0
+B3,Draconic Visitor,natural,Ancient Silver Dragon,7,7,100.0
+B3,Draconic Visitor,natural,Arcane Denial,1,1,100.0
+B3,Draconic Visitor,natural,Astral Dragon,1,0,0.0
+B3,Draconic Visitor,natural,Fiery Islet,1,0,0.0
+B3,Draconic Visitor,natural,Frostcliff Siege,1,1,100.0
+B3,Draconic Visitor,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Draconic Visitor,natural,Kindred Discovery,12,7,58.333333333333336
+B3,Draconic Visitor,natural,Mystic Remora,2,1,50.0
+B3,Draconic Visitor,natural,Rhystic Study,4,3,75.0
+B3,Draconic Visitor,natural,Roiling Dragonstorm,1,1,100.0
+B3,Draconic Visitor,natural,Shimmer Dragon,1,1,100.0
+B3,Draconic Visitor,natural,Valakut Awakening,1,0,0.0
+B3,Draconic Visitor,natural,opening,35,11,31.428571428571427
+B3,Draconic Visitor,natural,turn,46,20,43.47826086956522
+B3,Dragon Tempest,natural,Ancient Silver Dragon,10,9,90.0
+B3,Dragon Tempest,natural,Arcane Denial,1,0,0.0
+B3,Dragon Tempest,natural,Fiery Islet,1,0,0.0
+B3,Dragon Tempest,natural,"Iymrith, Desert Doom",1,0,0.0
+B3,Dragon Tempest,natural,Kindred Discovery,15,9,60.0
+B3,Dragon Tempest,natural,Marang River Regent,2,0,0.0
+B3,Dragon Tempest,natural,Mystic Remora,1,0,0.0
+B3,Dragon Tempest,natural,Rhystic Study,5,4,80.0
+B3,Dragon Tempest,natural,Roiling Dragonstorm,3,2,66.66666666666667
+B3,Dragon Tempest,natural,Sea Gate Restoration,1,1,100.0
+B3,Dragon Tempest,natural,Seize the Spoils,2,0,0.0
+B3,Dragon Tempest,natural,Shimmer Dragon,3,2,66.66666666666667
+B3,Dragon Tempest,natural,Valakut Awakening,2,0,0.0
+B3,Dragon Tempest,natural,opening,38,12,31.57894736842105
+B3,Dragon Tempest,natural,turn,50,22,44.0
+B3,"Dragonhawk, Fate's Tempest",Tutor Draw,Herald's Horn,3,0,0.0
+B3,"Dragonhawk, Fate's Tempest",natural,Ancient Silver Dragon,9,9,100.0
+B3,"Dragonhawk, Fate's Tempest",natural,Cavern-Hoard Dragon,1,1,100.0
+B3,"Dragonhawk, Fate's Tempest",natural,Frostcliff Siege,2,0,0.0
+B3,"Dragonhawk, Fate's Tempest",natural,"Iymrith, Desert Doom",1,0,0.0
+B3,"Dragonhawk, Fate's Tempest",natural,Kindred Discovery,15,11,73.33333333333333
+B3,"Dragonhawk, Fate's Tempest",natural,Marang River Regent,1,1,100.0
+B3,"Dragonhawk, Fate's Tempest",natural,Mystic Remora,1,0,0.0
+B3,"Dragonhawk, Fate's Tempest",natural,Roiling Dragonstorm,2,0,0.0
+B3,"Dragonhawk, Fate's Tempest",natural,Seize the Spoils,1,0,0.0
+B3,"Dragonhawk, Fate's Tempest",natural,Shimmer Dragon,1,0,0.0
+B3,"Dragonhawk, Fate's Tempest",natural,Valakut Awakening,1,1,100.0
+B3,"Dragonhawk, Fate's Tempest",natural,opening,23,11,47.82608695652174
+B3,"Dragonhawk, Fate's Tempest",natural,turn,40,19,47.5
+B3,Dragonlord's Servant,natural,Ancient Silver Dragon,4,3,75.0
+B3,Dragonlord's Servant,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Dragonlord's Servant,natural,Fiery Islet,2,1,50.0
+B3,Dragonlord's Servant,natural,Frostcliff Siege,1,1,100.0
+B3,Dragonlord's Servant,natural,"Iymrith, Desert Doom",1,0,0.0
+B3,Dragonlord's Servant,natural,Kindred Discovery,13,10,76.92307692307692
+B3,Dragonlord's Servant,natural,Marang River Regent,1,1,100.0
+B3,Dragonlord's Servant,natural,Mystic Remora,3,1,33.333333333333336
+B3,Dragonlord's Servant,natural,Rhystic Study,2,1,50.0
+B3,Dragonlord's Servant,natural,Roiling Dragonstorm,1,0,0.0
+B3,Dragonlord's Servant,natural,Seize the Spoils,1,0,0.0
+B3,Dragonlord's Servant,natural,Shimmer Dragon,1,1,100.0
+B3,Dragonlord's Servant,natural,Utvara Hellkite,1,1,100.0
+B3,Dragonlord's Servant,natural,Valakut Awakening,1,1,100.0
+B3,Dragonlord's Servant,natural,opening,38,15,39.473684210526315
+B3,Dragonlord's Servant,natural,turn,47,27,57.4468085106383
+B3,Fellwar Stone,natural,Ancient Silver Dragon,5,4,80.0
+B3,Fellwar Stone,natural,"Firkraag, Cunning Instigator",1,1,100.0
+B3,Fellwar Stone,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Fellwar Stone,natural,Kindred Discovery,17,12,70.58823529411765
+B3,Fellwar Stone,natural,Marang River Regent,1,0,0.0
+B3,Fellwar Stone,natural,Mystic Remora,2,1,50.0
+B3,Fellwar Stone,natural,Rhystic Study,2,0,0.0
+B3,Fellwar Stone,natural,Roiling Dragonstorm,4,2,50.0
+B3,Fellwar Stone,natural,Seize the Spoils,1,1,100.0
+B3,Fellwar Stone,natural,Shimmer Dragon,3,3,100.0
+B3,Fellwar Stone,natural,opening,33,16,48.484848484848484
+B3,Fellwar Stone,natural,turn,50,22,44.0
+B3,Fiery Islet,natural,Ancient Silver Dragon,9,8,88.88888888888889
+B3,Fiery Islet,natural,Frostcliff Siege,1,1,100.0
+B3,Fiery Islet,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Fiery Islet,natural,Kindred Discovery,15,10,66.66666666666667
+B3,Fiery Islet,natural,Mystic Remora,1,1,100.0
+B3,Fiery Islet,natural,Rhystic Study,1,1,100.0
+B3,Fiery Islet,natural,Roiling Dragonstorm,7,4,57.142857142857146
+B3,Fiery Islet,natural,Utvara Hellkite,2,2,100.0
+B3,Fiery Islet,natural,opening,32,9,28.125
+B3,Fiery Islet,natural,turn,40,13,32.5
+B3,"Firkraag, Cunning Instigator",Tutor Draw,Herald's Horn,7,4,57.142857142857146
+B3,"Firkraag, Cunning Instigator",natural,Ancient Silver Dragon,12,9,75.0
+B3,"Firkraag, Cunning Instigator",natural,Cavern-Hoard Dragon,1,0,0.0
+B3,"Firkraag, Cunning Instigator",natural,"Iymrith, Desert Doom",1,0,0.0
+B3,"Firkraag, Cunning Instigator",natural,Kindred Discovery,12,10,83.33333333333333
+B3,"Firkraag, Cunning Instigator",natural,Mystic Remora,3,1,33.333333333333336
+B3,"Firkraag, Cunning Instigator",natural,Rhystic Study,2,1,50.0
+B3,"Firkraag, Cunning Instigator",natural,Roiling Dragonstorm,3,2,66.66666666666667
+B3,"Firkraag, Cunning Instigator",natural,Seize the Spoils,1,1,100.0
+B3,"Firkraag, Cunning Instigator",natural,Shimmer Dragon,3,2,66.66666666666667
+B3,"Firkraag, Cunning Instigator",natural,opening,28,12,42.857142857142854
+B3,"Firkraag, Cunning Instigator",natural,turn,48,17,35.416666666666664
+B3,Frostcliff Siege,natural,Ancient Silver Dragon,13,9,69.23076923076923
+B3,Frostcliff Siege,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Frostcliff Siege,natural,Kindred Discovery,14,10,71.42857142857143
+B3,Frostcliff Siege,natural,Mystic Remora,1,0,0.0
+B3,Frostcliff Siege,natural,Rhystic Study,7,4,57.142857142857146
+B3,Frostcliff Siege,natural,Roiling Dragonstorm,3,2,66.66666666666667
+B3,Frostcliff Siege,natural,Seize the Spoils,2,1,50.0
+B3,Frostcliff Siege,natural,Shimmer Dragon,3,1,33.333333333333336
+B3,Frostcliff Siege,natural,Utvara Hellkite,1,1,100.0
+B3,Frostcliff Siege,natural,Valakut Awakening,2,1,50.0
+B3,Frostcliff Siege,natural,opening,29,7,24.137931034482758
+B3,Frostcliff Siege,natural,turn,53,19,35.84905660377358
+B3,"Ganax, Astral Hunter",Tutor Draw,Herald's Horn,3,2,66.66666666666667
+B3,"Ganax, Astral Hunter",natural,Ancient Silver Dragon,10,9,90.0
+B3,"Ganax, Astral Hunter",natural,Fiery Islet,1,0,0.0
+B3,"Ganax, Astral Hunter",natural,"Firkraag, Cunning Instigator",2,1,50.0
+B3,"Ganax, Astral Hunter",natural,Frostcliff Siege,2,1,50.0
+B3,"Ganax, Astral Hunter",natural,"Iymrith, Desert Doom",3,1,33.333333333333336
+B3,"Ganax, Astral Hunter",natural,Kindred Discovery,15,11,73.33333333333333
+B3,"Ganax, Astral Hunter",natural,Mystic Remora,1,1,100.0
+B3,"Ganax, Astral Hunter",natural,Rhystic Study,2,1,50.0
+B3,"Ganax, Astral Hunter",natural,Roiling Dragonstorm,4,3,75.0
+B3,"Ganax, Astral Hunter",natural,Seize the Spoils,1,1,100.0
+B3,"Ganax, Astral Hunter",natural,Shimmer Dragon,1,1,100.0
+B3,"Ganax, Astral Hunter",natural,opening,31,10,32.25806451612903
+B3,"Ganax, Astral Hunter",natural,turn,41,14,34.146341463414636
+B3,Goldlust Triad,Tutor Draw,Herald's Horn,6,5,83.33333333333333
+B3,Goldlust Triad,natural,Ancient Silver Dragon,9,7,77.77777777777777
+B3,Goldlust Triad,natural,Fiery Islet,1,0,0.0
+B3,Goldlust Triad,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Goldlust Triad,natural,Kindred Discovery,10,7,70.0
+B3,Goldlust Triad,natural,Mystic Remora,1,0,0.0
+B3,Goldlust Triad,natural,Rhystic Study,3,3,100.0
+B3,Goldlust Triad,natural,Roiling Dragonstorm,1,1,100.0
+B3,Goldlust Triad,natural,Seize the Spoils,3,1,33.333333333333336
+B3,Goldlust Triad,natural,Shimmer Dragon,1,0,0.0
+B3,Goldlust Triad,natural,opening,33,10,30.303030303030305
+B3,Goldlust Triad,natural,turn,43,22,51.16279069767442
+B3,Goldspan Dragon,Tutor Draw,Herald's Horn,6,1,16.666666666666668
+B3,Goldspan Dragon,natural,Ancient Silver Dragon,5,5,100.0
+B3,Goldspan Dragon,natural,Cavern-Hoard Dragon,1,0,0.0
+B3,Goldspan Dragon,natural,Fiery Islet,1,0,0.0
+B3,Goldspan Dragon,natural,"Iymrith, Desert Doom",1,0,0.0
+B3,Goldspan Dragon,natural,Kindred Discovery,11,7,63.63636363636363
+B3,Goldspan Dragon,natural,Mystic Remora,3,1,33.333333333333336
+B3,Goldspan Dragon,natural,Rhystic Study,2,1,50.0
+B3,Goldspan Dragon,natural,Roiling Dragonstorm,4,4,100.0
+B3,Goldspan Dragon,natural,Seize the Spoils,1,0,0.0
+B3,Goldspan Dragon,natural,Shimmer Dragon,1,0,0.0
+B3,Goldspan Dragon,natural,Valakut Awakening,2,0,0.0
+B3,Goldspan Dragon,natural,opening,29,13,44.827586206896555
+B3,Goldspan Dragon,natural,turn,49,29,59.183673469387756
+B3,Haven of the Spirit Dragon,natural,Ancient Silver Dragon,11,9,81.81818181818181
+B3,Haven of the Spirit Dragon,natural,Arcane Denial,1,1,100.0
+B3,Haven of the Spirit Dragon,natural,Frostcliff Siege,1,0,0.0
+B3,Haven of the Spirit Dragon,natural,Kindred Discovery,10,3,30.0
+B3,Haven of the Spirit Dragon,natural,Marang River Regent,1,0,0.0
+B3,Haven of the Spirit Dragon,natural,Mystic Remora,1,0,0.0
+B3,Haven of the Spirit Dragon,natural,Rhystic Study,1,1,100.0
+B3,Haven of the Spirit Dragon,natural,Roiling Dragonstorm,3,3,100.0
+B3,Haven of the Spirit Dragon,natural,Shimmer Dragon,1,0,0.0
+B3,Haven of the Spirit Dragon,natural,Utvara Hellkite,1,1,100.0
+B3,Haven of the Spirit Dragon,natural,Valakut Awakening,1,0,0.0
+B3,Haven of the Spirit Dragon,natural,opening,41,19,46.34146341463415
+B3,Haven of the Spirit Dragon,natural,turn,48,28,58.333333333333336
+B3,Hellkite Tyrant,Tutor Draw,Herald's Horn,3,1,33.333333333333336
+B3,Hellkite Tyrant,natural,Ancient Silver Dragon,4,4,100.0
+B3,Hellkite Tyrant,natural,Frostcliff Siege,1,0,0.0
+B3,Hellkite Tyrant,natural,"Iymrith, Desert Doom",1,0,0.0
+B3,Hellkite Tyrant,natural,Kindred Discovery,10,8,80.0
+B3,Hellkite Tyrant,natural,Mystic Remora,4,1,25.0
+B3,Hellkite Tyrant,natural,Rhystic Study,4,1,25.0
+B3,Hellkite Tyrant,natural,Roiling Dragonstorm,1,1,100.0
+B3,Hellkite Tyrant,natural,Seize the Spoils,2,1,50.0
+B3,Hellkite Tyrant,natural,Shimmer Dragon,1,1,100.0
+B3,Hellkite Tyrant,natural,opening,30,10,33.333333333333336
+B3,Hellkite Tyrant,natural,turn,35,16,45.714285714285715
+B3,Herald's Horn,natural,Ancient Silver Dragon,14,12,85.71428571428571
+B3,Herald's Horn,natural,Astral Dragon,3,3,100.0
+B3,Herald's Horn,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Herald's Horn,natural,"Iymrith, Desert Doom",2,2,100.0
+B3,Herald's Horn,natural,Kindred Discovery,10,6,60.0
+B3,Herald's Horn,natural,Rhystic Study,5,3,60.0
+B3,Herald's Horn,natural,Roiling Dragonstorm,1,0,0.0
+B3,Herald's Horn,natural,Shimmer Dragon,2,2,100.0
+B3,Herald's Horn,natural,Utvara Hellkite,1,1,100.0
+B3,Herald's Horn,natural,Valakut Awakening,2,1,50.0
+B3,Herald's Horn,natural,opening,35,15,42.857142857142854
+B3,Herald's Horn,natural,turn,50,22,44.0
+B3,Island,fetch,fetch,44,14,31.818181818181817
+B3,Island,natural,Ancient Silver Dragon,19,16,84.21052631578948
+B3,Island,natural,Arcane Denial,2,1,50.0
+B3,Island,natural,Fiery Islet,1,0,0.0
+B3,Island,natural,"Firkraag, Cunning Instigator",2,1,50.0
+B3,Island,natural,Frostcliff Siege,2,2,100.0
+B3,Island,natural,"Iymrith, Desert Doom",6,4,66.66666666666667
+B3,Island,natural,Kindred Discovery,32,21,65.625
+B3,Island,natural,Marang River Regent,1,0,0.0
+B3,Island,natural,Mystic Remora,7,4,57.142857142857146
+B3,Island,natural,Rhystic Study,7,4,57.142857142857146
+B3,Island,natural,Roiling Dragonstorm,7,2,28.571428571428573
+B3,Island,natural,Seize the Spoils,4,2,50.0
+B3,Island,natural,Shimmer Dragon,4,2,50.0
+B3,Island,natural,Utvara Hellkite,1,1,100.0
+B3,Island,natural,Valakut Awakening,1,0,0.0
+B3,Island,natural,opening,148,65,43.91891891891892
+B3,Island,natural,turn,160,81,50.625
+B3,"Iymrith, Desert Doom",Tutor Draw,Herald's Horn,4,1,25.0
+B3,"Iymrith, Desert Doom",natural,Ancient Silver Dragon,9,7,77.77777777777777
+B3,"Iymrith, Desert Doom",natural,Fiery Islet,1,1,100.0
+B3,"Iymrith, Desert Doom",natural,"Firkraag, Cunning Instigator",1,1,100.0
+B3,"Iymrith, Desert Doom",natural,Kindred Discovery,10,7,70.0
+B3,"Iymrith, Desert Doom",natural,Rhystic Study,2,2,100.0
+B3,"Iymrith, Desert Doom",natural,Seize the Spoils,2,2,100.0
+B3,"Iymrith, Desert Doom",natural,Shimmer Dragon,2,1,50.0
+B3,"Iymrith, Desert Doom",natural,Utvara Hellkite,1,1,100.0
+B3,"Iymrith, Desert Doom",natural,opening,33,15,45.45454545454545
+B3,"Iymrith, Desert Doom",natural,turn,43,19,44.18604651162791
+B3,Izzet Signet,natural,Ancient Silver Dragon,12,8,66.66666666666667
+B3,Izzet Signet,natural,Astral Dragon,1,1,100.0
+B3,Izzet Signet,natural,Cavern-Hoard Dragon,4,3,75.0
+B3,Izzet Signet,natural,Frostcliff Siege,1,1,100.0
+B3,Izzet Signet,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Izzet Signet,natural,Kindred Discovery,13,10,76.92307692307692
+B3,Izzet Signet,natural,Marang River Regent,1,1,100.0
+B3,Izzet Signet,natural,Mystic Remora,3,1,33.333333333333336
+B3,Izzet Signet,natural,Rhystic Study,7,5,71.42857142857143
+B3,Izzet Signet,natural,Seize the Spoils,1,0,0.0
+B3,Izzet Signet,natural,opening,32,11,34.375
+B3,Izzet Signet,natural,turn,38,17,44.73684210526316
+B3,Kindred Discovery,natural,Ancient Silver Dragon,16,12,75.0
+B3,Kindred Discovery,natural,Arcane Denial,1,0,0.0
+B3,Kindred Discovery,natural,Frostcliff Siege,3,1,33.333333333333336
+B3,Kindred Discovery,natural,"Iymrith, Desert Doom",2,0,0.0
+B3,Kindred Discovery,natural,Mystic Remora,1,0,0.0
+B3,Kindred Discovery,natural,Roiling Dragonstorm,8,3,37.5
+B3,Kindred Discovery,natural,Seize the Spoils,1,0,0.0
+B3,Kindred Discovery,natural,Shimmer Dragon,1,1,100.0
+B3,Kindred Discovery,natural,opening,29,12,41.37931034482759
+B3,Kindred Discovery,natural,turn,47,21,44.680851063829785
+B3,Kozilek's Unsealing,natural,Ancient Silver Dragon,8,6,75.0
+B3,Kozilek's Unsealing,natural,Arcane Denial,1,1,100.0
+B3,Kozilek's Unsealing,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Kozilek's Unsealing,natural,Kindred Discovery,9,5,55.55555555555556
+B3,Kozilek's Unsealing,natural,Marang River Regent,1,0,0.0
+B3,Kozilek's Unsealing,natural,Rhystic Study,3,1,33.333333333333336
+B3,Kozilek's Unsealing,natural,Roiling Dragonstorm,2,1,50.0
+B3,Kozilek's Unsealing,natural,Seize the Spoils,2,1,50.0
+B3,Kozilek's Unsealing,natural,Valakut Awakening,2,1,50.0
+B3,Kozilek's Unsealing,natural,opening,42,23,54.76190476190476
+B3,Kozilek's Unsealing,natural,turn,38,15,39.473684210526315
+B3,Maelstrom of the Spirit Dragon,natural,Ancient Silver Dragon,11,10,90.9090909090909
+B3,Maelstrom of the Spirit Dragon,natural,Arcane Denial,1,1,100.0
+B3,Maelstrom of the Spirit Dragon,natural,Frostcliff Siege,2,1,50.0
+B3,Maelstrom of the Spirit Dragon,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Maelstrom of the Spirit Dragon,natural,Kindred Discovery,17,13,76.47058823529412
+B3,Maelstrom of the Spirit Dragon,natural,Mystic Remora,2,1,50.0
+B3,Maelstrom of the Spirit Dragon,natural,Rhystic Study,4,1,25.0
+B3,Maelstrom of the Spirit Dragon,natural,Roiling Dragonstorm,3,3,100.0
+B3,Maelstrom of the Spirit Dragon,natural,Seize the Spoils,1,1,100.0
+B3,Maelstrom of the Spirit Dragon,natural,Shimmer Dragon,3,3,100.0
+B3,Maelstrom of the Spirit Dragon,natural,opening,32,9,28.125
+B3,Maelstrom of the Spirit Dragon,natural,turn,47,20,42.5531914893617
+B3,"Magda, Brazen Outlaw",natural,Ancient Silver Dragon,9,8,88.88888888888889
+B3,"Magda, Brazen Outlaw",natural,Arcane Denial,1,0,0.0
+B3,"Magda, Brazen Outlaw",natural,Astral Dragon,1,0,0.0
+B3,"Magda, Brazen Outlaw",natural,Cavern-Hoard Dragon,1,1,100.0
+B3,"Magda, Brazen Outlaw",natural,Kindred Discovery,12,8,66.66666666666667
+B3,"Magda, Brazen Outlaw",natural,Marang River Regent,1,1,100.0
+B3,"Magda, Brazen Outlaw",natural,Mystic Remora,1,0,0.0
+B3,"Magda, Brazen Outlaw",natural,Rhystic Study,2,2,100.0
+B3,"Magda, Brazen Outlaw",natural,Roiling Dragonstorm,2,0,0.0
+B3,"Magda, Brazen Outlaw",natural,Sea Gate Restoration,1,1,100.0
+B3,"Magda, Brazen Outlaw",natural,Seize the Spoils,6,1,16.666666666666668
+B3,"Magda, Brazen Outlaw",natural,Valakut Awakening,1,0,0.0
+B3,"Magda, Brazen Outlaw",natural,opening,32,12,37.5
+B3,"Magda, Brazen Outlaw",natural,turn,32,20,62.5
+B3,Mana Drain,natural,Ancient Silver Dragon,6,2,33.333333333333336
+B3,Mana Drain,natural,Fiery Islet,1,1,100.0
+B3,Mana Drain,natural,Frostcliff Siege,2,1,50.0
+B3,Mana Drain,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Mana Drain,natural,Kindred Discovery,14,9,64.28571428571429
+B3,Mana Drain,natural,Marang River Regent,1,0,0.0
+B3,Mana Drain,natural,Mystic Remora,4,2,50.0
+B3,Mana Drain,natural,Rhystic Study,2,2,100.0
+B3,Mana Drain,natural,Roiling Dragonstorm,4,2,50.0
+B3,Mana Drain,natural,Seize the Spoils,1,1,100.0
+B3,Mana Drain,natural,Shimmer Dragon,1,1,100.0
+B3,Mana Drain,natural,opening,41,9,21.951219512195124
+B3,Mana Drain,natural,turn,50,23,46.0
+B3,Marang River Regent,Tutor Draw,Herald's Horn,5,3,60.0
+B3,Marang River Regent,natural,Ancient Silver Dragon,10,9,90.0
+B3,Marang River Regent,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Marang River Regent,natural,"Iymrith, Desert Doom",2,2,100.0
+B3,Marang River Regent,natural,Kindred Discovery,14,11,78.57142857142857
+B3,Marang River Regent,natural,Rhystic Study,3,2,66.66666666666667
+B3,Marang River Regent,natural,Roiling Dragonstorm,5,2,40.0
+B3,Marang River Regent,natural,Seize the Spoils,1,0,0.0
+B3,Marang River Regent,natural,Shimmer Dragon,4,2,50.0
+B3,Marang River Regent,natural,opening,33,9,27.272727272727273
+B3,Marang River Regent,natural,turn,35,18,51.42857142857143
+B3,Mistrise Village,natural,Ancient Silver Dragon,13,13,100.0
+B3,Mistrise Village,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Mistrise Village,natural,Kindred Discovery,8,5,62.5
+B3,Mistrise Village,natural,Rhystic Study,5,1,20.0
+B3,Mistrise Village,natural,Roiling Dragonstorm,7,2,28.571428571428573
+B3,Mistrise Village,natural,Sea Gate Restoration,1,1,100.0
+B3,Mistrise Village,natural,Shimmer Dragon,2,2,100.0
+B3,Mistrise Village,natural,Valakut Awakening,3,1,33.333333333333336
+B3,Mistrise Village,natural,opening,44,24,54.54545454545455
+B3,Mistrise Village,natural,turn,34,16,47.05882352941177
+B3,Molten Echoes,natural,Ancient Silver Dragon,13,11,84.61538461538461
+B3,Molten Echoes,natural,Arcane Denial,1,0,0.0
+B3,Molten Echoes,natural,Cavern-Hoard Dragon,1,0,0.0
+B3,Molten Echoes,natural,Fiery Islet,2,1,50.0
+B3,Molten Echoes,natural,"Firkraag, Cunning Instigator",1,1,100.0
+B3,Molten Echoes,natural,Frostcliff Siege,1,1,100.0
+B3,Molten Echoes,natural,"Iymrith, Desert Doom",2,2,100.0
+B3,Molten Echoes,natural,Kindred Discovery,10,7,70.0
+B3,Molten Echoes,natural,Marang River Regent,1,1,100.0
+B3,Molten Echoes,natural,Mystic Remora,1,1,100.0
+B3,Molten Echoes,natural,Rhystic Study,4,3,75.0
+B3,Molten Echoes,natural,Roiling Dragonstorm,2,2,100.0
+B3,Molten Echoes,natural,opening,30,13,43.333333333333336
+B3,Molten Echoes,natural,turn,45,23,51.111111111111114
+B3,Mountain,fetch,fetch,90,41,45.55555555555556
+B3,Mountain,natural,Ancient Silver Dragon,26,20,76.92307692307692
+B3,Mountain,natural,Arcane Denial,1,1,100.0
+B3,Mountain,natural,Cavern-Hoard Dragon,6,5,83.33333333333333
+B3,Mountain,natural,"Firkraag, Cunning Instigator",2,0,0.0
+B3,Mountain,natural,Frostcliff Siege,3,1,33.333333333333336
+B3,Mountain,natural,"Iymrith, Desert Doom",11,5,45.45454545454545
+B3,Mountain,natural,Kindred Discovery,35,24,68.57142857142857
+B3,Mountain,natural,Marang River Regent,4,1,25.0
+B3,Mountain,natural,Mystic Remora,12,8,66.66666666666667
+B3,Mountain,natural,Rhystic Study,23,15,65.21739130434783
+B3,Mountain,natural,Roiling Dragonstorm,16,10,62.5
+B3,Mountain,natural,Sea Gate Restoration,1,1,100.0
+B3,Mountain,natural,Seize the Spoils,7,4,57.142857142857146
+B3,Mountain,natural,Shimmer Dragon,5,4,80.0
+B3,Mountain,natural,Utvara Hellkite,1,1,100.0
+B3,Mountain,natural,Valakut Awakening,1,0,0.0
+B3,Mountain,natural,opening,214,87,40.654205607476634
+B3,Mountain,natural,turn,237,97,40.92827004219409
+B3,Mystic Remora,natural,Ancient Silver Dragon,8,7,87.5
+B3,Mystic Remora,natural,Astral Dragon,1,1,100.0
+B3,Mystic Remora,natural,Frostcliff Siege,1,1,100.0
+B3,Mystic Remora,natural,"Iymrith, Desert Doom",1,0,0.0
+B3,Mystic Remora,natural,Kindred Discovery,12,7,58.333333333333336
+B3,Mystic Remora,natural,Rhystic Study,2,1,50.0
+B3,Mystic Remora,natural,Roiling Dragonstorm,3,1,33.333333333333336
+B3,Mystic Remora,natural,Sea Gate Restoration,1,0,0.0
+B3,Mystic Remora,natural,Seize the Spoils,1,0,0.0
+B3,Mystic Remora,natural,opening,31,11,35.483870967741936
+B3,Mystic Remora,natural,turn,45,20,44.44444444444444
+B3,"Otawara, Soaring City",natural,Ancient Silver Dragon,8,8,100.0
+B3,"Otawara, Soaring City",natural,Cavern-Hoard Dragon,1,1,100.0
+B3,"Otawara, Soaring City",natural,"Iymrith, Desert Doom",3,2,66.66666666666667
+B3,"Otawara, Soaring City",natural,Kindred Discovery,16,9,56.25
+B3,"Otawara, Soaring City",natural,Mystic Remora,2,0,0.0
+B3,"Otawara, Soaring City",natural,Rhystic Study,3,2,66.66666666666667
+B3,"Otawara, Soaring City",natural,Roiling Dragonstorm,2,0,0.0
+B3,"Otawara, Soaring City",natural,Seize the Spoils,2,0,0.0
+B3,"Otawara, Soaring City",natural,Shimmer Dragon,2,2,100.0
+B3,"Otawara, Soaring City",natural,Valakut Awakening,1,0,0.0
+B3,"Otawara, Soaring City",natural,opening,30,14,46.666666666666664
+B3,"Otawara, Soaring City",natural,turn,32,13,40.625
+B3,Parapet Thrasher,Tutor Draw,Herald's Horn,3,2,66.66666666666667
+B3,Parapet Thrasher,natural,Ancient Silver Dragon,9,6,66.66666666666667
+B3,Parapet Thrasher,natural,Arcane Denial,1,1,100.0
+B3,Parapet Thrasher,natural,Frostcliff Siege,1,0,0.0
+B3,Parapet Thrasher,natural,"Iymrith, Desert Doom",4,3,75.0
+B3,Parapet Thrasher,natural,Kindred Discovery,15,12,80.0
+B3,Parapet Thrasher,natural,Marang River Regent,1,1,100.0
+B3,Parapet Thrasher,natural,Mystic Remora,2,2,100.0
+B3,Parapet Thrasher,natural,Rhystic Study,1,1,100.0
+B3,Parapet Thrasher,natural,Roiling Dragonstorm,1,0,0.0
+B3,Parapet Thrasher,natural,Seize the Spoils,2,0,0.0
+B3,Parapet Thrasher,natural,Shimmer Dragon,2,0,0.0
+B3,Parapet Thrasher,natural,Utvara Hellkite,1,1,100.0
+B3,Parapet Thrasher,natural,opening,25,13,52.0
+B3,Parapet Thrasher,natural,turn,46,17,36.95652173913044
+B3,Prismatic Vista,natural,Ancient Silver Dragon,9,4,44.44444444444444
+B3,Prismatic Vista,natural,Frostcliff Siege,1,0,0.0
+B3,Prismatic Vista,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Prismatic Vista,natural,Kindred Discovery,18,11,61.111111111111114
+B3,Prismatic Vista,natural,Marang River Regent,1,0,0.0
+B3,Prismatic Vista,natural,Rhystic Study,1,1,100.0
+B3,Prismatic Vista,natural,Roiling Dragonstorm,2,0,0.0
+B3,Prismatic Vista,natural,Seize the Spoils,1,0,0.0
+B3,Prismatic Vista,natural,Shimmer Dragon,1,1,100.0
+B3,Prismatic Vista,natural,Utvara Hellkite,1,1,100.0
+B3,Prismatic Vista,natural,opening,35,11,31.428571428571427
+B3,Prismatic Vista,natural,turn,44,21,47.72727272727273
+B3,Rapid Hybridization,natural,Ancient Silver Dragon,7,6,85.71428571428571
+B3,Rapid Hybridization,natural,Arcane Denial,1,1,100.0
+B3,Rapid Hybridization,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Rapid Hybridization,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Rapid Hybridization,natural,Kindred Discovery,12,8,66.66666666666667
+B3,Rapid Hybridization,natural,Rhystic Study,3,2,66.66666666666667
+B3,Rapid Hybridization,natural,Roiling Dragonstorm,2,1,50.0
+B3,Rapid Hybridization,natural,Utvara Hellkite,2,2,100.0
+B3,Rapid Hybridization,natural,Valakut Awakening,1,0,0.0
+B3,Rapid Hybridization,natural,opening,32,10,31.25
+B3,Rapid Hybridization,natural,turn,33,20,60.60606060606061
+B3,Reality Shift,natural,Ancient Silver Dragon,8,7,87.5
+B3,Reality Shift,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Reality Shift,natural,Frostcliff Siege,1,1,100.0
+B3,Reality Shift,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Reality Shift,natural,Kindred Discovery,10,6,60.0
+B3,Reality Shift,natural,Marang River Regent,3,1,33.333333333333336
+B3,Reality Shift,natural,Mystic Remora,3,1,33.333333333333336
+B3,Reality Shift,natural,Rhystic Study,2,2,100.0
+B3,Reality Shift,natural,Roiling Dragonstorm,6,0,0.0
+B3,Reality Shift,natural,Seize the Spoils,1,0,0.0
+B3,Reality Shift,natural,Shimmer Dragon,4,3,75.0
+B3,Reality Shift,natural,Valakut Awakening,2,0,0.0
+B3,Reality Shift,natural,opening,33,10,30.303030303030305
+B3,Reality Shift,natural,turn,51,19,37.254901960784316
+B3,Reflections of Littjara,natural,Ancient Silver Dragon,11,9,81.81818181818181
+B3,Reflections of Littjara,natural,Astral Dragon,1,1,100.0
+B3,Reflections of Littjara,natural,Fiery Islet,1,0,0.0
+B3,Reflections of Littjara,natural,"Iymrith, Desert Doom",3,2,66.66666666666667
+B3,Reflections of Littjara,natural,Kindred Discovery,15,7,46.666666666666664
+B3,Reflections of Littjara,natural,Mystic Remora,1,1,100.0
+B3,Reflections of Littjara,natural,Rhystic Study,2,1,50.0
+B3,Reflections of Littjara,natural,Roiling Dragonstorm,3,0,0.0
+B3,Reflections of Littjara,natural,Seize the Spoils,1,0,0.0
+B3,Reflections of Littjara,natural,Shimmer Dragon,2,2,100.0
+B3,Reflections of Littjara,natural,Valakut Awakening,2,0,0.0
+B3,Reflections of Littjara,natural,opening,37,13,35.13513513513514
+B3,Reflections of Littjara,natural,turn,34,12,35.294117647058826
+B3,Resculpt,natural,Ancient Silver Dragon,4,3,75.0
+B3,Resculpt,natural,Arcane Denial,1,1,100.0
+B3,Resculpt,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Resculpt,natural,Kindred Discovery,14,10,71.42857142857143
+B3,Resculpt,natural,Mystic Remora,2,0,0.0
+B3,Resculpt,natural,Rhystic Study,3,0,0.0
+B3,Resculpt,natural,Roiling Dragonstorm,4,3,75.0
+B3,Resculpt,natural,Seize the Spoils,1,1,100.0
+B3,Resculpt,natural,Shimmer Dragon,1,1,100.0
+B3,Resculpt,natural,Utvara Hellkite,1,1,100.0
+B3,Resculpt,natural,opening,31,11,35.483870967741936
+B3,Resculpt,natural,turn,35,21,60.0
+B3,Rhystic Study,natural,Ancient Silver Dragon,8,4,50.0
+B3,Rhystic Study,natural,Arcane Denial,2,1,50.0
+B3,Rhystic Study,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Rhystic Study,natural,Kindred Discovery,12,8,66.66666666666667
+B3,Rhystic Study,natural,Mystic Remora,4,2,50.0
+B3,Rhystic Study,natural,Roiling Dragonstorm,4,1,25.0
+B3,Rhystic Study,natural,Seize the Spoils,1,0,0.0
+B3,Rhystic Study,natural,Shimmer Dragon,2,2,100.0
+B3,Rhystic Study,natural,opening,36,13,36.111111111111114
+B3,Rhystic Study,natural,turn,51,21,41.1764705882353
+B3,Riverglide Pathway,natural,Ancient Silver Dragon,13,10,76.92307692307692
+B3,Riverglide Pathway,natural,Frostcliff Siege,1,1,100.0
+B3,Riverglide Pathway,natural,Kindred Discovery,10,5,50.0
+B3,Riverglide Pathway,natural,Marang River Regent,2,0,0.0
+B3,Riverglide Pathway,natural,Mystic Remora,2,1,50.0
+B3,Riverglide Pathway,natural,Rhystic Study,4,2,50.0
+B3,Riverglide Pathway,natural,Roiling Dragonstorm,3,1,33.333333333333336
+B3,Riverglide Pathway,natural,Seize the Spoils,2,0,0.0
+B3,Riverglide Pathway,natural,opening,38,16,42.10526315789474
+B3,Riverglide Pathway,natural,turn,42,18,42.857142857142854
+B3,Riverpyre Verge,natural,Ancient Silver Dragon,5,5,100.0
+B3,Riverpyre Verge,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Riverpyre Verge,natural,Frostcliff Siege,2,1,50.0
+B3,Riverpyre Verge,natural,"Iymrith, Desert Doom",2,0,0.0
+B3,Riverpyre Verge,natural,Kindred Discovery,14,8,57.142857142857146
+B3,Riverpyre Verge,natural,Marang River Regent,1,1,100.0
+B3,Riverpyre Verge,natural,Mystic Remora,1,0,0.0
+B3,Riverpyre Verge,natural,Rhystic Study,7,2,28.571428571428573
+B3,Riverpyre Verge,natural,Roiling Dragonstorm,4,2,50.0
+B3,Riverpyre Verge,natural,Seize the Spoils,1,0,0.0
+B3,Riverpyre Verge,natural,Shimmer Dragon,1,1,100.0
+B3,Riverpyre Verge,natural,Valakut Awakening,1,1,100.0
+B3,Riverpyre Verge,natural,opening,49,22,44.89795918367347
+B3,Riverpyre Verge,natural,turn,44,22,50.0
+B3,Roaming Throne,natural,Ancient Silver Dragon,10,8,80.0
+B3,Roaming Throne,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Roaming Throne,natural,Frostcliff Siege,1,0,0.0
+B3,Roaming Throne,natural,Kindred Discovery,15,10,66.66666666666667
+B3,Roaming Throne,natural,Mystic Remora,3,2,66.66666666666667
+B3,Roaming Throne,natural,Rhystic Study,2,2,100.0
+B3,Roaming Throne,natural,Roiling Dragonstorm,3,0,0.0
+B3,Roaming Throne,natural,Seize the Spoils,1,1,100.0
+B3,Roaming Throne,natural,Shimmer Dragon,1,0,0.0
+B3,Roaming Throne,natural,Valakut Awakening,1,0,0.0
+B3,Roaming Throne,natural,opening,29,7,24.137931034482758
+B3,Roaming Throne,natural,turn,46,19,41.30434782608695
+B3,Roiling Dragonstorm,natural,Ancient Silver Dragon,12,8,66.66666666666667
+B3,Roiling Dragonstorm,natural,Arcane Denial,1,0,0.0
+B3,Roiling Dragonstorm,natural,Cavern-Hoard Dragon,2,2,100.0
+B3,Roiling Dragonstorm,natural,"Iymrith, Desert Doom",1,0,0.0
+B3,Roiling Dragonstorm,natural,Kindred Discovery,13,10,76.92307692307692
+B3,Roiling Dragonstorm,natural,Marang River Regent,2,1,50.0
+B3,Roiling Dragonstorm,natural,Mystic Remora,2,0,0.0
+B3,Roiling Dragonstorm,natural,Rhystic Study,5,2,40.0
+B3,Roiling Dragonstorm,natural,Seize the Spoils,1,1,100.0
+B3,Roiling Dragonstorm,natural,Shimmer Dragon,1,1,100.0
+B3,Roiling Dragonstorm,natural,Utvara Hellkite,1,1,100.0
+B3,Roiling Dragonstorm,natural,opening,35,12,34.285714285714285
+B3,Roiling Dragonstorm,natural,turn,39,17,43.58974358974359
+B3,Ruby Medallion,natural,Ancient Silver Dragon,9,7,77.77777777777777
+B3,Ruby Medallion,natural,Arcane Denial,1,1,100.0
+B3,Ruby Medallion,natural,Astral Dragon,1,1,100.0
+B3,Ruby Medallion,natural,Cavern-Hoard Dragon,3,3,100.0
+B3,Ruby Medallion,natural,Kindred Discovery,11,7,63.63636363636363
+B3,Ruby Medallion,natural,Marang River Regent,2,1,50.0
+B3,Ruby Medallion,natural,Mystic Remora,1,0,0.0
+B3,Ruby Medallion,natural,Rhystic Study,2,2,100.0
+B3,Ruby Medallion,natural,Roiling Dragonstorm,4,4,100.0
+B3,Ruby Medallion,natural,Seize the Spoils,3,1,33.333333333333336
+B3,Ruby Medallion,natural,Shimmer Dragon,3,3,100.0
+B3,Ruby Medallion,natural,Utvara Hellkite,1,1,100.0
+B3,Ruby Medallion,natural,opening,30,10,33.333333333333336
+B3,Ruby Medallion,natural,turn,39,20,51.282051282051285
+B3,"Sarkhan, Dragon Ascendant",natural,Ancient Silver Dragon,9,9,100.0
+B3,"Sarkhan, Dragon Ascendant",natural,Frostcliff Siege,1,0,0.0
+B3,"Sarkhan, Dragon Ascendant",natural,"Iymrith, Desert Doom",2,1,50.0
+B3,"Sarkhan, Dragon Ascendant",natural,Kindred Discovery,15,11,73.33333333333333
+B3,"Sarkhan, Dragon Ascendant",natural,Mystic Remora,2,2,100.0
+B3,"Sarkhan, Dragon Ascendant",natural,Rhystic Study,3,1,33.333333333333336
+B3,"Sarkhan, Dragon Ascendant",natural,Roiling Dragonstorm,2,0,0.0
+B3,"Sarkhan, Dragon Ascendant",natural,Seize the Spoils,1,0,0.0
+B3,"Sarkhan, Dragon Ascendant",natural,Shimmer Dragon,2,1,50.0
+B3,"Sarkhan, Dragon Ascendant",natural,opening,26,10,38.46153846153846
+B3,"Sarkhan, Dragon Ascendant",natural,turn,54,26,48.148148148148145
+B3,Scalding Tarn,natural,Ancient Silver Dragon,9,7,77.77777777777777
+B3,Scalding Tarn,natural,Astral Dragon,1,0,0.0
+B3,Scalding Tarn,natural,Fiery Islet,2,1,50.0
+B3,Scalding Tarn,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Scalding Tarn,natural,Kindred Discovery,12,8,66.66666666666667
+B3,Scalding Tarn,natural,Marang River Regent,1,1,100.0
+B3,Scalding Tarn,natural,Mystic Remora,2,1,50.0
+B3,Scalding Tarn,natural,Rhystic Study,3,1,33.333333333333336
+B3,Scalding Tarn,natural,Roiling Dragonstorm,1,0,0.0
+B3,Scalding Tarn,natural,Shimmer Dragon,1,1,100.0
+B3,Scalding Tarn,natural,Utvara Hellkite,1,1,100.0
+B3,Scalding Tarn,natural,Valakut Awakening,1,0,0.0
+B3,Scalding Tarn,natural,opening,29,8,27.586206896551722
+B3,Scalding Tarn,natural,turn,44,16,36.36363636363637
+B3,Scorched Geyser,fetch,fetch,14,6,42.857142857142854
+B3,Scorched Geyser,natural,Ancient Silver Dragon,12,10,83.33333333333333
+B3,Scorched Geyser,natural,Frostcliff Siege,1,1,100.0
+B3,Scorched Geyser,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Scorched Geyser,natural,Kindred Discovery,14,10,71.42857142857143
+B3,Scorched Geyser,natural,Marang River Regent,1,0,0.0
+B3,Scorched Geyser,natural,Mystic Remora,3,1,33.333333333333336
+B3,Scorched Geyser,natural,Rhystic Study,2,2,100.0
+B3,Scorched Geyser,natural,Roiling Dragonstorm,2,1,50.0
+B3,Scorched Geyser,natural,Seize the Spoils,4,1,25.0
+B3,Scorched Geyser,natural,Utvara Hellkite,1,1,100.0
+B3,Scorched Geyser,natural,opening,32,12,37.5
+B3,Scorched Geyser,natural,turn,39,21,53.84615384615385
+B3,Scourge of Valkas,Tutor Draw,Herald's Horn,3,3,100.0
+B3,Scourge of Valkas,natural,Ancient Silver Dragon,10,10,100.0
+B3,Scourge of Valkas,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Scourge of Valkas,natural,Kindred Discovery,10,7,70.0
+B3,Scourge of Valkas,natural,Mystic Remora,1,1,100.0
+B3,Scourge of Valkas,natural,Rhystic Study,3,1,33.333333333333336
+B3,Scourge of Valkas,natural,Roiling Dragonstorm,3,1,33.333333333333336
+B3,Scourge of Valkas,natural,Seize the Spoils,2,1,50.0
+B3,Scourge of Valkas,natural,Shimmer Dragon,3,2,66.66666666666667
+B3,Scourge of Valkas,natural,opening,28,11,39.285714285714285
+B3,Scourge of Valkas,natural,turn,50,22,44.0
+B3,Scourge of the Throne,Tutor Draw,Herald's Horn,2,1,50.0
+B3,Scourge of the Throne,natural,Ancient Silver Dragon,7,6,85.71428571428571
+B3,Scourge of the Throne,natural,Kindred Discovery,17,11,64.70588235294117
+B3,Scourge of the Throne,natural,Marang River Regent,1,0,0.0
+B3,Scourge of the Throne,natural,Mystic Remora,3,2,66.66666666666667
+B3,Scourge of the Throne,natural,Rhystic Study,1,1,100.0
+B3,Scourge of the Throne,natural,Roiling Dragonstorm,2,0,0.0
+B3,Scourge of the Throne,natural,Seize the Spoils,1,1,100.0
+B3,Scourge of the Throne,natural,Shimmer Dragon,1,1,100.0
+B3,Scourge of the Throne,natural,Valakut Awakening,1,0,0.0
+B3,Scourge of the Throne,natural,opening,33,14,42.42424242424242
+B3,Scourge of the Throne,natural,turn,46,28,60.869565217391305
+B3,Sea Gate Restoration,natural,Ancient Silver Dragon,11,9,81.81818181818181
+B3,Sea Gate Restoration,natural,Frostcliff Siege,1,0,0.0
+B3,Sea Gate Restoration,natural,"Iymrith, Desert Doom",1,0,0.0
+B3,Sea Gate Restoration,natural,Kindred Discovery,12,9,75.0
+B3,Sea Gate Restoration,natural,Marang River Regent,3,2,66.66666666666667
+B3,Sea Gate Restoration,natural,Mystic Remora,2,1,50.0
+B3,Sea Gate Restoration,natural,Rhystic Study,1,1,100.0
+B3,Sea Gate Restoration,natural,Roiling Dragonstorm,3,2,66.66666666666667
+B3,Sea Gate Restoration,natural,Seize the Spoils,3,1,33.333333333333336
+B3,Sea Gate Restoration,natural,Shimmer Dragon,2,0,0.0
+B3,Sea Gate Restoration,natural,Utvara Hellkite,1,0,0.0
+B3,Sea Gate Restoration,natural,opening,30,9,30.0
+B3,Sea Gate Restoration,natural,turn,43,21,48.83720930232558
+B3,Seize the Spoils,natural,Ancient Silver Dragon,14,12,85.71428571428571
+B3,Seize the Spoils,natural,Arcane Denial,1,1,100.0
+B3,Seize the Spoils,natural,Astral Dragon,1,0,0.0
+B3,Seize the Spoils,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Seize the Spoils,natural,Kindred Discovery,15,9,60.0
+B3,Seize the Spoils,natural,Marang River Regent,1,1,100.0
+B3,Seize the Spoils,natural,Mystic Remora,2,2,100.0
+B3,Seize the Spoils,natural,Rhystic Study,3,3,100.0
+B3,Seize the Spoils,natural,Roiling Dragonstorm,3,2,66.66666666666667
+B3,Seize the Spoils,natural,Sea Gate Restoration,1,0,0.0
+B3,Seize the Spoils,natural,Utvara Hellkite,1,1,100.0
+B3,Seize the Spoils,natural,opening,22,9,40.90909090909091
+B3,Seize the Spoils,natural,turn,37,12,32.432432432432435
+B3,Shatterskull Smashing,natural,Ancient Silver Dragon,9,8,88.88888888888889
+B3,Shatterskull Smashing,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Shatterskull Smashing,natural,Frostcliff Siege,1,0,0.0
+B3,Shatterskull Smashing,natural,"Iymrith, Desert Doom",5,3,60.0
+B3,Shatterskull Smashing,natural,Kindred Discovery,15,8,53.333333333333336
+B3,Shatterskull Smashing,natural,Marang River Regent,1,1,100.0
+B3,Shatterskull Smashing,natural,Mystic Remora,1,0,0.0
+B3,Shatterskull Smashing,natural,Rhystic Study,4,3,75.0
+B3,Shatterskull Smashing,natural,Roiling Dragonstorm,3,1,33.333333333333336
+B3,Shatterskull Smashing,natural,Valakut Awakening,2,0,0.0
+B3,Shatterskull Smashing,natural,opening,34,17,50.0
+B3,Shatterskull Smashing,natural,turn,44,19,43.18181818181818
+B3,Shimmer Dragon,Tutor Draw,Herald's Horn,1,1,100.0
+B3,Shimmer Dragon,natural,Ancient Silver Dragon,10,8,80.0
+B3,Shimmer Dragon,natural,Arcane Denial,1,1,100.0
+B3,Shimmer Dragon,natural,Astral Dragon,1,1,100.0
+B3,Shimmer Dragon,natural,Kindred Discovery,16,11,68.75
+B3,Shimmer Dragon,natural,Marang River Regent,1,0,0.0
+B3,Shimmer Dragon,natural,Mystic Remora,1,0,0.0
+B3,Shimmer Dragon,natural,Rhystic Study,2,1,50.0
+B3,Shimmer Dragon,natural,Roiling Dragonstorm,5,3,60.0
+B3,Shimmer Dragon,natural,Utvara Hellkite,1,1,100.0
+B3,Shimmer Dragon,natural,opening,35,9,25.714285714285715
+B3,Shimmer Dragon,natural,turn,45,19,42.22222222222222
+B3,Shivan Reef,natural,Ancient Silver Dragon,7,5,71.42857142857143
+B3,Shivan Reef,natural,Arcane Denial,1,0,0.0
+B3,Shivan Reef,natural,Astral Dragon,1,1,100.0
+B3,Shivan Reef,natural,"Firkraag, Cunning Instigator",1,1,100.0
+B3,Shivan Reef,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Shivan Reef,natural,Kindred Discovery,14,9,64.28571428571429
+B3,Shivan Reef,natural,Marang River Regent,2,0,0.0
+B3,Shivan Reef,natural,Mystic Remora,3,1,33.333333333333336
+B3,Shivan Reef,natural,Rhystic Study,5,2,40.0
+B3,Shivan Reef,natural,Sea Gate Restoration,1,0,0.0
+B3,Shivan Reef,natural,Seize the Spoils,2,1,50.0
+B3,Shivan Reef,natural,Shimmer Dragon,2,2,100.0
+B3,Shivan Reef,natural,Utvara Hellkite,1,1,100.0
+B3,Shivan Reef,natural,Valakut Awakening,1,0,0.0
+B3,Shivan Reef,natural,opening,37,12,32.432432432432435
+B3,Shivan Reef,natural,turn,41,15,36.58536585365854
+B3,Sink into Stupor,natural,Ancient Silver Dragon,12,11,91.66666666666667
+B3,Sink into Stupor,natural,Cavern-Hoard Dragon,4,4,100.0
+B3,Sink into Stupor,natural,"Iymrith, Desert Doom",3,2,66.66666666666667
+B3,Sink into Stupor,natural,Kindred Discovery,14,8,57.142857142857146
+B3,Sink into Stupor,natural,Rhystic Study,1,0,0.0
+B3,Sink into Stupor,natural,Seize the Spoils,2,0,0.0
+B3,Sink into Stupor,natural,Shimmer Dragon,2,1,50.0
+B3,Sink into Stupor,natural,Utvara Hellkite,1,1,100.0
+B3,Sink into Stupor,natural,opening,46,18,39.130434782608695
+B3,Sink into Stupor,natural,turn,31,12,38.70967741935484
+B3,Smaug the Magnificent,Tutor Draw,Herald's Horn,4,3,75.0
+B3,Smaug the Magnificent,natural,Ancient Silver Dragon,11,9,81.81818181818181
+B3,Smaug the Magnificent,natural,Arcane Denial,1,0,0.0
+B3,Smaug the Magnificent,natural,Astral Dragon,1,1,100.0
+B3,Smaug the Magnificent,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Smaug the Magnificent,natural,Kindred Discovery,16,10,62.5
+B3,Smaug the Magnificent,natural,Marang River Regent,1,0,0.0
+B3,Smaug the Magnificent,natural,Mystic Remora,1,1,100.0
+B3,Smaug the Magnificent,natural,Rhystic Study,1,1,100.0
+B3,Smaug the Magnificent,natural,Seize the Spoils,2,1,50.0
+B3,Smaug the Magnificent,natural,Shimmer Dragon,3,2,66.66666666666667
+B3,Smaug the Magnificent,natural,Valakut Awakening,2,0,0.0
+B3,Smaug the Magnificent,natural,opening,41,15,36.58536585365854
+B3,Smaug the Magnificent,natural,turn,49,24,48.97959183673469
+B3,Sol Ring,natural,Ancient Silver Dragon,5,4,80.0
+B3,Sol Ring,natural,Astral Dragon,2,1,50.0
+B3,Sol Ring,natural,"Firkraag, Cunning Instigator",1,0,0.0
+B3,Sol Ring,natural,Kindred Discovery,11,8,72.72727272727273
+B3,Sol Ring,natural,Mystic Remora,1,0,0.0
+B3,Sol Ring,natural,Rhystic Study,3,2,66.66666666666667
+B3,Sol Ring,natural,Roiling Dragonstorm,3,1,33.333333333333336
+B3,Sol Ring,natural,Seize the Spoils,1,1,100.0
+B3,Sol Ring,natural,opening,36,18,50.0
+B3,Sol Ring,natural,turn,47,26,55.319148936170215
+B3,Steam Vents,fetch,fetch,13,3,23.076923076923077
+B3,Steam Vents,natural,Ancient Silver Dragon,4,3,75.0
+B3,Steam Vents,natural,Astral Dragon,1,1,100.0
+B3,Steam Vents,natural,Fiery Islet,1,1,100.0
+B3,Steam Vents,natural,Kindred Discovery,16,11,68.75
+B3,Steam Vents,natural,Mystic Remora,1,0,0.0
+B3,Steam Vents,natural,Rhystic Study,2,1,50.0
+B3,Steam Vents,natural,Roiling Dragonstorm,2,1,50.0
+B3,Steam Vents,natural,Seize the Spoils,1,0,0.0
+B3,Steam Vents,natural,Shimmer Dragon,2,0,0.0
+B3,Steam Vents,natural,Utvara Hellkite,2,2,100.0
+B3,Steam Vents,natural,Valakut Awakening,1,0,0.0
+B3,Steam Vents,natural,opening,34,15,44.11764705882353
+B3,Steam Vents,natural,turn,43,18,41.86046511627907
+B3,Steel Hellkite,Tutor Draw,Herald's Horn,5,3,60.0
+B3,Steel Hellkite,natural,Ancient Silver Dragon,9,7,77.77777777777777
+B3,Steel Hellkite,natural,Fiery Islet,1,1,100.0
+B3,Steel Hellkite,natural,Frostcliff Siege,2,1,50.0
+B3,Steel Hellkite,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Steel Hellkite,natural,Kindred Discovery,14,11,78.57142857142857
+B3,Steel Hellkite,natural,Marang River Regent,1,0,0.0
+B3,Steel Hellkite,natural,Mystic Remora,4,1,25.0
+B3,Steel Hellkite,natural,Rhystic Study,4,2,50.0
+B3,Steel Hellkite,natural,Valakut Awakening,1,1,100.0
+B3,Steel Hellkite,natural,opening,25,10,40.0
+B3,Steel Hellkite,natural,turn,40,23,57.5
+B3,Stormcarved Coast,natural,Ancient Silver Dragon,9,8,88.88888888888889
+B3,Stormcarved Coast,natural,"Firkraag, Cunning Instigator",1,0,0.0
+B3,Stormcarved Coast,natural,Kindred Discovery,9,6,66.66666666666667
+B3,Stormcarved Coast,natural,Mystic Remora,1,0,0.0
+B3,Stormcarved Coast,natural,Rhystic Study,4,4,100.0
+B3,Stormcarved Coast,natural,Roiling Dragonstorm,2,0,0.0
+B3,Stormcarved Coast,natural,Seize the Spoils,1,1,100.0
+B3,Stormcarved Coast,natural,Shimmer Dragon,2,0,0.0
+B3,Stormcarved Coast,natural,Valakut Awakening,1,0,0.0
+B3,Stormcarved Coast,natural,opening,40,18,45.0
+B3,Stormcarved Coast,natural,turn,54,26,48.148148148148145
+B3,Strix Serenade,natural,Ancient Silver Dragon,9,8,88.88888888888889
+B3,Strix Serenade,natural,Arcane Denial,1,0,0.0
+B3,Strix Serenade,natural,Fiery Islet,1,0,0.0
+B3,Strix Serenade,natural,Frostcliff Siege,1,0,0.0
+B3,Strix Serenade,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Strix Serenade,natural,Kindred Discovery,11,7,63.63636363636363
+B3,Strix Serenade,natural,Rhystic Study,4,2,50.0
+B3,Strix Serenade,natural,Roiling Dragonstorm,4,1,25.0
+B3,Strix Serenade,natural,Seize the Spoils,3,2,66.66666666666667
+B3,Strix Serenade,natural,Shimmer Dragon,2,2,100.0
+B3,Strix Serenade,natural,opening,35,11,31.428571428571427
+B3,Strix Serenade,natural,turn,38,18,47.36842105263158
+B3,Stubborn Denial,natural,Ancient Silver Dragon,8,7,87.5
+B3,Stubborn Denial,natural,Arcane Denial,1,0,0.0
+B3,Stubborn Denial,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Stubborn Denial,natural,Frostcliff Siege,1,1,100.0
+B3,Stubborn Denial,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Stubborn Denial,natural,Kindred Discovery,18,10,55.55555555555556
+B3,Stubborn Denial,natural,Marang River Regent,2,0,0.0
+B3,Stubborn Denial,natural,Mystic Remora,2,1,50.0
+B3,Stubborn Denial,natural,Rhystic Study,3,2,66.66666666666667
+B3,Stubborn Denial,natural,Roiling Dragonstorm,2,0,0.0
+B3,Stubborn Denial,natural,Sea Gate Restoration,1,0,0.0
+B3,Stubborn Denial,natural,Shimmer Dragon,1,1,100.0
+B3,Stubborn Denial,natural,opening,38,19,50.0
+B3,Stubborn Denial,natural,turn,51,23,45.09803921568628
+B3,Sulfur Falls,natural,Ancient Silver Dragon,7,6,85.71428571428571
+B3,Sulfur Falls,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Sulfur Falls,natural,Fiery Islet,1,1,100.0
+B3,Sulfur Falls,natural,"Firkraag, Cunning Instigator",1,0,0.0
+B3,Sulfur Falls,natural,Kindred Discovery,18,11,61.111111111111114
+B3,Sulfur Falls,natural,Rhystic Study,3,2,66.66666666666667
+B3,Sulfur Falls,natural,Roiling Dragonstorm,3,0,0.0
+B3,Sulfur Falls,natural,Shimmer Dragon,3,2,66.66666666666667
+B3,Sulfur Falls,natural,Utvara Hellkite,1,1,100.0
+B3,Sulfur Falls,natural,Valakut Awakening,1,0,0.0
+B3,Sulfur Falls,natural,opening,39,15,38.46153846153846
+B3,Sulfur Falls,natural,turn,46,21,45.65217391304348
+B3,Talisman of Creativity,natural,Ancient Silver Dragon,10,8,80.0
+B3,Talisman of Creativity,natural,"Iymrith, Desert Doom",1,0,0.0
+B3,Talisman of Creativity,natural,Kindred Discovery,8,5,62.5
+B3,Talisman of Creativity,natural,Marang River Regent,2,1,50.0
+B3,Talisman of Creativity,natural,Mystic Remora,4,2,50.0
+B3,Talisman of Creativity,natural,Rhystic Study,2,0,0.0
+B3,Talisman of Creativity,natural,Roiling Dragonstorm,4,3,75.0
+B3,Talisman of Creativity,natural,Seize the Spoils,1,1,100.0
+B3,Talisman of Creativity,natural,Shimmer Dragon,1,1,100.0
+B3,Talisman of Creativity,natural,opening,25,11,44.0
+B3,Talisman of Creativity,natural,turn,37,15,40.54054054054054
+B3,Terror of the Peaks,Tutor Draw,Herald's Horn,2,1,50.0
+B3,Terror of the Peaks,natural,Ancient Silver Dragon,7,7,100.0
+B3,Terror of the Peaks,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Terror of the Peaks,natural,Kindred Discovery,11,6,54.54545454545455
+B3,Terror of the Peaks,natural,Mystic Remora,1,1,100.0
+B3,Terror of the Peaks,natural,Rhystic Study,3,2,66.66666666666667
+B3,Terror of the Peaks,natural,Roiling Dragonstorm,1,1,100.0
+B3,Terror of the Peaks,natural,Seize the Spoils,1,0,0.0
+B3,Terror of the Peaks,natural,Shimmer Dragon,2,2,100.0
+B3,Terror of the Peaks,natural,Valakut Awakening,1,0,0.0
+B3,Terror of the Peaks,natural,opening,43,16,37.2093023255814
+B3,Terror of the Peaks,natural,turn,46,19,41.30434782608695
+B3,Three Tree City,natural,Ancient Silver Dragon,5,4,80.0
+B3,Three Tree City,natural,Astral Dragon,1,0,0.0
+B3,Three Tree City,natural,Cavern-Hoard Dragon,1,1,100.0
+B3,Three Tree City,natural,Frostcliff Siege,2,1,50.0
+B3,Three Tree City,natural,"Iymrith, Desert Doom",1,1,100.0
+B3,Three Tree City,natural,Kindred Discovery,11,6,54.54545454545455
+B3,Three Tree City,natural,Mystic Remora,1,1,100.0
+B3,Three Tree City,natural,Rhystic Study,1,1,100.0
+B3,Three Tree City,natural,Roiling Dragonstorm,1,1,100.0
+B3,Three Tree City,natural,Seize the Spoils,1,0,0.0
+B3,Three Tree City,natural,Shimmer Dragon,4,4,100.0
+B3,Three Tree City,natural,opening,40,13,32.5
+B3,Three Tree City,natural,turn,39,13,33.333333333333336
+B3,Thundering Falls,fetch,fetch,9,3,33.333333333333336
+B3,Thundering Falls,natural,Ancient Silver Dragon,7,4,57.142857142857146
+B3,Thundering Falls,natural,Arcane Denial,2,1,50.0
+B3,Thundering Falls,natural,Astral Dragon,1,1,100.0
+B3,Thundering Falls,natural,Cavern-Hoard Dragon,1,0,0.0
+B3,Thundering Falls,natural,Frostcliff Siege,1,0,0.0
+B3,Thundering Falls,natural,Kindred Discovery,11,6,54.54545454545455
+B3,Thundering Falls,natural,Mystic Remora,1,0,0.0
+B3,Thundering Falls,natural,Roiling Dragonstorm,2,1,50.0
+B3,Thundering Falls,natural,Seize the Spoils,1,1,100.0
+B3,Thundering Falls,natural,Utvara Hellkite,1,0,0.0
+B3,Thundering Falls,natural,opening,40,15,37.5
+B3,Thundering Falls,natural,turn,41,21,51.21951219512195
+B3,Training Center,natural,Ancient Silver Dragon,11,8,72.72727272727273
+B3,Training Center,natural,"Firkraag, Cunning Instigator",2,1,50.0
+B3,Training Center,natural,Kindred Discovery,13,8,61.53846153846154
+B3,Training Center,natural,Mystic Remora,1,0,0.0
+B3,Training Center,natural,Rhystic Study,2,1,50.0
+B3,Training Center,natural,Roiling Dragonstorm,4,1,25.0
+B3,Training Center,natural,Valakut Awakening,1,0,0.0
+B3,Training Center,natural,opening,32,12,37.5
+B3,Training Center,natural,turn,42,17,40.476190476190474
+B3,Turbulent Springs,fetch,fetch,8,4,50.0
+B3,Turbulent Springs,natural,Ancient Silver Dragon,9,8,88.88888888888889
+B3,Turbulent Springs,natural,Astral Dragon,2,2,100.0
+B3,Turbulent Springs,natural,Fiery Islet,1,1,100.0
+B3,Turbulent Springs,natural,Frostcliff Siege,1,1,100.0
+B3,Turbulent Springs,natural,"Iymrith, Desert Doom",2,2,100.0
+B3,Turbulent Springs,natural,Kindred Discovery,10,6,60.0
+B3,Turbulent Springs,natural,Marang River Regent,1,1,100.0
+B3,Turbulent Springs,natural,Mystic Remora,1,1,100.0
+B3,Turbulent Springs,natural,Roiling Dragonstorm,1,0,0.0
+B3,Turbulent Springs,natural,Shimmer Dragon,1,0,0.0
+B3,Turbulent Springs,natural,opening,43,14,32.55813953488372
+B3,Turbulent Springs,natural,turn,43,18,41.86046511627907
+B3,Twinflame Tyrant,Tutor Draw,Herald's Horn,2,2,100.0
+B3,Twinflame Tyrant,natural,Ancient Silver Dragon,5,5,100.0
+B3,Twinflame Tyrant,natural,Astral Dragon,1,1,100.0
+B3,Twinflame Tyrant,natural,Cavern-Hoard Dragon,3,3,100.0
+B3,Twinflame Tyrant,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Twinflame Tyrant,natural,Kindred Discovery,11,4,36.36363636363637
+B3,Twinflame Tyrant,natural,Marang River Regent,1,1,100.0
+B3,Twinflame Tyrant,natural,Rhystic Study,4,3,75.0
+B3,Twinflame Tyrant,natural,Roiling Dragonstorm,1,1,100.0
+B3,Twinflame Tyrant,natural,Seize the Spoils,1,0,0.0
+B3,Twinflame Tyrant,natural,Utvara Hellkite,1,1,100.0
+B3,Twinflame Tyrant,natural,Valakut Awakening,1,1,100.0
+B3,Twinflame Tyrant,natural,opening,32,15,46.875
+B3,Twinflame Tyrant,natural,turn,37,22,59.45945945945946
+B3,Urza's Incubator,natural,Ancient Silver Dragon,4,4,100.0
+B3,Urza's Incubator,natural,"Firkraag, Cunning Instigator",2,0,0.0
+B3,Urza's Incubator,natural,"Iymrith, Desert Doom",1,0,0.0
+B3,Urza's Incubator,natural,Kindred Discovery,13,8,61.53846153846154
+B3,Urza's Incubator,natural,Rhystic Study,1,0,0.0
+B3,Urza's Incubator,natural,Roiling Dragonstorm,1,0,0.0
+B3,Urza's Incubator,natural,Shimmer Dragon,4,4,100.0
+B3,Urza's Incubator,natural,Utvara Hellkite,1,0,0.0
+B3,Urza's Incubator,natural,Valakut Awakening,1,0,0.0
+B3,Urza's Incubator,natural,opening,39,14,35.8974358974359
+B3,Urza's Incubator,natural,turn,43,22,51.16279069767442
+B3,Utvara Hellkite,Tutor Draw,Maelstrom of the Spirit Dragon,5,4,80.0
+B3,Utvara Hellkite,natural,Ancient Silver Dragon,6,5,83.33333333333333
+B3,Utvara Hellkite,natural,Cavern-Hoard Dragon,2,2,100.0
+B3,Utvara Hellkite,natural,"Firkraag, Cunning Instigator",1,1,100.0
+B3,Utvara Hellkite,natural,Kindred Discovery,10,6,60.0
+B3,Utvara Hellkite,natural,Rhystic Study,3,2,66.66666666666667
+B3,Utvara Hellkite,natural,Roiling Dragonstorm,1,0,0.0
+B3,Utvara Hellkite,natural,Seize the Spoils,1,1,100.0
+B3,Utvara Hellkite,natural,Valakut Awakening,1,0,0.0
+B3,Utvara Hellkite,natural,opening,42,18,42.857142857142854
+B3,Utvara Hellkite,natural,turn,38,21,55.26315789473684
+B3,Valakut Awakening,natural,Ancient Silver Dragon,9,6,66.66666666666667
+B3,Valakut Awakening,natural,"Iymrith, Desert Doom",2,1,50.0
+B3,Valakut Awakening,natural,Kindred Discovery,10,7,70.0
+B3,Valakut Awakening,natural,Mystic Remora,1,1,100.0
+B3,Valakut Awakening,natural,Rhystic Study,1,0,0.0
+B3,Valakut Awakening,natural,Roiling Dragonstorm,4,3,75.0
+B3,Valakut Awakening,natural,opening,34,10,29.41176470588235
+B3,Valakut Awakening,natural,turn,40,15,37.5
+B3,Vandalblast,natural,Ancient Silver Dragon,10,10,100.0
+B3,Vandalblast,natural,Astral Dragon,1,1,100.0
+B3,Vandalblast,natural,Frostcliff Siege,1,0,0.0
+B3,Vandalblast,natural,Kindred Discovery,12,9,75.0
+B3,Vandalblast,natural,Mystic Remora,2,0,0.0
+B3,Vandalblast,natural,Rhystic Study,3,3,100.0
+B3,Vandalblast,natural,Roiling Dragonstorm,7,0,0.0
+B3,Vandalblast,natural,Seize the Spoils,1,0,0.0
+B3,Vandalblast,natural,Shimmer Dragon,1,0,0.0
+B3,Vandalblast,natural,opening,39,13,33.333333333333336
+B3,Vandalblast,natural,turn,43,13,30.232558139534884
+B3,Wash Away,natural,Ancient Silver Dragon,9,7,77.77777777777777
+B3,Wash Away,natural,Arcane Denial,1,1,100.0
+B3,Wash Away,natural,Fiery Islet,3,0,0.0
+B3,Wash Away,natural,Kindred Discovery,14,9,64.28571428571429
+B3,Wash Away,natural,Mystic Remora,1,1,100.0
+B3,Wash Away,natural,Rhystic Study,5,1,20.0
+B3,Wash Away,natural,Roiling Dragonstorm,2,0,0.0
+B3,Wash Away,natural,Seize the Spoils,3,1,33.333333333333336
+B3,Wash Away,natural,opening,22,7,31.818181818181817
+B3,Wash Away,natural,turn,50,22,44.0

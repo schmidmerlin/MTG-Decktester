@@ -1,0 +1,22 @@
+{
+  "deck": "Sarkhan, Soul Aflame",
+  "bracket": "B3",
+  "run_id": "b3-goldspan-n500-20270102",
+  "attempts": 500,
+  "valid": 496,
+  "seed_start": 3100000,
+  "seed_end": 3100499,
+  "seat": "index modulo 4",
+  "pilot_code_commit": "61ed5485520b51fbc6b070136b3eb357043e9877",
+  "opponents": "Lab B3 calibrated, balanced pod schedule",
+  "metric_definition": "tutor-draw-separate-board-played-v2",
+  "outcomes": {
+    "win": 193,
+    "draw": 4,
+    "loss": 299,
+    "limit": 4
+  },
+  "technical_aborts": 0,
+  "round_limits": 4,
+  "raw_logs": "Local JSONL, not published"
+}
