@@ -83,7 +83,7 @@
     "Gamble",
     "Shadowy Backstreet",
     "Shizo, Death's Storehouse",
-    "Skullclamp",
+    "Winota, Joiner of Forces",
     "Sokenzan, Crucible of Defiance",
     "Sol Ring",
     "Spectator Seating",
@@ -95,7 +95,7 @@
     "Swords to Plowshares",
     "Karlach, Fury of Avernus",
     "Stridehangar Automaton",
-    "Teferi's Protection",
+    "Ranger-Captain of Eos",
     "Untimely Malfunction",
     "Vault of Champions",
     "Viscera Seer",
@@ -200,9 +200,17 @@
     [
       "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
       "Mondrak, Glory Dominus"
+    ],
+    [
+      "Winota, Joiner of Forces",
+      "Skullclamp"
+    ],
+    [
+      "Ranger-Captain of Eos",
+      "Teferi's Protection"
     ]
   ],
-  "deck_sha256": "27d4d5824d1d923150584d27d7b5e69feaa70f71e2769b399a79a1b59abeccf5",
+  "deck_sha256": "c7ef21702eaf100fca54f5b430ba1d4ad78533546dbc52dd9ab033d67e38c62b",
   "testpool_sources": {
     "new_candidates": [
       "Blade Historian",
@@ -250,5 +258,5 @@
     "evidence": "projects/zurgo/results/2026-12-31-b4-land-sequential",
     "status": "Candidates only; no land changes applied."
   },
-  "reference_source": "User accepted Stridehangar for Talisman of Hierarchy and Sephiroth for Mondrak"
+  "reference_source": "User accepted Winota for Skullclamp and Ranger-Captain for Teferi’s Protection after sequential N500"
 }

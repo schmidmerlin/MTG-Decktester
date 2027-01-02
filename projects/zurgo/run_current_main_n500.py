@@ -28,6 +28,7 @@ VALID={'win','loss','draw'}
 
 def init():
     gc.init()
+    gc.engine.DATA.update(json.loads((BASE.parent/'randomswap_candidates.json').read_text()))
 
 
 def attempt(i):
@@ -39,7 +40,8 @@ def attempt(i):
         cfg=engine.b4.High.default_config();cfg.limit=30
         pod=[engine.b4.plan(seed,j)['kind'] for j in range(3)]
         deck=json.loads(BASE.read_text())['maindeck']
-        class Bounded(TutorPilot):
+        from .new_combat_rules import NewCombatPilot
+        class Bounded(NewCombatPilot):
             def add(self,*a,**kw):
                 if sum(len(p.board) for p in self.players)>=300:
                     raise TimeoutError('300 permanent board budget')
@@ -65,20 +67,24 @@ def main():
     a=p.parse_args()
     cfg=json.loads(BASE.read_text());deck=cfg['maindeck']
     data,_=submitted();data.update(load_pool()[3])
+    data.update(json.loads((BASE.parent/'randomswap_candidates.json').read_text()))
     assert len(deck)==99 and cfg['lands']==36 and sha(deck)==cfg['deck_sha256']
     assert sum(is_land(n,data) for n in deck)==36
     combined_pre=check_pool(ROOT,['Stridehangar Automaton','Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel'],['projects/zurgo/pilot_validation.json'])
     if not combined_pre['ready']: raise SystemExit(str(combined_pre))
+    additions_pre=check_pool(ROOT,['Winota, Joiner of Forces','Ranger-Captain of Eos'],
+                             ['projects/zurgo/randomswap_validation.json'])
+    if not additions_pre['ready']: raise SystemExit(str(additions_pre))
     pre=check_selected_pool()
     gc_pre=check_pool(ROOT,list(json.loads((gc.POOL/'oracle.json').read_text())),
                       ['projects/zurgo/pilot_validation.json'])
     if not pre['ready'] or not gc_pre['ready']: raise SystemExit(str((pre,gc_pre)))
     manifest=dict(bracket='B4',target=TARGET,max_attempts=CAP,seed=SEED,swaps=0,reference='projects/zurgo/current_main.json',
-      deck_sha256=sha(deck),deck=deck,commander='Zurgo Stormrender',pilot='TutorPilot',
+      deck_sha256=sha(deck),deck=deck,commander='Zurgo Stormrender',pilot='NewCombatPilot',
       defense='ZurgoDefenseRules',turn_limit=30,seconds_per_game=15,board_limit=300,
       sources=sources(),method='Unchanged baseline, seats rotate by attempt; valid games only.')
     if not a.execute:
-        print('Preflight passed. 300 valid games, at most 340 attempts.');return
+        print('Preflight passed. 500 valid games, at most 550 attempts.');return
     a.out.mkdir(parents=True,exist_ok=False)
     (a.out/'manifest.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+'\n')
     counts=Counter();i=0;start=time.monotonic()

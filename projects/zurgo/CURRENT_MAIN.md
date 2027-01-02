@@ -13,6 +13,17 @@ The user accepted these changes.
 | Gamble | Sephiroth, Fabled SOLDIER |
 | Stridehangar Automaton | Talisman of Hierarchy |
 | Sephiroth, Fabled SOLDIER | Mondrak, Glory Dominus |
+| Winota, Joiner of Forces | Skullclamp |
+| Ranger-Captain of Eos | Teferi's Protection |
+
+The last two swaps were approved after the sequential N500 test on
+2027-01-02. The confirmed main retains Warren Soultrader. Zulaport Cutthroat
+was used in the subsequent test reference and has not been approved here.
+
+Compared with the [2026-12-31 Gamble baseline](results/2026-12-31-b4-gamble-baseline-n500/manifest.json),
+the net changes are Stridehangar for Talisman of Hierarchy, Sephiroth for
+Mondrak, Winota for Skullclamp, and Ranger-Captain for Teferi's Protection.
+The earlier Bolas, Jeska's Will and Gamble changes are already in that baseline.
 
 Zurgo Stormrender remains the commander. The previous Gamble version is
 recorded in the [N500 baseline](results/2026-12-31-b4-gamble-baseline-n500/manifest.json).
