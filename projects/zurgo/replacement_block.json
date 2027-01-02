@@ -1,0 +1,17 @@
+{
+  "reference": "results/2027-01-02-b4-zulaport-full-n500/manifest.json",
+  "bracket": "B4",
+  "status": "pending",
+  "outgoing": [
+    {
+      "card": "Phyrexian Altar",
+      "reason": "Lowest Drawn WR in the latest full-deck N500, 17/75 (22.7%). Review the loss of a sacrifice outlet."
+    },
+    {
+      "card": "Gamble",
+      "reason": "Lowest Drawn WR among the current Game Changers, 28/109 (25.7%). Review tutor access when replacing."
+    }
+  ],
+  "incoming": [],
+  "note": "Candidates only. No swap or statistical run approved by this block."
+}

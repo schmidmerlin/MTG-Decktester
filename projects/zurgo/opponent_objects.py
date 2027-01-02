@@ -167,6 +167,9 @@ class OpponentObjects:
     def cast_opponent_spell(self, card, effect):
         if card not in self.opponent_cards or card.zone != 'hand':
             return False
+        if self.active == 0 and (self.has_card('Myrel, Shield of Argive')
+                                 or self.has_card('Voice of Victory')):
+            return False
         self.opponent_move(card, 'stack')
         previous = self.opponent_spell
         self.opponent_spell = card
