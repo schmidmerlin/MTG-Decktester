@@ -1,0 +1,100 @@
+{
+  "bracket": "B3",
+  "planned": 3640,
+  "screen_variants": 72,
+  "final_variants": 3,
+  "attempts": 3640,
+  "outcomes": {
+    "draw": 76,
+    "loss": 2312,
+    "win": 1245,
+    "limit": 7,
+    "technical_abort": 1
+  },
+  "selection": [
+    [
+      "Blast-Furnace Hellkite",
+      "Mystic Remora"
+    ],
+    [
+      "Lathliss, Dragon Queen",
+      "Shadowspear"
+    ],
+    [
+      "Roiling Dragonstorm",
+      "Mystic Remora"
+    ]
+  ],
+  "remora_policy": {
+    "current": {
+      "outcomes": {
+        "win": 119,
+        "loss": 177,
+        "limit": 2,
+        "draw": 2
+      },
+      "cast": {
+        "n": 62,
+        "wins": 27,
+        "with_draw": 37,
+        "draws": 89,
+        "upkeep_paid": 91,
+        "upkeep_sacrificed": 40
+      },
+      "t1": {
+        "n": 12,
+        "wins": 5,
+        "with_draw": 11,
+        "draws": 35,
+        "upkeep_paid": 20,
+        "upkeep_sacrificed": 12
+      },
+      "later": {
+        "n": 50,
+        "wins": 22,
+        "with_draw": 26,
+        "draws": 54,
+        "upkeep_paid": 71,
+        "upkeep_sacrificed": 28
+      }
+    },
+    "commander_first": {
+      "outcomes": {
+        "win": 119,
+        "loss": 177,
+        "limit": 2,
+        "draw": 2
+      },
+      "cast": {
+        "n": 62,
+        "wins": 27,
+        "with_draw": 36,
+        "draws": 86,
+        "upkeep_paid": 85,
+        "upkeep_sacrificed": 41
+      },
+      "t1": {
+        "n": 12,
+        "wins": 5,
+        "with_draw": 11,
+        "draws": 35,
+        "upkeep_paid": 20,
+        "upkeep_sacrificed": 12
+      },
+      "later": {
+        "n": 50,
+        "wins": 22,
+        "with_draw": 25,
+        "draws": 51,
+        "upkeep_paid": 65,
+        "upkeep_sacrificed": 29
+      }
+    }
+  },
+  "notes": [
+    "Shared seeds correlate variants. Conditional card WR is descriptive.",
+    "Opponent land identity and stun for Magmatic Hellkite are proxies.",
+    "Only completed games enter WR. Limits and technical aborts excluded.",
+    "The baseline is unchanged."
+  ]
+}

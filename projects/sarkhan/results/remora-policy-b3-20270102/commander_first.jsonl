@@ -1,0 +1,300 @@
+{"seed": 1300000, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 7, 9, 11]}
+{"seed": 1300001, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300002, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 6]}
+{"seed": 1300003, "seat": 3, "outcome": "limit", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300004, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [7]}
+{"seed": 1300005, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [2]}
+{"seed": 1300006, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6, 9]}
+{"seed": 1300007, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300008, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6]}
+{"seed": 1300009, "seat": 1, "outcome": "limit", "cast_turns": [1], "draw_turns": [2, 3, 3], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": true}, {"turn": 4, "age": 3, "paid": false}], "commander_turns": [5, 7]}
+{"seed": 1300010, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300011, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300012, "seat": 0, "outcome": "loss", "cast_turns": [5], "draw_turns": [5, 5, 6], "upkeep": [{"turn": 6, "age": 1, "paid": true}, {"turn": 7, "age": 2, "paid": true}, {"turn": 8, "age": 3, "paid": false}], "commander_turns": [3]}
+{"seed": 1300013, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6, 7]}
+{"seed": 1300014, "seat": 2, "outcome": "loss", "cast_turns": [9], "draw_turns": [9], "upkeep": [{"turn": 10, "age": 1, "paid": true}], "commander_turns": [4, 10]}
+{"seed": 1300015, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300016, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300017, "seat": 1, "outcome": "win", "cast_turns": [1], "draw_turns": [2], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": true}, {"turn": 4, "age": 3, "paid": false}], "commander_turns": [4, 8]}
+{"seed": 1300018, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300019, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6]}
+{"seed": 1300020, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 9]}
+{"seed": 1300021, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300022, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [7, 10]}
+{"seed": 1300023, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 7]}
+{"seed": 1300024, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 11]}
+{"seed": 1300025, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6]}
+{"seed": 1300026, "seat": 2, "outcome": "draw", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6]}
+{"seed": 1300027, "seat": 3, "outcome": "win", "cast_turns": [1], "draw_turns": [1, 1, 2, 2], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": false}], "commander_turns": [4, 7, 9]}
+{"seed": 1300028, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300029, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300030, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 6]}
+{"seed": 1300031, "seat": 3, "outcome": "loss", "cast_turns": [1], "draw_turns": [1, 2, 2], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": false}], "commander_turns": [4]}
+{"seed": 1300032, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 7, 11]}
+{"seed": 1300033, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 8]}
+{"seed": 1300034, "seat": 2, "outcome": "win", "cast_turns": [6], "draw_turns": [], "upkeep": [{"turn": 7, "age": 1, "paid": true}, {"turn": 8, "age": 2, "paid": true}], "commander_turns": [3, 5]}
+{"seed": 1300035, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [2, 4, 6, 7]}
+{"seed": 1300036, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 7]}
+{"seed": 1300037, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300038, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6, 9, 10]}
+{"seed": 1300039, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6, 9]}
+{"seed": 1300040, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 7, 9, 10]}
+{"seed": 1300041, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6, 9]}
+{"seed": 1300042, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 7]}
+{"seed": 1300043, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300044, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300045, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 4, 6, 11]}
+{"seed": 1300046, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300047, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 7]}
+{"seed": 1300048, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 8, 11]}
+{"seed": 1300049, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 9]}
+{"seed": 1300050, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 7, 8]}
+{"seed": 1300051, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 8]}
+{"seed": 1300052, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300053, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300054, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300055, "seat": 3, "outcome": "loss", "cast_turns": [2], "draw_turns": [], "upkeep": [{"turn": 3, "age": 1, "paid": true}, {"turn": 4, "age": 2, "paid": false}], "commander_turns": []}
+{"seed": 1300056, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300057, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 7]}
+{"seed": 1300058, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300059, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300060, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 9, 10]}
+{"seed": 1300061, "seat": 1, "outcome": "win", "cast_turns": [2], "draw_turns": [2, 2, 2], "upkeep": [{"turn": 3, "age": 1, "paid": false}], "commander_turns": [4]}
+{"seed": 1300062, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 9]}
+{"seed": 1300063, "seat": 3, "outcome": "loss", "cast_turns": [11], "draw_turns": [], "upkeep": [], "commander_turns": [4, 5, 10]}
+{"seed": 1300064, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [6]}
+{"seed": 1300065, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 9]}
+{"seed": 1300066, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300067, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300068, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300069, "seat": 1, "outcome": "win", "cast_turns": [7], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300070, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300071, "seat": 3, "outcome": "win", "cast_turns": [6], "draw_turns": [], "upkeep": [{"turn": 7, "age": 1, "paid": true}, {"turn": 8, "age": 2, "paid": true}], "commander_turns": [3]}
+{"seed": 1300072, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6, 8]}
+{"seed": 1300073, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300074, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300075, "seat": 3, "outcome": "loss", "cast_turns": [1], "draw_turns": [1, 1, 3, 3, 3], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": true}, {"turn": 4, "age": 3, "paid": false}], "commander_turns": [4, 5, 7]}
+{"seed": 1300076, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300077, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 6]}
+{"seed": 1300078, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 7, 9]}
+{"seed": 1300079, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 8]}
+{"seed": 1300080, "seat": 0, "outcome": "win", "cast_turns": [3], "draw_turns": [], "upkeep": [{"turn": 4, "age": 1, "paid": true}, {"turn": 5, "age": 2, "paid": true}, {"turn": 6, "age": 3, "paid": false}], "commander_turns": [2]}
+{"seed": 1300081, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [2]}
+{"seed": 1300082, "seat": 2, "outcome": "loss", "cast_turns": [1], "draw_turns": [], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": true}, {"turn": 4, "age": 3, "paid": false}], "commander_turns": []}
+{"seed": 1300083, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 8]}
+{"seed": 1300084, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [8]}
+{"seed": 1300085, "seat": 1, "outcome": "loss", "cast_turns": [9], "draw_turns": [], "upkeep": [{"turn": 10, "age": 1, "paid": true}], "commander_turns": [4, 6, 9, 10]}
+{"seed": 1300086, "seat": 2, "outcome": "win", "cast_turns": [4], "draw_turns": [], "upkeep": [{"turn": 5, "age": 1, "paid": true}, {"turn": 6, "age": 2, "paid": false}], "commander_turns": [3, 6, 11]}
+{"seed": 1300087, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 8, 11]}
+{"seed": 1300088, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [2, 6, 9, 10, 11]}
+{"seed": 1300089, "seat": 1, "outcome": "win", "cast_turns": [8], "draw_turns": [], "upkeep": [{"turn": 9, "age": 1, "paid": true}, {"turn": 10, "age": 2, "paid": false}], "commander_turns": [3, 6, 10]}
+{"seed": 1300090, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 5, 10]}
+{"seed": 1300091, "seat": 3, "outcome": "win", "cast_turns": [4], "draw_turns": [4, 6, 6], "upkeep": [{"turn": 5, "age": 1, "paid": true}, {"turn": 6, "age": 2, "paid": true}, {"turn": 7, "age": 3, "paid": false}], "commander_turns": [3, 8]}
+{"seed": 1300092, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300093, "seat": 1, "outcome": "loss", "cast_turns": [5], "draw_turns": [], "upkeep": [{"turn": 6, "age": 1, "paid": true}, {"turn": 7, "age": 2, "paid": true}], "commander_turns": [4]}
+{"seed": 1300094, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300095, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300096, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 7, 10]}
+{"seed": 1300097, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6, 9]}
+{"seed": 1300098, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 8]}
+{"seed": 1300099, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300100, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300101, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [2, 10]}
+{"seed": 1300102, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300103, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300104, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6, 8]}
+{"seed": 1300105, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": []}
+{"seed": 1300106, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300107, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300108, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [7, 8, 11]}
+{"seed": 1300109, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 8, 9]}
+{"seed": 1300110, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300111, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300112, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": []}
+{"seed": 1300113, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6, 8]}
+{"seed": 1300114, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 6]}
+{"seed": 1300115, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300116, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 10]}
+{"seed": 1300117, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 7]}
+{"seed": 1300118, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [6]}
+{"seed": 1300119, "seat": 3, "outcome": "win", "cast_turns": [7], "draw_turns": [8], "upkeep": [{"turn": 8, "age": 1, "paid": true}, {"turn": 9, "age": 2, "paid": false}], "commander_turns": [3, 5, 9]}
+{"seed": 1300120, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300121, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300122, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 4, 8, 10]}
+{"seed": 1300123, "seat": 3, "outcome": "loss", "cast_turns": [1], "draw_turns": [1, 2, 3, 3], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": true}, {"turn": 4, "age": 3, "paid": false}], "commander_turns": [5]}
+{"seed": 1300124, "seat": 0, "outcome": "win", "cast_turns": [1], "draw_turns": [2, 2, 3, 3], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": true}, {"turn": 4, "age": 3, "paid": false}], "commander_turns": [5, 7]}
+{"seed": 1300125, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [2, 6]}
+{"seed": 1300126, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 7]}
+{"seed": 1300127, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [6]}
+{"seed": 1300128, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300129, "seat": 1, "outcome": "loss", "cast_turns": [4], "draw_turns": [4, 4, 4, 6], "upkeep": [{"turn": 5, "age": 1, "paid": true}, {"turn": 6, "age": 2, "paid": true}, {"turn": 7, "age": 3, "paid": false}], "commander_turns": [2, 5, 7]}
+{"seed": 1300130, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300131, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300132, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 8]}
+{"seed": 1300133, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 7, 9]}
+{"seed": 1300134, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300135, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300136, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300137, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300138, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 7, 10]}
+{"seed": 1300139, "seat": 3, "outcome": "loss", "cast_turns": [8], "draw_turns": [8, 9], "upkeep": [{"turn": 9, "age": 1, "paid": true}, {"turn": 10, "age": 2, "paid": true}, {"turn": 11, "age": 3, "paid": false}], "commander_turns": [3, 6]}
+{"seed": 1300140, "seat": 0, "outcome": "win", "cast_turns": [6], "draw_turns": [], "upkeep": [{"turn": 7, "age": 1, "paid": true}, {"turn": 8, "age": 2, "paid": false}], "commander_turns": [5]}
+{"seed": 1300141, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 7]}
+{"seed": 1300142, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300143, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 5, 8]}
+{"seed": 1300144, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 8, 10]}
+{"seed": 1300145, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300146, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 8]}
+{"seed": 1300147, "seat": 3, "outcome": "win", "cast_turns": [4], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 7]}
+{"seed": 1300148, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 5]}
+{"seed": 1300149, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300150, "seat": 2, "outcome": "loss", "cast_turns": [7], "draw_turns": [7], "upkeep": [{"turn": 8, "age": 1, "paid": true}, {"turn": 9, "age": 2, "paid": false}], "commander_turns": [4, 6, 9]}
+{"seed": 1300151, "seat": 3, "outcome": "win", "cast_turns": [7], "draw_turns": [7, 8], "upkeep": [{"turn": 8, "age": 1, "paid": true}, {"turn": 9, "age": 2, "paid": false}], "commander_turns": [4, 5, 9]}
+{"seed": 1300152, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300153, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300154, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 8]}
+{"seed": 1300155, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300156, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300157, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 8, 9, 13, 15, 16]}
+{"seed": 1300158, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 5, 7, 8, 12]}
+{"seed": 1300159, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300160, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6, 8]}
+{"seed": 1300161, "seat": 1, "outcome": "loss", "cast_turns": [2], "draw_turns": [2], "upkeep": [{"turn": 3, "age": 1, "paid": true}, {"turn": 4, "age": 2, "paid": false}], "commander_turns": [5]}
+{"seed": 1300162, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [6, 8, 10]}
+{"seed": 1300163, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 7]}
+{"seed": 1300164, "seat": 0, "outcome": "loss", "cast_turns": [4], "draw_turns": [], "upkeep": [{"turn": 5, "age": 1, "paid": true}], "commander_turns": [3]}
+{"seed": 1300165, "seat": 1, "outcome": "loss", "cast_turns": [2], "draw_turns": [2, 2], "upkeep": [{"turn": 3, "age": 1, "paid": true}, {"turn": 4, "age": 2, "paid": false}], "commander_turns": [4]}
+{"seed": 1300166, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 9]}
+{"seed": 1300167, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300168, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300169, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300170, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300171, "seat": 3, "outcome": "loss", "cast_turns": [5], "draw_turns": [], "upkeep": [{"turn": 6, "age": 1, "paid": true}, {"turn": 7, "age": 2, "paid": true}, {"turn": 8, "age": 3, "paid": false}], "commander_turns": [4, 8]}
+{"seed": 1300172, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 5, 10, 12]}
+{"seed": 1300173, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 7]}
+{"seed": 1300174, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 9, 12]}
+{"seed": 1300175, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6]}
+{"seed": 1300176, "seat": 0, "outcome": "win", "cast_turns": [10], "draw_turns": [], "upkeep": [{"turn": 11, "age": 1, "paid": true}, {"turn": 12, "age": 2, "paid": true}], "commander_turns": [3, 5]}
+{"seed": 1300177, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 6, 9]}
+{"seed": 1300178, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 8]}
+{"seed": 1300179, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 8, 11]}
+{"seed": 1300180, "seat": 0, "outcome": "win", "cast_turns": [8], "draw_turns": [], "upkeep": [{"turn": 9, "age": 1, "paid": true}], "commander_turns": [5]}
+{"seed": 1300181, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300182, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 7]}
+{"seed": 1300183, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 7]}
+{"seed": 1300184, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 6, 10, 12]}
+{"seed": 1300185, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 10]}
+{"seed": 1300186, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 7, 10]}
+{"seed": 1300187, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 7]}
+{"seed": 1300188, "seat": 0, "outcome": "win", "cast_turns": [1], "draw_turns": [2, 3], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": true}, {"turn": 4, "age": 3, "paid": false}], "commander_turns": [4]}
+{"seed": 1300189, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6, 9]}
+{"seed": 1300190, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 9]}
+{"seed": 1300191, "seat": 3, "outcome": "loss", "cast_turns": [2], "draw_turns": [2, 3, 3], "upkeep": [{"turn": 3, "age": 1, "paid": true}, {"turn": 4, "age": 2, "paid": false}], "commander_turns": [6]}
+{"seed": 1300192, "seat": 0, "outcome": "win", "cast_turns": [10], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300193, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 8]}
+{"seed": 1300194, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 10]}
+{"seed": 1300195, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 7]}
+{"seed": 1300196, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300197, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300198, "seat": 2, "outcome": "loss", "cast_turns": [5], "draw_turns": [5, 5], "upkeep": [{"turn": 6, "age": 1, "paid": true}, {"turn": 7, "age": 2, "paid": false}], "commander_turns": [4, 7]}
+{"seed": 1300199, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 7]}
+{"seed": 1300200, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 7]}
+{"seed": 1300201, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6, 9, 11]}
+{"seed": 1300202, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 4, 6, 10]}
+{"seed": 1300203, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6, 9]}
+{"seed": 1300204, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 6]}
+{"seed": 1300205, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 8]}
+{"seed": 1300206, "seat": 2, "outcome": "draw", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300207, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300208, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300209, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300210, "seat": 2, "outcome": "win", "cast_turns": [4], "draw_turns": [4, 5], "upkeep": [{"turn": 5, "age": 1, "paid": true}, {"turn": 6, "age": 2, "paid": true}, {"turn": 7, "age": 3, "paid": false}], "commander_turns": [3, 7]}
+{"seed": 1300211, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 8]}
+{"seed": 1300212, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300213, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300214, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 7]}
+{"seed": 1300215, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 5]}
+{"seed": 1300216, "seat": 0, "outcome": "win", "cast_turns": [7], "draw_turns": [], "upkeep": [{"turn": 8, "age": 1, "paid": true}], "commander_turns": [4, 7]}
+{"seed": 1300217, "seat": 1, "outcome": "win", "cast_turns": [1], "draw_turns": [1, 2, 3], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": true}, {"turn": 4, "age": 3, "paid": false}], "commander_turns": [5, 6]}
+{"seed": 1300218, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300219, "seat": 3, "outcome": "win", "cast_turns": [13], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300220, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300221, "seat": 1, "outcome": "loss", "cast_turns": [6], "draw_turns": [], "upkeep": [{"turn": 7, "age": 1, "paid": true}, {"turn": 8, "age": 2, "paid": true}], "commander_turns": [3]}
+{"seed": 1300222, "seat": 2, "outcome": "loss", "cast_turns": [2], "draw_turns": [], "upkeep": [{"turn": 3, "age": 1, "paid": true}, {"turn": 4, "age": 2, "paid": false}], "commander_turns": [4]}
+{"seed": 1300223, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300224, "seat": 0, "outcome": "loss", "cast_turns": [2], "draw_turns": [2, 3, 3], "upkeep": [{"turn": 3, "age": 1, "paid": true}, {"turn": 4, "age": 2, "paid": false}], "commander_turns": [5]}
+{"seed": 1300225, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300226, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300227, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300228, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300229, "seat": 1, "outcome": "win", "cast_turns": [9], "draw_turns": [], "upkeep": [{"turn": 10, "age": 1, "paid": true}, {"turn": 11, "age": 2, "paid": true}], "commander_turns": [5]}
+{"seed": 1300230, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300231, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300232, "seat": 0, "outcome": "loss", "cast_turns": [1], "draw_turns": [2, 2, 3, 3, 3, 3], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": true}, {"turn": 4, "age": 3, "paid": false}], "commander_turns": [4, 6]}
+{"seed": 1300233, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300234, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300235, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": []}
+{"seed": 1300236, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 8, 9]}
+{"seed": 1300237, "seat": 1, "outcome": "loss", "cast_turns": [5], "draw_turns": [6, 7], "upkeep": [{"turn": 6, "age": 1, "paid": true}, {"turn": 7, "age": 2, "paid": true}, {"turn": 8, "age": 3, "paid": true}], "commander_turns": [4, 6]}
+{"seed": 1300238, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300239, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 5, 6, 10, 12]}
+{"seed": 1300240, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 5, 7]}
+{"seed": 1300241, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300242, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [2]}
+{"seed": 1300243, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 8]}
+{"seed": 1300244, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300245, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300246, "seat": 2, "outcome": "loss", "cast_turns": [7], "draw_turns": [8], "upkeep": [{"turn": 8, "age": 1, "paid": true}, {"turn": 9, "age": 2, "paid": true}, {"turn": 10, "age": 3, "paid": true}], "commander_turns": [3, 6]}
+{"seed": 1300247, "seat": 3, "outcome": "loss", "cast_turns": [2], "draw_turns": [], "upkeep": [{"turn": 3, "age": 1, "paid": true}, {"turn": 4, "age": 2, "paid": false}], "commander_turns": [4]}
+{"seed": 1300248, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 7]}
+{"seed": 1300249, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300250, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 8]}
+{"seed": 1300251, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 9]}
+{"seed": 1300252, "seat": 0, "outcome": "loss", "cast_turns": [1], "draw_turns": [2], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": false}], "commander_turns": [4]}
+{"seed": 1300253, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 7, 11]}
+{"seed": 1300254, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6, 8]}
+{"seed": 1300255, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300256, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6, 11]}
+{"seed": 1300257, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300258, "seat": 2, "outcome": "win", "cast_turns": [8], "draw_turns": [10], "upkeep": [{"turn": 9, "age": 1, "paid": true}, {"turn": 10, "age": 2, "paid": true}, {"turn": 11, "age": 3, "paid": false}], "commander_turns": [4, 6, 9, 11]}
+{"seed": 1300259, "seat": 3, "outcome": "loss", "cast_turns": [2], "draw_turns": [2, 2, 4], "upkeep": [{"turn": 3, "age": 1, "paid": true}, {"turn": 4, "age": 2, "paid": true}, {"turn": 5, "age": 3, "paid": false}], "commander_turns": []}
+{"seed": 1300260, "seat": 0, "outcome": "loss", "cast_turns": [5], "draw_turns": [], "upkeep": [{"turn": 6, "age": 1, "paid": true}], "commander_turns": [3]}
+{"seed": 1300261, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 8, 9]}
+{"seed": 1300262, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 9, 13]}
+{"seed": 1300263, "seat": 3, "outcome": "loss", "cast_turns": [9], "draw_turns": [9, 10], "upkeep": [{"turn": 10, "age": 1, "paid": true}, {"turn": 11, "age": 2, "paid": false}], "commander_turns": [3, 7, 10]}
+{"seed": 1300264, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300265, "seat": 1, "outcome": "loss", "cast_turns": [2], "draw_turns": [2, 3], "upkeep": [{"turn": 3, "age": 1, "paid": true}, {"turn": 4, "age": 2, "paid": false}], "commander_turns": [5, 6]}
+{"seed": 1300266, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 8]}
+{"seed": 1300267, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300268, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 7, 9, 11]}
+{"seed": 1300269, "seat": 1, "outcome": "loss", "cast_turns": [4], "draw_turns": [5], "upkeep": [{"turn": 5, "age": 1, "paid": true}, {"turn": 6, "age": 2, "paid": true}], "commander_turns": [3]}
+{"seed": 1300270, "seat": 2, "outcome": "win", "cast_turns": [8], "draw_turns": [10], "upkeep": [{"turn": 9, "age": 1, "paid": true}, {"turn": 10, "age": 2, "paid": true}, {"turn": 11, "age": 3, "paid": false}], "commander_turns": [3, 6, 8, 9]}
+{"seed": 1300271, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [2, 5, 8, 9]}
+{"seed": 1300272, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300273, "seat": 1, "outcome": "loss", "cast_turns": [5], "draw_turns": [5, 6, 6], "upkeep": [{"turn": 6, "age": 1, "paid": true}, {"turn": 7, "age": 2, "paid": true}, {"turn": 8, "age": 3, "paid": false}], "commander_turns": [4, 6, 8]}
+{"seed": 1300274, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5, 7]}
+{"seed": 1300275, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300276, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 8, 10]}
+{"seed": 1300277, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300278, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6, 10]}
+{"seed": 1300279, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 5]}
+{"seed": 1300280, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 7]}
+{"seed": 1300281, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300282, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6, 8, 10, 11]}
+{"seed": 1300283, "seat": 3, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300284, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 7]}
+{"seed": 1300285, "seat": 1, "outcome": "loss", "cast_turns": [1], "draw_turns": [1, 2], "upkeep": [{"turn": 2, "age": 1, "paid": true}, {"turn": 3, "age": 2, "paid": false}], "commander_turns": [5, 6, 7, 9]}
+{"seed": 1300286, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5]}
+{"seed": 1300287, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300288, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [5]}
+{"seed": 1300289, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300290, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 5]}
+{"seed": 1300291, "seat": 3, "outcome": "win", "cast_turns": [2], "draw_turns": [3, 3], "upkeep": [{"turn": 3, "age": 1, "paid": true}, {"turn": 4, "age": 2, "paid": false}], "commander_turns": [4, 8, 12]}
+{"seed": 1300292, "seat": 0, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6, 7, 9, 10]}
+{"seed": 1300293, "seat": 1, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4]}
+{"seed": 1300294, "seat": 2, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 5, 7]}
+{"seed": 1300295, "seat": 3, "outcome": "loss", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3, 6]}
+{"seed": 1300296, "seat": 0, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300297, "seat": 1, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [3]}
+{"seed": 1300298, "seat": 2, "outcome": "win", "cast_turns": [], "draw_turns": [], "upkeep": [], "commander_turns": [4, 6]}
+{"seed": 1300299, "seat": 3, "outcome": "loss", "cast_turns": [10], "draw_turns": [], "upkeep": [], "commander_turns": [5, 8]}

@@ -1,0 +1,516 @@
+"""Deck-local pilot extensions for the Sarkhan testboard."""
+import json
+from .audit import HERE
+from .pilot import SarkhanPilot
+
+EXTRA = json.loads((HERE / "testboard_oracle.json").read_text())
+FABLE = "Fable of the Mirror-Breaker"
+REFLECTION = "Reflection of Kiki-Jiki"
+STORM = "Stormscale Scion"
+SPELLS = {"Chain Reaction", "Raise the Palisade", "Will of the Temur", "Call Forth the Tempest"}
+
+class TestboardPilot(SarkhanPilot):
+    extra_spells = SPELLS
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.data.update(EXTRA)
+        self.data[REFLECTION] = dict(EXTRA[FABLE]["card_faces"][1], cmc=3,
+                                     color_identity=["R"], colors=["R"])
+        self.spells_this_turn = 0
+        self.turn_casts = []
+        self.free_cast = False
+        self.test_pumps = []
+        self.end_tokens = []
+        self.test_sagas = []
+        self.test_board_ready = True
+
+    def sources(self):
+        from projects.gandalf.mana import Source
+        result = super().sources()
+        for p in self.pieces(0):
+            if not p.tapped and self.labels.get(p.uid) == "Lapis Orb of Dragonkind":
+                result.append(Source(p.uid, ("U",)))
+        return result
+
+    def refresh_continuous(self):
+        super().refresh_continuous()
+        units = self.units(0)
+        names = self.names()
+        mountains = sum("Mountain" in getattr(q, "subtypes", ()) for q in self.pieces(0) if q.kind == "land")
+        for p in units:
+            bonus = (3 * names.count("Crucible of Fire") * int(self.is_dragon(p))
+                     + (names.count(STORM) - int(self.dragon_name(p) == STORM)) * int(self.is_dragon(p))
+                     + 2 * mountains * int(self.dragon_name(p) == "Desert Were-Worm")
+                     + 2 * int(self.dragon_name(p) == "Tyrant's Familiar" and
+                               any(q.commander for q in self.pieces(0))))
+            old = getattr(p, "test_bonus", 0)
+            p.power += bonus - old
+            p.tough += bonus - old
+            p.test_bonus = bonus
+            if self.dragon_name(p) == "Tyrant's Familiar":
+                p.lieutenant = any(q.commander for q in self.pieces(0))
+
+    def offering_choice(self, n, tax=0):
+        import re
+        if n != "Blast-Furnace Hellkite":
+            return None
+        choices = []
+        for p in self.pieces(0):
+            if "artifact" not in p.card_types:
+                continue
+            name = self.labels.get(p.uid)
+            cost = self.data.get(name, {}).get("mana_cost", "")
+            if not cost:
+                continue
+            symbols = re.findall(r"\{([^}]+)\}", cost)
+            if any(not (v.isdigit() or v in "WUBRGC") for v in symbols):
+                continue
+            generic = max(0, 7 + tax - sum(int(v) for v in symbols if v.isdigit()))
+            colored = ["R", "R"]
+            for v in symbols:
+                if v.isdigit():
+                    continue
+                if v in colored:
+                    colored.remove(v)
+                else:
+                    generic = max(0, generic - 1)
+            alternate = ("{%d}" % generic if generic else "") + "".join("{%s}" % v for v in colored)
+            plan = super().payment(n, alternate=alternate)
+            if plan is not None:
+                choices.append((len(plan[0]), self.value(p), p.uid, p, alternate, plan))
+        return min(choices, key=lambda v: v[:3]) if choices else None
+
+    def payment(self, n, tax=0, x=0, alternate=None):
+        if self.free_cast:
+            return ([], list(self.mana_pool))
+        if n == "Blast-Furnace Hellkite" and alternate is None:
+            choice = self.offering_choice(n, tax)
+            if choice is not None:
+                return choice[-1]
+        return super().payment(n, tax, x, alternate)
+
+    def pay_card(self, n, tax=0, x=0, alternate=None):
+        if self.free_cast:
+            return True
+        choice = self.offering_choice(n, tax) if n == "Blast-Furnace Hellkite" and alternate is None else None
+        if choice:
+            _, _, _, artifact, cost, _ = choice
+            ok = super().pay_card(n, alternate=cost)
+            if ok:
+                self.remove(artifact, "sacrifice", "artifact offering", 0)
+            return ok
+        before = {p.uid: p.tapped for p in self.pieces(0)}
+        ok = super().pay_card(n, tax, x, alternate)
+        if ok and "Dragon" in self.data[n]["type_line"].split() and "Creature" in self.data[n]["type_line"].split():
+            for p in self.pieces(0):
+                if self.labels.get(p.uid) == "Lapis Orb of Dragonkind" and p.tapped and not before.get(p.uid):
+                    self.scry_two()
+        return ok
+
+    def scry_two(self):
+        top = [self.library.pop() for _ in range(min(2, len(self.library)))]
+        top.sort(key=lambda n: (self.land_option(n) and self.players[0].lands < 5,
+                                n in {"Rhystic Study", "Mystic Remora", "Sol Ring"},
+                                -self.data[n]["cmc"]), reverse=True)
+        if top and self.data[top[0]]["cmc"] >= 7 and self.players[0].lands < 5:
+            self.library.insert(0, top.pop(0))
+        self.library.extend(reversed(top))
+        self.note("scry", source="Lapis Orb of Dragonkind", amount=len(top))
+
+    def draw(self, source):
+        super().draw(source)
+        if source == "turn":
+            self.advance_sagas()
+
+    def discard_one(self, source, exclude=()):
+        options = [n for n in self.hand if n not in exclude]
+        if not options:
+            return False
+        n = max(options, key=lambda k: (self.land_option(k) and self.players[0].lands >= 5,
+                                        self.data[k]["cmc"], k))
+        self.hand.remove(n)
+        self.graveyard.append(n)
+        self.note("discard", card=n, source=source)
+        return True
+
+    def advance_sagas(self):
+        for p in list(self.pieces(0)):
+            n = self.dragon_name(p)
+            if n in {FABLE, "Summon: Bahamut"} and not getattr(p, "transformed", False):
+                p.chapter = getattr(p, "chapter", 1) + 1
+                self.chapter_effect(p, n, p.chapter)
+
+    def chapter_effect(self, p, n, chapter):
+        self.note("chapter", card=n, chapter=chapter)
+        if n == FABLE:
+            if chapter == 1:
+                q = self.add(0, "unit", 2, 2, token=True)
+                self.labels[q.uid] = "@GoblinShaman"
+                q.subtypes = frozenset({"Goblin", "Shaman"})
+            elif chapter == 2:
+                count = 0
+                while count < 2 and len(self.hand) > 2 and self.discard_one(n):
+                    count += 1
+                for _ in range(count):
+                    self.draw(n)
+            elif chapter == 3:
+                self.remove(p, "exile", "transform", 0)
+                if FABLE in self.exile:
+                    self.exile.remove(FABLE)
+                q = self.put(REFLECTION)
+                q.transformed = True
+                self.permanent_effects(q, REFLECTION)
+        elif n == "Summon: Bahamut":
+            if chapter in (1, 2):
+                self.destroy_best_nonland()
+            elif chapter == 3:
+                self.draw(n)
+                self.draw(n)
+            elif chapter == 4:
+                amount = sum(self.data.get(self.labels.get(q.uid), {}).get("cmc", 0)
+                             for q in self.pieces(0) if q is not p and q.kind != "land")
+                for i in list(self.live()):
+                    if i:
+                        self.deal(p, i, amount)
+            if chapter == 4 and self.owner(p) == 0:
+                self.remove(p, "sacrifice", "saga", 0)
+
+    def destroy_best_nonland(self):
+        choices = [p for p in self.pieces() if self.owner(p) != 0 and p.kind != "land"
+                   and self.legal(p, "destroy", 0)]
+        if choices:
+            self.remove(max(choices, key=self.value), "destroy", "testboard", 0)
+
+    def permanent_effects(self, p, n):
+        if n == "Sarkhan, Fireblood":
+            p.loyalty = 3
+        if n in {FABLE, "Summon: Bahamut"}:
+            p.chapter = 1
+            self.chapter_effect(p, n, 1)
+        if n == "Dragonologist":
+            top = [self.library.pop() for _ in range(min(6, len(self.library)))]
+            eligible = [k for k in top if set(self.data[k]["type_line"].replace("—", " ").split())
+                        & {"Instant", "Sorcery", "Dragon"}]
+            if eligible:
+                k = max(eligible, key=lambda k: self.data[k]["cmc"])
+                top.remove(k)
+                self.hand.append(k)
+                self.note("tutor_draw", card=k, tutor=n)
+            self.r.shuffle(top)
+            self.library[0:0] = top
+        if n == "Roiling Dragonstorm":
+            self.draw(n)
+            self.draw(n)
+            self.discard_one(n)
+        if n == "Magmatic Hellkite":
+            # The Lab has no individual opponent land cards. Model a multicolour
+            # opponent as having a nonbasic, replaced by a tapped basic.
+            import random
+            foes = [i for i in self.live() if i and self.players[i].lands >= 2
+                    and random.Random(f"{self.seed}:nonbasic:{p.uid}:{i}").random() < .6]
+            if foes:
+                i = max(foes, key=self.danger)
+                self.note("nonbasic_replaced", player=i, stun=1, source=n)
+                self.test_stun = getattr(self, "test_stun", {})
+                self.test_stun[i] = self.test_stun.get(i, 0) + 1
+                self.players[i].mana = max(0, self.players[i].mana - 1)
+        if n == "Knollspine Dragon":
+            foes = [i for i in self.live() if i]
+            if foes:
+                i = max(foes, key=lambda j: self.damage_dealt(j))
+                amount = self.damage_dealt(i)
+                if amount > len(self.hand):
+                    while self.discard_one(n):
+                        pass
+                    for _ in range(amount):
+                        self.draw(n)
+        if n == "Hraesvelgr of the First Brood":
+            self.shiva()
+        super().permanent_effects(p, n)
+
+    def damage_dealt(self, i):
+        return max(0, getattr(self, "_start_life", {}).get(i, 40) - self.players[i].life)
+
+    def shiva(self):
+        options = self.units(0)
+        if options:
+            p = max(options, key=lambda q: q.power)
+            p.power += 1
+            p.traits = tuple(set(p.traits) | {"unblockable"})
+            self.test_pumps.append(p)
+
+    def cast_card(self, n, command=False, x=0, overload=False):
+        previous = self.spells_this_turn
+        noncreature = "Creature" not in self.data[n]["type_line"].split(" // ")[0].split()
+        shivas = sum(self.dragon_name(p) == "Hraesvelgr of the First Brood" for p in self.pieces(0))
+        self.spells_this_turn += 1
+        self.turn_casts.append(n)
+        ok = super().cast_card(n, command, x, overload)
+        if not ok:
+            self.spells_this_turn -= 1
+            self.turn_casts.pop()
+            return False
+        if noncreature:
+            for _ in range(shivas):
+                self.shiva()
+        if n == STORM:
+            for _ in range(previous):
+                p = self.put(n, token=True)
+                self.permanent_effects(p, n)
+        return True
+
+    def resolve_entry(self, p, n):
+        super().resolve_entry(p, n)
+        if self.is_dragon(p):
+            for q in list(self.pieces(0)):
+                name = self.dragon_name(q)
+                if name == "Roiling Dragonstorm":
+                    self.remove(q, "bounce", "dragon_entered", 0)
+                if name == "Lathliss, Dragon Queen" and q is not p and not p.token:
+                    for _ in range(self.trigger_count(q)):
+                        self.dragon_token(5, 5)
+            for _ in range(self.names().count("Warstorm Surge")):
+                self.dragon_damage(p, p.power)
+        elif p.kind == "unit":
+            for _ in range(self.names().count("Warstorm Surge")):
+                self.dragon_damage(p, p.power)
+
+    def extra_cast_worthy(self, n):
+        if n == "Chain Reaction":
+            return self.wipe_value(0) >= 4
+        if n == "Raise the Palisade":
+            return sum(self.value(p) for p in self.units() if self.owner(p) != 0
+                       and not self.is_dragon(p)) >= 8
+        return True
+
+    def resolve_spell(self, n, x=0):
+        if n == "Chain Reaction":
+            amount = len(self.units())
+            for p in list(self.units()):
+                p.damage += amount * (2 ** self.names().count("Twinflame Tyrant") if self.owner(p) != 0 else 1)
+            self.remove_many([(p, "destroy", n, 0) for p in self.units()
+                              if p.damage >= p.tough and "indestructible" not in p.traits])
+        elif n == "Raise the Palisade":
+            for p in list(self.units()):
+                if not self.is_dragon(p):
+                    self.remove(p, "bounce", n, 0)
+        elif n == "Will of the Temur":
+            maximum = max((self.data.get(self.labels.get(p.uid), {}).get("cmc", 0)
+                           for p in self.pieces(0)), default=0)
+            for _ in range(int(maximum)):
+                self.draw(n)
+            if any(p.commander for p in self.pieces(0)):
+                options = [p for p in self.units(0) if self.labels.get(p.uid) in self.data]
+                if options:
+                    q = self.token_copy(max(options, key=lambda p: self.value(p)))
+                    if q:
+                        q.power += 4 - q.base_power
+                        q.tough += 4 - q.base_tough
+                        q.base_power = q.base_tough = 4
+                        q.traits = tuple(set(q.traits) | {"flying"})
+                        q.subtypes = frozenset(set(q.subtypes) | {"Dragon"})
+        elif n == "Call Forth the Tempest":
+            damage = sum(self.data.get(k, {}).get("cmc", 0) for k in self.turn_casts[:-1])
+            for _ in range(2):
+                self.cascade(self.data[n]["cmc"])
+            for p in list(self.units()):
+                if self.owner(p) != 0:
+                    p.damage += damage * 2**self.names().count("Twinflame Tyrant")
+                    if p.damage >= p.tough:
+                        self.remove(p, "destroy", n, 0)
+        else:
+            return super().resolve_spell(n, x)
+
+    def cascade(self, limit):
+        exiled = []
+        while self.library:
+            n = self.library.pop()
+            if not self.land_option(n) and self.data[n]["cmc"] < limit:
+                counters = {"An Offer You Can't Refuse", "Arcane Denial", "Counterspell",
+                            "Stubborn Denial", "Strix Serenade", "Wash Away", "Deflecting Swat"}
+                targeted = {"Rapid Hybridization", "Reality Shift", "Resculpt", "Sink into Stupor"}
+                if n in counters or (n in targeted and not any(self.owner(p) != 0 for p in self.units())):
+                    exiled.append(n)
+                    break
+                self.hand.append(n)
+                old = self.free_cast
+                self.free_cast = True
+                try:
+                    self.cast_card(n)
+                finally:
+                    self.free_cast = old
+                break
+            exiled.append(n)
+        self.r.shuffle(exiled)
+        self.library[0:0] = exiled
+
+    def utility_actions(self):
+        super().utility_actions()
+        for p in list(self.pieces(0)):
+            n = self.dragon_name(p)
+            if n == "Sarkhan, Fireblood" and getattr(p, "activated_turn", -1) != self.players[0].turns:
+                p.activated_turn = self.players[0].turns
+                if p.loyalty >= 7:
+                    p.loyalty -= 7
+                    for _ in range(4):
+                        self.dragon_token(5, 5)
+                elif self.hand and len(self.hand) >= 4:
+                    p.loyalty += 1
+                    if self.discard_one(n):
+                        self.draw(n)
+                else:
+                    p.loyalty += 1
+                    self.dragon_mana.extend("RR")
+            if n == REFLECTION and not p.tapped:
+                targets = [q for q in self.units(0) if q is not p and
+                           "Legendary" not in self.data.get(self.labels.get(q.uid), {}).get("type_line", "").split()]
+                if targets:
+                    p.tapped = True
+                    if self.pay_generic(1):
+                        q = self.token_copy(max(targets, key=self.value), haste=True)
+                        if q:
+                            self.end_tokens.append(q)
+                    else:
+                        p.tapped = False
+        # Marang's Omen is a separate spell mode.
+        if "Marang River Regent" in self.hand and len(self.hand) <= 3:
+            if self.pay_symbols(("3", "U")):
+                self.hand.remove("Marang River Regent")
+                self.note("cast", card="Marang River Regent", source_kind="omen")
+                for _ in range(3):
+                    self.draw("Marang River Regent")
+                self.discard_one("Marang River Regent")
+                self.library.append("Marang River Regent")
+                self.r.shuffle(self.library)
+
+    def after_attackers(self, active, attacks):
+        super().after_attackers(active, attacks)
+        if "Blast-Furnace Hellkite" in self.names():
+            self.blast_grants = getattr(self, "blast_grants", [])
+            for p, target in attacks:
+                if target != 0 and "double" not in p.traits:
+                    p.traits = tuple(set(p.traits) | {"double"})
+                    self.blast_grants.append(p)
+        if active:
+            return
+        total = sum(p.power for p, _ in attacks)
+        if any(self.dragon_name(p) == "Desert Were-Worm" for p in self.pieces(0)) and total >= 12:
+            turn = self.players[0].turns
+            if getattr(self, "were_combat_turn", -1) != turn:
+                self.were_combat_turn = turn
+                for p, _ in attacks:
+                    p.tapped = False
+                self.extra_combats += 1
+        for p, target in list(attacks):
+            n = self.dragon_name(p)
+            if n == "@GoblinShaman":
+                self.make_treasure()
+            if n == "Drakuseth, Maw of Flames":
+                self.dragon_damage(p, 4)
+                for _ in range(2):
+                    self.dragon_damage(p, 3)
+            if n == "Tyrant's Familiar" and getattr(p, "lieutenant", False):
+                targets = self.units(target)
+                if targets:
+                    q = max(targets, key=self.value)
+                    q.damage += 7
+                    if q.damage >= q.tough:
+                        self.remove(q, "destroy", n, 0)
+        dragon_defenders = {target for p, target in attacks if self.is_dragon(p)}
+        for q in self.pieces(0):
+            if self.dragon_name(q) != "Firkraag, Cunning Instigator":
+                continue
+            for target in sorted(dragon_defenders):
+                for _ in range(self.trigger_count(q)):
+                    targets = self.units(target)
+                    if targets:
+                        t = max(targets, key=self.value)
+                        t.goad_until = self.players[0].turns
+                        self.note("goad", target=t.uid, player=target)
+
+    def after_damage_step(self, active, hits, step, snapshot):
+        super().after_damage_step(active, hits, step, snapshot)
+        if active:
+            for p, target, amount in hits:
+                if amount > 0 and target != 0 and getattr(p, "goad_until", -1) >= self.players[0].turns:
+                    for q in self.pieces(0):
+                        if self.dragon_name(q) == "Firkraag, Cunning Instigator":
+                            q.power += 1
+                            q.tough += 1
+                            self.draw("Firkraag, Cunning Instigator")
+            return
+        for p, target, amount in hits:
+            if amount <= 0:
+                continue
+            n = self.dragon_name(p)
+            if n == "Balefire Dragon":
+                for q in list(self.units(target)):
+                    q.damage += amount
+                    if q.damage >= q.tough:
+                        self.remove(q, "destroy", n, 0)
+            if getattr(p, "goad_until", -1) >= self.players[0].turns:
+                for q in self.pieces(0):
+                    if self.dragon_name(q) == "Firkraag, Cunning Instigator":
+                        q.power += 1
+                        q.tough += 1
+                        self.draw("Firkraag, Cunning Instigator")
+
+    def can_block(self, a, b):
+        return "unblockable" not in a.traits and super().can_block(a, b)
+
+    def legal(self, x, mode, actor):
+        if self.owner(x) == 0 and actor != 0 and self.is_dragon(x) and not x.tapped:
+            if "Dragonologist" in self.names():
+                return False
+        return super().legal(x, mode, actor)
+
+    def policy_attackers(self, i, candidates, foes, blocks_for):
+        attackers, focus = super().policy_attackers(i, candidates, foes, blocks_for)
+        if i:
+            for p in candidates:
+                if getattr(p, "goad_until", -1) >= self.players[0].turns and p not in attackers:
+                    attackers.append(p)
+        return attackers, focus
+
+    def policy_bonus(self, i, j, a, bs, damage, lethal, forced):
+        bonus = super().policy_bonus(i, j, a, bs, damage, lethal, forced)
+        if bonus is None:
+            return None
+        if i and getattr(a, "goad_until", -1) >= self.players[0].turns:
+            if j != 0 and any(k not in (0, i) for k in self.live()):
+                return bonus + 100
+        return bonus
+
+    def after_opponent_start(self, i):
+        stun = getattr(self, "test_stun", {})
+        if stun.get(i, 0):
+            self.players[i].mana = max(0, self.players[i].mana - 1)
+            stun[i] -= 1
+            self.note("stun_counter_removed", player=i)
+
+    def combat(self, i):
+        if i and "Blast-Furnace Hellkite" in self.hand and self.offering_choice("Blast-Furnace Hellkite"):
+            self.cast_card("Blast-Furnace Hellkite")
+        try:
+            return super().combat(i)
+        finally:
+            for p in getattr(self, "blast_grants", []):
+                p.traits = tuple(t for t in p.traits if t != "double")
+            self.blast_grants = []
+
+    def own_turn(self):
+        self.spells_this_turn = 0
+        self.turn_casts = []
+        self._start_life = {i: self.players[i].life for i in self.live()}
+        super().own_turn()
+        for p in self.test_pumps:
+            if self.owner(p) == 0:
+                p.power -= 1
+                p.traits = tuple(t for t in p.traits if t != "unblockable")
+        self.test_pumps.clear()
+        for p in self.end_tokens:
+            if self.owner(p) == 0:
+                self.remove(p, "sacrifice", "Reflection of Kiki-Jiki", 0)
+        self.end_tokens.clear()
+        self.dragon_mana.clear()

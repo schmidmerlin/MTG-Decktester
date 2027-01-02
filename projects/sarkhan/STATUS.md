@@ -42,3 +42,13 @@ Single-target use is limited to a live combo attempt, lethal combat or a high-im
 ## Pilot decisions: resource development and combat
 
 Fiery Islet is retained during early development and cycled after combat with surplus lands. Mystic Remora upkeep weighs development and recent opposing spell activity; age counters belong to each permanent. Shadowspear is equipped after development and may move to a substantially better attacker. Frostcliff Siege chooses Temur for immediate combat development or Jeskai for likely combat-damage card draw; Jeskai triggers once per damaged player per damage step. These are heuristics. See tests/test_pilot_decisions.py. 109 deterministic tests and 12 game-path diagnostics completed. No statistical cohort was run.
+
+## B3 testboard and Remora policy, 2027-01-02
+
+The 24 testboard cards are recorded in testboard_oracle.json and handled by
+testboard_pilot.py. The 124 deterministic tests passed. The bounded screen
+and three finalist arms are documented in results/b3-testboard-20270102.
+The separate Remora policy comparison is in results/remora-policy-b3-20270102.
+The baseline and shared Lab code remain unchanged. The opponent-land proxy,
+target selection and timing limitations are described in the report analysis.
+The local pilot gained a lifelink handler and multi-face mana-cost correction.

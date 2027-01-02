@@ -1,0 +1,20 @@
+{
+  "bracket": "B3",
+  "baseline": "projects/sarkhan/baseline.txt",
+  "screen_seed": 1500000,
+  "screen_games_per_arm": 40,
+  "final_seed": 1500040,
+  "final_games_per_arm": 180,
+  "screen_arms": 72,
+  "final_arms": 3,
+  "reference_arms": 2,
+  "planned_slots": 3640,
+  "superseded_attempts": 480,
+  "remora_policy_slots": 600,
+  "diagnostic_completed": 199,
+  "technical_aborts": 4,
+  "total_attempts_including_diagnostics": 4923,
+  "selection": "Pooled screen Drawn WR, paired deck wins as tie-break; one outgoing slot per finalist.",
+  "limits": "Rounding and technical aborts excluded from WR. Repeated seeds correlate variants.",
+  "main_changed": false
+}

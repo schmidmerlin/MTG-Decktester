@@ -119,6 +119,11 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
             p.traits = tuple(traits | wanted)
             p.continuous_traits = added
 
+    def gain_life(self, amount, source):
+        if amount > 0:
+            self.players[0].life += amount
+            self.note("gain_life", amount=amount, source=source)
+
     def draw(self, source):
         if not self.library:
             self.players[0].alive = False
@@ -178,7 +183,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
 
     def payment(self, n, tax=0, x=0, alternate=None):
         d = self.data[n]
-        symbols, _ = casting_cost(alternate or d.get("mana_cost", d.get("card_faces", [{}])[0].get("mana_cost", "")), tax=tax, x=x,
+        symbols, _ = casting_cost(alternate or d.get("card_faces", [d])[0].get("mana_cost", ""), tax=tax, x=x,
                                   reduction=self.cost_reduction(n))
         typ = d["type_line"].split(" — ")[0].split()
         filters = []
@@ -1464,6 +1469,9 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
                     elif n in {"Rapid Hybridization", "Reality Shift", "Resculpt", "Sink into Stupor", "Shatterskull Smashing"}:
                         if not any(self.owner(q) != 0 and q.kind == "unit" for q in self.pieces()):
                             continue
+                    elif n in getattr(self, "extra_spells", ()):
+                        if not self.extra_cast_worthy(n):
+                            continue
                     elif n not in {"Blasphemous Act", "Desolation of Smaug", "Valakut Awakening", "Sea Gate Restoration", "Jeska's Will", "Vandalblast"}:
                         continue
                     if n == "Blasphemous Act" and self.wipe_value(0) < 4:
@@ -1554,7 +1562,7 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.check()
 
 
-def game(seed, seat=0):
+def game(seed, seat=0, *, pilot_class=SarkhanPilot, deck=None):
     """Run one game on the unchanged B3 opponents with rotated turn order."""
     from projects.gandalf.diagnostic import b3
     import schedule
@@ -1562,8 +1570,8 @@ def game(seed, seat=0):
              if line.strip() for _ in range(int(line.split(" ", 1)[0]))]
     profiles = schedule.pod_for_game(seed, 0, "balanced")[1:]
     cfg = b3.calibrated()
-    table = SarkhanPilot(["pilot", *profiles], seed=seed, config=cfg)
-    table.load_deck(names[:-1])
+    table = pilot_class(["pilot", *profiles], seed=seed, config=cfg)
+    table.load_deck(names[:-1] if deck is None else deck)
     for rnd in range(1, cfg.limit + 1):
         table.round = rnd
         for i in [(j - seat) % 4 for j in range(4)]:
@@ -1574,6 +1582,8 @@ def game(seed, seat=0):
             else:
                 table.phase = "main"
                 table.start(i)
+                if hasattr(table, "after_opponent_start"):
+                    table.after_opponent_start(i)
                 table.develop(i)
                 table.check()
                 if table.winner is None:
