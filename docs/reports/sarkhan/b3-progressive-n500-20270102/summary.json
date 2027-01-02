@@ -1,0 +1,19 @@
+{
+  "report_title": "Sarkhan · B3 · Progressive N500",
+  "description": "Zehn neue N500-Arme. Jeder positive Tausch wird vorläufig übernommen. Referenz und erster Swap stammen aus dem vorigen Lauf.",
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "outcomes": {
+    "B3 win": 2867,
+    "B3 loss": 3065,
+    "B3 limit": 52,
+    "B3 draw": 16
+  },
+  "valid": 5948,
+  "attempts": 6000,
+  "technical_limits": {
+    "round_limits": 52,
+    "technical_aborts": 0
+  },
+  "alpha": null,
+  "stop": "budget"
+}

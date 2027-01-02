@@ -1,0 +1,206 @@
+{
+  "base_commit": "6e5b5d424da8c930f0c2d724af1fedf77ac553de",
+  "n_per_arm": 500,
+  "max_games": 5000,
+  "seed_start": 4100000,
+  "seed_end": 4100499,
+  "seats": "index modulo 4",
+  "bracket": "B3",
+  "alpha": null,
+  "stop": "budget",
+  "deck_hash": "b484bfbb7f0622354ee442a298bf1430788aa30b9b19cbff245459f3f614832b",
+  "games": 6000,
+  "outcomes": {
+    "win": 2867,
+    "loss": 3065,
+    "limit": 52,
+    "draw": 16
+  },
+  "history": [
+    {
+      "incoming": "Lathliss, Dragon Queen",
+      "outgoing": "Kindred Discovery",
+      "comparison": {
+        "pairs": 496,
+        "gains": 18,
+        "losses": 8,
+        "delta_pp": 2.0161290322580645,
+        "p_exact": 0.07551869750022888,
+        "confirmed": false
+      },
+      "advanced": true,
+      "source": "previous arm_01"
+    },
+    {
+      "incoming": "Call Forth the Tempest",
+      "outgoing": "Mystic Remora",
+      "comparison": {
+        "pairs": 496,
+        "gains": 16,
+        "losses": 12,
+        "delta_pp": 0.8064516129032258,
+        "p_exact": 0.5715881884098053,
+        "confirmed": false
+      },
+      "advanced": true,
+      "source": "arm_001"
+    },
+    {
+      "incoming": "Summon: Bahamut",
+      "outgoing": "Frostcliff Siege",
+      "comparison": {
+        "pairs": 495,
+        "gains": 22,
+        "losses": 8,
+        "delta_pp": 2.8282828282828283,
+        "p_exact": 0.016124801710247993,
+        "confirmed": false
+      },
+      "advanced": true,
+      "source": "arm_002"
+    },
+    {
+      "incoming": "Terror of Mount Velus",
+      "outgoing": "Vandalblast",
+      "comparison": {
+        "pairs": 495,
+        "gains": 13,
+        "losses": 11,
+        "delta_pp": 0.40404040404040403,
+        "p_exact": 0.8388197422027588,
+        "confirmed": false
+      },
+      "advanced": true,
+      "source": "arm_003"
+    },
+    {
+      "incoming": "Dragonologist",
+      "outgoing": "Ganax, Astral Hunter",
+      "comparison": {
+        "pairs": 494,
+        "gains": 11,
+        "losses": 7,
+        "delta_pp": 0.8097165991902834,
+        "p_exact": 0.480682373046875,
+        "confirmed": false
+      },
+      "advanced": true,
+      "source": "arm_004"
+    },
+    {
+      "incoming": "Warstorm Surge",
+      "outgoing": "Roiling Dragonstorm",
+      "comparison": {
+        "pairs": 494,
+        "gains": 13,
+        "losses": 6,
+        "delta_pp": 1.417004048582996,
+        "p_exact": 0.1670684814453125,
+        "confirmed": false
+      },
+      "advanced": true,
+      "source": "arm_005"
+    },
+    {
+      "incoming": "Hraesvelgr of the First Brood",
+      "outgoing": "Ruby Medallion",
+      "comparison": {
+        "pairs": 496,
+        "gains": 17,
+        "losses": 15,
+        "delta_pp": 0.4032258064516129,
+        "p_exact": 0.860050065908581,
+        "confirmed": false
+      },
+      "advanced": true,
+      "source": "arm_006"
+    },
+    {
+      "incoming": "Balefire Dragon",
+      "outgoing": "Carnelian Orb of Dragonkind",
+      "comparison": {
+        "pairs": 496,
+        "gains": 17,
+        "losses": 7,
+        "delta_pp": 2.0161290322580645,
+        "p_exact": 0.06391465663909912,
+        "confirmed": false
+      },
+      "advanced": true,
+      "source": "arm_007"
+    },
+    {
+      "incoming": "Desert Were-Worm",
+      "outgoing": "Hellkite Tyrant",
+      "comparison": {
+        "pairs": 496,
+        "gains": 11,
+        "losses": 5,
+        "delta_pp": 1.2096774193548387,
+        "p_exact": 0.210113525390625,
+        "confirmed": false
+      },
+      "advanced": true,
+      "source": "arm_008"
+    },
+    {
+      "incoming": "Will of the Temur",
+      "outgoing": "Rapid Hybridization",
+      "comparison": {
+        "pairs": 496,
+        "gains": 17,
+        "losses": 7,
+        "delta_pp": 2.0161290322580645,
+        "p_exact": 0.06391465663909912,
+        "confirmed": false
+      },
+      "advanced": true,
+      "source": "arm_009"
+    },
+    {
+      "incoming": "Drakuseth, Maw of Flames",
+      "outgoing": "Izzet Signet",
+      "comparison": {
+        "pairs": 496,
+        "gains": 8,
+        "losses": 15,
+        "delta_pp": -1.4112903225806452,
+        "p_exact": 0.21003961563110352,
+        "confirmed": false
+      },
+      "advanced": false,
+      "source": "arm_010"
+    }
+  ],
+  "note": "Same seeds reused across arms. Card metrics are conditional and correlated.",
+  "additional_attempts": 5000,
+  "reused_attempts": 1000,
+  "reported_attempts": 6000,
+  "budget": 5000,
+  "new_outcomes": {
+    "win": 2453,
+    "loss": 2492,
+    "limit": 44,
+    "draw": 11
+  },
+  "advancement": "positive paired deck WR difference",
+  "final_comparison": {
+    "pairs": 495,
+    "gains": 116,
+    "losses": 47,
+    "delta_pp": 13.93939393939394,
+    "p_exact": 6.450352813011437e-08,
+    "confirmed": true
+  },
+  "reference_outcomes": {
+    "win": 202,
+    "loss": 292,
+    "limit": 4,
+    "draw": 2
+  },
+  "final_outcomes": {
+    "win": 271,
+    "loss": 225,
+    "limit": 4
+  }
+}
