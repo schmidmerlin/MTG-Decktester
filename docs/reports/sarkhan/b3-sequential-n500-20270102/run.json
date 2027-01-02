@@ -1,0 +1,246 @@
+{
+  "base_commit": "95eb113271f7deba3a85f37a04fa534eaa9b4a12",
+  "n_per_arm": 500,
+  "max_games": 5000,
+  "seed_start": 4100000,
+  "seed_end": 4100499,
+  "seats": "index modulo 4",
+  "bracket": "B3",
+  "alpha": 0.005555555555555556,
+  "stop": "budget",
+  "deck_hash": "7d13abbae18c1fdd9d267e75569fefa8a5f641aef5ef93a4595d177b4285a405",
+  "games": 5000,
+  "outcomes": {
+    "win": 2085,
+    "loss": 2855,
+    "limit": 40,
+    "draw": 20
+  },
+  "history": [
+    {
+      "arm": 1,
+      "incoming": "Lathliss, Dragon Queen",
+      "outgoing": "Kindred Discovery",
+      "comparison": {
+        "pairs": 496,
+        "gains": 18,
+        "losses": 8,
+        "delta_pp": 2.0161290322580645,
+        "p_exact": 0.07551869750022888,
+        "confirmed": false
+      },
+      "reference_outcomes": {
+        "win": 202,
+        "loss": 292,
+        "limit": 4,
+        "draw": 2
+      },
+      "outcomes": {
+        "win": 212,
+        "loss": 281,
+        "limit": 4,
+        "draw": 3
+      }
+    },
+    {
+      "arm": 2,
+      "incoming": "Lathliss, Dragon Queen",
+      "outgoing": "Mystic Remora",
+      "comparison": {
+        "pairs": 496,
+        "gains": 16,
+        "losses": 11,
+        "delta_pp": 1.0080645161290323,
+        "p_exact": 0.44206833839416504,
+        "confirmed": false
+      },
+      "reference_outcomes": {
+        "win": 202,
+        "loss": 292,
+        "limit": 4,
+        "draw": 2
+      },
+      "outcomes": {
+        "win": 207,
+        "loss": 287,
+        "limit": 4,
+        "draw": 2
+      }
+    },
+    {
+      "arm": 3,
+      "incoming": "Lathliss, Dragon Queen",
+      "outgoing": "Frostcliff Siege",
+      "comparison": {
+        "pairs": 496,
+        "gains": 19,
+        "losses": 7,
+        "delta_pp": 2.4193548387096775,
+        "p_exact": 0.028959274291992188,
+        "confirmed": false
+      },
+      "reference_outcomes": {
+        "win": 202,
+        "loss": 292,
+        "limit": 4,
+        "draw": 2
+      },
+      "outcomes": {
+        "win": 214,
+        "loss": 280,
+        "limit": 4,
+        "draw": 2
+      }
+    },
+    {
+      "arm": 4,
+      "incoming": "Lathliss, Dragon Queen",
+      "outgoing": "Vandalblast",
+      "comparison": {
+        "pairs": 496,
+        "gains": 13,
+        "losses": 14,
+        "delta_pp": -0.20161290322580644,
+        "p_exact": 1.0,
+        "confirmed": false
+      },
+      "reference_outcomes": {
+        "win": 202,
+        "loss": 292,
+        "limit": 4,
+        "draw": 2
+      },
+      "outcomes": {
+        "win": 201,
+        "loss": 292,
+        "limit": 4,
+        "draw": 3
+      }
+    },
+    {
+      "arm": 5,
+      "incoming": "Lathliss, Dragon Queen",
+      "outgoing": "Ganax, Astral Hunter",
+      "comparison": {
+        "pairs": 496,
+        "gains": 14,
+        "losses": 5,
+        "delta_pp": 1.814516129032258,
+        "p_exact": 0.063568115234375,
+        "confirmed": false
+      },
+      "reference_outcomes": {
+        "win": 202,
+        "loss": 292,
+        "limit": 4,
+        "draw": 2
+      },
+      "outcomes": {
+        "win": 211,
+        "loss": 285,
+        "limit": 4
+      }
+    },
+    {
+      "arm": 6,
+      "incoming": "Lathliss, Dragon Queen",
+      "outgoing": "Roiling Dragonstorm",
+      "comparison": {
+        "pairs": 496,
+        "gains": 17,
+        "losses": 9,
+        "delta_pp": 1.6129032258064515,
+        "p_exact": 0.16863754391670227,
+        "confirmed": false
+      },
+      "reference_outcomes": {
+        "win": 202,
+        "loss": 292,
+        "limit": 4,
+        "draw": 2
+      },
+      "outcomes": {
+        "win": 210,
+        "loss": 285,
+        "limit": 3,
+        "draw": 2
+      }
+    },
+    {
+      "arm": 7,
+      "incoming": "Lathliss, Dragon Queen",
+      "outgoing": "Ruby Medallion",
+      "comparison": {
+        "pairs": 495,
+        "gains": 26,
+        "losses": 9,
+        "delta_pp": 3.4343434343434343,
+        "p_exact": 0.0059881205670535564,
+        "confirmed": false
+      },
+      "reference_outcomes": {
+        "win": 202,
+        "loss": 292,
+        "limit": 4,
+        "draw": 2
+      },
+      "outcomes": {
+        "win": 218,
+        "loss": 275,
+        "limit": 5,
+        "draw": 2
+      }
+    },
+    {
+      "arm": 8,
+      "incoming": "Lathliss, Dragon Queen",
+      "outgoing": "Carnelian Orb of Dragonkind",
+      "comparison": {
+        "pairs": 496,
+        "gains": 13,
+        "losses": 9,
+        "delta_pp": 0.8064516129032258,
+        "p_exact": 0.5234670639038086,
+        "confirmed": false
+      },
+      "reference_outcomes": {
+        "win": 202,
+        "loss": 292,
+        "limit": 4,
+        "draw": 2
+      },
+      "outcomes": {
+        "win": 206,
+        "loss": 288,
+        "limit": 4,
+        "draw": 2
+      }
+    },
+    {
+      "arm": 9,
+      "incoming": "Lathliss, Dragon Queen",
+      "outgoing": "Hellkite Tyrant",
+      "comparison": {
+        "pairs": 496,
+        "gains": 6,
+        "losses": 4,
+        "delta_pp": 0.4032258064516129,
+        "p_exact": 0.75390625,
+        "confirmed": false
+      },
+      "reference_outcomes": {
+        "win": 202,
+        "loss": 292,
+        "limit": 4,
+        "draw": 2
+      },
+      "outcomes": {
+        "win": 204,
+        "loss": 290,
+        "limit": 4,
+        "draw": 2
+      }
+    }
+  ],
+  "note": "Same seeds reused across arms. Card metrics are conditional and correlated."
+}

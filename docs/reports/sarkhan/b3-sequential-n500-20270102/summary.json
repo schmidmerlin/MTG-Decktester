@@ -1,0 +1,19 @@
+{
+  "report_title": "Sarkhan · B3 · Sequential N500",
+  "description": "Neun Einzeltausche, gepaarte Seeds. Keine Änderung erfüllt die korrigierte Bestätigungsgrenze.",
+  "metric_schema": "tutor-draw-separate-board-played-v2",
+  "outcomes": {
+    "B3 win": 2085,
+    "B3 loss": 2855,
+    "B3 limit": 40,
+    "B3 draw": 20
+  },
+  "valid": 4960,
+  "attempts": 5000,
+  "alpha": 0.005555555555555556,
+  "stop": "budget",
+  "technical_limits": {
+    "round_limits": 40,
+    "technical_aborts": 0
+  }
+}
