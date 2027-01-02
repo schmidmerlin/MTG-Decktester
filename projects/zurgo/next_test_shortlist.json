@@ -1,0 +1,18 @@
+{
+  "deck": "Zurgo",
+  "bracket": "B4",
+  "status": "shortlisted_for_next_tests",
+  "candidates": [
+    "Mirkwood Bats",
+    "Winota, Joiner of Forces",
+    "Warren Soultrader",
+    "Ranger-Captain of Eos",
+    "Chivalric Alliance",
+    "Hexing Squelcher"
+  ],
+  "main_deck_changes_approved": false,
+  "evaluation": {
+    "primary_below_800": "WR Drawn",
+    "deck_wr_minimum_n": 800
+  }
+}

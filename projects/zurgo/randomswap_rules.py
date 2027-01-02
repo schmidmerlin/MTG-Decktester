@@ -3,6 +3,23 @@ from .tutor_review_rules import TutorPilot
 
 
 class RandomswapPilot(TutorPilot):
+    def main_action_score(self, key, default):
+        score = super().main_action_score(key, default)
+        if self.cards[key]['name'] != 'Welcoming Vampire':
+            return score
+        # Deploy the draw engine before an affordable qualifying creature.
+        anthem = len(self.permanents_named("Warleader's Call"))
+        cost = self.card_cost('Welcoming Vampire')
+        for other in self.hand:
+            if other == key or self.cards[other]['kind'] != 'unit':
+                continue
+            name = self.cards[other]['name']
+            power = self.carddata[name].get('power', '')
+            if str(power).isdigit() and int(power) + anthem <= 2:
+                if self.mana_plan(cost + self.card_cost(name)) is not None:
+                    return score + 5
+        return score
+
     def reset_turn(self):
         super().reset_turn()
         self.vampire_seen = set()

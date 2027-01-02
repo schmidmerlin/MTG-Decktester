@@ -33,6 +33,33 @@ def table(*names):
 
 
 class RandomswapTests(unittest.TestCase):
+    def test_vampire_ignores_itself_and_large_creatures(self):
+        t=table('Welcoming Vampire')
+        before=len(t.hand)
+        permanent(t,'Welcoming Vampire')
+        self.assertEqual(len(t.hand),before)
+        t.token('Giant',3,3)
+        self.assertEqual(len(t.hand),before)
+        t.token('Knight',2,2)
+        self.assertEqual(len(t.hand),before+1)
+
+    def test_vampire_triggers_on_opponents_turn(self):
+        t=table('Welcoming Vampire')
+        permanent(t,'Welcoming Vampire')
+        t.token('Warrior',1,1)
+        before=len(t.hand)
+        t.start(1)
+        t.token('Warrior',1,1,amount=2)
+        self.assertEqual(len(t.hand),before+1)
+
+    def test_vampire_deployed_before_affordable_small_creature(self):
+        t=table('Welcoming Vampire','Esper Sentinel')
+        mana(t)
+        t.hand=['Welcoming Vampire#1','Esper Sentinel#1']
+        t.play_main(allow_land=False)
+        casts=[e['card'] for e in t.log if e['event']=='cast']
+        self.assertLess(casts.index('Welcoming Vampire#1'),casts.index('Esper Sentinel#1'))
+
     def test_vampire_once_per_turn_and_reset(self):
         t=table('Welcoming Vampire')
         permanent(t,'Welcoming Vampire')
