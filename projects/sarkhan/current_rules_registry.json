@@ -1,0 +1,64 @@
+{
+  "cards": {
+    "Firkraag, Cunning Instigator": {
+      "rules": [
+        "projects/sarkhan/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_firkraag_goads_when_dragon_attacks"
+      ]
+    },
+    "Mana Drain": {
+      "rules": [
+        "projects/sarkhan/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_drain_delays_colorless_until_next_main",
+        "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_drain_own_turn_postcombat"
+      ]
+    },
+    "Marang River Regent": {
+      "rules": [
+        "projects/sarkhan/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/sarkhan/tests/test_marang.py::MarangTest.test_entry_bounces_two_other_nonlands"
+      ]
+    },
+    "Roiling Dragonstorm": {
+      "rules": [
+        "projects/sarkhan/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_roiling_draws_discards_and_returns_on_dragon"
+      ]
+    },
+    "Seize the Spoils": {
+      "rules": [
+        "projects/sarkhan/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_seize_discards_as_cost_and_resolves",
+        "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_seize_countered_still_discards_without_reward",
+        "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_seize_requires_discard"
+      ]
+    },
+    "Shimmer Dragon": {
+      "rules": [
+        "projects/sarkhan/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_shimmer_hexproof_and_artifact_activation"
+      ]
+    },
+    "Swan Song": {
+      "rules": [
+        "projects/sarkhan/testboard_pilot.py"
+      ],
+      "tests": [
+        "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_swan_song_creates_bird_for_controller",
+        "projects/sarkhan/tests/test_current_cards.py::CurrentCardsTest.test_swan_song_rejects_creature_and_artifact"
+      ]
+    }
+  }
+}

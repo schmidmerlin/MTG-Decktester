@@ -33,6 +33,7 @@ def main():
         cards[name] = {"tests": tests, "game_path": row["review"],
                        "status": row["status"], "limitation": row["limitation"],
                        "approved": bool(tests) and (row["status"] == "path_tested" or name in reviewed_partial)}
+    cards.update(json.loads((HERE / "current_validation.json").read_text())["cards"])
     result = {"cards": cards, "full_deck_game_path": "12 diagnostic games, seeds 970000–970011",
               "steel_model": {"verified": True, "interface": "STEEL_INTERFACE.md",
                               "integration_test": "test_review_paths.ReviewPaths.test_steel_uses_shared_values_for_all_damaged_players",

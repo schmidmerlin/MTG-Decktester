@@ -1562,10 +1562,13 @@ class SarkhanPilot(SarkhanEvents, DiagnosticTable):
         self.check()
 
 
-def game(seed, seat=0, *, pilot_class=SarkhanPilot, deck=None):
+def game(seed, seat=0, *, pilot_class=None, deck=None):
     """Run one game on the unchanged B3 opponents with rotated turn order."""
     from projects.gandalf.diagnostic import b3
     import schedule
+    if pilot_class is None:
+        from .testboard_pilot import TestboardPilot
+        pilot_class = TestboardPilot
     names = [line.split(" ", 1)[1] for line in (HERE / "baseline.txt").read_text().splitlines()
              if line.strip() for _ in range(int(line.split(" ", 1)[0]))]
     profiles = schedule.pod_for_game(seed, 0, "balanced")[1:]

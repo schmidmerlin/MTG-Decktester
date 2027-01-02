@@ -11,6 +11,9 @@ class PreflightTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "oracle.json").write_text(json.dumps({"Example": {}}))
+            (root / "testboard.txt").write_text("")
+            (root / "baseline.txt").write_text("")
+            (root / "current_validation.json").write_text('{"cards": {}}')
             (root / "pilot_validation.json").write_text(json.dumps({
                 "cards": {"Example": {"tests": ["test_example.Case.test_path"],
                                       "game_path": "reviewed", "approved": True}},

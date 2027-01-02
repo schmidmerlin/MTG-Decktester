@@ -94,6 +94,8 @@ def main():
     from .preflight import check
     if not check()["ready"]:
         raise SystemExit("Baseline preflight failed")
+    if any(n not in baseline() for n in OUTS):
+        raise SystemExit("Historical OUT shortlist no longer matches the current baseline")
     cards=list(EXTRA)
     if len(cards)!=24 or len(cards)*len(OUTS)*40+40+3*180+180 != 3640:
         raise SystemExit("Unexpected budget")

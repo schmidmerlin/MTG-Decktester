@@ -9,7 +9,7 @@ from collections import Counter
 from pathlib import Path
 from .audit import HERE
 from .pilot import game
-from .testboard_pilot import TestboardPilot, EXTRA
+from .testboard_pilot import TestboardPilot, EXTRA, CURRENT
 from .run_swaps import baseline, record, METRICS
 from . import mana
 from .report import RAMP
@@ -22,7 +22,7 @@ TARGET_T4=40
 RAMP_NAMES=RAMP|{"Sarkhan, Fireblood","Lapis Orb of Dragonkind"}
 
 def oracle():
-    return json.loads((HERE/"oracle.json").read_text())|EXTRA
+    return json.loads((HERE/"oracle.json").read_text())|EXTRA|CURRENT
 
 def is_land(n, data):
     return n in mana.MODAL or "Land" in data[n]["type_line"].split(" // ")[0].split()
@@ -58,10 +58,12 @@ def main():
     from .preflight import check
     if not check()["ready"]:
         raise SystemExit("Baseline preflight failed")
-    data=oracle(); mainboard=baseline(); incoming=list(EXTRA)
+    data=oracle(); mainboard=baseline()
+    incoming=(HERE/"testboard.txt").read_text().splitlines()
     protected=set(json.loads((HERE/"protected_exploration.json").read_text()))
     eligible=[n for n in mainboard if not is_land(n,data) and n not in protected]
-    if len(eligible)<SWAPS or len(incoming)!=24 or any(n in mainboard for n in incoming):
+    if (len(eligible)<SWAPS or len(incoming)<SWAPS or len(set(incoming))!=len(incoming)
+            or any(n in mainboard for n in incoming)):
         raise SystemExit("Invalid pool")
     if any(data[n]["legalities"]["commander"]!="legal" or set(data[n]["color_identity"])-set("UR") for n in incoming):
         raise SystemExit("Illegal testboard")

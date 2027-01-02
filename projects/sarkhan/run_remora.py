@@ -3,7 +3,9 @@ import argparse
 import json
 from collections import Counter
 from pathlib import Path
-from .pilot import game, SarkhanPilot
+from .pilot import game
+from .testboard_pilot import TestboardPilot
+from .preflight import check
 from .remora_test import CommanderFirstRemora
 
 def summarize(g):
@@ -21,9 +23,11 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument("--out", required=True)
     args=p.parse_args()
+    if not check()["ready"]:
+        raise SystemExit("Baseline preflight failed")
     dest=Path(args.out)
     dest.mkdir(parents=True, exist_ok=True)
-    for label, cls in [("current", SarkhanPilot), ("commander_first", CommanderFirstRemora)]:
+    for label, cls in [("current", TestboardPilot), ("commander_first", CommanderFirstRemora)]:
         path = dest/(label+".jsonl")
         done = sum(1 for _ in path.open()) if path.exists() else 0
         with path.open("a") as f:

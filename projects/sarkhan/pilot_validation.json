@@ -854,6 +854,73 @@
       "status": "partial",
       "limitation": "Copy and simultaneous trigger ordering need further targeted review.",
       "approved": true
+    },
+    "Firkraag, Cunning Instigator": {
+      "tests": [
+        "test_current_cards.CurrentCardsTest.test_firkraag_goads_when_dragon_attacks"
+      ],
+      "game_path": "TestboardPilot actual game path",
+      "approved": true,
+      "status": "path_tested",
+      "limitation": ""
+    },
+    "Mana Drain": {
+      "tests": [
+        "test_current_cards.CurrentCardsTest.test_drain_delays_colorless_until_next_main",
+        "test_current_cards.CurrentCardsTest.test_drain_own_turn_postcombat"
+      ],
+      "game_path": "TestboardPilot actual game path",
+      "approved": true,
+      "status": "path_tested",
+      "limitation": "Opponent stack spell type and value use modeled action costs when printed card data is unavailable."
+    },
+    "Marang River Regent": {
+      "tests": [
+        "test_marang.MarangTest.test_entry_bounces_two_other_nonlands"
+      ],
+      "game_path": "TestboardPilot actual game path",
+      "approved": true,
+      "status": "path_tested",
+      "limitation": ""
+    },
+    "Roiling Dragonstorm": {
+      "tests": [
+        "test_current_cards.CurrentCardsTest.test_roiling_draws_discards_and_returns_on_dragon"
+      ],
+      "game_path": "TestboardPilot actual game path",
+      "approved": true,
+      "status": "path_tested",
+      "limitation": ""
+    },
+    "Seize the Spoils": {
+      "tests": [
+        "test_current_cards.CurrentCardsTest.test_seize_discards_as_cost_and_resolves",
+        "test_current_cards.CurrentCardsTest.test_seize_countered_still_discards_without_reward",
+        "test_current_cards.CurrentCardsTest.test_seize_requires_discard"
+      ],
+      "game_path": "TestboardPilot actual game path",
+      "approved": true,
+      "status": "path_tested",
+      "limitation": ""
+    },
+    "Shimmer Dragon": {
+      "tests": [
+        "test_current_cards.CurrentCardsTest.test_shimmer_hexproof_and_artifact_activation"
+      ],
+      "game_path": "TestboardPilot actual game path",
+      "approved": true,
+      "status": "path_tested",
+      "limitation": ""
+    },
+    "Swan Song": {
+      "tests": [
+        "test_current_cards.CurrentCardsTest.test_swan_song_creates_bird_for_controller",
+        "test_current_cards.CurrentCardsTest.test_swan_song_rejects_creature_and_artifact"
+      ],
+      "game_path": "TestboardPilot actual game path",
+      "approved": true,
+      "status": "path_tested",
+      "limitation": "Opponent stack spell type and value use modeled action costs when printed card data is unavailable."
     }
   },
   "full_deck_game_path": "12 diagnostic games, seeds 970000–970011",

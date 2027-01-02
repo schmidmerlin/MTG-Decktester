@@ -20,6 +20,8 @@ def main():
     if not 1 <= args.games <= limit:
         parser.error(f"Use 1–{limit} games")
     readiness = check()
+    if readiness["cards"] != 100:
+        parser.exit(2, f"Deck has {readiness['cards']} cards including commander; expected 100.\n")
     if args.diagnostic and args.games > 12:
         parser.error("Diagnostics are limited to 12 games")
     if not args.diagnostic and not readiness["ready"]:
@@ -30,11 +32,12 @@ def main():
                         "projects/sarkhan/tests", "-q"], check=True)
     # This module must implement game(seed, seat) on the real Lab path.
     from .pilot import game
+    from .testboard_pilot import TestboardPilot
     from collections import Counter
     outcomes = Counter()
     with args.out.open("x") as output:
         for index in range(args.games):
-            result = game(args.seed + index, index % 4)
+            result = game(args.seed + index, index % 4, pilot_class=TestboardPilot)
             outcomes[result["outcome"]] += 1
             output.write(json.dumps(result, ensure_ascii=False) + "\n")
     print(json.dumps(dict(outcomes)))

@@ -27,7 +27,8 @@ class ExplorationTest(unittest.TestCase):
     def test_baseline_composition(self):
         data=oracle()
         deck=baseline()
-        self.assertEqual(len(deck),99)
+        from projects.sarkhan.audit import audit
+        self.assertEqual(len(deck), audit()["cards"] - 1)
         self.assertGreater(composition(deck,data)["lands"],25)
         self.assertTrue(is_land("Island",data))
         self.assertTrue(all(not is_land(n,data) for n in EXTRA))

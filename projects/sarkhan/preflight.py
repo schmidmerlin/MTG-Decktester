@@ -25,9 +25,23 @@ def check():
     manifest = json.loads(path.read_text()) if path.exists() else {}
     cards = json.loads((HERE / "oracle.json").read_text())
     evidence = manifest.get("cards", {})
+    board = (HERE / "testboard.txt").read_text().splitlines()
+    submitted = {line.split(" ", 1)[1] for line in (HERE / "baseline.txt").read_text().splitlines()
+                 if line.strip()}
+    if len(board) != len(set(board)):
+        errors.append("Duplicate testboard cards")
+    if submitted.intersection(board):
+        errors.append("Main/testboard overlap: " + ", ".join(sorted(submitted.intersection(board))))
+    from .testboard_pilot import EXTRA, CURRENT
+    pool_data = cards | EXTRA | CURRENT
+    for name in board:
+        d = pool_data.get(name)
+        if not d or d["legalities"]["commander"] != "legal" or set(d["color_identity"]) - set("UR"):
+            errors.append("Missing or illegal testboard card: " + name)
     missing = []
     invalid = []
-    for name in cards:
+    changed = json.loads((HERE / "current_validation.json").read_text())["cards"]
+    for name in set(cards) | set(changed):
         entry = evidence.get(name, {})
         refs = entry.get("tests", [])
         if not refs or not entry.get("game_path") or not entry.get("approved"):

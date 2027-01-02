@@ -6,6 +6,7 @@ from .rules import COMMANDER
 from projects.gandalf.mana import payment_plan
 
 EXTRA = json.loads((HERE / "testboard_oracle.json").read_text())
+CURRENT = json.loads((HERE / "current_cards_oracle.json").read_text())
 FABLE = "Fable of the Mirror-Breaker"
 REFLECTION = "Reflection of Kiki-Jiki"
 STORM = "Stormscale Scion"
@@ -18,6 +19,7 @@ class TestboardPilot(SarkhanPilot):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.data.update(EXTRA)
+        self.data.update(CURRENT)
         self.data[REFLECTION] = dict(EXTRA[FABLE]["card_faces"][1], cmc=3,
                                      color_identity=["R"], colors=["R"])
         self.spells_this_turn = 0
@@ -27,6 +29,7 @@ class TestboardPilot(SarkhanPilot):
         self.end_tokens = []
         self.test_sagas = []
         self.test_board_ready = True
+        self.drain_mana_pending = []
 
     def put(self, name, **kwargs):
         piece = super().put(name, **kwargs)
@@ -101,6 +104,8 @@ class TestboardPilot(SarkhanPilot):
 
     def pay_card(self, n, tax=0, x=0, alternate=None):
         if self.free_cast:
+            if n == "Seize the Spoils":
+                self.discard_one(n, exclude=(n,))
             return True
         choice = self.offering_choice(n, tax) if n == "Blast-Furnace Hellkite" and alternate is None else None
         if choice:
@@ -111,6 +116,8 @@ class TestboardPilot(SarkhanPilot):
             return ok
         before = {p.uid: p.tapped for p in self.pieces(0)}
         ok = super().pay_card(n, tax, x, alternate)
+        if ok and n == "Seize the Spoils":
+            self.discard_one(n, exclude=(n,))
         if ok and "Dragon" in self.data[n]["type_line"].split() and "Creature" in self.data[n]["type_line"].split():
             for p in self.pieces(0):
                 if self.labels.get(p.uid) == "Lapis Orb of Dragonkind" and p.tapped and not before.get(p.uid):
@@ -131,6 +138,7 @@ class TestboardPilot(SarkhanPilot):
         super().draw(source)
         if source == "turn":
             self.advance_sagas()
+            self.release_drain_mana()
 
     def discard_one(self, source, exclude=()):
         options = [n for n in self.hand if n not in exclude]
@@ -250,6 +258,8 @@ class TestboardPilot(SarkhanPilot):
             self.test_pumps.append(p)
 
     def cast_card(self, n, command=False, x=0, overload=False):
+        if n == "Seize the Spoils" and not any(k != n for k in self.hand):
+            return False
         previous = self.spells_this_turn
         noncreature = "Creature" not in self.data[n]["type_line"].split(" // ")[0].split()
         shivas = sum(self.dragon_name(p) == "Hraesvelgr of the First Brood" for p in self.pieces(0))
@@ -383,7 +393,104 @@ class TestboardPilot(SarkhanPilot):
         result = super().rift_overload_window(active, window)
         if self.marang_corrected and active and window == "end_step" and self.winner is None:
             self.cast_marang_omen(window)
+        if active and window == "end_step" and self.winner is None:
+            self.use_shimmer()
         return result
+
+    def shimmer_artifacts(self):
+        return [p for p in self.pieces(0) if "artifact" in p.card_types]
+
+    def use_shimmer(self):
+        """Tap two artifacts, including summoning-sick artifact creatures if useful."""
+        if "Shimmer Dragon" not in self.names():
+            return
+        while True:
+            artifacts = [p for p in self.shimmer_artifacts() if not p.tapped]
+            if len(artifacts) < 2:
+                break
+            # Prefer artifacts without mana abilities and preserve open interaction.
+            mana_ids = {s.key for s in self.sources()}
+            artifacts.sort(key=lambda p: (p.uid in mana_ids, p.kind == "land",
+                                           self.labels.get(p.uid) == "@Treasure", p.uid))
+            pair = artifacts[:2]
+            if self.phase == "main" and any(p.uid in mana_ids for p in pair):
+                if self.hand or self.command:
+                    break
+            for p in pair:
+                p.tapped = True
+            self.note("activate", card="Shimmer Dragon", artifacts=[p.uid for p in pair])
+            self.draw("Shimmer Dragon")
+            if self.winner is not None:
+                break
+
+    def release_drain_mana(self, postcombat=False):
+        turn = self.players[0].turns
+        due = [(t, post) for t, post in self.drain_mana_pending
+               if t < turn or (t == turn and (not post or postcombat))]
+        if due:
+            amount = len(due)
+            for item in due:
+                self.drain_mana_pending.remove(item)
+            self.mana_pool.extend("C" * amount)
+            self.note("mana_drain_mana", amount=amount, postcombat=postcombat)
+
+    def modeled_stack_spell(self, why):
+        """The B3 opponents expose action costs, not printed spell identities."""
+        explicit = getattr(self, "stack_spell", None)
+        if explicit:
+            return explicit
+        action = next((e for e in reversed(self.log)
+                       if e.get("event") == "mana" and e.get("player") == self.active), {})
+        reason = action.get("reason", why)
+        value = action.get("cost", {"unit": 4, "commander": 4}.get(why, 3))
+        if why == "commander":
+            value = max(0, value - 2 * max(0, self.players[self.active].cmd_casts - 1))
+        typ = ("creature" if why in ("unit", "commander") else
+               "artifact" if reason == "ramp" else
+               "sorcery" if reason in ("reanimate", "board_buff", "wipe", "routine") else
+               "enchantment" if why == "engine" else "unknown")
+        return typ, int(value)
+
+    def sync_responses(self):
+        super().sync_responses()
+        self.players[0].answers["counter"] += sum(n in ("Mana Drain", "Swan Song") for n in self.hand)
+
+    def answer(self, i, kind, why):
+        controller = getattr(self, "stack_controller", self.active)
+        if i or kind != "counter" or controller == 0:
+            return super().answer(i, kind, why)
+        typ, value = self.modeled_stack_spell(why)
+        choices = []
+        if "Mana Drain" in self.hand and self.payment("Mana Drain") is not None:
+            choices.append((2 if value >= 4 else 1, "Mana Drain"))
+        if ("Swan Song" in self.hand and typ in ("enchantment", "instant", "sorcery")
+                and self.payment("Swan Song") is not None):
+            choices.append((2, "Swan Song"))
+        if not choices:
+            return super().answer(i, kind, why)
+        _, n = max(choices)
+        if not self.pay_card(n):
+            return False
+        self.hand.remove(n)
+        self.graveyard.append(n)
+        self.last_answer = n
+        self.note("cast", card=n, source_kind="spell", reason="response:" + why)
+        self.note("answer", player=0, kind=kind, card=n, reason=why)
+        self.spells_this_turn += 1
+        self.turn_casts.append(n)
+        for p in list(self.pieces(0)):
+            if self.dragon_name(p) == "Hraesvelgr of the First Brood":
+                for _ in range(self.trigger_count(p)):
+                    self.shiva()
+        if n == "Mana Drain":
+            post = self.phase == "main" and self.active == 0
+            self.drain_mana_pending.extend([(self.players[0].turns + (0 if post else 1), post)] * value)
+            self.note("mana_drain_scheduled", amount=value, postcombat=post)
+        else:
+            bird = self.add(controller, "unit", 2, 2, ("flying",), token=True)
+            bird.traits = tuple(set(bird.traits) | {"blue"})
+        self.sync_responses()
+        return True
 
     def extra_cast_worthy(self, n):
         if n == "Chain Reaction":
@@ -394,7 +501,11 @@ class TestboardPilot(SarkhanPilot):
         return True
 
     def resolve_spell(self, n, x=0):
-        if n == "Chain Reaction":
+        if n == "Seize the Spoils":
+            self.draw(n)
+            self.draw(n)
+            self.make_treasure()
+        elif n == "Chain Reaction":
             amount = len(self.units())
             for p in list(self.units()):
                 p.damage += amount * (2 ** self.names().count("Twinflame Tyrant") if self.owner(p) != 0 else 1)
@@ -456,6 +567,13 @@ class TestboardPilot(SarkhanPilot):
 
     def utility_actions(self):
         super().utility_actions()
+        if ("Seize the Spoils" in self.hand and len(self.hand) >= 2
+                and self.payment("Seize the Spoils") is not None
+                and (len(self.hand) <= 4 or
+                     (self.players[0].lands < 6 and not any(self.land_option(k) for k in self.hand)))):
+            self.cast_card("Seize the Spoils")
+        if self.phase == "main":
+            self.use_shimmer()
         for p in list(self.pieces(0)):
             n = self.dragon_name(p)
             if n == "Sarkhan, Fireblood" and getattr(p, "activated_turn", -1) != self.players[0].turns:
@@ -534,7 +652,7 @@ class TestboardPilot(SarkhanPilot):
                 continue
             for target in sorted(dragon_defenders):
                 for _ in range(self.trigger_count(q)):
-                    targets = self.units(target)
+                    targets = [p for p in self.units(target) if self.legal(p, "goad", 0)]
                     if targets:
                         t = max(targets, key=self.value)
                         t.goad_until = self.players[0].turns
@@ -571,6 +689,9 @@ class TestboardPilot(SarkhanPilot):
         return "unblockable" not in a.traits and super().can_block(a, b)
 
     def legal(self, x, mode, actor):
+        if (self.owner(x) == 0 and actor != 0 and self.dragon_name(x) == "Shimmer Dragon"
+                and len(self.shimmer_artifacts()) >= 4):
+            return False
         if self.owner(x) == 0 and actor != 0 and self.is_dragon(x) and not x.tapped:
             if "Dragonologist" in self.names():
                 return False
@@ -604,7 +725,10 @@ class TestboardPilot(SarkhanPilot):
         if i and "Blast-Furnace Hellkite" in self.hand and self.offering_choice("Blast-Furnace Hellkite"):
             self.cast_card("Blast-Furnace Hellkite")
         try:
-            return super().combat(i)
+            result = super().combat(i)
+            if i == 0:
+                self.release_drain_mana(postcombat=True)
+            return result
         finally:
             for p in getattr(self, "blast_grants", []):
                 p.traits = tuple(t for t in p.traits if t != "double")

@@ -61,3 +61,23 @@ including 18 round limits and one technical abort. The corrected loyalty
 initialization is covered by the deterministic suite. See
 results/b3-adaptive-20270102 for the run state, composition, report and
 selection. No changes were made to the confirmed baseline.
+
+## Submitted list and testboard, 2027-01-02
+
+The submitted list is recorded verbatim in baseline.txt. It contains 101
+main-deck cards and one Sarkhan, Soul Aflame. Two cuts are still needed.
+The preflight intentionally blocks games until the list has 99 + commander.
+Sarkhan, Dragon Ascendant is a distinct card, not a second commander.
+
+Promoted: Firkraag, Mana Drain, Marang River Regent, Roiling Dragonstorm,
+Seize the Spoils and Shimmer Dragon. Moved to the testboard: Invasion of
+Tarkir, Jeska's Will, Shadowspear and The Fire Crystal. Swan Song was added
+to the testboard. The selected testboard is testboard.txt; the older
+testboard_oracle.json remains an implementation cache for historical runs.
+
+Current card evidence is in current_validation.json and
+current_rules_registry.json. The B3 opponent model exposes abstract actions,
+so Mana Drain's mana value and Swan Song's spell type use modeled action
+information where printed cards are unavailable. These are approximations.
+The focused rules tests and full deterministic suite passed. No statistical
+games were run for this update.
